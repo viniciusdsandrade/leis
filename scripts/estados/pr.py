@@ -69,6 +69,8 @@ ANEXOS_PENDENTES = "_anexos_pendentes.jsonl"  # em estaduais/PR: uma linha por a
 _PENDENTES_TRAVA = threading.Lock()
 ANEXOS_NAO_COLETADOS = "anexos em PDF não coletados: o texto do ato ficaria incompleto"
 SEM_TRANSCRICAO_FIEL = "anexo em PDF sem transcrição fiel: "
+NAO_E_PDF = "o arquivo não é PDF"
+ANEXO_VAZIO = "anexo vazio: a fonte respondeu sem conteúdo"
 TABELA_DE_ANEXOS = re.compile(r'ANEXOS:\s*<table id="list_tabela"')
 LINHA_DE_ANEXO = re.compile(
     r"javascript:exibirAnexo\((\d+)\);.*?_labelArquivoAnexadoHtml\">(.*?)</div>.*?_observacao\">(.*?)</div>"
@@ -587,14 +589,36 @@ def arquivo_anexo(cod):
     return st, bruto
 
 
+def formato_do_arquivo(bruto):
+    """ "PDF", ou o nome do que o arquivo anexo é, pelos primeiros bytes. A fonte chama de anexo em PDF também o
+    documento do Word, do LibreOffice ou em RTF e a imagem solta; o nome do arquivo nem sempre diz o formato
+    ("anexo52773_17935.doc" é RTF)."""
+    if b"%PDF-" in bruto[:1024]:
+        return "PDF"
+    if bruto.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
+        return "documento do Office 97-2003"
+    if bruto.startswith(b"PK\x03\x04"):
+        return "documento em ZIP do Office ou do LibreOffice"
+    if bruto.startswith(b"{\\rtf"):
+        return "documento RTF"
+    for assinatura, nome in ((b"\xff\xd8\xff", "JPEG"), (b"\x89PNG\r\n\x1a\n", "PNG"), (b"II*\x00", "TIFF"),
+                             (b"MM\x00*", "TIFF"), (b"GIF8", "GIF")):
+        if bruto.startswith(assinatura):
+            return "imagem " + nome
+    return "de formato não reconhecido"
+
+
 def transcrever_anexos(anexos, pendente=False):
     """(seções em Markdown, descrição dos transcritos para o cabeçalho, None, pendentes) com a camada textual de
     cada PDF anexo; ou (None, None, motivo, None) quando um deles não dá transcrição fiel; ou None quando a fonte
     recusa o acesso.
 
     Com `pendente`, o arquivo sem transcrição fiel não retém o ato: ganha uma seção que só o identifica e entra em
-    `pendentes`, uma lista de {codArquivoAnexado, nome, sha256, motivo, detalhe}. O arquivo que a fonte não entrega
-    retém o ato nos dois modos: sem os bytes não há o que identificar."""
+    `pendentes`, uma lista de {codArquivoAnexado, nome, sha256, motivo, detalhe}. O arquivo que a fonte não entrega,
+    ou entrega vazio, retém o ato nos dois modos: sem os bytes não há o que identificar.
+
+    O arquivo que não é PDF não passa pelo inventário de imagens, que só lê PDF e o daria por "inconclusivo": o motivo
+    diz que ele não é PDF e o detalhe, o que ele é."""
     secoes, nomes, pendentes = [], [], []
     for cod, rotulo, obs, nome in anexos:
         resposta = arquivo_anexo(cod)
@@ -603,17 +627,22 @@ def transcrever_anexos(anexos, pendente=False):
         st, bruto = resposta
         if st != 200:
             return None, None, {"motivo": "anexo em PDF não entregue pela fonte", "codArquivoAnexado": cod, "http": st}, None
-        falha = None
-        try:
-            conferir_visuais_pdf(bruto)  # qualquer imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
-            transcricao, _ = extrair_camada_textual(bruto)
-        except (ValueError, OSError, subprocess.SubprocessError) as e:
-            # o motivo vai sem o detalhe variável (a linha do inventário de imagens), para os casos se agruparem
-            falha = {"motivo": SEM_TRANSCRICAO_FIEL + str(e).split(":")[0][:120],
-                     "detalhe": re.sub(r"\s+", " ", str(e))[:200], "codArquivoAnexado": cod}
+        if not bruto:
+            return None, None, {"motivo": ANEXO_VAZIO, "codArquivoAnexado": cod}, None
+        falha, formato = None, formato_do_arquivo(bruto)
+        if formato != "PDF":
+            falha = {"motivo": SEM_TRANSCRICAO_FIEL + NAO_E_PDF, "detalhe": formato, "codArquivoAnexado": cod}
         else:
-            if "\x00" in transcricao:
-                falha = {"motivo": SEM_TRANSCRICAO_FIEL + "camada textual com NUL", "codArquivoAnexado": cod}
+            try:
+                conferir_visuais_pdf(bruto)  # qualquer imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
+                transcricao, _ = extrair_camada_textual(bruto)
+            except (ValueError, OSError, subprocess.SubprocessError) as e:
+                # o motivo vai sem o detalhe variável (a linha do inventário de imagens), para os casos se agruparem
+                falha = {"motivo": SEM_TRANSCRICAO_FIEL + str(e).split(":")[0][:120],
+                         "detalhe": re.sub(r"\s+", " ", str(e))[:200], "codArquivoAnexado": cod}
+            else:
+                if "\x00" in transcricao:
+                    falha = {"motivo": SEM_TRANSCRICAO_FIEL + "camada textual com NUL", "codArquivoAnexado": cod}
         if falha and not pendente:
             return None, None, falha, None
         sha = hashlib.sha256(bruto).hexdigest()
@@ -622,9 +651,11 @@ def transcrever_anexos(anexos, pendente=False):
                   + f"Arquivo `{nome}` do sistema da Casa Civil (codArquivoAnexado {cod}, SHA-256 `{sha}`)")
         if falha:
             razao = falha["motivo"][len(SEM_TRANSCRICAO_FIEL):]
+            if razao == NAO_E_PDF:
+                razao = f"o arquivo é {formato}, não PDF"
             secoes.append(f"{cabeca}, sem transcrição neste arquivo: {razao}.")
             pendentes.append({"codArquivoAnexado": cod, "nome": nome, "sha256": sha, "motivo": falha["motivo"],
-                              "detalhe": falha.get("detalhe", "")})
+                              "detalhe": falha.get("detalhe", ""), "razao": razao})
             continue
         secoes.append(f"{cabeca}.\n\n" + transcricao.rstrip("\n"))
         nomes.append(f"{nome} (sha256 {sha})")
@@ -759,12 +790,12 @@ def processar(it):
         n = len(anexos_pendentes)
         meta.insert(-1, ("anexos_nao_transcritos",
                          f"{n} {'arquivo anexo' if n == 1 else 'arquivos anexos'} sem transcrição neste arquivo: " + "; ".join(
-                             f"{a['nome']} (sha256 {a['sha256']}; {a['motivo'][len(SEM_TRANSCRICAO_FIEL):]})" for a in anexos_pendentes)))
+                             f"{a['nome']} (sha256 {a['sha256']}; {a['razao']})" for a in anexos_pendentes)))
     gravar(md, fonte, trecho, meta, f"# {titulo}\n\n{corpo}")
     if anexos_pendentes:
         anotar_anexo_pendente({"path": "estaduais/" + os.path.relpath(md, RAIZ_ESTADUAIS).replace(os.sep, "/"),
                                "codAto": it["codAto"], "fonte": url, "sha256_html": hashlib.sha256(bruto).hexdigest(),
-                               "anexos": anexos_pendentes})
+                               "anexos": [{k: v for k, v in a.items() if k != "razao"} for a in anexos_pendentes]})
     return "ok", None
 
 

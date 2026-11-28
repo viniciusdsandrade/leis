@@ -585,6 +585,58 @@ class Recusa(unittest.TestCase):
         self.assertFalse(os.path.exists(gravado))
         self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")))
 
+    def test_anexo_que_nao_e_pdf_diz_o_formato_e_o_vazio_retem_nos_dois_modos(self):
+        import hashlib
+        # a fonte chama de anexo em PDF também o ODT, o DOC, o RTF (codAto 52773: "anexo52773_17935.doc" é RTF) e a imagem
+        formatos = {
+            b"PK\x03\x04\x14\x00\x00\x08conteudo": "documento em ZIP do Office ou do LibreOffice",
+            b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1conteudo": "documento do Office 97-2003",
+            b"{\\rtf1\\ansi conteudo": "documento RTF",
+            b"\xff\xd8\xff\xe0conteudo": "imagem JPEG",
+            b"II*\x00conteudo": "imagem TIFF",
+            b"conteudo qualquer": "de formato não reconhecido",
+        }
+        for bruto, formato in formatos.items():
+            self.assertEqual(pr.formato_do_arquivo(bruto), formato)
+        self.assertEqual(pr.formato_do_arquivo(b"\n%PDF-1.4 x"), "PDF")
+        odt = b"PK\x03\x04\x14\x00\x00\x08conteudo"
+        gravado = self.pagina_com_anexos([("72083", odt), ("72084", b"")])
+        manifesto = os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "conferir_visuais_pdf", side_effect=AssertionError("o inventário só lê PDF")), \
+                patch.object(pr, "extrair_camada_textual", side_effect=AssertionError("a camada textual só lê PDF")):
+            status, extra = pr.processar(self.ATO_COM_ANEXOS)
+            self.assertEqual((status, extra), ("sem_texto", {
+                "codAto": "333138", "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF",
+                "detalhe": "documento em ZIP do Office ou do LibreOffice", "codArquivoAnexado": "72083"}))
+            with patch.object(pr, "ANEXO_PENDENTE", True):
+                # o segundo arquivo veio vazio: sem os bytes não há o que identificar, e o ato segue retido
+                status, extra = pr.processar(self.ATO_COM_ANEXOS)
+                self.assertEqual((status, extra), ("sem_texto", {
+                    "codAto": "333138", "motivo": "anexo vazio: a fonte respondeu sem conteúdo", "codArquivoAnexado": "72084"}))
+                self.assertFalse(os.path.exists(gravado) or os.path.exists(manifesto))
+                with open(os.path.join(self.tmp.name, "PR", "_indice", "anexos", "72084.gz"), "wb") as f:
+                    f.write(gzip.compress(b"\xff\xd8\xff\xe0imagem"))
+                self.assertEqual(pr.processar(self.ATO_COM_ANEXOS), ("ok", None))
+        with open(gravado, encoding="utf-8") as f:
+            texto = f.read()
+        sha = [hashlib.sha256(b).hexdigest() for b in (odt, b"\xff\xd8\xff\xe0imagem")]
+        self.assertIn(f'anexos_nao_transcritos: "2 arquivos anexos sem transcrição neste arquivo: anexo333138_72083.pdf (sha256 {sha[0]}; '
+                      f'o arquivo é documento em ZIP do Office ou do LibreOffice, não PDF); anexo333138_72084.pdf (sha256 {sha[1]}; '
+                      'o arquivo é imagem JPEG, não PDF)"\n', texto)
+        self.assertNotIn("anexos_transcritos:", texto)
+        self.assertIn(f"(codArquivoAnexado 72083, SHA-256 `{sha[0]}`), sem transcrição neste arquivo: o arquivo é documento em ZIP "
+                      "do Office ou do LibreOffice, não PDF.\n", texto)
+        self.assertTrue(texto.endswith("sem transcrição neste arquivo: o arquivo é imagem JPEG, não PDF.\n"))
+        with open(manifesto, encoding="utf-8") as f:
+            import json
+            (linha,) = [json.loads(l) for l in f.read().splitlines()]
+        self.assertEqual(linha["anexos"], [
+            {"codArquivoAnexado": "72083", "nome": "anexo333138_72083.pdf", "sha256": sha[0],
+             "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF", "detalhe": "documento em ZIP do Office ou do LibreOffice"},
+            {"codArquivoAnexado": "72084", "nome": "anexo333138_72084.pdf", "sha256": sha[1],
+             "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF", "detalhe": "imagem JPEG"}])
+
     def test_anexo_vem_da_fonte_uma_vez_e_a_recusa_interrompe_sem_gravar(self):
         gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um")])
         pedidos = []
