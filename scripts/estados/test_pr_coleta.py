@@ -357,6 +357,48 @@ class Recusa(unittest.TestCase):
                                  "fecho": "25 de junho de 2019"})
         self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2016")))
 
+    def test_epigrafe_de_ano_diferente_da_listagem_e_do_fecho_fica_retida(self):
+        # codAto 58749 (28/11/2026): decreto de 29/12/2010, listado só em 2010, que a fonte intitula com a data da publicação
+        titulo = "Decreto 9153 - 07 de Janeiro de 2011"
+        publicado = "<p>Publicado no Diário Oficial nº. 8379 de 7 de Janeiro de 2011</p>"
+        fecho = "<p>Curitiba, em 29 de dezembro de 2010, 189º da Independência e 122º da República.</p>"
+        self.assertIsNone(pr.epigrafe_desmentida(titulo, publicado + fecho))
+        self.assertIsNone(pr.epigrafe_de_ano_anterior_ao_fecho(titulo, publicado + fecho))
+        self.assertEqual(
+            pr.epigrafe_de_ano_diferente_da_listagem(titulo, publicado + fecho, "2010"),
+            {"motivo": pr.EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": "2011-01-07", "listagem": "2010",
+             "fecho": "29 de dezembro de 2010"})
+        segue = {
+            "listagem no ano da epígrafe": (publicado + fecho, "2011"),
+            "sem ano de listagem (ato avulso)": (publicado + fecho, None),
+            "sem fecho": (publicado, "2010"),
+            "fecho no ano da epígrafe (é a listagem que destoa)": (publicado + fecho.replace("dezembro de 2010", "janeiro de 2011"), "2010"),
+            "fecho de um terceiro ano": (publicado + fecho.replace("2010", "2009"), "2010"),
+            "outro fecho da página traz o ano da epígrafe": ("<p>Curitiba, 5 de janeiro de 2011.</p>" + publicado + fecho, "2010"),
+        }
+        for caso, (trecho, ano) in segue.items():
+            with self.subTest(caso):
+                self.assertIsNone(pr.epigrafe_de_ano_diferente_da_listagem(titulo, trecho, ano))
+
+        pasta = os.path.join(self.tmp.name, "PR", "_indice", "documentos")
+        os.makedirs(pasta, exist_ok=True)
+        html = (f"<html><body><h3>{titulo}</h3>{publicado}<p>DECRETA:</p><p>Art. 1º Fica aberto um crédito suplementar "
+                f"ao Orçamento Geral do Estado.</p>{fecho}</form></body></html>")
+        with open(os.path.join(pasta, "58749.html.gz"), "wb") as f:
+            f.write(gzip.compress(html.encode("utf-8")))
+        it = {"codAto": "58749", "tipo": "11", "ano": "2010", "epigrafe": titulo, "ementa": "x"}
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "listado_em", return_value=False):
+            status, extra = pr.processar(it)
+        self.assertEqual(status, "sem_texto")
+        self.assertEqual(extra, {"codAto": "58749", "motivo": pr.EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": "2011-01-07",
+                                 "listagem": "2010", "fecho": "29 de dezembro de 2010"})
+        self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2010")))
+        # a listagem do ano da epígrafe traz o ato: ele é de lá, e o lote deste ano o pula, como antes
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "listado_em", return_value=True):
+            self.assertEqual(pr.processar(it), ("pulado", None))
+
     def test_lei_com_anexos_em_pdf_fica_fora_com_motivo(self):
         pasta = os.path.join(self.tmp.name, "PR", "_indice", "documentos")
         os.makedirs(pasta)
