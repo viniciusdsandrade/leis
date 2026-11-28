@@ -104,3 +104,4 @@ estados/test_tabelas_estrutura.py
 estados/test_vigencia_coletores.py
 estados/test_visuais_fonte.py
 test_carimbo_1doc.py
+test_indice_promulgacoes.py
