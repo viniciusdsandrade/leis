@@ -60,16 +60,25 @@ class Recorte(unittest.TestCase):
             "ajustes/2021/ajuste-sinief-48-21", "protocolos/2017-1/pt001_17", "protocolos/2017/pt001_17",
             "convenios/2018/convenio-icms-52-retificacao", "convenios/1975", "convenios/1967/CV_natal1",
             "convenios/1984/conveniosicms_1984", "ajustes/sinief/modelos/sn_70/guia", "convenios/1995/CV049_95an0.pdf/view",
-            "ajustes/2005/AJ007_05_anterior", "convenios/1975/CV013_76", "despacho/2020/dp090_20"))
+            "ajustes/2005/AJ007_05_anterior", "convenios/1975/CV013_76", "despacho/2020/dp090_20",
+            # despachos e atos COTEPE (28/11/2026)
+            "despacho/2026/despacho-48-26", "despacho/2022/dp042_22_retif", "despacho/1999/despacho_1999",
+            "despacho/2010/despachosecf_2010", "despacho/2009/ato-cotepe-icms-40-09", "atos/2021-1/ac065_21", "atos/2017/ac05_17",
+            "atos/2021-1/ac_49_21", "atos/2021-1/ac-79-21", "atos/2021-1/aco53_21", "atos/2022/ato-cotepe-icms-84-22",
+            "atos/2022/ato-cotepe-54-22", "atos/2020/ato-cotepe-icms-no-16-20", "atos/2018/atos-cotepe-icms-7-18",
+            "atos/1977/atocotepe_1977", "atos/2014/ato-cotepe-icms-54-14-retificacao", "atos/2017/ato-cotepe-icms-1717"))
         itens, fora = c.itens_do_sitemap(xml)
         self.assertEqual([(i["secao"], i["ano"], i["numero"], i["icm"]) for i in itens], [
-            ("ajustes", 2014, 14, False), ("ajustes", 2021, 48, False), ("convenios", 1975, 13, False),
+            ("ajustes", 2014, 14, False), ("ajustes", 2021, 48, False), ("atos", 2017, 5, False), ("atos", 2018, 7, False),
+            ("atos", 2020, 16, False), ("atos", 2021, 49, False), ("atos", 2021, 53, False), ("atos", 2021, 65, False),
+            ("atos", 2021, 79, False), ("atos", 2022, 54, False), ("atos", 2022, 84, False), ("convenios", 1975, 13, False),
             ("convenios", 1989, 21, False), ("convenios", 1989, 21, True), ("convenios", 2026, 122, False),
+            ("despacho", 2020, 90, False), ("despacho", 2026, 48, False),
             ("protocolos", 2012, 146, False), ("protocolos", 2017, 1, False), ("protocolos", 2018, 45, False)])
         self.assertEqual({k: len(v) for k, v in fora.items()}, {
-            "número repetido no mapa do site": 1, "retificação avulsa": 1, "fora das pastas de ano (modelos, índices, anexos)": 2,
-            "convênio sem número (1966 a 1970)": 1, "índice do ano": 1, "arquivo anexo (PDF)": 1,
-            "redação anterior ou republicação": 1, "ano do endereço diferente do da pasta": 1})
+            "número repetido no mapa do site": 1, "retificação avulsa": 3, "fora das pastas de ano (modelos, índices, anexos)": 2,
+            "convênio sem número (1966 a 1970)": 1, "índice do ano": 4, "arquivo anexo (PDF)": 1,
+            "redação anterior ou republicação": 1, "ano do endereço diferente do da pasta": 1, "endereço fora do padrão": 2})
 
 
 class Montagem(unittest.TestCase):
@@ -346,6 +355,138 @@ class Montagem(unittest.TestCase):
                 meta = self.meta(item("convenios", 2004, 106, "CV106_04"), CV_2004.replace("30.09.04", errada))[0]
                 self.assertEqual(meta["publicacao"], f"Publicado no DOU de {errada}.")
                 self.assertNotIn("data_publicacao", meta)
+
+
+# Despachos e atos COTEPE como o portal os publica (páginas de 28/11/2026, encurtadas)
+DP_2019 = pagina(
+    "<strong>DESPACHO 48, DE 10 DE JULHO DE 2019</strong>", "Publicado no DOU de 11.07.19.",
+    "Publica o 4º Termo Aditivo ao Acordo de Cooperação 01/18 - SVBA, de 15 de agosto de 2018.",
+    "O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo "
+    "inciso IX, do art. 5º do Regimento do CONFAZ, torna público o 4º Termo Aditivo ao Acordo de Cooperação 01/18.",
+    "ACORDO DE COOPERAÇÃO 01/2018 – SVBA - 4º TERMO ADITIVO", "BRUNO PESSANHA NEGRIS")
+DP_2007 = pagina(
+    "<strong>DESPACHO DO SECRETÁRIO-EXECUTIVO</strong>", "Em 12 de setembro de 2007", "· Publicado no DOU de 18.09.07.",
+    "PERCEPTION - Termo Descritivo Funcional nº 019/2007.",
+    "Nº 75 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe "
+    "são conferidas pelo inciso IX, do art. 5º do Regimento do CONFAZ, torna público o termo descritivo funcional abaixo.",
+    "TERMO DESCRITIVO FUNCIONAL", "MANUEL DOS ANJOS MARQUES TEIXEIRA")
+DP_2000 = pagina(
+    "MINISTÉRIO DA FAZENDA", "CONSELHO NACIONAL DE POLÍTICA FAZENDÁRIA - CONFAZ", "SECRETARIA-EXECUTIVA",
+    "Despacho nº 04/00, de29.03.00, do Secretário-Executivo da COTEPE/ICMS.",
+    "Dispõe sobre alteração de dados da conta corrente da Secretaria de Estado da Fazenda do Amapá.",
+    "Em vista da alteração da relação anexa ao Convênio celebrado em 22 de agosto de 1989, entre as Secretarias de Fazenda "
+    "e os Bancos, passam a ser os seguintes os dados da conta corrente:", "Código da agência: 0658",
+    "Brasília, DF, 29 de março de 2000", "Manuel dos Anjos Marques Teixeira - Secretário-Executivo")
+AC_1977 = pagina(
+    "<strong>ATO COTEPE/ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977.</strong>", "(DOU 11.10.77)",
+    "Ratifica os Convênios ICM de números 20 a 34/77.",
+    "O Presidente da Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso da atribuição que lhe confere o artigo 36, "
+    "§ 1º, do Regimento do Conselho Nacional de Política Fazendária,", "DECLARA",
+    "Ratificados os seguintes Convênios ICM, celebrados na reunião do Conselho de Política Fazendária de 15 de setembro de "
+    "1977:", "Convênio ICM 20/77 - Prorroga para 31 dezembro de 1982 o prazo limite.", "Brasília, DF, 06 de outubro de 1977.",
+    "Marcos Amorim Netto")
+AC_2022 = pagina(
+    "<strong>ATO COTEPE/ICMS Nº 84, DE 20 DE SETEMBRO DE 2022</strong>", "Publicado no DOU de 21.09.22",
+    "Revogado pelo Ato COTEPE/ICMS 12/24.",
+    "Altera o Anexo II do Ato COTEPE/ICMS nº 26/16, que divulga a relação dos contribuintes credenciados.",
+    "O Diretor da Secretaria-Executiva do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições, "
+    "CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Espírito Santo, torna público:",
+    "Art. 1º O Anexo II do Ato COTEPE/ICMS nº 26/16 passa a vigorar com a seguinte redação.",
+    "Diretor da Secretaria-Executiva do CONFAZ")
+
+
+class DespachosEAtosCotepe(unittest.TestCase):
+    def meta(self, it, html):
+        estado, r = c.montar_dc(it, html)
+        self.assertEqual(estado, "ok", r)
+        return dict(r["meta"]), r
+
+    def test_despacho_com_a_data_na_epigrafe(self):
+        meta, r = self.meta(item("despacho", 2019, 48, "dp048_19"), DP_2019)
+        self.assertEqual((meta["titulo"], meta["tipo"], meta["numero"], meta["data"]),
+                         ("Despacho nº 48, de 10 de julho de 2019", "Despacho", "48", "2019-07-10"))
+        self.assertEqual((meta["publicacao"], meta["data_publicacao"]), ("Publicado no DOU de 11.07.19.", "2019-07-11"))
+        self.assertEqual(meta["ementa"], "Publica o 4º Termo Aditivo ao Acordo de Cooperação 01/18 - SVBA, de 15 de agosto de 2018.")
+        self.assertEqual(r["slug"], "despacho-48-2019")
+        self.assertEqual(c.caminho_md(item("despacho", 2019, 48, "dp048_19"), r["slug"]),
+                         c.PASTA / "despachos" / "2019" / "despacho-48-2019.md")
+
+    def test_despacho_de_2007_a_2017_com_o_numero_no_paragrafo_da_autoridade(self):
+        meta, r = self.meta(item("despacho", 2007, 75, "dp075_07"), DP_2007)
+        self.assertEqual((meta["titulo"], meta["data"], meta["ementa"]),
+                         ("Despacho nº 75, de 12 de setembro de 2007", "2007-09-12", "PERCEPTION - Termo Descritivo Funcional nº 019/2007."))
+        self.assertEqual(meta["data_publicacao"], "2007-09-18")
+        # outro número no parágrafo da autoridade: não é o ato do endereço
+        estado, r = c.montar_dc(item("despacho", 2007, 76, "dp076_07"), DP_2007)
+        self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe com espécie, número ou ano diferentes dos do endereço"))
+        # sem a linha "Em <data>" não há data nem número afirmados
+        estado, r = c.montar_dc(item("despacho", 2007, 75, "dp075_07"), DP_2007.replace("Em 12 de setembro de 2007", "Brasília"))
+        self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe do ato não reconhecida"))
+
+    def test_despacho_antigo_com_a_data_numerica_e_a_autoridade_na_epigrafe(self):
+        meta, r = self.meta(item("despacho", 2000, 4, "dp004_00"), DP_2000)
+        self.assertEqual((meta["titulo"], meta["data"]), ("Despacho nº 4, de 29 de março de 2000", "2000-03-29"))
+        self.assertTrue(meta["ementa"].startswith("Dispõe sobre alteração de dados da conta corrente"))
+        self.assertIn("Código da agência: 0658", r["corpo"])
+        # o fecho com outro dia desmente a epígrafe
+        estado, r = c.montar_dc(item("despacho", 2000, 4, "dp004_00"), DP_2000.replace("29 de março de 2000", "30 de março de 2000"))
+        self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe e fecho com datas diferentes"))
+
+    def test_ato_cotepe_antigo_com_a_publicacao_entre_parenteses(self):
+        meta, r = self.meta(item("atos", 1977, 5, "ac005_77"), AC_1977)
+        self.assertEqual((meta["titulo"], meta["tipo"], meta["data"]),
+                         ("Ato COTEPE/ICM nº 5, de 6 de outubro de 1977", "Ato COTEPE/ICM", "1977-10-06"))
+        self.assertEqual((meta["publicacao"], meta["data_publicacao"]), ("DOU 11.10.77", "1977-10-11"))
+        self.assertEqual(meta["ementa"], "Ratifica os Convênios ICM de números 20 a 34/77.")
+        self.assertEqual(r["slug"], "ato-cotepe-icm-5-1977")
+        self.assertEqual(c.caminho_md(item("atos", 1977, 5, "ac005_77"), r["slug"]),
+                         c.PASTA / "atos-cotepe" / "1977" / "ato-cotepe-icm-5-1977.md")
+
+    def test_ato_cotepe_recente_revogado(self):
+        meta, r = self.meta(item("atos", 2022, 84, "ato-cotepe-icms-84-22"), AC_2022)
+        self.assertEqual((meta["titulo"], meta["data"], meta["revogada"], meta["situacao_fonte"]),
+                         ("Ato COTEPE/ICMS nº 84, de 20 de setembro de 2022", "2022-09-20", True, "Revogado pelo Ato COTEPE/ICMS 12/24."))
+        self.assertTrue(meta["ementa"].startswith("Altera o Anexo II do Ato COTEPE/ICMS nº 26/16"))
+
+    def test_retencoes_dos_despachos_e_atos(self):
+        casos = {
+            "epígrafe do ato não reconhecida": (item("atos", 1999, 64, "ac064_99"), pagina(
+                "Publicação no DOU de 04.06.99", "ANEXO AO ATO COTEPE/ICMS Nº 64/99", "PARECER Nº 59, DE 21 DE MAIO DE 1999",
+                "O Grupo de Trabalho 46 - Equipamento Emissor de Cupom Fiscal, da COTEPE/ICMS, na reunião realizada.")),
+            "epígrafe com espécie, número ou ano diferentes dos do endereço": (item("atos", 1978, 5, "ac005_78"), AC_1977),
+            "texto sem a autoridade que assina ou decide": (item("despacho", 2019, 48, "dp048_19"), pagina(
+                "DESPACHO 48, DE 10 DE JULHO DE 2019", "Publicado no DOU de 11.07.19.", "ACORDO DE COOPERAÇÃO 01/2018 – SVBA")),
+            "publicação no DOU anterior à data do ato": (item("despacho", 2019, 48, "dp048_19"),
+                                                         DP_2019.replace("11.07.19", "09.07.19")),
+            c.IMAGEM_NO_CORPO: (item("despacho", 2019, 48, "dp048_19"),
+                                DP_2019.replace("BRUNO PESSANHA NEGRIS", '<img src="data:image/png;base64,AAAA"/>')),
+        }
+        for motivo, (it, html) in casos.items():
+            with self.subTest(motivo):
+                estado, r = c.montar_dc(it, html)
+                self.assertEqual((estado, r["motivo"]), ("retido", motivo))
+        # o ato COTEPE/PMPF é de outra seção do portal
+        estado, r = c.montar_dc(item("atos", 2022, 84, "ac084_22"), AC_2022.replace("COTEPE/ICMS Nº 84", "COTEPE/PMPF Nº 84"))
+        self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe do ato não reconhecida"))
+
+    def test_ato_ou_despacho_que_ja_esta_no_acervo_pelo_diario_oficial(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            pasta, c.PASTA = c.PASTA, Path(tmp)
+            try:
+                ato, despacho = item("atos", 2018, 13, "ato-cotepe-icms-13-18"), item("despacho", 2025, 1, "despacho-1-25")
+                self.assertFalse(c.ja_no_acervo_pelo_diario(ato) or c.ja_no_acervo_pelo_diario(despacho))
+                (Path(tmp) / "atos-normativos" / "2018").mkdir(parents=True)
+                (Path(tmp) / "atos-normativos" / "2025").mkdir(parents=True)
+                (Path(tmp) / "atos-normativos" / "2018" / "ato-cotepe-icms-n-13-de-7-de-marco-de-2018-5758291.md").write_text("x")
+                (Path(tmp) / "atos-normativos" / "2025" / "despacho-n-1-de-9-de-janeiro-de-2025-606521059.md").write_text("x")
+                self.assertTrue(c.ja_no_acervo_pelo_diario(ato) and c.ja_no_acervo_pelo_diario(despacho))
+                # o mesmo número de outro ano não é o mesmo ato
+                self.assertFalse(c.ja_no_acervo_pelo_diario(item("atos", 2019, 13, "ato-cotepe-icms-13-19")))
+                self.assertFalse(c.ja_no_acervo_pelo_diario(item("atos", 2018, 1, "ato-cotepe-icms-1-18")))
+                self.assertEqual(c.processar(None, ato), ("pulado", None))
+            finally:
+                c.PASTA = pasta
 
 
 if __name__ == "__main__":
