@@ -344,6 +344,29 @@ def epigrafe_de_ano_anterior_ao_fecho(titulo, trecho):
     return {"motivo": EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": data, "fecho": f"{dia} de {mes} de {ano}"}
 
 
+EPIGRAFE_FORA_DA_LISTAGEM = "epígrafe com ano diferente do da listagem e do fecho"
+
+
+def epigrafe_de_ano_diferente_da_listagem(titulo, trecho, ano_da_listagem):
+    """Retenção do ato que a fonte lista num ano, intitula com outro e fecha no ano da listagem, ou None.
+
+    "Decreto 9153 - 07 de Janeiro de 2011" (codAto 58749) só é listado em 2010 e fecha com "Curitiba, em 29 de
+    dezembro de 2010": o título traz a data em que o ato saiu no Diário Oficial, e os decretos de número vizinho
+    (9.141 a 9.160) são de 29 de dezembro de 2010. O arquivo iria para a pasta de 2010 com a data de 2011. Com a
+    listagem e o fecho contra a epígrafe, o coletor não afirma a data dela nem a do fecho.
+
+    Não retém quando o fecho traz o ano da epígrafe: aí é a listagem que destoa, e o ato segue como em `processar`.
+    """
+    data = data_da_epigrafe(titulo, trecho)
+    fechos = FECHO_CURITIBA.findall(limpar(trecho))
+    if not (data and fechos and ano_da_listagem) or data[:4] == ano_da_listagem:
+        return None
+    if fechos[-1][2] != ano_da_listagem or any(f[2] == data[:4] for f in fechos):
+        return None
+    return {"motivo": EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": data, "listagem": ano_da_listagem,
+            "fecho": " de ".join(fechos[-1])}
+
+
 def data_sem_extenso(titulo, trecho):
     """Data do ato cuja epígrafe não a traz por extenso: a data numérica do título ("ADAPAR - 001 16/07/2025") ou,
     sem ela, a do fecho ("Curitiba, 20 de dezembro de 2021"), esta só quando a publicação vem de 0 a 60 dias depois."""
@@ -609,7 +632,8 @@ def processar(it):
             return "pulado", None
         if glob.glob(os.path.join(os.path.dirname(os.path.dirname(md)), "*", f"*-id{it['codAto']}.md")):
             return "pulado", None
-    desmentida = epigrafe_desmentida(titulo, trecho) or epigrafe_de_ano_anterior_ao_fecho(titulo, trecho)
+    desmentida = (epigrafe_desmentida(titulo, trecho) or epigrafe_de_ano_anterior_ao_fecho(titulo, trecho)
+                  or epigrafe_de_ano_diferente_da_listagem(titulo, trecho, it.get("ano")))
     if desmentida:
         return "sem_texto", {"codAto": it["codAto"], **desmentida}
     secoes, anexos_transcritos = [], ""
