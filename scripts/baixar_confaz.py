@@ -441,10 +441,13 @@ NUMERO_DA_AUTORIDADE = re.compile(r"^n ?[º°o.]* ?0*(?P<numero>\d{1,4}) ?[-–]
 # "ATO COTEPE/ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977.", "ATO COTEPE/ICM Nº 03/80, 03 DE JULHO DE 1980.", "ATO COTEPE ICMS
 # Nº 09/97, DE 31 DE JULHO DE 1997.", "ATO COTEPE/ICMS Nº 50/98 DE 14 DE JULHO DE 1998.", "ATO COTEPE/ICMS 5, DE 2 DE
 # FEVEREIRO DE 2017", "ATO COTEPE/ICMS N° 65, DE 14 DE OUTUBRO DE 2021", "ATO COTEPE/ICMS Nº 117, DE 1º DE DEZEMBRO DE
-# 2022". O ato COTEPE/PMPF e o COTEPE/MVA são de outras seções do portal e não casam.
+# 2022", "ATO COTEPE-ICM Nº 01/77" e "ATO/COTEPE/ICMS Nº 04/92" (com hífen ou barra, da fonte) e "ATO COTEPE/ICMS Nº 04/94,
+# DE DE ABRIL DE 1994." (sem o dia: a data sai do fecho, que tem de ser do mesmo mês). O ato COTEPE/PMPF e o COTEPE/MVA
+# são de outras seções do portal e não casam.
 ATO_COTEPE = re.compile(
-    r"^ato ?cotepe ?[/ ]?(?P<imposto>icms?)? ?(?:n ?[º°o.]* ?)?0*(?P<numero>\d{1,4})(?: ?/ ?(?P<aa>\d{2}|\d{4}))?"
-    r"(?:,? ?(?:de ?)?(?P<dia>\d{1,2})[º°o]? ?(?:de ?)?(?P<mes>" + MESES_RE + r") ?(?:de ?)*(?P<ano>\d ?\d ?\d ?\d))?\.?$")
+    r"^ato ?/? ?cotepe ?[/ -]?(?P<imposto>icms?)? ?(?:n ?[º°o.]* ?)?0*(?P<numero>\d{1,4})(?: ?/ ?(?P<aa>\d{2}|\d{4}))?"
+    r"(?:,? ?(?:de ?)?(?P<dia>\d{1,2})[º°o]? ?(?:de ?)?(?P<mes>" + MESES_RE + r") ?(?:de ?)*(?P<ano>\d ?\d ?\d ?\d)"
+    r"|,? ?de de (?P<mes_sem_dia>" + MESES_RE + r") de (?P<ano_sem_dia>\d{4}))?\.?$")
 # quem assina ou decide: "O Presidente da Comissão Técnica Permanente do ICMS", "O Secretário Executivo do CONFAZ",
 # "O Diretor da Secretaria-Executiva", "A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 182ª Reunião",
 # "A Secretaria de Fazenda do Estado de Sergipe informa..." (o despacho que publica o comunicado de um Estado)
@@ -472,10 +475,10 @@ def ler_epigrafe_dc(secao, blocos):
         if secao == "atos":
             m = ATO_COTEPE.match(bloco)
             if m:
-                ano = int(re.sub(r"\s", "", m["ano"])) if m["ano"] else None
+                ano = int(re.sub(r"\s", "", m["ano"])) if m["ano"] else (int(m["ano_sem_dia"]) if m["ano_sem_dia"] else None)
                 return {"numero": int(m["numero"]), "aa": int(m["aa"]) % 100 if m["aa"] else None, "ano": ano,
                         "data": _data(m["dia"], m["mes"], m["ano"]) if m["ano"] else "", "imposto": m["imposto"] or "",
-                        "bloco": i, "fim": i}
+                        "bloco": i, "fim": i, "mes": MESES.index(m["mes_sem_dia"]) + 1 if m["mes_sem_dia"] else None}
             continue
         m = DESPACHO.match(bloco)
         if m:
@@ -558,6 +561,9 @@ def montar_dc(item, html, imagem_pendente=False):
                           "inicio": plano(blocos[epigrafe["bloco"]])[:160]}
     if data and fechos and data not in fechos:
         return "retido", {"motivo": "epígrafe e fecho com datas diferentes", "epigrafe": data, "fecho": fechos[0]}
+    if not data and epigrafe.get("mes") and fechos and int(fechos[0][5:7]) != epigrafe["mes"]:
+        return "retido", {"motivo": "epígrafe e fecho com datas diferentes", "epigrafe": f"mês {epigrafe['mes']:02d}",
+                          "fecho": fechos[0]}
     data = data or (fechos or [""])[0]
     if not data:
         return "retido", {"motivo": "data do ato não encontrada na epígrafe nem no fecho"}

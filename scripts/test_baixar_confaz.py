@@ -442,6 +442,18 @@ class DespachosEAtosCotepe(unittest.TestCase):
         self.assertEqual(c.caminho_md(item("atos", 1977, 5, "ac005_77"), r["slug"]),
                          c.PASTA / "atos-cotepe" / "1977" / "ato-cotepe-icm-5-1977.md")
 
+    def test_ato_cotepe_com_hifen_ou_barra_na_epigrafe_e_sem_o_dia(self):
+        for epigrafe in ("ATO COTEPE-ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977.", "ATO/COTEPE/ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977."):
+            with self.subTest(epigrafe):
+                meta, r = self.meta(item("atos", 1977, 5, "ac005_77"), AC_1977.replace("ATO COTEPE/ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977.", epigrafe))
+                self.assertEqual((meta["titulo"], meta["data"]), ("Ato COTEPE/ICM nº 5, de 6 de outubro de 1977", "1977-10-06"))
+        # sem o dia na epígrafe ("DE DE OUTUBRO DE 1977"): a data é a do fecho, que tem de ser do mesmo mês
+        sem_dia = AC_1977.replace("DE 06 DE OUTUBRO DE 1977.", "DE DE OUTUBRO DE 1977.")
+        meta, r = self.meta(item("atos", 1977, 5, "ac005_77"), sem_dia)
+        self.assertEqual(meta["data"], "1977-10-06")
+        estado, r = c.montar_dc(item("atos", 1977, 5, "ac005_77"), sem_dia.replace("06 de outubro de 1977.", "06 de novembro de 1977."))
+        self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe e fecho com datas diferentes"))
+
     def test_ato_cotepe_recente_revogado(self):
         meta, r = self.meta(item("atos", 2022, 84, "ato-cotepe-icms-84-22"), AC_2022)
         self.assertEqual((meta["titulo"], meta["data"], meta["revogada"], meta["situacao_fonte"]),
