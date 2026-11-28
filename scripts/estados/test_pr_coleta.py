@@ -312,6 +312,51 @@ class Recusa(unittest.TestCase):
         self.assertEqual(extra["motivo"], pr.EPIGRAFE_DESMENTIDA)
         self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2026")))
 
+    def test_epigrafe_de_ano_anterior_ao_fecho_com_as_eras_fica_retida(self):
+        # codAto 221895 (28/11/2026): Decreto 1.798 de 2019 que a fonte data de 2016 no título e na publicação
+        titulo = "Decreto 1798 - 25 de Junho de 2016"
+        publicado = "<p>Publicado no Diário Oficial nº. 10465 de 27 de Junho de 2016</p>"
+        fecho = "<p>Curitiba, em 25 de junho de 2019, 198&ordm; da Independ&ecirc;ncia e 131&ordm; da Rep&uacute;blica.</p>"
+        self.assertIsNone(pr.epigrafe_desmentida(titulo, publicado + fecho))
+        self.assertEqual(
+            pr.epigrafe_de_ano_anterior_ao_fecho(titulo, publicado + fecho),
+            {"motivo": pr.EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": "2016-06-25", "fecho": "25 de junho de 2019"})
+        # codAto 50652: o ordinal das eras vem com o sinal de grau
+        self.assertEqual(
+            pr.epigrafe_de_ano_anterior_ao_fecho(
+                "Decreto 5078 - 07 de Julho de 2008",
+                "<p>Curitiba, em 7 de julho de 2009, 188° da Independência e 121° da República.</p>")["fecho"],
+            "7 de julho de 2009")
+        segue = {
+            "fecho no ano da epígrafe": publicado + fecho.replace("2019", "2016").replace("198", "195").replace("131", "128"),
+            "sem fecho": publicado,
+            "fecho de ano posterior sem as eras": publicado + "<p>Curitiba, em 25 de junho de 2019.</p>",
+            # codAto 131075: "2104" no fecho de um decreto de 2014, com as eras de 2014
+            "eras no ano da epígrafe (o erro é do fecho)":
+                publicado + fecho.replace("2019", "2106").replace("198", "195").replace("131", "128"),
+            "eras que não dão o ano do fecho": publicado + fecho.replace("198", "197"),
+            "fecho de ano anterior (a página não diz qual vale)":
+                publicado + fecho.replace("2019", "2015").replace("198", "194").replace("131", "127"),
+            "outro fecho da página traz o ano da epígrafe": publicado + fecho + "<p>Curitiba, 25 de junho de 2016.</p>",
+        }
+        for caso, trecho in segue.items():
+            with self.subTest(caso):
+                self.assertIsNone(pr.epigrafe_de_ano_anterior_ao_fecho(titulo, trecho))
+
+        pasta = os.path.join(self.tmp.name, "PR", "_indice", "documentos")
+        os.makedirs(pasta, exist_ok=True)
+        html = (f"<html><body><h3>{titulo}</h3>{publicado}<p>DECRETA:</p><p>Art. 1º Fica efetuado um remanejamento "
+                f"no Orçamento Fiscal do Estado.</p>{fecho}</form></body></html>")
+        with open(os.path.join(pasta, "221895.html.gz"), "wb") as f:
+            f.write(gzip.compress(html.encode("utf-8")))
+        it = {"codAto": "221895", "tipo": "11", "ano": "2016", "epigrafe": titulo, "ementa": "x"}
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")):
+            status, extra = pr.processar(it)
+        self.assertEqual(status, "sem_texto")
+        self.assertEqual(extra, {"codAto": "221895", "motivo": pr.EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": "2016-06-25",
+                                 "fecho": "25 de junho de 2019"})
+        self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2016")))
+
     def test_lei_com_anexos_em_pdf_fica_fora_com_motivo(self):
         pasta = os.path.join(self.tmp.name, "PR", "_indice", "documentos")
         os.makedirs(pasta)

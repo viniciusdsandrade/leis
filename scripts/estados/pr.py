@@ -310,6 +310,40 @@ def epigrafe_desmentida(titulo, trecho):
             "fecho": " de ".join(fechos[-1])}
 
 
+EPIGRAFE_DE_ANO_ANTERIOR = "epígrafe com ano anterior ao do fecho, que os anos da Independência e da República confirmam"
+# "Curitiba, em 25 de junho de 2019, 198º da Independência e 131º da República": a fonte conta 2019 como o 198º ano
+# desde 1822 e o 131º desde 1889, o ano civil inteiro.
+FECHO_COM_ERAS = re.compile(
+    FECHO_CURITIBA.pattern + r",?\s+(\d{2,3})\s*[º°ªo.]?\s+da\s+Independ[êe]ncia\s+e\s+(\d{2,3})\s*[º°ªo.]?\s+da\s+Rep[úu]blica")
+
+
+def epigrafe_de_ano_anterior_ao_fecho(titulo, trecho):
+    """Retenção do ato que o próprio fecho data de um ano posterior ao da epígrafe, ou None.
+
+    "Decreto 1798 - 25 de Junho de 2016" (codAto 221895) é o Decreto 1.798 de 2019: fecha com "Curitiba, em 25 de
+    junho de 2019, 198º da Independência e 131º da República", cita lei de 2018 e é o número que falta entre os
+    Decretos 1.797 e 1.799 de 2019. A fonte errou o ano no título e na linha da publicação ("... de 27 de Junho de
+    2016"), então `epigrafe_desmentida` não o alcança. O fecho de ano posterior não vem de modelo antigo, que traria
+    um ano anterior, e os anos das duas eras, escritos à parte, são a segunda testemunha contra a epígrafe. O ano
+    dela nomearia a pasta e o arquivo: o coletor não o afirma, nem o do fecho.
+
+    Não retém o fecho de ano posterior sem as eras, nem aquele cujas eras dão o ano da epígrafe ("15 de outubro de
+    2104, 193º da Independência", codAto 131075): aí o erro de digitação é do fecho. Também não retém quando outro
+    fecho da página traz o ano da epígrafe, nem o fecho de ano anterior, em que a página não diz qual dos dois vale.
+    """
+    data = data_da_epigrafe(titulo, trecho)
+    texto = limpar(trecho)
+    com_eras = FECHO_COM_ERAS.findall(texto)
+    if not data or not com_eras:
+        return None
+    dia, mes, ano, independencia, republica = com_eras[-1]
+    if int(ano) <= int(data[:4]) or not 1821 + int(independencia) == int(ano) == 1888 + int(republica):
+        return None
+    if any(f[2] == data[:4] for f in FECHO_CURITIBA.findall(texto)):
+        return None
+    return {"motivo": EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": data, "fecho": f"{dia} de {mes} de {ano}"}
+
+
 def data_sem_extenso(titulo, trecho):
     """Data do ato cuja epígrafe não a traz por extenso: a data numérica do título ("ADAPAR - 001 16/07/2025") ou,
     sem ela, a do fecho ("Curitiba, 20 de dezembro de 2021"), esta só quando a publicação vem de 0 a 60 dias depois."""
@@ -575,7 +609,7 @@ def processar(it):
             return "pulado", None
         if glob.glob(os.path.join(os.path.dirname(os.path.dirname(md)), "*", f"*-id{it['codAto']}.md")):
             return "pulado", None
-    desmentida = epigrafe_desmentida(titulo, trecho)
+    desmentida = epigrafe_desmentida(titulo, trecho) or epigrafe_de_ano_anterior_ao_fecho(titulo, trecho)
     if desmentida:
         return "sem_texto", {"codAto": it["codAto"], **desmentida}
     secoes, anexos_transcritos = [], ""
