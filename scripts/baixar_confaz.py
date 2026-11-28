@@ -1,15 +1,17 @@
-"""CONFAZ: convênios ICM/ICMS, protocolos e ajustes SINIEF do portal oficial, em Markdown.
+"""CONFAZ: convênios ICM/ICMS, protocolos, ajustes SINIEF, despachos e atos COTEPE do portal oficial, em Markdown.
 
 Fonte: www.confaz.fazenda.gov.br/legislacao, o portal do Conselho Nacional de Política Fazendária. O `robots.txt`
 permite tudo (`User-agent: *` com `Disallow:` vazio, conferido em 23/11/2026). A coleta usa um cliente só, a meia
 requisição por segundo.
 
 Índice: `sitemap.xml.gz`, o mapa do site que o próprio `robots.txt` aponta; em 1975 e 2015 ele traz exatamente os atos
-que a página de índice do ano lista. Entram os endereços regulares de três seções:
+que a página de índice do ano lista. Entram os endereços regulares de cinco seções:
 
     /legislacao/convenios/<ano>/CV013_75, CVM021_89, convenio-icms-122-26
     /legislacao/protocolos/<ano>/pt146_12, protocolo-icms-51-18
     /legislacao/ajustes/<ano>/AJ_014_14, AJ029_22, ajuste-sinief-48-21
+    /legislacao/despacho/<ano>/dp032_24, despacho-48-26
+    /legislacao/atos/<ano>/ac065_21, ac_49_21, ato-cotepe-icms-84-22, ato-cotepe-54-22
 
 Ficam fora do recorte, listados em reguladores/confaz/_indice/fora-do-recorte.json: retificações avulsas, redações
 anteriores, índices de ano, anexos em PDF, modelos de documentos e os convênios sem número de 1966 a 1970.
@@ -34,10 +36,20 @@ entra sem ela: todas as outras condições continuam valendo, o front matter diz
 (`imagens_nao_transcritas`) e o arquivo é anotado em reguladores/confaz/_imagens_pendentes.jsonl, de onde vai para o
 registro de pendências de integralidade (scripts/dados/pendencias-integralidade-publicadas.json).
 
+Despachos e atos COTEPE (`--secoes despacho,atos`, desde 28/11/2026): os despachos do Secretário-Executivo e da
+Diretoria do CONFAZ (/legislacao/despacho/<ano>/dp032_24, despacho-48-26) e os atos da Comissão Técnica Permanente do
+ICMS (/legislacao/atos/<ano>/ac065_21, ato-cotepe-icms-84-22), em reguladores/confaz/despachos e
+reguladores/confaz/atos-cotepe. Valem as mesmas exigências, com a epígrafe de cada série (`ler_epigrafe_dc`): o número
+e o ano do endereço; a data da epígrafe, da linha "Em <data>" dos despachos de 2007 a 2017 ou do fecho, sem fecho que a
+desminta; quem assina ou decide (o Presidente da COTEPE, o Secretário-Executivo, o Diretor) no alto do texto, no lugar
+da cláusula ou do artigo; nenhuma imagem. O ato que já está no acervo pelo DOU, em reguladores/confaz/atos-normativos,
+não ganha um segundo arquivo.
+
     python3 -I scripts/baixar_confaz.py --indice
     python3 -I scripts/baixar_confaz.py --secoes convenios --de 1975 --ate 1975 --despejar
     python3 -I scripts/baixar_confaz.py --de 1966 --ate 2026
     python3 -I scripts/baixar_confaz.py --imagem-pendente
+    python3 -I scripts/baixar_confaz.py --secoes despacho,atos --de 1977 --ate 2026
 """
 import argparse
 import collections
@@ -72,13 +84,21 @@ MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro 
 MESES_RE = "|".join(MESES)
 NOMES_MES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 # seção do portal -> (pasta do acervo, espécie básica)
-SECOES = {"convenios": "Convênio", "protocolos": "Protocolo", "ajustes": "Ajuste SINIEF"}
+SECOES = {"convenios": "Convênio", "protocolos": "Protocolo", "ajustes": "Ajuste SINIEF",
+          "despacho": "Despacho", "atos": "Ato COTEPE"}
+# Seções em que a pasta do acervo tem outro nome que a do portal (despachos do Secretário-Executivo e atos da COTEPE)
+PASTAS = {"despacho": "despachos", "atos": "atos-cotepe"}
 # Endereço regular: a sigla (ou o nome por extenso), o número e os dois algarismos do ano. "CVM" é o Convênio ICM de
 # 1989, quando a numeração do ICM e a do ICMS correram juntas.
 ENDERECO = {
     "convenios": re.compile(r"(?:cvm?[-_]?|convenio-icms-)0*(\d{1,4})[-_](\d\d)"),
     "protocolos": re.compile(r"(?:pt[-_]?|protocolo-icms-(?:ndeg-)?)0*(\d{1,4})[-_](\d\d)"),
     "ajustes": re.compile(r"(?:aj[-_]?|ajuste-sinief-)0*(\d{1,4})[-_](\d\d)"),
+    # /legislacao/despacho/2024/dp032_24, despacho-48-26
+    "despacho": re.compile(r"(?:dp[-_]?|despacho-)0*(\d{1,4})[-_](\d\d)"),
+    # /legislacao/atos/2021-1/ac065_21, ac_49_21, ac-79-21, aco53_21, ato-cotepe-icms-84-22, ato-cotepe-54-22,
+    # ato-cotepe-icms-no-16-20, atos-cotepe-icms-7-18
+    "atos": re.compile(r"(?:ac[-_]?|aco|ato-cotepe-(?:icms-)?(?:no-)?|atos-cotepe-icms-)0*(\d{1,4})[-_](\d\d)"),
 }
 
 
@@ -100,7 +120,7 @@ def itens_do_sitemap(xml):
     """(itens regulares, endereços fora do recorte por motivo) das três seções, a partir do mapa do site."""
     itens, fora, vistos = [], collections.defaultdict(list), {}
     for url in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml):
-        m = re.match(re.escape(BASE) + r"legislacao/(convenios|protocolos|ajustes)/(.+)$", url)
+        m = re.match(re.escape(BASE) + r"legislacao/(convenios|protocolos|ajustes|despacho|atos)/(.+)$", url)
         if not m:
             continue
         secao, resto = m.group(1), m.group(2)
@@ -116,7 +136,8 @@ def itens_do_sitemap(xml):
         regular = ENDERECO[secao].fullmatch(nome)
         if not regular:
             motivo = ("retificação avulsa" if re.search(r"ret[ie][fg]", nome) else
-                      "índice do ano" if re.fullmatch(r"(?:convenios?|protocolos?)_?(?:icms)?_?\d{4}|\d{4}", nome) else
+                      "índice do ano" if re.fullmatch(r"(?:convenios?|protocolos?|despachos?(?:secf)?|atocotepe|atodeclaratorio)_?"
+                                                      r"(?:icms)?_?\d{4}|\d{4}", nome) else
                       "redação anterior ou republicação" if re.search(r"anterior|republic", nome) else
                       "convênio sem número (1966 a 1970)" if re.match(r"cv_[a-z]", nome) else
                       "endereço fora do padrão")
@@ -402,20 +423,231 @@ def montar(item, html, imagem_pendente=False):
     return "ok", dados
 
 
+# ------------------------------------------------------------------ despachos e atos COTEPE (28/11/2026)
+# A epígrafe do despacho mudou de forma com os anos (o portal a reproduz como saiu no DOU):
+#   "Despacho nº 04/00, de29.03.00, do Secretário-Executivo da COTEPE/ICMS." e "DESPACHO N o 09/99" (1999 a 2002);
+#   "DESPACHO Nº 03, DE 18 DE FEVEREIRO DE 2003.", "DESPACHO nº 08/04, DE 04 OUTUBRO DE 2004", "DESPACHOnº 20/05, DE 9
+#   DE JUNHO DE 2005" e "Despacho do Secretario Executivo nº 13/06" (2003 a 2006);
+#   "DESPACHO DO SECRETÁRIO-EXECUTIVO", "Em 12 de setembro de 2007" e, no parágrafo da autoridade, "Nº 75 - O
+#   Secretário Executivo do Conselho..." (2007 a 2017);
+#   "DESPACHO 94, DE 16 DE JULHO DE 2018" e "DESPACHO Nº 74, DE 12 DE DEZEMBRO DE 2022" (2018 em diante).
+DESPACHO = re.compile(
+    r"^despacho(?: ?do ?secretario[- ]*executivo)? ?(?:n ?[º°o.]* ?)?0*(?P<numero>\d{1,4})(?: ?/ ?(?P<aa>\d{2}|\d{4}))?"
+    r"(?:,? ?(?:de ?)?(?P<dia>\d{1,2})[º°o]? ?(?:de ?)?(?P<mes>" + MESES_RE + r") ?(?:de ?)*(?P<ano>\d ?\d ?\d ?\d)"
+    r"|,? ?de ?(?P<d>\d{1,2})\.(?P<m>\d{1,2})\.(?P<a>\d{2}|\d{4}),? ?do ?secretari[oa][- ]*executiv[oa]\b.*)?\.?$")
+DESPACHO_SEM_NUMERO = re.compile(r"^despacho ?do ?secretario[- ]*executivo\.?$")
+EM_DATA = re.compile(r"^em,? (?P<dia>\d{1,2})[º°o]? ?(?:de ?)?(?P<mes>" + MESES_RE + r") ?(?:de ?)*(?P<ano>\d{4})\.?$")
+NUMERO_DA_AUTORIDADE = re.compile(r"^n ?[º°o.]* ?0*(?P<numero>\d{1,4}) ?[-–] ?(?:o|a) ?(?:secretari|diretor|presidente)")
+# "ATO COTEPE/ICM Nº 05/77, DE 06 DE OUTUBRO DE 1977.", "ATO COTEPE/ICM Nº 03/80, 03 DE JULHO DE 1980.", "ATO COTEPE ICMS
+# Nº 09/97, DE 31 DE JULHO DE 1997.", "ATO COTEPE/ICMS Nº 50/98 DE 14 DE JULHO DE 1998.", "ATO COTEPE/ICMS 5, DE 2 DE
+# FEVEREIRO DE 2017", "ATO COTEPE/ICMS N° 65, DE 14 DE OUTUBRO DE 2021", "ATO COTEPE/ICMS Nº 117, DE 1º DE DEZEMBRO DE
+# 2022". O ato COTEPE/PMPF e o COTEPE/MVA são de outras seções do portal e não casam.
+ATO_COTEPE = re.compile(
+    r"^ato ?cotepe ?[/ ]?(?P<imposto>icms?)? ?(?:n ?[º°o.]* ?)?0*(?P<numero>\d{1,4})(?: ?/ ?(?P<aa>\d{2}|\d{4}))?"
+    r"(?:,? ?(?:de ?)?(?P<dia>\d{1,2})[º°o]? ?(?:de ?)?(?P<mes>" + MESES_RE + r") ?(?:de ?)*(?P<ano>\d ?\d ?\d ?\d))?\.?$")
+# quem assina ou decide: "O Presidente da Comissão Técnica Permanente do ICMS", "O Secretário Executivo do CONFAZ",
+# "O Diretor da Secretaria-Executiva", "A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 182ª Reunião",
+# "A Secretaria de Fazenda do Estado de Sergipe informa..." (o despacho que publica o comunicado de um Estado)
+AUTORIDADE = re.compile(r"^(?:o|a) ?(?:presidente|secretari[oa]|diretor|comissao tecnica|grupo de trabalho)\b")
+PUBLICACAO_ENTRE_PARENTESES = re.compile(r"^\(DOU(?: DE)? ?(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})\.?\)$")
+# A ementa do despacho e do ato começa muitas vezes pelo verbo ("Publica os Laudos de Análise Funcional", "Ratifica os
+# Convênios ICM de números 20 a 34/77"): só a nota de publicação, ratificação ou retificação ("Publicado no DOU...",
+# "Ratificação Nacional...", "Retificado no DOU...") fica de fora, e não a ementa.
+EMENTA_DC = re.compile(r"^(?:disp[oõ]e(?=\b|sobre)|altera|divulga|publica|ratifica|torna|homologa|prorroga|autoriza|concede|"
+                       r"estabelece|aprova|revoga|fixa|define|institui|cria|registra|cancela|credencia|descredencia|"
+                       r"denuncia|considera|regulamenta|acrescenta|inclui|exclui|informa|comunica|retifica)\b")
+NOTA_DC = re.compile(NOTA.pattern.replace("publica|ratifica|", "publica(?:d|[çc])|ratifica(?:d|[çc])|")
+                     .replace("retifica|", "retifica(?:d|[çc])|"), NOTA.flags)
+
+
+def ler_epigrafe_dc(secao, blocos):
+    """{numero, aa, ano, data, imposto, bloco, fim} da epígrafe do despacho ou do ato COTEPE, ou None.
+
+    `bloco` é onde a epígrafe está e `fim` o último bloco que ela ocupa (no despacho de 2007 a 2017, o "Em <data>" que
+    vem logo abaixo). O número do despacho dessa época está no parágrafo da autoridade ("Nº 75 - O Secretário...")."""
+    # o hífen suave e os caracteres de largura zero que o portal deixa no meio da data ("Em \xad\xad19 de agosto de 2014")
+    planos = [re.sub(r"\s+", " ", re.sub(r"[\u00ad\u200b-\u200d\ufeff]", "", plano(b)).lower().lstrip("‘’'\"“” "))
+              for b in blocos[:12]]
+    for i, bloco in enumerate(planos[:8]):
+        if secao == "atos":
+            m = ATO_COTEPE.match(bloco)
+            if m:
+                ano = int(re.sub(r"\s", "", m["ano"])) if m["ano"] else None
+                return {"numero": int(m["numero"]), "aa": int(m["aa"]) % 100 if m["aa"] else None, "ano": ano,
+                        "data": _data(m["dia"], m["mes"], m["ano"]) if m["ano"] else "", "imposto": m["imposto"] or "",
+                        "bloco": i, "fim": i}
+            continue
+        m = DESPACHO.match(bloco)
+        if m:
+            if m["ano"]:
+                ano, data = int(re.sub(r"\s", "", m["ano"])), _data(m["dia"], m["mes"], m["ano"])
+            elif m["a"]:
+                ano = int(m["a"]) if len(m["a"]) == 4 else int(m["a"]) + (1900 if int(m["a"]) >= 66 else 2000)
+                try:
+                    data = dt.date(ano, int(m["m"]), int(m["d"])).isoformat()
+                except ValueError:
+                    data = ""
+            else:
+                ano, data = None, ""
+            # "Despacho nº 04/00, de29.03.00, do Secretário-Executivo da COTEPE/ICMS." e "Despacho do Secretário Executivo
+            # nº 13/06": a epígrafe já diz quem assina
+            return {"numero": int(m["numero"]), "aa": int(m["aa"]) % 100 if m["aa"] else None, "ano": ano, "data": data,
+                    "imposto": "", "bloco": i, "fim": i, "autoridade": bool(m["a"] or "secretario" in bloco)}
+        if DESPACHO_SEM_NUMERO.match(bloco):
+            em = next(((j, EM_DATA.match(planos[j])) for j in range(i + 1, min(i + 3, len(planos))) if EM_DATA.match(planos[j])),
+                      None)
+            numero = next((NUMERO_DA_AUTORIDADE.match(p) for p in planos[i + 1:i + 9] if NUMERO_DA_AUTORIDADE.match(p)), None)
+            if not em or not numero:
+                return None
+            j, d = em
+            return {"numero": int(numero["numero"]), "aa": None, "ano": int(d["ano"]), "data": _data(d["dia"], d["mes"], d["ano"]),
+                    "imposto": "", "bloco": i, "fim": j, "autoridade": True}
+    return None
+
+
+def ler_publicacao_dc(blocos, ano):
+    """A nota de publicação do alto do texto: a de sempre ("Publicado no DOU de 17.07.18.") ou a que o portal põe
+    entre parênteses nos atos antigos ("(DOU 11.10.77)", "(DOU DE 05.10.04)")."""
+    texto, data = ler_publicacao(blocos, ano)
+    if texto:
+        return texto, data
+    for bloco in blocos[:9]:
+        limpo = re.sub(r"\s+", " ", re.sub(r"[*_\\]", "", bloco)).strip()
+        m = PUBLICACAO_ENTRE_PARENTESES.match(limpo)
+        if m:
+            aaaa = int(m.group(3)) if len(m.group(3)) == 4 else int(m.group(3)) + (1900 if int(m.group(3)) >= 66 else 2000)
+            try:
+                data = dt.date(aaaa, int(m.group(2)), int(m.group(1))).isoformat() if ano <= aaaa <= ano + 2 else ""
+            except ValueError:
+                data = ""
+            return limpo.strip("()"), data
+    return "", ""
+
+
+def montar_dc(item, html, imagem_pendente=False):
+    """("ok", dados) ou ("retido", motivo) do despacho ou do ato COTEPE: as mesmas exigências dos convênios, com a
+    epígrafe e a forma de cada série. O número e o ano têm de ser os do endereço; a data sai da epígrafe, da linha "Em
+    <data>" (despachos de 2007 a 2017) ou do fecho; o texto tem de trazer quem assina ou decide (a autoridade) e, no
+    alto, nada de imagem (com `imagem_pendente`, entra sem ela, como nos convênios)."""
+    corpo_html = corpo_da_pagina(html)
+    if not corpo_html:
+        return "retido", {"motivo": "página sem o bloco de texto do ato"}
+    imagens = IMAGEM.findall(corpo_html)
+    if imagens and not imagem_pendente:
+        return "retido", {"motivo": IMAGEM_NO_CORPO}
+    if imagens:
+        corpo_html = IMAGEM.sub("", corpo_html)
+    try:
+        corpo = convert(corpo_html).strip()
+    except ValueError as e:
+        return "retido", {"motivo": "o conversor recusou a página", "detalhe": str(e)[:160]}
+    blocos = [b for b in corpo.split("\n\n") if b.strip()]
+    epigrafe = ler_epigrafe_dc(item["secao"], blocos)
+    if not epigrafe:
+        return "retido", {"motivo": "epígrafe do ato não reconhecida", "inicio": plano(" / ".join(blocos[:3]))[:160]}
+    ano = epigrafe["ano"] or (item["ano"] if epigrafe["aa"] == item["ano"] % 100 else None)
+    if epigrafe["numero"] != item["numero"] or (ano is not None and ano != item["ano"]) or \
+            (epigrafe["aa"] is not None and epigrafe["aa"] != item["ano"] % 100):
+        return "retido", {"motivo": "epígrafe com espécie, número ou ano diferentes dos do endereço",
+                          "inicio": plano(blocos[epigrafe["bloco"]])[:160]}
+    ano = item["ano"]
+    fechos, _ = datas_do_texto(blocos, ano)
+    data = epigrafe["data"]
+    if data and not data.startswith(str(ano)):
+        return "retido", {"motivo": "epígrafe com espécie, número ou ano diferentes dos do endereço",
+                          "inicio": plano(blocos[epigrafe["bloco"]])[:160]}
+    if data and fechos and data not in fechos:
+        return "retido", {"motivo": "epígrafe e fecho com datas diferentes", "epigrafe": data, "fecho": fechos[0]}
+    data = data or (fechos or [""])[0]
+    if not data:
+        return "retido", {"motivo": "data do ato não encontrada na epígrafe nem no fecho"}
+    planos = [plano(b).lower() for b in blocos]
+    autoridade = next((n for n in range(epigrafe["fim"] + 1, min(len(blocos), epigrafe["fim"] + 12))
+                       if AUTORIDADE.match(planos[n]) or NUMERO_DA_AUTORIDADE.match(planos[n])), None)
+    if autoridade is None and not epigrafe.get("autoridade"):
+        return "retido", {"motivo": "texto sem a autoridade que assina ou decide"}
+    if autoridade is None:
+        # A epígrafe diz quem assina. O texto começa logo abaixo dela, ou da ementa quando o primeiro bloco é uma
+        # ("Dispõe sobre alteração de dados da conta corrente...", "Altera...", "Divulga...").
+        primeiro = epigrafe["fim"] + 1
+        while primeiro < len(blocos) and (NOTA_DC.match(blocos[primeiro]) or PUBLICACAO_ENTRE_PARENTESES.match(
+                re.sub(r"[*_\\]", "", blocos[primeiro]).strip())):
+            primeiro += 1
+        autoridade = primeiro + 1 if primeiro < len(blocos) and EMENTA_DC.match(planos[primeiro]) else primeiro
+    if len(re.sub(r"\W", "", plano(" ".join(blocos[autoridade:])))) < 80:
+        return "retido", {"motivo": "texto vazio depois da autoridade"}
+    publicacao, data_publicacao = ler_publicacao_dc(blocos, ano)
+    if data_publicacao and data_publicacao < data:
+        return "retido", {"motivo": "publicação no DOU anterior à data do ato", "data": data, "publicacao": publicacao}
+    if data_publicacao and (dt.date.fromisoformat(data_publicacao) - dt.date.fromisoformat(data)).days > 180:
+        data_publicacao = ""
+    if item["secao"] == "atos":
+        imposto = epigrafe["imposto"].upper() or ("ICMS" if ano >= 1989 else "ICM")
+        tipo = f"Ato COTEPE/{imposto}"
+    else:
+        tipo = "Despacho"
+    a, m, d = (int(p) for p in data.split("-"))
+    titulo = f"{tipo} nº {item['numero']}, de {'1º' if d == 1 else d} de {NOMES_MES[m - 1]} de {a}"
+    # ementa e notas de situação: entre a epígrafe (e a nota de publicação) e o bloco da autoridade
+    cabecalho = []
+    for bloco in blocos[epigrafe["fim"] + 1:autoridade]:
+        limpo = re.sub(r"\s+", " ", re.sub(r"[*_\\]", "", bloco)).strip(" ·•")
+        if cabecalho and re.match(r"^\d{1,4}/\d{2}\b", limpo):
+            cabecalho[-1] += " " + limpo
+        elif limpo and not PUBLICACAO.match(limpo) and not PUBLICACAO_ENTRE_PARENTESES.match(limpo):
+            cabecalho.append(limpo)
+    ementa = ""
+    if cabecalho and not NOTA_DC.match(cabecalho[-1]) and len(cabecalho[-1]) > 25 and not re.match(r"^\d", cabecalho[-1]):
+        ementa = cabecalho[-1].strip()
+    situacao = [re.sub(r" +([.,;])", r"\1", c) for c in cabecalho if re.match(r"(?i)^(?:revogad|sem efic[áa]cia|rejeitad)", c)]
+    revogada = True if any(re.match(r"(?i)^revogad[oa](?:[\s,.]|$)(?! *(?:a|o|as|os) (?!partir\b))", s) for s in situacao) else None
+    meta = [("titulo", titulo), ("orgao", ORGAO), ("tipo", tipo), ("numero", str(item["numero"])), ("data", data)]
+    if ementa:
+        meta.append(("ementa", ementa))
+    meta.append(("revogada", revogada))
+    if situacao:
+        meta.append(("situacao_fonte", " ".join(situacao)))
+    meta.append(("versao_texto", VERSAO))
+    if imagens:
+        n = len(imagens)
+        meta.append(("imagens_nao_transcritas", f"{n} {'imagem' if n == 1 else 'imagens'} no corpo do ato na página da "
+                     "fonte (modelo de documento, mapa ou tabela escaneada), sem transcrição neste arquivo"))
+    if publicacao:
+        meta.append(("publicacao", publicacao))
+        if data_publicacao:
+            meta.append(("data_publicacao", data_publicacao))
+    meta += [("fonte", item["url"]), ("sha256_html_fonte", hashlib.sha256(html.encode("utf-8")).hexdigest())]
+    slug = f"{sem_acento(tipo).lower().replace('/', '-').replace(' ', '-')}-{item['numero']}-{ano}"
+    dados = {"slug": slug, "meta": meta, "corpo": f"# {titulo}\n\n{corpo}\n"}
+    if imagens:
+        tamanhos = [len(m.group(1)) * 3 // 4 for i in imagens for m in [re.search(r"base64,([^\"']*)", i)] if m]
+        dados["imagens"] = {"imagens": len(imagens), "maior_imagem_bytes": max(tamanhos, default=None)}
+    return "ok", dados
+
+
 def caminho_md(item, slug):
-    return PASTA / item["secao"] / str(item["ano"]) / f"{slug}.md"
+    return PASTA / PASTAS.get(item["secao"], item["secao"]) / str(item["ano"]) / f"{slug}.md"
 
 
 def slugs_possiveis(item):
     """Os nomes de arquivo que o ato pode ter, para pular o que já está no acervo sem ir à rede."""
     base = {"convenios": ["convenio-icm"] if item["icm"] else ["convenio-icms", "convenio-icm", "convenio-ae", "convenio"],
-            "protocolos": ["protocolo-icms", "protocolo-icm", "protocolo-ae", "protocolo"], "ajustes": ["ajuste-sinief"]}[item["secao"]]
+            "protocolos": ["protocolo-icms", "protocolo-icm", "protocolo-ae", "protocolo"], "ajustes": ["ajuste-sinief"],
+            "despacho": ["despacho"], "atos": ["ato-cotepe-icms", "ato-cotepe-icm"]}[item["secao"]]
     return [f"{b}-{item['numero']}-{item['ano']}" for b in base]
 
 
 def ja_no_acervo_pelo_diario(item):
     """O ato já está no acervo pela publicação original no Diário Oficial, no arquivo com o nome que o DOU lhe dá
     ("convenio-icms-n-84-de-31-de-maio-de-2021-323170484.md"): o texto do portal não entra como um segundo arquivo."""
+    if item["secao"] in PASTAS:
+        # o DOU dá o nome pela epígrafe e pela data ("ato-cotepe-icms-n-13-de-7-de-marco-de-2018-5758291.md",
+        # "ato-cotepe-icms-n-70-19-de-23-de-dezembro-de-2019-...", "despacho-n-1-de-9-de-janeiro-de-2025-..."), na pasta
+        # dos atos normativos do ano da publicação: vale o número e o ano do próprio ato
+        prefixo = "despacho" if item["secao"] == "despacho" else "ato-cotepe-icms"
+        nome = re.compile(rf"{prefixo}-n-0*{item['numero']}(?:-{item['ano'] % 100:02d})?-(?:de-)?\d{{1,2}}-de-[a-z]+-de-"
+                          rf"{item['ano']}-\d+\.md")
+        return any(nome.fullmatch(p.name) for p in (PASTA / "atos-normativos").glob(f"*/{prefixo}-n-*.md"))
     return any((PASTA / item["secao"] / str(item["ano"])).glob(f"*-n-{item['numero']}-de-*.md"))
 
 
@@ -457,7 +689,7 @@ def processar(rede, item, imagem_pendente=False):
         if status != 200:
             return "retido", {**falha, "motivo": f"a página respondeu HTTP {status}"}
         html = dados.decode("utf-8", "replace")
-    estado, r = montar(item, html, imagem_pendente)
+    estado, r = (montar_dc if item["secao"] in PASTAS else montar)(item, html, imagem_pendente)
     if estado != "ok":
         cache.parent.mkdir(parents=True, exist_ok=True)
         with gzip.open(cache, "wb") as f:
