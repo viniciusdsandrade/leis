@@ -115,6 +115,7 @@ estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
 reguladores/<orgao>/<tipo>/          atos infralegais federais (CONTRAN, ANVISA, RFB, CMN...)
 jurisprudencia/<tribunal>/           súmulas, temas vinculantes e controle concentrado
 tratados/                            tratados internacionais internalizados
+tratados/decretos-de-promulgacao.json  índice dos decretos de promulgação que já estão em federal/decretos
 municipais/UF/<municipio>/<tipo>/    legislação municipal
 scripts/                             coletores, conversores, auditorias e testes
 scripts/municipios/campinas/         verificação do acervo de Campinas
