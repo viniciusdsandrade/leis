@@ -532,6 +532,59 @@ class Recusa(unittest.TestCase):
                 self.assertIn(caso, extra["motivo"])
                 self.assertFalse(os.path.exists(gravado))
 
+    def test_com_anexo_pendente_o_ato_entra_sem_o_arquivo_e_fica_anotado(self):
+        import hashlib
+        import json
+        gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um"), ("72084", b"%PDF-1.4 dois")])
+        sha = [hashlib.sha256(b).hexdigest() for b in (b"%PDF-1.4 um", b"%PDF-1.4 dois")]
+        manifesto = os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")
+
+        def visuais(bruto):  # o segundo arquivo é página escaneada
+            if bruto.endswith(b"dois"):
+                raise ValueError("PDF contém imagem que exige conferência visual: 1 0 image 2432 3403 gray")
+            return ""
+
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "conferir_visuais_pdf", side_effect=visuais), \
+                patch.object(pr, "extrair_camada_textual", return_value=("```text\nANEXO um\n```\n", "")):
+            # sem a opção o ato segue retido pelo segundo arquivo, sem arquivo nem anotação
+            status, extra = pr.processar(self.ATO_COM_ANEXOS)
+            self.assertEqual((status, extra["codArquivoAnexado"]), ("sem_texto", "72084"))
+            self.assertFalse(os.path.exists(gravado) or os.path.exists(manifesto))
+            with patch.object(pr, "ANEXO_PENDENTE", True):
+                self.assertEqual(pr.processar(self.ATO_COM_ANEXOS), ("ok", None))
+        with open(gravado, encoding="utf-8") as f:
+            texto = f.read()
+        self.assertIn(f'anexos_transcritos: "1 arquivo em PDF, pela camada textual: anexo333138_72083.pdf (sha256 {sha[0]})"\n', texto)
+        self.assertIn(f'anexos_nao_transcritos: "1 arquivo anexo sem transcrição neste arquivo: anexo333138_72084.pdf (sha256 {sha[1]}; '
+                      'PDF contém imagem que exige conferência visual)"\n', texto)
+        self.assertIn("```text\nANEXO um\n```\n\n## Anexo da fonte: arquivo anexo\n\nQuadro de metas\n\nArquivo `anexo333138_72084.pdf` "
+                      f"do sistema da Casa Civil (codArquivoAnexado 72084, SHA-256 `{sha[1]}`), sem transcrição neste arquivo: PDF "
+                      "contém imagem que exige conferência visual.\n", texto)
+        self.assertTrue(texto.endswith("exige conferência visual.\n"))
+        with open(manifesto, encoding="utf-8") as f:
+            (linha,) = [json.loads(l) for l in f.read().splitlines()]
+        with open(os.path.join(self.tmp.name, "PR", "_indice", "documentos", "333138.html.gz"), "rb") as f:
+            pagina = gzip.decompress(f.read())
+        self.assertEqual(linha, {
+            "path": "estaduais/PR/decretos/2024/dec-6823-2024-id333138.md", "codAto": "333138",
+            "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=333138",
+            "sha256_html": hashlib.sha256(pagina).hexdigest(),
+            "anexos": [{"codArquivoAnexado": "72084", "nome": "anexo333138_72084.pdf", "sha256": sha[1],
+                        "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual",
+                        "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 2432 3403 gray"}]})
+
+    def test_com_anexo_pendente_o_arquivo_que_a_fonte_nao_entrega_segue_retendo(self):
+        gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um")])  # o 72084 não está em cache: vai à fonte
+        with patch.object(pr.rede, "get", return_value=(404, b"", "text/html")), \
+                patch.object(pr, "conferir_visuais_pdf", side_effect=ValueError("PDF contém imagem que exige conferência visual: x")), \
+                patch.object(pr, "ANEXO_PENDENTE", True):
+            status, extra = pr.processar(self.ATO_COM_ANEXOS)
+        self.assertEqual((status, extra["motivo"], extra["codArquivoAnexado"]),
+                         ("sem_texto", "anexo em PDF não entregue pela fonte", "72084"))
+        self.assertFalse(os.path.exists(gravado))
+        self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")))
+
     def test_anexo_vem_da_fonte_uma_vez_e_a_recusa_interrompe_sem_gravar(self):
         gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um")])
         pedidos = []
