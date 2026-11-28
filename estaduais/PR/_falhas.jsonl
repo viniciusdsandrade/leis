@@ -734,57 +734,44 @@
 {"codAto": "384849", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2026-10-09", "publicacao": "2026-02-09", "fecho": "9 de outubro de 2025", "status": "sem_texto"}
 {"codAto": "384836", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2026-08-14", "publicacao": "2026-02-09", "fecho": "14 de Agosto de 2025", "status": "sem_texto"}
 {"codAto": "382564", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 72 0 image 1211 800 rgb 3 8 image no 914 0 117 122 78.7K 2.8%", "codArquivoAnexado": "79976", "status": "sem_texto"}
-{"codAto": "366191", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "355053", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "337325", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "331626", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "330030", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "326453", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "316708", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "265415", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
+{"codAto": "366191", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 702 183 rgb 3 8 image no 11 0 200 199 18.2K 4.8%", "codArquivoAnexado": "77051", "status": "sem_texto"}
+{"codAto": "355053", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 795 40 rgb 3 8 image no 11 0 68 68 1427B 1.5%", "codArquivoAnexado": "75215", "status": "sem_texto"}
+{"codAto": "337325", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 731 451 rgb 3 8 image no 10 0 119 120 10.3K 1.1%", "codArquivoAnexado": "72580", "status": "sem_texto"}
+{"codAto": "330030", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1573 583 rgb 3 8 image no 4 0 595 604 56.5K 2.1%", "codArquivoAnexado": "71637", "status": "sem_texto"}
+{"codAto": "316708", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1257 69 rgb 3 8 image no 9 0 152 152 2834B 1.1%", "codArquivoAnexado": "69771", "status": "sem_texto"}
+{"codAto": "265415", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1350 709 rgb 3 8 image no 7 0 600 600 78.6K 2.8%", "codArquivoAnexado": "62907", "status": "sem_texto"}
 {"codAto": "264280", "motivo": "texto vazio", "status": "sem_texto"}
-{"codAto": "263715", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "258360", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "256022", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "251403", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "249357", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "231913", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "225634", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "220955", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "174912", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "163381", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "153877", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "148181", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "147873", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "144559", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "144557", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "144556", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "144553", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "143240", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "143122", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "142362", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "139911", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "139908", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "137886", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "137129", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "162997", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "135849", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "135848", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "125123", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "146811", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "147239", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "53233", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "53196", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "53001", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52853", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52851", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52833", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52831", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52828", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52792", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52781", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52778", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "52773", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
+{"codAto": "256022", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 703 315 rgb 3 8 image no 9 0 300 300 75.4K 12%", "codArquivoAnexado": "61002", "status": "sem_texto"}
+{"codAto": "249357", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1385 807 rgb 3 8 image no 12 0 220 220 66.1K 2.0%", "codArquivoAnexado": "58780", "status": "sem_texto"}
+{"codAto": "225634", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 415 215 rgb 3 8 jpeg no 56 0 220 210 17.5K 6.7%", "codArquivoAnexado": "51528", "status": "sem_texto"}
+{"codAto": "163381", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 100 123 rgb 3 8 jpeg no 4 0 145 152 8385B 23%", "codArquivoAnexado": "39920", "status": "sem_texto"}
+{"codAto": "148181", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1024 860 rgb 3 8 image no 4 0 153 153 28.8K 1.1%", "codArquivoAnexado": "36442", "status": "sem_texto"}
+{"codAto": "147873", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1550 452 rgb 3 8 image no 4 0 232 232 21.7K 1.1%", "codArquivoAnexado": "36269", "status": "sem_texto"}
+{"codAto": "144559", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1148 638 rgb 3 8 image no 4 0 172 172 29.0K 1.3%", "codArquivoAnexado": "35587", "status": "sem_texto"}
+{"codAto": "144557", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 971 679 rgb 3 8 image no 4 0 145 145 25.3K 1.3%", "codArquivoAnexado": "35585", "status": "sem_texto"}
+{"codAto": "144556", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 963 868 rgb 3 8 image no 4 0 144 144 28.5K 1.2%", "codArquivoAnexado": "35584", "status": "sem_texto"}
+{"codAto": "144553", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1158 749 rgb 3 8 image no 4 0 173 173 32.1K 1.3%", "codArquivoAnexado": "35583", "status": "sem_texto"}
+{"codAto": "143240", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 985 576 rgb 3 8 image no 4 0 147 147 31.3K 1.9%", "codArquivoAnexado": "35204", "status": "sem_texto"}
+{"codAto": "143122", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1117 581 rgb 3 8 image no 4 0 167 167 27.6K 1.4%", "codArquivoAnexado": "35185", "status": "sem_texto"}
+{"codAto": "142362", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1163 649 rgb 3 8 image no 4 0 174 174 29.2K 1.3%", "codArquivoAnexado": "35015", "status": "sem_texto"}
+{"codAto": "139911", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1482 862 rgb 3 8 image no 4 0 221 221 41.6K 1.1%", "codArquivoAnexado": "34618", "status": "sem_texto"}
+{"codAto": "139908", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1454 382 rgb 3 8 image no 4 0 217 217 20.2K 1.2%", "codArquivoAnexado": "34616", "status": "sem_texto"}
+{"codAto": "137886", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 993 612 rgb 3 8 image no 4 0 148 148 25.1K 1.4%", "codArquivoAnexado": "34413", "status": "sem_texto"}
+{"codAto": "137129", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1146 607 rgb 3 8 image no 4 0 171 171 28.4K 1.4%", "codArquivoAnexado": "34350", "status": "sem_texto"}
+{"codAto": "135849", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 853 421 rgb 3 8 image no 4 0 120 127 38.8K 3.7%", "codArquivoAnexado": "34231", "status": "sem_texto"}
+{"codAto": "135848", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 827 846 rgb 3 8 image no 4 0 124 124 53.4K 2.6%", "codArquivoAnexado": "34230", "status": "sem_texto"}
+{"codAto": "125123", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 633 832 rgb 3 8 image no 4 0 96 96 36.3K 2.4%", "codArquivoAnexado": "32204", "status": "sem_texto"}
+{"codAto": "146811", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 782 726 rgb 3 8 image no 4 0 117 117 50.6K 3.0%", "codArquivoAnexado": "36021", "status": "sem_texto"}
+{"codAto": "53233", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 846 893 rgb 3 8 jpeg no 4 0 126 88 135K 6.1%", "codArquivoAnexado": "18533", "status": "sem_texto"}
+{"codAto": "53196", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 846 893 rgb 3 8 jpeg no 4 0 126 88 135K 6.1%", "codArquivoAnexado": "18535", "status": "sem_texto"}
+{"codAto": "53001", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "18055", "status": "sem_texto"}
+{"codAto": "52853", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 897 242 rgb 3 8 image no 4 0 134 134 30.2K 4.7%", "codArquivoAnexado": "18195", "status": "sem_texto"}
+{"codAto": "52851", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 911 240 rgb 3 8 image no 4 0 136 136 27.7K 4.3%", "codArquivoAnexado": "18197", "status": "sem_texto"}
+{"codAto": "52828", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "19021", "status": "sem_texto"}
+{"codAto": "52792", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1556 1189 rgb 3 8 jpeg no 4 0 233 233 982K 18%", "codArquivoAnexado": "18171", "status": "sem_texto"}
+{"codAto": "52781", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1577 1172 rgb 3 8 jpeg no 4 0 236 235 1024K 19%", "codArquivoAnexado": "18217", "status": "sem_texto"}
+{"codAto": "52778", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "19024", "status": "sem_texto"}
+{"codAto": "52773", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "17935", "status": "sem_texto"}
 {"codAto": "269130", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
 {"codAto": "261770", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
 {"codAto": "247462", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
