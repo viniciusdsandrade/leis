@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 28/11/2026 14:03:44 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 28/11/2026 14:07:07 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.505.495 documentos · 1.334.580 / ~11.773.477 nas séries com meta (11.3%) · 29.040 sem meta**
+**1.505.508 documentos · 1.334.580 / ~11.773.477 nas séries com meta (11.3%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -91,7 +91,7 @@ Planalto, Senado, Câmara e assembleias.
 
 Diários oficiais e portais de órgãos e tribunais.
 
-845.299 documentos · 693.705 / ~865.998 nas séries com meta (80.1%) · 16.059 sem meta
+845.312 documentos · 693.705 / ~865.998 nas séries com meta (80.1%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -278,7 +278,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Infralegal estadual
 
-536.755 documentos · 485.197 / ~577.054 nas séries com meta (84.1%) · 0 sem meta
+536.768 documentos · 485.197 / ~577.054 nas séries com meta (84.1%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -289,7 +289,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Resoluções e provimentos dos TJ e das Corregedorias | 0 | 8.000 | `estaduais/*/resolucoes-tj` | Tribunais de Justiça |
 | 🟦 | Regimentos internos das Assembleias | 18 | 27 | `estaduais/*/regimentos` | Assembleias |
 | 🟦 | Decretos legislativos estaduais | 17.396 | 20.000 | `estaduais/*/decretos-legislativos` | Assembleias (SAPL e sistemas próprios) |
-| ✅ | Resoluções das Assembleias | 43.067 | 25.000 | `estaduais/*/resolucoes` | Assembleias (SAPL e sistemas próprios) |
+| ✅ | Resoluções das Assembleias | 43.080 | 25.000 | `estaduais/*/resolucoes` | Assembleias (SAPL e sistemas próprios) |
 | 🟦 | Portarias das administrações estaduais e distrital | 37.810 | 60.000 | `estaduais/*/portarias` | SINJ-DF, Legisla Goiás e sistemas equivalentes |
 | 🟦 | Deliberações, súmulas administrativas, provimentos e pareceres normativos | 3.540 | 4.000 | `estaduais/*/deliberacoes`, `estaduais/*/sumulas`, `estaduais/*/provimentos`, `estaduais/*/pareceres-normativos` | SINJ-DF, Legisla Goiás e sistemas equivalentes |
 
