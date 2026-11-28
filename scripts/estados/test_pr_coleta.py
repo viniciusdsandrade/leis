@@ -312,7 +312,7 @@ class Recusa(unittest.TestCase):
         self.assertEqual(extra["motivo"], pr.EPIGRAFE_DESMENTIDA)
         self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2026")))
 
-    def test_epigrafe_de_ano_anterior_ao_fecho_com_as_eras_fica_retida(self):
+    def test_epigrafe_de_ano_anterior_ao_fecho_com_as_eras_e_datada_pelo_fecho_ou_fica_retida(self):
         # codAto 221895 (28/11/2026): Decreto 1.798 de 2019 que a fonte data de 2016 no título e na publicação
         titulo = "Decreto 1798 - 25 de Junho de 2016"
         publicado = "<p>Publicado no Diário Oficial nº. 10465 de 27 de Junho de 2016</p>"
@@ -349,15 +349,40 @@ class Recusa(unittest.TestCase):
                 f"no Orçamento Fiscal do Estado.</p>{fecho}</form></body></html>")
         with open(os.path.join(pasta, "221895.html.gz"), "wb") as f:
             f.write(gzip.compress(html.encode("utf-8")))
+        # o fecho tem o dia e o mês da epígrafe: só o ano saiu errado, e o fecho data o ato
+        self.assertEqual(pr.data_pelo_fecho(titulo, publicado + fecho, "2016"), ("2019-06-25", "2019"))
+        self.assertEqual(pr.data_pelo_fecho(titulo, publicado + fecho, None), ("2019-06-25", "2019"))
+        sem_data = {
+            "fecho de outro dia": (publicado + fecho.replace("25 de junho", "24 de junho"), "2016"),
+            "fecho de outro mês": (publicado + fecho.replace("junho", "julho"), "2016"),
+            "listagem num terceiro ano": (publicado + fecho, "2017"),
+            "sem fecho": (publicado, "2016"),
+        }
+        for caso, (trecho, ano) in sem_data.items():
+            with self.subTest(caso):
+                self.assertIsNone(pr.data_pelo_fecho(titulo, trecho, ano))
         it = {"codAto": "221895", "tipo": "11", "ano": "2016", "epigrafe": titulo, "ementa": "x"}
         with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")):
-            status, extra = pr.processar(it)
-        self.assertEqual(status, "sem_texto")
-        self.assertEqual(extra, {"codAto": "221895", "motivo": pr.EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": "2016-06-25",
-                                 "fecho": "25 de junho de 2019"})
+            self.assertEqual(pr.processar(it), ("ok", None))
+            # o lote do ano em que a fonte lista o ato reconhece o arquivo gravado no ano do fecho
+            self.assertEqual(pr.processar(it), ("pulado", None))
+        with open(os.path.join(self.tmp.name, "PR", "decretos", "2019", "dec-1798-2019-id221895.md"), encoding="utf-8") as f:
+            texto = f.read()
+        for linha in ('titulo: "Decreto 1798 - 25 de Junho de 2016"\n', "data: 2019-06-25\n",
+                      'data_na_epigrafe_da_fonte: "2016-06-25"\n'):
+            self.assertIn(linha, texto)
         self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2016")))
+        # o fecho de outro dia não data o ato: segue retido, sem arquivo
+        with open(os.path.join(pasta, "221896.html.gz"), "wb") as f:
+            f.write(gzip.compress(html.replace("25 de junho de 2019", "24 de junho de 2019").encode("utf-8")))
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")):
+            status, extra = pr.processar({**it, "codAto": "221896"})
+        self.assertEqual(status, "sem_texto")
+        self.assertEqual(extra, {"codAto": "221896", "motivo": pr.EPIGRAFE_DE_ANO_ANTERIOR, "epigrafe": "2016-06-25",
+                                 "fecho": "24 de junho de 2019"})
+        self.assertEqual(os.listdir(os.path.join(self.tmp.name, "PR", "decretos", "2019")), ["dec-1798-2019-id221895.md"])
 
-    def test_epigrafe_de_ano_diferente_da_listagem_e_do_fecho_fica_retida(self):
+    def test_epigrafe_de_ano_diferente_da_listagem_e_do_fecho_e_datada_pelo_fecho_ou_fica_retida(self):
         # codAto 58749 (28/11/2026): decreto de 29/12/2010, listado só em 2010, que a fonte intitula com a data da publicação
         titulo = "Decreto 9153 - 07 de Janeiro de 2011"
         publicado = "<p>Publicado no Diário Oficial nº. 8379 de 7 de Janeiro de 2011</p>"
@@ -386,18 +411,40 @@ class Recusa(unittest.TestCase):
                 f"ao Orçamento Geral do Estado.</p>{fecho}</form></body></html>")
         with open(os.path.join(pasta, "58749.html.gz"), "wb") as f:
             f.write(gzip.compress(html.encode("utf-8")))
+        # a publicação vem 9 dias depois do fecho: o fecho data o ato, que fica na pasta do ano da listagem
+        self.assertEqual(pr.data_pelo_fecho(titulo, publicado + fecho, "2010"), ("2010-12-29", "2010"))
+        sem_data = {
+            "sem a linha da publicação": (fecho, "2010"),
+            "publicação mais de 60 dias depois do fecho": (publicado.replace("Janeiro", "Abril") + fecho, "2010"),
+            "listagem no ano da epígrafe": (publicado + fecho, "2011"),
+        }
+        for caso, (trecho, ano) in sem_data.items():
+            with self.subTest(caso):
+                self.assertIsNone(pr.data_pelo_fecho(titulo, trecho, ano))
         it = {"codAto": "58749", "tipo": "11", "ano": "2010", "epigrafe": titulo, "ementa": "x"}
         with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
                 patch.object(pr, "listado_em", return_value=False):
-            status, extra = pr.processar(it)
+            self.assertEqual(pr.processar(it), ("ok", None))
+        with open(os.path.join(self.tmp.name, "PR", "decretos", "2010", "dec-9153-2010-id58749.md"), encoding="utf-8") as f:
+            texto = f.read()
+        for linha in ('titulo: "Decreto 9153 - 07 de Janeiro de 2011"\n', "data: 2010-12-29\n",
+                      'data_na_epigrafe_da_fonte: "2011-01-07"\n'):
+            self.assertIn(linha, texto)
+        # sem a linha da publicação o fecho não basta: o ato segue retido, sem arquivo
+        with open(os.path.join(pasta, "58750.html.gz"), "wb") as f:
+            f.write(gzip.compress(html.replace(publicado, "").encode("utf-8")))
+        outro = {**it, "codAto": "58750"}
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "listado_em", return_value=False):
+            status, extra = pr.processar(outro)
         self.assertEqual(status, "sem_texto")
-        self.assertEqual(extra, {"codAto": "58749", "motivo": pr.EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": "2011-01-07",
+        self.assertEqual(extra, {"codAto": "58750", "motivo": pr.EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": "2011-01-07",
                                  "listagem": "2010", "fecho": "29 de dezembro de 2010"})
-        self.assertFalse(os.path.exists(os.path.join(self.tmp.name, "PR", "decretos", "2010")))
+        self.assertEqual(os.listdir(os.path.join(self.tmp.name, "PR", "decretos", "2010")), ["dec-9153-2010-id58749.md"])
         # a listagem do ano da epígrafe traz o ato: ele é de lá, e o lote deste ano o pula, como antes
         with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
                 patch.object(pr, "listado_em", return_value=True):
-            self.assertEqual(pr.processar(it), ("pulado", None))
+            self.assertEqual(pr.processar(outro), ("pulado", None))
 
     def test_lei_com_anexos_em_pdf_fica_fora_com_motivo(self):
         pasta = os.path.join(self.tmp.name, "PR", "_indice", "documentos")
