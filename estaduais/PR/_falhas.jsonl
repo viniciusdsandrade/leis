@@ -772,13 +772,9 @@
 {"codAto": "52781", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 1577 1172 rgb 3 8 jpeg no 4 0 236 235 1024K 19%", "codArquivoAnexado": "18217", "status": "sem_texto"}
 {"codAto": "52778", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "19024", "status": "sem_texto"}
 {"codAto": "52773", "motivo": "anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusivo", "detalhe": "inventário visual do PDF inconclusivo", "codArquivoAnexado": "17935", "status": "sem_texto"}
-{"codAto": "269130", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "261770", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "247462", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
 {"codAto": "246625", "motivo": "texto vazio", "status": "sem_texto"}
-{"codAto": "232572", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "226914", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
-{"codAto": "65803", "motivo": "anexos em PDF não coletados: o texto do ato ficaria incompleto", "status": "sem_texto"}
+{"codAto": "232572", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 540 750 rgb 3 8 image no 4 0 120 125 30.8K 2.6%", "codArquivoAnexado": "53500", "status": "sem_texto"}
+{"codAto": "226914", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 411 207 rgb 3 8 image no 2429 0 200 200 25.5K 10%", "codArquivoAnexado": "51828", "status": "sem_texto"}
 {"codAto": "380940", "motivo": "anexo em PDF sem transcrição fiel: camada textual insuficiente; exige avaliação visual/OCR", "detalhe": "camada textual insuficiente; exige avaliação visual/OCR", "codArquivoAnexado": "79647", "status": "sem_texto"}
 {"codAto": "380935", "motivo": "anexo em PDF sem transcrição fiel: camada textual insuficiente; exige avaliação visual/OCR", "detalhe": "camada textual insuficiente; exige avaliação visual/OCR", "codArquivoAnexado": "79646", "status": "sem_texto"}
 {"codAto": "380844", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 40 0 image 924 665 rgb 3 8 image no 121 0 87 87 63.5K 3.5%", "codArquivoAnexado": "79658", "status": "sem_texto"}
