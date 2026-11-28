@@ -325,7 +325,8 @@ def epigrafe_de_ano_anterior_ao_fecho(titulo, trecho):
     Decretos 1.797 e 1.799 de 2019. A fonte errou o ano no título e na linha da publicação ("... de 27 de Junho de
     2016"), então `epigrafe_desmentida` não o alcança. O fecho de ano posterior não vem de modelo antigo, que traria
     um ano anterior, e os anos das duas eras, escritos à parte, são a segunda testemunha contra a epígrafe. O ano
-    dela nomearia a pasta e o arquivo: o coletor não o afirma, nem o do fecho.
+    dela nomearia a pasta e o arquivo. Quando o fecho tem o dia e o mês da epígrafe, `data_pelo_fecho` data o ato
+    pelo fecho; senão o coletor não afirma nem o ano dela nem o do fecho, e o ato fica retido.
 
     Não retém o fecho de ano posterior sem as eras, nem aquele cujas eras dão o ano da epígrafe ("15 de outubro de
     2104, 193º da Independência", codAto 131075): aí o erro de digitação é do fecho. Também não retém quando outro
@@ -353,7 +354,8 @@ def epigrafe_de_ano_diferente_da_listagem(titulo, trecho, ano_da_listagem):
     "Decreto 9153 - 07 de Janeiro de 2011" (codAto 58749) só é listado em 2010 e fecha com "Curitiba, em 29 de
     dezembro de 2010": o título traz a data em que o ato saiu no Diário Oficial, e os decretos de número vizinho
     (9.141 a 9.160) são de 29 de dezembro de 2010. O arquivo iria para a pasta de 2010 com a data de 2011. Com a
-    listagem e o fecho contra a epígrafe, o coletor não afirma a data dela nem a do fecho.
+    listagem e o fecho contra a epígrafe, vale a data do fecho quando a publicação a acompanha (`data_pelo_fecho`);
+    senão o coletor não afirma a data dela nem a do fecho, e o ato fica retido.
 
     Não retém quando o fecho traz o ano da epígrafe: aí é a listagem que destoa, e o ato segue como em `processar`.
     """
@@ -365,6 +367,39 @@ def epigrafe_de_ano_diferente_da_listagem(titulo, trecho, ano_da_listagem):
         return None
     return {"motivo": EPIGRAFE_FORA_DA_LISTAGEM, "epigrafe": data, "listagem": ano_da_listagem,
             "fecho": " de ".join(fechos[-1])}
+
+
+def data_pelo_fecho(titulo, trecho, ano_da_listagem):
+    """(data ISO, ano) do ato cuja epígrafe a própria página desmente e cujo fecho basta para datá-lo, ou None.
+
+    São os atos de `epigrafe_de_ano_diferente_da_listagem` e de `epigrafe_de_ano_anterior_ao_fecho`, em dois casos:
+    - listagem e fecho num ano, título em outro ("Decreto 9153 - 07 de Janeiro de 2011", de 29 de dezembro de 2010,
+      listado só em 2010): vale a data do fecho quando a publicação vem de 0 a 60 dias depois dele (`data_do_fecho`);
+    - fecho com as eras em ano posterior ao do título ("Decreto 1798 - 25 de Junho de 2016", de 2019): vale a data do
+      fecho quando ele tem o dia e o mês do título, isto é, quando só o ano saiu errado, e a fonte lista o ato no ano
+      do título ou no do fecho. O ato passa a ser do ano do fecho, que nomeia a pasta e o arquivo.
+    Fora disso devolve None e as duas regras seguem retendo. Quem chama guarda a data do título no cabeçalho do
+    arquivo, em `data_na_epigrafe_da_fonte`, como nos decretos federais e no CONFAZ; o título fica o da fonte.
+    """
+    na_epigrafe = data_da_epigrafe(titulo, trecho)
+    if not na_epigrafe:
+        return None
+    if epigrafe_de_ano_diferente_da_listagem(titulo, trecho, ano_da_listagem):
+        fecho = data_do_fecho(trecho)
+        if fecho and str(fecho.year) == ano_da_listagem:
+            return fecho.isoformat(), ano_da_listagem
+    if epigrafe_de_ano_anterior_ao_fecho(titulo, trecho):
+        dia, mes, ano = FECHO_COM_ERAS.findall(limpar(trecho))[-1][:3]
+        mes = MESES.get(sem_acento(mes.lower()))
+        if (int(dia), mes) != (int(na_epigrafe[8:10]), int(na_epigrafe[5:7])) or ano_da_listagem not in (None, na_epigrafe[:4], ano):
+            return None
+        try:
+            fecho = dt.date(int(ano), mes, int(dia))
+        except ValueError:
+            return None
+        if fecho <= dt.date.today():
+            return fecho.isoformat(), ano
+    return None
 
 
 def data_sem_extenso(titulo, trecho):
@@ -632,10 +667,20 @@ def processar(it):
             return "pulado", None
         if glob.glob(os.path.join(os.path.dirname(os.path.dirname(md)), "*", f"*-id{it['codAto']}.md")):
             return "pulado", None
-    desmentida = (epigrafe_desmentida(titulo, trecho) or epigrafe_de_ano_anterior_ao_fecho(titulo, trecho)
-                  or epigrafe_de_ano_diferente_da_listagem(titulo, trecho, it.get("ano")))
+    desmentida = epigrafe_desmentida(titulo, trecho)
+    pelo_fecho = None if desmentida else data_pelo_fecho(titulo, trecho, it.get("ano"))
+    if not desmentida and not pelo_fecho:
+        desmentida = (epigrafe_de_ano_anterior_ao_fecho(titulo, trecho)
+                      or epigrafe_de_ano_diferente_da_listagem(titulo, trecho, it.get("ano")))
     if desmentida:
         return "sem_texto", {"codAto": it["codAto"], **desmentida}
+    if pelo_fecho and pelo_fecho[1] != ano:
+        # O ato é do ano do fecho: muda de pasta e de nome. O lote do ano em que a fonte o lista o reconhece pelo codAto.
+        ano = pelo_fecho[1]
+        slug = f"{prefixo}-{numero}-{ano}-id{it['codAto']}"
+        md, fonte = caminhos(UF, pasta, ano, slug)
+        if os.path.exists(md):
+            return "pulado", None
     secoes, anexos_transcritos = [], ""
     if "exibirAnexo(" in trecho:  # a lei remete a anexos em PDF (tabelas, mapas), que não estão no HTML do ato
         if not COM_ANEXOS:
@@ -661,11 +706,13 @@ def processar(it):
         ("uf", UF),
         ("tipo", nome),
         ("numero", numero_impresso),
-        ("data", data),
+        ("data", pelo_fecho[0] if pelo_fecho else data),
         ("ementa", it.get("ementa") or ""),
         ("versao_texto", "compilada (Casa Civil do Paraná)"),
         ("fonte", url),
     ]
+    if pelo_fecho:  # a redação da fonte fica no título e no corpo; o cabeçalho diz qual data ela traz
+        meta.insert(5, ("data_na_epigrafe_da_fonte", data))
     if anexos_transcritos:
         meta.insert(-1, ("anexos_transcritos", anexos_transcritos))
     gravar(md, fonte, trecho, meta, f"# {titulo}\n\n{corpo}")
