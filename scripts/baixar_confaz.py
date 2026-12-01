@@ -461,6 +461,9 @@ EMENTA_DC = re.compile(r"^(?:disp[oõ]e(?=\b|sobre)|altera|divulga|publica|ratif
                        r"denuncia|considera|regulamenta|acrescenta|inclui|exclui|informa|comunica|retifica)\b")
 NOTA_DC = re.compile(NOTA.pattern.replace("publica|ratifica|", "publica(?:d|[çc])|ratifica(?:d|[çc])|")
                      .replace("retifica|", "retifica(?:d|[çc])|"), NOTA.flags)
+# a nota do portal no despacho que publica convênios ou protocolos, às vezes com as palavras coladas ("Textocompleto",
+# "emseparado")
+TEXTO_EM_SEPARADO = re.compile(r"(?i)^texto ?completo,? ?em ?separado\b")
 
 
 def ler_epigrafe_dc(secao, blocos):
@@ -603,8 +606,11 @@ def montar_dc(item, html, imagem_pendente=False):
         elif limpo and not PUBLICACAO.match(limpo) and not PUBLICACAO_ENTRE_PARENTESES.match(limpo):
             cabecalho.append(limpo)
     ementa = ""
-    if cabecalho and not NOTA_DC.match(cabecalho[-1]) and len(cabecalho[-1]) > 25 and not re.match(r"^\d", cabecalho[-1]):
-        ementa = cabecalho[-1].strip()
+    # o despacho que publica convênios ou protocolos não tem ementa: o bloco logo antes da autoridade é a nota do portal
+    # "Texto completo, em separado, das normas que integram este Despacho", que aponta para as normas publicadas
+    candidatos = [b for b in cabecalho if not TEXTO_EM_SEPARADO.match(b)]
+    if candidatos and not NOTA_DC.match(candidatos[-1]) and len(candidatos[-1]) > 25 and not re.match(r"^\d", candidatos[-1]):
+        ementa = candidatos[-1].strip()
     situacao = [re.sub(r" +([.,;])", r"\1", c) for c in cabecalho if re.match(r"(?i)^(?:revogad|sem efic[áa]cia|rejeitad)", c)]
     revogada = True if any(re.match(r"(?i)^revogad[oa](?:[\s,.]|$)(?! *(?:a|o|as|os) (?!partir\b))", s) for s in situacao) else None
     meta = [("titulo", titulo), ("orgao", ORGAO), ("tipo", tipo), ("numero", str(item["numero"])), ("data", data)]
