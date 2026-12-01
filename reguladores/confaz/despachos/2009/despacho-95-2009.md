@@ -1,0 +1,40 @@
+---
+titulo: "Despacho nº 95, de 17 de abril de 2009"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "95"
+data: 2009-04-17
+ementa: "Informa sobre aplicação no Estado do Ceará, dos Protocolos ICMS13/08, 16/08, 18/08, 19/08, 20/08, 21/08 e 23/08."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2009/dp095_09"
+sha256_html_fonte: "9acba80f4c8645854c5482d0b2143c0509ebf5ce411b1f5f6035e2070ad14ecb"
+baixado_em: 2026-11-28
+---
+# Despacho nº 95, de 17 de abril de 2009
+
+DESPACHO DO SECRETÁRIO-EXECUTIVO
+
+Em 17 de abril de 2009
+
+· Publicadono DOU de 20.04.09.
+
+Informa sobre aplicação no Estado do Ceará, dos Protocolos ICMS13/08, 16/08, 18/08, 19/08, 20/08, 21/08 e 23/08.
+
+**Nº 95 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e tendo em vista o disposto no inciso II da cláusuladécima quinta do Convênio ICMS 81/93, de 10 de setembro de 1993, torna público,em atendimento à solicitação da Secretaria de Fazenda do Estado do Ceará, queaquele Estado somente aplicará as disposições contidas nos Protocolos ICMSabaixo indicados, a partir de 1º de julho de 2009:
+
+ProtocoloICMS 13/08 - Dispõe sobre a substituição tributária nas operações comcosméticos, perfumaria, artigos de higiene pessoal e de toucador queespecifica.
+
+ProtocoloICMS 16/08 - Dispõe sobre a substituição tributária nas operações comaguardente.
+
+ProtocoloICMS 18/08 - Dispõe sobre a substituição tributária nas operações commateriais de limpeza que especifica.
+
+ProtocoloICMS 19/08 - Dispõe sobre a substituição tributária nas operações comprodutos eletrodomésticos, eletroeletrônicos e equipamentos de informática.
+
+ProtocoloICMS 20/08 - Dispõe sobre a substituição tributária nas operações comsuportes elásticos para cama, colchões, inclusive box, travesseiros e pillow.
+
+ProtocoloICMS 21/08 - Dispõe sobre a substituição tributária nas operações commateriais de construção que especifica.
+
+ProtocoloICMS 23/08 - Dispõe sobre a substituição tributária nas operações comprodutos farmacêuticos, soros e vacinas de uso humano.
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA

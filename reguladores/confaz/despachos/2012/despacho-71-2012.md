@@ -1,0 +1,64 @@
+---
+titulo: "Despacho nº 71, de 3 de maio de 2012"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "71"
+data: 2012-05-03
+ementa: "Publica os Laudos de Análise Funcional - PAF - ECFNºs."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+publicacao: "Publicado no DOU de 04.05.12"
+data_publicacao: "2012-05-04"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2012/dp071_12"
+sha256_html_fonte: "b48325955fc4cc94638489b42a2be794deebcb3c6f5d95c7432f39e14c160257"
+baixado_em: 2026-11-28
+---
+# Despacho nº 71, de 3 de maio de 2012
+
+**DESPACHO DOSECRETÁRIO-EXECUTIVO**
+
+**Em 03 de maio de 2012**
+
+· **Publicado no DOU de 04.05.12**
+
+**Publica os Laudos de Análise Funcional - PAF - ECFNºs.**
+
+**Nº 071** - **O Secretário Executivo do Conselho Nacionalde Política Fazendária - CONFAZ** , no uso das atribuições que lhe sãoconferidas pelo inciso IX, do art. 5º do Regimento desse Conselho e em conformidade com o disposto nacláusula décima do ConvênioICMS 15/08 , de 4 de abril de 2008, comunica que as empresas desenvolvedorasde Programa Aplicativo Fiscal – PAF-ECF abaixo identificadas registraram nestaSecretaria-Executiva os seguintes laudos de análise funcional, nos quais **não** consta não conformidade, emitidos pelos órgãos técnicos credenciados pela Comissão Técnica Permanente do ICMS-COTEPE/ICMS, a seguir relacionados:
+
+**1. Escola Politécnica deMinas Gerais – POLIMIG**
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Ebnezer  Jose de Souza - ME      </p><p></p>            </td>   <td>    <p>           08.943.743/0001-07      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1582012, nome:                PAF JRS                , versão:                2.67.0.0                , código MD-5:                36F3DA29CA38928BE7DDCBC142F54EC5  *PAF_JRS      </p><p></p>            </td>  </tr><tr><td>    <p>           Wage  Informática Ltda - ME      </p><p></p>            </td>   <td>    <p>           39.311.444/0001-83      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1812012, nome:                ASTEX PAF-ECF                , versão:                3.00a                , código MD-5:                D1BADCCA5F3ED00F2BBDE2ABC8EF4048*  ASTEXPAF      </p><p></p>            </td>  </tr><tr><td>    <p>           Visão On-line Assessoria e Informática Ltda      </p><p></p>            </td>   <td>    <p>           02.678.499/0001-16      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1652012, nome:                Visão Empresarial - PDV                , versão:                2012.V01                , código MD-5:                09f799044aae9aeb89075dc04294df3f  *VOLEPDV      </p><p></p>            </td>  </tr><tr><td>    <p>           Itautec S/A – Grupo Itautec      </p><p></p>            </td>   <td>    <p>           54.526.082/0004-84      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1272012, nome:                SIAC                , versão:                                       08                , código MD-5:                1D9ED9A27502D0CCECE848BED465D1C4 *SIACFISC      </p><p></p>            </td>  </tr></table>
+
+2\. FaculdadesIntegradas Espírito-Santenses – FAESA
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Solution Desenvolvimento de  Software Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      09.559.678/0001-83      </strong></p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0202012, nome:                                    SOLUTION FRENTE DE LOJA,  versão: 1.05, código MD-5: 113E3EC5BA49927D5A743553C394B872      </p><p></p>            </td>  </tr><tr><td>    <p>           Casa do Adubo Ltda      </p><p></p>            </td>   <td>    <p>           28.138.113/0003-39      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0102012, nome:                </p><p></p>             <p>           Sistema Integrado Casa do Adubo,  versão: 1.0.0.1, código MD-5: B4A7CABB37A31E3FBBD09698F99BED31      </p><p></p>            </td>  </tr><tr><td>    <p>           Casal Garden Center Ltda      </p><p></p>            </td>   <td>    <p>           10.394.540/0001-50      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0132012, nome:      </p><p></p>             <p>           Sistema Integrado  Casal Garden, versão: 1.0.0.1, código MD-5: 66FB3088FC0C54C58651FD092B1D42B4      </p><p></p>            </td>  </tr><tr><td>    <p>           Joani Brazil Comércio e Serviço Ltda      </p><p></p>            </td>   <td>    <p>           31.697.881/0001-75      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0122012, nome:      </p><p></p>             <p>           Sistema Integrado  Joani Brazil, versão: 1.0.0.1, código MD-5: FC8857E1CA3E7E208C5AD88C589DFBB7      </p><p></p>            </td>  </tr></table>
+
+**3.** Fundação Universitáriado Desenvolvimento do Oeste – UNOCHAPECÓ
+
+<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Alessio Sistemas Ltda Me      </p><p></p>            </td>   <td>    <p>           02.929.715/0001-59      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número UNO0722012, nome: CHERP, versão: 2.0 15,  código MD-5: 3dcde7e563d96b22362e4532edf887ab      </p><p></p>            </td>  </tr></table>
+
+**4.** FundaçãoEducacional Serra dos Órgãos – FESO
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Antonio Carlos de S. Pereira      </p><p></p>            </td>   <td>    <p>           11.063.348/0001-44      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número FSO0232012,  nome: UNIT PLUS, versão: 2.0, código MD-5: fe9c7f24a01d071603c1f745bf6f40c0      </p><p></p>            </td>  </tr></table>
+
+**5. Universidade do Sul de Santa Catarina(UNS)**
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Simone Leao  ME      </strong></p><p></p>            </td>   <td>    <p>     <strong>      04.648.263/0001-62      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número UNS0152012, nome:     </strong>           MEGA      <strong>       , versão:      </strong>      3.5      <strong>       , código  MD-5:      </strong>      4035474051ce60a6a576fc1ba23a35be      </p><p></p>            </td>  </tr></table>
+
+6\. Fundação Visconde de Cairu – FVC
+
+<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Savassi  Engenharia, Consultoria e Informatica S/A      </strong></p><p></p>            </td>   <td>    <p>     <strong>      03.070.409/0001-72      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FVC0282012, nome:     </strong>           SINAC          <strong>      , versão:     </strong>           1.10.0          <strong>      , código MD-5:     </strong>           4f78c890898b7bed5892d405dd5a910e                                                                                                                                                                                                                                                                                                                                                                               </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      A  S Santos      </strong></p><p></p>            </td>   <td>    <p>     <strong>      02.961.210/0001-71      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FVC0272012, nome: VCRED, versão: 13,  código MD-5: 3cae7a45b0cc117309645af19e28e14d      </strong>                                                                                                                                                                                                                                                                                                                                                     </p><p></p>            </td>  </tr></table>
+
+7\. FundaçãoUniversidade Regional de Blumenau – FURB
+
+<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Brasystem Informática Ltda      </p><p></p>            </td>   <td>    <p>           72.432.545/0001-88      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número  URB0312012, nome: Winlojas, versão: 3.5, código MD-5:  07bfabf630efdf0c1e846c977a57faec      </p><p></p>            </td>  </tr></table>
+
+**8.** Universidade Potiguar –UNP
+
+<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Única Informatica Ltda      </p><p></p>            </td>   <td>    <p>           40.790.883/0001.03      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número UNP0492012, nome: ORION PAF, versão:  2012.1, código MD-5: 76446575044363e57e00738a5a6ff202* PrjOrionPAF      </p><p></p>            </td>  </tr><tr><td>    <p>           Sobral Sistemas e Serviços em Consultoria da  Informação Ltda      </p><p></p>            </td>   <td>    <p>           14.928.760/0001-78      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número UNP0482012, nome: STOC PDV, versão:  1.0.0.0, código MD-5: a0d8a63e96477008834f1fda06fec92d*stocpdv      </p><p></p>            </td>  </tr></table>
+
+9\. Faculdade Idez – i10
+
+<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Net Business  Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      08.982.133/0001-12      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número i100432012, nome:     </strong>           NBTI PAF      <strong>       , versão: 2.2, código MD-5:      </strong>      7507ea6ed44015f77a805208c5b08dd1  *EXECUT\PDV      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Lojas  Insinuante Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      16.182.834/0001-03      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número i100252012, nome: MV PDV, versão:  2.0.0.7, código MD-5: b7b62254e01539f213bcadb583c25a5a *EXECUT\mv_pdv      </strong></p><p></p>            </td>  </tr></table>
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 01/12/2026 17:01:58 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 01/12/2026 17:10:53 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.517.917 documentos · 1.334.584 / ~11.773.477 nas séries com meta (11.3%) · 29.040 sem meta**
+**1.521.542 documentos · 1.334.584 / ~11.773.477 nas séries com meta (11.3%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 15.888 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 16.134 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -91,16 +91,16 @@ Planalto, Senado, Câmara e assembleias.
 
 Diários oficiais e portais de órgãos e tribunais.
 
-857.721 documentos · 693.709 / ~865.998 nas séries com meta (80.1%) · 16.059 sem meta
+861.346 documentos · 693.709 / ~865.998 nas séries com meta (80.1%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
-95.554 documentos · 89.486 / ~134.038 nas séries com meta (66.8%) · 5.940 sem meta
+99.179 documentos · 89.486 / ~134.038 nas séries com meta (66.8%) · 5.940 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | 🟦 | Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos | 75.842 | 115.238 | `reguladores/rfb` | RFB — Sijut (23 espécies normativas) e Diário Oficial da União |
-| ✅ | CONFAZ: convênios, protocolos e ajustes SINIEF | 12.128 | 12.000 | `reguladores/confaz` | Diário Oficial da União (in.gov.br) e portal oficial CONFAZ |
+| ✅ | CONFAZ: convênios, protocolos e ajustes SINIEF | 15.753 | 12.000 | `reguladores/confaz` | Diário Oficial da União (in.gov.br) e portal oficial CONFAZ |
 | 🟦 | Tesouro Nacional: portarias e instruções | 466 | 2.000 | `reguladores/stn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Procuradoria-Geral da Fazenda Nacional | 255 | 1.500 | `reguladores/pgfn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | CARF: súmulas e resoluções | 76 | 300 | `reguladores/carf` | Diário Oficial da União (in.gov.br) |

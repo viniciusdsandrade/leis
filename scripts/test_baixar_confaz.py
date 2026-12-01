@@ -423,6 +423,23 @@ class DespachosEAtosCotepe(unittest.TestCase):
         estado, r = c.montar_dc(item("despacho", 2007, 75, "dp075_07"), DP_2007.replace("Em 12 de setembro de 2007", "Brasília"))
         self.assertEqual((estado, r["motivo"]), ("retido", "epígrafe do ato não reconhecida"))
 
+    def test_despacho_que_publica_normas_fica_sem_ementa(self):
+        # o bloco antes da autoridade é a nota do portal que aponta para as normas publicadas, não uma ementa; ela
+        # continua no texto
+        nota = "· Texto completo, em separado, das normas que integram este Despacho."
+        html = DP_2007.replace("PERCEPTION - Termo Descritivo Funcional nº 019/2007.", nota)
+        meta, r = self.meta(item("despacho", 2007, 75, "dp075_07"), html)
+        self.assertNotIn("ementa", meta)
+        self.assertIn("Texto completo, em separado, das normas que integram este Despacho.", r["corpo"])
+        # com as palavras coladas, como em boa parte das páginas de 2006 a 2016
+        for colada in ("Textocompleto, em separado", "Texto completo, emseparado"):
+            meta, _ = self.meta(item("despacho", 2007, 75, "dp075_07"), html.replace("Texto completo, em separado", colada))
+            self.assertNotIn("ementa", meta)
+        # a ementa verdadeira antes da nota continua sendo a ementa
+        meta, _ = self.meta(item("despacho", 2007, 75, "dp075_07"), DP_2007.replace(
+            "PERCEPTION - Termo Descritivo Funcional nº 019/2007.", "PERCEPTION - Termo Descritivo Funcional nº 019/2007.</p><p>" + nota))
+        self.assertEqual(meta["ementa"], "PERCEPTION - Termo Descritivo Funcional nº 019/2007.")
+
     def test_despacho_antigo_com_a_data_numerica_e_a_autoridade_na_epigrafe(self):
         meta, r = self.meta(item("despacho", 2000, 4, "dp004_00"), DP_2000)
         self.assertEqual((meta["titulo"], meta["data"]), ("Despacho nº 4, de 29 de março de 2000", "2000-03-29"))
