@@ -1,0 +1,38 @@
+---
+titulo: "Ato COTEPE/ICMS nº 56, de 27 de setembro de 2006"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Ato COTEPE/ICMS"
+numero: "56"
+data: 2006-09-27
+ementa: "Divulga os prazos de transmissão eletrônica de informações a que se refere a cláusula décima sexta do Convênio ICMS 03/99, que dispõe sobre o regime de substituição tributária nas operações com combustíveis e lubrificantes, derivados ou não de petróleo, e outros produtos."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+publicacao: "Publicado no DOU de 29.09.06"
+data_publicacao: "2006-09-29"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/atos/2006/ac056_06"
+sha256_html_fonte: "bc29a5cf205daa7659b27efbe67675ad6dc25446357969b4524b34f71ac9b0a4"
+baixado_em: 2026-11-28
+---
+# Ato COTEPE/ICMS nº 56, de 27 de setembro de 2006
+
+ATO COTEPE/ICMS Nº 56/06, DE 27 DE SETEMBRO DE 2006
+
+· Publicado no DOU de 29.09.06
+
+Divulga os prazos de transmissão eletrônica de informações a que se refere a cláusula décima sexta do Convênio ICMS 03/99, que dispõe sobre o regime de substituição tributária nas operações com combustíveis e lubrificantes, derivados ou não de petróleo, e outros produtos.
+
+**O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** , no uso de suas atribuições que lhe confere o artigo 12, XIII, do Regimento da COTEPE/ICMS, de 12 de dezembro de 1997, torna público que a Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 126ª reunião ordinária, realizada nos dias 20 a 22 de setembro de 2006, aprovou a divulgação dos prazos de transmissão eletrônica de informações a que se refere a cláusula décima sexta do Convênio ICMS 03/99, de 16 de abril de 1999, a serem observados a partir de 1º de janeiro de 2007, como segue:
+
+“
+
+<table><tr><td colspan="8">     <p>      CALENDÁRIO 2007     </p>    </td>   </tr><tr><td>     <p>      INCISOS DA CLÁUSULA DÉCIMA SEXTA     </p>    </td>    <td colspan="7">     <p>      MÊS DE TRANSMISSÃO     </p>    </td>   </tr><tr><td>     <p>            </p>    </td>    <td>     <p>      JAN     </p>    </td>    <td>     <p>      FEV     </p>    </td>    <td>     <p>      MAR     </p>    </td>    <td>     <p>      ABR     </p>    </td>    <td>     <p>      MAI     </p>    </td>    <td>     <p>      JUN     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      I     </p>    </td>    <td>     <p>      2     </p>    </td>    <td>     <p>      1     </p>    </td>    <td>     <p>      1     </p>    </td>    <td>     <p>      2     </p>    </td>    <td>     <p>      2     </p>    </td>    <td>     <p>      1     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      II     </p>    </td>    <td>     <p>      3 e 4     </p>    </td>    <td>     <p>      2 e 5     </p>    </td>    <td>     <p>      2 e 5     </p>    </td>    <td>     <p>      3 e 4     </p>    </td>    <td>     <p>      3     </p>    </td>    <td>     <p>      4 e 5     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      III     </p>    </td>    <td>     <p>      5     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      5     </p>    </td>    <td>     <p>      4     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      IV     </p>    </td>    <td>     <p>      2, 3, 4 e 5     </p>    </td>    <td>     <p>      1, 2, 5, e 6     </p>    </td>    <td>     <p>      1, 2, 5 e 6     </p>    </td>    <td>     <p>      2, 3, 4 e 5     </p>    </td>    <td>     <p>      2, 3 e 4     </p>    </td>    <td>     <p>      1, 4, 5 e 6     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      V - a     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      V - b     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>            </p>    </td>   </tr></table>
+
+<table><tr><td colspan="8">     <p>      CALENDÁRIO 2007     </p>    </td>   </tr><tr><td>     <p>      INCISOS DA CLÁUSULA DÉCIMA SEXTA     </p>    </td>    <td colspan="7">     <p>      MÊS DE TRANSMISSÃO     </p>    </td>   </tr><tr><td>     <p>            </p>    </td>    <td>     <p>      JUL     </p>    </td>    <td>     <p>      AGO     </p>    </td>    <td>     <p>      SET     </p>    </td>    <td>     <p>      OUT     </p>    </td>    <td>     <p>      NOV     </p>    </td>    <td>     <p>      DEZ     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      I     </p>    </td>    <td>     <p>      2 e 3     </p>    </td>    <td>     <p>      1     </p>    </td>    <td>     <p>      3     </p>    </td>    <td>     <p>      1 e 2     </p>    </td>    <td>     <p>      1     </p>    </td>    <td>     <p>      3     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      II     </p>    </td>    <td>     <p>      4 e 5     </p>    </td>    <td>     <p>      2 e 3     </p>    </td>    <td>     <p>      4 e 5     </p>    </td>    <td>     <p>      3 e 4     </p>    </td>    <td>     <p>      5     </p>    </td>    <td>     <p>      4 e 5     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      III     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      5     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>      6     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      IV     </p>    </td>    <td>     <p>      2, 3, 4, 5 e 6     </p>    </td>    <td>     <p>      1, 2, 3 e 6     </p>    </td>    <td>     <p>      3, 4, 5 e 6     </p>    </td>    <td>     <p>      1, 2, 3, 4 e 5     </p>    </td>    <td>     <p>      1, 5 e 6     </p>    </td>    <td>     <p>      3, 4, 5 e 6     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      V - a     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>      Até dia 13     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      V - b     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>      Até dia 23     </p>    </td>    <td>     <p>            </p>    </td>   </tr></table>
+
+”.
+
+Brasília, DF, 27 de setembro de 2006.
+
+Manuel dos Anjos Marques Teixeira
+
+Secretário-Executivo do CONFAZ
