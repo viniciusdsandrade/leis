@@ -1,0 +1,86 @@
+---
+titulo: "Despacho nº 82, de 12 de maio de 2011"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "82"
+data: 2011-05-12
+ementa: "Publica os Laudos de Análise Funcional - PAF - ECF Nºs."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2011/dp082_11"
+sha256_html_fonte: "706a6f2bcdd53194de0432389753386ae187f2bd05606f60d0200b3e3a973f62"
+baixado_em: 2026-11-28
+---
+# Despacho nº 82, de 12 de maio de 2011
+
+DESPACHO DO SECRETÁRIO-EXECUTIVO
+
+Em 12 de maio de 2011
+
+· Publicadono DOU de 13.05.11.
+
+· Retificaçãono DOU de 18.08.11.
+
+Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
+
+**Nº 82 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , em conformidade com o disposto na cláusuladécima do Convênio ICMS15/08 , de 4 de abril de 2008, comunica que as empresas desenvolvedoras dePrograma Aplicativo Fiscal - PAF-ECF abaixo identificadas registraram nestaSecretaria Executiva os seguintes laudos de análise funcional, nos quais nãoconsta não conformidade, emitidos pelos órgãos técnicos credenciados pela Comissão Técnica Permanente do ICMS-COTEPE/ICMS, a seguir relacionados:
+
+1\. Escola Politécnica de Minas Gerais - POLIMIG
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Millennium  Network Ltda       </p><p></p>               </td>    <td>     <p>             73.831.265/0001-05       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1412011, nome: Store Manager,  versão: M11, código MD-5: CCFCEC6EF6E2A58348E92B15A6810C78 *binbrowser       </p><p></p>               </td>   </tr><tr><td>     <p>             Update  Tecnologia Ltda       </p><p></p>               </td>    <td>     <p>             66.254.459/0001-20       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1332011, nome: UP Frente, versão:  2.0, código MD-5: 2DD1DD3FB98704CCBDA7A2D761D2E8EC *UPFRENTE       </p><p></p>               </td>   </tr><tr><td>     <p>             RRM  dos Santos Gestão e Tecnologia       </p><p></p>               </td>    <td>     <p>             11.683.154/0001-41       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1082011, nome: SATPAF, versão:  2.0.0.73, código MD-5: 1B4E7820C55421212B874C652A992123 *Satpaf       </p><p></p>               </td>   </tr><tr><td>     <p>             F  &amp; J Desenvolvimento de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             05.510.526/0001-35       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1182011, nome: InfoVendas, versão:  3.0, código MD-5: C127C618618DCAF492B0F91798A76C56 *caixa       </p><p></p>               </td>   </tr><tr><td>     <p>             S&amp;R  Sistemas e Computadores Ltda       </p><p></p>               </td>    <td>     <p>             12.760.556/0001-65       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1532011, nome: SRPDV, versão: 1.00,  código MD-5: E0A2F8C4DD5C7930E4344CEDF7945523 *SRPDV       </p><p></p>               </td>   </tr><tr><td>     <p>             Interfacenet  Sistemas e Consultoria Ltda                              </p><p></p>               </td>    <td>     <p>             02.880.735/0001-82       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL1602011, nome: PDV Interfacenet,  versão: 12.09.01, código MD-5: 642DEA60C5DB224591445F5A5C6080AB*netpaf       </p><p></p>               </td>   </tr></table>
+
+2\. Fundação Visconde de Cairu - FVC
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Amc  Sistema Gestão Comercial Ltda                              </p><p></p>               </td>    <td>     <p>             12.667.605/0001-10       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FVC0242011, nome: AMCECF, versão:  1.0.0.20, código MD-5: ed96ce88d0b0638061e13f2d588bc35d       </p><p></p>               </td>   </tr><tr><td>     <p>             SGI  Automação Comercial Ltda       </p><p></p>               </td>    <td>     <p>             09.017.686/0001-06       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FVC0272011, nome: SGI, versão: 1.0,  código MD-5: 8eddc14681b14cfd4583d68a7686ac86       </p><p></p>               </td>   </tr><tr><td>     <p>             Brasil  Software Soluções Empresariais Ltda       </p><p></p>               </td>    <td>     <p>             00.155.232/0001-19       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FVC0212011, nome: ACESSE PAF- ECF,  versão: 2011.1, código MD-5: 71a8a093f929d373f28fcc1c44d81d1e       </p><p></p>               </td>   </tr><tr><td>     <p>             Softcomp  Com. e Serv. de Computadores Ltda                              </p><p></p>               </td>    <td>     <p>             06.102.568/0001-08       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FVC0282011, nome: DELTAPDV, versão:  2.0, código MD-5: 8c5e66aeaa2bcb59026782f0289b85f2       </p><p></p>               </td>   </tr></table>
+
+3\. Faculdades Integradas Espírito-Santenses - FAESA
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             As  Auditoria Sistemas e Representações Ltda                              </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             32.401.507/0001-43       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FAE0132011, nome: Sistema Auditor,  versão: 2.8, código MD-5: 621CBDDBD946E0A76E7C4029829604A6       </p><p></p>               </td>   </tr></table>
+
+4\. Fundação Educacional Serra dos Órgãos - FSO
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Automateinfo  Tecnologia da Informação Ltda       </p><p></p>               </td>    <td>     <p>             09.624.983/0001-01       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FSO0162011, nome: ÁGIL, versão:  2.0.1.1.1, código MD-5: 5651121f4cc0f5a5112c95166e1c638e       </p><p></p>               </td>   </tr><tr><td>     <p>             Alterdata  Tecnologia em Informática Ltda       </p><p></p>               </td>    <td>     <p>             36.462.778/0001-60       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FSO0222011, nome: PDV Alterdata,  versão: 6.1350.3, código MD-5: 88a4f70822a8fcf12850ada204a2d44f       </p><p></p>               </td>   </tr></table>
+
+5\. Faculdade Idez - I10
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Alailton  Guimarães da Silva       </p><p></p>               </td>    <td>     <p>             07.288.976/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100262011, nome: SYS-ALA PAF-ECF,  versão: 2011, código MD-5: D20BEFADA834E5FF4979816F14F00E54       </p><p></p>               </td>   </tr><tr><td>     <p>             Avalonsoftware  Consultoria e Desenvolvimento de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             12.375.734/0001-34       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100232011, nome: PDVMANAGER, versão:  1.0.5.47, código MD-5: DA7ED44279F8B973A1720CC3CDF7FD78 pdv       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             Chacal  Informatica e Serviços Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             06.142.906/0001-27       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100302011, nome: CHACAL CAIXA ,  versão: 2.6, código MD-5: 1b46b31a2127f41a203bc4db5f08e32d       </p><p></p>               </td>   </tr></table>
+
+6\. Pontifícia Universidade Católica de São Paulo - PSP
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             NCR  Brasil Ltda       </p><p></p>               </td>    <td>     <p>             33.033.440/0001-02       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PSP0192011, nome: ARS - ADVANCE RETAIL  SOLUTION, versão: 2.6, código MD-5: 5861c31185db03b7e605292e4521700c       </p><p></p>               </td>   </tr><tr><td>     <p>             Linx  Sistemas e Consultoria Ltda       </p><p></p>               </td>    <td>     <p>             54.517.628/0001-98       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PSP0202011, nome: ERP LOJA, versão:  01.02, código MD-5: E70e99e7146ec46e63cd25870cd40393       </p><p></p>               </td>   </tr></table>
+
+7\. Universidade Federal de Goiás - UFG
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Atma  Software Ltda       </p><p></p>               </td>    <td>     <p>             08.188.825/0001-93       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UFG0102011, nome: Nereus - Gestor Empresarial,  versão: 3.0, código MD-5: 20c0e9cf28e2332458219ac0430730fc *anClient       </p><p></p>               </td>   </tr></table>
+
+8\. Instituto de Pesquisas Tecnológicas do Estado de SãoPaulo - IPT
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA           </p>    </td>    <td>     <p>             CNPJ           </p>    </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO           </p>    </td>   </tr><tr><td>     <p>             Check-in  Informática Ltda       </p><p></p>               </td>    <td>     <p>             01.432.935/0001-00       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IPT0322011, nome: NETHOTEL, versão:  11.15, código MD-5: 04a1bc8395dceafd1543fbd6a521c3ad       </p><p></p>               </td>   </tr></table>
+
+9\. Centro Universitário de Brasília - CUB
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA           </p>    </td>    <td>     <p>             CNPJ           </p>    </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO           </p>    </td>   </tr><tr><td>     <p>             Mauricio  dos Santos Anjo - ME       </p><p></p>               </td>    <td>     <p>             19.218.239/0001-60       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número CUB012011, nome: SIG-2000, versão:  12.0, código MD-5: dfa909468236b11d570deb2917cc2715       </p><p></p>               </td>   </tr></table>
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA
+
+RETIFICAÇÃO
+
+· Publicadono DOU de 18.08.11.
+
+No Despacho do Secretário Executivo nº 82/11, de 12 demaio de 2011, publicado no DOU de 13 de maio de 2011, Seção 1, página 66, noitem 5:
+
+**onde se lê** :
+
+“...
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Alailton  Guimarães da Silva       </p><p></p>               </td>    <td>     <p>             07.288.976/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i10262011, nome: SYS-ALA PAF-ECF,  versão: 2011, código MD-5: D20BEFADA834E5FF4979816F14F00E54       </p><p></p>               </td>   </tr><tr><td>     <p>             Avalonsoftware  Consultoria e Desenvolvimento de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             12.375.734/0001-34       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i10232011, nome: PDVMANAGER, versão:  1.0.5.47, código MD-5: DA7ED44279F8B973A1720CC3CDF7FD78 pdv       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             Chacal  Informatica e Serviços Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             06.142.906/0001-27       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i10302011, nome: CHACAL CAIXA ,  versão: 2.6, código MD-5: 1b46b31a2127f41a203bc4db5f08e32d       </p><p></p>               </td>   </tr></table>
+
+...” ;
+
+leia-se: “...
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Alailton  Guimarães da Silva       </p><p></p>               </td>    <td>     <p>             07.288.976/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100262011, nome: SYS-ALA PAF-ECF,  versão: 2011, código MD-5: D20BEFADA834E5FF4979816F14F00E54       </p><p></p>               </td>   </tr><tr><td>     <p>             Avalonsoftware  Consultoria e Desenvolvimento de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             12.375.734/0001-34       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100232011, nome: PDVMANAGER, versão:  1.0.5.47, código MD-5: DA7ED44279F8B973A1720CC3CDF7FD78 pdv       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>             Chacal  Informatica e Serviços Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>             06.142.906/0001-27       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número i100302011, nome: CHACAL CAIXA ,  versão: 2.6, código MD-5: 1b46b31a2127f41a203bc4db5f08e32d       </p><p></p>               </td>   </tr></table>
+
+...”.
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA

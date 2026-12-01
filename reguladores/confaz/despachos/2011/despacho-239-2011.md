@@ -1,0 +1,30 @@
+---
+titulo: "Despacho nº 239, de 29 de dezembro de 2011"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "239"
+data: 2011-12-29
+ementa: "Habilitação a exercer a atividade de distribuição e revenda de ECF."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+publicacao: "Publicado no DOU de 30.12.11"
+data_publicacao: "2011-12-30"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2011/dp239_11"
+sha256_html_fonte: "c80a39b726ab24e770e6d28e8f27d794230b5f8808df82f2a30a934b8fe6d7f3"
+baixado_em: 2026-11-28
+---
+# Despacho nº 239, de 29 de dezembro de 2011
+
+DESPACHO DO SECRETÁRIO-EXECUTIVO
+
+Em 29 de Dezembro de 2011
+
+Publicado no DOU de 30.12.11
+
+Habilitação a exercer a atividade de distribuição e revenda de ECF.
+
+**Nº 239 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 3 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
+
+<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>DIGITAL COMPUTER LTDA</p> </td> <td> <p>11.082.312/0001-08</p> </td> <td> <p>Av. Getúlio Vargas, 1.158 – Centro</p> <p>Teofilo Otoni - MG</p> <p>CEP: 39.800-015</p> </td> </tr><tr><td> <p>ANIBALTEC MAQUINAS PEÇAS E SERVIÇOS LTDA</p> </td> <td> <p>09.417.791/0001-24</p> </td> <td> <p>Rua Lopes Trovão, nº 95 – Paraíba</p> <p>Mossoró - RN</p> <p>CEP: 59.605-260</p> </td> </tr><tr><td> <p>ANIBALTEC MAQUINAS PEÇAS E SERVIÇOS LTDA</p> </td> <td> <p>09.417.791/0002-05</p> </td> <td> <p>Rua São João, nº 1129, Loja 02 – Lagoa Seca</p> <p>Natal - RN</p> <p>CEP: 59.022-390</p> </td> </tr><tr><td> <p>JK TECH INFORMÁTICA LTDA</p> </td> <td> <p>11.509.289/0001-95</p> </td> <td> <p>Rua Dr. Getúlio Vargas, nº 156 Centro</p> <p>Pilar - AL</p> <p>CEP: 57.150-000</p> </td> </tr><tr><td> <p>ZIP AUTOMAÇÃO LTDA ME</p> </td> <td> <p>13.685.823/0001-40</p> </td> <td> <p>Rua Osny Martins Cruz, 147 – Santa Bárbara d’Oeste - SP</p> <p>CEP: 13.450-226</p> </td> </tr><tr><td> <p>ARROBBA SISTEMAS LTDA</p> </td> <td> <p>03.755.263/0001-07</p> </td> <td> <p>Rua AlexandrePavelski, nº 590 – Ato da Glória</p> <p>Irati - PR</p> <p>CEP: 85.500-000</p> </td> </tr><tr><td> <p>MICROHARD INFORMATICA LTDA ME</p> </td> <td> <p>38.025.151/0001-77</p> </td> <td> <p>QS 07, Rua 610, Lt 15 –</p> <p>Aguas Claras – DF</p> <p>CEP: 71.971-180</p> </td> </tr><tr><td> <p>MHI SOLUÇÕES EM TECNOLOGIA LTDA ME</p> </td> <td> <p>08.955.732/0001-47</p> </td> <td> <p>Q CND 04, Lt 13, Lj 02</p> <p>Taguatinga – DF</p> <p>CEP: 72.120-045</p> </td> </tr><tr><td> <p>LHL SOLUÇÕES EM TECNOLOGIA LTDA ME</p> </td> <td> <p>14.222.768/0001-14</p> </td> <td> <p>Rua 13, nº 219 – Esq. Rua 09 SL B</p> <p>Ceres – GO</p> <p>CEP: 76.300-000</p> </td> </tr><tr><td> <p>HL SOLUÇÕES EM TECNOLOGIA LTDA - ME</p> </td> <td> <p>13.001.855/0001-89</p> </td> <td> <p>QS 07, Rua 610, Lt 15, Parte S/N</p> <p>Aguas Claras - DF</p> <p>CEP: 71.971-180</p> </td> </tr><tr><td> <p>CUPOM DO ALCANTARA SISTEMAS E AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>05.072.601/0002-04</p> </td> <td> <p>Rua Marques de Caixas, nº 49, Loja 101, Centro</p> <p>Niterói – RJ</p> <p>CEP: 24.030-050</p> </td> </tr><tr><td> <p>ROBERTO PONTELO ME</p> </td> <td> <p>67.875.161/0001-08</p> </td> <td> <p>Rua dos Lírios, 989, Cidade Jardim</p> <p>Americana – SP</p> <p>CEP: 13.466-580</p> </td> </tr><tr><td> <p>OBUS INFORMATICA LTDA</p> </td> <td> <p>80.463.029/0001-49</p> </td> <td> <p>Praça Getúlio Vargas, 14, Térreo, Centro</p> <p>Rio do Sul – SC</p> <p>CEP: 89.160-000</p> </td> </tr><tr><td> <p>WORLDFLEX COMPUTAÇÃO LTDA</p> </td> <td> <p>01.848.406/0001-91</p> </td> <td> <p>Rua Benedito Leite, 740, Centro</p> <p>Imperatriz – MA</p> <p>CEP: 65.903-290</p> </td> </tr><tr><td> <p>SYNCRODATA COMÉRCIO DE EQUIPAMENTOS LTDA</p> </td> <td> <p>04.140.652/0001-82</p> </td> <td> <p>Rua Ana Santesso, 449 - Jardim Laranjal</p> <p>São Paulo– SP</p> <p>CEP: 03.931-030</p> </td> </tr><tr><td> <p>OFFICE COMÉRCIO DE MÁQUINAS E EQUIPAMENTOS PARA ESCRITÓRIO LTDA</p> </td> <td> <p>07.658.192/0001-77</p> </td> <td> <p>Rua Belarmino Pereira, SN, QD I Lt 14, Machado</p> <p>Mineiros – GO</p> <p>CEP: 75.830-000</p> </td> </tr><tr><td> <p>PLISBAL AUTOMAÇÃO COMERCIAL LTDA- ME</p> </td> <td> <p>05.435.273/0001-82</p> </td> <td> <p>Rua Brasil, 38, Centro</p> <p>Penapolis - SP</p> <p>CEP: 16.300-000</p> </td> </tr><tr><td> <p>G&amp;M ASSISTÊNCIA TÉCNICA EM INFORMÁTICA LTDA</p> </td> <td> <p>08.887.050/0001-44</p> </td> <td> <p>Av Deputado Esteves Rodrigues, 650, Lj 01</p> <p>Montes Claros – MG</p> <p>CEP: 39.400-215</p> </td> </tr><tr><td> <p>TRIADS ASSISTENCIA TECNICA EM INFORMATICA LTDA ME</p> </td> <td> <p>11.344.142/0001-92</p> </td> <td> <p>Av. Major Novaes, 286, 2ª andar, Sala 3, Centro</p> <p>Cruzeiro – SP</p> <p>CEP: 12.701-330</p> </td> </tr><tr><td> <p>CELSO PEREIRA DOBES FILHO &amp; CIA LTDA - EPP</p> </td> <td> <p>49.669.757/0001-61</p> </td> <td> <p>Rua 2, Nº 1595, Centro</p> <p>Rio Claro – SP</p> <p>CEP: 13.500-152</p> </td> </tr><tr><td> <p>PME TECNOLOGIA LTDA</p> </td> <td> <p>10.305.376/0001-31</p> </td> <td> <p>Rua General Osorio, 365 – Bairro da Velha</p> <p>Blumenau – SC</p> <p>CEP: 89.041-001</p> </td> </tr><tr><td> <p>HSI AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>04.216.141/0001-05</p> </td> <td> <p>Rua Humberto de Campos, 386, Bairro Sagrado Coração de Jesus</p> <p>Lages – SC</p> <p>CEP: 88.508-190</p> </td> </tr><tr><td> <p>SOFTWAY TECNOLOGIA EM INFORMATICA LTDA</p> </td> <td> <p>70.595.673/0001-17</p> </td> <td> <p>SIBS, Qd 02, Conj. 06, Lt 06 – Nucleo Bandeirante</p> <p>Brasília – DF</p> <p>CEP: 71.736.203</p> </td> </tr></tbody></table>
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA

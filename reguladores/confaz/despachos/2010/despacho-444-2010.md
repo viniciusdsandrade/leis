@@ -1,0 +1,66 @@
+---
+titulo: "Despacho nº 444, de 26 de agosto de 2010"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "444"
+data: 2010-08-26
+ementa: "Publica os Laudos de Análise Funcional – PAF – ECF Nºs."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2010/dp444_10"
+sha256_html_fonte: "7e33a2fdeabf16239485a23f6a28c59f4cea54266e983dda241b8133d30bab61"
+baixado_em: 2026-11-28
+---
+# Despacho nº 444, de 26 de agosto de 2010
+
+DESPACHO DO SECRETÁRIO-EXECUTIVO
+
+Em 26 de agosto de 2010
+
+· Publicadono DOU de 27.08.10.
+
+Publica os Laudos de Análise Funcional – PAF – ECF Nºs.
+
+**Nº 444** – **O Secretário Executivo do ConselhoNacional de Política Fazendária** – **CONFAZ,** em conformidade com odisposto na cláusula décima do Convênio ICMS 15/08 , de 4de abril de 2008, comunica que as empresas desenvolvedoras de ProgramaAplicativo Fiscal – PAF-ECF abaixo identificadas registraram nesta SecretariaExecutiva os seguintes laudos de análise funcional, nos quais não consta nãoconformidade, emitidos pelos órgãostécnicos credenciados pela Comissão Técnica Permanente do ICMS-COTEPE/ICMS, a seguir relacionados:
+
+1\. Escola Politécnica de Minas Gerais - POLIMIG
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Infocompany  Informática e Cia. Ltda      </p><p></p>            </td>   <td>    <p>           00.173.679/0001-10      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL4882010, nome: Icash, versão: 1.50,  código MD-5: 809FB20CA0CF59C85904BF3737E69399 *iCash1_50      </p><p></p>            </td>  </tr><tr><td>    <p>           Center  Informática Ltda      </p><p></p>            </td>   <td>    <p>           02.709.607/0001-70      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5022010, nome: Frente de Caixa  Center, versão: 2.3, código MD-5: 5764DE88504149F7FC185FB763EC40B4 *cf      </p><p></p>            </td>  </tr><tr><td>    <p>           Byte  Software e Serviços de Informática Ltda      </p><p></p>            </td>   <td>    <p>           65.143.109/0001-23      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5002010, nome: Byte ECF, versão:  10.0, código MD-5: FFF7FC7ED3551CD34675B656B04F6A8D *Caixa      </p><p></p>            </td>  </tr><tr><td>    <p>           Ronaldo  Pereira de Sousa      </p><p></p>            </td>   <td>    <p>           04.120.012/0001-00      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL4982010, nome: Empresa Advance  Frente de Caixa, versão: 3.00, código MD-5: 33C6524768D21465E3AB8988756AE0CA  *Caixa      </p><p></p>            </td>  </tr><tr><td>    <p>           Bematech  S.A      </p><p></p>            </td>   <td>    <p>           82.373.077/0001-71      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5052010, nome: Bematech Live,  versão: 1.1.0.0, código MD-5: 0352DC444343CBEDCB82B325DECBDB3E *PDVStandard      </p><p></p>            </td>  </tr><tr><td>    <p>           Profox  Informática Ltda      </p><p></p>            </td>   <td>    <p>           25.820.663/0001-83      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5082010, nome: Fronttag, versão:  3.0, código MD-5: 1a0ae97d3b850d171e0455916374bf19 *FrontTag      </p><p></p>            </td>  </tr><tr><td>    <p>           Techvision  Computadores Ltda      </p><p></p>            </td>   <td>    <p>           66.440.231/0001-24      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5072010, nome: Techvision Frente de  Vendas, versão: 2.0.0.1, código MD-5: 4B50B09656E30B9AC4507A170EF8C074  *Frente      </p><p></p>            </td>  </tr><tr><td>    <p>           Satélite  Informática Ltda      </p><p></p>            </td>   <td>    <p>           01.705.264/0001-03      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL5092010, nome: SAC- Sistema de  Administração Comercial, versão: 1.0, código MD-5:  5CBA46620EEB49BCBD12C87D6D8C1C9E *MenuPAFECF      </p><p></p>            </td>  </tr></table>
+
+2\. Fundação Instituto Nacional de telecomunicações –FINATEL
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Edil  System Ltda      </p><p></p>            </td>   <td>    <p>           04.244.426/0001-41      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número INA0742010, nome: Menuefc, versão:  1.4, código MD-5: eaec0ebe3e29d1c34f6114b0c4024068 *MENUECF      </p><p></p>            </td>  </tr><tr><td>    <p>           MS  Comércio de Produtos de Informática Ltda      </p><p></p>            </td>   <td>    <p>           07.258.025/0001-39      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número INA0732010, nome: Syntech PDV, versão:  1.0, código MD-5: 8f836a26ecb10efac987f2554f73a981 *Execut\SyntechPDV      </p><p></p>            </td>  </tr></table>
+
+3\. Universidade católica Dom Bosco – UDB
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Vector  Informática Ltda      </p><p></p>            </td>   <td>    <p>           00.070.596/0001-04      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UDB0192010, nome: SOLUTION – FRENTE DE  CAIXA, versão: 2.61, código MD-5: 04f3c321e9d94de63ed43bec630984ba      </p><p></p>            </td>  </tr></table>
+
+4\. Faculdade iDEZ – i10
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Linx  Sistemas e Consultoria Ltda      </p><p></p>            </td>   <td>    <p>           54.517.628/0001-98      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número i100062010, nome: PRISMA-PADRÃO,  versão: 7.20, código MD-5: 68954b310fcee56552fb804647be6044      </p><p></p>            </td>  </tr></table>
+
+5\. Sociedade Gioana de Cultura – UCG
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Hardsystem  Informática Ltda      </p><p></p>            </td>   <td>    <p>           04.366.409/0001-87      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UCG0122010, nome: HSPDV, versão: 3.0,  código MD-5: 7c7a95330c1167294ccc771817958625      </p><p></p>            </td>  </tr><tr><td>    <p>           REMSystem  Processamento de Dados Ltda      </p><p></p>            </td>   <td>    <p>           06.076.739/0001-63      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UCG0072010, nome: REMSystem, versão:  1.0, código MD-5: b224874dfd8d142838f113cd42eb6c64      </p><p></p>            </td>  </tr></table>
+
+6\. Universidade Veiga de Almeida – UVA
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Nextstep  Processamento de Dados e Serviços Auxiliares Administrativos Ltda. - ME      </p><p></p>            </td>   <td>    <p>           07.080.483/0001-20      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UVA0592010, nome: ProChef, versão:  v1.50.11, código MD-5: 4728df01ac9133d5dbf3fa1d95917a55      </p><p></p>            </td>  </tr></table>
+
+7\. Universidade Federal de Goiás – UFG
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Sistema  e Análise Ltda      </p><p></p>            </td>   <td>    <p>           05.526.356/0001-87      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UFG0122010, nome: PHARMACIE PAF-ECF,  versão: 10.1, código MD-5: d518e16490614ffef155ac8caed7077e*ps02exe      </p><p></p>            </td>  </tr></table>
+
+8\. Fundação Universidade Regional de Blumenau - FURB
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Ionics  Informática e Automação Ltda      </p><p></p>            </td>   <td>    <p>           81.361.644/0001-07      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0642010, nome: SSG PREMIUM, versão:  4.6, código MD-5: ff4296be05a81945e00f948b2c69e8f6      </p><p></p>            </td>  </tr><tr><td>    <p>           Ionics  Informática e Automação Ltda      </p><p></p>            </td>   <td>    <p>           81.361.644/0001-07      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0652010, nome: Sistema Super  Gerente - SSG, versão: 8.47, código MD-5: 775ef2fc46dc61885c89c7799571893a      </p><p></p>            </td>  </tr><tr><td>    <p>           Bmsoft  Serviços de Informática Ltda      </p><p></p>            </td>   <td>    <p>           08.511.951/0001-37      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0662010, nome: BMSOFT –  GERENCIAMENTO EMPRESARIAL, versão: 2.2.0.1, código MD-5:  5cf90aef8eb02c8caa6b83e35b1400ae      </p><p></p>            </td>  </tr><tr><td>    <p>           Kovalski  &amp; Kessler Ltda ME      </p><p></p>            </td>   <td>    <p>           05.758.838/0001-62      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0672010, nome: X4ecf, versão:  1.0.0.0, código MD-5: 50b941a740c1a35971b1491f04eee0a5      </p><p></p>            </td>  </tr></table>
+
+9\. Fundação Universitária do Desenvolvimento do Oeste -UNO
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Gilvany  Flavio Girard ME      </p><p></p>            </td>   <td>    <p>           04.202.217/0001-35      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número UNO0262010, nome: GSCOM ECF, versão:  2.0, código MD-5: 79bab92fb0fad67f6b5f4c3ee67848ee      </p><p></p>            </td>  </tr></table>
+
+10\. Pontifícia Universidade Católica do Rio Grande do Sul– PUCRS
+
+<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Tumelero  Materiais de Construção S.A      </p><p></p>            </td>   <td>    <p>           10.280.765/0001-86      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número PRS0582010, nome: SISTUCOM(Sistema  Tumelero Comercial), versão: V01.00.000-A, código MD-5:  9f6e5a605f471f77447ffcae4d7f3d1b      </p><p></p>            </td>  </tr><tr><td>    <p>           Wiebbelling  Kw Informática Ltda      </p><p></p>            </td>   <td>    <p>           03.995.946/0001-23      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número PRS0602010, nome: PosWM, versão: 2.5,  código MD-5: a7965f3bbf7f574c56a649015d99e53e      </p><p></p>            </td>  </tr></table>
+
+MANUEL DOS ANJOS MARQUES TEIXEIRA

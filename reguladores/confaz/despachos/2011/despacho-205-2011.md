@@ -1,0 +1,70 @@
+---
+titulo: "Despacho nº 205, de 10 de novembro de 2011"
+orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
+tipo: "Despacho"
+numero: "205"
+data: 2011-11-10
+ementa: "Publica os Laudos de Análise Funcional - PAF - ECF Nºs."
+revogada: null
+versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
+fonte: "https://www.confaz.fazenda.gov.br/legislacao/despacho/2011/dp205_11"
+sha256_html_fonte: "e093d17b6f5bc3960c6557fa0f98b17d1b229999543a15b2a6a1152c7cb7c245"
+baixado_em: 2026-11-28
+---
+# Despacho nº 205, de 10 de novembro de 2011
+
+DESPACHO DO SECRETÁRIO-EXECUTIVO
+
+Em 10 de Novembro de 2011
+
+· Publicadono DOU de 11.11.11.
+
+Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
+
+**Nº 205 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , em conformidade com o disposto na cláusuladécima do Convênio ICMS15/08 , de 4 de abril de 2008, comunica que as empresas desenvolvedoras dePrograma Aplicativo Fiscal – PAF-ECF abaixo identificadas registraram nestaSecretaria Executiva os seguintes laudos de análise funcional, nos quais nãoconsta não conformidade, emitidos pelos órgãos técnicos credenciados pela Comissão Técnica Permanente do ICMS-COTEPE/ICMS, a seguir relacionados:
+
+1 . EscolaPolitécnica de Minas Gerais - POLIMIG
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             A.  C. de S. Medeiros Serviços       </p><p></p>               </td>    <td>     <p>             04.556.929/0001-52       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4142011, nome: Frente caixa,  versão: 4.0.0.0, código MD-5:                              19D835309B0AAA163525F160283EAB34 *Caixa       </p><p></p>               </td>   </tr><tr><td>     <p>             TPA  Informática e Comércio Ltda       </p><p></p>               </td>    <td>     <p>             65.551.764/0001-10       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3912011, nome: TPAPDV, versão: 9.0,  código MD-5: 1a6ccb272f5bd5859fe67c5f09bfa5e6 *PDVTPA       </p><p></p>               </td>   </tr><tr><td>     <p>             TRS  Produçoes de Eventos e Informatica Ltda       </p><p></p>               </td>    <td>     <p>             08.194.726/0001-14       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4052011, nome: SIACPDV, versão:  1.0, código MD-5: 74176817E5A19F535A4B5A7E660036A0 *SIACPDV       </p><p></p>               </td>   </tr><tr><td>     <p>             Jose  Adolfo Fortes de Carvalho Júnior       </p><p></p>               </td>    <td>     <p>             13.732.354/0001-72       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4062011, nome: ConBitsPDV, versão:  1.0, código MD-5: 4EBFC81EB9D022362210D8190B234812 *PDV       </p><p></p>               </td>   </tr><tr><td>     <p>             Ronaldo  Pereira de Sousa       </p><p></p>               </td>    <td>     <p>             04.120.012/0001-00       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3572011, nome: EMPRESA ADVANCE  FRENTE DE LOJA, versão: 3.01, código MD-5:                              BE6392E15C27748BAFCA06D007CA661F *CAIXA       </p><p></p>               </td>   </tr><tr><td>     <p>             A G  Lemos       </p><p></p>               </td>    <td>     <p>             12.211.750/0001-91       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4012011, nome: SPDV APLICATIVO  GESTOR FISCAL, versão: 2.3, código MD-5: aa8202c80590c879dd3cf29d93fb893e  *SPdv       </p><p></p>               </td>   </tr><tr><td>     <p>             Enterprise  Sistema de Gestão Empresarial Ltda       </p><p></p>               </td>    <td>     <p>             07.214.037/0001-61       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4252011, nome: ESGE ECF, versão:  113, código MD-5: f0b82d51bfde9c6071bb488ab8d683ee *ESGE-ECF       </p><p></p>               </td>   </tr><tr><td>     <p>             R L  de Azevedo Filho ME       </p><p></p>               </td>    <td>     <p>             01.098.310/0001-53                              </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4042011, nome: Real PAF, versão:  1.0, código MD-5: BDF1811D95DB6AEF3D2FD8F9AD504698 *RealPAF       </p><p></p>               </td>   </tr><tr><td>     <p>             Bematech  S.A       </p><p></p>               </td>    <td>     <p>             82.373.077/0001-71       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3742011, nome: SmartEcf Home,  versão: 1.1.0.633, código MD-5: CD94AAB405460200C2A70F845EB176DC *SMARTECF       </p><p></p>               </td>   </tr><tr><td>     <p>             Micros  Fidelio do Brasil Ltda       </p><p></p>               </td>    <td>     <p>             02.693.253/0001-13       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4352011, nome: 3700 POS, versão: 5,  código MD-5:                              761d085705fe5ac863f7d260746def43 *PmsFscl.isl       </p><p></p>               </td>   </tr><tr><td>     <p>             Wellington  Ranilson da Silva Linhares       </p><p></p>               </td>    <td>     <p>             08.765.012/0001-19       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4272011, nome: Smart, versão: 2.0,  código MD-5:                              73F65B45FDCF41113696691ADE6AD5D0 *Smart       </p><p></p>               </td>   </tr></table>
+
+2\. Fundação Instituto Nacional de Telecomunicações –FINATEL
+
+<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>             CMNet  Soluções em Informática e Agência de Viagens e Turismo SA       </p><p></p>               </td>    <td>     <p>             08.097.717/0001-05       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0662011, nome: VISUAL HOTAL SPECIAL  - PDV, versão: 09.04.01, código MD-5: f704cbf0f8853eefed076ac391a0a100  *EXECUT\VhsPdv       </p><p></p>               </td>   </tr></table>
+
+3\. Faculdade Idez – i10
+
+<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Ricardo Eletro Divinopolis Ltda     </p>    </td>    <td>     <p>      64.282.601/0044-57     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  i100752011, nome: RE PDV, versão: 2.0.0.6, código MD-5:  f78ff00821c607ba35ff5ff81ff3074f     </p>    </td>   </tr><tr><td>     <p>      Carlos Saraiva Importação e Comércio Ltda     </p>    </td>    <td>     <p>      25.760.877/0072-03     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  i100762011, nome: CS PDV, versão: 2.0.0.6, código MD-5:  2cd3ff87e1fa4756f3132b0cd06ae4dd     </p>    </td>   </tr><tr><td>     <p>      Evron Consultoria em Administracao e Financas Ltda     </p>    </td>    <td>     <p>      07.783.011/0001-34     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  i100582011, nome: SysFrontPDV, versão: 4.00 Ver 0, código MD-5:  F38DA31AB2676192C125A5FC5894C9DB     </p>    </td>   </tr></table>
+
+4\. Instituto de Tecnologia do Paraná - TECPAR
+
+<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>             Indusoft  Sistemas de Informação Ltda       </p><p></p>               </td>    <td>     <p>             00.099.253/0001-64       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0242011, nome: I_2000_ECF, versão:  4.0, código MD-5: E7D82C1481BC2C17BE9097EBCECC8BDC       </p><p></p>               </td>   </tr></table>
+
+5\. Faculdades Integradas Espírito-Santenses – FAESA
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             DBM  Sistemas Ltda           </p>    </td>    <td>     <p>      32.397.531/0001-56     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FAE0382011, nome: Spalla Frente de Loja, versão: 6.11.0.2, código MD-5:  01A0EFAFA6595A76EEAA3735E8757696     </p>    </td>   </tr></table>
+
+6\. InstitutoFiladélfia de Londrina – IFL
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Produtec  Informatica Ltda       </p><p></p>               </td>    <td>     <p>             79.561.841.0001-28       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0242011, nome: MaxPDV, versão:  1.3.0, código MD-5: 07137f69654bdc0f9ebeed440858b96b       </p><p></p>               </td>   </tr><tr><td>     <p>             SS  Comp Sistemas de Informática Ltda       </p><p></p>               </td>    <td>     <p>             05.410.136/0001-93       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0402011, nome: SS Plus, versão:  6.0, código MD-5: 49d8ac5d8f36f6095f305aa1e95338c4       </p><p></p>               </td>   </tr></table>
+
+7\. FundaçãoVisconde de Cairu – FVC
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Carlos  Henrique Fagundes da Silva – Me       </p><p></p>               </td>    <td>     <p>             09.058.042/0001-58       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FVC0562011, nome: SERVEBEM, versão:  2.0, código MD-5: d55540f9e926459669c9f5218d8a876c       </p><p></p>               </td>   </tr></table>
+
+8\. InstitutoFederal de Educação, Ciência e Tecnologia da Paraíba – IFPB
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Infonext  Sistemas de Informatica Ltda       </p><p></p>               </td>    <td>     <p>             08.661.663/0001-69       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IPB0172011, nome: Orion_PDV, versão:  1.0, código MD-5: AA0230741FE7D4CFE0CB21C0378F7FE6       </p><p></p>               </td>   </tr></table>
+
+9\. Fundação Educacional Serra dos Órgãos – FESO
+
+<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Controplan Sistema de Informática Ltda     </p>    </td>    <td>     <p>      39.447.297/0001-73     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número FSO0442011,  nome: Caixa Expresso, versão: 1.2.41, código MD-5:  5a7c1a0e27d209d9d28597a16442191e     </p>    </td>   </tr></table>
+
+10\. Fundação Universidade Federal do Tocantins - UFT
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Marciley  Ferreira da Silva-ME       </p><p></p>               </td>    <td>     <p>             10.221.986/0001-83       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UFT0042011, nome: MAXDATA, versão:  2.0, código MD-5: c78bd3f1f319588fc4ce066b734a2558       </p><p></p>               </td>   </tr></table>
+
+11.Universidade Católica Dom Bosco – UDB
+
+<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Jocsan  Bezerra Santos - ME       </p><p></p>               </td>    <td>     <p>             05.864.986/0001-61       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UDB0242011, nome: SisECF, versão: 7.0,  código MD-5: 0FE2067E776FA11D9FB2E93556727456       </p><p></p>               </td>   </tr></table>
+
+MANUEL DOSANJOS MA RQUES TEIXEIRA
