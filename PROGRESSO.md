@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 01/12/2026 17:16:16 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 01/12/2026 17:19:50 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.522.722 documentos · 1.334.584 / ~11.773.477 nas séries com meta (11.3%) · 29.040 sem meta**
+**1.522.722 documentos · 1.339.517 / ~11.779.292 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -91,16 +91,16 @@ Planalto, Senado, Câmara e assembleias.
 
 Diários oficiais e portais de órgãos e tribunais.
 
-862.526 documentos · 693.709 / ~865.998 nas séries com meta (80.1%) · 16.059 sem meta
+862.526 documentos · 698.642 / ~871.813 nas séries com meta (80.1%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
-100.359 documentos · 89.486 / ~134.038 nas séries com meta (66.8%) · 5.940 sem meta
+100.359 documentos · 94.419 / ~139.853 nas séries com meta (67.5%) · 5.940 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | 🟦 | Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos | 75.842 | 115.238 | `reguladores/rfb` | RFB — Sijut (23 espécies normativas) e Diário Oficial da União |
-| ✅ | CONFAZ: convênios, protocolos e ajustes SINIEF | 16.933 | 12.000 | `reguladores/confaz` | Diário Oficial da União (in.gov.br) e portal oficial CONFAZ |
+| 🟦 | CONFAZ: convênios, protocolos, ajustes SINIEF, despachos e atos COTEPE | 16.933 | 17.815 | `reguladores/confaz` | portal oficial CONFAZ e Diário Oficial da União (in.gov.br) |
 | 🟦 | Tesouro Nacional: portarias e instruções | 466 | 2.000 | `reguladores/stn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Procuradoria-Geral da Fazenda Nacional | 255 | 1.500 | `reguladores/pgfn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | CARF: súmulas e resoluções | 76 | 300 | `reguladores/carf` | Diário Oficial da União (in.gov.br) |

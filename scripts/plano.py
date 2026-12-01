@@ -82,8 +82,12 @@ PLANO = [
     # ---------------------------------------------------------------------------- Tributário
     Item("Infralegal — tributário", "Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos",
          "reguladores/rfb", 115238, 2, "RFB — Sijut (23 espécies normativas) e Diário Oficial da União"),
-    Item("Infralegal — tributário", "CONFAZ: convênios, protocolos e ajustes SINIEF",
-         "reguladores/confaz", 12000, 2, "Diário Oficial da União (in.gov.br) e portal oficial CONFAZ"),
+    # meta: os 17.136 atos das cinco seções do mapa do site do portal no recorte (6.812 convênios, 3.239 protocolos,
+    # 840 ajustes SINIEF, 4.090 despachos e 2.155 atos COTEPE; o que o mapa repete, retifica à parte ou só anexa fica
+    # fora) mais os 679 atos que só vieram pelo DOU (atos declaratórios, atos COTEPE/PMPF, /MVA e 37 /ICMS que o portal
+    # não tem, resoluções, retificações e 1 portaria)
+    Item("Infralegal — tributário", "CONFAZ: convênios, protocolos, ajustes SINIEF, despachos e atos COTEPE",
+         "reguladores/confaz", 17815, 2, "portal oficial CONFAZ e Diário Oficial da União (in.gov.br)"),
     Item("Infralegal — tributário", "Tesouro Nacional: portarias e instruções",
          "reguladores/stn", 2000, 2, "Diário Oficial da União (in.gov.br)"),
     Item("Infralegal — tributário", "Procuradoria-Geral da Fazenda Nacional",
