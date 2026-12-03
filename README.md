@@ -112,6 +112,7 @@ Contribuições de outras pessoas, revisadas, ajustadas ao padrão do acervo e i
 constituicao.md                      Constituição Federal de 1988 (texto compilado do Planalto)
 federal/<tipo>/AAAA/*.md             legislação federal, de 1822 a hoje
 estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
+estaduais/PR/cadastros-repetidos.json  números do Paraná com mais de um registro na fonte (só os agrupa)
 reguladores/<orgao>/<tipo>/          atos infralegais federais (CONTRAN, ANVISA, RFB, CMN...)
 jurisprudencia/<tribunal>/           súmulas, temas vinculantes e controle concentrado
 tratados/                            tratados internacionais internalizados
