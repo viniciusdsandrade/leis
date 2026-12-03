@@ -205,7 +205,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | --- | --- | --- |
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
 | Federal | Dados abertos do Senado (índice) e normas.leg.br (texto) | compilado vigente quando existe; senão, a publicação original |
-| AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST) | PDF anexado, com OCR quando escaneado |
+| AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado |
 | AP | e-Legis da Assembleia | texto integral em PDF e Constituição consolidada |
 | BA | Portal de Legislação (Casa Civil) | HTML |
 | CE | BELT (Banco Eletrônico de Leis Temáticas) | HTML |
@@ -300,9 +300,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | O quê | Por quê |
 | --- | --- |
 | **PR**: 19 atos retidos; leis ordinárias de junho de 1954 | o que o índice da fonte lista está no acervo: decretos (1988 a 2026 e os 10 anteriores, de 1894 a 1987), portarias, resoluções, leis ordinárias e complementares, emendas e a Constituição (ver a frente Paraná no balanço acima); `scripts/estados/pr.py` coleta a 0,2 req/s e para quando o servidor recusa (teto de cerca de 15 req/min); dos 19 retidos em `estaduais/PR/_falhas.jsonl`, 10 têm o anexo vazio na fonte e 2 não têm texto (os 12 pedidos de novo em 03/12/2026, com a mesma resposta), e 7 trazem a epígrafe desmentida pela publicação, pela listagem ou pelo fecho; a fonte não entrega a listagem de junho de 1954 das leis ordinárias, e os atos desse mês ficam fora do índice |
-| **RJ**: nada coletado | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
-| **AC**: só até 2009 | limite do SAPL da Assembleia |
-| **TO**: a partir de 2020 | limite do SAPL da Assembleia |
+| **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
 | **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
 | **RS**: 5.569 leis antigas | estão no índice, mas a página de texto responde "NORMA SEM TEXTO": nunca foram digitalizadas |
 | **ES e SE**: 311 e 411 normas | o servidor da Assembleia derruba a conexão nessas normas, de forma consistente |
