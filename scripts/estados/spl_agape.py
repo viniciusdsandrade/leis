@@ -19,6 +19,7 @@ e diferença no alcance do tachado.
     python3 -I scripts/estados/spl_agape.py ES|SE [--tipos 2,3,4] [--anos 1983-1990] [--max N] [--rps 1] [--so-cache]
 """
 import argparse
+import base64
 import collections
 import concurrent.futures
 import datetime as dt
@@ -68,7 +69,7 @@ CONFIG = {  # tipo na fonte -> (pasta, nome, prefixos do nome do arquivo na font
             "2": ("emendas-constitucionais", "Emenda Constitucional", ["EC", "E"], EMENDA),
             "3": ("leis-complementares", "Lei Complementar", ["C", "LC"], "LEI COMPLEMENTAR"),
             "4": ("leis-ordinarias", "Lei Ordinária", ["L", "LEI"], LEI),
-            "7": ("decretos-lei", "Decreto-Lei", ["DL"], "DECRETO[ -]LEI"),
+            "7": ("decretos-lei", "Decreto-Lei", ["DL"], "DECRETO[ –-]LEI"),
             "8": ("leis-delegadas", "Lei Delegada", ["LD"], "LEI DELEGADA"),
             "6": ("resolucoes", "Resolução", ["RES", "R"], "RESOLUÇÃO"),
         },
@@ -130,12 +131,23 @@ BRASOES = {
     "f0cf4525ed375c2d9f297f36f743a728445eb8a8c2924e768ed5d60cf20164ac",
     "f439cd73ac5864486b805e52ef0db632b8e3a9d80579d499d84b5ee9eb6acd26",
     "f6dd75fe77c5ded4dfa9cebd5eea16121e17a6a6280205f0289349b25d9dc4a8",
+    "4524313f9999080f9307196b160c7030d670233e8def2a48dd10828796e48ba0",
+    "8f171de3008caedcff5e09ef9cf06aa64c9e0f3d6e7dd53b22a6e66c679fd94a",
+    "5c687a550d88af63272428b0d09145de904e221249416da05fcbef5825b745e1",
+    "e1b2e09da9916eff8f5d8acedba4cd8f859a624a0c5c7109f0f35d38b4172833",  # retângulo em branco, de 4 por 19 pontos
+    "242f99ed4ce5b09856455f31b42439bfbb32a1e36ab59c4563622dcf9a8905e5",
+    "4aeeaa5652d28d3981630f8116ca919d9d9758ddd6d7222a12a4984bd14ca6b9",
+    "4c18a265e40655d1fbcb0b2e1a98e97623e60ef504ac14fc97873e6cb4e9a9cd",
+    "f8453433edc6ac5fecbd613a7cbe05be925c7f4989b058ae34fe122e5e5812e5",
+    "fb267c3517dcc887206a9837040a1b1c8fdf8304eb10684fcc702165899c470e",
+    "fd6f685e0a9109c45499fa9c3056ed61051f729e9dd939af7659cb58869f5a4b",
 }
 FECHO = re.compile(r"(?:Pal[áa]cio|Plen[áa]rio|Sala das Sess[õo]es|Vit[óo]ria|Aracaju)\b.{0,80}?\b(\d{1,2})[º°o]? de ([a-zç]+) de (\d{4})", re.I)
 NAO_REPRESENTADO = re.compile(r"<(ol|object|embed|iframe|svg|canvas|input|select|textarea|math|pre)\b", re.I)
 CONTROLE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x80-\x9f\ufffd]")
 COMENTARIO = re.compile(r"<!--.*?-->", re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
+ITALICO = re.compile(r"</?(?:i|em)\b[^>]*>", re.I)
 TABELA_INTERNA = re.compile(r"<table\b(?:(?!<table\b).)*?</table>", re.S | re.I)
 
 
@@ -414,6 +426,13 @@ def tachado_do_markdown(md):
     return so_letras(htmllib.unescape(re.sub(r"<[^>]+>", "", "".join(a or b for a, b in trechos))))
 
 
+def sha_dos_bytes(em_base64):
+    try:
+        return hashlib.sha256(base64.b64decode(em_base64, validate=False)).hexdigest()
+    except ValueError:
+        return ""
+
+
 def converter(html, url, sha_da_imagem):
     """HTML da fonte -> Markdown, com as travas do cabeçalho deste módulo."""
     if CONTROLE.search(html):
@@ -423,10 +442,16 @@ def converter(html, url, sha_da_imagem):
     for img in IMAGEM.findall(corpo):
         src = re.search(r"""\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", img, re.I)
         endereco = urllib.parse.urljoin(url, htmllib.unescape(next((g for g in src.groups() if g), "")).strip()) if src else ""
-        if not endereco.startswith("http"):
+        if embutida := re.match(r"data:image/[\w.+-]+;base64,", endereco):
+            sha = sha_dos_bytes(endereco[embutida.end():])
+        elif endereco.startswith("http"):
+            sha = sha_da_imagem(urllib.parse.quote(endereco, safe=":/%?&=#"))
+        else:
             raise Retida("imagem sem endereço público no corpo: " + endereco[:80])
-        if sha_da_imagem(urllib.parse.quote(endereco, safe=":/%?&=#")) not in BRASOES:
-            raise Retida("imagem no corpo que não é o brasão: " + endereco)
+        if sha is None and endereco.endswith("/brasao.png"):
+            continue  # a página aponta para um brasão que o site não tem: ninguém o vê
+        if sha not in BRASOES:
+            raise Retida("imagem no corpo que não é o brasão: " + endereco[:200])
     if m := NAO_REPRESENTADO.search(corpo):
         raise Retida(f"marcação que o Markdown não representa: {m[1].lower()}")
     tachado, oculto = marcado_na_fonte(html)
@@ -436,16 +461,19 @@ def converter(html, url, sha_da_imagem):
     if usadas & classes_tachadas(html):
         raise Retida("tachado por classe de CSS")
     html = IMAGEM.sub("", html)
-    try:
-        md = html_para_md(desmontar_leiaute(html))
-    except ValueError as e:
-        raise Retida(f"conversão do corpo: {e}") from e
+    for fragmento in (html, ITALICO.sub("", html)):  # o itálico aninhado no negrito nem sempre tem forma em Markdown
+        try:
+            md = html_para_md(desmontar_leiaute(fragmento))
+        except ValueError as e:
+            raise Retida(f"conversão do corpo: {e}") from e
+        conta = comparar_fidelidade(html, md, md)
+        if (conta["texto_visivel_md_igual_fonte_apos_formato_heading_comprovado"]
+                and conta["numeros_sinais_moedas_percentuais_iguais_fonte"]):
+            break
+    else:
+        raise Retida("conversão do corpo: o texto do Markdown difere do texto da página")
     if len(so_letras(md)) < 40:
         raise Retida("texto vazio")
-    conta = comparar_fidelidade(html, md, md)
-    if not (conta["texto_visivel_md_igual_fonte_apos_formato_heading_comprovado"]
-            and conta["numeros_sinais_moedas_percentuais_iguais_fonte"]):
-        raise Retida("conversão do corpo: o texto do Markdown difere do texto da página")
     if tachado_do_markdown(md) != tachado:
         raise Retida("conversão do corpo: o alcance do tachado difere do da página")
     return md
@@ -455,8 +483,8 @@ def epigrafe_de(md, it, comeco):
     """A linha da epígrafe da norma; retém a que traz o texto de outra."""
     if not comeco:
         return ""
-    numero = "[. ]?".join(re.escape(c) for c in it["numero"])  # "8.258" e, em alguns textos, "8 258"
-    regex = re.compile(rf"{comeco}[ ,]*(?:ESTADUAL )?N[º°ªo.\s]*0*{numero}(?![\d.]*\d)", re.I)
+    numero = "[. -]?".join(re.findall(r"[^\W_]", it["numero"]))  # "8.258", "8 258" e, com letra, "8.435-A" ou "8.435A"
+    regex = re.compile(rf"{comeco}[ ,]*(?:ESTADUAL )?(?:N[º°ªo.\s]*)?0*{numero}(?![\d.]*\d)(?!-?[A-Z]\b)", re.I)
     for ln in [ln for ln in md.splitlines() if ln.strip()][:16]:
         ln = " ".join(re.sub(r"[*\\#~]", "", ln).split())
         if regex.match(ln):
