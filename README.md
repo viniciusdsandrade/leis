@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.550.407 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.550.419 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.143 | 91,9% |
+| 1 | Legislação federal e leis estaduais | 532.155 | 91,9% |
 | 2 | Infralegal e jurisprudência | 884.146 | 80,3% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.550.407** | |
+| | **Total** | **1.550.419** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -220,7 +220,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | PE | Alepe Legis | texto atualizado quando existe |
 | PR | Sistema Estadual de Legislação (Casa Civil, `legislacao.pr.gov.br`) | texto compilado; Constituição, leis ordinárias (1822 a 2026), leis complementares (1972 a 2026), emendas constitucionais (1993 a 2026), decretos (1988 a 2026 e 10 de 1894 a 1987), resoluções (1995 a 2026) e portarias (1992 a 2026) no acervo; o anexo em PDF com camada textual, em Word ou em LibreOffice entra transcrito no fim do ato |
 | RJ | Legislação Estadual da ALERJ (Lotus Notes) | ver pendências |
-| RN | Assembleia Legislativa | PDF, acervo a partir de 1994 |
+| RN | Assembleia Legislativa | PDF; leis ordinárias a partir de 1994 e complementares a partir de 1971 |
 | RS | Sistema LEGIS da Assembleia; Constituição no portal do DAL | PDF nas recentes, HTML nas antigas |
 | SC | Legislação SC (ALESC) | texto anotado |
 | SP | ALESP (dados abertos, API e repositório de textos) | texto atualizado quando existe |
@@ -303,7 +303,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | --- | --- |
 | **PR**: 19 atos retidos; leis ordinárias de junho de 1954 | o que o índice da fonte lista está no acervo: decretos (1988 a 2026 e os 10 anteriores, de 1894 a 1987), portarias, resoluções, leis ordinárias e complementares, emendas e a Constituição (ver a frente Paraná no balanço acima); `scripts/estados/pr.py` coleta a 0,2 req/s e para quando o servidor recusa (teto de cerca de 15 req/min); dos 19 retidos em `estaduais/PR/_falhas.jsonl`, 10 têm o anexo vazio na fonte e 2 não têm texto (os 12 pedidos de novo em 03/12/2026, com a mesma resposta), e 7 trazem a epígrafe desmentida pela publicação, pela listagem ou pelo fecho; a fonte não entrega a listagem de junho de 1954 das leis ordinárias, e os atos desse mês ficam fora do índice |
 | **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
-| **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
+| **RN**: leis ordinárias a partir de 1994, menos 1.401 atos | o acervo da Assembleia não tem PDF anterior, e o de 1.401 atos da listagem, quase todos de 1999 a 2010, dá 404 ([`_falhas.jsonl`](estaduais/RN/_falhas.jsonl)) |
 | **RS**: 14.129 decretos, 9.182 decretos legislativos, 5.566 leis, 631 resoluções e 2 emendas antigas sem texto, e 50 atos retidos | os sem texto estão no índice, mas a página responde "NORMA SEM TEXTO": nunca foram digitalizados; dos retidos em `estaduais/RS/_falhas.jsonl`, 45 trazem o texto de outro ato, 3 não abrem e 2 têm o campo do texto sem fecho na página; 208 atos entraram sem as figuras, registradas como pendência |
 | **ES**: 459 das 28.673 normas que a Assembleia lista | retidas em [`estaduais/ES/_falhas.jsonl`](estaduais/ES/_falhas.jsonl): 256 sem texto na fonte (202 decretos legislativos, 29 leis delegadas, 15 resoluções e 10 leis), 114 em que o texto ligado traz o número ou a espécie de outra norma, 49 que repetem o texto de outro código com a mesma espécie, número e ano, 29 não emitidas, segundo a própria fonte, 6 em PDF que não se lê com segurança, 3 com data que não confere e 2 em arquivo `.mht` que o site não entrega |
 | **SE**: 5 das 12.519 normas que a Assembleia lista | retidas em [`estaduais/SE/_falhas.jsonl`](estaduais/SE/_falhas.jsonl): a página do Decreto-Lei 436/1970 traz a epígrafe do 435, a da Resolução 17/1968 a da 12 e a da Resolução 2-A/1947 a da 2; a Lei 5.852/2006 e a Resolução 2/2003 têm no corpo imagem que o site não entrega |
