@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 13 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "13 - 1"
-data: ""
+data: 1978-01-25
 ano: "1978"
 ementa: "NOMEAR, de acordo com o § 2º do art 104 da Emenda Constitucional nº 01 de 29.10.69 e Lei nº 4608 de 23.03.76, Josinete Maria da Costa Lima, para exercer o cargo em Comissão de “SECRETÁRIA DE MEMBRO DE MESA DIRETORA”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, a partir de 01.02.78."
 versao_texto: "PDF do Banco de Leis da ALEPA"

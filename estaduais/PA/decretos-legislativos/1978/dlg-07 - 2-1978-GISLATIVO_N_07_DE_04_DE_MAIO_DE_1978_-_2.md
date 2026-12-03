@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 07 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "07 - 2"
-data: ""
+data: 1978-05-04
 ano: "1978"
 ementa: "Aprova o Contrato de Empréstimo celebrado entre o B.N.H. e a COHAB-PA, tendo como Fiador o Coobrigado o Estado do Pará, no valor de Cr$ 6.101.476,15. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

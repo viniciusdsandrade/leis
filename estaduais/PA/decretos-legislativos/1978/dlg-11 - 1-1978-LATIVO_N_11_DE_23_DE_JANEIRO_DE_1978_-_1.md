@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 11 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "11 - 1"
-data: ""
+data: 1978-01-23
 ano: "1978"
 ementa: "CONCEDER, ao funcionário José Araújo de Figueiredo, ocupante do cargo de “CONSULTOR TÉCNICO LEGISLATIVO”, do Quadro Geral de Pessoal desta Assembléia Legislativa do Estado do Pará, dois (2) meses de Licença Especial, de conformidade com o art. 117 da Lei 749, de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 12.01 a 12.03.78. Decênio de 1960 a 1970."
 versao_texto: "PDF do Banco de Leis da ALEPA"

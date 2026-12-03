@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 09 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "09 - 1"
-data: ""
+data: 1978-01-19
 ano: "1978"
 ementa: "CONCEDER, à funcionária, MARIA DO SOCORRO ARAÚJO COLARES, ocupante do cargo em Comissão de “Oficial de Liderança” do Quadro Geral de Pessoal desta Assembléia Legislativa, trinta (30) dias de licença para tratamento de saúde, de conformidade com o art.98 da Lei 749, de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 02 a 31.01.78"
 versao_texto: "PDF do Banco de Leis da ALEPA"

@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 MESES = {m: i + 1 for i, m in enumerate(
     "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split())}
-MESES.update({"marco": 3, "setembro": 9})
+MESES.update({"marco": 3, "setembro": 9, "agôsto": 8})
 
 # os tipos infralegais entraram com o acervo do Diário Oficial: a epígrafe de uma resolução ou
 # de uma portaria tem a mesma forma da de uma lei ("RESOLUÇÃO ANM Nº 249, DE 13 DE OUTUBRO DE 2026")

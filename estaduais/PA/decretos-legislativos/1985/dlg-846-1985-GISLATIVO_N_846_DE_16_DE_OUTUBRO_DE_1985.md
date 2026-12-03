@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 846, de 1985"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "846"
-data: ""
+data: 1985-10-16
 ano: "1985"
 ementa: "NOMEAR, de acordo com o § 2º do art. 104 da Emenda Constitucional nº 01 de 29.10.69 e Lei nº 5.207 de 18.12.84 e Resolução nº 05/85 de 07.01.85, e ainda, item II do § 1º do art. 16 da Lei nº 7.332 de 01.07.85 publicada no Diário Oficial da União nº 123 de 02.07.85, a Sra. MARIA CELESTE GUERREIRO PEREIRA, para ocupar o cargo de provimento em comissão de “Assistente de gabinete Parlamentar” do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, a partir de 01 de novembro de 1985"
 versao_texto: "PDF do Banco de Leis da ALEPA"

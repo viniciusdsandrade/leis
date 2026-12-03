@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 01, de 1970"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "01"
-data: ""
+data: 1970-04-09
 ano: "1970"
 ementa: "Aprova as contas do Governador ALACID DA SILVA NUNES, referentes ao exercício de 1967 e autoriza a concessão do Alvará de Quitação."
 versao_texto: "PDF do Banco de Leis da ALEPA"

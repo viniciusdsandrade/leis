@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 12 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "12 - 1"
-data: ""
+data: 1974-03-08
 ano: "1974"
 ementa: "Conceder, à funcionária Nair Araújo de Almeida, ocupante do cargo de “Oficial Escriturário”, desta Assembleia Legislativa, vinte (20) dias de licença para tratamento de sua genitora, de conformidade com o art. 105 da Lei 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 25.01.74 a 13.02.74, (Laudo Médico n. 203)."
 versao_texto: "PDF do Banco de Leis da ALEPA"

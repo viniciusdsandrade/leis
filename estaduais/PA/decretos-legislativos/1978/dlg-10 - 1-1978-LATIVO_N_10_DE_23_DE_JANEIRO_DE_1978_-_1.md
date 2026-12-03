@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 10 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "10 - 1"
-data: ""
+data: 1978-01-23
 ano: "1978"
 ementa: "CONCEDER, à funcionária Elizabeth Assunção Barral Silva, ocupante do cargo de “SECRETÁRIO DE COMISSÃO TÉCNICA”, do Quadro Geral de Pessoal desta Assembléia Legislativa, trinta (30) dias de licença para tratamento de saúde, de conformidade com o art. 98 da Lei 749, de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 23.01 a 21.02.78."
 versao_texto: "PDF do Banco de Leis da ALEPA"

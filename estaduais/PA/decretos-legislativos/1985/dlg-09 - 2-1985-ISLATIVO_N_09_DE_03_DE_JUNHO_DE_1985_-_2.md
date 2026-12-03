@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 09 - 2, de 1985"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "09 - 2"
-data: ""
+data: 1985-06-03
 ano: "1985"
 ementa: "Concede licença ao Vice-Governador do Estado, para se ausentar do País. *Decreto com numeração repetida, porém, com assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 13 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "13 - 1"
-data: ""
+data: 1974-03-08
 ano: "1974"
 ementa: "Conceder, à funcionária Dulcicléa Feitosa Pereira, ocupante do cargo de “Assessor Legislativo”, desta Assembleia Legislativa, sessenta (60) dias de licença para tratamento de saúde de conformidade com o art. 98 da Lei 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 06.02 a 06.04.74."
 versao_texto: "PDF do Banco de Leis da ALEPA"

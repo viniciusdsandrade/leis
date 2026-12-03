@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 02 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "02 - 2"
-data: ""
+data: 1978-03-15
 ano: "1978"
 ementa: "Concede Título Honorífico de “CIDADÃO DO ESTADO DO PARÁ”, ao General EUCLIDES DE OLIVEIRA FIGUEIREDO FILHO. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

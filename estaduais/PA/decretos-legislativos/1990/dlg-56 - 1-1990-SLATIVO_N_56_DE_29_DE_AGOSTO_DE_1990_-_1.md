@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 56 - 1, de 1990"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "56 - 1"
-data: ""
+data: 1990-08-29
 ano: "1990"
 ementa: "NOMEAR, o Sr. PAULO ROBERTO GARCIA BARBOSA para o cargo de provimento em comissão de \"Auxiliar de Gabinete Parlamentar\", PL.DAS.2, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, de acordo com o Art. 34, § 1º, da Constituição Estadual em vigor e Art. 12, III, da Lei nº 749, de 24 de dezembro de 1953, a partir de 1º de setembro de 1990. * Este Decreto Legislativo possui numeração repetida, porém, tratam de assuntos diversos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

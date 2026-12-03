@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 05 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "05 - 2"
-data: ""
+data: 1978-04-11
 ano: "1978"
 ementa: "Concede Titulo Honorifico de “Post-Mortem”, de Honra ao Mérito ao Professor Doutor Raymundo Avertano Barreto da Rocha, e dá outras providências. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

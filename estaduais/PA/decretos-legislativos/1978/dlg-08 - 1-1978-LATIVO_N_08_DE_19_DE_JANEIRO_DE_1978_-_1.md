@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 08 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "08 - 1"
-data: ""
+data: 1978-01-19
 ano: "1978"
 ementa: "CONCEDER, ao funcionário, ANTONIO LOPES DO NASCIMENTO, ocupante do cargo de “Auxiliar de Portaria”, do Quadro Geral de Pessoal desta Assembléia Legislativa, dezenove (19) dias de licença para tratamento de saúde, de conformidade com o art. 98 da Lei 749, de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios). A partir de 02 a 20.01.78."
 versao_texto: "PDF do Banco de Leis da ALEPA"

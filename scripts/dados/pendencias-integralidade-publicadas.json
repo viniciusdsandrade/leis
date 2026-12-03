@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-01",
+  "data": "2026-12-03",
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
@@ -627136,6 +627136,126 @@
         "epigrafe_da_pagina": "LEI Nº 1.634, DE 29 DE MARÇO DE 2012",
         "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
         "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/1969/lei-2994-1969.md",
+      "sha256_md": "dc2a0f7105b7cfcea066906b79ae4df921990b102eee7d0e5179b47c795b8034",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 2990, DE 14 DE OUTUBRO DE 1969\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_2994",
+        "epigrafe_da_pagina": "LEI Nº 2990, DE 14 DE OUTUBRO DE 1969",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/1970/lei-3110-1970.md",
+      "sha256_md": "4146f96952d587e7e4634afa6016c4c4e1c438c22ef5f970535597b9abb71bdc",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 3109 DE 28 DE DEZEMBRO DE 1970\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_3110",
+        "epigrafe_da_pagina": "LEI Nº 3109 DE 28 DE DEZEMBRO DE 1970",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/1987/lei-4808-1987.md",
+      "sha256_md": "e0c8ce6c0d1debae4629280f28a2723110ddb9441dc5747bbd66592f6a67c45b",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 4.807, DE 24 DE SETEMBRO DE 1987\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_4808",
+        "epigrafe_da_pagina": "LEI Nº 4.807, DE 24 DE SETEMBRO DE 1987",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/1987/lei-4823-1987.md",
+      "sha256_md": "3ab6b1eae995b94802fb886dfb857a0ea3558bb91d1f9cbcf47fbe8ac53af833",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 4.822, DE 19 DE NOVEMBRO DE 1987\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_4823",
+        "epigrafe_da_pagina": "LEI Nº 4.822, DE 19 DE NOVEMBRO DE 1987",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/1998/lei-7070-1998.md",
+      "sha256_md": "9d7db8b34e6d66732c1a363a1f40786e56a061fb74dc8276c96aebf6d75faeda",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 7.170 DE 10 DE JUNHO DE 1998\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7070",
+        "epigrafe_da_pagina": "LEI Nº 7.170 DE 10 DE JUNHO DE 1998",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2010/lei-9133-2010.md",
+      "sha256_md": "18d673225180a4542dd39a3e832dd840af5a693310430405344b998d1539bb99",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 9.132, DE 24 DE MARÇO DE 2010\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9133",
+        "epigrafe_da_pagina": "LEI Nº 9.132, DE 24 DE MARÇO DE 2010",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2012/lei-9668-2012.md",
+      "sha256_md": "52a4d54316b8e0f58fcb4cc780db6d01e91271c3dfc3e2235854c6c65cc1e86d",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 9.698, DE 28 DE SETEMBRO DE 2012\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9668",
+        "epigrafe_da_pagina": "LEI Nº 9.698, DE 28 DE SETEMBRO DE 2012.",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2012/lei-9669-2012.md",
+      "sha256_md": "7a31f8b78426d8bd0025d8d936c8c30b8024fd9c4d59dda3e8d923ba208d87a5",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 9.699, DE 28 DE SETEMBRO DE 2012\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9669",
+        "epigrafe_da_pagina": "LEI Nº 9.699, DE 28 DE SETEMBRO DE 2012.",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2024/lei-12215-2024.md",
+      "sha256_md": "f1693fd882aaf489e8afcc5bca883cf3bf0dae5320736a1a6c8cfb62e95453fa",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 12.214, DE 1º DE MARÇO DE 2024\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12215",
+        "epigrafe_da_pagina": "LEI Nº 12.214, DE 1º DE MARÇO DE 2024. Estabelece diretrizes para a criação da Política Estadual de enfrentamento ao assédio sexual à mulher e outras violências no âmbito das Instituições de Ensino Superior, públicas e privadas, no Estado do Maranhão.",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2024/lei-12293-2024.md",
+      "sha256_md": "0d30ad002d215339e80fbd5228a8696e643357709d8c989b9e7185e281d98abb",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 12.292, DE 28 DE MAIO DE 2024\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12293",
+        "epigrafe_da_pagina": "LEI Nº 12.292, DE 28 DE MAIO DE 2024. Declara Patrimônio Cultural Imaterial do Estado do Maranhão, o Festejo de Santo Inácio de Loyola.",
+        "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
+        "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
       }
     }
   ]

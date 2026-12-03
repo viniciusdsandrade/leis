@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 89 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "89 - 1"
-data: ""
+data: 1974-10-17
 ano: "1974"
 ementa: "NOMEAR, em caráter efetivo Leoni Mélo e Silva, para o cargo de “Taquigrafo Parlamentar” classe “A”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado, de acordo com § I do art. 104 da Constituição do Estado e art. 12, ítem II da Lei 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), combinado com as Leis nºs 4.439, de 12.12.72, Lei 4.524 de 05.07.74 e ainda Resolução nºs. 15/74. *Legislação com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"
