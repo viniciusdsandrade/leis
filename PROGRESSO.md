@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 02/12/2026 23:40:22 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 02/12/2026 23:45:24 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.534.725 documentos · 1.339.517 / ~11.779.292 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.534.725 documentos · 1.339.517 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -14,7 +14,7 @@ Há 20.650 pendências de integralidade registradas em [registro auditável](scr
 
 Planalto, Senado, Câmara e assembleias.
 
-531.423 documentos · 525.083 / ~574.766 nas séries com meta (91.4%) · 0 sem meta
+531.423 documentos · 525.083 / ~570.766 nas séries com meta (92.0%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -63,15 +63,17 @@ Planalto, Senado, Câmara e assembleias.
 
 ### Tratados internacionais
 
-161 documentos · 150 / ~5.680 nas séries com meta (2.6%) · 0 sem meta
+3.091 documentos · 3.080 / ~5.680 nas séries com meta (54.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ⬜️ | Decretos de promulgação de tratados | 0 | 4.000 | `tratados/decretos` | Concórdia/MRE + Planalto |
+| 🟦 | Decretos de promulgação de tratados | 2.930 | 4.000 | `tratados/decretos-de-promulgacao.json` | normas.leg.br + Planalto |
 | 🟦 | Tratados de direitos humanos (status constitucional/supralegal) | 12 | 40 | `tratados/direitos-humanos` | MRE + Planalto |
 | 🟦 | Convenções da OIT ratificadas | 98 | 100 | `tratados/oit` | ilo.org + MTE |
 | ✅ | Acordos de bitributação | 51 | 40 | `tratados/bitributacao` | RFB |
 | ⬜️ | Normas do Mercosul internalizadas | 0 | 1.500 | `tratados/mercosul` | mercosur.int |
+
+Decretos de promulgação de tratados: contados por esse índice, porque os arquivos ficam na pasta de outra série e já contam lá. Entram no resumo deste setor e não nos totais da fase e do acervo.
 
 ### Leis estaduais e distritais
 

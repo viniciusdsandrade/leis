@@ -16,10 +16,20 @@ oficial, com duplicatas e recortes identificados.
 `caminho` é relativo à raiz do repositório, aceita `*` (um nível) para varrer as 27 unidades
 federativas ou os municípios, e aceita vários caminhos separados por vírgula quando um mesmo item
 reúne pastas que as fontes distinguem (lei promulgada e lei constitucional, por exemplo).
+
+Um `caminho` terminado em `.json` é um índice (`{"decretos": [{"path": ...}, ...]}`) de arquivos que estão na pasta de
+outro item: a linha do item e o setor dele contam esses arquivos, e os totais da fase e do acervo, que já os têm pelo
+outro item, não os contam de novo.
 """
 import collections
 
 Item = collections.namedtuple("Item", "setor nome caminho meta fase fonte")
+
+
+def por_indice(item):
+    """O item conta, pelo índice, arquivos que ficam na pasta de outro item."""
+    return item.caminho.endswith(".json")
+
 
 # As fases organizam a coleta por escopo e fontes disponíveis.
 FASES = {
@@ -70,8 +80,9 @@ PLANO = [
          "federal/regulamentos", 20, 1, "Planalto"),
 
     # ------------------------------------------------------------------ Tratados internacionais
-    Item("Tratados internacionais", "Decretos de promulgação de tratados", "tratados/decretos", 4000, 1,
-         "Concórdia/MRE + Planalto"),
+    # os decretos de promulgação ficam em federal/decretos; o índice (scripts/indice_promulgacoes.py) os aponta
+    Item("Tratados internacionais", "Decretos de promulgação de tratados", "tratados/decretos-de-promulgacao.json", 4000, 1,
+         "normas.leg.br + Planalto"),
     Item("Tratados internacionais", "Tratados de direitos humanos (status constitucional/supralegal)",
          "tratados/direitos-humanos", 40, 1, "MRE + Planalto"),
     Item("Tratados internacionais", "Convenções da OIT ratificadas", "tratados/oit", 100, 1, "ilo.org + MTE"),
