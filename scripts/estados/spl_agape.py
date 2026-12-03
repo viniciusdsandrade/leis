@@ -8,12 +8,15 @@ a listagem do ano. Ano sem cartão, página incompleta no meio da lista e códig
 pede de novo.
 
 Texto: o arquivo `/Arquivo/Documents/legislacao/html/...` que a página da norma (`norma.aspx?id=N`) liga; sem ligação
-nenhuma, o nome pelo padrão `<prefixo><número><ano>.html`. É HTML do Word, com a redação anterior tachada.
+nenhuma, o nome pelo padrão `<prefixo><número><ano>.html`. É HTML do Word, com a redação anterior tachada. Os decretos
+legislativos e as resoluções desde 2018 só têm o arquivo: PDF feito do Word e assinado digitalmente (`pdf_com_carimbo`), DOC
+ou DOCX (`word_fiel`).
 
-Travas, todas com o motivo em `estaduais/<UF>/_falhas.jsonl`: norma sem texto em HTML, caractere que a decodificação não
-reconhece, imagem que não é o brasão, recurso que o Markdown não representa (lista numerada, objeto), trecho oculto,
-epígrafe de outra norma, diferença entre o texto visível da fonte e o do Markdown (letras, números, sinais e pontuação)
-e diferença no alcance do tachado.
+Travas, todas com o motivo em `estaduais/<UF>/_falhas.jsonl`: norma sem texto, caractere que a decodificação não reconhece,
+recurso que o Markdown não representa (lista numerada, objeto), trecho oculto, epígrafe de outra norma, data fora do ano,
+diferença entre o texto visível da fonte e o do Markdown (letras, números, sinais e pontuação) e diferença no alcance do
+tachado. A imagem que não é brasão, logotipo nem selo não retém o ato: ele entra com o texto, e a imagem vai para
+`_anexos_pendentes.jsonl` e para o registro de pendências de integralidade.
 
     python3 -I scripts/estados/spl_agape.py ES|SE --listar [--relistar]          # só o índice
     python3 -I scripts/estados/spl_agape.py ES|SE [--tipos 2,3,4] [--anos 1983-1990] [--max N] [--rps 1] [--so-cache]
@@ -31,22 +34,29 @@ import http.cookiejar
 import json
 import os
 import re
+import subprocess
 import sys
 import threading
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
-from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import releitura  # noqa: E402
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, gravar, html_para_md  # noqa: E402
 from datas import data_do_texto  # noqa: E402
-from pe_fidelidade_visivel import comparar_fidelidade, texto_visivel_html  # noqa: E402
+from pdf_com_carimbo import texto_sem_carimbo  # noqa: E402
+from pdf_texto_fiel import estado_das_imagens, imagens_alem_de  # noqa: E402
+from pe_fidelidade_visivel import texto_visivel_html  # noqa: E402
+from tachado import classes_tachadas, marcado_na_fonte, so_letras, tachado_do_markdown  # noqa: E402
+from word_fiel import NaoTranscrito, formato, html_fiel  # noqa: E402
 
 AGENTE = "Mozilla/5.0 (compatible; coletor/1.0)"
 LEI = r"LEI(?! COMPLEMENTAR| DELEGADA)"
 EMENDA = r"EMENDA(?: À)? CONSTITU(?:CIONAL|IÇÃO)"
+RESOLUCAO = r"RESOLU[CÇ][AÃ]O"
 CONFIG = {  # tipo na fonte -> (pasta, nome, prefixos do nome do arquivo na fonte, começo da epígrafe)
     "ES": {
         "base": "https://www3.al.es.gov.br",
@@ -56,8 +66,8 @@ CONFIG = {  # tipo na fonte -> (pasta, nome, prefixos do nome do arquivo na font
             "4": ("leis-complementares", "Lei Complementar", ["LEC", "LC"], "LEI COMPLEMENTAR"),
             "3": ("leis-ordinarias", "Lei Ordinária", ["LEI"], LEI),
             "8": ("leis-delegadas", "Lei Delegada", ["LED", "LD"], "LEI DELEGADA"),
-            "5": ("decretos-legislativos", "Decreto Legislativo", ["DEL", "DL"], "DECRETO[ -]LEGISLATIVO"),
-            "7": ("resolucoes", "Resolução", ["RES", "R"], "RESOLUÇÃO"),
+            "5": ("decretos-legislativos", "Decreto Legislativo", ["DEL", "DL"], "DECRETO[ -]LEGISLATIVO(?: ?[–-])?"),
+            "7": ("resolucoes", "Resolução", ["RES", "R"], RESOLUCAO),
             # ficam de fora, de propósito: 10 (Ato Administrativo, interno da Casa), 18 (acórdão da Procuradoria) e os
             # decretos do Executivo (6, 9, 11 e 12), que a Casa só indexa: 28 de 28 conferidos não têm texto
         },
@@ -71,10 +81,14 @@ CONFIG = {  # tipo na fonte -> (pasta, nome, prefixos do nome do arquivo na font
             "4": ("leis-ordinarias", "Lei Ordinária", ["L", "LEI"], LEI),
             "7": ("decretos-lei", "Decreto-Lei", ["DL"], "DECRETO[ –-]LEI"),
             "8": ("leis-delegadas", "Lei Delegada", ["LD"], "LEI DELEGADA"),
-            "6": ("resolucoes", "Resolução", ["RES", "R"], "RESOLUÇÃO"),
+            "6": ("resolucoes", "Resolução", ["RES", "R"], RESOLUCAO),
         },
     },
 }
+VERSAO_HTML = "HTML do sistema de legislação da Assembleia (compilado quando disponível)"
+VERSAO_ARQUIVO = "arquivo ({}) do sistema de legislação da Assembleia (texto original)"
+MOTIVOS = {"conteudo_visual_sem_transcricao":
+           "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela."}
 DDL = "ctl00$ContentPlaceHolder1$ddl_ItensExibidos"
 POR_PAGINA = 100
 DIAS_ATE_PUBLICAR = 60
@@ -100,6 +114,18 @@ BRASOES = {
     "ff67c803d2e1aff156176127a2509f41c438b352f86b4a0cd6921f97ad7755dd",
     "6f4ed54204860add6112b7a3168294ebd43547cd2b22633c2d91692fc5d06efe",
     "f80fb1e879d822c6a50e7673b476cef097538456e18a9d8f2718925a0be18beb",
+    "6ef8cb89590190a9b88c6dbffe134fda0087cb47402e4dbe528366d94da9d8b3",
+    "fa21625c16542ac59028d4d29d2686d8afed4ebc09c674e40c4ecdff07ab86ef",
+    "9822307e9ee703338a555ecfcf5ba02f9d1d0855fcaa227efcf709a02bb7bbb8",
+    "5afd0ce60f8ba5d6371e42e36ab1a708340f0f618b13927d6a57f2d2476493d2",
+    "37fba7f0e047a54a7673a82b4e7ceace8e391c11f07b04a3b9f8d0f1521619e2",
+    "191bbab4f45a84aba5454fe1599cbf80c8c847f3382236df3ce43a38e2f69471",
+    "a873de694e419a727c437e9915503e02db68905e7c2efb13687e496e38dee116",
+    "00185aa4524827b35c2576f2dde08d4b7b189e6eb67cb44e7cc180755feaa342",
+    "1f9064f7dc6e0691998d2c626be34b383f961dba497c74dfa5fd5fc22c219a0a",
+    "e39b941ce4bcbd52e31aa9ce88fc10f7f67c789d5206148fa87647223cf86608",
+    "4c2a747a1a266da7f7b9075b5a72b4945aaac501e802d5293e330e164989af8f",
+    "c868d338a7df4b3ed71de7ed0cb2f116491802306547d68371397fdf30e95277",
     # SE
     "0d527a9c62cf403eac6c8bf41d3375e5ed4885914b230705b094c39da7878272",
     "1fc50b2d464855b8e203432dbc746dc99a4ae7fb94c88f662e6d9612a435ab79",
@@ -142,12 +168,37 @@ BRASOES = {
     "fb267c3517dcc887206a9837040a1b1c8fdf8304eb10684fcc702165899c470e",
     "fd6f685e0a9109c45499fa9c3056ed61051f729e9dd939af7659cb58869f5a4b",
 }
+# SHA-256 das imagens dos PDF que não são conteúdo, examinadas uma a uma
+IMAGENS_DE_PDF = {
+    "1b133d6693207aab071a29f55528ae7b06f4c402e063d7130fbe9f402343ced7",  # brasão do Estado, nas versões em que aparece
+    "1e660b99dcd1c19fab49cef8a10376c9187c48780b681ea1bf052493d7567ba9",
+    "3c236df0750612d605f0aa1ff148e89413ad7b89e7e0d179741d03c8136d9bb8",
+    "3c37a4d077f48457fee2867af2317e478c64e36dc8d87d2ba517411bfb8b30d8",
+    "4503e1679a10283d7e6244d0f801e3835452d483bd763413465ce6f12dc74a33",
+    "5ad12776b4bc7f22ecd0c412980459dfca75d5f5e2b005338fa13ccbe6eaa15f",
+    "604d76013b5e23bf0e09a5fec7015f4d93edb89515bdfde63040c0da5763aa80",  # máscara do brasão
+    "66328caf652b42a276f7df1067ebc36c60fa3d5e43999df24d50c1b74ec4f343",
+    "6d73e0cd5fdffa6fc9e26c17b53c0932bcbd5f59a9c13725a6606f35e8130459",
+    "905d7b37c14d74a42e98fb07583d27e83069b4f27e87b0b0ffadbb8b13fc1afb",
+    "b967ea22f26ae55d39425f9d42ca55ba40ac312ed7d5cefccfa860bca53e132d",
+    "be136a3d60f7b0ebf2b782c20479d051e313a15ab271f8280974508a30f4791a",
+    "c2a7dbcd8e07c97017213915b846999bfcf6c4368cdf27c8dbbd33b83f46104b",
+    "dbfca1bade6e87d127ca366ac72adda3299f71f25271006148e8895a89ff8cf7",
+    "fd1db3e4c4a11da9822330adff96c5a5933fde5bdd30463cced60c838bf4a4d6",
+    "80d7bbd265bf324acbac0b54304bd31679cffb095911cad5356085da24a1e6e6",  # logotipo da Assembleia e a sua máscara
+    "c3f17ac9649d2541e809131c78c69f5c4dca2bc3c165bbced4be05e11541481d",
+    "de600423e31d81c50674692314a64d37bd897eecd67a5f816eddeb297a330f21",
+    "d67037fa25d813d24c8f2e7ad2033ed5dd693e50a506a2bea782050bdb3c11f2",  # selo da ICP-Brasil
+}
+COMUNS = set("das dos que aos nas nos por para com uma sra srs senhor senhora dra ser seu sua pelo pela art lei outras providencias estado "
+             "santo espirito titulo cidadao cidada cidadania santense concede conceder visa fica autoriza dispoe sobre altera denomina".split())
+CONCEDE = re.compile(r"\b[cx]once(?:d|ss)", re.I)
+AUTORIDADE = re.compile(r"(?:[AO] (?:MESA|GOVERNADOR|PRESIDENTE|ASSEMBL|VICE|COMISSÃO|POVO|INTERVENTOR|DESEMBARGADOR)|FAÇO SABER|Art[. ]|Artigo)", re.I)
 FECHO = re.compile(r"(?:Pal[áa]cio|Plen[áa]rio|Sala das Sess[õo]es|Vit[óo]ria|Aracaju)\b.{0,80}?\b(\d{1,2})[º°o]? de ([a-zç]+) de (\d{4})", re.I)
-NAO_REPRESENTADO = re.compile(r"<(ol|object|embed|iframe|svg|canvas|input|select|textarea|math|pre)\b", re.I)
+NAO_REPRESENTADO = re.compile(r"<(ol|object|embed|iframe|svg|canvas|input|select|textarea|math)\b", re.I)
 CONTROLE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x80-\x9f\ufffd]")
 COMENTARIO = re.compile(r"<!--.*?-->", re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
-ITALICO = re.compile(r"</?(?:i|em)\b[^>]*>", re.I)
 TABELA_INTERNA = re.compile(r"<table\b(?:(?!<table\b).)*?</table>", re.S | re.I)
 
 
@@ -326,24 +377,22 @@ class Fonte:
         return st, dados, ctype
 
     def texto(self, it, prefixos):
-        """(url, bytes, content-type) do texto em HTML da norma."""
+        """(url, bytes, content-type) do texto da norma: o HTML ou, se a página não o liga, o arquivo do texto original."""
         st, dados, ctype = self.baixar(f"{self.base}/legislacao/norma.aspx?id={it['cod']}",
                                        os.path.join(self.pasta, "paginas", it["cod"] + ".gz"))
         if st != 200:
             raise Retida(f"página da norma: HTTP {st}")
         ligacoes = [(htmllib.unescape(c), p.lower()) for c, p in LIGACAO.findall(decodificar(dados, ctype))]
-        htmls = list(dict.fromkeys(c for c, p in ligacoes if p == "html"))
-        if len(htmls) > 1:
-            raise Retida("a página liga mais de um texto: " + ", ".join(os.path.basename(c) for c in htmls))
-        if htmls and not htmls[0].lower().endswith((".htm", ".html")):
-            raise Retida("texto em formato que não é HTML: " + os.path.basename(htmls[0]))
-        if htmls:
-            url = self.base + urllib.parse.quote(htmls[0], safe="/%")
+        textos = list(dict.fromkeys(c for c, p in ligacoes if p == "html")) or list(dict.fromkeys(c for c, _ in ligacoes))
+        if len(textos) > 1:
+            raise Retida("a página liga mais de um texto: " + ", ".join(os.path.basename(c) for c in textos))
+        if textos:
+            if not textos[0].lower().endswith((".htm", ".html", ".pdf", ".doc", ".docx")):
+                raise Retida("texto em formato que este coletor não lê: " + os.path.basename(textos[0]))
+            url = self.base + urllib.parse.quote(textos[0], safe="/%")
             st, bruto, ctype = self.baixar(url, os.path.join(self.pasta, "textos", it["cod"] + ".gz"))
             if st == 200 and bruto:
                 return url, bruto, ctype
-        elif ligacoes:
-            raise Retida("a fonte só tem a imagem, em arquivo: " + self.base + urllib.parse.quote(ligacoes[0][0], safe="/%"))
         numero = re.sub(r"\D", "", it["numero"])
         for k, pre in enumerate(prefixos if numero else []):
             url = f"{self.base}/Arquivo/Documents/legislacao/html/{pre}{numero}{it['ano']}.html"
@@ -358,15 +407,6 @@ class Fonte:
 
 
 # -------------------------------------------------------------------------------------------------------------- texto
-def classes_tachadas(html):
-    """Classes de CSS do cabeçalho cuja regra tacha o texto."""
-    classes = set()
-    for seletores, regra in re.findall(r"([^{}]+)\{([^{}]*)\}", " ".join(re.findall(r"<style\b.*?</style>", html, re.S | re.I))):
-        if "line-through" in regra.lower():
-            classes |= set(re.findall(r"\.([\w-]+)", seletores))
-    return classes
-
-
 def desmontar_leiaute(html):
     """A tabela em que nenhuma linha tem mais de uma célula com texto é leiaute (timbre, recuo da ementa): vira parágrafos."""
     def trocar(m):
@@ -380,52 +420,6 @@ def desmontar_leiaute(html):
     return TABELA_INTERNA.sub(trocar, html)
 
 
-class Marcado(HTMLParser):
-    """Junta o texto que a página mostra tachado e o que ela esconde (elemento próprio ou estilo na linha)."""
-    VAZIOS = {"br", "hr", "img", "meta", "link", "input", "wbr", "col"}
-    OCULTO = re.compile("display:none|visibility:hidden")
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.pilha, self.tachado, self.oculto = [], [], []
-
-    def handle_starttag(self, tag, attrs):
-        if tag not in self.VAZIOS:
-            estilo = re.sub(r"\s+", "", (dict(attrs).get("style") or "").lower())
-            self.pilha.append((tag, tag in ("s", "strike", "del") or "line-through" in estilo, bool(self.OCULTO.search(estilo))))
-
-    def handle_endtag(self, tag):
-        for k in range(len(self.pilha) - 1, -1, -1):
-            if self.pilha[k][0] == tag:
-                del self.pilha[k:]
-                break
-
-    def handle_data(self, data):
-        if any(t in ("head", "style", "script", "title", "xml") for t, _, _ in self.pilha):
-            return
-        if any(s for _, s, _ in self.pilha):
-            self.tachado.append(data)
-        if any(o for _, _, o in self.pilha):
-            self.oculto.append(data)
-
-
-def so_letras(texto):
-    return re.sub(r"[\W_]+", "", texto)
-
-
-def marcado_na_fonte(html):
-    """(letras tachadas, letras ocultas)."""
-    p = Marcado()
-    p.feed(html)
-    p.close()
-    return so_letras("".join(p.tachado)), so_letras("".join(p.oculto))
-
-
-def tachado_do_markdown(md):
-    trechos = re.findall(r"~~(.*?)~~|<del>(.*?)</del>", md, re.S)
-    return so_letras(htmllib.unescape(re.sub(r"<[^>]+>", "", "".join(a or b for a, b in trechos))))
-
-
 def sha_dos_bytes(em_base64):
     try:
         return hashlib.sha256(base64.b64decode(em_base64, validate=False)).hexdigest()
@@ -433,25 +427,38 @@ def sha_dos_bytes(em_base64):
         return ""
 
 
-def converter(html, url, sha_da_imagem):
-    """HTML da fonte -> Markdown, com as travas do cabeçalho deste módulo."""
-    if CONTROLE.search(html):
-        raise Retida("a decodificação não reconheceu todos os caracteres")
-    html = COMENTARIO.sub("", html)
-    corpo = re.sub(r"<head\b.*?</head>", "", html, flags=re.S | re.I)
-    for img in IMAGEM.findall(corpo):
-        src = re.search(r"""\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", img, re.I)
+def imagens_do_ato(corpo, url, sha_da_imagem):
+    """Endereços das imagens que não são o brasão. A imagem que o site não tem (ou que aponta para o disco de quem salvou a
+    página) só é tomada por ele se tem o seu nome ou vem antes de todo o texto."""
+    saida = []
+    for img in IMAGEM.finditer(corpo):
+        src = re.search(r"""\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", img[0], re.I)
         endereco = urllib.parse.urljoin(url, htmllib.unescape(next((g for g in src.groups() if g), "")).strip()) if src else ""
         if embutida := re.match(r"data:image/[\w.+-]+;base64,", endereco):
             sha = sha_dos_bytes(endereco[embutida.end():])
+            endereco = endereco[: embutida.end()] + "… sha256 " + sha
         elif endereco.startswith("http"):
             sha = sha_da_imagem(urllib.parse.quote(endereco, safe=":/%?&=#"))
         else:
-            raise Retida("imagem sem endereço público no corpo: " + endereco[:80])
-        if sha is None and endereco.endswith("/brasao.png"):
-            continue  # a página aponta para um brasão que o site não tem: ninguém o vê
-        if sha not in BRASOES:
+            sha = None
+        falta = sha is None and (endereco.endswith("/brasao.png") or not texto_visivel_html(corpo[: img.start()]))
+        if sha in BRASOES or falta:
+            continue
+        saida.append(endereco)
+    return list(dict.fromkeys(saida))
+
+
+def converter(html, url, sha_da_imagem, imagens=None):
+    """HTML da fonte -> Markdown, com as travas do cabeçalho deste módulo. As imagens que não são o brasão vão para a lista
+    `imagens`; sem ela, retêm a norma."""
+    if CONTROLE.search(html):
+        raise Retida("a decodificação não reconheceu todos os caracteres")
+    html = re.sub(r"<(/?)pre\b", r"<\1div", COMENTARIO.sub("", html), flags=re.I)  # o Word usa o <pre> como parágrafo
+    corpo = re.sub(r"<head\b.*?</head>", "", html, flags=re.S | re.I)
+    for endereco in imagens_do_ato(corpo, url, sha_da_imagem):
+        if imagens is None:
             raise Retida("imagem no corpo que não é o brasão: " + endereco[:200])
+        imagens.append(endereco)
     if m := NAO_REPRESENTADO.search(corpo):
         raise Retida(f"marcação que o Markdown não representa: {m[1].lower()}")
     tachado, oculto = marcado_na_fonte(html)
@@ -461,14 +468,12 @@ def converter(html, url, sha_da_imagem):
     if usadas & classes_tachadas(html):
         raise Retida("tachado por classe de CSS")
     html = IMAGEM.sub("", html)
-    for fragmento in (html, ITALICO.sub("", html)):  # o itálico aninhado no negrito nem sempre tem forma em Markdown
+    for fragmento in releitura.tentativas(desmontar_leiaute(html)):
         try:
-            md = html_para_md(desmontar_leiaute(fragmento))
+            md = releitura.desproteger(html_para_md(fragmento))
         except ValueError as e:
             raise Retida(f"conversão do corpo: {e}") from e
-        conta = comparar_fidelidade(html, md, md)
-        if (conta["texto_visivel_md_igual_fonte_apos_formato_heading_comprovado"]
-                and conta["numeros_sinais_moedas_percentuais_iguais_fonte"]):
+        if releitura.mesmo_texto(html, md):
             break
     else:
         raise Retida("conversão do corpo: o texto do Markdown difere do texto da página")
@@ -479,14 +484,35 @@ def converter(html, url, sha_da_imagem):
     return md
 
 
+def texto_do_arquivo(bruto, imagens):
+    """(Markdown, descrição da versão) do texto que a fonte só dá em PDF, DOC ou DOCX."""
+    if bruto.startswith(b"%PDF"):
+        try:
+            md, texto = texto_sem_carimbo(bruto)
+            achadas = imagens_alem_de(bruto, IMAGENS_DE_PDF)
+        except (ValueError, OSError, subprocess.SubprocessError) as e:
+            raise Retida(f"PDF: {e}") from e
+        if estado_das_imagens(texto, achadas) == "pagina_em_imagem_sem_transcricao":
+            raise Retida("PDF: página só em imagem")
+        imagens += [f"página {n}, {dimensoes}" for n, dimensoes in achadas]
+        return md, VERSAO_ARQUIVO.format("PDF")
+    try:
+        html, com_imagem = html_fiel(bruto)
+        if com_imagem:
+            imagens.append("imagem ou objeto dentro do arquivo")
+        return converter(html, "", lambda _: None), VERSAO_ARQUIVO.format("Word")
+    except NaoTranscrito as e:
+        raise Retida(f"arquivo do Word: {e}") from e
+
+
 def epigrafe_de(md, it, comeco):
     """A linha da epígrafe da norma; retém a que traz o texto de outra."""
     if not comeco:
         return ""
-    numero = "[. -]?".join(re.findall(r"[^\W_]", it["numero"]))  # "8.258", "8 258" e, com letra, "8.435-A" ou "8.435A"
+    numero = "[. -]{0,2}".join(re.findall(r"[^\W_]", it["numero"]))  # "8.258", "8 258", "8. 258" e, com letra, "8.435-A"
     regex = re.compile(rf"{comeco}[ ,]*(?:ESTADUAL )?(?:N[º°ªo.\s]*)?0*{numero}(?![\d.]*\d)(?!-?[A-Z]\b)", re.I)
     for ln in [ln for ln in md.splitlines() if ln.strip()][:16]:
-        ln = " ".join(re.sub(r"[*\\#~]", "", ln).split())
+        ln = re.sub(r"^\( ?\) ?", "", " ".join(re.sub(r"[*\\#~]", "", ln).split()))  # "(*) RESOLUÇÃO", a da republicação
         if regex.match(ln):
             return ln
     raise Retida("epígrafe da norma não encontrada no texto")
@@ -523,17 +549,93 @@ def data_do_fecho(corpo, perto_de):
         return ""
 
 
-def processar(fonte, it):
-    """Grava a norma; Retida quando ela não entra."""
+def chaves(texto):
+    """Palavras e números que dizem de que trata um texto, sem acento; a quebra de linha não parte a palavra."""
+    sem_acento = unicodedata.normalize("NFKD", re.sub(r"-\n\s*", "", texto).lower()).encode("ascii", "ignore").decode()
+    return [w for w in re.findall(r"[a-z]{3,}|\d{2,}", sem_acento) if w not in COMUNS]
+
+
+def ausentes(palavras, corpo):
+    presentes = set(chaves(corpo)) | set(chaves(corpo.replace("-\n", " ")))
+    corrido = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", corpo.lower()).encode("ascii", "ignore").decode())
+    return [w for w in palavras if w not in presentes and w not in corrido]
+
+
+def semelhanca(ementa, corpo):
+    """Parte das palavras da ementa que o texto traz (1 quando ela não tem palavra que distinga o ato)."""
+    palavras = set(chaves(ementa))
+    return 1 - len(ausentes(palavras, corpo)) / len(palavras) if palavras else 1.0
+
+
+def ementa_de_outra(ementa, corpo):
+    """A ementa da listagem é de outra norma: o texto não traz a metade das palavras dela, ou nenhuma do nome de quem ela homenageia."""
+    nome = chaves(re.split(r"\b(?:ao|aos|à|às|a|as|o)\b", ementa)[-1]) if CONCEDE.search(ementa) else []
+    return semelhanca(ementa, corpo) < 0.5 or (len(nome) > 1 and len(ausentes(nome, corpo)) == len(nome))
+
+
+def ementa_do_texto(corpo, epigrafe):
+    """A ementa que o próprio texto traz, entre a epígrafe e a autoridade; "" quando ele não a traz assim."""
+    partes, achou = [], False
+    for linha in corpo.splitlines():
+        ln = " ".join(re.sub(r"[*\\#~>]", "", linha).split())
+        if not achou:
+            achou = re.sub(r"^\( ?\) ?", "", ln) == epigrafe
+        elif AUTORIDADE.match(ln):
+            break
+        elif ln and not (ln.startswith("(") and ln.endswith(")")):
+            partes.append(ln)
+    else:
+        return ""
+    texto = ""
+    for parte in partes:  # "Espírito-" + "Santense" fica com o hífen; "conce-" + "dendo", não
+        juntar = texto.endswith("-") and parte[0].isalpha()
+        texto = (texto[:-1] if juntar and parte[0].islower() else texto) + ("" if juntar or not texto else " ") + parte
+    return texto if 15 < len(texto) < 900 and not re.match(r"(?:de )?\d|art\.", texto, re.I) else ""
+
+
+def chave_da_norma(it):
+    return it["tipo"], re.sub(r"\W", "", it["numero"]).lstrip("0").upper(), it["ano"]
+
+
+def repetida(fonte, it, corpo, irmas):
+    """Código da norma de mesma espécie, número e ano que, com o mesmo texto, fica no lugar desta: a de ementa mais parecida
+    com ele ou, entre iguais, a de código menor."""
+    def ordem(n):
+        return -round(semelhanca(n["ementa"], corpo), 2), int(n["cod"])
+    for outra in irmas:
+        if outra["cod"] != it["cod"] and ordem(outra) < ordem(it) and not outra["situacao"].lower().startswith("não emitida"):
+            try:
+                if so_letras(ler(fonte, outra)[0]) == so_letras(corpo):
+                    return outra["cod"]
+            except Retida:
+                continue
+    return ""
+
+
+def ler(fonte, it):
+    """(Markdown, descrição da versão, endereço, bytes da fonte, imagens sem transcrição) do texto da norma."""
+    url, bruto, ctype = fonte.texto(it, fonte.cfg["tipos"][it["tipo"]][2])
+    imagens = []
+    if formato(bruto) or bruto.startswith(b"%PDF"):
+        corpo, versao = texto_do_arquivo(bruto, imagens)
+    else:
+        corpo, versao = converter(decodificar(bruto, ctype), url, fonte.sha_da_imagem, imagens), VERSAO_HTML
+    return corpo, versao, url, bruto, imagens
+
+
+def processar(fonte, it, irmas=()):
+    """Grava a norma; Retida quando ela não entra. `irmas`: as de mesma espécie, número e ano na listagem."""
     pasta, nome, prefixos, comeco = fonte.cfg["tipos"][it["tipo"]]
     if it["situacao"].lower().startswith("não emitida"):
         raise Retida("não emitida, segundo a fonte (" + it["situacao"] + ")")
     if not it["numero"]:
         raise Retida("título sem número na listagem: " + it["titulo"])
-    url, bruto, ctype = fonte.texto(it, prefixos)
-    corpo = converter(decodificar(bruto, ctype), url, fonte.sha_da_imagem)
+    corpo, versao, url, bruto, imagens = ler(fonte, it)
     data_na_lista = data_iso(it["data"])
-    data = data_do_texto(epigrafe_de(corpo, it, comeco)) or data_do_fecho(corpo, data_na_lista) or data_na_lista
+    epigrafe = epigrafe_de(corpo, it, comeco)
+    if outra := repetida(fonte, it, corpo, irmas):
+        raise Retida(f"repete o texto da norma de código {outra}, que tem a mesma espécie, número e ano")
+    data = data_do_texto(epigrafe) or data_do_fecho(corpo, data_na_lista) or data_na_lista
     ano = it["ano"]
     if data[:4] != ano and not perto(data, data_na_lista):  # perto: assinada em dezembro, publicada em janeiro
         if not (data and por_extenso(data).search(corpo.split("\n\n", 1)[-1])):
@@ -541,23 +643,33 @@ def processar(fonte, it):
         ano = data[:4]  # o fecho do texto confirma a epígrafe: é a listagem que erra o ano
     numero = re.sub(r"\D", "", it["numero"])
     titulo = f"{nome} nº {it['numero']}/{ano}"
+    propria = ementa_do_texto(corpo, epigrafe) if ementa_de_outra(it["ementa"], corpo) else ""
     meta = [
         ("titulo", titulo),
         ("uf", fonte.uf),
         ("tipo", nome),
         ("numero", it["numero"]),
         ("data", data),
-        ("ementa", it["ementa"]),
+        ("ementa", propria or it["ementa"]),
         ("situacao", it["situacao"]),
         ("revogada", it["situacao"].lower().startswith("revogad")),
-        ("versao_texto", "HTML do sistema de legislação da Assembleia (compilado quando disponível)"),
+        ("versao_texto", versao),
         ("fonte", f"{fonte.base}/legislacao/norma.aspx?id={it['cod']}"),
         ("arquivo", url),
     ]
+    if propria:
+        meta.append(("ementa_na_fonte", it["ementa"]))
     if data_na_lista and data != data_na_lista:
         meta.append(("data_na_fonte", data_na_lista))
+    if imagens:
+        meta.append(("imagens_nao_transcritas", f"{len(imagens)}: " + "; ".join(imagens)))
     md, destino_da_fonte = caminhos(fonte.uf, pasta, ano, f"{prefixos[0].lower()}-{numero}-{ano}-id{it['cod']}")
     gravar(md, destino_da_fonte, bruto, meta, f"# {titulo}\n\n{corpo}")
+    if imagens:
+        return {"path": os.path.relpath(md, os.path.dirname(RAIZ_ESTADUAIS)), "estado": "conteudo_visual_sem_transcricao",
+                "fonte": f"{fonte.base}/legislacao/norma.aspx?id={it['cod']}", "sha256_html": hashlib.sha256(bruto).hexdigest(),
+                "imagens": imagens}
+    return None
 
 
 # ------------------------------------------------------------------------------------------------------------- coleta
@@ -591,6 +703,19 @@ def reconciliar(arquivo, vistos, registros):
     os.replace(arquivo + ".tmp", arquivo)
 
 
+def registrar_imagens(uf, novas):
+    """Junta as normas com imagem ao manifesto do Estado e ao registro de pendências de integralidade."""
+    arquivo = os.path.join(RAIZ_ESTADUAIS, uf, "_anexos_pendentes.jsonl")
+    linhas = {}
+    if os.path.exists(arquivo):
+        with open(arquivo, encoding="utf-8") as f:
+            linhas = {d["path"]: d for d in map(json.loads, f)}
+    elif not novas:
+        return
+    linhas.update({d["path"]: d for d in novas})
+    releitura.registrar(list(linhas.values()), arquivo, MOTIVOS, "scripts/estados/spl_agape.py", dt.date.today().isoformat())
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("uf", choices=sorted(CONFIG))
@@ -614,9 +739,14 @@ def main():
     print(f"[{a.uf}] {len(itens)} normas no índice, {len(faltam)} a coletar", flush=True)
     vistos, conta, inicio = {i["cod"] for i in itens if i["cod"] in no_acervo}, collections.Counter(), time.time()
 
+    com_imagem, irmas = [], collections.defaultdict(list)
+    for i in itens:
+        irmas[chave_da_norma(i)].append(i)
+
     def tarefa(it):
         try:
-            processar(fonte, it)
+            if pendencia := processar(fonte, it, irmas[chave_da_norma(it)]):
+                com_imagem.append(pendencia)
             return it, "novo", ""
         except Retida as e:
             return it, "sem_texto", str(e)
@@ -636,6 +766,7 @@ def main():
                 resta = (time.time() - inicio) / n * (len(faltam) - n) / 60
                 print(f"[{a.uf}] {n}/{len(faltam)} {dict(conta)} ~{resta:.0f} min restantes", flush=True)
     reconciliar(os.path.join(RAIZ_ESTADUAIS, a.uf, "_falhas.jsonl"), vistos, registros)
+    registrar_imagens(a.uf, com_imagem)
     print(f"[{a.uf}] FIM {dict(conta)}", flush=True)
 
 

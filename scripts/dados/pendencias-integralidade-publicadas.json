@@ -610184,6 +610184,376 @@
         "regra": "epígrafe da página com número e ementa diferentes dos do índice do LEGIS",
         "detectado_por": "varredura das epígrafes do Rio Grande do Sul em 2026-12-03"
       }
+    },
+    {
+      "path": "estaduais/ES/decretos-legislativos/2020/del-11-2020-id40768.md",
+      "sha256_md": "a3503d7cb044c7e2f4287227704043b4022b93f1689a78475be9804cee10bfa6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40768",
+        "sha256_fonte": "dcf46fbf41ed43cde419a16b38ffcf744f2779caf7b0ea7d928f949c6ad56639",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "imagem ou objeto dentro do arquivo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/decretos-legislativos/2021/del-29-2021-id79823.md",
+      "sha256_md": "219814ec5dfe41174afce4508ca7b931756237087f751a91a0a531015ac69279",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=79823",
+        "sha256_fonte": "4cb294db035f14856be4dd053f8ad0f12ff9d0a4ae1cb6bc63946a1d84c76b86",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "imagem ou objeto dentro do arquivo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/decretos-legislativos/2021/del-30-2021-id79824.md",
+      "sha256_md": "f056fbb8439d27c43e31f0c3dfef5dc5d54f825705f2d0b43940915404100121",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=79824",
+        "sha256_fonte": "c5dbdf7cf663c435ac0ec09d67acd4613f6dd9dfd567ce0d8796a77140e17198",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "imagem ou objeto dentro do arquivo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-complementares/2002/lec-224-2002-id13289.md",
+      "sha256_md": "79d375d6451ee29ad861fbd81808016d97248458e1827c88adafea839bdd9b96",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=13289",
+        "sha256_fonte": "d3acdfc351c4b534023795a2d6069599c7b2e1428a12f30c5634096ebfc44969",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC2242002_arquivos/image005.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC2242002_arquivos/image009.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-ordinarias/2000/lei-6273-2000-id11579.md",
+      "sha256_md": "f13e093b7dd809767b4d4499ed6ff1a1a5a8c6df008700612e1162b15876d145",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=11579",
+        "sha256_fonte": "558aa79777e2067297eec5412f461d3b0e74fd4618ef4d2b77e7e4fcd8234d82",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI62732000_arquivos/image003.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-ordinarias/2000/lei-6317-2000-id10832.md",
+      "sha256_md": "c506b47cce40a8ece007b0deecb02c6ac9c0c61d2a4a5c91dd3d68a5793aaea9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=10832",
+        "sha256_fonte": "f9683be85be14828302748707dbfcd8ba6794d3c632fbb4b7ab071c03bbcb645",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI63172000_arquivos/image005.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-ordinarias/2000/lei-6462-2000-id11960.md",
+      "sha256_md": "0cbb1a5b122fb8f63689562a1182af27b098e902fa34c682da907119fd40566c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=11960",
+        "sha256_fonte": "9c4833916fe604aebc31e1b80a5613d3eeb4a0bb1ca251c9f297fa471375d306",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI64622000_arquivos/image005.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-ordinarias/2000/lei-6483-2000-id11981.md",
+      "sha256_md": "7342d6f6b6fb7207eaacf3500c721c23bd81e96fdffc6da9674fcd2e95626566",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=11981",
+        "sha256_fonte": "6ba43773ac115903f894beb83133e1252df1cd572adb52c54ca08bde9326f347",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI64832000_arquivos/image005.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/leis-ordinarias/2004/lei-7748-2004-id20005.md",
+      "sha256_md": "805fbb11b00e978a1c14a2d21a0b002ea13a495a723e285aadc474a7940ed335",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=20005",
+        "sha256_fonte": "9f10e1d5ca9442d64e48afed81b9b75865be0f037312f6e82e32f4b49005f130",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI77482004_arquivos/image009.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI77482004_arquivos/image010.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI77482004_arquivos/image011.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/1972/res-1260-1972-id12887.md",
+      "sha256_md": "f8abafab72f9f5827247986edaec57881a6f4d9612243bc18b2439b0839700c5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=12887",
+        "sha256_fonte": "6cfa0c26a4ee074201edea942204def28771d68fab36a8ebc0a1a59828dccc47",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RESOLUÇÃO%20Nº%201.260_arquivos/image002.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RESOLUÇÃO%20Nº%201.260_arquivos/image003.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RESOLUÇÃO%20Nº%201.260_arquivos/image004.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RESOLUÇÃO%20Nº%201.260_arquivos/image005.jpg",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RESOLUÇÃO%20Nº%201.260_arquivos/image006.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/1982/res-1372-1982-id12998.md",
+      "sha256_md": "7d07facacf4d62acfbe2b58b022c7f35bbb8d69c78a062975468b64381bf62fe",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=12998",
+        "sha256_fonte": "6a6db21975ca0abd9978bdcc2d55908e6d2141b102f80140f96d6b2a29187867",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13721982_arquivos/image001.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/1983/res-1378-1983-id13004.md",
+      "sha256_md": "fb13629b2b762778f827575cb7fa6ab3ddaa9e031fd0469bb95ab6cc959ff081",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=13004",
+        "sha256_fonte": "5342cd0b6317f7d8ab8509f0514de5a6c76e5f7c9858c8fa2b9eaf639f0526cf",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13781983_arquivos/organograma1.png"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/1984/res-1391-1984-id13017.md",
+      "sha256_md": "5deb7e5c3dd19b91070013575f16832c49974670c07a7e3aa151a109caf40135",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=13017",
+        "sha256_fonte": "418e0695a4f75103b916a059f09837eacf98f604f74edd4b964ee212d9b6cb0b",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image024.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image025.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image026.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image027.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image028.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image029.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image030.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image031.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image032.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES13911984_arquivos/image033.gif"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/1994/res-1745-1994-id10785.md",
+      "sha256_md": "9625a607de98f4470b75689d4a52b8537eb362fb12c7f22a75389489d90540a1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=10785",
+        "sha256_fonte": "504899bd08cae86d7c02f39c34b47659f2945d6d13e12192f0286a3603607f44",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/organograma.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/2015/res-4234-2015-id33859.md",
+      "sha256_md": "af632aa86792b5bf5d18b53243c9f9f831902facdc3e1f136f980e20a12c3198",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=33859",
+        "sha256_fonte": "0cbbe46241b01c146d1d8f22f6ce104bf824e75f8ab3a70b5079b9ec35992de9",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES42342015_arquivos/image002.gif"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/2017/res-4803-2017-id34814.md",
+      "sha256_md": "1b044a91f5c00b31e8ea252be1ab85dbd2ee59e9242f82dfdd755ca71fec7554",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=34814",
+        "sha256_fonte": "b13e2616dc4c86c3d9073952b40b864632825e2689e30564fcc2c504fcbc2697",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES48032017_arquivos/image005.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES48032017_arquivos/image006.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES48032017_arquivos/image007.gif",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES48032017_arquivos/image008.gif"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/2017/res-5152-2017-id39836.md",
+      "sha256_md": "3c403b2dc8ab75c5542320bd79858d5340e229aa36991f144e5e730c05372160",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=39836",
+        "sha256_fonte": "6aee59ade037cb2d2a9b86128ffb20e64fdaa4464bb3af27ca1b29db19d35683",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES51522017_arquivos/image003.gif"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/ES/resolucoes/2025/res-11766-2025-id106324.md",
+      "sha256_md": "ddd3cc9c775380c603f9beb4a046ff0ad8b1a5086caf4a01d18104cd20a82ac9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Texto da fonte com imagem no corpo do ato (quadro, figura ou organograma): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/ES/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "1c3dc1ecd91bd8e26c053f5ec18867e2a975e307e388e734e38c47a9ba43149f",
+        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=106324",
+        "sha256_fonte": "8e2c078b94b05b9f65f832854f3dc66e61a4440f338f7573bdff14dc12f721d7",
+        "regra": "scripts/estados/spl_agape.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image001.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image002.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image003.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image004.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image005.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image006.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image007.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image008.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image010.png",
+            "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/RES117662025_arquivos/image011.png"
+          ]
+        }
+      }
     }
   ]
 }

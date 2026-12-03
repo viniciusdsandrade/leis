@@ -91,6 +91,7 @@ estados/test_go_cache_edicao.py
 estados/test_integridade_por_tipo.py
 estados/test_integridade_texto.py
 estados/test_mg_fallback.py
+estados/test_pdf_com_carimbo.py
 estados/test_pdf_glifos.py
 estados/test_pdf_texto_fiel.py
 estados/test_pe_auditoria_cache.py
@@ -101,6 +102,7 @@ estados/test_pe_infralegal.py
 estados/test_pe_infralegal_cache.py
 estados/test_pe_recuperacao_utf8.py
 estados/test_pr_coleta.py
+estados/test_releitura.py
 estados/test_rj_apresentacao.py
 estados/test_rj_complementar.py
 estados/test_rs_html.py
@@ -113,5 +115,6 @@ estados/test_spl_agape.py
 estados/test_tabelas_estrutura.py
 estados/test_vigencia_coletores.py
 estados/test_visuais_fonte.py
+estados/test_word_fiel.py
 test_carimbo_1doc.py
 test_indice_promulgacoes.py

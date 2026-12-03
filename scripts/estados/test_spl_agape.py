@@ -110,13 +110,42 @@ class TestTexto(unittest.TestCase):
 
     def test_travas(self):
         self.retida(documento(TEXTO + "<img src='mapa.png'>"), "imagem no corpo", "0" * 64)
-        self.retida(documento(TEXTO + "<img src='file:///c:/x.png'>"), "sem endereço público")
+        self.retida(documento(TEXTO + "<img src='file:///c:/x.png'>"), "imagem no corpo")
         for controle in ("\x93", "\x03", "\ufffd"):
             self.retida(documento(TEXTO + f"<p>valor{controle}entre</p>"), "decodificação")
         self.retida(documento(TEXTO + "<ol><li>um</li></ol>"), "ol")
         self.retida(documento(TEXTO + "<p style='display: none'>oculto</p>"), "oculto")
         self.retida(documento(TEXTO + "<p class='velho'>antes</p>", ".velho, p.x {text-decoration: line-through}"), "classe de CSS")
         self.retida(documento("<p>LEI Nº 1.234</p>"), "texto vazio")
+
+    def test_imagem_do_ato_vai_para_a_lista(self):
+        imagens = []
+        html = documento("<img src='image001.jpg'>" + TEXTO + "<img src='mapa.png'><img src='mapa.png'>")
+        self.assertIn("Art. 1º", spl.converter(html, URL, lambda endereco: None, imagens))  # o brasão que falta abre a página
+        self.assertEqual([i.rsplit("/", 1)[-1] for i in imagens], ["mapa.png"])
+
+    def test_pdf_com_imagem_desconhecida_ou_arquivo_que_nao_e_do_word(self):
+        lido = ("Markdown", "x" * 90 + "\fAnexo\f")
+        for imagens, esperado in (([], []), ([(1, "300x200")], ["página 1, 300x200"])):
+            achadas = []
+            with mock.patch.object(spl, "texto_sem_carimbo", return_value=lido), mock.patch.object(spl, "imagens_alem_de", return_value=imagens):
+                self.assertEqual(spl.texto_do_arquivo(b"%PDF-1.5", achadas)[0], "Markdown")
+            self.assertEqual(achadas, esperado)
+        with mock.patch.object(spl, "texto_sem_carimbo", return_value=lido), mock.patch.object(spl, "imagens_alem_de", return_value=[(2, "9x9")]):
+            with self.assertRaisesRegex(spl.Retida, "página só em imagem"):
+                spl.texto_do_arquivo(b"%PDF-1.5", [])
+        with mock.patch.object(spl, "texto_sem_carimbo", side_effect=ValueError("rodapé com texto")):
+            with self.assertRaisesRegex(spl.Retida, "PDF: rodapé"):
+                spl.texto_do_arquivo(b"%PDF-1.5", [])
+        with self.assertRaisesRegex(spl.Retida, "arquivo do Word"):
+            spl.texto_do_arquivo(b"PK\x03\x04nada", [])
+
+    def test_epigrafe_da_republicacao_e_sem_til(self):
+        it = {"numero": "10145"}
+        for linha in ("(\\*) resoluçao nº 10.145, de 20 de junho de 2024", "RESOLUÇÃO 10. 145, DE 20 DE JUNHO DE 2024"):
+            self.assertTrue(spl.epigrafe_de(linha, it, spl.RESOLUCAO))
+        with self.assertRaises(spl.Retida):
+            spl.epigrafe_de("RESOLUÇÃO Nº 10.144, DE 2024", it, spl.RESOLUCAO)
 
     def test_brasao_embutido_e_brasao_que_o_site_nao_tem(self):
         html = documento(TEXTO + "<img src='data:image/png;base64,YnJhc8Ojbw=='>")
@@ -130,6 +159,11 @@ class TestTexto(unittest.TestCase):
         md = self.converter(documento(TEXTO + "<p><i><s>“<b>Art. 39 </b>Os empréstimos dos planos</s></i></p>"))
         self.assertIn("Os empréstimos dos planos", md)
         self.assertNotIn("Art. 39***", md)
+
+    def test_pre_do_word_e_paragrafo(self):
+        md = self.converter(documento(TEXTO + "<pre style='text-align:center'><i><span\nstyle='font-size:12pt'>Concede Título de Cidadã</span></i></pre>"))
+        self.assertIn("Concede Título de Cidadã", md)
+        self.assertNotIn("```", md)
 
     def test_paragrafo_oculto_e_vazio_do_word_nao_retem(self):
         self.assertIn("Art. 1º", self.converter(documento(TEXTO + "<p style='color:black;display:none;\nmso-hide:all'><o:p>&nbsp;</o:p></p>")))
@@ -202,6 +236,41 @@ class TestIdentidade(unittest.TestCase):
                     with self.assertRaises(spl.Retida):
                         spl.processar(fonte, LEI)
 
+    def test_ementa_de_outra_norma(self):
+        corpo = ("**RESOLUÇÃO Nº 4.199, DE 30 DE NOVEMBRO DE 2015.**\n\n(Vide Resolução nº 1)\n\nConcede Comenda “Augusto Ruschi” a ANDRÉ RUSCHI, conce-\ndendo o "
+                 "título de Espírito-\nSantense.\n\n**A MESA DA ASSEMBLEIA LEGISLATIVA**, promulga:\n\n**Art. 1º** Fica concedida a Comenda a André Ruschi.")
+        epigrafe = "RESOLUÇÃO Nº 4.199, DE 30 DE NOVEMBRO DE 2015."
+        for ementa, outra in (("Concede a Medalha do Mérito Grazielle Loureiro a Eduardo Santos.", True), ("Concede a Comenda Augusto Ruschi ao Sr. André Ruschi.", False),
+                              ("Concede a Comenda Augusto Ruschi ao Sr. Eduardo Santos.", True), ("Dispõe sobre o Estado.", False)):
+            self.assertEqual(spl.ementa_de_outra(ementa, corpo), outra, ementa)
+        self.assertEqual(spl.ementa_do_texto(corpo, epigrafe), "Concede Comenda “Augusto Ruschi” a ANDRÉ RUSCHI, concedendo o título de Espírito-Santense.")
+        self.assertEqual(spl.ementa_do_texto(corpo.replace("A MESA", "ELA"). replace("Art.", "1"), epigrafe), "")
+        self.assertEqual(spl.ementa_do_texto("RESOLUÇÃO Nº 1\n\nA MESA DA ASSEMBLEIA", "RESOLUÇÃO Nº 1"), "")
+
+    def test_a_ementa_do_texto_prevalece_e_a_da_listagem_fica_anotada(self):
+        fonte, gravados = spl.Fonte("ES"), []
+        fonte.texto = lambda *a: (URL, b"", "text/html")
+        corpo = "LEI Nº 1.234, DE 22 DE FEVEREIRO DE 1990\n\nCria a Escola Técnica de Colatina.\n\nO GOVERNADOR\n\nArt. 1º Fica criada a escola."
+        with mock.patch.object(spl, "converter", lambda *a: corpo), mock.patch.object(spl, "gravar", lambda *a: gravados.append(a)):
+            spl.processar(fonte, {**LEI, "ementa": "Reajusta vencimentos de servidores."})
+            spl.processar(fonte, {**LEI, "ementa": "Cria Escola Técnica em Colatina."})
+        meta, outra = (dict(g[3]) for g in gravados)
+        self.assertEqual((meta["ementa"], meta["ementa_na_fonte"]), ("Cria a Escola Técnica de Colatina.", "Reajusta vencimentos de servidores."))
+        self.assertEqual((outra["ementa"], "ementa_na_fonte" in outra), ("Cria Escola Técnica em Colatina.", False))
+
+    def test_duas_normas_com_o_mesmo_texto(self):
+        fonte = spl.Fonte("ES")
+        textos = {"7": b"a", "8": b"a", "9": b"b"}
+        fonte.texto = lambda it, *a: (URL, textos[it["cod"]], "text/html")
+        corpo = "LEI Nº 1.234, DE 22 DE FEVEREIRO DE 1990\n\nCria a Escola Técnica de Colatina.\n\nO GOVERNADOR\n\nArt. 1º Fica criada a escola."
+        certa, errada, diferente = {**LEI, "cod": "8", "ementa": "Cria a Escola Técnica de Colatina."}, {**LEI, "cod": "7", "ementa": "Reajusta vencimentos."}, {**LEI, "cod": "9"}
+        with mock.patch.object(spl, "converter", lambda html, *a: corpo + html):
+            self.assertEqual(spl.repetida(fonte, errada, corpo + "a", [certa, errada, diferente]), "8")
+            self.assertEqual(spl.repetida(fonte, certa, corpo + "a", [certa, errada, diferente]), "")
+            self.assertEqual(spl.repetida(fonte, {**errada, "cod": "9", "ementa": certa["ementa"]}, corpo + "b", [certa, errada]), "")
+            self.assertEqual(spl.repetida(fonte, {**certa, "cod": "10"}, corpo + "a", [certa, errada]), "8")
+        self.assertEqual(spl.chave_da_norma({**LEI, "numero": "01.234"}), spl.chave_da_norma({**LEI, "numero": "1234"}))
+
     def test_norma_nao_emitida_e_sem_numero_ficam_de_fora_sem_consultar_o_texto(self):
         fonte = spl.Fonte("ES")
         fonte.texto = lambda *a: self.fail("não devia pedir o texto")
@@ -231,10 +300,15 @@ class TestFonte(unittest.TestCase):
                         "html/LEI12341990.html": (200, b"<p>x</p>", "")})
         self.assertTrue(f.texto(LEI, ["LEI"])[0].endswith("LEI12341990.html"))
 
-    def test_so_imagem_dois_textos_ou_nada(self):
-        for pagina_da_norma, motivo in ((b"<a href='/Arquivo/Documents/legislacao/image/A1.pdf'>", "só tem a imagem"),
+    def test_arquivo_do_texto_original_quando_nao_ha_html(self):
+        f = self.fonte({"norma.aspx?id=7": (200, b"<a href='/Arquivo/Documents/legislacao/image/A1.pdf'><a href='/Arquivo/Documents/legislacao/image/A1.pdf'>", ""),
+                        "image/A1.pdf": (200, b"%PDF-1.5", "application/pdf")})
+        self.assertEqual(f.texto(LEI, ["LEI"])[:2], ("https://www3.al.es.gov.br/Arquivo/Documents/legislacao/image/A1.pdf", b"%PDF-1.5"))
+
+    def test_dois_textos_formato_desconhecido_ou_nada(self):
+        for pagina_da_norma, motivo in ((b"<a href='/Arquivo/Documents/legislacao/image/A1.pdf'>", "não encontrado"),
                                         (b"<a href='/Arquivo/Documents/legislacao/html/A.html'><a href='/Arquivo/Documents/legislacao/html/B.html'>", "mais de um"),
-                                        (b"<a href='/Arquivo/Documents/legislacao/html/A.doc'>", "não é HTML"), (b"", "não encontrado")):
+                                        (b"<a href='/Arquivo/Documents/legislacao/html/A.mht'>", "não lê"), (b"", "não encontrado")):
             with self.assertRaises(spl.Retida) as e:
                 self.fonte({"norma.aspx?id=7": (200, pagina_da_norma, "")}).texto(LEI, ["LEI"])
             self.assertIn(motivo, str(e.exception))

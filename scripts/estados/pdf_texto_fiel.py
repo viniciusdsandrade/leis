@@ -82,3 +82,31 @@ def conferir_visuais_pdf(bruto, dimensoes_interface=(), hashes_interface=()):
             if sha not in hashes_interface:
                 raise ValueError('PDF contém imagem sem hash visual comprovado: ' + sha)
     return inventario
+
+
+def imagens_alem_de(bruto, conhecidas):
+    """[(página, "LxA")] das imagens do PDF que não estão em `conhecidas`, SHA-256 dos PNG examinados um a um."""
+    binario = shutil.which('pdfimages') or '/opt/homebrew/bin/pdfimages'
+    with tempfile.TemporaryDirectory() as pasta:
+        caminho = os.path.join(pasta, 'fonte.pdf')
+        with open(caminho, 'wb') as arquivo:
+            arquivo.write(bruto)
+        lista = subprocess.run([binario, '-list', caminho], capture_output=True, timeout=120)
+        extracao = subprocess.run([binario, '-png', caminho, os.path.join(pasta, 'imagem')], capture_output=True, timeout=300)
+        linhas = [ln.split() for ln in lista.stdout.decode('utf8').splitlines()[2:]]
+        nomes = sorted(n for n in os.listdir(pasta) if n.startswith('imagem-'))
+        if lista.returncode or extracao.returncode or len(nomes) != len(linhas):
+            raise ValueError('inventário das imagens do PDF inconclusivo')
+        achadas = []
+        for colunas, nome in zip(linhas, nomes):
+            with open(os.path.join(pasta, nome), 'rb') as arquivo:
+                if hashlib.sha256(arquivo.read()).hexdigest() not in conhecidas:
+                    achadas.append((int(colunas[0]), f'{colunas[3]}x{colunas[4]}'))
+    return achadas
+
+
+def estado_das_imagens(texto, imagens):
+    """Estado da pendência: há página só em imagem, sem texto, ou as imagens estão no meio do texto."""
+    paginas = texto.split('\f')
+    so_imagem = any(len(re.sub(r'\W', '', paginas[n - 1])) < 40 for n, _ in imagens if n <= len(paginas))
+    return 'pagina_em_imagem_sem_transcricao' if so_imagem else 'conteudo_visual_sem_transcricao'

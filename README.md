@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.539.550 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.550.509 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.176 | 91,9% |
-| 2 | Infralegal e jurisprudência | 873.256 | 80,1% |
+| 1 | Legislação federal e leis estaduais | 532.177 | 91,9% |
+| 2 | Infralegal e jurisprudência | 884.214 | 80,3% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.539.550** | |
+| | **Total** | **1.550.509** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -210,7 +210,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | BA | Portal de Legislação (Casa Civil) | HTML |
 | CE | BELT (Banco Eletrônico de Leis Temáticas) | HTML |
 | DF | SINJ-DF | texto compilado |
-| ES, SE | sistema de legislação das Assembleias | HTML, compilado quando disponível |
+| ES, SE | sistema de legislação das Assembleias | HTML, compilado quando disponível; no ES, PDF ou Word quando o ato só existe assim (quase todos de 2018 em diante) |
 | GO | Legisla Goiás (Casa Civil) | HTML |
 | MA | GED da Assembleia | PDF |
 | MG | Dados abertos da ALMG | texto atualizado quando existe |
@@ -305,7 +305,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
 | **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
 | **RS**: 14.129 decretos, 5.566 leis, 631 resoluções e 2 emendas antigas sem texto, e 698 atos retidos | os sem texto estão no índice, mas a página responde "NORMA SEM TEXTO": nunca foram digitalizados; dos retidos em `estaduais/RS/_falhas.jsonl`, 375 decretos têm o campo do texto sem fecho na página, 221 trazem imagem, 58 perdem letra na conversão e 43 trazem o texto de outro ato; os decretos legislativos seguem em coleta |
-| **ES**: 50 leis | a Assembleia as lista sem texto em HTML (39), só com a imagem em PDF (3), com figura no corpo ou que o site não entrega (7) ou com a epígrafe de outra norma (1); decretos legislativos e resoluções em coleta |
+| **ES**: 459 das 28.673 normas que a Assembleia lista | retidas em [`estaduais/ES/_falhas.jsonl`](estaduais/ES/_falhas.jsonl): 256 sem texto na fonte (202 decretos legislativos, 29 leis delegadas, 15 resoluções e 10 leis), 114 em que o texto ligado traz o número ou a espécie de outra norma, 49 que repetem o texto de outro código com a mesma espécie, número e ano, 29 não emitidas, segundo a própria fonte, 6 em PDF que não se lê com segurança, 3 com data que não confere e 2 em arquivo `.mht` que o site não entrega |
 | **SE**: 5 das 12.519 normas que a Assembleia lista | retidas em [`estaduais/SE/_falhas.jsonl`](estaduais/SE/_falhas.jsonl): a página do Decreto-Lei 436/1970 traz a epígrafe do 435, a da Resolução 17/1968 a da 12 e a da Resolução 2-A/1947 a da 2; a Lei 5.852/2006 e a Resolução 2/2003 têm no corpo imagem que o site não entrega |
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `somente_ficha_do_catalogo`) |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |

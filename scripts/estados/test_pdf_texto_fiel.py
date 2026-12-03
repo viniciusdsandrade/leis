@@ -3,7 +3,9 @@ import hashlib
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
-from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual, formatar_camada_textual, validar_inventario_imagens
+from pdf_texto_fiel import (
+    conferir_visuais_pdf, estado_das_imagens, extrair_camada_textual, formatar_camada_textual, imagens_alem_de, validar_inventario_imagens,
+)
 
 
 class CamadaTextualFiel(unittest.TestCase):
@@ -35,6 +37,26 @@ class CamadaTextualFiel(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'hash visual'):
                 conferir_visuais_pdf(b'%PDF', {(46, 64)}, {'hash-do-brasao'})
             conferir_visuais_pdf(b'%PDF', {(46, 64)}, {hashlib.sha256(imagem).hexdigest()})
+
+    def test_imagens_alem_das_conhecidas(self):
+        inventario = b'header\n---\n1 0 image 46 64 index 1 4 image no 1 0 71 71 5B 9%\n2 1 image 300 200 rgb 3 8 jpeg no 2 0 71 71 5B 9%\n'
+
+        def executar(argumentos, **kwargs):
+            if argumentos[1] == '-png':
+                Path(argumentos[-1] + '-000.png').write_bytes(b'brasao')
+                Path(argumentos[-1] + '-001.png').write_bytes(b'mapa')
+            return SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')
+
+        with patch('pdf_texto_fiel.subprocess.run', side_effect=executar):
+            self.assertEqual(imagens_alem_de(b'%PDF', {hashlib.sha256(b'brasao').hexdigest()}), [(2, '300x200')])
+        with patch('pdf_texto_fiel.subprocess.run', return_value=SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')):
+            with self.assertRaisesRegex(ValueError, 'inconclusivo'):  # nenhuma imagem extraída
+                imagens_alem_de(b'%PDF', set())
+
+    def test_estado_das_imagens(self):
+        texto = 'x' * 90 + '\f \f'
+        self.assertEqual(estado_das_imagens(texto, [(1, '9x9')]), 'conteudo_visual_sem_transcricao')
+        self.assertEqual(estado_das_imagens(texto, [(1, '9x9'), (2, '9x9')]), 'pagina_em_imagem_sem_transcricao')
 
     def extrair(self, saida):
         with patch('pdf_texto_fiel.subprocess.run', return_value=SimpleNamespace(returncode=0, stdout=saida.encode(), stderr=b'')):
