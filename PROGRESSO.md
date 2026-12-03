@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 03/12/2026 10:39:52 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 03/12/2026 10:51:49 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.543.235 documentos · 1.345.448 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.543.450 documentos · 1.345.661 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 22.410 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 22.195 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-532.232 documentos · 525.691 / ~570.766 nas séries com meta (92.1%) · 0 sem meta
+532.455 documentos · 525.904 / ~570.766 nas séries com meta (92.1%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -77,23 +77,23 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-326.620 documentos · 320.099 / ~347.467 nas séries com meta (92.1%) · 0 sem meta
+326.843 documentos · 320.312 / ~347.467 nas séries com meta (92.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
 | 🟦 | Emendas constitucionais estaduais | 2.083 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 303.858 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
-| 🟦 | Leis complementares estaduais | 12.916 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
-| ✅ | Decretos-leis e leis delegadas estaduais | 6.867 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
+| 🟦 | Leis ordinárias estaduais | 304.066 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis complementares estaduais | 12.921 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
+| ✅ | Decretos-leis e leis delegadas estaduais | 6.877 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 854 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
 
 ## Fase 2 — infralegal e jurisprudência
 
 Diários oficiais e portais de órgãos e tribunais.
 
-876.885 documentos · 698.620 / ~871.813 nas séries com meta (80.1%) · 16.059 sem meta
+876.877 documentos · 698.620 / ~871.813 nas séries com meta (80.1%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,11 +280,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Infralegal estadual
 
-563.551 documentos · 485.194 / ~577.054 nas séries com meta (84.1%) · 0 sem meta
+563.543 documentos · 485.194 / ~577.054 nas séries com meta (84.1%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ✅ | Decretos dos governadores (27 UF) | 459.010 | 400.000 | `estaduais/*/decretos`, `estaduais/*/decretos-nao-numerados` | Casas Civis e diários oficiais estaduais |
+| ✅ | Decretos dos governadores (27 UF) | 459.002 | 400.000 | `estaduais/*/decretos`, `estaduais/*/decretos-nao-numerados` | Casas Civis e diários oficiais estaduais |
 | ⬜️ | Regulamentos do ICMS (RICMS das 27 UF) | 0 | 27 | `estaduais/*/regulamentos` | Secretarias de Fazenda |
 | 🟦 | Instruções normativas e portarias das SEFAZ | 1.433 | 50.000 | `estaduais/*/instrucoes-normativas` | Secretarias de Fazenda |
 | ⬜️ | Resoluções e decisões normativas dos TCE | 0 | 10.000 | `estaduais/*/resolucoes-tce` | Tribunais de Contas estaduais |
