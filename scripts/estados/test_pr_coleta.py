@@ -531,6 +531,21 @@ class Recusa(unittest.TestCase):
         for da_interface in ("ANEXOS:", "Label do Arquivo", "Exibir", "icon_exibir"):
             self.assertNotIn(da_interface, texto)
 
+    def test_anexo_com_as_letras_lidas_pelo_contorno_dos_glifos_diz_isso(self):
+        gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um"), ("72084", b"%PDF-1.4 dois")])
+        completos = {b"%PDF-1.4 um": (b"%PDF-1.4 legivel", ["CumberlandAMT", "CumberlandAMT-Bold"]), b"%PDF-1.4 dois": (b"%PDF-1.4 dois", [])}
+        transcricao = lambda bruto: ("```text\nANEXO " + bruto.decode().split()[-1] + "\n```\n", "")  # noqa: E731
+        with patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                patch.object(pr, "conferir_visuais_pdf", return_value=""), \
+                patch.object(pr, "completar_mapa", side_effect=completos.get), \
+                patch.object(pr, "extrair_camada_textual", side_effect=transcricao):
+            self.assertEqual(pr.processar(self.ATO_COM_ANEXOS), ("ok", None))
+        with open(gravado, encoding="utf-8") as f:
+            texto = f.read()
+        self.assertIn("`). O PDF não traz o mapa de caracteres das fontes CumberlandAMT e CumberlandAMT-Bold: as letras vêm do contorno dos "
+                      "glifos, igual ao de outros anexos do mesmo sistema que trazem o mapa.\n\n```text\nANEXO legivel\n```\n", texto)
+        self.assertEqual(texto.count("mapa de caracteres"), 1)
+
     def test_anexo_sem_transcricao_fiel_mantem_o_ato_retido_com_o_motivo(self):
         gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um"), ("72084", b"%PDF-1.4 dois")])
         casos = {

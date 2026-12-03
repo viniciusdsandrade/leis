@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.540.558 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.540.550 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 531.892 | 92,1% |
-| 2 | Infralegal e jurisprudência | 875.652 | 80,1% |
+| 1 | Legislação federal e leis estaduais | 531.891 | 92,1% |
+| 2 | Infralegal e jurisprudência | 875.645 | 80,1% |
 | 3 | Direito municipal | 133.014 | 1,2% |
-| | **Total** | **1.540.558** | |
+| | **Total** | **1.540.550** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -291,7 +291,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **CONAMA**: 13 dos 484 registros de 1984 a 2016 na listagem do portal | retidos em [`reguladores/conama/_falhas.jsonl`](reguladores/conama/_falhas.jsonl): 6 sem arquivo, 2 registros com número repetido na listagem, 2 com a epígrafe que não confere com a listagem (a 21/1993 traz "N.º 2A"), 2 arquivos que não são PDF (página de erro e arquivo vazio) e 1 PDF escaneado, que pede OCR |
 | **CONFAZ**: 67 dos 6.812 convênios, 120 dos 3.239 protocolos, 4 dos 840 ajustes SINIEF, 159 dos 4.090 despachos e 143 dos 2.155 atos COTEPE do portal | retidos em [`reguladores/confaz/_falhas.jsonl`](reguladores/confaz/_falhas.jsonl): 88 em que as datas do próprio texto não concordam (epígrafe ou fecho diferente do preâmbulo, sem um fecho que desempate), 56 sem data no texto (entre eles a série de protocolos de 1976 que só traz a data da publicação), 23 com a publicação no DOU anterior à data do ato, 12 com a epígrafe sem leitura (mês ou ano truncado, espécie ausente), 9 com a epígrafe de outro número ou de outra espécie que não a do endereço, 2 com tabela que o conversor recusa e 1 sem cláusula nem artigo; nos despachos e atos COTEPE, 195 com a epígrafe sem leitura (78 páginas de 1999 que só trazem o anexo de um ato), 32 sem a autoridade que assina, 29 com a epígrafe de outro número ou ano que não o do endereço, 24 com a epígrafe e o fecho em datas diferentes, 19 com a publicação no DOU anterior à data do ato e 3 sem data |
 | **CONFAZ**: 389 atos do portal publicados sem as imagens do corpo (246 despachos, 107 atos COTEPE, 30 protocolos, 5 convênios e 1 ajuste SINIEF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`reguladores/confaz/_imagens_pendentes.jsonl`](reguladores/confaz/_imagens_pendentes.jsonl): a imagem é o modelo de documento, o mapa ou a tabela escaneada que o ato anexa (nos despachos e atos COTEPE de ECF e PAF-ECF, em geral uma figura de menos de 2 KB, como o símbolo que o equipamento imprime no cupom); o campo `imagens_nao_transcritas` do arquivo diz quantas ficaram de fora, e eles não contam no progresso |
-| **Paraná**: 12.818 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem ou de camada textual insuficiente, ou arquivo que não é PDF: DOC, DOCX, ODT, RTF, JPEG, TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
+| **Paraná**: 12.826 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem, de camada textual insuficiente ou sem o mapa de caracteres da fonte, ou arquivo que não é PDF: DOC, DOCX, ODT, RTF, JPEG, TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
 | **São Paulo (capital)**: 61 atos de 2023 a 2026 publicados sem o anexo que não dá transcrição fiel (52: PDF com página escaneada ou com imagem, ou página HTML) ou sem a imagem do corpo (9) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`municipais/SP/sao-paulo/_anexos_pendentes.jsonl`](municipais/SP/sao-paulo/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; os campos `anexos_nao_transcritos` e `imagens_nao_transcritas` do arquivo dizem o que ficou de fora, e eles não contam no progresso |
 | **CONTRAN**: resoluções 1.020 a 1.031 | não aparecem no DOU sob a hierarquia do CONTRAN |
 
