@@ -143,6 +143,20 @@ class Identidade(unittest.TestCase):
             with self.assertRaisesRegex(sp.Retido, "data da epígrafe"):
                 montar(CORPO.replace("1º de DEZembro de 2026", epigrafe), item)
 
+    def test_epigrafe_sem_a_preposicao_da_data(self):
+        for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026"):
+            ato = montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
+            self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
+            self.assertNotIn("observacao_fonte", ato["conteudo"])
+
+    def test_mes_mal_digitado_vale_o_do_titulo_com_o_mesmo_dia_e_ano(self):
+        ato = montar(CORPO.replace("1º de DEZembro de 2026", "1º de dezemrbo de 2026"))
+        self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
+        self.assertIn("a epígrafe traz o mês como 'dezemrbo'; a data deste arquivo é a do título do catálogo, com o mesmo dia e ano", ato["conteudo"])
+        for epigrafe in ("2 de dezemrbo de 2026", "1º de dezemrbo de 2025", "1º de agsoto de 2026", "31 de abril de 2026"):
+            with self.assertRaisesRegex(sp.Retido, "data inválida na epígrafe"):
+                montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
+
     def test_epigrafe_de_outro_ato_retem(self):
         for antes, depois in (("DECRETO nº 65.763", "DECRETO nº 65.673"), ("DECRETO nº 65.763", "LEI nº 65.763"), ("DECRETO nº 65.763, de", "Norma de")):
             with self.assertRaisesRegex(sp.Retido, "epígrafe"):
