@@ -81,6 +81,7 @@ test_verificar_promocoes_ta.py
 estados/test_anexos_fonte.py
 estados/test_avisos_fonte.py
 estados/test_ba_numero_epigrafe.py
+estados/test_cadastros_repetidos_pr.py
 estados/test_go_cache_edicao.py
 estados/test_integridade_por_tipo.py
 estados/test_integridade_texto.py
