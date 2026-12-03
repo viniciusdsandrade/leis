@@ -1,0 +1,243 @@
+"""Testes de scripts/estados/spl_agape.py (Assembleias do ES e de SE), sem rede."""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import spl_agape as spl  # noqa: E402
+
+BRASAO = "480164abb70d2106aa105e34957d8e42d19c3eee97db55a91fae86ab1f0b3c97"
+URL = "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI10.html"
+LEI = {"cod": "7", "tipo": "3", "titulo": "Lei Ordinária n° 1.234/1990", "numero": "1234", "ano": "1990",
+       "data": "05/03/1990", "situacao": "Em Vigor", "ementa": "Dispõe."}
+
+
+def cartao(cod, titulo, ementa, situacao="Em Vigor", maiusculas=True):
+    return f"""<div class="kt-widget5__section border-bottom">
+      <a href="norma.aspx?id={cod}&amp;tipo=3" class="kt-widget5__title">{titulo}</a>
+      <a class="kt-widget5__desc">{ementa.upper() if maiusculas else ementa}</a>
+      <button onclick="EscutarTexto('{ementa}')"></button>
+      <span>Data:</span> <span class="x">05/03/1990</span> <span>Situação:</span> <span class="x">{situacao}</span>
+      <div class="no-print btns-action-consulta"></div></div>"""
+
+
+def pagina(cartoes, proxima=False):
+    return ('<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="a&amp;b" />' + "".join(cartoes)
+            + '<a id="ContentPlaceHolder1_lbNext" class="x"' + (' href="javascript:p()"' if proxima else "") + ">Próxima</a>")
+
+
+def documento(corpo, estilo=""):
+    return f"<html><head><title>t</title><style>{estilo}</style></head><body>{corpo}</body></html>"
+
+
+TEXTO = ("<p>LEI Nº 1.234, DE 5 DE MARÇO DE 1990</p><p>Institui a Semana da Leitura nas escolas públicas.</p>"
+         "<p>Art. 1º Fica instituída a Semana da Leitura.</p>")
+
+
+class TestListagem(unittest.TestCase):
+    def test_aspas_e_virgulas_da_ementa_nao_deslocam_os_campos(self):
+        item, = spl.cartoes(cartao("83", "Emenda n° 06/1990", "Altera o &quot;caput&quot; do art. 62, da Lei nº 10", "Revogada"), "2")
+        self.assertEqual(item, {"cod": "83", "tipo": "2", "titulo": "Emenda n° 06/1990", "numero": "6", "ano": "1990",
+                                "data": "05/03/1990", "situacao": "Revogada",
+                                "ementa": 'Altera o "caput" do art. 62, da Lei nº 10'})
+
+    def test_descricao_que_difere_da_falada_prevalece(self):
+        html = cartao("83", "Lei n° 1.234-A/1990", "Dispõe sobre x.", maiusculas=False).replace("EscutarTexto('Disp", "EscutarTexto('Op")
+        item, = spl.cartoes(html, "3")
+        self.assertEqual((item["numero"], item["ementa"]), ("1234-A", "Dispõe sobre x."))
+
+    def test_norma_fora_dos_cartoes_acusa_mudanca_de_leiaute(self):
+        with self.assertRaises(spl.ListagemIncompleta):
+            spl.cartoes(cartao("1", "Lei n° 1/1990", "x") + '<a href="norma.aspx?id=2">outra</a>', "3")
+
+    def fonte(self, paginas):
+        f = spl.Fonte("ES", rps=1000)
+        f.pedidos, fila = [], list(paginas)
+        f.abrir = lambda navegador, url, campos=None: (f.pedidos.append(campos), fila.pop(0))[1]
+        return f
+
+    def lote(self, de, quantos, proxima):
+        return pagina([cartao(str(i), f"Lei n° {i}/1990", "x") for i in range(de, de + quantos)], proxima)
+
+    def test_percorre_as_paginas_ate_a_ultima(self):
+        f = self.fonte([self.lote(1, 10, True), self.lote(1, 100, True), self.lote(101, 100, True), self.lote(201, 3, False)])
+        self.assertEqual(len(f.listar_ano("3", "1990")), 203)
+        self.assertEqual(f.pedidos[1]["__VIEWSTATE"], "a&b")
+        self.assertEqual(f.pedidos[-1]["__EVENTTARGET"], "ctl00$ContentPlaceHolder1$lbNext")
+
+    def test_pagina_incompleta_no_meio_e_ano_vazio_sao_listagem_incompleta(self):
+        for paginas in ([self.lote(1, 10, True), self.lote(1, 99, True)], [pagina([])],
+                        [self.lote(1, 10, True), self.lote(1, 100, True), self.lote(1, 100, False)]):
+            with self.assertRaises(spl.ListagemIncompleta):
+                self.fonte(paginas).listar_ano("3", "1990")
+
+    def test_especies_com_total_e_anos(self):
+        html = ("<div class='card'><div>Lei Ordinária (12.975)</div><div class='card-body'>"
+                "<a href='consulta-legislacao.aspx?tipo=3&ano=1990'>1990</a><a href='consulta-legislacao.aspx?tipo=3&ano=1991'>1991</a></div>")
+        self.assertEqual(spl.ler_especies(html), {"3": (12975, ["1991", "1990"])})
+        with self.assertRaises(spl.ListagemIncompleta):
+            spl.ler_especies("<html></html>")
+
+
+class TestTexto(unittest.TestCase):
+    def converter(self, html, sha=BRASAO):
+        return spl.converter(html, URL, lambda endereco: sha)
+
+    def retida(self, html, trecho, sha=BRASAO):
+        with self.assertRaises(spl.Retida) as e:
+            self.converter(html, sha)
+        self.assertIn(trecho, str(e.exception))
+
+    def test_timbre_e_ementa_em_tabela_de_leiaute_viram_paragrafos(self):
+        html = documento("<table><tr><td><img src=brasao.png></td><td><p><b>Estado de Sergipe</b></p></td></tr></table>" + TEXTO
+                         + "<table><tr><td></td><td>Ementa recuada</td></tr></table>")
+        md = self.converter(html)
+        self.assertNotIn("<table", md)
+        self.assertIn("**Estado de Sergipe**", md)
+        self.assertIn("\nEmenta recuada", md)
+
+    def test_tabela_de_dados_fica(self):
+        md = self.converter(documento(TEXTO + "<table><tr><td>Cargo</td><td>Vagas</td></tr><tr><td>Agente</td><td>3</td></tr></table>"))
+        self.assertIn("<table", md)
+
+    def test_redacao_anterior_fica_tachada(self):
+        md = self.converter(documento(TEXTO + "<p><s>Art. 2º Esta Lei vigora em 30 dias.</s> (Revogado)</p>"))
+        self.assertIn("~~Art. 2º Esta Lei vigora em 30 dias.~~ (Revogado)", md.replace("**", ""))
+
+    def test_travas(self):
+        self.retida(documento(TEXTO + "<img src='mapa.png'>"), "imagem no corpo", "0" * 64)
+        self.retida(documento(TEXTO + "<img src='file:///c:/x.png'>"), "sem endereço público")
+        for controle in ("\x93", "\x03", "\ufffd"):
+            self.retida(documento(TEXTO + f"<p>valor{controle}entre</p>"), "decodificação")
+        self.retida(documento(TEXTO + "<ol><li>um</li></ol>"), "ol")
+        self.retida(documento(TEXTO + "<p style='display: none'>oculto</p>"), "oculto")
+        self.retida(documento(TEXTO + "<p class='velho'>antes</p>", ".velho, p.x {text-decoration: line-through}"), "classe de CSS")
+        self.retida(documento("<p>LEI Nº 1.234</p>"), "texto vazio")
+
+    def test_paragrafo_oculto_e_vazio_do_word_nao_retem(self):
+        self.assertIn("Art. 1º", self.converter(documento(TEXTO + "<p style='color:black;display:none;\nmso-hide:all'><o:p>&nbsp;</o:p></p>")))
+
+    def test_classe_tachada_que_o_corpo_nao_usa_nao_retem(self):
+        self.assertIn("Art. 1º", self.converter(documento(TEXTO, ".velho {text-decoration: line-through}")))
+
+    def test_texto_so_em_comentario_condicional_nao_conta(self):
+        self.assertNotIn("VML", self.converter(documento(TEXTO + "<!--[if gte vml 1]><v:shape>VML</v:shape><![endif]-->")))
+
+    def test_alcance_do_tachado(self):
+        fonte = "<p><s>Art. <b>2º</b></s> fica <span style='text-decoration:line-through'>x<br>y</span><i style='visibility: hidden'>z</i></p>"
+        self.assertEqual(spl.marcado_na_fonte(fonte), ("Art2ºxy", "z"))
+        self.assertEqual(spl.tachado_do_markdown("~~**Art. 2º**~~ fica ~~x~~ <table><tr><td><del>y &amp; z</del></td></tr></table>"), "Art2ºxyz")
+
+
+class TestIdentidade(unittest.TestCase):
+    def test_epigrafe_da_propria_norma(self):
+        comeco = spl.CONFIG["ES"]["tipos"]["3"][3]
+        md = "# t\n\nrevogada pela LEI Nº 9.621, DE 2025\n\n~~**LEI Nº 1.234, DE 5 DE MARÇO DE 1990**~~\n\nArt. 1º"
+        self.assertEqual(spl.epigrafe_de(md, LEI, comeco), "LEI Nº 1.234, DE 5 DE MARÇO DE 1990")
+        self.assertTrue(spl.epigrafe_de("LEI Nº 1 234, DE 5 DE MARÇO DE 1990", LEI, comeco))
+        for outra in ("LEI Nº 12.345, DE 1990", "LEI COMPLEMENTAR Nº 1.234, DE 1990", "LEI Nº 1.234.567", "DECRETO Nº 1.234"):
+            with self.assertRaises(spl.Retida):
+                spl.epigrafe_de(outra, LEI, comeco)
+
+    def test_especies(self):
+        tipos = spl.CONFIG["ES"]["tipos"]
+        for tipo, linha in (("2", "EMENDA CONSTITUCIONAL Nº 44, DE 11"), ("2", "EMENDA À CONSTITUIÇÃO Nº 044"),
+                            ("5", "DECRETO LEGISLATIVO N.º 44/2018"), ("7", "Resolução nº 44, de 2018"), ("8", "LEI DELEGADA N° 44")):
+            self.assertTrue(spl.epigrafe_de(linha, {**LEI, "numero": "44"}, tipos[tipo][3]))
+
+    def test_assinada_em_dezembro_e_publicada_em_janeiro(self):
+        self.assertTrue(spl.perto("1950-12-30", "1951-01-10"))
+        self.assertFalse(spl.perto("1950-03-30", "1951-01-10"))
+        self.assertFalse(spl.perto("", "1951-01-10"))
+
+    def test_epigrafe_sem_data_usa_a_do_fecho_perto_da_publicacao(self):
+        corpo = "DECRETO LEGISLATIVO Nº 15/71\n\nArt. 1º Aprova o convênio de 2 de maio de 1970.\n\n**PALÁCIO DOMINGOS MARTINS**, em 29 de novembro de 1971."
+        self.assertEqual(spl.data_do_fecho(corpo, "1971-12-02"), "1971-11-29")
+        self.assertEqual(spl.data_do_fecho(corpo, "1972-12-02"), "")
+        self.assertEqual(spl.data_do_fecho("Vitória, 31 de fevereiro de 1971.", "1971-03-02"), "")
+
+    def test_ano_que_a_listagem_erra_so_vale_se_o_fecho_confirma_a_epigrafe(self):
+        epigrafe = "LEI Nº 1.234, DE 22 DE NOVEMBRO DE 1988\n\nArt. 1º Fica denominada Escola a escola da sede.\n\n"
+        for fecho, ano in (("Vitória, 22 de novembro de 1988.", "1988"), ("Vitória, 5 de março de 1990.", None)):
+            fonte, gravados = spl.Fonte("ES"), []
+            fonte.texto = lambda *a: (URL, b"", "text/html")
+            with mock.patch.object(spl, "converter", lambda *a: epigrafe + fecho), mock.patch.object(spl, "gravar", lambda *a: gravados.append(a)):
+                if ano:
+                    spl.processar(fonte, LEI)
+                    md, _, _, meta, _ = gravados[0]
+                    self.assertTrue(md.endswith("/leis-ordinarias/1988/lei-1234-1988-id7.md"), md)
+                    self.assertEqual((dict(meta)["data"], dict(meta)["data_na_fonte"], dict(meta)["titulo"]),
+                                     ("1988-11-22", "1990-03-05", "Lei Ordinária nº 1234/1988"))
+                else:
+                    with self.assertRaises(spl.Retida):
+                        spl.processar(fonte, LEI)
+
+    def test_norma_nao_emitida_e_sem_numero_ficam_de_fora_sem_consultar_o_texto(self):
+        fonte = spl.Fonte("ES")
+        fonte.texto = lambda *a: self.fail("não devia pedir o texto")
+        for muda in ({"situacao": "Não Emitida. Falha de Sequência."}, {"numero": ""}):
+            with self.assertRaises(spl.Retida):
+                spl.processar(fonte, {**LEI, **muda})
+
+
+class TestFonte(unittest.TestCase):
+    def fonte(self, respostas):
+        f = spl.Fonte("ES")
+        f.pedidos = []
+
+        def baixar(url, arquivo):
+            f.pedidos.append(url)
+            return respostas.get(url.split("/legislacao/")[1], (404, b"", ""))
+        f.baixar = baixar
+        return f
+
+    def test_texto_ligado_na_pagina_com_acento_e_espaco(self):
+        f = self.fonte({"norma.aspx?id=7": (200, "<a href='/Arquivo/Documents/legislacao/html/LEI Nº 9.htm?v=1'>".encode(), "text/html; charset=utf-8"),
+                        "html/LEI%20N%C2%BA%209.htm": (200, b"<p>x</p>", "text/html")})
+        self.assertEqual(f.texto(LEI, ["LEI"])[0], "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI%20N%C2%BA%209.htm")
+
+    def test_nome_pelo_padrao_quando_a_pagina_nao_liga_texto(self):
+        f = self.fonte({"norma.aspx?id=7": (200, b"<a href='/Arquivo/Documents/legislacao/html/'>", ""),
+                        "html/LEI12341990.html": (200, b"<p>x</p>", "")})
+        self.assertTrue(f.texto(LEI, ["LEI"])[0].endswith("LEI12341990.html"))
+
+    def test_so_imagem_dois_textos_ou_nada(self):
+        for pagina_da_norma, motivo in ((b"<a href='/Arquivo/Documents/legislacao/image/A1.pdf'>", "só tem a imagem"),
+                                        (b"<a href='/Arquivo/Documents/legislacao/html/A.html'><a href='/Arquivo/Documents/legislacao/html/B.html'>", "mais de um"),
+                                        (b"<a href='/Arquivo/Documents/legislacao/html/A.doc'>", "não é HTML"), (b"", "não encontrado")):
+            with self.assertRaises(spl.Retida) as e:
+                self.fonte({"norma.aspx?id=7": (200, pagina_da_norma, "")}).texto(LEI, ["LEI"])
+            self.assertIn(motivo, str(e.exception))
+
+    def test_cache_guarda_a_resposta_e_a_ausencia(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            f, pedidos = spl.Fonte("ES", rps=1000), []
+            f.rede.get = lambda url, timeout: (pedidos.append(url), (404, b"", "") if "nada" in url else (200, "é".encode(), "text/html"))[1]
+            for nome in ("a", "nada"):
+                arq = os.path.join(pasta, "x", nome + ".gz")
+                self.assertEqual(f.baixar("https://h/" + nome, arq), f.baixar("https://h/" + nome, arq))
+            self.assertEqual(len(pedidos), 2)
+            f.so_cache = True
+            with self.assertRaises(spl.ForaDoCache):
+                f.baixar("https://h/outro", os.path.join(pasta, "x", "outro.gz"))
+
+
+class TestReconciliacao(unittest.TestCase):
+    def test_sai_a_falha_da_norma_que_entrou_e_a_de_codigo_deslocado(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            arq = os.path.join(pasta, "_falhas.jsonl")
+            with open(arq, "w", encoding="utf-8") as f:
+                for d in ({"cod": "1", "motivo": "velho"}, {"cod": "2", "motivo": "velho"}, {"cod": "30", "motivo": "outra espécie"},
+                          {"item": "{'cod': 'Em Vigor'}", "status": "erro"}, {"status": "indice", "tipo": "3", "ano": "1983"}):
+                    f.write(json.dumps(d) + "\n")
+            spl.reconciliar(arq, {"1", "2"}, [{"cod": "2", "motivo": "novo"}, {"status": "indice", "tipo": "7", "ano": "2026"}])
+            with open(arq, encoding="utf-8") as f:
+                self.assertEqual([json.loads(ln) for ln in f], [{"cod": "2", "motivo": "novo"}, {"cod": "30", "motivo": "outra espécie"},
+                                                               {"status": "indice", "tipo": "7", "ano": "2026"}])
+
+
+if __name__ == "__main__":
+    unittest.main()

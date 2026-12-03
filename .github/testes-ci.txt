@@ -104,6 +104,7 @@ estados/test_sapl.py
 estados/test_sapl_conversao.py
 estados/test_sinj_tachados.py
 estados/test_sp_cabecalho.py
+estados/test_spl_agape.py
 estados/test_tabelas_estrutura.py
 estados/test_vigencia_coletores.py
 estados/test_visuais_fonte.py
