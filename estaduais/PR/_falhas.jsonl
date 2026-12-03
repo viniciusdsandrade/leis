@@ -235,3 +235,4 @@
 {"codAto": "42933", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2007-10-25", "publicacao": "2004-10-25", "fecho": "25 de outubro de 2004", "status": "sem_texto"}
 {"codAto": "25501", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2002-01-07", "publicacao": "2000-01-10", "fecho": "07 de janeiro de 2000", "status": "sem_texto"}
 {"codAto": "56216", "motivo": "epígrafe com ano diferente do da listagem e do fecho", "epigrafe": "1990-04-16", "listagem": "1999", "fecho": "16 de abril de 1999", "status": "sem_texto"}
+{"codAto": "35511", "motivo": "anexo vazio: a fonte respondeu sem conteúdo", "codArquivoAnexado": "20271", "status": "sem_texto"}
