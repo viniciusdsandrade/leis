@@ -1,4 +1,5 @@
 """Testes de scripts/estados/spl_agape.py (Assembleias do ES e de SE), sem rede."""
+import hashlib
 import json
 import os
 import sys
@@ -117,6 +118,19 @@ class TestTexto(unittest.TestCase):
         self.retida(documento(TEXTO + "<p class='velho'>antes</p>", ".velho, p.x {text-decoration: line-through}"), "classe de CSS")
         self.retida(documento("<p>LEI Nº 1.234</p>"), "texto vazio")
 
+    def test_brasao_embutido_e_brasao_que_o_site_nao_tem(self):
+        html = documento(TEXTO + "<img src='data:image/png;base64,YnJhc8Ojbw=='>")
+        self.retida(html, "imagem no corpo que não é o brasão: data:image/png")
+        with mock.patch.object(spl, "BRASOES", {hashlib.sha256("brasão".encode()).hexdigest()}):
+            self.assertIn("Art. 1º", self.converter(html))
+        self.assertIn("Art. 1º", self.converter(documento(TEXTO + "<img src='../HTML/brasao.png'>"), None))
+        self.retida(documento(TEXTO + "<img src='image003.gif'>"), "imagem no corpo", None)
+
+    def test_italico_aninhado_que_o_markdown_nao_representa_sai_sem_italico(self):
+        md = self.converter(documento(TEXTO + "<p><i><s>“<b>Art. 39 </b>Os empréstimos dos planos</s></i></p>"))
+        self.assertIn("Os empréstimos dos planos", md)
+        self.assertNotIn("Art. 39***", md)
+
     def test_paragrafo_oculto_e_vazio_do_word_nao_retem(self):
         self.assertIn("Art. 1º", self.converter(documento(TEXTO + "<p style='color:black;display:none;\nmso-hide:all'><o:p>&nbsp;</o:p></p>")))
 
@@ -147,6 +161,19 @@ class TestIdentidade(unittest.TestCase):
         for tipo, linha in (("2", "EMENDA CONSTITUCIONAL Nº 44, DE 11"), ("2", "EMENDA À CONSTITUIÇÃO Nº 044"),
                             ("5", "DECRETO LEGISLATIVO N.º 44/2018"), ("7", "Resolução nº 44, de 2018"), ("8", "LEI DELEGADA N° 44")):
             self.assertTrue(spl.epigrafe_de(linha, {**LEI, "numero": "44"}, tipos[tipo][3]))
+
+    def test_epigrafe_com_letra_com_travessao_e_sem_o_sinal_de_numero(self):
+        tipos = spl.CONFIG["SE"]["tipos"]
+        com_letra = {**LEI, "numero": "8435-A"}
+        self.assertTrue(spl.epigrafe_de("LEI Nº 8.435A, DE 18 DE JUNHO DE 2018", com_letra, tipos["4"][3]))
+        self.assertTrue(spl.epigrafe_de("LEI Nº 8.435-A, DE 18 DE JUNHO DE 2018", com_letra, tipos["4"][3]))
+        for outra in ("LEI Nº 8.435-A, DE 18 DE JUNHO DE 2018", "LEI Nº 8.435A"):
+            with self.assertRaises(spl.Retida):
+                spl.epigrafe_de(outra, {**LEI, "numero": "8435"}, tipos["4"][3])
+        with self.assertRaises(spl.Retida):
+            spl.epigrafe_de("LEI Nº 8.435, DE 5 DE JULHO DE 2018", com_letra, tipos["4"][3])
+        for linha in ("DECRETO–LEI Nº 309, DE 6 DE MARÇO DE 1970", "DECRETO-LEI 309, DE 6 DE MARÇO DE 1970"):
+            self.assertTrue(spl.epigrafe_de(linha, {**LEI, "numero": "309"}, tipos["7"][3]))
 
     def test_assinada_em_dezembro_e_publicada_em_janeiro(self):
         self.assertTrue(spl.perto("1950-12-30", "1951-01-10"))
