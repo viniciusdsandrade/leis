@@ -97,11 +97,13 @@ def imagens_alem_de(bruto, conhecidas):
         nomes = sorted(n for n in os.listdir(pasta) if n.startswith('imagem-'))
         if lista.returncode or extracao.returncode or len(nomes) != len(linhas):
             raise ValueError('inventário das imagens do PDF inconclusivo')
-        achadas = []
+        achadas, anterior = [], False
         for colunas, nome in zip(linhas, nomes):
             with open(os.path.join(pasta, nome), 'rb') as arquivo:
-                if hashlib.sha256(arquivo.read()).hexdigest() not in conhecidas:
-                    achadas.append((int(colunas[0]), f'{colunas[3]}x{colunas[4]}'))
+                nova = hashlib.sha256(arquivo.read()).hexdigest() not in conhecidas
+            if nova and not (anterior and colunas[2] in ('mask', 'smask')):  # a máscara vem logo depois da imagem dela
+                achadas.append((int(colunas[0]), f'{colunas[3]}x{colunas[4]}'))
+            anterior = nova
     return achadas
 
 
