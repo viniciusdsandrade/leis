@@ -4,6 +4,8 @@ Não há índice estruturado público: percorre os IDs de /ato-normativo/{id}, q
 anotações de alterações) e, no og:title, o tipo, o número e a data do ato no catálogo. De cerca de um quinto dos atos, quase
 todos decretos da década de 1990, o catálogo só traz a ficha (data, publicação e ementa), sem o texto.
 """
+import base64
+import collections
 import html as htmllib
 import datetime as dt
 import gzip
@@ -14,6 +16,8 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import releitura  # noqa: E402
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
 
 UF = "SC"
@@ -264,9 +268,7 @@ def processar(id_):
             temporario = f.name
             f.write(gzip.compress(bruto))
         os.replace(temporario, captura)
-    html = decodificar(bruto, ctype)
-    # a ALESC usa <s> para o "º/°" sobrescrito, não para texto riscado
-    html = re.sub(r"<s>\s*(&deg;|&ordm;|&ordf;|°|º|ª|o|a)\s*</s>", r"\1", html)
+    html = releitura.sem_ordinal_tachado(decodificar(bruto, ctype))  # a ALESC usa <s> para o "º" sobrescrito
     m = re.search(r'<meta name="dc:title" content="([^"]*)"', html)
     titulo = " ".join(htmllib.unescape(m.group(1)).split()) if m else ""
     corpo = html_para_md(html)
@@ -302,7 +304,147 @@ def processar(id_):
     return "ok", None
 
 
+# ---------------------------------------------------------------------------------------------------------- releitura
+PENDENTES = os.path.join(RAIZ_ESTADUAIS, UF, "_anexos_pendentes.jsonl")
+MOTIVOS = {"conteudo_visual_sem_transcricao": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela."}
+
+
+# Imagens embutidas, examinadas uma a uma, que são só o logotipo do pdf2htmlEX, fundo em branco ou fio de tabela.
+IMAGENS_DE_LEIAUTE = {
+    "02a2bf226e74eeb0178379bb85784adc8dbacd4e0bc1b1d2af6f3f5d2c2b4b91",
+    "093ab0f913bb902f4903e1072f0e03f6a4fc6d375a426c9ebe70b3bb34e80b4e",
+    "094c1389da8687f15a34be7b9650fce7ac946925fbf327e26a428a2b86cdf3e0",
+    "0e7b924b1920c1ea0b8b2eb2609359c5068cb6b951ada52b8f7deec56fa3f6b1",
+    "174c93dfd3afb7fec7bb52d6001d836b6e9b5decc124a99a17fb85b18ea68a9b",
+    "1db6411844a2ae3b29e62cff67f8ec66b56f1cb9f6fc4620b682ad0756161bcb",
+    "28b120a117dd8331a4e5f7c1b45652b74010122584aa7642d3d4c4442be85bfa",
+    "29ce96f71be24d8cfd4ee074e9bc14044c7d1147f6f1398d46d7a48161ecbc68",
+    "2b05daffeb6bc1ffc09e551e5d7a6e995ea832acc9ac3e88eb50281bf638a35c",
+    "3747b41ad56ce048bc505348008ec6e86f2d20884d396b39a98e3ba12eac8b16",
+    "383d0ffc3f56659305f442dd89306f56883301caaeb622ccdb9b52ba08a0a990",
+    "462eca1154862af879f54ba5521c9e875e000af379f1def43b64b6676e52717e",
+    "4a614a09de747b75b5030813bc42a56e875260d40f68c410fab171da0fb670a4",
+    "5071a1a443a8204a67da52401afe9f3057f6c29694db88c6efd5a64388370290",
+    "5c308e154c5e419896aa02566aeeab602b18a669a10d205de17a0ef00c3d22bc",
+    "65bec0df3ea828d722db072396ab2fed82902f990da4a26e752dfb6a536fae0c",
+    "6932690e253a1aea3103b8cf6b2f98972e7950c8e06ac0740fd9e6bac2400079",
+    "6a1c5bba93e0f7af5ec4198054f34f521f7b54fc88150ab766b37c7364aeb26e",
+    "6d0c3cb8f63ce774bd53403c71d1a48c2fddb45921a9cc4cb6df8fd3b8fb3643",
+    "71ac382341c683a131ff47d6c6934e171e619bde148b141d874a843305154193",
+    "75b9180cbfac82045e5dae791c116560c82b748ff0f744d7c06efcc9af782a34",
+    "75e6a8f05cf7b90feb3a1066b2fd6bd775da599cbc468c57a12b03bc583e5822",
+    "7a44cf7edb5236fd09b288da6946a4161ff29fa31036905a515a1cff42f7c398",
+    "8f076935b519a37c5917cdbc81e8555a2dedb4f9d8518c187225cffb30032a5f",
+    "a17ba2811e72373dff15499561e2c343632750ef9a3d6800471f2676d460f347",
+    "a28e514c63a8a6bf04667532bfd28115ac4fea4f60287c3f5ed64145bf3a4318",
+    "a5c5990887c1a4a57801f10abc709422914a2c7dcf780972b8ef0e7a514ed4d2",
+    "b68f420cb37e20dcbae73e0042dacdb67484e18abc7e31ecc82a4dc6d180f506",
+    "bcbb44041a73c45685169ad68defcfb2c1ede621bc22ef65514cf3692d4695ae",
+    "bfc38a3d2e6befe8e587d6c8c467060705ef8ffbb855769dd4c4d06e5aae449c",
+    "c317b1fa7c3aefd6a150eda72ee1210d1f42a5f6011746668d22ea67522ed26b",
+    "c5697b0beb3c8f34bd02823fd4fa8ada5d3322da44d1bbeed98af77f7cb5c08f",
+    "cbc080f71c498e26b11b0e1b3038bad4c51a1af1697290fd130a82256194e17c",
+    "cc07c92a0faf7930cfc5d819724978b10e040751216bc9c3e4c06ca57c5efb66",
+    "cd06ae390cde673c9a261628fb5ae9c5879703247e79fec59218d98d9de1f322",
+    "d1f392590655b7cc90d48239d8bffba9e8858eab6ff36b0fd77bb75030071841",
+    "d5ca51c70668c087af37a0fcd64e554317842fe7ce8f357135c2d062a0750d2a",
+    "e60bdace46fe44d9283772466faf32355ec4bb4e1b90fab35c6121b8c2a12d82",
+    "e6defff86da20d22a56aa443103302d0726e33c3390c761ee801a59e11c3fb27",
+    "f188b6f1358be792ac4fd3fd8b92bd9b35d7319e11147fb30184756404bd4043",
+    "f22325a7d74b64c4eff303f1ac24e485a5ab74eacbe873e64494d1449a5be822",
+    "f386942f96c0980cd924399aefa4a48ee66d21b8e7e0d938803f46a38c6e9747",
+    "f4124c3512a9303246e992d58fe99ab86aaa4ae6bedab531698707bb136de2a4",
+    "f7f59e79f064fdb84401447f543576f0b7495bc31cfc6abaa4b2689ec1a5aa91",
+    "fe0c49656fe9abd8d61c77c5affb99a46904ea1126c646512c2a63cd21ca5561",
+}
+
+
+# a planilha salva como página deixa milhares de imagens de um ponto por um ponto (Decretos 1.904, 1.905 e 1.936/2008)
+PONTO = re.compile(r"""\b(?:width|height)\s*=\s*["']?[012]["']?(?=[\s>/])""", re.I)
+
+
+def imagens_da_pagina(html):
+    """Endereço (ou tipo e SHA-256, se embutida) de cada imagem do corpo, menos as de leiaute."""
+    saida = []
+    for marca in re.findall(r"<img\b[^>]*>", html, re.I):
+        m = re.search(r"""\bsrc\s*=\s*["']([^"']+)""", marca, re.I)
+        if not m or len(PONTO.findall(marca)) == 2:
+            continue
+        src = m[1]
+        if src.startswith("data:"):
+            tipo, _, dados = src.partition(",")
+            sha = hashlib.sha256(base64.b64decode(dados)).hexdigest()
+            if sha not in IMAGENS_DE_LEIAUTE:
+                saida.append(f"{tipo}, sha256 {sha}")
+        else:
+            saida.append(htmllib.unescape(src))
+    return list(dict.fromkeys(saida))
+
+
+LIGACAO_DE_PESQUISA = re.compile(r"\**Link para (?:a )?pesquisa(?: das Leis)?:? ?\**")  # o rótulo da ligação que a página perdeu
+CONFERIDOS = {  # atos em que as palavras que a página não traz não são do texto
+    "9524",  # LC 36/1991: notas de alteração reescritas
+    "21805",  # EC 21/2000: resto de marcação
+    "54518",  # Resolução 26/2026: palavras em outra caixa
+}
+
+
+def reler_ato(caminho, id_, hoje):
+    """(situação, texto novo do arquivo ou None, imagens, SHA-256 da página) da releitura da página em cache de um ato publicado."""
+    pagina = os.path.join(RAIZ_ESTADUAIS, UF, "_fonte", "respostas", id_ + ".html.gz")
+    if not os.path.exists(pagina):
+        return "sem página", None, [], ""
+    with gzip.open(pagina, "rb") as f:
+        bruto = f.read()
+    with open(caminho, encoding="utf-8") as f:
+        cabecalho_, titulo, corpo = releitura.cabecalho_e_corpo(f.read())
+    html = decodificar(bruto, "text/html; charset=utf-8")
+    imagens, sha = imagens_da_pagina(html), hashlib.sha256(bruto).hexdigest()
+    try:
+        novo = releitura.converter(html, aceitos={"pre"})
+    except releitura.Retida as e:
+        return f"retida: {e}", None, imagens, sha
+    situacao = releitura.comparar(LIGACAO_DE_PESQUISA.sub("", corpo), LIGACAO_DE_PESQUISA.sub("", novo))
+    if situacao.startswith("a página") and id_ in CONFERIDOS:
+        situacao = "com texto novo"
+    if situacao in ("igual", "mesmo texto") or situacao.startswith("a página"):
+        return situacao, None, imagens, sha
+    campos = []
+    if not ficha(novo) and not re.search(r"^revogada: true$", cabecalho_, re.M):
+        if norma_revogada(html, re.sub(r"[*\\#~]", "", novo)[:2000].upper()):
+            campos.append(("revogada", True))
+    return situacao, f"---\n{releitura.novo_cabecalho(cabecalho_, campos, hoje)}\n---\n{titulo}\n\n{novo}\n", imagens, sha
+
+
+def reler(aplicar):
+    hoje, conta, linhas, raiz = dt.date.today().isoformat(), collections.Counter(), [], os.path.dirname(RAIZ_ESTADUAIS)
+    for base, pastas, arquivos in os.walk(os.path.join(RAIZ_ESTADUAIS, UF)):
+        pastas[:] = sorted(x for x in pastas if not x.startswith("_"))
+        for nome in sorted(arquivos):
+            m = re.search(r"-id(\d+)\.md$", nome)
+            if not m:
+                continue
+            caminho = os.path.join(base, nome)
+            situacao, texto, imagens, sha = reler_ato(caminho, m[1], hoje)
+            conta["a página não traz o que o arquivo tem" if situacao.startswith("a página") else situacao] += 1
+            if situacao.startswith(("a página", "retida")):
+                print(f"[{UF}] {os.path.relpath(caminho, raiz)}: {situacao}", flush=True)
+            if texto and aplicar:
+                with open(caminho + ".tmp", "w", encoding="utf-8") as f:
+                    f.write(texto)
+                os.replace(caminho + ".tmp", caminho)
+            if imagens:
+                linhas.append({"path": os.path.relpath(caminho, raiz), "estado": "conteudo_visual_sem_transcricao",
+                               "fonte": f"{BASE}/ato-normativo/{m[1]}", "sha256_html": sha, "imagens": imagens})
+    print(f"[{UF}]", dict(conta), len(linhas), "com imagem no corpo", flush=True)
+    if aplicar:
+        releitura.registrar(linhas, PENDENTES, MOTIVOS, "scripts/estados/sc.py", hoje)
+
+
 if __name__ == "__main__":
+    if "--reler" in sys.argv:  # relê as páginas em cache dos atos publicados; com --aplica, regrava
+        reler(aplicar="--aplica" in sys.argv)
+        sys.exit()
     ids = list(range(ID_MAX, 0, -1))
     if "--inicio" in sys.argv:
         inicio = int(sys.argv[sys.argv.index("--inicio") + 1])
