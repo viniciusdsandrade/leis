@@ -626922,6 +626922,221 @@
           ]
         }
       }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/1995/dlg-0055-1995-p3308.md",
+      "sha256_md": "cbc21e998239f379f9c3fcaab44d9d1f37e24d2d67ecee3c5627b1b327375e32",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO N.º 0054, DE 12 DE DEZEMBRO DE 1995\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/3308/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO N.º 0054, DE 12 DE DEZEMBRO DE 1995",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/1999/dlg-0102-1999-p1013.md",
+      "sha256_md": "71f61d310b836cdf334545905c57225df9a64dd6886cd079fe8264ba4a5edbf5",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0099, DE 09 DE AGOSTO DE 1999\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/1013/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0099, DE 09 DE AGOSTO DE 1999",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2002/dlg-0128-2002-p6237.md",
+      "sha256_md": "81853948c8c31392aeae412703af352c9b9fde2748580e0ad3a771965cb43b59",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0126, DE 08 DE JULHO DE 2002\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6237/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0126, DE 08 DE JULHO DE 2002",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2002/dlg-0129-2002-p6238.md",
+      "sha256_md": "eb62e14b14c70c44059205d60388e42eb2ce1c138d112b3c727dc21aba9c261d",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO N. º 0114, DE 25 DE OUTUBRO DE 2001\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6238/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO N. º 0114, DE 25 DE OUTUBRO DE 2001",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2003/dlg-0130-2003-p6212.md",
+      "sha256_md": "54434695631cdf43949b15e04871b616cf53b96e0aa6bebab6503237783f50f3",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0126, DE 08 DE JULHO DE 2002\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6212/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0126, DE 08 DE JULHO DE 2002",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2003/dlg-0131-2003-p6261.md",
+      "sha256_md": "365fba95f54a1b930c368861ae062e25f3d5eb3141414c089845b23e60c30c5d",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0116, DE 02 DE JANEIRO DE 2001\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6261/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0116, DE 02 DE JANEIRO DE 2001",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2003/dlg-0135-2003-p6260.md",
+      "sha256_md": "d5b8065f0d150533243ffb5d52c4a97c6ae8c5ef9429af948eaaeac8d1ff9340",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0124, DE 13 DE MARÇO DE 2002\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6260/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0124, DE 13 DE MARÇO DE 2002",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2003/dlg-0136-2003-p6259.md",
+      "sha256_md": "bb5dc5cb6855e87ebac8fb7b89a3ef1a7f3b6422e6727fb26bd261855f082089",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"PROJETO DE DECRETO LEGISLATIVO N.º 0005/01-AL\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6259/texto-integral",
+        "epigrafe_da_pagina": "PROJETO DE DECRETO LEGISLATIVO N.º 0005/01-AL",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2006/dlg-0250-2006-p2889.md",
+      "sha256_md": "cb40f56fd412bd522810903b990ad43d08c35d89512d338cf2729f416b59c8b3",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 0123, DE 13 DE MARÇO DE 2002\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/2889/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 0123, DE 13 DE MARÇO DE 2002",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2011/dlg-0501-2011-p18456.md",
+      "sha256_md": "e2b34c0398b214f60dc01bd77bcd0c5b7ec6dafe22da7f99003cd843f3783eb3",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"PROJETO DE DECRETO LEGISLATIVO N.º 0085/2011-AL\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/18456/texto-integral",
+        "epigrafe_da_pagina": "PROJETO DE DECRETO LEGISLATIVO N.º 0085/2011-AL",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2016/dlg-0624-2016-p39665.md",
+      "sha256_md": "410eeaa00487a133440f87e4dd536636ff4ab8bb43b5f5fe6a08191111d077c7",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"PROJETO DE DECRETO LEGISLATIVO Nº 0023/16 Autor: Deputado Jory Oeiras\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/39665/texto-integral",
+        "epigrafe_da_pagina": "PROJETO DE DECRETO LEGISLATIVO Nº 0023/16 Autor: Deputado Jory Oeiras",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2016/dlg-0637-2016-p39850.md",
+      "sha256_md": "6e0e8cf8281db3dcde99a048808ce6467185b649b4f35ad4dbb12837f198cea0",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"PROJETO DE DECRETO LEGISLATIVO Nº 0030/16-AL\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/39850/texto-integral",
+        "epigrafe_da_pagina": "PROJETO DE DECRETO LEGISLATIVO Nº 0030/16-AL",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/decretos-legislativos/2025/dlg-1691-2025-p102893.md",
+      "sha256_md": "fa478a4ce4995d5de607e6f581862e607da37634b8cb39874b0f1ba74adf759a",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"DECRETO LEGISLATIVO Nº 1.690, DE 09 DE DEZEMBRO DE 2025\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/102893/texto-integral",
+        "epigrafe_da_pagina": "DECRETO LEGISLATIVO Nº 1.690, DE 09 DE DEZEMBRO DE 2025",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/leis-ordinarias/1994/lei-0180-1994-p753.md",
+      "sha256_md": "92f4d62b7e866ad941c1697f1133e061fbbdf289642d15413f0ef01252ba74bf",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI N.º 0181, DE 01 DE DEZEMBRO DE 1994\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/753/texto-integral",
+        "epigrafe_da_pagina": "LEI N.º 0181, DE 01 DE DEZEMBRO DE 1994",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/leis-ordinarias/2003/lei-0769-2003-p6862.md",
+      "sha256_md": "409301e1e6eb2626a0c92c175311b6e51ac4e6e135d08863d0e9fbef1b8ddc83",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 0805, DE 10 DE JANEIRO DE 2004\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6862/texto-integral",
+        "epigrafe_da_pagina": "LEI Nº 0805, DE 10 DE JANEIRO DE 2004",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/leis-ordinarias/2006/lei-1029-2006-p9793.md",
+      "sha256_md": "96cdeca651ee26b501b006a87c5e2fa7186c251ca412ab7c68359e62f9885092",
+      "estado": "somente_ficha_do_catalogo",
+      "motivo": "O e-Legis não traz o texto desta norma, só o título, a ementa e a publicação.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/9793/texto-integral",
+        "regra": "bloco do texto vazio na página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/leis-ordinarias/2007/lei-1111-2007-p8928.md",
+      "sha256_md": "2237080c0225a4f60a0d761b860258bad67509384ef227924881b0f203153aea",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº. 1.110, DE 21 DE AGOSTO DE 2007\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/8928/texto-integral",
+        "epigrafe_da_pagina": "LEI Nº. 1.110, DE 21 DE AGOSTO DE 2007",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
+    },
+    {
+      "path": "estaduais/AP/leis-ordinarias/2013/lei-1734-2013-p19285.md",
+      "sha256_md": "97d980ce435383bf691dca0d8d77a40161fe65f0b6bfdf10fba4fe6346f0df97",
+      "estado": "texto_de_outro_ato_na_fonte",
+      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 1.634, DE 29 DE MARÇO DE 2012\"): falta o texto próprio.",
+      "evidencia": {
+        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/19285/texto-integral",
+        "epigrafe_da_pagina": "LEI Nº 1.634, DE 29 DE MARÇO DE 2012",
+        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
+        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
+      }
     }
   ]
 }

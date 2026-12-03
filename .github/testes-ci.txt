@@ -84,6 +84,7 @@ test_textos_articulados_sapl.py
 test_tributaria_sp.py
 test_verificar_promocoes_ta.py
 estados/test_anexos_fonte.py
+estados/test_ap.py
 estados/test_avisos_fonte.py
 estados/test_ba_numero_epigrafe.py
 estados/test_cadastros_repetidos_pr.py
