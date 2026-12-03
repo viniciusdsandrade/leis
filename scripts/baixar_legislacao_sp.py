@@ -37,6 +37,7 @@ import argparse
 import calendar
 import collections
 import datetime as dt
+import difflib
 import gzip
 import hashlib
 import html as html_mod
@@ -91,6 +92,7 @@ MESES = ["", "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho"
 # o que `comum.html_para_md` representa no Markdown; outra marcação (imagem, lista numerada, pré-formatado) retém o ato
 TAGS_FIEIS = frozenset("p br a span strong b em i u del s strike table tbody thead tfoot tr td th caption colgroup col "
                        "div ul li h1 h2 h3 h4 h5 h6 blockquote font center big small hr".split())
+MES_PARECIDO = 0.75  # semelhança mínima entre o mês mal digitado e o do título
 SOBRESCRITO = str.maketrans("0123456789oa", "⁰¹²³⁴⁵⁶⁷⁸⁹ºª")
 
 RESULTADO = re.compile(r'<div class="bx-resultado">\s*<a href="/(?:leis/)?([^"/]+)">\s*<h4>(.*?)</h4>(.*?)</ul>\s*</div>', re.S)
@@ -105,7 +107,7 @@ NA_LINHA = re.compile(r"</?(?:a|span|b|strong|i|em|u|del|s|strike|font|big|small
 INICIO_DE_BLOCO = re.compile(r"<(?:p|li|td|th|div|h[1-6])\b[^>]*>", re.I)
 TITULO_CATALOGO = re.compile(r"(?P<tipo>\D+?) N[º°] (?P<numero>[\d.]+(?:-[A-Z])?) de (?P<dia>\d{1,2}) de (?P<mes>\S+) de (?P<ano>\d{4})")
 EPIGRAFE = re.compile(r"\b(?P<tipo>DECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:-[A-Z])?)\s*[,.–—-]?\s*"
-                      r"(?:DE\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*DE\s+(?P<mes>[A-ZÇ]+)\s+DE\s+(?P<ano>\d\.?\d{3})\b", re.I)
+                      r"(?:DE\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:DE\s+)?(?P<mes>(?!DE\b)[A-ZÇ]{4,9})\s+(?:DE\s+)?(?P<ano>\d\.?\d{3})\b", re.I)
 ARTIGO = re.compile(r"\bArt(?:igo|s?\.)\s*(?:\d|[úu]nico)", re.I)
 FECHO = re.compile(r"S[ãa]o Paulo, (?:aos? |em )?\d{1,2}[º°o]? de|aos? \d{1,2}[º°o]? (?:dias? )?de|\bPublicad[oa] n[oa]", re.I)
 ORIGINAL_ASSINADO = re.compile(r"original\s+assinado\s+n[º°o.]*\s*$", re.I)
@@ -283,7 +285,13 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
         raise Retido(f"epígrafe de outro ato: {m.group(0)!r} na página de {tipo} {numero}")
     data = data_de(m)
     if not data:
-        raise Retido(f"data inválida na epígrafe: {m.group(0)!r}")
+        # mês mal digitado ("23 de juhlo de 2026"): vale a data do título do catálogo, quando o dia e o ano são os mesmos
+        mesmo_dia = (int(m["dia"]), int(m["ano"].replace(".", ""))) == (data_titulo.day, data_titulo.year)
+        parecido = difflib.SequenceMatcher(None, m["mes"].lower(), MESES[data_titulo.month]).ratio() >= MES_PARECIDO
+        if numero_do_mes(m["mes"]) or not (mesmo_dia and parecido):
+            raise Retido(f"data inválida na epígrafe: {m.group(0)!r}")
+        return data_titulo, (f"a epígrafe traz o mês como {m['mes']!r}; a data deste arquivo é a do título do catálogo, "
+                             "com o mesmo dia e ano")
     if data == data_titulo:
         return data, None
     publicacao = data_br(detalhe.get("Data de publicação"))
