@@ -109,6 +109,7 @@ estados/test_pr_coleta.py
 estados/test_releitura.py
 estados/test_rj_apresentacao.py
 estados/test_rj_complementar.py
+estados/test_rn.py
 estados/test_rs_html.py
 estados/test_sapl.py
 estados/test_sapl_conversao.py

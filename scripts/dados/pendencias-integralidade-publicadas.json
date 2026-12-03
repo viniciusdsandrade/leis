@@ -503652,8 +503652,8 @@
       }
     },
     {
-      "path": "estaduais/RN/leis-complementares/2023/lc-sn-2023-mykoc6n9xf.md",
-      "sha256_md": "0511627936d0cd5ac9ce9d6b198c4a1bc74a73b7eefbc65e46a659ea8ba56283",
+      "path": "estaduais/RN/emendas-constitucionais/2020/ec-20-2020-09-29-mykoc6n9xf.md",
+      "sha256_md": "334485ae1aba89beaab7b8ad2a3ba8dcf936eb8242119ebbd6cd5212bb4dd704",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 32 dos 33 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
       "evidencia": {
@@ -503686,8 +503686,8 @@
       }
     },
     {
-      "path": "estaduais/RN/leis-ordinarias/sem-ano/lei-sn-sem-ano-07bee2819c.md",
-      "sha256_md": "947164b66ba60e44bf11368f91dd215a51bdcbe9dfebef62eede963c28f79cf7",
+      "path": "estaduais/RN/leis-ordinarias/2012/lei-9648-2012-08-01-07bee2819c.md",
+      "sha256_md": "b3d2edbc63163ca8720cd370e9f55f565fbb27297f2a2443c37ca1dbf40c34f2",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 12 dos 764 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
       "evidencia": {
