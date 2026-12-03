@@ -10,13 +10,16 @@ deles passar a vedar o que usa.
 Listagem: a busca por tipo e data de publicação, dez atos por página. A ordem entre atos da mesma data muda de uma
 página para outra, e um ato pode repetir-se numa página e faltar em outra; por isso a listagem é feita por mês, e o
 período que traz repetição é relido em metades até sair sem repetição. Ela fica em
-`municipais/_indice/legislacao-sao-paulo/<tipo>-<ano>.json`; `--relistar` a refaz.
+`municipais/_indice/legislacao-sao-paulo/<tipo>-<ano>.json`; `--relistar` a refaz. O catálogo digita errado o ano da
+publicação de alguns atos, que a listagem do ano deles não traz (o Decreto 62.203, de 2023, está em 2022): `--buracos`
+pede à busca por número cada um que falta entre os listados e põe o que achar no índice do ano do título.
 
 Identidade: vale o título do catálogo, não o endereço, que às vezes traz outro número
 (`decreto-65707-de-1-de-outubro-de-2026` é o Decreto 65.607). O número e o tipo têm de ser os da epígrafe do texto. A
 data do arquivo é a da epígrafe: o catálogo costuma datar as leis pela publicação ou pela promulgação. Quando as duas
 diferem, a da epígrafe só vale se a publicação vier até 45 dias depois dela, e o arquivo registra a diferença em
-`observacao_fonte`.
+`observacao_fonte`. A data de publicação anterior à do ato, ou de mais de 180 dias depois, é erro de digitação do
+catálogo ("12/04/4202"): o arquivo fica sem `data_publicacao`, com a data da fonte em `observacao_fonte`.
 
 Travas, todas com o motivo em `municipais/SP/sao-paulo/_falhas.jsonl`: página só com a ementa (a maioria dos atos
 antigos), epígrafe ausente ou de outro ato, texto sem artigo nem fecho, marcação que a conversão não representa,
@@ -33,6 +36,7 @@ registro de pendências de integralidade. Também é pendência o ato que remete
 que a fonte não entrega, ou entrega vazio, retém o ato.
 
     python3 -I scripts/baixar_legislacao_sp.py --tipos lei,decreto --anos 2026 --listar     # só lista
+    python3 -I scripts/baixar_legislacao_sp.py --tipos lei,decreto --anos 2023-2026 --listar --buracos
     python3 -I scripts/baixar_legislacao_sp.py --tipos lei,decreto --anos 2026 [--max N] [--rps 0.5]
     python3 -I scripts/baixar_legislacao_sp.py --tipos lei,decreto --anos 2026 --so-cache --regravar
     python3 -I scripts/baixar_legislacao_sp.py --registrar-pendencias     # refaz as entradas de São Paulo no registro
@@ -79,7 +83,9 @@ RPS_DOC = 0.2  # o Diário Oficial serve só os anexos, alguns com dezenas de me
 CAMINHOS = {HOST: ["/busca", "/leis/", "/lei-", "/decreto-"], HOST_DOC: ["/md_epubli_visualizar.php"]}
 TIPOS = {"lei": "LEI", "decreto": "DECRETO"}  # linha de comando -> tipo na busca e na epígrafe
 POR_PAGINA = 10
+SEGUIDOS = 5  # mais números seguidos fora da listagem do que isso é ato de outro ano no meio dela, não falta
 DIAS_ATE_A_PUBLICACAO = 45
+DIAS_DE_PUBLICACAO_POSSIVEL = 180  # antes do ato ou depois disso, a data de publicação do catálogo é erro de digitação
 VERSAO = ("texto compilado do Catálogo de Legislação Municipal da Prefeitura de São Paulo, com a redação anterior tachada "
           "onde a fonte a mantém; a fonte declara que não substitui o original publicado no Diário Oficial da Cidade")
 ORIGEM = 'versao_texto: "texto compilado do Catálogo de Legislação Municipal'  # marca dos arquivos deste coletor
@@ -243,6 +249,30 @@ def listar_ano(ler, tipo, ano):
     return list(achados.values())
 
 
+def fora_da_listagem(numeros):
+    """(números que faltam entre o menor e o maior, sequências longas demais para serem falta)."""
+    faltam, longas = [], []
+    ordem = sorted(set(numeros))
+    for a, b in zip(ordem, ordem[1:]):
+        if b - a - 1 > SEGUIDOS:
+            longas.append((a + 1, b - 1))
+        else:
+            faltam += range(a + 1, b)
+    return faltam, longas
+
+
+def url_do_numero(tipo, numero):
+    """A busca por número só acha o ato com o ponto do milhar ("65.763")."""
+    return f"{BASE}/busca?" + urllib.parse.urlencode({"nr_lei": com_pontos(str(numero)), "tipo[]": TIPOS[tipo]})
+
+
+def numero_do_titulo(tipo, titulo):
+    """O número do título do catálogo, quando ele é desse tipo e não traz letra; senão, None."""
+    m = TITULO_CATALOGO.fullmatch(titulo)
+    numero = m["numero"].replace(".", "") if m and m["tipo"].strip().upper() == TIPOS[tipo] else ""
+    return int(numero) if numero.isdigit() else None
+
+
 # ---------------------------------------------------------------------------------------------------- página do ato
 def ler_titulo(titulo):
     """O título do catálogo em (tipo, número sem pontos, data); Retido quando não tem essa forma."""
@@ -349,8 +379,7 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
         fecho = FECHO_DATADO.search(plano)
         if fecho and data_de(fecho) == data and (data.day, data.month) == (data_titulo.day, data_titulo.month):
             # o catálogo troca o ano (Decreto 63.416, de 21 de maio de 2024, sob 2023)
-            return data, (f"o catálogo dá a este ato a data {data_titulo:%d/%m/%Y}" + (f" e a publicação {publicacao:%d/%m/%Y}" if publicacao else "")
-                          + f"; a data deste arquivo é a da epígrafe e do fecho, {data:%d/%m/%Y}")
+            return data, f"o catálogo dá a este ato a data {data_titulo:%d/%m/%Y}; a data deste arquivo é a da epígrafe e do fecho, {data:%d/%m/%Y}"
         raise Retido(f"a data da epígrafe ({data}) difere da do catálogo ({data_titulo}) e da publicação ({publicacao})")
     return data, (f"o catálogo intitula este ato com a data {data_titulo:%d/%m/%Y}; a data deste arquivo é a da epígrafe, "
                   f"e a publicação é de {publicacao:%d/%m/%Y}")
@@ -523,6 +552,9 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
     titulo = f"{rotulo} nº {com_pontos(numero)}, de {por_extenso(data)}"
     texto_final = "\n\n".join([md] + secoes)
     publicacao = data_br(detalhe.get("Data de publicação"))
+    if publicacao and not 0 <= (publicacao - data).days <= DIAS_DE_PUBLICACAO_POSSIVEL:
+        aviso = f"o catálogo dá a publicação em {publicacao:%d/%m/%Y}, que não pode ser a deste ato, e o arquivo fica sem data_publicacao"
+        observacao, publicacao = f"{observacao}; {aviso}" if observacao else aviso, None
     ementa = EMENTA.search(pagina)
     meta = [("titulo", titulo), ("tipo", tipo_canonico), ("tipo_na_fonte", tipo), ("numero", numero), ("data", data.isoformat()),
             ("municipio", MUNICIPIO), ("uf", UF), ("codigo_ibge", CODIGO_IBGE), ("ementa", texto(ementa.group(1)) if ementa else "")]
@@ -763,12 +795,36 @@ def indice_do_ano(fonte, tipo, ano, relistar):
     return itens
 
 
+def completar_por_numero(fonte, tipo, itens):
+    """Pede à busca por número o que falta entre os `itens` e guarda o achado no índice do ano do título, com a marca
+    "por_numero". Devolve os itens achados."""
+    faltam, longas = fora_da_listagem(n for n in (numero_do_titulo(tipo, i["titulo"]) for i in itens) if n is not None)
+    for de, ate in longas:
+        print(f"[sp] {tipo}: {de} a {ate} não pedidos ({ate - de + 1} seguidos fora da listagem)", flush=True)
+    achados, sem_ato = [], []
+    for numero in faltam:
+        do_numero = [i for i in itens_da_busca(fonte.pagina(url_do_numero(tipo, numero))) if numero_do_titulo(tipo, i["titulo"]) == numero]
+        if not do_numero:
+            sem_ato.append(com_pontos(str(numero)))
+        for item in do_numero:
+            achados.append({**item, "por_numero": True})
+            arquivo = INDICE / f"{tipo}-{TITULO_CATALOGO.fullmatch(item['titulo'])['ano']}.json"
+            indice = json.loads(arquivo.read_text(encoding="utf-8")) if arquivo.exists() else None
+            if indice and item["slug"] not in {i["slug"] for i in indice["itens"]}:
+                indice["itens"].append(achados[-1])
+                escrever(arquivo, json.dumps(indice, ensure_ascii=False, indent=1))
+    print(f"[sp] {tipo}: {len(faltam)} números fora da listagem, {len(achados)} na busca por número"
+          + (f"; sem ato no catálogo: {', '.join(sem_ato)}" if sem_ato else ""), flush=True)
+    return achados
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--tipos", default="lei,decreto", help="tipos separados por vírgula: " + ", ".join(TIPOS))
     p.add_argument("--anos", type=anos, default=[], help="anos de publicação: 2026, 2024-2026 ou 1975,1980")
     p.add_argument("--listar", action="store_true", help="só lista os atos e guarda o índice")
     p.add_argument("--relistar", action="store_true", help="refaz a listagem que já está em cache")
+    p.add_argument("--buracos", action="store_true", help="pede por número o que falta na listagem dos anos dados")
     p.add_argument("--so-cache", action="store_true", help="lê só o que já está em disco")
     p.add_argument("--regravar", action="store_true", help="refaz os arquivos já gravados por este coletor")
     p.add_argument("--max", type=int, default=0, help="processa só os N primeiros atos")
@@ -782,6 +838,8 @@ def main():
     tipos = [t.strip() for t in a.tipos.split(",") if t.strip()]
     if not a.anos or not tipos or set(tipos) - set(TIPOS):
         p.error("informe --anos e --tipos válidos")
+    if a.buracos and a.so_cache:
+        p.error("--buracos precisa da rede")
     fonte = Fonte(rps=a.rps, so_cache=a.so_cache)
     if not a.so_cache:
         fonte.conferir_robots()
@@ -791,6 +849,10 @@ def main():
             achados = indice_do_ano(fonte, tipo, ano, a.relistar)
             print(f"[sp] {tipo} {ano}: {len(achados)} atos no catálogo", flush=True)
             itens += achados
+    if a.buracos:
+        for tipo in tipos:
+            ja = {i["slug"] for i in itens}
+            itens += [i for i in completar_por_numero(fonte, tipo, itens) if i["slug"] not in ja]
     if a.listar:
         return 0
     contagem = coletar(fonte, itens[:a.max] if a.max else itens, a.regravar)

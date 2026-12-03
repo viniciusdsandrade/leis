@@ -107,6 +107,49 @@ class Listagem(unittest.TestCase):
             sp.listar_periodo(respostas.__getitem__, "lei", de, ate)
 
 
+class PorNumero(unittest.TestCase):
+    def test_numeros_fora_da_listagem(self):
+        self.assertEqual(sp.fora_da_listagem([5, 1, 2, 7, 40, 41]), ([3, 4, 6], [(8, 39)]))
+        self.assertEqual(sp.fora_da_listagem([]), ([], []))
+
+    def test_endereco_leva_o_ponto_do_milhar(self):
+        self.assertEqual(sp.url_do_numero("decreto", 65763), sp.BASE + "/busca?nr_lei=65.763&tipo%5B%5D=DECRETO")
+
+    def test_numero_do_titulo_e_so_do_tipo_pedido(self):
+        self.assertEqual(sp.numero_do_titulo("decreto", "DECRETO Nº 62.203 de 28 de Fevereiro de 2023"), 62203)
+        self.assertIsNone(sp.numero_do_titulo("decreto", "PORTARIA EXECUTIVO Nº 65.510 de 4 de Setembro de 2026"))
+        self.assertIsNone(sp.numero_do_titulo("lei", "LEI Nº 123-A de 4 de Setembro de 1926"))
+        self.assertIsNone(sp.numero_do_titulo("decreto", "DECRETO sem número"))
+
+    def test_o_que_falta_e_pedido_por_numero_e_fica_no_indice_do_ano_do_titulo(self):
+        def ato(numero, ano=2023):
+            return {"slug": f"decreto-{numero}", "titulo": f"DECRETO Nº {sp.com_pontos(str(numero))} de 28 de Fevereiro de {ano}", "situacao": ""}
+
+        pedidos = []
+
+        def ler(url):
+            pedidos.append(url)
+            if "62.203" in url:
+                return busca([("decreto-62203", "DECRETO Nº 62.203 de 28 de Fevereiro de 2023"),
+                              ("decreto-162203", "DECRETO Nº 162.203 de 1 de Março de 2023")])
+            return busca([])
+
+        fonte = type("F", (), {"pagina": staticmethod(ler)})
+        with tempfile.TemporaryDirectory() as pasta, patch.object(sp, "INDICE", Path(pasta)), patch("builtins.print") as saida:
+            arquivo = Path(pasta) / "decreto-2023.json"
+            itens = [ato(62202), ato(62205), ato(63122, 2024)]
+            arquivo.write_text(json.dumps({"tipo": "decreto", "ano": 2023, "itens": itens[:2]}), encoding="utf-8")
+            for _ in range(2):  # pedir de novo não repete o ato no índice
+                achados = sp.completar_por_numero(fonte, "decreto", itens)
+            self.assertEqual([(i["slug"], i["por_numero"]) for i in achados], [("decreto-62203", True)])
+            self.assertEqual([i["slug"] for i in json.loads(arquivo.read_text(encoding="utf-8"))["itens"]],
+                             ["decreto-62202", "decreto-62205", "decreto-62203"])
+        self.assertEqual(pedidos, [sp.url_do_numero("decreto", n) for n in (62203, 62204)] * 2)
+        ditos = " ".join(c.args[0] for c in saida.call_args_list)
+        self.assertIn("62206 a 63121 não pedidos (916 seguidos fora da listagem)", ditos)
+        self.assertIn("2 números fora da listagem, 1 na busca por número; sem ato no catálogo: 62.204", ditos)
+
+
 class Identidade(unittest.TestCase):
     def test_titulo_do_catalogo(self):
         self.assertEqual(sp.ler_titulo("LEI Nº 18.412 de 3 de Março de 2026"), ("LEI", "18412", dt.date(2026, 3, 3)))
@@ -148,11 +191,22 @@ class Identidade(unittest.TestCase):
         item = {**ITEM, "slug": "decreto-65763-de-1-de-dezembro-de-2025", "titulo": "DECRETO Nº 65.763 de 1 de Dezembro de 2025"}
         ato = montar(CORPO, item, detalhes("02/12/2025", "01/12/2025"))
         self.assertEqual(ato["caminho"].parent.name, "2026")
-        self.assertIn("o catálogo dá a este ato a data 01/12/2025 e a publicação 02/12/2025; a data deste arquivo é a da epígrafe e do fecho, 01/12/2026",
-                      ato["conteudo"])
+        self.assertIn("o catálogo dá a este ato a data 01/12/2025; a data deste arquivo é a da epígrafe e do fecho, 01/12/2026; "
+                      "o catálogo dá a publicação em 02/12/2025, que não pode ser a deste ato", ato["conteudo"])
         for antes, depois in (("aos 1º de dezembro de 2026", "aos 1º de dezembro de 2025"), ("aos 1º de dezembro de 2026, ", "")):
             with self.assertRaisesRegex(sp.Retido, "data da epígrafe"):
                 montar(CORPO.replace(antes, depois), item, detalhes("02/12/2025", "01/12/2025"))
+
+    def test_publicacao_impossivel_no_catalogo_fica_fora_com_a_observacao(self):
+        for data in ("30/11/2026", "02/12/4202", "31/05/2027"):  # anterior ao ato; ano mal digitado; 181 dias depois
+            cabecalho = montar(CORPO, ITEM, detalhes(data))["conteudo"].split("\n---\n")[0]
+            self.assertNotIn("\ndata_publicacao", cabecalho)
+            self.assertIn(f'\npublicacao: "Diário Oficial da Cidade de {data}, p. 4"', cabecalho)
+            self.assertIn(f'\nobservacao_fonte: "o catálogo dá a publicação em {data}, que não pode ser a deste ato', cabecalho)
+        for data in ("01/12/2026", "30/05/2027"):  # no dia do ato; 180 dias depois
+            cabecalho = montar(CORPO, ITEM, detalhes(data))["conteudo"].split("\n---\n")[0]
+            self.assertIn("\ndata_publicacao", cabecalho)
+            self.assertNotIn("\nobservacao_fonte", cabecalho)
 
     def test_epigrafe_sem_a_preposicao_da_data(self):
         for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026", "1º D E DEZembro D E 2026",
