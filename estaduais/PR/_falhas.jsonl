@@ -233,3 +233,4 @@
 {"codAto": "44634", "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual", "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 914 1073 rgb 3 8 image no 4 0 136 110 154K 5.3%", "codArquivoAnexado": "20840", "status": "sem_texto"}
 {"codAto": "33853", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2008-06-29", "publicacao": "2001-07-02", "fecho": "29 de junho de 2001", "status": "sem_texto"}
 {"codAto": "42933", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2007-10-25", "publicacao": "2004-10-25", "fecho": "25 de outubro de 2004", "status": "sem_texto"}
+{"codAto": "25501", "motivo": "epígrafe com data posterior à publicação e de ano diferente do fecho", "epigrafe": "2002-01-07", "publicacao": "2000-01-10", "fecho": "07 de janeiro de 2000", "status": "sem_texto"}
