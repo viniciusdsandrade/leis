@@ -1,9 +1,9 @@
-"""Transcrição fiel de anexo em Word: DOC (do Word 97 em diante) e DOCX, sem programa externo.
+"""Transcrição fiel de anexo em Word, DOC (do Word 97 em diante) e DOCX, ou em LibreOffice, ODT, sem programa externo.
 
 O DOC é lido pela especificação do formato ([MS-CFB] e [MS-DOC]): a tabela de trechos dá o texto do corpo, as propriedades
 de parágrafo dizem o que é célula e fim de linha de tabela, a definição da linha dá as células juntadas e as propriedades
-de caractere, o negrito, o itálico e o tachado. O DOCX é lido do XML. O resultado é HTML simples (p, table, b, i, s), que o
-html2md converte.
+de caractere, o negrito, o itálico e o tachado. O DOCX e o ODT são lidos do XML. O resultado é HTML simples (p, table, b, i,
+s), que o html2md converte.
 
 O que o arquivo tem e este leitor não representa impede a transcrição (`NaoTranscrito`, com o motivo): caixa de texto, nota
 de rodapé, nota final, comentário, texto em revisão, texto oculto, fórmula, numeração automática e tabela dentro de tabela.
@@ -13,15 +13,23 @@ import bisect
 import collections
 import html as htmllib
 import io
+import os
 import re
 import struct
+import sys
 import zipfile
 import xml.etree.ElementTree as ET
+
+sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")]
+from comum import html_para_md  # noqa: E402
+from releitura import ITALICO, mesmo_texto, sem_ordinal_tachado  # noqa: E402
+from tachado import marcado_na_fonte, tachado_do_markdown  # noqa: E402
 
 OLE = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 LIVRE = 0xFFFFFFFE  # a partir daqui o número não é de setor
 TAMANHO_DO_OPERANDO = {0: 1, 1: 1, 2: 2, 3: 4, 4: 2, 5: 2, 7: 3}
 IMAGEM_NO_TEXTO = re.compile("[\x01\x08]")
+RISCO = re.compile(r"\s*\d?[*+][-=*+]{20,}[*+]\s*")  # "+-------+-----+" ou "*------*---*"
 
 
 class NaoTranscrito(ValueError):
@@ -32,7 +40,7 @@ def formato(bruto):
     if bruto[:8] == OLE:
         return "doc"
     if bruto[:4] == b"PK\x03\x04":
-        return "docx"
+        return "odt" if b"mimetypeapplication/vnd.oasis.opendocument.text" in bruto[:200] else "docx"
     return "rtf" if bruto[:5] == b"{\\rtf" else ""
 
 
@@ -571,6 +579,155 @@ def html_do_docx(bruto):
     return "".join(saida), "".join(texto), bool(etiquetas["drawing"] or etiquetas["pict"] or etiquetas["object"])
 
 
+# ------------------------------------------------------------------------------------------------------------------ ODT
+IMPEDE_NO_ODT = {"text:tracked-changes": "texto em revisão", "text:note": "nota de rodapé", "office:annotation": "comentário",
+                 "drawing:text-box": "caixa de texto", "text:list": "numeração automática", "drawing:control": "controle de formulário",
+                 "text:table-of-content": "índice automático", "text:ruby": "texto anotado"}
+SEM_TEXTO_NO_ODT = {"text:soft-page-break", "text:bookmark", "text:bookmark-start", "text:bookmark-end", "text:reference-mark",
+                    "text:reference-mark-start", "text:reference-mark-end", "text:sequence-decls", "text:variable-decls",
+                    "text:user-field-decls", "office:forms", "table:table-column", "table:table-columns", "table:covered-table-cell"}
+PARTES_DO_ODT = {"text:span", "text:a", "text:sequence", "text:page-number", "text:page-count", "text:date", "text:time", "text:title",
+                 "text:bookmark-ref", "text:reference-ref", "text:text-input", "text:author-name", "text:file-name"}
+
+
+def nome_odf(etiqueta):
+    """ "{urn:oasis:names:tc:opendocument:xmlns:text:1.0}p" -> "text:p"."""
+    espaco, _, local = etiqueta[1:].rpartition("}")
+    partes = espaco.split(":")
+    return f"{partes[-2]}:{local}" if len(partes) > 3 else local
+
+
+def atributos_odf(e):
+    return {nome_odf(k) if k.startswith("{") else k: v for k, v in e.attrib.items()}
+
+
+def estilos_do_odt(*raizes):
+    """{(família, nome): ({marca: ligada}, estilo de que vem)}."""
+    estilos = {}
+    for raiz in raizes:
+        for e in raiz.iter():
+            if nome_odf(e.tag) != "style:style":
+                continue
+            a, marcas = atributos_odf(e), {}
+            for filho in e:
+                if nome_odf(filho.tag) != "style:text-properties":
+                    continue
+                p = atributos_odf(filho)
+                if peso := p.get("xsl-fo-compatible:font-weight"):
+                    marcas["b"] = peso == "bold" or (peso.isdigit() and int(peso) >= 600)
+                if italico := p.get("xsl-fo-compatible:font-style"):
+                    marcas["i"] = italico != "normal"
+                for campo in ("style:text-line-through-style", "style:text-line-through-type"):
+                    if campo in p:
+                        marcas["s"] = p[campo] != "none"
+                if "text:display" in p:
+                    marcas["oculto"] = p["text:display"] == "none"
+            estilos[(a.get("style:family"), a.get("style:name"))] = marcas, a.get("style:parent-style-name")
+    return estilos
+
+
+def html_do_odt(bruto):
+    """(HTML, texto do corpo, tem imagem ou objeto) de um ODT."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(bruto)) as z:
+            xml = z.read("content.xml")
+            raiz, estilos = ET.fromstring(xml), ET.fromstring(z.read("styles.xml"))
+    except (KeyError, zipfile.BadZipFile, ET.ParseError) as e:
+        raise NaoTranscrito("arquivo ZIP que não é documento do LibreOffice") from e
+    corpo = next((e for e in raiz.iter() if nome_odf(e.tag) == "office:text"), None)
+    if corpo is None:
+        raise NaoTranscrito("arquivo ZIP que não é documento do LibreOffice")
+    etiquetas = collections.Counter(nome_odf(e.tag) for e in corpo.iter())
+    for etiqueta, motivo in IMPEDE_NO_ODT.items():
+        if etiquetas[etiqueta]:
+            raise NaoTranscrito("documento com " + motivo)
+    niveis = [atributos_odf(e) for e in estilos.iter() if nome_odf(e.tag) == "text:outline-level-style"]
+    if etiquetas["text:h"] and any(n.get("style:num-format") for n in niveis):
+        raise NaoTranscrito("documento com numeração automática")
+    estilos = estilos_do_odt(estilos, raiz)
+
+    def marcas_de(familia, nome, herdadas):
+        marcas, vistos = dict(herdadas), []
+        while (familia, nome) in estilos and nome not in vistos:
+            vistos.append(nome)
+            nome = estilos[(familia, nome)][1]
+        for nome in reversed(vistos):
+            marcas.update(estilos[(familia, nome)][0])
+        return marcas
+
+    def trechos(e, marcas):
+        yield e.text or "", marcas
+        for filho in e:
+            etiqueta, a = nome_odf(filho.tag), atributos_odf(filho)
+            if etiqueta in PARTES_DO_ODT:
+                yield from trechos(filho, marcas_de("text", a.get("text:style-name"), marcas))
+            elif etiqueta == "text:s":
+                yield " " * int(a.get("text:c", 1)), marcas
+            elif etiqueta in ("text:tab", "text:line-break"):
+                yield " " if etiqueta == "text:tab" else "\n", marcas
+            elif etiqueta not in SEM_TEXTO_NO_ODT and not etiqueta.startswith(("drawing:", "text:change")):
+                raise NaoTranscrito(f"documento com {etiqueta}")
+            yield filho.tail or "", marcas
+
+    def do_paragrafo(e):
+        saida, abertas = [], ()
+        for trecho, marcas in trechos(e, marcas_de("paragraph", atributos_odf(e).get("text:style-name"), {})):
+            if marcas.get("oculto") and trecho.strip():
+                raise NaoTranscrito("documento com texto oculto")
+            vale = abertas if not trecho.strip() else tuple(m for m in "bis" if marcas.get(m))
+            if vale != abertas:
+                saida += [f"</{m}>" for m in reversed(abertas)] + [f"<{m}>" for m in vale]
+                abertas = vale
+            saida.append(htmllib.escape(trecho, quote=False).replace("\n", "<br>"))
+        return "".join(saida + [f"</{m}>" for m in reversed(abertas)])
+
+    def linhas_de(tabela):
+        for e in tabela:
+            if nome_odf(e.tag) == "table:table-row":
+                yield e
+            elif nome_odf(e.tag) in ("table:table-header-rows", "table:table-rows", "table:table-row-group"):
+                yield from linhas_de(e)
+
+    def da_tabela(tabela):
+        saida = []
+        for tr in linhas_de(tabela):
+            celulas = []
+            for tc in tr:
+                if nome_odf(tc.tag) != "table:table-cell":
+                    continue
+                a, partes = atributos_odf(tc), []
+                for e in tc:
+                    if nome_odf(e.tag) not in ("text:p", "text:h"):
+                        raise NaoTranscrito("documento com tabela dentro de tabela" if "table" in e.tag else f"documento com {nome_odf(e.tag)}")
+                    partes.append(do_paragrafo(e))
+                while partes and not partes[-1].strip():
+                    partes.pop()
+                junta = "".join(f' {n}="{a[k]}"' for k, n in (("table:number-columns-spanned", "colspan"), ("table:number-rows-spanned", "rowspan"))
+                                if a.get(k, "1") != "1")
+                celulas += [f"<td{junta}>{'<br>'.join(partes)}</td>"] * int(a.get("table:number-columns-repeated", 1))
+            saida += [f"<tr>{''.join(celulas)}</tr>"] * int(atributos_odf(tr).get("table:number-rows-repeated", 1))
+        return f"<table>{''.join(saida)}</table>"
+
+    def blocos(e):
+        for filho in e:
+            etiqueta = nome_odf(filho.tag)
+            if etiqueta in ("text:p", "text:h"):
+                trecho = do_paragrafo(filho)
+                if re.sub(r"<[^>]+>", "", trecho).strip():
+                    yield f"<p>{trecho}</p>"
+            elif etiqueta == "table:table":
+                yield da_tabela(filho)
+            elif etiqueta == "text:section" and atributos_odf(filho).get("text:display", "true") == "true":
+                yield from blocos(filho)
+            elif etiqueta not in SEM_TEXTO_NO_ODT and not etiqueta.startswith("drawing:"):
+                raise NaoTranscrito(f"documento com {etiqueta}")
+
+    cru = xml.decode("utf-8")
+    cru = re.sub(r"<text:(?:s|tab|line-break|p|h)\b[^>]*>", " ", cru[max(0, cru.find("<office:text")) :])
+    texto = htmllib.unescape(re.sub(r"<[^>]+>", "", cru))
+    return "".join(blocos(corpo)), texto, bool(etiquetas["drawing:image"] or etiquetas["drawing:object"] or etiquetas["drawing:object-ole"])
+
+
 # --------------------------------------------------------------------------------------------------------- transcrição
 def palavras(texto):
     return collections.Counter(re.findall(r"[^\W_]+", texto))
@@ -582,9 +739,9 @@ def texto_do_html(html):
 
 def html_fiel(bruto):
     """(HTML, tem imagem ou objeto que ele não traz); NaoTranscrito se as palavras não são as do arquivo."""
-    leitor = {"doc": html_do_doc, "docx": html_do_docx}.get(formato(bruto))
+    leitor = {"doc": html_do_doc, "docx": html_do_docx, "odt": html_do_odt}.get(formato(bruto))
     if not leitor:
-        raise NaoTranscrito("o arquivo não é DOC nem DOCX")
+        raise NaoTranscrito("o arquivo não é DOC, DOCX nem ODT")
     try:
         html, texto, com_imagem = leitor(bruto)
     except (struct.error, IndexError) as e:
@@ -595,3 +752,32 @@ def html_fiel(bruto):
     if a != b:
         raise NaoTranscrito(f"o texto montado difere do arquivo (faltam {sum((a - b).values())} palavras, sobram {sum((b - a).values())})")
     return html, com_imagem
+
+
+def quadro_desenhado(html):
+    """O anexo que desenha o quadro com sinais ("+----+", "*----*", "|") vai em bloco de texto, linha por linha e com os
+    espaços do arquivo, que são o que alinha as colunas; "" nos demais anexos."""
+    if re.search(r"<(?:table|s|i)\b", html):
+        return ""
+    linhas = [htmllib.unescape(re.sub(r"<[^>]+>", "", p)).rstrip()
+              for p in re.findall(r"<p>(.*?)</p>", html.replace("<br>", "</p><p>"), re.S)]
+    riscos = sum(bool(RISCO.fullmatch(linha)) for linha in linhas)
+    return "```text\n" + "\n".join(linhas) + "\n```" if riscos > 2 and "```" not in html else ""
+
+
+def markdown_fiel(bruto):
+    """(Markdown, tem imagem ou objeto que ele não traz); NaoTranscrito se as letras ou o tachado não são os do arquivo."""
+    html, com_imagem = html_fiel(bruto)
+    quadro = quadro_desenhado(html)
+    if quadro:
+        return quadro, com_imagem
+    html = sem_ordinal_tachado(html)
+    tachado, _ = marcado_na_fonte(html)
+    for fragmento in (html, ITALICO.sub("", html)):
+        try:
+            md = html_para_md(fragmento)
+        except ValueError as e:
+            raise NaoTranscrito(f"conversão: {str(e)[:80]}") from e
+        if mesmo_texto(html, md) and tachado_do_markdown(md) == tachado:
+            return md.strip(), com_imagem
+    raise NaoTranscrito("o texto do Markdown difere do do arquivo")
