@@ -118,9 +118,9 @@ LINK = re.compile(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', re.S)
 NA_LINHA = re.compile(r"</?(?:a|span|b|strong|i|em|u|del|s|strike|font|big|small|sup|sub)\b[^>]*>", re.I)
 INICIO_DE_BLOCO = re.compile(r"<(?:p|li|td|th|div|h[1-6])\b[^>]*>", re.I)
 TITULO_CATALOGO = re.compile(r"(?P<tipo>\D+?) N[º°] (?P<numero>[\d.]+(?:-[A-Z])?) de (?P<dia>\d{1,2}) de (?P<mes>\S+) de (?P<ano>\d{4})")
-# a fonte às vezes come a primeira letra ("ecreto nº"), parte o número ("63. 152") e parte ("D E 2025"), dobra ("DE DE 2024") ou omite ("2 fevereiro") a preposição
-EPIGRAFE = re.compile(r"\b(?P<tipo>D?ECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:(?<=\.)\s\d{3}\b)?(?:-[A-Z])?)\s*[,.–—-]?\s*"
-                      r"(?:D ?E\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:D ?E\s+){0,2}(?P<mes>[A-ZÇ]{4,9})\s+(?:D ?E\s+){0,2}(?P<ano>\d\.?\d{3})\b",
+# a fonte às vezes come a primeira letra ("ecreto nº"), parte o número ("63. 152"), cola o mês ("NOVEMBRODE") e parte ("D E 2025"), dobra ("DE DE 2024") ou omite ("2 fevereiro") a preposição
+EPIGRAFE = re.compile(r"\b(?P<tipo>D?ECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?:DE\s+)?(?P<numero>\d[\d.]*(?:(?<=\.)\s\d{3}\b)?(?:-[A-Z])?)\s*[,.–—-]?\s*"
+                      r"(?:D ?E\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:D ?E\s+){0,2}(?P<mes>[A-ZÇ0]{4,9})\s*(?:D ?E\s+){0,2}(?P<ano>\d\.?\d{3,4})\b",
                       re.I)
 ARTIGO = re.compile(r"\bArt(?:igo|s?\.)\s*(?:\d|[úu]nico)", re.I)
 FECHO = re.compile(r"S[ãa]o Paulo, (?:aos? |em )?\d{1,2}[º°o]? de|aos? \d{1,2}[º°o]? (?:dias? )?de|\bPublicad[oa] n[oa]", re.I)
@@ -138,6 +138,9 @@ def texto(trecho):
     espaço ("<a>2007</a>, para"); a de bloco separa."""
     plano = html_mod.unescape(re.sub(r"<[^>]+>", " ", NA_LINHA.sub("", trecho))).replace("\xa0", " ")
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", plano)).strip()
+
+
+FECHO_DATADO = re.compile(r"\baos?\s+(?P<dia>\d{1,2})\s*[º°o]?\s+de\s+(?P<mes>[A-ZÇ]{4,9})\s+de\s+(?P<ano>\d\.?\d{3})\s*,\s*\d+\s*º?\s+da\s+funda", re.I)
 
 
 def numero_do_mes(nome):
@@ -331,6 +334,10 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
         # mês mal digitado ("23 de juhlo de 2026"): vale a data do título do catálogo, quando o dia e o ano são os mesmos
         mesmo_dia = (int(m["dia"]), int(m["ano"].replace(".", ""))) == (data_titulo.day, data_titulo.year)
         parecido = difflib.SequenceMatcher(None, m["mes"].lower(), MESES[data_titulo.month]).ratio() >= MES_PARECIDO
+        fecho = FECHO_DATADO.search(plano)
+        if (int(m["dia"]), numero_do_mes(m["mes"])) == (data_titulo.day, data_titulo.month) and fecho and data_de(fecho) == data_titulo:
+            return data_titulo, (f"a epígrafe traz o ano como {m['ano']!r}; a data deste arquivo é a do título do catálogo e do fecho, "
+                                 "com o mesmo dia e mês")
         if numero_do_mes(m["mes"]) or not (mesmo_dia and parecido):
             raise Retido(f"data inválida na epígrafe: {m.group(0)!r}")
         return data_titulo, (f"a epígrafe traz o mês como {m['mes']!r}; a data deste arquivo é a do título do catálogo, "
@@ -339,6 +346,11 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
         return data, None
     publicacao = data_br(detalhe.get("Data de publicação"))
     if not publicacao or not 0 <= (publicacao - data).days <= DIAS_ATE_A_PUBLICACAO:
+        fecho = FECHO_DATADO.search(plano)
+        if fecho and data_de(fecho) == data and (data.day, data.month) == (data_titulo.day, data_titulo.month):
+            # o catálogo troca o ano (Decreto 63.416, de 21 de maio de 2024, sob 2023)
+            return data, (f"o catálogo dá a este ato a data {data_titulo:%d/%m/%Y}" + (f" e a publicação {publicacao:%d/%m/%Y}" if publicacao else "")
+                          + f"; a data deste arquivo é a da epígrafe e do fecho, {data:%d/%m/%Y}")
         raise Retido(f"a data da epígrafe ({data}) difere da do catálogo ({data_titulo}) e da publicação ({publicacao})")
     return data, (f"o catálogo intitula este ato com a data {data_titulo:%d/%m/%Y}; a data deste arquivo é a da epígrafe, "
                   f"e a publicação é de {publicacao:%d/%m/%Y}")
@@ -418,7 +430,7 @@ def transcrever(bruto):
 
 def secoes_de_anexos(anexos, baixar):
     """(seções em Markdown, transcritos, pendentes) dos anexos do ato; `baixar(url)` devolve (status, bytes)."""
-    secoes, transcritos, pendentes = [], [], []
+    secoes, transcritos, pendentes, feitos = [], [], [], {}
     for a in anexos:
         status, bruto = baixar(a["url"])
         if status != 200 or not bruto:
@@ -433,9 +445,13 @@ def secoes_de_anexos(anexos, baixar):
         if razao:
             secoes.append(f"{cabeca}, sem transcrição neste arquivo: {razao}.")
             pendentes.append({"nome": a["nome"], "url": a["url"], "sha256": sha, "bytes": len(bruto), "motivo": razao})
+        elif sha in feitos:  # o portal guarda cópia do documento do Diário Oficial
+            secoes.append(f"{cabeca}: o mesmo arquivo, byte a byte, do {feitos[sha]}, transcrito acima.")
+            transcritos.append(f"{a['nome']} (sha256 {sha})")
         else:
             secoes.append(f"{cabeca}.\n\n{conteudo}")
             transcritos.append(f"{a['nome']} (sha256 {sha})")
+            feitos[sha] = identidade
     return secoes, transcritos, pendentes
 
 
