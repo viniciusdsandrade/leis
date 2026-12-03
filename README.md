@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.540.550 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.540.305 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 531.891 | 92,1% |
-| 2 | Infralegal e jurisprudência | 875.645 | 80,1% |
-| 3 | Direito municipal | 133.014 | 1,2% |
-| | **Total** | **1.540.550** | |
+| 1 | Legislação federal e leis estaduais | 531.855 | 92,1% |
+| 2 | Infralegal e jurisprudência | 875.618 | 80,1% |
+| 3 | Direito municipal | 132.832 | 1,2% |
+| | **Total** | **1.540.305** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -293,6 +293,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **CONFAZ**: 389 atos do portal publicados sem as imagens do corpo (246 despachos, 107 atos COTEPE, 30 protocolos, 5 convênios e 1 ajuste SINIEF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`reguladores/confaz/_imagens_pendentes.jsonl`](reguladores/confaz/_imagens_pendentes.jsonl): a imagem é o modelo de documento, o mapa ou a tabela escaneada que o ato anexa (nos despachos e atos COTEPE de ECF e PAF-ECF, em geral uma figura de menos de 2 KB, como o símbolo que o equipamento imprime no cupom); o campo `imagens_nao_transcritas` do arquivo diz quantas ficaram de fora, e eles não contam no progresso |
 | **Paraná**: 12.826 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem, de camada textual insuficiente ou sem o mapa de caracteres da fonte, ou arquivo que não é PDF: DOC, DOCX, ODT, RTF, JPEG, TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
 | **São Paulo (capital)**: 61 atos de 2023 a 2026 publicados sem o anexo que não dá transcrição fiel (52: PDF com página escaneada ou com imagem, ou página HTML) ou sem a imagem do corpo (9) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`municipais/SP/sao-paulo/_anexos_pendentes.jsonl`](municipais/SP/sao-paulo/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; os campos `anexos_nao_transcritos` e `imagens_nao_transcritas` do arquivo dizem o que ficou de fora, e eles não contam no progresso |
+| **245 documentos publicados com trecho ilegível** | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_ilegivel_na_transcricao`): em 178 atos de Salvador o PDF do Diário Oficial traz trechos, em geral do anexo, numa fonte sem mapa de caracteres, e o texto os marca; em 57 (19 do Piauí, 15 da Receita Federal, 6 do Tocantins, 5 do Maranhão, 5 do Distrito Federal, 3 do Rio Grande do Norte, 2 de Rondônia, 1 de Alagoas e 1 de Jaguaré) a camada de texto do PDF usa fonte sem mapa e o trecho sai como número de glifo; em 10 (3 do Piauí, 2 de Santa Catarina, 1 da Paraíba, 1 do Tocantins, 1 de Montadas, 1 de Santa Lúcia e 1 de Paulínia) a própria fonte traz caracteres perdidos |
 | **CONTRAN**: resoluções 1.020 a 1.031 | não aparecem no DOU sob a hierarquia do CONTRAN |
 
 ### Pendências das fontes estaduais
@@ -315,6 +316,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | Verificação | Como |
 | --- | --- |
 | Cabeçalho, datas, pastas, tipos e estrutura | `scripts/auditar.py --staged`, sobre os arquivos exatamente como entrarão no commit |
+| Texto ilegível (fonte do PDF sem mapa de caracteres, acento perdido) | `scripts/auditar.py` barra o documento com 20 ou mais caracteres de controle ou U+FFFD que não esteja registrado como pendência de integralidade |
 | Identidade IBGE, rotas e duplicatas entre lotes municipais | `scripts/auditar_municipal.py --staged` |
 | Identidade das normas de Campinas contra a API do SAPL | `scripts/municipios/campinas/campinas.py verificar` |
 | Testes dos coletores e conversores | os testes listados em `.github/testes-ci.txt`, rodados no CI |

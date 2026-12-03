@@ -3,7 +3,8 @@
     python3 -I scripts/auditar.py estaduais/MS
     python3 -I scripts/auditar.py --staged
 
-Não certifica a completude jurídica nem a fidelidade da conversão à fonte.
+Não certifica a completude jurídica nem a fidelidade da conversão à fonte. Texto ilegível (fonte do PDF sem mapa de
+caracteres, acento perdido) só passa no documento registrado em scripts/dados/pendencias-integralidade-publicadas.json.
 """
 import argparse
 import collections
@@ -17,9 +18,16 @@ import sys
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pendencias_integralidade import carregar  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
 BASES = ("federal", "estaduais", "reguladores", "jurisprudencia", "tratados", "municipais")
 CAMPOS = {"titulo", "tipo", "numero", "data", "versao_texto", "fonte", "baixado_em"}
+# controle C0 (o pdftotext devolve o número do glifo quando a fonte não traz o mapa de caracteres) e U+FFFD (acento perdido)
+SEM_LEITURA = re.compile("[\x00-\x08\x0b\x0e-\x1f\x7f\ufffd]")
+LIMITE_SEM_LEITURA = 20
+ILEGIVEL = f"texto ilegível: {LIMITE_SEM_LEITURA} ou mais caracteres de controle ou U+FFFD"
 
 
 def validar(texto, caminho, hoje):
@@ -69,6 +77,11 @@ def validar(texto, caminho, hoje):
         erros.append("corpo vazio")
     if "\x00" in texto:
         erros.append("caractere NUL")
+    sem_leitura = len(SEM_LEITURA.findall(texto))
+    if sem_leitura >= LIMITE_SEM_LEITURA:
+        erros.append(ILEGIVEL)
+    elif sem_leitura:
+        avisos.append("caractere de controle ou U+FFFD")
     return erros, avisos
 
 
@@ -117,11 +130,15 @@ def main():
     if a.staged and a.alvos:
         ap.error("use --staged ou caminhos, sem combinar os dois")
     hoje = dt.datetime.now(ZoneInfo("America/Recife")).date()
+    pendentes = carregar(RAIZ, a.staged)
     cont, avisos, motivos, exemplos = collections.Counter(), collections.Counter(), collections.Counter(), []
     destino = open(a.falhas, "w", encoding="utf-8") if a.falhas else contextlib.nullcontext()
     with destino as registro:
         for nome, texto in documentos(a.alvos, a.staged):
             erros, alertas = validar(texto, nome, hoje)
+            if ILEGIVEL in erros and nome in pendentes:
+                erros.remove(ILEGIVEL)
+                alertas.append("texto ilegível registrado como pendência de integralidade")
             cont["arquivos"] += 1
             cont["com_erros"] += bool(erros)
             avisos.update(alertas)

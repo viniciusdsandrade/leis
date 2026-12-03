@@ -78,12 +78,16 @@ def decodificar(dados, content_type=""):
     cs = m.group(1) if m else None
     if isinstance(cs, bytes):
         cs = cs.decode("ascii", "ignore")
-    for enc in filter(None, [cs, "utf-8", "cp1252"]):
+    for enc in filter(None, [cs, "utf-8"]):
         try:
             return dados.decode(enc)
         except (LookupError, UnicodeDecodeError):
             continue
-    return dados.decode("utf-8", errors="replace")
+    # um byte solto não decide pela página inteira: vale a leitura que perde menos letras
+    texto = dados.decode("utf-8", errors="replace")
+    perdidas = texto.count("\ufffd") - dados.count(b"\xef\xbf\xbd")
+    inteiras = len(re.findall("[^\x00-\x7f\ufffd]", texto))
+    return dados.decode("cp1252", errors="replace") if perdidas > inteiras else texto
 
 
 def yaml_str(v):
