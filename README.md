@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.550.423 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.550.417 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.150 | 91,9% |
-| 2 | Infralegal e jurisprudência | 884.155 | 80,4% |
+| 1 | Legislação federal e leis estaduais | 532.157 | 91,9% |
+| 2 | Infralegal e jurisprudência | 884.142 | 80,3% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.550.423** | |
+| | **Total** | **1.550.417** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -206,7 +206,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
 | Federal | Dados abertos do Senado (índice) e normas.leg.br (texto) | compilado vigente quando existe; senão, a publicação original |
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado |
-| AP | e-Legis da Assembleia | texto integral em PDF e Constituição consolidada |
+| AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
 | CE | BELT (Banco Eletrônico de Leis Temáticas) | HTML |
 | DF | SINJ-DF | texto compilado |
@@ -294,7 +294,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **Paraná**: 12.675 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem, de camada textual insuficiente ou sem o mapa de caracteres da fonte; documento do Word ou do LibreOffice que só traz imagem; planilha, RTF, JPEG, PNG ou TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
 | **São Paulo (capital)**: 79 atos de 2022 a 2026 publicados sem o anexo que não dá transcrição fiel (68: PDF com página escaneada, com imagem ou de fonte sem mapa de caracteres, documento do Office ou página HTML), sem a imagem do corpo (10) ou sem o anexo a que remetem, ausente da página (1) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`municipais/SP/sao-paulo/_anexos_pendentes.jsonl`](municipais/SP/sao-paulo/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; os campos `anexos_nao_transcritos` e `imagens_nao_transcritas` do arquivo dizem o que ficou de fora, e eles não contam no progresso |
 | **245 documentos publicados com trecho ilegível** | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_ilegivel_na_transcricao`): em 178 atos de Salvador o PDF do Diário Oficial traz trechos, em geral do anexo, numa fonte sem mapa de caracteres, e o texto os marca; em 57 (19 do Piauí, 15 da Receita Federal, 6 do Tocantins, 5 do Maranhão, 5 do Distrito Federal, 3 do Rio Grande do Norte, 2 de Rondônia, 1 de Alagoas e 1 de Jaguaré) a camada de texto do PDF usa fonte sem mapa e o trecho sai como número de glifo; em 10 (3 do Piauí, 2 de Santa Catarina, 1 da Paraíba, 1 do Tocantins, 1 de Montadas, 1 de Santa Lúcia e 1 de Paulínia) a própria fonte traz caracteres perdidos |
-| **Pernambuco e Rio Grande do Sul**: 13 atos publicados com o texto de outro | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_de_outro_ato_na_fonte`): as páginas da Assembleia para os Decretos 55.636, 57.255, 59.545, 60.465, 60.598, 60.648, 60.749 e 60.979 e para a Lei 13.588 trazem o texto dos Decretos 55.363, 56.255, 59.546, 60.645, 59.598, 60.548, 60.746 e 60.978 e da Lei 10.588, e as do LEGIS para as Leis 6.688/1974, 7.048/1976, 7.197/1978 e 7.539/1981 o das Leis 6.488, 7.748, 7.194 e 7.739; o campo `observacao_fonte` de cada arquivo diz isso |
+| **Amapá, Pernambuco e Rio Grande do Sul**: 30 atos publicados com o texto de outro | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_de_outro_ato_na_fonte`): as páginas da Assembleia para os Decretos 55.636, 57.255, 59.545, 60.465, 60.598, 60.648, 60.749 e 60.979 e para a Lei 13.588 trazem o texto dos Decretos 55.363, 56.255, 59.546, 60.645, 59.598, 60.548, 60.746 e 60.978 e da Lei 10.588, e as do LEGIS para as Leis 6.688/1974, 7.048/1976, 7.197/1978 e 7.539/1981 o das Leis 6.488, 7.748, 7.194 e 7.739; no Amapá, o e-Legis troca o texto de 13 decretos legislativos, quase todos de títulos de cidadania, e o das Leis 180/1994, 769/2003, 1.111/2007 e 1.734/2013, e não traz o da Lei 1.029/2006; o campo `observacao_fonte` ou a pendência de cada arquivo diz isso |
 | **CONTRAN**: resoluções 1.020 a 1.031 | não aparecem no DOU sob a hierarquia do CONTRAN |
 
 ### Pendências das fontes estaduais
