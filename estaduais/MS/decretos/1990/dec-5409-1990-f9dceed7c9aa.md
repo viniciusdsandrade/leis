@@ -7,7 +7,7 @@ data: 1990-03-09
 ementa: "Abre à Secretaria de Planejamento e Coordenação Geral o crédito suplementar no valor de NCz$ 34.000.000,00."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/F9DCEED7C9AA9DD504258E830076CD24?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 5.409, DE 9 DE MARÇO DE 1990
 
@@ -37,7 +37,7 @@ D E C R E T A:
 3253 - Salário-Família NCz$. 42.000,00  
 TOTAL FONTE 00 NCz$ 34.000.000,00
 
-**Art. 2º** O crédito suplementar, de que trata este Decreto, será compensado de acordo com o item III, do § 1º, do art. 43, da Lei Federal n 4.320, de 17 de março de 1964, pela anulação de igual valor na seguinte forma:  
+**Art. 2º** O crédito suplementar, de que trata este Decreto, será compensado de acordo com o item III, do § 1º, do art. 43, da Lei Federal nº 4.320, de 17 de março de 1964, pela anulação de igual valor na seguinte forma:  
   
 1900 - Secretaria de Planejamento e Coordenação Geral - SEPLAN  
 1910 - SEPLAN - Entidades Supervisionadas  

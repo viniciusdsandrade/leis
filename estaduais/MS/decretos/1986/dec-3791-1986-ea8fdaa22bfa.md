@@ -7,7 +7,7 @@ data: 1986-10-02
 ementa: "\"Introduz alterações na legislação do Imposto sobre Operações Relativas a Circulação de Mercadorias.\""
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/EA8FDAA22BFAF96304256E2D0067CEE5?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 3.791, DE 2 DE OUTUBRO DE 1986
 
@@ -153,53 +153,53 @@ mercado regional de gado suíno;
 b) o crédito outorgado absorve todos os eventuais créditos fiscais  
 relativos aos insumos.  
   
+~~Art. 6º - O lançamento do Imposto sobre Operações Relativas a~~  
+~~Circulação de Mercadorias, incidente nas sucessivas saídas de aves~~  
+~~vivas, fica diferido para o momento em que ocorrer:~~ (Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991, art. 1º, inciso I)  
   
+~~I- a sua saída com destino:~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991, art. 1º, inciso I)  
+~~a) a outra unidade da Federação;~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~b) ao Exterior;~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~c) a consumidor;~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~II - a saída:~~ (Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~a) de aves abatidas e demais produtos comestíveis resultantes de sua~~  
+~~matança,em esta do natural, resfriados ou congelados ou simplesmente~~  
+~~temperados, do estabelecimento abatedor, ou atacadista, com destino a~~  
+~~estabelecimentos varejistas ou a consumidor;~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~b) de conservas de carnes ou produtos comestíveis resultantes de sua~~  
+~~matança, do estabelecimento industrializador;~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
+~~III - o fornecimento, como refeição, dos produtos comestíveis~~  
+~~resultantes de sua matança, em restaurantes e estabelecimentos~~  
+~~similares.~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
+~~§ 1º O diferimento previsto neste artigo, não se aplica as hipóteses~~  
+~~em que a respectiva entrada no estabelecimento tenha sido efetuada~~  
+~~com imposto destacado na Nota Fiscal.~~ (Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
+~~§ 2º O lançamento do imposto, será efetuado pelo estabelecimento em~~  
+~~que ocorrer qualquer das hipóteses previstas neste artigo e pago Nos~~  
+~~seguintes prazos:~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
+~~a) até o 10º (décimo dia) do mês subsequente e ao da ocorrência da~~  
+~~hipótese de interrupção do diferimento, nas operações internas~~  
+~~efetuadas pelos contribuintes não enquadrados no calendário fiscal~~  
+~~previsto no artigo 98 do Regulamento do ICM, aprovado pelo Decreto nº~~  
+~~2.029, de 10 de março de 1983:~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
+~~b) nas demais hipóteses, no ato das saídas das mercadorias do~~  
+~~território sul-mato-grossense, exceto para os contribuintes para os~~  
+~~quais se atribua Regime Especial.~~(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
   
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)  
-  
-  
-  
-(Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)
+~~§ 3º Não sendo tributada ou estando isenta a saída efetuada pelo~~  
+~~estabelecimento destinatário, caberá a este efetuar o pagamento do~~  
+~~imposto diferido, sem direito a crédito.~~ (Revogado pelo Decreto nº 5.800, de 21 de janeiro de 1991)
 
 **Art. 7º** - Até 31 de dezembro de 1986, os estabelecimentos que  
 promoverem as operações mencionadas nas alíneas a e c do inciso I e  

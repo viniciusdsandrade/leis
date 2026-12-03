@@ -116,12 +116,17 @@ def mesmo_texto(html, md):
     return lido == fonte and assinatura_numerica(lido) == assinatura_numerica(fonte)
 
 
+TABELA_SEM_LINHA = re.compile(r"<table\b[^>]*>(?!\s*<(?:tr|t[dh]|tbody|thead|tfoot|caption|col))", re.I)
+
+
 def converter(html, diagramacao=False, aceitos=()):
     """HTML do ato -> Markdown; Retida quando o texto ou o tachado não saem iguais aos da página.
 
     `diagramacao`: as tabelas sem dados viram parágrafos. `aceitos`: marcações da lista NAO_REPRESENTADO que a fonte usa sem
     que o texto dependa delas. As imagens saem: quem chama decide antes o que fazer com elas."""
     html = sem_ordinal_tachado(IMAGEM.sub("", COMENTARIO.sub("", html)))
+    if len(re.findall(r"<table\b", html, re.I)) > len(re.findall(r"</table\b", html, re.I)):
+        html = TABELA_SEM_LINHA.sub("", html)  # a marca solta, que nada abre
     corpo = re.sub(r"<head\b.*?</head>", "", html, flags=re.S | re.I)
     if CONTROLE.search(corpo):
         raise Retida("caractere de controle ou não reconhecido")
@@ -190,11 +195,20 @@ def do_primeiro_artigo(md):
     return md[m.start() :] if m else md
 
 
+def sem_forma(md):
+    """O texto com o tachado, os ordinais, os expoentes e os títulos, sem o que só faz a tabela, o negrito e o espaço."""
+    sem_fio = re.sub(r"^\|[ :|-]+\|$", "", md, flags=re.M)
+    return re.sub(r"[\s|*\\]+", "", htmllib.unescape(re.sub(r"<(?!/?su[bp]>)[^>]+>", "", sem_fio)))
+
+
 def comparar(antigo, novo):
-    """Como o corpo novo difere do antigo: "igual", "ordinais ou marcação", "só a forma", "com texto novo" ou "a página não traz N
-    palavras". As notas de cabeçalho (alterações, ações, publicação), que a fonte refaz, podem mudar; o texto dos artigos, não."""
+    """Como o corpo novo difere do antigo: "igual", "mesmo texto" (com a tabela, o negrito ou o espaço em outra marcação),
+    "ordinais ou marcação", "só a forma", "com texto novo" ou "a página não traz N palavras". As notas de cabeçalho (alterações,
+    ações, publicação), que a fonte refaz, podem mudar; o texto dos artigos, não."""
     if novo == antigo:
         return "igual"
+    if sem_forma(antigo) == sem_forma(novo):
+        return "mesmo texto"
     if (perdidas := falta(antigo, novo)) and (perdidas > NOTAS_REFEITAS or falta(do_primeiro_artigo(antigo), novo)):
         return f"a página não traz {perdidas} palavras do arquivo"
     if re.sub(r"[\W_ºª]+", "", antigo) == re.sub(r"[\W_ºª]+", "", novo):

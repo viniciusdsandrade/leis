@@ -7,7 +7,7 @@ data: 2022-10-05
 ementa: "Institui o Selo Social “Empresa Parceira da Juventude” no âmbito do Estado de Mato Grosso do Sul."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/EDDFDEDCAEE9C345042588D30045AF82?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 16.031, DE 5 DE OUTUBRO DE 2022
 
@@ -26,7 +26,7 @@ O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência que 
   
 D E C R E T A:
 
-**Art. 1º** Institui-se o Selo “Empresa Parceira da Juventude”, no âmbito do Estado de Mato Grosso do Sul, como parte das políticas afirmativas para a valorização e o incentivo ao primeiro emprego, à implantação e à contratação de jovens aprendizes (Lei Federal n 10.097, de 19 de dezembro de 2000) e de Estagiários (Lei Federal n 11.788, de 25 de setembro de 2008).
+**Art. 1º** Institui-se o Selo “Empresa Parceira da Juventude”, no âmbito do Estado de Mato Grosso do Sul, como parte das políticas afirmativas para a valorização e o incentivo ao primeiro emprego, à implantação e à contratação de jovens aprendizes (Lei Federal nº 10.097, de 19 de dezembro de 2000) e de Estagiários (Lei Federal nº 11.788, de 25 de setembro de 2008).
 
 **§ 1º** O Selo Social “Empresa Parceira da Juventude”, a ser concedido anualmente, tem por objetivo conhecer e divulgar práticas inovadoras relacionadas à aplicação da Lei do Jovem Aprendiz, da Lei do Estagiário e das ações de contratações de primeiro emprego desenvolvidas por empresas públicas e privadas, no âmbito do Estado de Mato Grosso do Sul.
 

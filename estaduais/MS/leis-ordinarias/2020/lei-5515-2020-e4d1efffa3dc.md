@@ -7,7 +7,7 @@ data: 2020-05-27
 ementa: "Institui, no âmbito do Estado de Mato Grosso do Sul, o Dia Estadual dos Fisioterapeutas e Terapeutas Ocupacionais."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/E4D1EFFFA3DC1AE9042585760045C2E4?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 5.515, de 27 de Maio de 2020
 
@@ -27,7 +27,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituído, no âmbito do Estado de Mato Grosso do Sul, o Dia Estadual dos Fisioterapeutas e Terapeutas Ocupacionais que deverá ser comemorado, anualmente, todo dia 13 de outubro.
 
-**Art. 2º** O Dia Estadual dos Fisioterapeutas e Terapeutas Ocupacionais passará a integrar o Anexo ao Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, que foi instituído pela Lei Estadual n 3.945, de 4 de agosto de 2010.
+**Art. 2º** O Dia Estadual dos Fisioterapeutas e Terapeutas Ocupacionais passará a integrar o Anexo ao Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, que foi instituído pela Lei Estadual nº 3.945, de 4 de agosto de 2010.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.  
   

@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.551.131 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.550.423 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.259 | 91,9% |
-| 2 | Infralegal e jurisprudência | 884.754 | 80,4% |
+| 1 | Legislação federal e leis estaduais | 532.150 | 91,9% |
+| 2 | Infralegal e jurisprudência | 884.155 | 80,4% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.551.131** | |
+| | **Total** | **1.550.423** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -214,7 +214,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | GO | Legisla Goiás (Casa Civil) | HTML |
 | MA | GED da Assembleia | PDF |
 | MG | Dados abertos da ALMG | texto atualizado quando existe |
-| MS | Legislação da Governadoria (Lotus Notes) | HTML |
+| MS | Legislação da Governadoria (Lotus Notes) | HTML, com o texto revogado tachado; anexos em PDF, Word ou LibreOffice transcritos no fim do ato quando a transcrição é fiel |
 | MT | Assembleia Legislativa | redação atual, PDF gerado pelo site |
 | PA | Banco de Leis da ALEPA | PDF, com OCR quando escaneado |
 | PE | Alepe Legis | texto atualizado quando existe |
@@ -308,6 +308,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **ES**: 459 das 28.673 normas que a Assembleia lista | retidas em [`estaduais/ES/_falhas.jsonl`](estaduais/ES/_falhas.jsonl): 256 sem texto na fonte (202 decretos legislativos, 29 leis delegadas, 15 resoluções e 10 leis), 114 em que o texto ligado traz o número ou a espécie de outra norma, 49 que repetem o texto de outro código com a mesma espécie, número e ano, 29 não emitidas, segundo a própria fonte, 6 em PDF que não se lê com segurança, 3 com data que não confere e 2 em arquivo `.mht` que o site não entrega |
 | **SE**: 5 das 12.519 normas que a Assembleia lista | retidas em [`estaduais/SE/_falhas.jsonl`](estaduais/SE/_falhas.jsonl): a página do Decreto-Lei 436/1970 traz a epígrafe do 435, a da Resolução 17/1968 a da 12 e a da Resolução 2-A/1947 a da 2; a Lei 5.852/2006 e a Resolução 2/2003 têm no corpo imagem que o site não entrega |
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `somente_ficha_do_catalogo`) |
+| **MS**: 708 atos publicados com anexo ou imagem sem transcrição (350 com imagem no corpo, 222 cujo anexo transcrito traz imagem e 141 com anexo em arquivo não transcrito; um ato pode estar em mais de um grupo) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados, com o arquivo e o motivo de cada um, em [`estaduais/MS/_anexos_pendentes.jsonl`](estaduais/MS/_anexos_pendentes.jsonl): são mapas, organogramas, modelos de formulário e fórmulas em imagem, e anexos em PDF com imagem, documentos do Word com caixa de texto ou numeração automática e arquivos ZIP |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |
 | **MG**: sem o índice anual em CSV | `dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download`, o índice de `scripts/estados/mg.py`, passou a responder 204 sem conteúdo, e o `robots.txt` da fonte só libera `/api/v2/` e a documentação; a API v2 responde, e dela vieram as 2.851 normas do #98 (1947 a 2026). O acervo tem 87.690 |
 

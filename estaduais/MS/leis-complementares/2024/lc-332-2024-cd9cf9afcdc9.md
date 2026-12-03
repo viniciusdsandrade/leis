@@ -7,7 +7,7 @@ data: 2024-06-06
 ementa: "Altera a redação e acrescenta dispositivos na Lei Complementar Estadual nº 95, de 26 de dezembro de 2001, e acrescenta dispositivo na Lei Complementar nº 155, de 9 de dezembro de 2011, nos termos que especifica."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/CD9CF9AFCDC9A54004258B350046FF86?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI COMPLEMENTAR nº 332, de 6 de Junho de 2024
 
@@ -25,7 +25,7 @@ Notas:
 O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.  
 Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** A Lei Complementar Estadual n 95, de 26 de dezembro de 2001, passa a vigorar com as seguintes alterações e acréscimos:  
+**Art. 1º** A Lei Complementar Estadual nº 95, de 26 de dezembro de 2001, passa a vigorar com as seguintes alterações e acréscimos:  
   
 *“Art. 71. ..............................................:*  
   
@@ -71,7 +71,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *...................................................” (NR)*
 
-**Art. 2º** O art. 5º da Lei Complementar Estadual n 155, de 9 de dezembro de 2011, passa a vigorar com o seguinte acréscimo:  
+**Art. 2º** O art. 5º da Lei Complementar Estadual nº 155, de 9 de dezembro de 2011, passa a vigorar com o seguinte acréscimo:  
   
 *“Art. 5º ................................................*  
   
@@ -79,7 +79,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *Parágrafo único. As funções gratificadas de Chefe de Procuradoria ou Coordenadoria Jurídica, previstas no inciso V deste artigo, poderão ser transformadas em funções de Subchefe de Procuradoria ou Coordenadoria Jurídica, por desmembramento ou por fusão, sem aumento de despesa e por meio de Decreto, para atendimento das necessidades de recursos humanos da Procuradoria-Geral do Estado.” (NR)*
 
-**Art. 3º** Revogam-se os arts. 2º, 3º e 4º da Lei Complementar n 155, de 9 de dezembro de 2011.
+**Art. 3º** Revogam-se os arts. 2º, 3º e 4º da Lei Complementar nº 155, de 9 de dezembro de 2011.
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação.  
   

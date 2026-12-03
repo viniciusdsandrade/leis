@@ -7,7 +7,7 @@ data: 2020-11-10
 ementa: "Institui, no âmbito do Estado de Mato Grosso do Sul, a “Semana de Conscientização das características e do tratamento da Dermatite Atópica”, e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/2F0E7EECFFAF589C0425861D004781A5?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 5.592, de 10 de Novembro de 2020
 
@@ -27,7 +27,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituída, no âmbito do Estado de Mato Grosso do Sul, a “Semana de Conscientização das características e do tratamento da Dermatite Atópica”, a se realizar anualmente, na semana em que se inserir o dia 23 de setembro.
 
-**Parágrafo único.** A Semana a que se refere o *caput* deste artigo deverá ser incluída no Anexo do Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, conforme disposto na Lei n 3.945, de 4 de agosto de 2010.
+**Parágrafo único.** A Semana a que se refere o *caput* deste artigo deverá ser incluída no Anexo do Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, conforme disposto na Lei nº 3.945, de 4 de agosto de 2010.
 
 **Art. 2º** São objetivos desta Semana de Conscientização:
 
