@@ -305,7 +305,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **RS**: 5.569 leis antigas | estão no índice, mas a página de texto responde "NORMA SEM TEXTO": nunca foram digitalizadas |
 | **ES e SE**: 311 e 411 normas | o servidor da Assembleia derruba a conexão nessas normas, de forma consistente |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |
-| **MG**: não atualiza mais | `dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download` passou a responder 204 sem conteúdo e o serviço `ws/legislacao` não responde; as 26.733 normas já coletadas continuam no acervo |
+| **MG**: sem o índice anual em CSV | `dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download`, o índice de `scripts/estados/mg.py`, passou a responder 204 sem conteúdo, e o `robots.txt` da fonte só libera `/api/v2/` e a documentação; a API v2 responde, e dela vieram as 2.851 normas do #98 (1947 a 2026). O acervo tem 87.690 |
 
 ---
 
