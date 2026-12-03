@@ -7,6 +7,12 @@ import subprocess
 import tempfile
 
 
+# Controle (salvo a quebra de página do pdftotext) ou caractere sem mapa: o PDF embute a fonte sem dizer que letra é cada
+# glifo, e o que sai são números de glifo ("$1(;2" é "ANEXO"). O pontilhado do sumário é o único que se sabe o que é.
+ILEGIVEL = re.compile('[\x00-\x08\x0b\x0e-\x1f\x80-\x9f\ufffd]')
+PONTILHADO = re.compile('\x08?(\ufffd{5,})(?=[ \\t]*\\d+[ \\t]*$)', re.M)
+
+
 def formatar_camada_textual(texto):
     maior = max((len(m.group()) for m in re.finditer(r'`+', texto)), default=0)
     cerca = '`' * max(3, maior + 1)
@@ -34,7 +40,9 @@ def extrair_camada_textual(bruto):
                                   capture_output=True, timeout=120)
         if processo.returncode:
             raise ValueError('pdftotext falhou: ' + processo.stderr.decode('utf8', 'replace')[:300])
-    texto = processo.stdout.decode('utf8', 'strict')
+    texto = PONTILHADO.sub(lambda m: '.' * len(m[1]), processo.stdout.decode('utf8', 'strict'))
+    if ILEGIVEL.search(texto):
+        raise ValueError('camada textual sem mapa de caracteres')
     if len(re.sub(r'\W', '', texto)) < 80:
         raise ValueError('camada textual insuficiente; exige avaliação visual/OCR')
     return formatar_camada_textual(texto), texto

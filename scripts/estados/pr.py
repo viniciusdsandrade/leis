@@ -44,7 +44,9 @@ import urllib.request
 import urllib.error
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import RAIZ_ESTADUAIS, UA, Limitador, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from comum import RAIZ_ESTADUAIS, Limitador, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
+from pdf_glifos import completar_mapa  # noqa: E402
 from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual  # noqa: E402
 
 UF = "PR"
@@ -60,7 +62,8 @@ TIPOS = {
     "13": ("resolucoes", "Resolução", "res"),
     "14": ("portarias", "Portaria", "port"),
 }
-rede = Rede(rps=1)  # o WAF já devolveu 403 a partir da segunda requisição; mantém-se devagar
+AGENTE = "Mozilla/5.0 (compatible; coletor/1.0)"
+rede = Rede(rps=1, headers={"User-Agent": AGENTE})  # o WAF já devolveu 403 a partir da segunda requisição; mantém-se devagar
 RECUSA_HTTP = (401, 403, 429)
 RECUSADO = threading.Event()  # ligado na primeira recusa da fonte; os demais itens não vão à rede
 COM_ANEXOS = False  # ligado por --anexos: pede os arquivos anexos e transcreve a camada textual dos PDF
@@ -98,7 +101,7 @@ def limpar(s):
 
 
 def post(caminho, dados, tentativas=4):
-    req = urllib.request.Request(f"{B}/{caminho}", data=urllib.parse.urlencode(dados).encode(), headers={"User-Agent": UA})
+    req = urllib.request.Request(f"{B}/{caminho}", data=urllib.parse.urlencode(dados).encode(), headers={"User-Agent": AGENTE})
     for n in range(tentativas):
         rede.limite.esperar()
         try:
@@ -638,14 +641,12 @@ def transcrever_anexos(anexos, pendente=False):
         else:
             try:
                 conferir_visuais_pdf(bruto)  # qualquer imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
-                transcricao, _ = extrair_camada_textual(bruto)
+                legivel, fontes = completar_mapa(bruto)
+                transcricao, _ = extrair_camada_textual(legivel)
             except (ValueError, OSError, subprocess.SubprocessError) as e:
                 # o motivo vai sem o detalhe variável (a linha do inventário de imagens), para os casos se agruparem
                 falha = {"motivo": SEM_TRANSCRICAO_FIEL + str(e).split(":")[0][:120],
                          "detalhe": re.sub(r"\s+", " ", str(e))[:200], "codArquivoAnexado": cod}
-            else:
-                if "\x00" in transcricao:
-                    falha = {"motivo": SEM_TRANSCRICAO_FIEL + "camada textual com NUL", "codArquivoAnexado": cod}
         if falha and not pendente:
             return None, None, falha, None
         sha = hashlib.sha256(bruto).hexdigest()
@@ -660,6 +661,9 @@ def transcrever_anexos(anexos, pendente=False):
             pendentes.append({"codArquivoAnexado": cod, "nome": nome, "sha256": sha, "motivo": falha["motivo"],
                               "detalhe": falha.get("detalhe", ""), "razao": razao})
             continue
+        if fontes:
+            cabeca += (". O PDF não traz o mapa de caracteres " + ("da fonte " if len(fontes) == 1 else "das fontes ") + " e ".join(fontes)
+                       + ": as letras vêm do contorno dos glifos, igual ao de outros anexos do mesmo sistema que trazem o mapa")
         secoes.append(f"{cabeca}.\n\n" + transcricao.rstrip("\n"))
         nomes.append(f"{nome} (sha256 {sha})")
     n = len(nomes)
