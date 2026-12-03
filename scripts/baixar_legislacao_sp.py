@@ -19,8 +19,12 @@ diferem, a da epígrafe só vale se a publicação vier até 45 dias depois dela
 `observacao_fonte`.
 
 Travas, todas com o motivo em `municipais/SP/sao-paulo/_falhas.jsonl`: página só com a ementa (a maioria dos atos
-antigos), epígrafe ausente ou de outro ato, texto sem artigo nem fecho, imagem ou marcação que a conversão não
-representa, tachado sem fechamento e qualquer letra ou número do HTML que falte no Markdown.
+antigos), epígrafe ausente ou de outro ato, texto sem artigo nem fecho, marcação que a conversão não representa,
+tachado sem fechamento e qualquer letra ou número do HTML que falte no Markdown.
+
+Imagem no corpo (tabela ou figura): o arquivo traz o texto sem ela, identificada pelo SHA-256 em
+`imagens_nao_transcritas`, e o ato entra no mesmo manifesto e no registro de pendências. O logotipo do selo de
+assinatura eletrônica, reconhecido pelo SHA-256, não é conteúdo e sai sem registro.
 
 Anexos: os arquivos da seção "Anexos" da página e os documentos do Diário Oficial da Cidade que o corpo liga ("Anexo nº
 161503676"). O PDF com camada textual e sem imagem é transcrito; o que não dá transcrição fiel fica identificado no
@@ -34,6 +38,8 @@ que a fonte não entrega, ou entrega vazio, retém o ato.
     python3 -I scripts/baixar_legislacao_sp.py --registrar-pendencias     # refaz as entradas de São Paulo no registro
 """
 import argparse
+import base64
+import binascii
 import calendar
 import collections
 import datetime as dt
@@ -80,16 +86,22 @@ ORIGEM = 'versao_texto: "texto compilado do Catálogo de Legislação Municipal'
 SEM_DATA_DE_GRAVACAO = re.compile(r"(?m)^baixado_em: .*$")
 REGRA = ("scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais "
          "travas valem")
+REGRA_DA_IMAGEM = "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem"
 MOTIVOS = {
     "anexo_em_arquivo_sem_transcricao":
         "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é "
         "PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
     "suplemento_ausente_na_transcricao":
         "O ato remete a anexo próprio que a página do Catálogo de Legislação Municipal não traz no texto nem em arquivo.",
+    "conteudo_visual_sem_transcricao":
+        "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+}
+IMAGENS_SEM_CONTEUDO = {
+    "f4ed4c21431e224cd9201b294af28d957ab8d6ed7c797f2561cb2e4d70a5a08c": "logotipo do SEI no selo da assinatura eletrônica",
 }
 MESES = ["", "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
-# o que `comum.html_para_md` representa no Markdown; outra marcação (imagem, lista numerada, pré-formatado) retém o ato
+# o que `comum.html_para_md` representa no Markdown; outra marcação (lista numerada, pré-formatado) retém o ato
 TAGS_FIEIS = frozenset("p br a span strong b em i u del s strike table tbody thead tfoot tr td th caption colgroup col "
                        "div ul li h1 h2 h3 h4 h5 h6 blockquote font center big small hr".split())
 MES_PARECIDO = 0.75  # semelhança mínima entre o mês mal digitado e o do título
@@ -106,8 +118,10 @@ LINK = re.compile(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', re.S)
 NA_LINHA = re.compile(r"</?(?:a|span|b|strong|i|em|u|del|s|strike|font|big|small|sup|sub)\b[^>]*>", re.I)
 INICIO_DE_BLOCO = re.compile(r"<(?:p|li|td|th|div|h[1-6])\b[^>]*>", re.I)
 TITULO_CATALOGO = re.compile(r"(?P<tipo>\D+?) N[º°] (?P<numero>[\d.]+(?:-[A-Z])?) de (?P<dia>\d{1,2}) de (?P<mes>\S+) de (?P<ano>\d{4})")
-EPIGRAFE = re.compile(r"\b(?P<tipo>DECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:-[A-Z])?)\s*[,.–—-]?\s*"
-                      r"(?:DE\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:DE\s+)?(?P<mes>(?!DE\b)[A-ZÇ]{4,9})\s+(?:DE\s+)?(?P<ano>\d\.?\d{3})\b", re.I)
+# a fonte às vezes come a primeira letra ("ecreto nº"), parte a preposição ("D E 2025") ou a omite ("2 fevereiro de 2026")
+EPIGRAFE = re.compile(r"\b(?P<tipo>D?ECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:-[A-Z])?)\s*[,.–—-]?\s*"
+                      r"(?:D ?E\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:D ?E\s+)?(?P<mes>(?!DE\b)[A-ZÇ]{4,9})\s+(?:D ?E\s+)?(?P<ano>\d\.?\d{3})\b",
+                      re.I)
 ARTIGO = re.compile(r"\bArt(?:igo|s?\.)\s*(?:\d|[úu]nico)", re.I)
 FECHO = re.compile(r"S[ãa]o Paulo, (?:aos? |em )?\d{1,2}[º°o]? de|aos? \d{1,2}[º°o]? (?:dias? )?de|\bPublicad[oa] n[oa]", re.I)
 ORIGINAL_ASSINADO = re.compile(r"original\s+assinado\s+n[º°o.]*\s*$", re.I)
@@ -244,11 +258,36 @@ def ler_detalhe(pagina):
     return campos
 
 
+def imagens_do_corpo(corpo):
+    """(corpo sem as imagens, identificação das que têm conteúdo próprio: SHA-256 e tamanho, ou o endereço)."""
+    imagens = []
+
+    def tirar(m):
+        achado = re.search(r"""\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)')""", m.group(0), re.I)
+        src = html_mod.unescape((achado.group(1) or achado.group(2) or "") if achado else "").strip()
+        dados = re.fullmatch(r"data:([^;,]*);base64,(.*)", src, re.S | re.I)
+        if dados:
+            try:
+                bruto = base64.b64decode(re.sub(r"\s+", "", dados.group(2)), validate=True)
+            except (binascii.Error, ValueError) as e:
+                raise Retido(f"imagem ilegível no corpo do ato: {e}") from e
+            sha = hashlib.sha256(bruto).hexdigest()
+            if sha not in IMAGENS_SEM_CONTEUDO:
+                imagens.append({"bytes": len(bruto), "formato": dados.group(1), "sha256": sha})
+        elif src:
+            imagens.append({"url": urllib.parse.urljoin(BASE, src)})
+        else:
+            raise Retido("imagem sem endereço no corpo do ato")
+        return ""
+
+    return re.sub(r"<img\b[^>]*>", tirar, corpo, flags=re.I), imagens
+
+
 def conferir_marcacao(corpo):
     """Retém o ato cuja marcação a conversão não representa."""
     fora = sorted({t.lower() for t in re.findall(r"<([a-zA-Z][a-zA-Z0-9:]*)", corpo)} - TAGS_FIEIS)
     if fora:
-        raise Retido("imagem no corpo do ato" if "img" in fora else "marcação não representada na conversão: " + ", ".join(fora))
+        raise Retido("marcação não representada na conversão: " + ", ".join(fora))
     for tag in ("del", "s", "strike"):
         if len(re.findall(rf"<{tag}\b", corpo, re.I)) != len(re.findall(rf"</{tag}\s*>", corpo, re.I)):
             raise Retido("tachado sem fechamento na página")
@@ -265,6 +304,7 @@ def sem_sobrescrito(corpo):
 def converter(corpo):
     """HTML do corpo -> Markdown, conferindo que nenhuma letra ou algarismo se perdeu."""
     corpo = sem_sobrescrito(re.sub(r"<!--.*?-->", "", corpo, flags=re.S))
+    corpo = re.sub(r"<(/?)(?:article|section|main)\b[^>]*>", r"<\1div>", corpo, flags=re.I)  # só agrupam blocos
     conferir_marcacao(corpo)
     try:
         md = html_para_md(corpo).strip()
@@ -281,7 +321,8 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
     if not m:
         raise Retido("epígrafe não reconhecida no início do texto")
     lido = m["numero"].replace(".", "").upper()
-    if m["tipo"].upper().replace("-", " ") != tipo or lido != numero:
+    especie = re.sub(r"^ECRETO", "DECRETO", m["tipo"].upper().replace("-", " "))
+    if especie != tipo or lido != numero:
         raise Retido(f"epígrafe de outro ato: {m.group(0)!r} na página de {tipo} {numero}")
     data = data_de(m)
     if not data:
@@ -418,6 +459,7 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
     if len(plano) < 80:
         raise Retido("página sem o texto do ato (só a ementa)")
     data, observacao = data_do_ato(tipo, numero, data_titulo, plano, detalhe)
+    corpo, imagens = imagens_do_corpo(corpo)
     md = converter(corpo)
     if not ARTIGO.search(plano) and not FECHO.search(plano):
         raise Retido("texto sem artigo nem fecho reconhecível")
@@ -429,6 +471,8 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
         remissoes = remissoes_sem_representacao(md)
         if remissoes:
             estado, evidencia = "suplemento_ausente_na_transcricao", {"remissoes": [re.sub(r"\s+", " ", r) for r in remissoes[:3]]}
+    if imagens:
+        estado, evidencia = estado or "conteudo_visual_sem_transcricao", {**(evidencia or {}), "imagens": imagens}
 
     pasta, tipo_canonico = canonico(tipo)
     rotulo = tipo.capitalize()
@@ -450,6 +494,10 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
     if pendentes:
         meta.append(("anexos_nao_transcritos", f"{len(pendentes)} sem transcrição neste arquivo: " + "; ".join(
             f"{p['nome']} (sha256 {p['sha256']}; {p['motivo']})" for p in pendentes)))
+    if imagens:
+        n = len(imagens)
+        meta.append(("imagens_nao_transcritas", f"{n} {'imagem' if n == 1 else 'imagens'} no corpo do ato na página da fonte, sem "
+                     "transcrição neste arquivo: " + "; ".join(f"sha256 {i['sha256']}" if "sha256" in i else i["url"] for i in imagens)))
     meta += [("fonte", f"{BASE}/{item['slug']}"), ("sha256_fonte", sha_pagina),
              ("sha256_texto", hashlib.sha256(texto_final.encode("utf-8")).hexdigest()), ("baixado_em", hoje.isoformat())]
     revogada = vigencia(item["situacao"])
@@ -630,10 +678,11 @@ def registrar_pendencias(hoje=None):
         return {"path": caminho, "sha256_md": hashlib.sha256((RAIZ / caminho).read_bytes()).hexdigest(),
                 "estado": p["estado"], "motivo": MOTIVOS[p["estado"]],
                 "evidencia": {"manifesto": manifesto, "sha256_manifesto": sha_manifesto, "fonte": p["fonte"],
-                              "sha256_fonte": p["sha256_html"], "regra": REGRA,
+                              "sha256_fonte": p["sha256_html"],
+                              "regra": REGRA_DA_IMAGEM if p["estado"] == "conteudo_visual_sem_transcricao" else REGRA,
                               "detectado_por": antiga["evidencia"]["detectado_por"] if antiga else
                               f"coleta por scripts/baixar_legislacao_sp.py, {hoje.isoformat()}",
-                              "trecho": {k: p[k] for k in ("anexos", "remissoes") if k in p}}}
+                              "trecho": {k: p[k] for k in ("anexos", "remissoes", "imagens") if k in p}}}
 
     pendentes = [entrada(i["path"]) if i["path"] in anteriores else i for i in dados["pendentes"]
                  if i["path"] not in anteriores or i["path"] in linhas]

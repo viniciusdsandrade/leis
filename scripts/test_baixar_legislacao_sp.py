@@ -1,4 +1,5 @@
 """Regressões do coletor do Catálogo de Legislação Municipal de São Paulo."""
+import base64
 import datetime as dt
 import gzip
 import hashlib
@@ -144,10 +145,16 @@ class Identidade(unittest.TestCase):
                 montar(CORPO.replace("1º de DEZembro de 2026", epigrafe), item)
 
     def test_epigrafe_sem_a_preposicao_da_data(self):
-        for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026"):
+        for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026", "1º D E DEZembro D E 2026"):
             ato = montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
             self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
             self.assertNotIn("observacao_fonte", ato["conteudo"])
+
+    def test_epigrafe_sem_a_primeira_letra(self):
+        for especie in ("ecreto", "ECRETO"):
+            self.assertIn('\ndata: "2026-12-01"', montar(CORPO.replace("DECRETO nº 65.763", f"{especie} nº 65.763"))["conteudo"])
+        with self.assertRaisesRegex(sp.Retido, "epígrafe"):
+            montar(CORPO.replace("DECRETO nº 65.763", "ECRETO nº 65.673"))
 
     def test_mes_mal_digitado_vale_o_do_titulo_com_o_mesmo_dia_e_ano(self):
         ato = montar(CORPO.replace("1º de DEZembro de 2026", "1º de dezemrbo de 2026"))
@@ -185,11 +192,15 @@ class Conversao(unittest.TestCase):
         self.assertIn("<td>1.000,00</td>", conteudo)
 
     def test_marcacao_nao_representada_retem(self):
-        casos = {'<p><img src="x.png"/></p>': "imagem", "<ol><li>um</li></ol>": "ol", "<pre>a  b</pre>": "pre", "<p>x<sup>(1)</sup></p>": "sup",
+        casos = {"<ol><li>um</li></ol>": "ol", "<pre>a  b</pre>": "pre", "<p>x<sup>(1)</sup></p>": "sup",
                  "<p><del>sem fim</p>": "tachado", "<table><tr><td>x</td></tr>": "tabela"}
         for marcacao, motivo in casos.items():
             with self.assertRaisesRegex(sp.Retido, motivo):
                 montar(CORPO + marcacao)
+
+    def test_marcacao_que_so_agrupa_blocos_nao_muda_o_texto(self):
+        corpo = CORPO.replace("<p>D E C R E T A:</p>", '<article class="x"><p>D E C R E T A:</p></article>')
+        self.assertEqual(montar(corpo)["conteudo"], montar()["conteudo"])
 
     def test_sobrescrito_vira_caractere(self):
         self.assertIn("238,00 m² no art. 5º", montar(CORPO.replace("D E C R E T A:", "238,00 m<sup>2</sup> no art. 5<sup>o</sup>"))["conteudo"])
@@ -201,6 +212,43 @@ class Conversao(unittest.TestCase):
 
     def test_marcacao_na_linha_nao_deixa_espaco(self):
         self.assertEqual(sp.texto('<p>Lei nº 14.485, de <a href="x">2007</a>, para</p><p>b</p>'), "Lei nº 14.485, de 2007, para b")
+
+
+class Imagens(unittest.TestCase):
+    BRUTO = b"\x89PNG\r\n\x1a\nconteudo"
+    SHA = hashlib.sha256(BRUTO).hexdigest()
+    NO_CORPO = f'<p><img style="width: 928px" src="data:image/png;base64,{base64.b64encode(BRUTO).decode()}"/></p>'
+
+    def test_imagem_fica_de_fora_identificada_e_pendente(self):
+        ato = montar(CORPO.replace("<p>Art. 2º", self.NO_CORPO + "<p>Art. 2º"))
+        self.assertIn(f'\nimagens_nao_transcritas: "1 imagem no corpo do ato na página da fonte, sem transcrição neste arquivo: sha256 {self.SHA}"\n',
+                      ato["conteudo"])
+        self.assertEqual(ato["pendencia"]["estado"], "conteudo_visual_sem_transcricao")
+        self.assertEqual(ato["pendencia"]["imagens"], [{"bytes": len(self.BRUTO), "formato": "image/png", "sha256": self.SHA}])
+        corpo = ato["conteudo"].split("\n---\n", 1)[1]
+        self.assertNotIn("img", corpo)
+        self.assertEqual(corpo, montar()["conteudo"].split("\n---\n", 1)[1])  # o texto é o mesmo
+
+    def test_logotipo_do_selo_de_assinatura_nao_e_conteudo(self):
+        with patch.object(sp, "IMAGENS_SEM_CONTEUDO", {self.SHA: "selo"}):
+            ato = montar(CORPO + self.NO_CORPO)
+        self.assertIsNone(ato["pendencia"])
+        self.assertNotIn("imagens_nao_transcritas", ato["conteudo"])
+
+    def test_imagem_por_endereco(self):
+        ato = montar(CORPO + "<p><IMG SRC='/static/mapa.png' alt=\"mapa\"></p>" + self.NO_CORPO)
+        self.assertIn("2 imagens no corpo", ato["conteudo"])
+        self.assertEqual(ato["pendencia"]["imagens"][0], {"url": f"{sp.BASE}/static/mapa.png"})
+
+    def test_imagem_ilegivel_ou_sem_endereco_retem(self):
+        for marcacao, motivo in (('<img alt="x">', "sem endereço"), ('<img src="data:image/png;base64,@@@">', "ilegível")):
+            with self.assertRaisesRegex(sp.Retido, motivo):
+                montar(CORPO + marcacao)
+
+    def test_com_anexo_pendente_o_estado_e_o_do_anexo_e_a_imagem_fica_na_evidencia(self):
+        pendencia = montar(CORPO + self.NO_CORPO + ANEXO_NO_DOC, baixar=lambda url: (200, b"PK\x03\x04"))["pendencia"]
+        self.assertEqual(pendencia["estado"], "anexo_em_arquivo_sem_transcricao")
+        self.assertEqual((len(pendencia["anexos"]), len(pendencia["imagens"])), (1, 1))
 
 
 class Anexos(unittest.TestCase):
