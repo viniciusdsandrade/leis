@@ -198,12 +198,9 @@ def caminhos(uf, pasta, ano, slug):
     )
 
 
-def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
-    """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
-    os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
-    with gzip.open(fonte_path, "wb") as f:
-        f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))
-    linhas = ["---"]
+def cabecalho(meta):
+    """Linhas do front matter de `meta`, uma lista de pares (chave, valor)."""
+    linhas = []
     for k, v in meta:
         if isinstance(v, bool):
             linhas.append(f"{k}: {'true' if v else 'false'}")
@@ -213,7 +210,15 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
             linhas.append(f"{k}: {v}")
         else:
             linhas.append(f"{k}: {yaml_str(v)}")
-    linhas += [f"baixado_em: {dt.date.today().isoformat()}", "---", ""]
+    return linhas
+
+
+def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
+    """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
+    os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
+    with gzip.open(fonte_path, "wb") as f:
+        f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))
+    linhas = ["---", *cabecalho(meta), f"baixado_em: {dt.date.today().isoformat()}", "---", ""]
     os.makedirs(os.path.dirname(md_path), exist_ok=True)
     tmp = md_path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

@@ -174,7 +174,6 @@
 {"cod": "30252", "norma": "Resolução n° 2.921/2011", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "30636", "norma": "Lei Delegada n° 12/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "31497", "norma": "Decreto Legislativo n° 121/2012", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "31802", "norma": "Resolução n° 3.575/2013", "motivo": "data da epígrafe (2015-12-02) fora do ano da norma (2013)", "status": "sem_texto"}
 {"cod": "32172", "norma": "Decreto Legislativo n° 10/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "32179", "norma": "Decreto Legislativo n° 17/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "32183", "norma": "Decreto Legislativo n° 22/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
@@ -301,7 +300,6 @@
 {"cod": "40853", "norma": "Decreto Legislativo n° 47/2020", "motivo": "repete o texto da norma de código 40852, que tem a mesma espécie, número e ano", "status": "sem_texto"}
 {"cod": "40854", "norma": "Decreto Legislativo n° 48/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "41448", "norma": "Resolução n° 4.878/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
-{"cod": "43340", "norma": "Resolução n° 537/1961", "motivo": "data da epígrafe (1962-01-05) fora do ano da norma (1961)", "status": "sem_texto"}
 {"cod": "45585", "norma": "Decreto Legislativo n° 50/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "45677", "norma": "Decreto Legislativo n° 51/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "45693", "norma": "Decreto Legislativo n° 52/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
@@ -332,6 +330,7 @@
 {"cod": "82367", "norma": "Resolução n° 9.426/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "82383", "norma": "Resolução n° 9.433/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "82432", "norma": "Resolução n° 9.662-A/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82991", "norma": "Lei Ordinária nº 1204/2023", "motivo": "repete, com o número errado na listagem, o texto da norma de código 82993 (Lei nº 12.014/2023)", "status": "sem_texto"}
 {"cod": "83142", "norma": "Resolução n° 9.592/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "83195", "norma": "Decreto Legislativo n° 42/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "83196", "norma": "Decreto Legislativo n° 43/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
@@ -423,7 +422,6 @@
 {"cod": "107529", "norma": "Decreto Legislativo 136/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "107548", "norma": "Decreto Legislativo 120/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "107621", "norma": "Decreto Legislativo 97/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109108", "norma": "Resolução n° 12.223/2026", "motivo": "data da epígrafe (2021-03-16) fora do ano da norma (2026)", "status": "sem_texto"}
 {"cod": "109578", "norma": "Decreto Legislativo n° 11/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "109582", "norma": "Decreto Legislativo n° 14/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "109686", "norma": "Resolução n° 12.213/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
@@ -448,6 +446,7 @@
 {"cod": "111775", "norma": "Decreto Legislativo n° 80/2026", "motivo": "repete o texto da norma de código 111512, que tem a mesma espécie, número e ano", "status": "sem_texto"}
 {"cod": "111844", "norma": "Decreto Legislativo 49/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111846", "norma": "Decreto Legislativo n° 73/2026", "motivo": "repete o texto da norma de código 111799, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "112157", "norma": "Lei Ordinária nº 10906/2026", "motivo": "repete, com o número errado na listagem, o texto da norma de código 112158 (Lei nº 12.906/2026)", "status": "sem_texto"}
 {"cod": "112254", "norma": "Resolução n° 973/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "112788", "norma": "Decreto Legislativo n° 96/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "112888", "norma": "Resolução n° 12.142/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}

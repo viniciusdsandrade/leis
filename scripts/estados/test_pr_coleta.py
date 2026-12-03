@@ -1040,9 +1040,10 @@ class AtosAvulsos(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         pr.RECUSADO.clear()
         self.addCleanup(pr.RECUSADO.clear)
-        p = patch.object(pr, "RAIZ_ESTADUAIS", self.tmp.name)
-        p.start()
-        self.addCleanup(p.stop)
+        for modulo in (pr, comum):  # o _falhas.jsonl sai de comum.executar
+            p = patch.object(modulo, "RAIZ_ESTADUAIS", self.tmp.name)
+            p.start()
+            self.addCleanup(p.stop)
         p = patch.object(pr, "caminhos", lambda uf, pasta, ano, slug: (
             os.path.join(self.tmp.name, uf, pasta, str(ano), slug + ".md"),
             os.path.join(self.tmp.name, uf, "_fonte", pasta, str(ano), slug + ".html.gz")))
