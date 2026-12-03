@@ -20,17 +20,75 @@ def contar(base):
     return por_tipo, ocr
 
 
+# o identificador da norma na fonte, dentro do texto do item que o coletor registrou ("{'id': '31722', 'tipo': ...")
+ID_NO_ITEM = re.compile(r"'(?:IdNorma|id|cod)': '?(\d+)'?[,}]|'(?:ch_norma|urn|url|pdf)': '([^']+)'")
+ID_NA_URL = re.compile(r"[?&]id=(\d+)\b|/norma/(\d+)\b")
+NUMERO_E_DATA_NA_URL = re.compile(r"-(\d+)-(\d\d)\.(\d\d)\.(\d{4})\.html")
+
+
+def chave_da_falha(d):
+    """Identificador da norma na fonte, para contar cada norma uma vez; sem identificador, a linha inteira."""
+    for campo in ("id", "cod", "codAto", "ch", "urn", "pdf", "norma"):
+        if d.get(campo):
+            return str(d[campo])
+    item = d.get("item") or ""
+    if re.fullmatch(r"\d+", item):
+        return item
+    if m := ID_NO_ITEM.search(item):
+        return m[1] or m[2]
+    url = d.get("url") or (re.search(r"https?://\S+?(?=: |$)", d.get("erro") or "") or [""])[0]
+    if m := ID_NA_URL.search(url):
+        return m[1] or m[2]
+    return url or json.dumps({k: v for k, v in d.items() if k != "status"}, ensure_ascii=False, sort_keys=True)
+
+
+def ja_tem_arquivo(chave, nomes):
+    """A norma entrou depois: o arquivo termina no identificador, é ele inteiro (MG) ou tem o número e a data da URL."""
+    if f"id{chave}" in nomes or chave in nomes:
+        return True
+    m = NUMERO_E_DATA_NA_URL.search(chave)
+    if m:
+        return f"{m[1]}-{m[4]}-{m[3]}-{m[2]}" in nomes
+    m = re.search(r":(\d{4}-\d\d-\d\d);(\w+)$", chave)  # URN do MT
+    return bool(m) and f"{m[2]}-{m[1]}" in nomes
+
+
+def nomes_dos_arquivos(base):
+    """Os nomes dos .md, o sufixo `id<identificador>` e o par `<número>-<data>` de cada um."""
+    nomes = set()
+    for _, dirs, arquivos in os.walk(base):
+        dirs[:] = [d for d in dirs if not d.startswith("_")]
+        for a in arquivos:
+            if a.endswith(".md"):
+                nome = a[:-3]
+                nomes.add(nome)
+                if m := re.search(r"-(id\w+)$", nome):
+                    nomes.add(m[1])
+                if m := re.search(r"-(\w+-\d{4}-\d\d-\d\d)(?:-id\w+)?$", nome):
+                    nomes.add(m[1])
+    return nomes
+
+
 def falhas(base):
-    """Motivos das normas sem texto, considerando só a rodada mais recente de cada item."""
-    c = collections.Counter()
+    """Motivos das normas sem texto: a linha mais recente de cada norma, sem as que já têm arquivo no acervo.
+
+    O registro guarda todas as rodadas (a mesma norma aparece em cada uma, e continua lá depois de entrar)."""
     caminho = os.path.join(base, "_falhas.jsonl")
     if not os.path.exists(caminho):
-        return c
-    for linha in open(caminho, encoding="utf-8"):
-        d = json.loads(linha)
-        if d.get("status") in ("sem_texto", "erro", "indice"):
-            motivo = d.get("motivo") or (f"HTTP {d['http']}" if d.get("http") else d.get("status"))
-            c[re.sub(r"\s+", " ", str(motivo))[:70]] += 1
+        return collections.Counter()
+    ultimas = {}
+    with open(caminho, encoding="utf-8") as f:
+        for linha in f:
+            d = json.loads(linha)
+            if d.get("status") in ("sem_texto", "erro", "indice"):
+                ultimas[chave_da_falha(d)] = d
+    nomes = nomes_dos_arquivos(base) if ultimas else set()
+    c = collections.Counter()
+    for chave, d in ultimas.items():
+        if ja_tem_arquivo(chave, nomes):
+            continue
+        motivo = d.get("motivo") or (f"HTTP {d['http']}" if d.get("http") else d.get("status"))
+        c[re.sub(r"\s+", " ", str(motivo))[:70]] += 1
     return c
 
 

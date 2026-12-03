@@ -66,6 +66,7 @@ test_preparar_index_lote.py
 test_preservar_layout_sapl.py
 test_progresso_integralidade.py
 test_recuperar_pdf_sapl.py
+test_relatorio.py
 test_representacao_html_dou.py
 test_retomar_fila_ta_sigi.py
 test_revisar_metadata_cache_dou.py
