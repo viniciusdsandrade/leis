@@ -118,9 +118,9 @@ LINK = re.compile(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', re.S)
 NA_LINHA = re.compile(r"</?(?:a|span|b|strong|i|em|u|del|s|strike|font|big|small|sup|sub)\b[^>]*>", re.I)
 INICIO_DE_BLOCO = re.compile(r"<(?:p|li|td|th|div|h[1-6])\b[^>]*>", re.I)
 TITULO_CATALOGO = re.compile(r"(?P<tipo>\D+?) N[º°] (?P<numero>[\d.]+(?:-[A-Z])?) de (?P<dia>\d{1,2}) de (?P<mes>\S+) de (?P<ano>\d{4})")
-# a fonte às vezes come a primeira letra ("ecreto nº"), parte a preposição ("D E 2025") ou a omite ("2 fevereiro de 2026")
-EPIGRAFE = re.compile(r"\b(?P<tipo>D?ECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:-[A-Z])?)\s*[,.–—-]?\s*"
-                      r"(?:D ?E\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:D ?E\s+)?(?P<mes>(?!DE\b)[A-ZÇ]{4,9})\s+(?:D ?E\s+)?(?P<ano>\d\.?\d{3})\b",
+# a fonte às vezes come a primeira letra ("ecreto nº"), parte o número ("63. 152") e parte ("D E 2025"), dobra ("DE DE 2024") ou omite ("2 fevereiro") a preposição
+EPIGRAFE = re.compile(r"\b(?P<tipo>D?ECRETO(?:[- ]LEI)?|LEI(?: COMPLEMENTAR)?)\s+N[\s.º°oª]*(?P<numero>\d[\d.]*(?:(?<=\.)\s\d{3}\b)?(?:-[A-Z])?)\s*[,.–—-]?\s*"
+                      r"(?:D ?E\s+)?(?P<dia>\d{1,2})\s*[º°oª.]*\s*(?:D ?E\s+){0,2}(?P<mes>[A-ZÇ]{4,9})\s+(?:D ?E\s+){0,2}(?P<ano>\d\.?\d{3})\b",
                       re.I)
 ARTIGO = re.compile(r"\bArt(?:igo|s?\.)\s*(?:\d|[úu]nico)", re.I)
 FECHO = re.compile(r"S[ãa]o Paulo, (?:aos? |em )?\d{1,2}[º°o]? de|aos? \d{1,2}[º°o]? (?:dias? )?de|\bPublicad[oa] n[oa]", re.I)
@@ -320,9 +320,11 @@ def data_do_ato(tipo, numero, data_titulo, plano, detalhe):
     m = EPIGRAFE.search(plano[:400])
     if not m:
         raise Retido("epígrafe não reconhecida no início do texto")
-    lido = m["numero"].replace(".", "").upper()
+    lido = re.sub(r"[.\s]", "", m["numero"]).upper()
     especie = re.sub(r"^ECRETO", "DECRETO", m["tipo"].upper().replace("-", " "))
-    if especie != tipo or lido != numero:
+    if especie != tipo:
+        raise Retido(f"epígrafe não reconhecida no início do texto; o primeiro ato citado é {m.group(0)!r}")
+    if lido != numero:
         raise Retido(f"epígrafe de outro ato: {m.group(0)!r} na página de {tipo} {numero}")
     data = data_de(m)
     if not data:
@@ -438,9 +440,35 @@ def secoes_de_anexos(anexos, baixar):
 
 
 # --------------------------------------------------------------------------------------------------------- montagem
+ANEXO_DE_OUTRO_ATO = re.compile(r"\b(?:a[oa]|d[oa])\s+(?:referid|citad|mencionad)[oa]\s+(?:decreto|lei)\b", re.I)
+
+
 def vigencia(situacao):
     """`revogada` só é true com a revogação total declarada; nas demais situações a fonte não afirma a vigência."""
     return bool(re.fullmatch(r"REVOGAD[OA](?:\(A\))?", situacao.strip().upper())) or None
+
+
+def sem_redacao_citada(md):
+    """O texto sem os trechos entre aspas que abrem parágrafo, a redação que o ato dá a outro: ali, "Anexo V deste decreto" é o
+    anexo do ato alterado. Aspas sem par ficam no texto."""
+    partes, fim = [], 0
+    for abre in re.finditer(r"(?m)^[ *_>]*“", md):
+        if abre.start() < fim:
+            continue
+        nivel = 0
+        for aspa in re.finditer("[“”]", md[abre.end() - 1:]):
+            nivel += 1 if aspa.group() == "“" else -1
+            if not nivel:
+                partes.append(md[fim:abre.start()])
+                fim = abre.end() - 1 + aspa.end()
+                break
+    return "".join(partes) + md[fim:]
+
+
+def remissoes_a_anexo_ausente(md):
+    if not remissoes_sem_representacao(md):
+        return []
+    return [r for r in remissoes_sem_representacao(sem_redacao_citada(md)) if not ANEXO_DE_OUTRO_ATO.search(r)]
 
 
 def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
@@ -468,7 +496,7 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
     if pendentes:
         estado, evidencia = "anexo_em_arquivo_sem_transcricao", {"anexos": pendentes}
     elif not secoes:
-        remissoes = remissoes_sem_representacao(md)
+        remissoes = remissoes_a_anexo_ausente(md)
         if remissoes:
             estado, evidencia = "suplemento_ausente_na_transcricao", {"remissoes": [re.sub(r"\s+", " ", r) for r in remissoes[:3]]}
     if imagens:
@@ -481,8 +509,10 @@ def montar(item, pagina, sha_pagina, detalhe, baixar, hoje):
     publicacao = data_br(detalhe.get("Data de publicação"))
     ementa = EMENTA.search(pagina)
     meta = [("titulo", titulo), ("tipo", tipo_canonico), ("tipo_na_fonte", tipo), ("numero", numero), ("data", data.isoformat()),
-            ("municipio", MUNICIPIO), ("uf", UF), ("codigo_ibge", CODIGO_IBGE), ("ementa", texto(ementa.group(1)) if ementa else ""),
-            ("situacao", item["situacao"]), ("versao_texto", VERSAO)]
+            ("municipio", MUNICIPIO), ("uf", UF), ("codigo_ibge", CODIGO_IBGE), ("ementa", texto(ementa.group(1)) if ementa else "")]
+    if item["situacao"]:  # o catálogo deixa alguns atos sem a situação
+        meta.append(("situacao", item["situacao"]))
+    meta.append(("versao_texto", VERSAO))
     if detalhe.get("Fonte"):
         meta.append(("publicacao", re.sub(r"\s+,", ",", detalhe["Fonte"])))
     if publicacao:

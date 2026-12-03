@@ -145,10 +145,16 @@ class Identidade(unittest.TestCase):
                 montar(CORPO.replace("1º de DEZembro de 2026", epigrafe), item)
 
     def test_epigrafe_sem_a_preposicao_da_data(self):
-        for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026", "1º D E DEZembro D E 2026"):
+        for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026", "1º D E DEZembro D E 2026",
+                         "1º DEZEMBRO DE DE 2026"):
             ato = montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
             self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
             self.assertNotIn("observacao_fonte", ato["conteudo"])
+
+    def test_epigrafe_com_o_numero_partido(self):
+        self.assertIn('\nnumero: "65763"', montar(CORPO.replace("nº 65.763", "nº 65. 763"))["conteudo"])
+        with self.assertRaisesRegex(sp.Retido, "epígrafe"):
+            montar(CORPO.replace("nº 65.763", "nº 65. 764"))
 
     def test_epigrafe_sem_a_primeira_letra(self):
         for especie in ("ecreto", "ECRETO"):
@@ -302,8 +308,22 @@ class Anexos(unittest.TestCase):
         self.assertEqual(ato["pendencia"]["estado"], "suplemento_ausente_na_transcricao")
         self.assertIn("Anexo Único deste decreto", ato["pendencia"]["remissoes"][0])
 
+    def test_anexo_citado_na_redacao_dada_a_outro_ato_nao_e_pendencia(self):
+        redacao = ("<p>Art. 1º O artigo 28 do Decreto nº 63.124 passa a vigorar com a seguinte redação:</p><p>“Art. 28. ........</p>"
+                   "<p>§ 2º A edição dar-se-á em formato “.txt”, com a planilha do Anexo V deste decreto.%s (NR)</p>")
+        self.assertIsNone(montar(CORPO.replace("<p>Art. 1º O prazo", redacao % "”" + "<p>Art. 1º O prazo"))["pendencia"])
+        sem_par = montar(CORPO.replace("<p>Art. 1º O prazo", redacao % "" + "<p>Art. 1º O prazo"))
+        self.assertIn("Anexo V deste decreto", sem_par["pendencia"]["remissoes"][0])
+        referido = "<p>Art. 1º A rua da planta anexa ao referido decreto fica denominada nos termos do artigo 2º deste decreto.</p>"
+        self.assertIsNone(montar(CORPO.replace("<p>Art. 1º O prazo", referido + "<p>Art. 1º O prazo"))["pendencia"])
+
 
 class Vigencia(unittest.TestCase):
+    def test_ato_sem_situacao_no_catalogo_fica_sem_o_campo(self):
+        ato = montar(item={**ITEM, "situacao": ""})
+        self.assertNotIn("\nsituacao:", ato["conteudo"])
+        self.assertIn("\nrevogada: null\n", ato["conteudo"])
+
     def test_so_a_revogacao_total_e_conclusiva(self):
         for situacao in ("REVOGADO", "REVOGADA", "REVOGADO(A)"):
             self.assertIs(sp.vigencia(situacao), True)
