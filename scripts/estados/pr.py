@@ -434,8 +434,9 @@ def data_da_epigrafe(titulo, trecho=""):
     Diário Oficial de 19 de abril de 2021; "Decreto 11318 - 10 de Outubro de 208", publicado em 11 de outubro de 2018).
     Nesse caso o dia e o mês são os da epígrafe e o ano sai da linha "Publicado no Diário Oficial nº. ... de 11 de
     Outubro de 2018" do próprio ato: o da publicação, ou o anterior (ato de dezembro publicado em janeiro), desde que o
-    ano truncado seja esse ano sem um dígito e a publicação venha de 0 a 60 dias depois do ato. Fora disso a data fica em
-    branco, como antes, e a auditoria avisa.
+    ano truncado seja esse ano sem um dígito e a publicação venha de 0 a 60 dias depois do ato. Quando o título também
+    troca o mês ("Decreto 4042 - 21 de Janeiro de 994", publicado em 4 de outubro de 1994), vale o fecho do próprio ato,
+    se tiver o dia do título e o ano que o truncado pode ser. Fora disso a data fica em branco, e a auditoria avisa.
     """
     titulo = consertar_mes(titulo)
     m = re.search(r"(\d{1,2})[º°]? ?de (\w+) (?:de )?(\d{4})", titulo) or EPIGRAFE_ANO_TRUNCADO.search(titulo)
@@ -455,7 +456,9 @@ def data_da_epigrafe(titulo, trecho=""):
                 continue
             if 0 <= (publicado - data).days <= 60:
                 return "" if data > dt.date.today() else data.isoformat()
-        return ""
+        # codAto 33034: "Curitiba, em 21 de setembro de 1994", com a publicação 13 dias depois
+        fecho = data_do_fecho(trecho)
+        return fecho.isoformat() if fecho and fecho.day == dia and _sem_um_digito(str(fecho.year), ano) else ""
     try:
         data = dt.date(int(ano), mes, dia)
     except ValueError:

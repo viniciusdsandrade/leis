@@ -187,6 +187,22 @@ class Recusa(unittest.TestCase):
             with self.subTest(caso):
                 self.assertEqual(pr.data_da_epigrafe(titulo, trecho), "")
 
+    def test_ano_truncado_com_o_mes_errado_vem_do_fecho(self):
+        # codAto 33034 (02/12/2026): "21 de Janeiro de 994" no título de um decreto de 21 de setembro de 1994
+        titulo = "Decreto 4042 - 21 de Janeiro de 994"
+        publicado = "<p>Publicado no Diário Oficial nº. 4359 de 4 de Outubro de 1994</p>"
+        fecho = "<p>Curitiba, em 21 de setembro de 1994, 173º da Independência e 106º da República</p>"
+        self.assertEqual(pr.data_da_epigrafe(titulo, publicado + fecho), "1994-09-21")
+        sem_data = {
+            "sem fecho": publicado,
+            "fecho de outro dia": publicado + fecho.replace("21 de setembro", "22 de setembro"),
+            "fecho de ano que não é o truncado": (publicado + fecho).replace("1994", "1995"),
+            "publicação mais de 60 dias depois": publicado.replace("Outubro", "Dezembro") + fecho,
+        }
+        for caso, trecho in sem_data.items():
+            with self.subTest(caso):
+                self.assertEqual(pr.data_da_epigrafe(titulo, trecho), "")
+
     def test_epigrafe_de_quatro_digitos_nao_depende_da_publicacao(self):
         self.assertEqual(pr.data_da_epigrafe("Lei 4057 - 28 de Agôsto de 1959"), "1959-08-28")
         self.assertEqual(pr.data_da_epigrafe("Decreto 12323 - 18 de Dezembro de 2025 - REPUBLICADO",
