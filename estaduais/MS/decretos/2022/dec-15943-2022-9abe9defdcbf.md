@@ -7,7 +7,7 @@ data: 2022-05-30
 ementa: "Altera e acrescenta dispositivos ao Subanexo VIII - Fármacos e Medicamentos Destinados a Órgãos da Administração Pública Direta Federal, Estadual e Municipal, ao Anexo I – Dos Benefícios Fiscais, aprovado pelo Decreto nº 9.203, de 18 de setembro de 1998."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/9ABE9DEFDCBFB34D0425885300458861?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 15.943, DE 30 DE MAIO DE 2022
 
@@ -24,11 +24,11 @@ Notas:
 
 O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência que lhe confere o art. 89, inciso VII, da Constituição Estadual,  
   
-Considerando a necessidade de incorporar à legislação tributária estadual as alterações do Convênio ICMS 87/02, implementadas pelo Convênio ICMS 31/22, celebrado na 184ª reunião ordinária do Conselho Nacional de Política Fazendária (CONFAZ),  
+Considerando a necessidade de incorporar à legislação tributária estadual as alterações do Convênio ICMS 87/02, implementadas~~,~~ pelo Convênio ICMS 31/22, celebrado na 184ª reunião ordinária do Conselho Nacional de Política Fazendária (CONFAZ),  
   
 D E C R E T A:
 
-**Art. 1º** O Subanexo VIII - Fármacos e Medicamentos Destinados a Órgãos da Administração Pública Direta Federal, Estadual e Municipal, ao Anexo I – Dos Benefícios Fiscais, ao Regulamento do ICMS, aprovado pelo Decreto n 9.203, de 18 de setembro de 1998, passa a vigorar com as seguintes alterações e acréscimos:
+**Art. 1º** O Subanexo VIII - Fármacos e Medicamentos Destinados a Órgãos da Administração Pública Direta Federal, Estadual e Municipal, ao Anexo I – Dos Benefícios Fiscais, ao Regulamento do ICMS, aprovado pelo Decreto nº 9.203, de 18 de setembro de 1998, passa a vigorar com as seguintes alterações e acréscimos:
 
 **Art. 2°** Este Decreto entra em vigor na data de sua publicação, produzindo efeitos em relação ao Subanexo VIII - Fármacos e Medicamentos Destinados a Órgãos da Administração Pública Direta Federal, Estadual e Municipal, ao Anexo I – Dos Benefícios Fiscais, ao Regulamento do ICMS, a contar:
 

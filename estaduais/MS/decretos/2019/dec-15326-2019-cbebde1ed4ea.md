@@ -7,7 +7,7 @@ data: 2019-12-10
 ementa: "Altera a redação do § 1º do art. 6º do Decreto nº 14.879, de 13 de novembro de 2017, que regulamenta o Sistema de Controle Interno do Poder Executivo Estadual, e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/CBEBDE1ED4EA2CD1042584CD0048C8BD?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 15.326, DE 10 DE DEZEMBRO DE 2019
 
@@ -26,13 +26,13 @@ O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência que 
   
 D E C R E T A:
 
-**Art. 1º** O § 1º do art. 6º do Decreto n 14.879, de 13 de novembro de 2017, passa a vigorar com a seguinte redação:  
+**Art. 1º** O § 1º do art. 6º do Decreto nº 14.879, de 13 de novembro de 2017, passa a vigorar com a seguinte redação:  
   
 *“Art. 6º .............................:*  
   
 ..........................................  
   
-*§ 1º A função correição de que trata o caput deste artigo, não abrange os órgãos e as entidades da Administração Pública Estadual que dispõem de legislação disciplinar própria, quais sejam, a Polícia Militar Estadual, o Corpo de Bombeiros Militar, a Polícia Judiciária Civil, a Procuradoria-Geral do Estado, bem como a Secretaria de Estado de Fazenda, no que se refere à Administração Tributária, aplicando-se a estes o disposto nos §§ 1º e 2º do art. 18 da Lei Complementar n 230, de 9 de dezembro de 2016.*  
+*§ 1º A função correição de que trata o caput deste artigo, não abrange os órgãos e as entidades da Administração Pública Estadual que dispõem de legislação disciplinar própria, quais sejam, a Polícia Militar Estadual, o Corpo de Bombeiros Militar, a Polícia Judiciária Civil, a Procuradoria-Geral do Estado, bem como a Secretaria de Estado de Fazenda, no que se refere à Administração Tributária, aplicando-se a estes o disposto nos §§ 1º e 2º do art. 18 da Lei Complementar nº 230, de 9 de dezembro de 2016.*  
   
 *.................................” (NR)*
 

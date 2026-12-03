@@ -7,7 +7,7 @@ data: 2010-02-25
 ementa: "Institui a Câmara Técnica Estadual de Implementação do Pacto Nacional pelo Enfrentamento à Violência contra as Mulheres no Estado de Mato Grosso do Sul e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/ECCAC0EFDF2AEA49042576D6003B5E0E?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 12.937, DE 25 DE FEVEREIRO DE 2010
 
@@ -28,6 +28,14 @@ D E C R E T A:
 
 **Art. 1º** Fica instituída a Câmara Técnica Estadual de Implementação do Pacto Nacional pelo Enfrentamento à Violência contra a Mulher no Estado de Mato Grosso do Sul.
 
+~~§ 1º A Câmara Técnica de que trata o~~ ~~*caput*~~ ~~será composta por 18 (dezoito) membros, representantes dos seguintes órgãos públicos e segmentos da sociedade civil organizada:~~
+
+~~I - dois da Secretaria de Estado de Governo - Coordenadoria Especial de Políticas Públicas para a Mulher;~~
+
+~~II - dois da Secretaria de Estado de Trabalho e Assistência Social;~~
+
+~~III - dois da Secretaria de Estado de Justiça e Segurança Pública;~~  
+  
 *§ 1º A Câmara Técnica de que trata o caput será composta por 14 (quatorze) membros titulares e igual número de suplentes, representantes dos seguintes órgãos públicos e segmentos da sociedade civil organizada:* (redação dada pelo Decreto nº 13.744, de 2 de setembro de 2013)  
   
 *I - um da Secretaria de Estado de Governo - Coordenadoria Especial de Políticas Públicas para a Mulher;* (redação dada pelo Decreto nº 13.744, de 2 de setembro de 2013)  
@@ -51,6 +59,8 @@ IX - um do Tribunal de Justiça de Mato Grosso do Sul;
 X - um do Ministério Público Estadual de Mato Grosso do Sul;
 
 XI - um do Conselho Estadual dos Direitos das Mulheres;
+
+~~XII - dois do Fórum Estadual de Organismos Governamentais de Políticas para as Mulheres, sendo um da Capital e um do interior;~~
 
 *XII - um do Fórum Estadual de Organismos Governamentais de Políticas para as Mulheres;* (redação dada pelo Decreto nº 13.744, de 2 de setembro de 2013)
 

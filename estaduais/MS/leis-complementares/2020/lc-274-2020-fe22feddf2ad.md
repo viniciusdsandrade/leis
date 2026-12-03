@@ -7,7 +7,7 @@ data: 2020-05-21
 ementa: "Dispõe sobre as alterações nas aposentadorias, nas pensões e no plano de custeio do Regime Próprio de Previdência Social do Estado de Mato Grosso do Sul, altera a Lei nº 3.150, de 22 de dezembro de 2005, e dá outras providências"
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/FE22FEDDF2ADB041042585700040E27F?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI COMPLEMENTAR nº 274, de 21 de Maio de 2020
 
@@ -25,7 +25,7 @@ Notas:
 O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.  
 Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** As aposentadorias, as pensões e o plano de custeio do Regime Próprio de Previdência Social do Estado de Mato Grosso do Sul (RPPS/MS) passam a ser regidos por esta Lei Complementar e pela Lei n 3.150, de 22 de dezembro de 2005, com as seguintes alterações e acréscimos promovidos nos dispositivos abaixo indicados:  
+**Art. 1º** As aposentadorias, as pensões e o plano de custeio do Regime Próprio de Previdência Social do Estado de Mato Grosso do Sul (RPPS/MS) passam a ser regidos por esta Lei Complementar e pela Lei nº 3.150, de 22 de dezembro de 2005, com as seguintes alterações e acréscimos promovidos nos dispositivos abaixo indicados:  
   
 *“Art. 2º O Regime Próprio de Previdência Social do Estado de Mato Grosso do Sul (RPPS/MS), denominado Mato Grosso do Sul Previdência (MSPREV), visa a assegurar aos seus segurados, mediante contribuição, cobertura aos riscos a que estão sujeitos e compreende um conjunto de benefícios que garantam meios de subsistência nos eventos de incapacidade permanente para o trabalho, idade avançada e morte.*  
   
@@ -211,7 +211,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *§ 1º Na hipótese de acumulação lícita de cargos, será considerada remuneração de contribuição a soma dos valores de remuneração permanente percebido em cada cargo, observado o disposto nos incisos do caput deste artigo e no art. 37 da Constituição Federal.*  
   
-*§ 2º As gratificações de caráter temporário, previstas em legislação anterior, sobre as quais incidiu contribuição para o RPPS/MS, comporão a remuneração de contribuição e o salário de benefício até a entrada em vigor da Emenda à Constituição Estadual n 82, de 18 de dezembro de 2019, desde que o benefício seja calculado pela média.*  
+*§ 2º As gratificações de caráter temporário, previstas em legislação anterior, sobre as quais incidiu contribuição para o RPPS/MS, comporão a remuneração de contribuição e o salário de benefício até a entrada em vigor da Emenda à Constituição Estadual nº 82, de 18 de dezembro de 2019, desde que o benefício seja calculado pela média.*  
   
 *§ 3º A contribuição do Ente prevista no art. 23 desta Lei observará a base de cálculo disposta no seu caput e no § 2º, e o recolhimento de que trata o art. 122, a base de cálculo prevista no seu caput, ambos desta Lei.” (NR)*  
   
@@ -235,7 +235,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *§ 2º A contribuição patronal mensal de que trata este artigo, observada a alíquota prevista no caput, incidirá, também, sobre o total dos proventos e das pensões pagas aos segurados com recursos do Regime Próprio de Previdência Social do Estado na hipótese de o respectivo Poder ou Entidade apresentar insuficiência financeira decorrente do pagamento de benefícios previdenciários aos seus respectivos segurados, após apuradas as retenções e recolhimentos de que tratam os arts. 22-A, 23 e 122 desta Lei.*  
   
-*§ 3º A contribuição de que trata o caput deste artigo deverá observar o limite máximo estabelecido no art. 2º da Lei Federal n 9.717, de 27 de novembro de 1998, ou em conformidade com parâmetro que vier a ser estabelecido pela Lei Complementar Federal, prevista no § 22 do art. 40 da Constituição Federal.” (NR)*  
+*§ 3º A contribuição de que trata o caput deste artigo deverá observar o limite máximo estabelecido no art. 2º da Lei Federal nº 9.717, de 27 de novembro de 1998, ou em conformidade com parâmetro que vier a ser estabelecido pela Lei Complementar Federal, prevista no § 22 do art. 40 da Constituição Federal.” (NR)*  
   
 *“Art. 24. O repasse mensal feito pelo Poder Executivo, incluído o de suas Autarquias e o de suas Fundações, pelo Poder Legislativo e Judiciário, pelo Tribunal de Contas, pelo Ministério Público e pela Defensoria Pública, das contribuições previdenciárias, correspondentes à cota patronal e à cota retida de seus servidores, de que tratam os arts. 22-A e 23 desta Lei e as outras obrigações perante o RPPS/MS, especialmente aquelas previstas no art. 117 e no art. 122 desta Lei, deve ser efetuado à AGEPREV até o quinto dia útil do mês subsequente ao da ocorrência do respectivo fato gerador.*  
   
@@ -289,7 +289,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *§ 2º É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo.” (NR)*  
   
-*“Art. 33-A. O Poder Executivo apresentará, no prazo de até 180 (cento e oitenta) dias da publicação desta Lei Complementar, projeto de lei complementar dispondo sobre regras e incentivos para fins de migração ao Regime de Previdência Complementar, de que trata a Lei Complementar n 261, de 21 de dezembro de 2018.*  
+*“Art. 33-A. O Poder Executivo apresentará, no prazo de até 180 (cento e oitenta) dias da publicação desta Lei Complementar, projeto de lei complementar dispondo sobre regras e incentivos para fins de migração ao Regime de Previdência Complementar, de que trata a Lei Complementar nº 261, de 21 de dezembro de 2018.*  
   
 *Parágrafo único. A elaboração do projeto de lei complementar de que trata o caput deste artigo será realizada com a colaboração de Grupo de Trabalho, instituído para esse fim, por ato do Governador, com representantes dos Poderes Executivo, Legislativo, Judiciário, do Tribunal de Contas, do Ministério Público e da Defensoria Pública.” (NR)*
 
@@ -499,27 +499,27 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *§ 3º O pagamento do abono de permanência é de responsabilidade do Poder Executivo, de suas Autarquias e de suas Fundações, dos Poderes Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público e da Defensoria Pública, e será devido a partir do cumprimento dos requisitos para obtenção do benefício, conforme disposto neste artigo, mediante opção expressa do servidor pela permanência em atividade.” (NR)*  
   
-*“Art. 76-A. No cálculo dos benefícios do RPPS/MS, nos termos do art. 26 da Emenda Constitucional Federal n 103, de 12 de novembro de 2019, será utilizada a média aritmética simples dos salários de contribuição e das remunerações adotados como base para contribuições ao RPPS/MS, atualizados monetariamente na forma estabelecida para o Regime Geral de Previdência Social (RGPS), correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior àquela competência.*  
+*“Art. 76-A. No cálculo dos benefícios do RPPS/MS, nos termos do art. 26 da Emenda Constitucional Federal nº 103, de 12 de novembro de 2019, será utilizada a média aritmética simples dos salários de contribuição e das remunerações adotados como base para contribuições ao RPPS/MS, atualizados monetariamente na forma estabelecida para o Regime Geral de Previdência Social (RGPS), correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior àquela competência.*  
   
 *§ 1º A média a que se refere o caput deste artigo será limitada ao valor máximo do salário de contribuição do Regime Geral de Previdência Social (RGPS) para o servidor que ingressou no serviço público em cargo efetivo após a implantação do Regime de Previdência Complementar ou que tenha exercido a opção a este regime, nos termos do disposto nos §§ 15 a 17 do art. 31- B da Constituição Estadual.*  
   
 *§ 2º O valor do benefício de aposentadoria corresponderá a 60% (sessenta por cento) da média aritmética definida na forma prevista no caput e no § 1º deste artigo, com acréscimo de 2 (dois) pontos percentuais para cada ano de contribuição que exceder o tempo de 20 (vinte) anos de contribuição nos casos:*  
   
-*I - dos membros e dos servidores públicos de cargo efetivo que ingressaram no serviço público no Estado de Mato Grosso do Sul a partir de 1º de janeiro de 2004 ou que tenham ingressado em data anterior a esta e que não cumpram as regras, condições e requisitos estabelecidos nas regras de transição previstas na Emenda Constitucional n 103, de 2019, e referendadas pela Emenda Constitucional Estadual n 82, de 2019, ou que optem pelo direito à aposentadoria voluntária;*  
+*I - dos membros e dos servidores públicos de cargo efetivo que ingressaram no serviço público no Estado de Mato Grosso do Sul a partir de 1º de janeiro de 2004 ou que tenham ingressado em data anterior a esta e que não cumpram as regras, condições e requisitos estabelecidos nas regras de transição previstas na Emenda Constitucional nº 103, de 2019, e referendadas pela Emenda Constitucional Estadual nº 82, de 2019, ou que optem pelo direito à aposentadoria voluntária;*  
   
 *II - das aposentadorias voluntárias; por incapacidade permanente para o trabalho, ressalvado o disposto no inciso II do § 3º deste artigo; das compulsórias, observado o disposto no § 4º deste artigo; das aposentadorias com requisitos diferenciados dos professores; policial civil, agentes de segurança penitenciário ou socioeducativo e dos servidores que exercerem atividades com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde ou associação desses agentes, nos termos do disposto nos §§ 5º e 6º do art. 31-B da Constituição Estadual.*  
   
-*III - dos membros e dos servidores do Estado de Mato Grosso do Sul que tenham ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, cujas atividades tenham sido exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes e que optar pela regra de transição prevista no art. 21 da Emenda Constitucional Federal n 103, de 2019, ressalvado o disposto no § 5º deste artigo.*  
+*III - dos membros e dos servidores do Estado de Mato Grosso do Sul que tenham ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, cujas atividades tenham sido exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes e que optar pela regra de transição prevista no art. 21 da Emenda Constitucional Federal nº 103, de 2019, ressalvado o disposto no § 5º deste artigo.*  
   
 *§ 3º O valor do benefício de aposentadoria corresponderá a 100% (cem por cento) da média aritmética definida na forma prevista no caput e no § 1º deste artigo:*  
   
-*I - dos membros e dos servidores públicos de cargo efetivo que tenham ingressado no serviço público do Estado de Mato Grosso do Sul a partir de janeiro de 2004 e que tenham feito a opção pela regra de transição prevista no art. 20 da Emenda Constitucional Federal n 103, de 2019;*  
+*I - dos membros e dos servidores públicos de cargo efetivo que tenham ingressado no serviço público do Estado de Mato Grosso do Sul a partir de janeiro de 2004 e que tenham feito a opção pela regra de transição prevista no art. 20 da Emenda Constitucional Federal nº 103, de 2019;*  
   
 *II - no caso de aposentadoria por incapacidade permanente, quando decorrer de acidente de trabalho, de doença profissional e de doença do trabalho.*  
   
 *§ 4º A aposentadoria compulsória, cujo valor do benefício da aposentadoria corresponderá ao resultado do tempo de contribuição dividido por 20 (vinte) anos, limitado a um inteiro, multiplicado pelo valor apurado na forma do caput do § 2º deste artigo, ressalvado o caso de cumprimento de critérios de acesso para aposentadoria voluntária que resulte em situação mais favorável.*  
   
-*§ 5º O acréscimo a que se refere o caput do § 2º deste artigo será aplicado para cada ano que exceder 15 (quinze) anos de tempo de contribuição para os segurados de que tratam o inciso I do art. 21 da Emenda Constitucional Federal n 103, de 2019.*  
+*§ 5º O acréscimo a que se refere o caput do § 2º deste artigo será aplicado para cada ano que exceder 15 (quinze) anos de tempo de contribuição para os segurados de que tratam o inciso I do art. 21 da Emenda Constitucional Federal nº 103, de 2019.*  
   
 *§ 6º Poderão ser excluídas da média as contribuições que resultem em redução do valor do benefício, desde que mantido o tempo mínimo de contribuição exigido, vedada a utilização do tempo excluído para qualquer finalidade, inclusive para o acréscimo a que se refere o § 2º deste artigo, para a averbação em outro regime previdenciário ou para a obtenção dos proventos de inatividade das atividades de que tratam os arts. 42 e 142 da Constituição Federal.*  
   
@@ -565,7 +565,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
   
 *“Art. 101-A. Os dirigentes da AGEPREV deverão atender aos seguintes requisitos mínimos:*  
   
-*I - não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade, previstas no inciso I do caput do art. 1 da Lei Complementar Federal n 64, de 18 de maio de 1990, observados os critérios e os prazos previstos na referida Lei Complementar;*  
+*I - não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade, previstas no inciso I do caput do art. 1º da Lei Complementar Federal nº 64, de 18 de maio de 1990, observados os critérios e os prazos previstos na referida Lei Complementar;*  
   
 *II - possuir certificação e habilitação comprovadas, nos termos definidos em parâmetros gerais;*  
   
@@ -587,7 +587,7 @@ III - aqueles cujas atividades sejam exercidas com efetiva exposição a agentes
 
 IV - ocupantes do cargo de professor desde que comprovem tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio, conforme estabelecido para o servidor público federal titular de cargo efetivo.
 
-**§ 1º** Os servidores públicos ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial civil, de ambos os sexos, a que se refere o inciso II do § 5º do art. 31-B da Constituição Estadual, com redação da Emenda Constitucional Estadual n 82, de 18 de dezembro de 2019, serão aposentados, se vierem a preencher, cumulativamente, as seguintes condições:
+**§ 1º** Os servidores públicos ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial civil, de ambos os sexos, a que se refere o inciso II do § 5º do art. 31-B da Constituição Estadual, com redação da Emenda Constitucional Estadual nº 82, de 18 de dezembro de 2019, serão aposentados, se vierem a preencher, cumulativamente, as seguintes condições:
 
 I - 55 (cinquenta e cinco) anos de idade;
 
@@ -617,7 +617,7 @@ III - 10 (dez) anos de efetivo exercício de serviço público, para ambos os se
 
 IV - 5 (cinco) anos no cargo efetivo em que for concedida a aposentadoria, para ambos os sexos.
 
-**§ 5º** Até que Lei Federal discipline a matéria para o servidor público federal, nos termos do art. 22 da Emenda Constitucional Federal n 103, de 2019, e observado o disposto inciso I do § 5º do art. 31-B, da Constituição Estadual, a aposentadoria da pessoa com deficiência segurada do RPPS/MS será concedida observadas as seguintes condições e demais requisitos da Lei Complementar Federal n 142, de 8 de maio de 2013:
+**§ 5º** Até que Lei Federal discipline a matéria para o servidor público federal, nos termos do art. 22 da Emenda Constitucional Federal nº 103, de 2019, e observado o disposto inciso I do § 5º do art. 31-B, da Constituição Estadual, a aposentadoria da pessoa com deficiência segurada do RPPS/MS será concedida observadas as seguintes condições e demais requisitos da Lei Complementar Federal nº 142, de 8 de maio de 2013:
 
 I - aos 25 (vinte e cinco) anos de tempo de contribuição, se homem, e 20 (vinte) anos, se mulher, no caso de segurado com deficiência grave;
 
@@ -630,7 +630,7 @@ IV - aos 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de
 
 **§ 6º** Fica garantida à pessoa com deficiência segurada do RPPS/MS outra espécie de aposentadoria estabelecida nesta Lei, que lhe seja mais vantajosa do que as opções apresentadas no § 5º deste artigo.
 
-**Art. 3º** A concessão de aposentadoria aos servidores efetivos ativos dos Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos ativos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública inscritos no RPPS/MS e de pensão por morte aos seus respectivos dependentes, será assegurada, a qualquer tempo, desde que tenham sido cumpridos os requisitos para obtenção destes benefícios antes da data de vigência da Emenda Constitucional Estadual n 82, de 2019, observados os critérios da legislação vigente na data em que foram atendidos os requisitos para a concessão da aposentadoria ou da pensão por morte.
+**Art. 3º** A concessão de aposentadoria aos servidores efetivos ativos dos Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos ativos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública inscritos no RPPS/MS e de pensão por morte aos seus respectivos dependentes, será assegurada, a qualquer tempo, desde que tenham sido cumpridos os requisitos para obtenção destes benefícios antes da data de vigência da Emenda Constitucional Estadual nº 82, de 2019, observados os critérios da legislação vigente na data em que foram atendidos os requisitos para a concessão da aposentadoria ou da pensão por morte.
 
 **§ 1º** Os proventos de aposentadoria a serem concedidos ao servidor a que se refere o *caput* e as pensões por morte devidas aos seus dependentes serão calculados e reajustados de acordo com a legislação em vigor à época em que foram atendidos os requisitos nela estabelecidos para a concessão destes benefícios.
 
@@ -638,7 +638,7 @@ IV - aos 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de
 
 **Art. 4º** Como medida adicional, visando ao equacionamento do passivo atuarial, fica autorizada a cessão ao RPPS/MS e ao Sistema de Proteção Social dos Militares de até 100% (cem por cento) do Imposto de Renda Retido na Fonte (IRRF) de membros e de servidores aposentados e pensionistas de todos os Poderes, do Tribunal de Contas, do Ministério Público e da Defensoria Pública, devendo o percentual a ser cedido ser regulado por ato do Chefe do Poder Executivo.
 
-**Art. 5º** Visando ao plano de equacionamento, como medida adicional complementar às previstas no art. 4º desta Lei Complementar e nos arts. 19-A e 122 da Lei n 3.150, de 2005, o Estado de Mato Grosso do Sul fica autorizado a:
+**Art. 5º** Visando ao plano de equacionamento, como medida adicional complementar às previstas no art. 4º desta Lei Complementar e nos arts. 19-A e 122 da Lei nº 3.150, de 2005, o Estado de Mato Grosso do Sul fica autorizado a:
 
 I - ceder ao RPPS/MS até 50% (cinquenta por cento) dos fluxos futuros de Imposto de Renda Retido na Fonte (IRRF) dos membros e servidores efetivos ativos, empréstimo consignado, de aluguéis e royalties em percentual a ser definido em Lei Ordinária, após estudos de impacto nas receitas estaduais, observada a legislação pertinente, podendo ser objeto de securitização;
 
@@ -646,7 +646,7 @@ II - ceder ao RPPS/MS até 30% (trinta por cento) dos fluxos financeiros livres 
 
 **Parágrafo único.** As cessões de que tratam os incisos I e II deste artigo serão reguladas por Lei de iniciativa exclusiva do Chefe do Poder Executivo.
 
-**Art. 6º** Ressalvado o direito de opção à aposentadoria voluntária prevista no inciso III do § 1 do art. 31-B da Constituição Estadual, nos moldes do inciso III do § 1º do art. 40 da Constituição Federal, pelos servidores efetivos ativos dos Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos ativos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública, que tenham ingressado no serviço público em cargo efetivo até a data da entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, poderão aposentar-se voluntariamente por tempo de contribuição quando preencherem, cumulativamente, os seguintes requisitos, estabelecidos no art. 4º da Emenda Constitucional Federal n 103, de 2019:
+**Art. 6º** Ressalvado o direito de opção à aposentadoria voluntária prevista no inciso III do § 1º do art. 31-B da Constituição Estadual, nos moldes do inciso III do § 1º do art. 40 da Constituição Federal, pelos servidores efetivos ativos dos Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos ativos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública, que tenham ingressado no serviço público em cargo efetivo até a data da entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, poderão aposentar-se voluntariamente por tempo de contribuição quando preencherem, cumulativamente, os seguintes requisitos, estabelecidos no art. 4º da Emenda Constitucional Federal nº 103, de 2019:
 
 I - 56 (cinquenta e seis) anos de idade, se mulher, e 61 (sessenta e um) anos de idade, se homem, observado o disposto no § 1º deste artigo;
 
@@ -680,13 +680,13 @@ I - à totalidade da remuneração do membro ou do servidor público no cargo ef
 
 II - o valor da remuneração do membro ou do servidor público de cargo efetivo que se enquadrar nas condições estabelecidas no inciso I deste artigo e que tenha feito opção de migração para o Regime de Previdência Complementar será o equivalente ao valor máximo dos benefícios devido aos segurados do Regime Geral de Previdência Social (RGPS);
 
-III - para membros ou os servidores ocupantes de cargo efetivo que ingressaram no serviço público estadual a partir de 1º de janeiro de 2004, ou que tenham ingressado em data anterior a esta e que não cumpram as regras, condições e requisitos estabelecidos nas regras de transição previstas na Emenda Constitucional Federal n 103, de 2019, e referendadas pela Emenda Constitucional Estadual n 82, de 2019, ou que optem pelo direto à aposentadoria voluntária, a 60% (sessenta por cento) da média aritmética simples dos salários de contribuição e das remunerações adotados como base para contribuições a regime próprio de previdência social e ao Regime Geral de Previdência Social (RGPS), ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994, ou desde o início da contribuição, se posterior àquela competência para os servidores.
+III - para membros ou os servidores ocupantes de cargo efetivo que ingressaram no serviço público estadual a partir de 1º de janeiro de 2004, ou que tenham ingressado em data anterior a esta e que não cumpram as regras, condições e requisitos estabelecidos nas regras de transição previstas na Emenda Constitucional Federal nº 103, de 2019, e referendadas pela Emenda Constitucional Estadual nº 82, de 2019, ou que optem pelo direto à aposentadoria voluntária, a 60% (sessenta por cento) da média aritmética simples dos salários de contribuição e das remunerações adotados como base para contribuições a regime próprio de previdência social e ao Regime Geral de Previdência Social (RGPS), ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994, ou desde o início da contribuição, se posterior àquela competência para os servidores.
 
 **Parágrafo único.** Para cada ano de contribuição que exceder o tempo de 20 (vinte) anos de contribuição ao percentual de 60% (sessenta por cento) previsto no inciso III deste artigo, será acrescido 2 (dois) pontos percentuais.
 
 **Art. 8º** Os proventos das aposentadorias concedidos nos termos do disposto nos arts. 6º e 11 desta Lei Complementar serão reajustados:
 
-I - de acordo com o disposto no art. 7º da Emenda Constitucional Federal n 41, de 19 de dezembro de 2003, se concedidas nos termos do disposto no inciso I do art. 7º desta Lei Complementar;
+I - de acordo com o disposto no art. 7º da Emenda Constitucional Federal nº 41, de 19 de dezembro de 2003, se concedidas nos termos do disposto no inciso I do art. 7º desta Lei Complementar;
 
 II - nos termos estabelecidos para o Regime Geral de Previdência Social (RGPS), se concedidas na forma prevista dos incisos II e III do art. 7º desta Lei Complementar.
 
@@ -696,13 +696,13 @@ I - se o cargo estiver sujeito a variações na carga horária, o valor das rubr
 
 II - se as vantagens pecuniárias permanentes forem variáveis por estarem vinculadas a indicadores de desempenho, produtividade ou situação similar, o valor dessas vantagens integrará o cálculo da remuneração do servidor público no cargo efetivo mediante a aplicação, sobre o valor atual de referência das vantagens pecuniárias permanentes variáveis, da média aritmética simples do indicador proporcional ao número de anos completos de recebimento e de respectiva contribuição, contínuos ou intercalados, em relação ao tempo total exigido para a aposentadoria ou, se inferior, ao tempo total de percepção da vantagem.
 
-**Art. 10.** O policial civil do Estado de Mato Grosso do Sul, o ocupante de cargo de agente penitenciário e o socioeducativo que tenham ingressado na respectiva carreira até a data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, poderão aposentar-se, na forma da Lei Complementar Federal n 51, de 20 de dezembro de 1985, observada a idade mínima de 55 (cinquenta e cinco) anos para ambos os sexos ou o disposto no § 2º deste artigo.
+**Art. 10.** O policial civil do Estado de Mato Grosso do Sul, o ocupante de cargo de agente penitenciário e o socioeducativo que tenham ingressado na respectiva carreira até a data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, poderão aposentar-se, na forma da Lei Complementar Federal nº 51, de 20 de dezembro de 1985, observada a idade mínima de 55 (cinquenta e cinco) anos para ambos os sexos ou o disposto no § 2º deste artigo.
 
-**§ 1º** Serão considerados tempo de exercício em cargo de natureza estritamente policial, para os fins do inciso II do art. 1º da Lei Complementar n 51, de 20 de dezembro de 1985, o tempo de atividade militar nas Forças Armadas, nas polícias militares e nos corpos de bombeiros militares e o tempo de atividade como agente penitenciário ou socioeducativo.
+**§ 1º** Serão considerados tempo de exercício em cargo de natureza estritamente policial, para os fins do inciso II do art. 1º da Lei Complementar nº 51, de 20 de dezembro de 1985, o tempo de atividade militar nas Forças Armadas, nas polícias militares e nos corpos de bombeiros militares e o tempo de atividade como agente penitenciário ou socioeducativo.
 
-**§ 2º** Os servidores de que trata o *caput* poderão aposentar-se aos 52 (cinquenta e dois) anos de idade, se mulher, e aos 53 (cinquenta e três) anos de idade, se homem, desde que cumprido período adicional de contribuição correspondente ao tempo que, na data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, faltaria para atingir o tempo de contribuição previsto na Lei Complementar Federal n 51, de 1985.
+**§ 2º** Os servidores de que trata o *caput* poderão aposentar-se aos 52 (cinquenta e dois) anos de idade, se mulher, e aos 53 (cinquenta e três) anos de idade, se homem, desde que cumprido período adicional de contribuição correspondente ao tempo que, na data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, faltaria para atingir o tempo de contribuição previsto na Lei Complementar Federal nº 51, de 1985.
 
-**Art. 11.** Ressalvado o direito de opção à aposentadoria voluntária prevista no inciso III do § 1º do art. 31-B da Constituição Estadual, nos moldes do inciso III do § 1º do art. 40 da Constituição Federal, ou à aposentadoria voluntária nos termos do art. 6º desta Lei Complementar, o membro ou o servidor público do Estado, que tiver ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, poderá aposentar-se voluntariamente quando preencher, cumulativamente, nos termos do art. 20 da Emenda Constitucional Federal n 103, de 2019, conforme previsto no art. 8º da Emenda Constitucional Estadual n 82, de 2019, os seguintes requisitos:
+**Art. 11.** Ressalvado o direito de opção à aposentadoria voluntária prevista no inciso III do § 1º do art. 31-B da Constituição Estadual, nos moldes do inciso III do § 1º do art. 40 da Constituição Federal, ou à aposentadoria voluntária nos termos do art. 6º desta Lei Complementar, o membro ou o servidor público do Estado, que tiver ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, poderá aposentar-se voluntariamente quando preencher, cumulativamente, nos termos do art. 20 da Emenda Constitucional Federal nº 103, de 2019, conforme previsto no art. 8º da Emenda Constitucional Estadual nº 82, de 2019, os seguintes requisitos:
 
 I - 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem;
 
@@ -710,7 +710,7 @@ II - 30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos d
 
 III - 20 (vinte) anos de efetivo exercício no serviço público e 5 (cinco) anos no cargo efetivo em que se der a aposentadoria;
 
-IV - período adicional de contribuição correspondente ao tempo que, na data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, faltaria para atingir o tempo mínimo de contribuição referido no inciso II do *caput* deste artigo.
+IV - período adicional de contribuição correspondente ao tempo que, na data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, faltaria para atingir o tempo mínimo de contribuição referido no inciso II do *caput* deste artigo.
 
 **§ 1º** Para o professor que comprovar exclusivamente tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio serão reduzidos, para ambos os sexos, os requisitos de idade e de tempo de contribuição em cinco anos.
 
@@ -718,15 +718,15 @@ IV - período adicional de contribuição correspondente ao tempo que, na data d
 
 I - à totalidade da remuneração no cargo efetivo em que se der a aposentadoria, observado o disposto no art. 9º desta Lei Complementar para o membro ou servidor público que tenha ingressado no serviço público em cargo efetivo até 31 de dezembro de 2003 e que não tenha feito a opção de que tratam os §§ 15 a 17 do art. 31- B da Constituição Estadual;
 
-II - a 100% (cem por cento) da média aritmética simples, conforme estabelecido no *caput* e no inciso I do § 3º do art. 76-A da Lei n 3.150, de 2005, acrescentado por esta Lei Complementar.
+II - a 100% (cem por cento) da média aritmética simples, conforme estabelecido no *caput* e no inciso I do § 3º do art. 76-A da Lei nº 3.150, de 2005, acrescentado por esta Lei Complementar.
 
 **§ 3º** Os proventos das aposentadorias concedidas nos termos do disposto neste artigo serão reajustados:
 
-I - para as aposentadoria concedidas a servidores públicos que ingressam no serviço público estadual até 31 de dezembro de 2003, na mesma proporção e data, sempre que se modificar a remuneração dos servidores em atividade observado o teto remuneratório previsto inciso XI do art. 37 da Constituição Federal, nos termos do disposto no art. 7º da Emenda Constitucional Federal n 41, de 2003;
+I - para as aposentadoria concedidas a servidores públicos que ingressam no serviço público estadual até 31 de dezembro de 2003, na mesma proporção e data, sempre que se modificar a remuneração dos servidores em atividade observado o teto remuneratório previsto inciso XI do art. 37 da Constituição Federal, nos termos do disposto no art. 7º da Emenda Constitucional Federal nº 41, de 2003;
 
 II - para as aposentadorias concedidas a membros ou servidores públicos que ingressaram no serviço público estadual após 1º de janeiro de 2004, nos termos estabelecidos para o Regime Geral de Previdência Social.
 
-**Art. 12.** O servidor público do Estado que tenha ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual n 82, de 2019, cujas atividades tenham sido exercidas com efetiva exposição a agentes nocivos químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação e enquadramento por periculosidade, desde que cumpridos, no caso do servidor, o tempo mínimo de vinte anos de efetivo exercício no serviço público e de cinco anos no cargo efetivo em que for concedida a aposentadoria, na forma dos arts. 57 e 58 da Lei Federal n 8.213, de 24 de julho de 1991, poderá aposentar-se quando o total da soma resultante da sua idade e do tempo de contribuição e o tempo de efetiva exposição forem, respectivamente, de:
+**Art. 12.** O servidor público do Estado que tenha ingressado no serviço público em cargo efetivo até a data de entrada em vigor da Emenda Constitucional Estadual nº 82, de 2019, cujas atividades tenham sido exercidas com efetiva exposição a agentes nocivos químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação e enquadramento por periculosidade, desde que cumpridos, no caso do servidor, o tempo mínimo de vinte anos de efetivo exercício no serviço público e de cinco anos no cargo efetivo em que for concedida a aposentadoria, na forma dos arts. 57 e 58 da Lei Federal nº 8.213, de 24 de julho de 1991, poderá aposentar-se quando o total da soma resultante da sua idade e do tempo de contribuição e o tempo de efetiva exposição forem, respectivamente, de:
 
 I - 66 (sessenta e seis) pontos e 15 (quinze) anos de efetiva exposição;
 
@@ -742,25 +742,25 @@ III - 86 (oitenta e seis pontos) e 25 (vinte e cinco) anos de efetiva exposiçã
 
 **Art. 15.** Os afastamentos por incapacidade temporária para o trabalho, o auxílio-reclusão, o salário-maternidade e o salário-família serão pagos diretamente pelo Ente Federativo, por intermédio do respectivo Poder ou entidade de origem do membro ou servidor.
 
-**Parágrafo único.** O auxílio-reclusão e o salário-família observarão o disposto nos §§ 1º e 2º do art. 27 da Emenda Constitucional n 103, de 12 de novembro de 2019.
+**Parágrafo único.** O auxílio-reclusão e o salário-família observarão o disposto nos §§ 1º e 2º do art. 27 da Emenda Constitucional nº 103, de 12 de novembro de 2019.
 
-**Art. 16.** Os valores pagos entre 13 de novembro de 2019, data de entrada em vigor da Emenda Constitucional Federal n 103, de 2019, e a vigência desta Lei Complementar, relativos aos benefícios temporários de auxílio-doença; auxílio-maternidade; salário-família e auxílio-reclusão, serão ressarcidos ao RPPS/MS com as atualizações previstas legalmente.
+**Art. 16.** Os valores pagos entre 13 de novembro de 2019, data de entrada em vigor da Emenda Constitucional Federal nº 103, de 2019, e a vigência desta Lei Complementar, relativos aos benefícios temporários de auxílio-doença; auxílio-maternidade; salário-família e auxílio-reclusão, serão ressarcidos ao RPPS/MS com as atualizações previstas legalmente.
 
-**Art. 17.** As regras, os requisitos, os critérios e as condições, de caráter permanente e transitório, estabelecidas para as aposentarias e pensões do servidor público federal titular de cargo efetivo serão aplicadas para servidores efetivos ativos do Estado de Mato Grosso do Sul, de seus Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública, inclusive no período compreendido entre 19 de março de 2020 e a vigência desta Lei Complementar, nos termos dos arts. 2º e 10 da Emenda Constitucional Estadual n 82, de 2019.
+**Art. 17.** As regras, os requisitos, os critérios e as condições, de caráter permanente e transitório, estabelecidas para as aposentarias e pensões do servidor público federal titular de cargo efetivo serão aplicadas para servidores efetivos ativos do Estado de Mato Grosso do Sul, de seus Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, além dos membros e servidores efetivos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública, inclusive no período compreendido entre 19 de março de 2020 e a vigência desta Lei Complementar, nos termos dos arts. 2º e 10 da Emenda Constitucional Estadual nº 82, de 2019.
 
 **Art. 18.** As regras, os requisitos, os critérios e as condições, estabelecidas para a concessão do abono de permanência do servidor público federal titular de cargo efetivo serão aplicadas aos servidores efetivos ativos do Estado de Matos Grosso do Sul, de seus Poderes Executivo, incluídos os das Autarquias e das Fundações, e Legislativo, e aos membros e servidores efetivos do Poder Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública, que tenham completado as exigências para a aposentadoria voluntária e que optem por permanecer em atividade inclusive no período compreendido entre 19 de março de 2020 e a vigência desta Lei Complementar, nos termos do § 20 do art. 31-B e do inciso IX do art. 31-C, todos da Constituição Estadual.
 
-**Art. 19.** O Estado de Mato Grosso do Sul, mediante Lei Ordinária de iniciativa do Chefe do Poder Executivo, regulamentará os procedimentos relativos aos benefícios de caráter temporário, não previdenciários, previstos nos arts. 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, todos da Lei n 3150, de 22 de dezembro de e 2005.
+**Art. 19.** O Estado de Mato Grosso do Sul, mediante Lei Ordinária de iniciativa do Chefe do Poder Executivo, regulamentará os procedimentos relativos aos benefícios de caráter temporário, não previdenciários, previstos nos arts. 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, todos da Lei nº 3150, de 22 de dezembro de e 2005.
 
-**Art. 20.** Ficam referendadas integralmente, nos termos do inciso II do art. 36 da Emenda Constitucional Federal n 103, de 2019, e da Emenda Constitucional Estadual nº 82, de 2019, as seguintes normas:
+**Art. 20.** Ficam referendadas integralmente, nos termos do inciso II do art. 36 da Emenda Constitucional Federal nº 103, de 2019, e da Emenda Constitucional Estadual nº 82, de 2019, as seguintes normas:
 
-I - a alteração promovida pelo art. 1º da Emenda Constitucional Federal n 103, de 2019, no art. 149 da Constituição Federal; e
+I - a alteração promovida pelo art. 1º da Emenda Constitucional Federal nº 103, de 2019, no art. 149 da Constituição Federal; e
 
-II - as revogações previstas na alínea “a” do inciso I e nos incisos III e IV do art. 35 da Emenda Constitucional Federal n 103, de 2019.
+II - as revogações previstas na alínea “a” do inciso I e nos incisos III e IV do art. 35 da Emenda Constitucional Federal nº 103, de 2019.
 
 **Art. 21.** Revogam-se:
 
-I - os dispositivos abaixo indicados da Lei n 3.150, de 22 de dezembro de 2005:
+I - os dispositivos abaixo indicados da Lei nº 3.150, de 22 de dezembro de 2005:
 
 a) o parágrafo único do art. 1º;
 
@@ -792,7 +792,7 @@ n) os arts. 76, 78, 99, 104, 107 e 120;
 
 o) o § 2º do art. 122;
 
-II - os dispositivos, abaixo indicados, da Lei n 5.101, de 1º de dezembro de 2017:
+II - os dispositivos, abaixo indicados, da Lei nº 5.101, de 1º de dezembro de 2017:
 
 a) o art. 6º;
 
@@ -800,11 +800,11 @@ b) o art. 9º; e
 
 c) o § 3º do art. 10.
 
-**Art. 22.** Fica mantida, até o prazo de que trata o inciso I do art. 23 desta Lei Complementar, a exigência das alíquotas de contribuição previstas nos arts. 22 e 23 da Lei n 3.150, de 22 de dezembro de 2005.
+**Art. 22.** Fica mantida, até o prazo de que trata o inciso I do art. 23 desta Lei Complementar, a exigência das alíquotas de contribuição previstas nos arts. 22 e 23 da Lei nº 3.150, de 22 de dezembro de 2005.
 
 **Art. 23.** Esta Lei Complementar entra em vigor:
 
-I - no dia 1º de janeiro de 2021, em relação ao art. 1º desta Lei Complementar, que acrescentou os arts. 19-A e 22-A, e alterou o art. 23, todos da Lei n 3.150, de 22 de dezembro de 2005, e também em relação à alínea “e” do inciso I do art. 21 desta Lei Complementar;
+I - no dia 1º de janeiro de 2021, em relação ao art. 1º desta Lei Complementar, que acrescentou os arts. 19-A e 22-A, e alterou o art. 23, todos da Lei nº 3.150, de 22 de dezembro de 2005, e também em relação à alínea “e” do inciso I do art. 21 desta Lei Complementar;
 
 II - na data de sua publicação, para os demais dispositivos.  
   

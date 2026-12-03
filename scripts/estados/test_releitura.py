@@ -81,9 +81,20 @@ class Conversao(unittest.TestCase):
 class Regravacao(unittest.TestCase):
     LEI = "Alterada pela Lei 1/2000\n\nArt. 1º O primeiro artigo.\n\nArt. 2º O segundo."
 
+    def test_marca_de_tabela_solta(self):
+        texto = "<p>Art. 1º Fica aprovado o quadro anexo, que esta Lei institui.</p>"
+        quadro = "<table><tbody><tr><td>Cargo</td><td>Vagas</td></tr></tbody></table>"
+        self.assertIn("<td>Vagas</td>", r.converter(texto + quadro + "<table> "))
+        self.assertNotIn("<table", r.converter(texto + "<table><p>Florianópolis, 12 de julho de 2022.</p>"))
+        with self.assertRaises(r.Retida):  # a tabela com linhas, sem fecho
+            r.converter(texto + "<table><tr><td>Cargo</td></tr>")
+
     def test_comparar(self):
         self.assertEqual(r.comparar(self.LEI, self.LEI), "igual")
-        self.assertEqual(r.comparar(self.LEI, self.LEI.replace("1º", "**1º**")), "ordinais ou marcação")
+        self.assertEqual(r.comparar(self.LEI, self.LEI.replace("1º", "**1º**")), "mesmo texto")
+        self.assertEqual(r.comparar("| A | B |\n| --- | --- |\n| 1 | x &amp; y |", "<table><tr><td><p>A</p></td><td>B</td></tr> <tr><td>1</td><td>x & y</td></tr></table>"), "mesmo texto")
+        self.assertEqual(r.comparar("10 m2 de área.", "10 m<sup>2</sup> de área."), "só a forma")
+        self.assertEqual(r.comparar(self.LEI, self.LEI.replace("O segundo.", "~~O segundo.~~")), "ordinais ou marcação")
         self.assertEqual(r.comparar("Art. 1o artigo de lei.", "Art. 1º artigo de lei."), "a página não traz 1 palavras do arquivo")
         self.assertEqual(r.comparar("Art. 1 artigo de lei.", "Art. 1º artigo de lei."), "ordinais ou marcação")
         self.assertEqual(r.comparar(self.LEI, self.LEI + "\n\n~~Art. 3º Revogado.~~"), "com texto novo")

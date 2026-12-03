@@ -7,7 +7,7 @@ data: 2018-11-06
 ementa: "Institui, no âmbito do Estado de Mato Grosso do Sul, o Dia Estadual do Contador de Histórias, e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/D5BFAEDB1EDD7DF30425833E00413A7B?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 5.266, de 6 de Novembro de 2018
 
@@ -29,7 +29,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Parágrafo único.** São considerados Contadores de Histórias os profissionais que realizam a preservação e a transmissão do saber e das manifestações da cultura popular.
 
-**Art. 2º** O Dia Estadual do Contador de Histórias passa a integrar o Anexo ao Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, instituído pela Lei Estadual n 3.945, de 4 de agosto de 2010.
+**Art. 2º** O Dia Estadual do Contador de Histórias passa a integrar o Anexo ao Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, instituído pela Lei Estadual nº 3.945, de 4 de agosto de 2010.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.  
   

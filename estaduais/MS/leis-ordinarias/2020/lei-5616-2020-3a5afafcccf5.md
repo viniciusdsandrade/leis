@@ -7,7 +7,7 @@ data: 2020-12-16
 ementa: "Revoga o § 8º do art. 51 da Lei nº 2.065, de 29 de dezembro de 1999, que dispõe sobre o Plano de Cargos, Empregos e Carreiras da Administração Direta e Indireta do Poder Executivo do Estado."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/3A5AFAFCCCF5990004258641004091B8?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 5.616, de 16 de Dezembro de 2020
 
@@ -25,7 +25,7 @@ Notas:
 O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.  
 Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Revoga-se o § 8º do art. 51 da Lei n 2.065, de 29 de dezembro de 1999.
+**Art. 1º** Revoga-se o § 8º do art. 51 da Lei nº 2.065, de 29 de dezembro de 1999.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.  
   

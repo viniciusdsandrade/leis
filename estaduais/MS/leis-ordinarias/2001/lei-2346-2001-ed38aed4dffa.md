@@ -7,7 +7,7 @@ data: 2001-12-13
 ementa: "Autoriza o Poder Executivo a alienar bens imóveis do extinto Instituto de Previdência Social de Mato Grosso do Sul - PREVISUL, altera a redação de dispositivo da Lei n° 2.152, de 26 de outubro de 2000, e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/ED38AED4DFFA416104256C000058ED3A?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 2.346, de 13 de Dezembro de 2001
 
@@ -25,7 +25,7 @@ Notas:
 **O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL**.  
 Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:  
   
-  
+~~Art. 1° Fica o Poder Executivo autorizado a alienar, após avaliação realizada pelo órgão competente do Estado, os bens imóveis do extinto Instituto de Previdência Social de Mato Grosso do Sul – PREVISUL, discriminados no anexo único desta Lei.~~  
   
 *Art. 1º Fica o Poder Executivo autorizado a alienar, após avaliação realizada pelo órgão competente do Estado, os bens imóveis descritos no Anexo desta Lei, o remanescente dos ativos imobiliários e os direitos creditórios ao Fundo de Compensação e Variações Salariais - FCVS, do extinto Instituto de Previdência Social de Mato Grosso do Sul - PREVISUL.* (redação dada pela Lei nº 3.264, de 14 de setembro de 2006)
 

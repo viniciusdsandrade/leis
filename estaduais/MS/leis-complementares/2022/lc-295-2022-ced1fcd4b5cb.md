@@ -7,7 +7,7 @@ data: 2022-05-16
 ementa: "Acrescenta dispositivos à Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/CED1FCD4B5CBFE8B042588440060EABC?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI COMPLEMENTAR nº 295, de 16 de Maio de 2022
 
@@ -25,13 +25,13 @@ Notas:
 O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.  
 Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** O art. 17-A da Lei Complementar n 87, de 31 de janeiro de 2000, passa a vigorar com os seguintes acréscimos:  
+**Art. 1º** O art. 17-A da Lei Complementar nº 87, de 31 de janeiro de 2000, passa a vigorar com os seguintes acréscimos:  
   
 *“Art. 17-A. .......................................*  
   
 .......................................................  
   
-*§ 6º Excepcionalmente, na ausência de profissional com graduação em nível superior, poderão ser convocados profissionais com formação em nível médio na modalidade normal ou nível médio, com habilitação profissional específica devidamente reconhecida por órgãos competentes, para atender às especificidades do exercício de atividades pedagógicas e aos objetivos das diferentes etapas e modalidades da educação básica, observados o disposto nesta Lei, na Lei Federal n 9.394, de 20 de dezembro de 1996, no regulamento, e nas seguintes situações:*  
+*§ 6º Excepcionalmente, na ausência de profissional com graduação em nível superior, poderão ser convocados profissionais com formação em nível médio na modalidade normal ou nível médio, com habilitação profissional específica devidamente reconhecida por órgãos competentes, para atender às especificidades do exercício de atividades pedagógicas e aos objetivos das diferentes etapas e modalidades da educação básica, observados o disposto nesta Lei, na Lei Federal nº 9.394, de 20 de dezembro de 1996, no regulamento, e nas seguintes situações:*  
   
 *I - para atender à educação profissional, poderão ser convocados profissionais com notório saber, reconhecido pelos respectivos sistemas de ensino, para ministrar conteúdos de áreas afins à sua formação ou experiência profissional, atestados por titulação específica ou prática de ensino em unidades educacionais da rede pública ou privada ou das corporações privadas em que tenham atuado, para atender às especificidades dos cursos técnicos e profissionalizantes ofertados pela Rede Estadual de Ensino, bem como profissional com formação em nível médio que possua notória experiência profissional em área que contemple a oferta de itinerário formativo do respectivo curso;*  
   

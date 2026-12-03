@@ -7,7 +7,7 @@ data: 1998-12-17
 ementa: "Cria a Escola Estadual Prof\" Cleuza Bella Colleta, com sede no município São Gabriel do Oeste e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/5FCEDFDDB4D603F104258E7D0050A463?OpenDocument"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-03
 ---
 # DECRETO Nº 9.274, DE 17 DE DEZEMBRO DE 1998
 
@@ -26,7 +26,7 @@ O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe c
   
 D E C R E T A:  
   
-.  
+~~Art. 1º Fica criada a Escola Estadual Prof. Cleuza Bella Colleta, com com sede na Rua dos Sabiás, nº 673, Jardim Gramado, no municipio de São Gabriel do Oeste- MS~~.  
   
 *Art. 1º Fica criada a Escola Estadual Profª Creuza Aparecida Della Coleta, com sede na rua dos Sabiás, 673, Jardim Gramado, no município de São Gabriel do Oeste/MS.* (redação dada pelo Decreto nº 10.171, de 15 de dezembro de 2000)
 

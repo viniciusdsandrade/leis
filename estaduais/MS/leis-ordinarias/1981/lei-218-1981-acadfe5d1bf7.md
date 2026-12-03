@@ -7,17 +7,17 @@ data: 1981-05-06
 ementa: "Extingue o Sistema Executivo para o Desenvolvimento Econômico e o Sistema Estadual de Comunicação Social, dispõe sobre o Sistema Estadual de Planejamento, o Sistema Executivo para o Desenvolvimento da Indústria, Comércio e Turismo, o Sistema Executivo para o Desenvolvimento Agropecuário e a Secretaria Especial do Meio Ambiente e dá outras providências."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/ACADFE5D1BF7438804256E450002EC47?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 218, de 6 de Maio de 1981
 
-***(\*) ESTE TEXTO NÃO SUBSTITUI O ORIGINAL PUBLICADO NO DIÁRIO OFICIAL DO ESTADO.***
+**(\*) ESTE TEXTO NÃO SUBSTITUI O ORIGINAL PUBLICADO NO DIÁRIO OFICIAL DO ESTADO.**
 
 **ESTADO DE MATO GROSSO DO SUL**
 
 **LEI Nº 218, DE 6 DE MAIO DE 1981.**
 
-*Extingue o Sistema Executivo para o Desenvolvimento Econômico e o Sistema Estadual de Comunicação Social, dispõe sobre o Sistema Estadual de Planejamento, o Sistema Executivo para o Desenvolvimento da Indústria, Comércio e Turismo, o Sistema Executivo para o Desenvolvimento Agropecuário e a Secretaria Especial do Meio Ambiente e dá outras providências.*
+Extingue o Sistema Executivo para o Desenvolvimento Econômico e o Sistema Estadual de Comunicação Social, dispõe sobre o Sistema Estadual de Planejamento, o Sistema Executivo para o Desenvolvimento da Indústria, Comércio e Turismo, o Sistema Executivo para o Desenvolvimento Agropecuário e a Secretaria Especial do Meio Ambiente e dá outras providências.
 
 Notas:  
 **Publicada no Diário Oficial nº 581, de 7 de maio de 1981.**
@@ -34,16 +34,16 @@ Notas:
 
 I - Sistema Executivo para o Desenvolvimento da Indústria, Comércio e Turismo, sendo o seu órgão central a Secretaria de Indústria e Comércio;  
   
-  
-  
-*II - Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento, sendo seu órgão Central a Secretaria de Agricultura, Pecuária e Abastecimento.* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 2º)
+~~II - Sistema Executivo para o Desenvolvimento Agropecuário, sendo seu órgão central a Secretaria da Agricultura e Pecuária;~~
+
+II - Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento, sendo seu órgão Central a Secretaria de Agricultura, Pecuária e Abastecimento. (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 2º)
 
 **Parágrafo único.** Os Sistemas de que trata este artigo, conforme tipologia estabelecida no artigo 21, do Decreto-Lei nº 2, de 1º de janeiro de 1979, caracterizam-se, segundo sua natureza, como  
 Executivos.  
   
-(revogado pela Lei nº 702, de 12 de março de 1987)  
+~~Art. 4º Ficam criados os Sistemas e as Secretaria a que se refere o artigo anterior, bem como a Secretaria Especial do Meio Ambiente, sendo que a estrutura básica e a competência de seus órgãos integrantes serão estabelecidas mediante Decretos do Poder Executivo.~~ (revogado pela Lei nº 702, de 12 de março de 1987)  
   
-(revogado pela Lei nº 702, de 12 de março de 1987)
+~~Parágrafo único. Os Sistemas e órgãos criados por este artigo revestem-se dos princípios, preceitos e disposições estabelecidas pelo Decreto-Lei nº 2, de 1º de janeiro de 1979.~~ (revogado pela Lei nº 702, de 12 de março de 1987)
 
 #### CAPÍTULO II — DOS OBJETIVOS E ESTRUTURA DOS SISTEMAS — Seção I — Sistema Executivo para o Desenvolvimento da Indústria, Comércio e Turismo
 
@@ -70,33 +70,33 @@ c) Empresa de Turismo de Mato Grosso do Sul (MS TUR).
 Seção II  
 Do Sistema Executivo para o Desenvolvimento Agropecuário  
   
+~~Art. 7º O Sistema Executivo para o Desenvolvimento Agropecuário tem por objetivo promover e fomentar, em apoio à iniciativa privada, as atividades agropecuárias, visando o desenvolvimento econômico e social do Estado de Mato Grosso do Sul.~~
+
+**Art. 7º** O Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento , tem por objetivo promover e fomentar, em apoio a iniciativa privada, as atividades agropecuárias de abastecimento, visando o desenvolvimento econômico e social do Estado de Mato Grosso do Sul. (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 2º)  
   
+~~Art. 8º Os seguintes órgãos e entidades integram o Sistema Executivo para o Desenvolvimento Agropecuário:~~  
   
-*Art. 7º O Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento , tem por objetivo promover e fomentar, em apoio a iniciativa privada, as atividades agropecuárias de abastecimento, visando o desenvolvimento econômico e social do Estado de Mato Grosso do Sul.* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 2º)  
+~~I- Orgão Central~~  
   
+~~a) Secretaria da Agricultura e Pecuária~~  
   
+~~II - Órgão Colegiado~~  
   
+~~a) Conselho de Coordenação do Sistema Executivo para o Desenvolvimento Agropecuário.~~  
   
-  
-  
-  
-  
-  
-  
-  
-  
-  
-*Art. 8º Os seguintes órgãos e entidades integram o Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento:* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)  
-  
-*I- Orgão Central:* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)  
-  
-*a) Secretaria de Agricultura; Pecuária e Abastecimento.* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art 3º)  
-  
-*II - Orgãos Colegiados:* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)  
-  
-*a) Conselho de Coordenação do Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento;* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)  
-  
-*b) Conselho de Coordenação da Política Agropecuária e Abastecimento.* (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
+~~b) Conselho de Coordenação da Política Agropecuária. (acrescentado pela Lei nº 702, de 12 de março de 1987, art. 40)~~
+
+**Art. 8º** Os seguintes órgãos e entidades integram o Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento: (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
+
+I- Orgão Central: (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
+
+a) Secretaria de Agricultura; Pecuária e Abastecimento. (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art 3º)
+
+II - Orgãos Colegiados: (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
+
+a) Conselho de Coordenação do Sistema Executivo para o Desenvolvimento Agropecuário e Abastecimento; (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
+
+b) Conselho de Coordenação da Política Agropecuária e Abastecimento. (redação dada pela Lei nº 902, de 28 de dezembro de 1988, art. 3º)
 
 III - Entidades Vinculadas e Supervisionadas
 
@@ -108,7 +108,12 @@ c) Empresa de Pesquisa, Assistência Técnica e Extensão Rural de Mato Grosso d
 
 d) Empresa de Serviços Agropecuários de Mato Grosso do Sul (AGROSUL);
 
-#### CAPÍTULO III — DA SECRETARIA ESPECIAL DO MEIO AMBIENTE — (revogado pela Lei nº 702, de 12 de março de 1987) — (revogado pela Lei nº 702, de 12 de março de 1987)
+CAPÍTULO III  
+DA SECRETARIA ESPECIAL DO MEIO AMBIENTE  
+  
+~~Art. 9º A Secretaria Especial do Meio Ambiente tem por objetivo formular e executar a política de racionalização do uso e conservação dos recursos naturais, bem como de preservação e controle ambiental, visando o desenvolvimento econômico e social do Estado de Mato Grosso do Sul.~~ (revogado pela Lei nº 702, de 12 de março de 1987)  
+  
+~~Art. 10. A Secretaria Especial do Meio Ambiente terá como órgão colegiado o Conselho Estadual de Controle Ambiental e como entidade vinculada e supervisionada o Instituto de Preservação e Controle Ambiental de Mato Grosso do Sul (INAMB).~~ (revogado pela Lei nº 702, de 12 de março de 1987)
 
 #### CAPÍTULO IV — DA COMPETÊNCIA DOS ÓRGÃOS
 
@@ -118,9 +123,9 @@ d) Empresa de Serviços Agropecuários de Mato Grosso do Sul (AGROSUL);
 
 **Parágrafo único.** Atos normativos dos Secretários de Estado de Indústria e Comércio e da Agricultura e Pecuária disporão, respectivamente, sobre a composição e funcionamento dos referidos Conselhos.  
   
-(revogado pela Lei nº 702, de 12 de março de 1987)  
+~~Art. 13. O Conselho Estadual de Controle Ambiental, órgão integrante da Secretaria Especial do Meio Ambiente, conforme estabelece o art. 10, desta Lei, observada a legislação que disciplina a proteção do meio ambiente, atuará como órgão de função deliberativa e normativa para a utilização racional dos recursos naturais e preservação da qualidade do meio ambiente no território do Estado de Mato Grosso do Sul, bem como de instância recursal das decisões do Instituto de Preservação e Controle Ambiental relativas à sua qualidade de órgão executor da política estadual de controle e preservação ambiental.~~ (revogado pela Lei nº 702, de 12 de março de 1987)  
   
-(revogado pela Lei nº 702, de 12 de março de 1987)
+~~Parágrafo único. A atual legislação do Conselho Estadual de Controle Ambiental será adaptada em função dos dispositivos desta Lei.~~ (revogado pela Lei nº 702, de 12 de março de 1987)
 
 **Art. 14.** As entidades vinculadas e supervisionadas, referidas nos incisos III dos art. 6º e 8º e no art. 10, desta Lei, permanecem subordinados às legislações que as criaram, adaptadas aos dispositivos desta Lei.
 
@@ -130,17 +135,17 @@ d) Empresa de Serviços Agropecuários de Mato Grosso do Sul (AGROSUL);
 
 **Art. 16.** Ficam criados, no Quadro Permanente do Estado de Mato Grosso do Sul, os cargos de provimento em comissão, constantes dos Anexos II, III e IV desta Lei, para atender a implantação, na estrutura da Administração Direta do Poder Executivo, das Secretarias de Indústria e Comércio, da Agricultura e Pecuária e do Meio Ambiente,  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)  
+~~Art. 17. Fica o Poder Executivo autorizado a constituir, como entidade da Administração Indireta do Sistema Estadual de Planejamento e nos termos do Decreto-Lei nº 2, de 1º de janeiro de 1979, sociedade por ações, sob a denominação de Companhia de Desenvolvimento Regional e Apoio aos Municípios - CODERAM, com o objetivo de planejar, promover e executar os serviços voltados ao desenvolvimento regional do Estado e de apoio aos Municípios, com sede e foro na Capital.~~ (revogado pela Lei nº 548, de 20 de junho de 1985)  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)  
+~~Art. 18. O capital da sociedade será dividido em ações ordinárias nominativas de valor unitário de Cr$ 1,00 (hum cruzeiro)~~ (revogado pela Lei nº 548, de 20 de junho de 1985)  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)  
+~~§ 1º As ações serão subscritas pelo Tesouro do Estado que será sempre detentor da maioria do capital social, por empresas públicas constituídas pelo Estado e por autarquias estaduais.~~ (revogado pela Lei nº 548, de 20 de junho de 1985)  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)  
+~~§ 2º O Tesouro do Estado fica autorizado a subscrever inicialmente, ações até o limite correspondente ao valor de Cr$ 12.000.000,00 (doze milhões de cruzeiros), que poderá ser integralizado mediante a incorporação de bens e direitos do Estado de Mato Grosso do Sul.~~ (revogado pela Lei nº 548, de 20 de junho de 1985)  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)  
+~~§ 3º A subscrição de novas ações pelo Estado, no caso de aumento de capital, será efetivada na forma prevista pelo legislação federal pertinente às sociedades por ações e mediante o aproveitamento de recursos, para esse fim consignados na lei orçamentária ou um crédito adicional, a incorporação de reservas resultantes de lucros líquidos, bem assim pela reavaliação do ativo.~~ (revogado pela Lei nº 548, de 20 de junho de 1985)  
   
-(revogado pela Lei nº 548, de 20 de junho de 1985)
+~~Art. 19. O objeto da Companhia de Desenvolvimento Regional e Apoio aos Municípios - CODERAM, de que trata o artigo desta lei, incorporar-se-á às funções do Sistema Estadual de Planejamento, previstas no Decreto-Lei nº 5, de 1º. de janeiro de 1979.~~ (revogado pela Lei nº 548, de 20 de junho de 1985)
 
 **Art. 20.** Para a contratação de pessoal necessário à implantação e operacionalização das estruturas criadas por esta Lei, não se aplica o disposto na Lei nº 40, de 19 de dezembro de 1979.
 
@@ -182,22 +187,22 @@ SECRETARIA DE DESENVOLVIMENTO ECONÔMICO
 CARGOS EXTINTOS  
   
 LEI Nº DE DE DE 1981  
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE DIREÇÃO E | NÚMEROS DE CARGOS  
-| ASSESSORAMENTO SUPERIOR - DAS |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE DIREÇÃO E \| NÚMEROS DE CARGOS  
+\| ASSESSORAMENTO SUPERIOR - DAS \|  
+\--------------------------------------------------------------------  
 DAS - I SECRETÁRI0 ADJUNTO 01  
 DAS - 3 COORDENADOR SETORIAL DE PLANEJAMENTO 01  
 DAS - 4 INSPETOR SETORIAL DE FINANCAS 01  
 DAS - 4 DIRETOR DE ADMINISTRAÇÃO 01  
 DAS - 4 ASSESSOR I 01  
 DAS - 5 ASSESSOR II 04  
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
   
---------------------------------------------------------------------  
-SÍMBOLOS | CARG0S EM COMISSÃO DE ASSISTÊN- | NÚMEROS DE CARGOS  
-| CIA DIRETA E IMEDIATA - CAI |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARG0S EM COMISSÃO DE ASSISTÊN- \| NÚMEROS DE CARGOS  
+\| CIA DIRETA E IMEDIATA - CAI \|  
+\--------------------------------------------------------------------  
 CAI - 1 ASSISTENTE I 01  
 CAI - 2 ASSISTENTE II 01  
 CAI - 3 ASSISTENTE III 01  
@@ -205,7 +210,7 @@ CAI - 4 SECRETÁRIO II 01
 CAI - 5 SECRETÁRIO III 01  
 CAI - 5 ASSISTENTE V 01  
 CAI - 6 SECRETÁRIO IV 01  
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
 ANEXO II  
   
 SECRETARIA DA AGRICULTURA E PECUÁRIA  
@@ -214,10 +219,10 @@ CARGOS CRIADOS
   
   
 LEI Nº DE DE DE 1981  
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE DIREÇÃO E | NÚMEROS DE CARGOS  
-| ASSESSORAMENTO SUPERIOR - DAS |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE DIREÇÃO E \| NÚMEROS DE CARGOS  
+\| ASSESSORAMENTO SUPERIOR - DAS \|  
+\--------------------------------------------------------------------  
 DAS - 1 SECRETÁRIO ADJUNTO 01  
 DAS - 2 COORD. ASSISTÊNCIA AO COOPERATIVISM0 O1  
 DAS - 3 COORDENADOR SETORIAL DE PLANEJAMENTO O1  
@@ -227,17 +232,17 @@ DAS - 4 ASSESSOR I 02
   
 DAS - 5 ASSESSOR II 02  
   
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
   
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE ASSISTÊN- | NÚMEROS DE CARGOS  
-| CIA DIRETA E IMEDIATA - CAI |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE ASSISTÊN- \| NÚMEROS DE CARGOS  
+\| CIA DIRETA E IMEDIATA - CAI \|  
+\--------------------------------------------------------------------  
 CAI - 1 ASSISTENTE I 0l  
 CAI - 3 ASSISTENTE III O1  
 CAI - 5 SECRETÁRIO III O1  
 CAI - 6 SECRETÁRIO IV O1  
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
   
 ANEXO III  
   
@@ -245,26 +250,26 @@ SECRETARIA DE INDÚSTRIA E COMÉRCIO
   
 CARGOS CRIADOS  
   
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE DIREÇÃO E | NÚMEROS DE CARGOS  
-| ASSESSORAMENTO SUPERIOR - DAS |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE DIREÇÃO E \| NÚMEROS DE CARGOS  
+\| ASSESSORAMENTO SUPERIOR - DAS \|  
+\--------------------------------------------------------------------  
 DAS - 3 COORDENADOR SETORIAL DE PLANEJAMENTO 01  
 DAS - 4 INSPETOR SETORIAL DE FINANCAS O1  
 DAS - 4 DIRETOR DE ADMINISTRAÇÃO 01  
 DAS - 4 ASSESSOR I 02  
 DAS - 5 ASSESSOR II 02  
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
   
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE ASSISTÊN- | NÚMEROS DE CARGOS  
-| CIA DIRETA E IMEDIATA - CAI |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE ASSISTÊN- \| NÚMEROS DE CARGOS  
+\| CIA DIRETA E IMEDIATA - CAI \|  
+\--------------------------------------------------------------------  
 CAI - 2 SECRETÁRIO II 01  
 CAI - 2 ASSISTENTE II 01  
 CAI - 3 SECRETÁRI0 III 01  
 CAI - 4 ASSISTENTE IV 01  
--------------------------------------------------------------------  
+\-------------------------------------------------------------------  
   
 ANEXO IV  
   
@@ -272,19 +277,19 @@ SECRETARIA ESPECIAL DO MEIO AMBIENTE
   
 CARGOS CRIADOS  
   
--------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE DIREÇÃO E | NÚMEROS DE CARGOS  
-| ASSESSORAMENTO SUPERIOR - DAS |  
---------------------------------------------------------------------  
+\-------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE DIREÇÃO E \| NÚMEROS DE CARGOS  
+\| ASSESSORAMENTO SUPERIOR - DAS \|  
+\--------------------------------------------------------------------  
 DAS - 3 COORDENADOR DE PLANEJAMENT0,  
 FINANCAS E ADMINISTRAÇAO 01  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
   
---------------------------------------------------------------------  
-SÍMBOLOS | CARGOS EM COMISSÃO DE ASSISTÊN- | NÚMEROS DE CARGOS  
-| CIA DIRETA E IMEDIATA - CAI |  
---------------------------------------------------------------------  
+\--------------------------------------------------------------------  
+SÍMBOLOS \| CARGOS EM COMISSÃO DE ASSISTÊN- \| NÚMEROS DE CARGOS  
+\| CIA DIRETA E IMEDIATA - CAI \|  
+\--------------------------------------------------------------------  
 CAI - 2 ASSISTENTE II 01  
 CAI - 4 SECRETÁRIO II 01  
 CAI - 5 SECRETÁRIO V 01  
--------------------------------------------------------------------
+\-------------------------------------------------------------------

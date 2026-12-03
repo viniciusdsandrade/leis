@@ -5,6 +5,7 @@ tipo: "Decreto"
 numero: "9.394"
 data: 1999-03-01
 ementa: "Transforma e transfere, no âmbito da Secretaria de Estado de Governo, os cargos em comissão e funções de confiança que menciona, e dá outras providências."
+revogada: true
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/CAEDB0AFA52E1A7D04256BFD001E883B?OpenDocument"
 baixado_em: 2026-10-15

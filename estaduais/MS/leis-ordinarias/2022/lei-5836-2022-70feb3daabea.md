@@ -7,7 +7,7 @@ data: 2022-03-15
 ementa: "Institui e inclui o “Dia Estadual dos Funcionários Administrativos da Educação Pública de MS” no Anexo do Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, instituído pela Lei nº 3.945, de 4 de agosto de 2010."
 versao_texto: "texto da base de legislação da Governadoria (pode conter alterações incorporadas)"
 fonte: "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0/70FEB3DAABEA6E5C042588070043E0C7?OpenDocument"
-baixado_em: 2026-10-13
+baixado_em: 2026-12-03
 ---
 # LEI nº 5.836, de 15 de Março de 2022
 
@@ -27,7 +27,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Institui o “Dia Estadual dos Funcionários Administrativos da Educação Pública de MS”, a ser comemorado, anualmente, no dia 6 de agosto, no Estado de Mato Grosso do Sul (MS).
 
-**Art. 2º** Inclui no Anexo do Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, instituído pela Lei n 3.945, de 4 de agosto de 2010, o evento de que trata o art. 1º desta Lei.
+**Art. 2º** Inclui no Anexo do Calendário Oficial de Eventos do Estado de Mato Grosso do Sul, instituído pela Lei nº 3.945, de 4 de agosto de 2010, o evento de que trata o art. 1º desta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.  
   
