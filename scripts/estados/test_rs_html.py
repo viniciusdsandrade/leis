@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 import tempfile
@@ -29,6 +30,12 @@ class CampoNormativoRS(unittest.TestCase):
     def test_fecho_ausente_rejeitado(self):
         incompleto = '<div class="form-mais-info"><table><tr><td valign="TOP" colspan="2">RSM</td></tr><tr><td valign="TOP" colspan="2"><p>Art. 1º Texto.</p>'
         self.assertIsNone(corpo_html_legis(incompleto))
+
+    def test_tabela_sem_fecho_de_celula_nem_de_linha(self):
+        corpo = '<p>Art. 1º Texto.</p><table><tr><td>Anexo<td>1<tr><td colspan="2" valign="top">Nota</table><p>Fim.</p>'
+        self.assertEqual(corpo_html_legis(pagina(corpo)), corpo)
+        sem_fim = pagina(corpo).replace('Fim.</p></td></tr></table>', 'Fim.</p></table><table><tr><td>rodapé</td></tr></table>')
+        self.assertIsNone(corpo_html_legis(sem_fim))
 
     def test_template_desconhecido_rejeitado(self):
         self.assertIsNone(corpo_html_legis('<table><td valign="top" colspan="2">Art. 1º</td></table>'))
@@ -89,6 +96,45 @@ class IndiceRS(unittest.TestCase):
             with open(arq, 'w', encoding='utf-8') as f:
                 f.write('{"id": "7", "status": "sem_texto"}\n{"item": "{\'id\': \'8\'}", "status": "erro"}\n')
             self.assertEqual(rs.ja_sem_texto(arq), {'7'})
+
+
+class Pendencias(unittest.TestCase):
+    ITEM = {"id": "9", "tipo": "3", "numero": "7000", "data": "05/03/1990", "ementa": "Dispõe sobre a rede."}
+
+    def processar(self, corpo, item=None):
+        gravados = []
+        with tempfile.TemporaryDirectory() as pasta, \
+                mock.patch.object(rs, "caminhos", lambda *a: (os.path.join(pasta, "a.md"), os.path.join(pasta, "a"))), \
+                mock.patch.object(rs.rede, "get", lambda *a, **k: (200, pagina(corpo).encode("cp1252"), "text/html; charset=windows-1252")), \
+                mock.patch.object(rs, "gravar", lambda *a: gravados.append(a)), mock.patch.object(rs, "PENDENCIAS", []) as pendencias:
+            return rs.processar(item or self.ITEM), gravados, list(pendencias)
+
+    def test_imagem_do_corpo_vira_pendencia(self):
+        texto = "<p>DECRETO Nº 7.000, DE 5 DE MARÇO DE 1990.</p><p>Art. 1º Fica aprovado o desenho do símbolo anexo a este Decreto.</p>"
+        (estado, _), gravados, pendencias = self.processar(texto + '<img src="simbolo.jpg">')
+        self.assertEqual((estado, len(gravados), len(pendencias)), ("ok", 1, 1))
+        meta = dict(gravados[0][3])
+        self.assertEqual(meta["imagens_nao_transcritas"], '1: <img src="simbolo.jpg">')
+        self.assertEqual((pendencias[0]["estado"], pendencias[0]["imagens"]), ("conteudo_visual_sem_transcricao", ['<img src="simbolo.jpg">']))
+        (estado, _), gravados, pendencias = self.processar(texto)
+        self.assertEqual((estado, "imagens_nao_transcritas" in dict(gravados[0][3]), pendencias), ("ok", False, []))
+
+    def test_pagina_sem_texto(self):
+        (estado, falha), gravados, _ = self.processar("<p>&nbsp;NORMA SEM TEXTO</p>")
+        self.assertEqual((estado, falha["motivo"], gravados), ("sem_texto", "documento vazio", []))
+
+    def test_reconciliar(self):
+        linhas = [{"id": "1", "status": "sem_texto", "motivo": "difere"}, {"id": "2", "status": "sem_texto", "motivo": "documento vazio"},
+                  {"item": "{'id': '3', 'tipo': '10'}", "erro": "tempo esgotado", "status": "erro"}, {"item": "{'id': '2'}", "erro": "x", "status": "erro"},
+                  {"id": "4", "status": "sem_texto", "motivo": "imagem"}, {"id": "1", "status": "sem_texto", "motivo": "documento vazio"}]
+        with tempfile.TemporaryDirectory() as pasta:
+            arquivo = os.path.join(pasta, "_falhas.jsonl")
+            with open(arquivo, "w", encoding="utf-8") as f:
+                f.writelines(json.dumps(x) + "\n" for x in linhas)
+            rs.reconciliar(arquivo, {"4"})
+            self.assertEqual([(d["id"], d["status"], d.get("motivo") or d.get("erro")) for d in rs.falhas(arquivo)],
+                             [("1", "sem_texto", "documento vazio"), ("2", "sem_texto", "documento vazio"), ("3", "erro", "tempo esgotado")])
+            self.assertEqual(rs.ja_sem_texto(arquivo, so_vazios=True), {"1", "2"})
 
 
 class TextoDeOutroAto(unittest.TestCase):

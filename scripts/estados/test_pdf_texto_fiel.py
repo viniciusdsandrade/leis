@@ -53,6 +53,19 @@ class CamadaTextualFiel(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'inconclusivo'):  # nenhuma imagem extraída
                 imagens_alem_de(b'%PDF', set())
 
+    def test_mascara_da_imagem_nao_conta_duas_vezes(self):
+        inventario = (b'header\n---\n1 0 image 300 200 rgb 3 8 jpeg no 1 0 71 71 5B 9%\n1 1 smask 300 200 gray 1 8 image no 1 0 71 71 5B 9%\n'
+                      b'2 2 image 46 64 rgb 3 8 jpeg no 2 0 71 71 5B 9%\n2 3 smask 46 64 gray 1 8 image no 2 0 71 71 5B 9%\n')
+
+        def executar(argumentos, **kwargs):
+            if argumentos[1] == '-png':
+                for n, imagem in enumerate((b'mapa', b'recorte', b'fundo', b'desenho')):
+                    Path(f'{argumentos[-1]}-{n:03}.png').write_bytes(imagem)
+            return SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')
+
+        with patch('pdf_texto_fiel.subprocess.run', side_effect=executar):  # a máscara nova de uma imagem conhecida conta
+            self.assertEqual(imagens_alem_de(b'%PDF', {hashlib.sha256(b'fundo').hexdigest()}), [(1, '300x200'), (2, '46x64')])
+
     def test_estado_das_imagens(self):
         texto = 'x' * 90 + '\f \f'
         self.assertEqual(estado_das_imagens(texto, [(1, '9x9')]), 'conteudo_visual_sem_transcricao')

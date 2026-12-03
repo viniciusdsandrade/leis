@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.550.509 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.550.980 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 532.177 | 91,9% |
-| 2 | Infralegal e jurisprudência | 884.214 | 80,3% |
+| 2 | Infralegal e jurisprudência | 884.685 | 80,4% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.550.509** | |
+| | **Total** | **1.550.980** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -304,7 +304,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **PR**: 19 atos retidos; leis ordinárias de junho de 1954 | o que o índice da fonte lista está no acervo: decretos (1988 a 2026 e os 10 anteriores, de 1894 a 1987), portarias, resoluções, leis ordinárias e complementares, emendas e a Constituição (ver a frente Paraná no balanço acima); `scripts/estados/pr.py` coleta a 0,2 req/s e para quando o servidor recusa (teto de cerca de 15 req/min); dos 19 retidos em `estaduais/PR/_falhas.jsonl`, 10 têm o anexo vazio na fonte e 2 não têm texto (os 12 pedidos de novo em 03/12/2026, com a mesma resposta), e 7 trazem a epígrafe desmentida pela publicação, pela listagem ou pelo fecho; a fonte não entrega a listagem de junho de 1954 das leis ordinárias, e os atos desse mês ficam fora do índice |
 | **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
 | **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
-| **RS**: 14.129 decretos, 5.566 leis, 631 resoluções e 2 emendas antigas sem texto, e 698 atos retidos | os sem texto estão no índice, mas a página responde "NORMA SEM TEXTO": nunca foram digitalizados; dos retidos em `estaduais/RS/_falhas.jsonl`, 375 decretos têm o campo do texto sem fecho na página, 221 trazem imagem, 58 perdem letra na conversão e 43 trazem o texto de outro ato; os decretos legislativos seguem em coleta |
+| **RS**: 14.129 decretos, 9.182 decretos legislativos, 5.566 leis, 631 resoluções e 2 emendas antigas sem texto, e 50 atos retidos | os sem texto estão no índice, mas a página responde "NORMA SEM TEXTO": nunca foram digitalizados; dos retidos em `estaduais/RS/_falhas.jsonl`, 45 trazem o texto de outro ato, 3 não abrem e 2 têm o campo do texto sem fecho na página; 208 atos entraram sem as figuras, registradas como pendência |
 | **ES**: 459 das 28.673 normas que a Assembleia lista | retidas em [`estaduais/ES/_falhas.jsonl`](estaduais/ES/_falhas.jsonl): 256 sem texto na fonte (202 decretos legislativos, 29 leis delegadas, 15 resoluções e 10 leis), 114 em que o texto ligado traz o número ou a espécie de outra norma, 49 que repetem o texto de outro código com a mesma espécie, número e ano, 29 não emitidas, segundo a própria fonte, 6 em PDF que não se lê com segurança, 3 com data que não confere e 2 em arquivo `.mht` que o site não entrega |
 | **SE**: 5 das 12.519 normas que a Assembleia lista | retidas em [`estaduais/SE/_falhas.jsonl`](estaduais/SE/_falhas.jsonl): a página do Decreto-Lei 436/1970 traz a epígrafe do 435, a da Resolução 17/1968 a da 12 e a da Resolução 2-A/1947 a da 2; a Lei 5.852/2006 e a Resolução 2/2003 têm no corpo imagem que o site não entrega |
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `somente_ficha_do_catalogo`) |
