@@ -1,4 +1,4 @@
-"""Leitura de DOC e DOCX sem programa externo, com arquivos montados aqui mesmo."""
+"""Leitura de DOC, DOCX e ODT sem programa externo, com arquivos montados aqui mesmo."""
 import io
 import os
 import struct
@@ -191,6 +191,77 @@ class LeituraDoDocx(unittest.TestCase):
         for motivo, bruto in casos.items():
             with self.subTest(motivo), self.assertRaisesRegex(w.NaoTranscrito, motivo):
                 w.html_fiel(bruto)
+
+
+def odt(corpo, automaticos="", comuns="", antes=""):
+    ns = " ".join(f'xmlns:{k}="urn:oasis:names:tc:opendocument:xmlns:{v}:1.0"' for k, v in (
+        ("office", "office"), ("text", "text"), ("table", "table"), ("style", "style"), ("draw", "drawing"), ("fo", "xsl-fo-compatible")))
+    saida = io.BytesIO()
+    with zipfile.ZipFile(saida, "w") as z:
+        z.writestr("mimetype", "application/vnd.oasis.opendocument.text")
+        z.writestr("content.xml", f"<office:document-content {ns}><office:automatic-styles>{automaticos}</office:automatic-styles>"
+                                  f"<office:body><office:text>{antes}{corpo}</office:text></office:body></office:document-content>")
+        z.writestr("styles.xml", f"<office:document-styles {ns}><office:styles>{comuns}</office:styles></office:document-styles>")
+    return saida.getvalue()
+
+
+def estilo(nome, familia, propriedades, de=""):
+    pai = f' style:parent-style-name="{de}"' if de else ""
+    return f'<style:style style:name="{nome}" style:family="{familia}"{pai}><style:text-properties {propriedades}/></style:style>'
+
+
+class LeituraDoOdt(unittest.TestCase):
+    def test_marcas_do_estilo_e_do_trecho(self):
+        automaticos = (estilo("P1", "paragraph", "", "Titulo") + estilo("T1", "text", 'style:text-line-through-style="solid"')
+                       + estilo("T2", "text", 'fo:font-weight="normal"'))
+        html, imagem = w.html_fiel(odt(
+            '<text:sequence-decls><text:sequence-decl text:name="Table"/></text:sequence-decls>'
+            '<text:p text:style-name="P1">CAPÍTULO I <text:span text:style-name="T2">(vigente)</text:span></text:p>'
+            '<text:p>Art. 1º <text:span text:style-name="T1">velho</text:span><text:s text:c="2"/>novo<text:soft-page-break/><text:line-break/>fim</text:p><text:p/>',
+            automaticos, estilo("Titulo", "paragraph", 'fo:font-weight="bold"')))
+        self.assertEqual(html, "<p><b>CAPÍTULO I </b>(vigente)</p><p>Art. 1º <s>velho  </s>novo<br>fim</p>")
+        self.assertFalse(imagem)
+
+    def test_tabela_com_celulas_juntadas_e_repetidas(self):
+        celula = lambda t, a="": f"<table:table-cell{a}><text:p>{t}</text:p></table:table-cell>"  # noqa: E731
+        corpo = ('<table:table><table:table-column table:number-columns-repeated="3"/><table:table-header-rows><table:table-row>'
+                 + celula("Classe", ' table:number-columns-spanned="2"') + "<table:covered-table-cell/>" + celula("Nível")
+                 + "</table:table-row></table:table-header-rows><table:table-row>" + celula("", ' table:number-columns-repeated="2"') + celula("II")
+                 + "</table:table-row></table:table>")
+        html, _ = w.html_fiel(odt(corpo))
+        self.assertEqual(html, '<table><tr><td colspan="2">Classe</td><td>Nível</td></tr><tr><td></td><td></td><td>II</td></tr></table>')
+
+    def test_imagem_e_informada(self):
+        html, imagem = w.html_fiel(odt('<text:p>Mapa<draw:frame><draw:image/></draw:frame></text:p>'))
+        self.assertEqual((html, imagem), ("<p>Mapa</p>", True))
+
+    def test_recusas(self):
+        casos = {
+            "caixa de texto": odt("<text:p>x<draw:frame><draw:text-box><text:p>y</text:p></draw:text-box></draw:frame></text:p>"),
+            "nota de rodapé": odt("<text:p>x<text:note/></text:p>"),
+            "numeração automática": odt("<text:list><text:list-item><text:p>x</text:p></text:list-item></text:list>"),
+            "texto em revisão": odt("<text:p>x</text:p>", antes="<text:tracked-changes/>"),
+            "texto oculto": odt('<text:p><text:span text:style-name="T">x</text:span></text:p>', estilo("T", "text", 'text:display="none"')),
+            "tabela dentro de tabela": odt("<table:table><table:table-row><table:table-cell><table:table/></table:table-cell></table:table-row></table:table>"),
+            "documento com text:alphabetical-index": odt("<text:alphabetical-index/>"),
+            "sem texto": odt("<text:p><draw:frame><draw:image/></draw:frame></text:p>"),
+        }
+        for motivo, bruto in casos.items():
+            with self.subTest(motivo), self.assertRaisesRegex(w.NaoTranscrito, motivo):
+                w.html_fiel(bruto)
+
+
+class Markdown(unittest.TestCase):
+    def test_quadro_desenhado_guarda_os_espacos(self):
+        linhas = ["+" + "-" * 24 + "+", "|CÓDIGO|  ESPECIFICAÇÃO  |", "+" + "-" * 24 + "+", "| 2300 |SECRETARIA       |", "+" + "-" * 24 + "+"]
+        md, _ = w.markdown_fiel(documento([(l + "\r", b"") for l in linhas]))
+        self.assertEqual(md, "```text\n" + "\n".join(linhas) + "\n```")
+        md, _ = w.markdown_fiel(documento([("Nome: " + "_" * 30 + "\r", b"")] * 4))
+        self.assertNotIn("```", md)
+
+    def test_texto_e_tachado(self):
+        md, imagem = w.markdown_fiel(docx(par("velho", "<w:strike/>") + par("novo")))
+        self.assertEqual((md, imagem), ("~~velho~~\n\nnovo", False))
 
 
 if __name__ == "__main__":

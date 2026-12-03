@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import comum  # noqa: E402
 import pr  # noqa: E402
 
 LISTA = [
@@ -639,7 +640,8 @@ class Recusa(unittest.TestCase):
             status, extra = pr.processar(self.ATO_COM_ANEXOS)
             self.assertEqual((status, extra), ("sem_texto", {
                 "codAto": "333138", "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF",
-                "detalhe": "documento em ZIP do Office ou do LibreOffice", "codArquivoAnexado": "72083"}))
+                "detalhe": "documento em ZIP do Office ou do LibreOffice: arquivo ZIP que não é documento do Word",
+                "codArquivoAnexado": "72083"}))
             with patch.object(pr, "ANEXO_PENDENTE", True):
                 # o segundo arquivo veio vazio: sem os bytes não há o que identificar, e o ato segue retido
                 status, extra = pr.processar(self.ATO_COM_ANEXOS)
@@ -664,7 +666,8 @@ class Recusa(unittest.TestCase):
             (linha,) = [json.loads(l) for l in f.read().splitlines()]
         self.assertEqual(linha["anexos"], [
             {"codArquivoAnexado": "72083", "nome": "anexo333138_72083.pdf", "sha256": sha[0],
-             "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF", "detalhe": "documento em ZIP do Office ou do LibreOffice"},
+             "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF",
+             "detalhe": "documento em ZIP do Office ou do LibreOffice: arquivo ZIP que não é documento do Word"},
             {"codArquivoAnexado": "72084", "nome": "anexo333138_72084.pdf", "sha256": sha[1],
              "motivo": "anexo em PDF sem transcrição fiel: o arquivo não é PDF", "detalhe": "imagem JPEG"}])
 
@@ -903,9 +906,10 @@ class AtoListadoEmDoisAnos(unittest.TestCase):
         for limpar in (pr.RECUSADO.clear, pr.SEM_INDICE.clear, pr._LISTADOS.clear):
             limpar()
             self.addCleanup(limpar)
-        p = patch.object(pr, "RAIZ_ESTADUAIS", self.tmp.name)
-        p.start()
-        self.addCleanup(p.stop)
+        for alvo in (pr, comum):  # a coleta anota as falhas pela raiz de comum.py
+            p = patch.object(alvo, "RAIZ_ESTADUAIS", self.tmp.name)
+            p.start()
+            self.addCleanup(p.stop)
         p = patch.object(pr, "caminhos", lambda uf, pasta, ano, slug: (
             os.path.join(self.tmp.name, uf, pasta, str(ano), slug + ".md"),
             os.path.join(self.tmp.name, uf, "_fonte", pasta, str(ano), slug + ".html.gz")))

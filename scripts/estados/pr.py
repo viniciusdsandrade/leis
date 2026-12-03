@@ -17,8 +17,9 @@ falha para os itens restantes, e a coleta deve recomeçar mais tarde em ritmo me
 Anexos: o ato que traz a tabela "ANEXOS:" remete a arquivos em PDF (quadros de crédito orçamentário, tabelas, mapas)
 que não estão no HTML. Sem `--anexos` ele fica retido. Com `--anexos`, cada arquivo é pedido à fonte
 (exibirAto.do?action=abrirAnexo&codArquivoAnexado=N, guardado em _indice/anexos) e entra no fim do texto pela camada
-textual do PDF, página por página, com a disposição das linhas preservada (pdf_texto_fiel). O ato continua retido,
-com o motivo, quando um dos arquivos não é PDF, traz imagem ou não tem camada textual.
+textual do PDF, página por página, com a disposição das linhas preservada (pdf_texto_fiel), ou pelo texto do documento
+do Word ou do LibreOffice (word_fiel). O ato continua retido, com o motivo, quando um dos arquivos é de outro formato,
+traz imagem ou não tem camada textual.
 Com `--anexos --anexo-pendente`, esse ato entra sem o arquivo que não dá transcrição fiel: o texto do ato e os anexos
 transcritos ficam como sempre, o arquivo de fora ganha uma seção que só o identifica (nome, código e SHA-256), o
 cabeçalho diz quais ficaram de fora (`anexos_nao_transcritos`) e o arquivo é anotado em estaduais/PR/
@@ -48,6 +49,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import RAIZ_ESTADUAIS, Limitador, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
 from pdf_glifos import completar_mapa  # noqa: E402
 from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual  # noqa: E402
+import word_fiel  # noqa: E402
 
 UF = "PR"
 B = "https://www.legislacao.pr.gov.br/legislacao"
@@ -623,9 +625,9 @@ def transcrever_anexos(anexos, pendente=False):
     `pendentes`, uma lista de {codArquivoAnexado, nome, sha256, motivo, detalhe}. O arquivo que a fonte não entrega,
     ou entrega vazio, retém o ato nos dois modos: sem os bytes não há o que identificar.
 
-    O arquivo que não é PDF não passa pelo inventário de imagens, que só lê PDF e o daria por "inconclusivo": o motivo
-    diz que ele não é PDF e o detalhe, o que ele é."""
-    secoes, nomes, pendentes = [], [], []
+    O arquivo que não é PDF não passa pelo inventário de imagens, que só lê PDF e o daria por "inconclusivo": o documento
+    do Word ou do LibreOffice é transcrito por word_fiel; do que sobra, o motivo diz que não é PDF e o detalhe, o que é."""
+    secoes, nomes, de_texto, pendentes = [], [], [], []
     for cod, rotulo, obs, nome in anexos:
         resposta = arquivo_anexo(cod)
         if resposta is None:
@@ -635,9 +637,15 @@ def transcrever_anexos(anexos, pendente=False):
             return None, None, {"motivo": "anexo em PDF não entregue pela fonte", "codArquivoAnexado": cod, "http": st}, None
         if not bruto:
             return None, None, {"motivo": ANEXO_VAZIO, "codArquivoAnexado": cod}, None
-        falha, formato = None, formato_do_arquivo(bruto)
+        falha, formato, fontes = None, formato_do_arquivo(bruto), ()
         if formato != "PDF":
-            falha = {"motivo": SEM_TRANSCRICAO_FIEL + NAO_E_PDF, "detalhe": formato, "codArquivoAnexado": cod}
+            try:
+                transcricao, com_imagem = word_fiel.markdown_fiel(bruto)
+                if com_imagem:
+                    raise word_fiel.NaoTranscrito("documento com imagem ou objeto")
+            except word_fiel.NaoTranscrito as e:
+                detalhe = f"{formato}: {e}" if word_fiel.formato(bruto) in ("doc", "docx", "odt") else formato
+                falha = {"motivo": SEM_TRANSCRICAO_FIEL + NAO_E_PDF, "detalhe": detalhe, "codArquivoAnexado": cod}
         else:
             try:
                 conferir_visuais_pdf(bruto)  # qualquer imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
@@ -665,9 +673,10 @@ def transcrever_anexos(anexos, pendente=False):
             cabeca += (". O PDF não traz o mapa de caracteres " + ("da fonte " if len(fontes) == 1 else "das fontes ") + " e ".join(fontes)
                        + ": as letras vêm do contorno dos glifos, igual ao de outros anexos do mesmo sistema que trazem o mapa")
         secoes.append(f"{cabeca}.\n\n" + transcricao.rstrip("\n"))
-        nomes.append(f"{nome} (sha256 {sha})")
-    n = len(nomes)
-    descricao = f"{n} {'arquivo' if n == 1 else 'arquivos'} em PDF, pela camada textual: " + "; ".join(nomes) if n else ""
+        (nomes if formato == "PDF" else de_texto).append(f"{nome} (sha256 {sha})")
+    descricao = "; ".join(
+        f"{len(lista)} {'arquivo' if len(lista) == 1 else 'arquivos'} {qual}: " + "; ".join(lista)
+        for lista, qual in ((nomes, "em PDF, pela camada textual"), (de_texto, "do Word ou do LibreOffice, pelo texto do documento")) if lista)
     return secoes, descricao, None, pendentes
 
 
