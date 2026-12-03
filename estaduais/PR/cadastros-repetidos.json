@@ -1,12 +1,12 @@
 {
  "descricao": "Números do Paraná com mais de um cadastro (codAto) no Sistema Estadual de Legislação, por tipo, número e ano (scripts/estados/cadastros_repetidos_pr.py). Os registros ficam no acervo como a fonte os publica; o índice só os agrupa.",
- "total": 1205,
+ "total": 1250,
  "resumo": {
   "decretos": {
-   "corrigenda": 21,
-   "mesmo texto sem nota": 33,
+   "corrigenda": 24,
+   "mesmo texto sem nota": 37,
    "outro texto": 45,
-   "republicação": 551
+   "republicação": 589
   },
   "leis-complementares": {
    "corrigenda": 3,
@@ -30,6 +30,1100 @@
   }
  },
  "grupos": [
+  {
+   "tipo": "decretos",
+   "numero": "2260",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.97,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "47031",
+     "path": "estaduais/PR/decretos/1988/dec-2260-1988-id47031.md",
+     "data": "1988-01-07",
+     "publicacao": "Diário Oficial nº 2687 de 11 de Janeiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53512",
+     "path": "estaduais/PR/decretos/1988/dec-2260-1988-id53512.md",
+     "data": "1988-01-07",
+     "publicacao": "Diário Oficial nº 2696 de 22 de Janeiro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2303",
+   "ano": "1988",
+   "classe": "mesmo texto sem nota",
+   "semelhanca": 0.86,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "46776",
+     "path": "estaduais/PR/decretos/1988/dec-2303-1988-id46776.md",
+     "data": "1988-01-19",
+     "publicacao": "Diário Oficial nº 2695 de 21 de Janeiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53565",
+     "path": "estaduais/PR/decretos/1988/dec-2303-1988-id53565.md",
+     "data": "1988-01-19",
+     "publicacao": "Diário Oficial nº 2714 de 19 de Fevereiro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2305",
+   "ano": "1988",
+   "classe": "corrigenda",
+   "semelhanca": 0.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "46774",
+     "path": "estaduais/PR/decretos/1988/dec-2305-1988-id46774.md",
+     "data": "1988-01-19",
+     "publicacao": "Diário Oficial nº 2694 de 20 de Janeiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "56170",
+     "path": "estaduais/PR/decretos/1988/dec-2305-1988-id56170.md",
+     "data": "1988-01-19",
+     "publicacao": "Diário Oficial nº 2699 de 27 de Janeiro de 1988",
+     "nota": "corrigenda"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2388",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "45881",
+     "path": "estaduais/PR/decretos/1988/dec-2388-1988-id45881.md",
+     "data": "1988-02-03",
+     "publicacao": "Diário Oficial nº 2705 de 4 de Fevereiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53554",
+     "path": "estaduais/PR/decretos/1988/dec-2388-1988-id53554.md",
+     "data": "1988-02-03",
+     "publicacao": "Diário Oficial nº 2710 de 11 de Fevereiro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2435",
+   "ano": "1988",
+   "classe": "corrigenda",
+   "semelhanca": 0.01,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "44721",
+     "path": "estaduais/PR/decretos/1988/dec-2435-1988-id44721.md",
+     "data": "1988-02-08",
+     "publicacao": "Diário Oficial nº 2708 de 9 de Fevereiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "56178",
+     "path": "estaduais/PR/decretos/1988/dec-2435-1988-id56178.md",
+     "data": "1988-02-08",
+     "publicacao": "Diário Oficial nº 2766 de 6 de Maio de 1988",
+     "nota": "corrigenda"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2441",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.99,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "44702",
+     "path": "estaduais/PR/decretos/1988/dec-2441-1988-id44702.md",
+     "data": "1988-02-10",
+     "publicacao": "Diário Oficial nº 2710 de 11 de Fevereiro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53557",
+     "path": "estaduais/PR/decretos/1988/dec-2441-1988-id53557.md",
+     "data": "1988-02-10",
+     "publicacao": "Diário Oficial nº 2713 de 18 de Fevereiro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2476",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "53576",
+     "path": "estaduais/PR/decretos/1988/dec-2476-1988-id53576.md",
+     "data": "1988-02-22",
+     "publicacao": "Diário Oficial nº 2717 de 24 de Fevereiro de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "56180",
+     "path": "estaduais/PR/decretos/1988/dec-2476-1988-id56180.md",
+     "data": "1988-02-22",
+     "publicacao": "Diário Oficial nº 2716 de 23 de Fevereiro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2510",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.52,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "44492",
+     "path": "estaduais/PR/decretos/1988/dec-2510-1988-id44492.md",
+     "data": "1988-03-02",
+     "publicacao": "Diário Oficial nº 2723 de 3 de Março de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53640",
+     "path": "estaduais/PR/decretos/1988/dec-2510-1988-id53640.md",
+     "data": "1988-03-02",
+     "publicacao": "Diário Oficial nº 2745 de 6 de Abril de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2534",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "44420",
+     "path": "estaduais/PR/decretos/1988/dec-2534-1988-id44420.md",
+     "data": "1988-03-11",
+     "publicacao": "Diário Oficial nº 2729 de 11 de Março de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53609",
+     "path": "estaduais/PR/decretos/1988/dec-2534-1988-id53609.md",
+     "data": "1988-03-11",
+     "publicacao": "Diário Oficial nº 2736 de 22 de Março de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2535",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "44416",
+     "path": "estaduais/PR/decretos/1988/dec-2535-1988-id44416.md",
+     "data": "1988-03-11",
+     "publicacao": "Diário Oficial nº 2751 de 14 de Abril de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "53617",
+     "path": "estaduais/PR/decretos/1988/dec-2535-1988-id53617.md",
+     "data": "1988-03-11",
+     "publicacao": "Diário Oficial nº 2729 de 11 de Março de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2764",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "42247",
+     "path": "estaduais/PR/decretos/1988/dec-2764-1988-id42247.md",
+     "data": "1988-04-27",
+     "publicacao": "Diário Oficial nº 2759 de 27 de Abril de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53635",
+     "path": "estaduais/PR/decretos/1988/dec-2764-1988-id53635.md",
+     "data": "1988-04-27",
+     "publicacao": "Diário Oficial nº 2764 de 4 de Maio de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "53637",
+     "path": "estaduais/PR/decretos/1988/dec-2764-1988-id53637.md",
+     "data": "1988-04-27",
+     "publicacao": "Diário Oficial nº 2766 de 6 de Maio de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2824",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.67,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "41957",
+     "path": "estaduais/PR/decretos/1988/dec-2824-1988-id41957.md",
+     "data": "1988-05-09",
+     "publicacao": "Diário Oficial nº 2768 de 10 de Maio de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53658",
+     "path": "estaduais/PR/decretos/1988/dec-2824-1988-id53658.md",
+     "data": "1988-05-09",
+     "publicacao": "Diário Oficial nº 2771 de 16 de Maio de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2847",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "41919",
+     "path": "estaduais/PR/decretos/1988/dec-2847-1988-id41919.md",
+     "data": "1988-05-12",
+     "publicacao": "Diário Oficial nº 2770 de 12 de Maio de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53648",
+     "path": "estaduais/PR/decretos/1988/dec-2847-1988-id53648.md",
+     "data": "1988-05-12",
+     "publicacao": "Diário Oficial nº 2771 de 16 de Maio de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2848",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "41918",
+     "path": "estaduais/PR/decretos/1988/dec-2848-1988-id41918.md",
+     "data": "1988-05-12",
+     "publicacao": "Diário Oficial nº 2770 de 12 de Maio de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53649",
+     "path": "estaduais/PR/decretos/1988/dec-2848-1988-id53649.md",
+     "data": "1988-05-12",
+     "publicacao": "Diário Oficial nº 2771 de 16 de Maio de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2943",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.98,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "41074",
+     "path": "estaduais/PR/decretos/1988/dec-2943-1988-id41074.md",
+     "data": "1988-06-02",
+     "publicacao": "Diário Oficial nº 2783 de 2 de Junho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53664",
+     "path": "estaduais/PR/decretos/1988/dec-2943-1988-id53664.md",
+     "data": "1988-06-02",
+     "publicacao": "Diário Oficial nº 2785 de 6 de Junho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2973",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "40845",
+     "path": "estaduais/PR/decretos/1988/dec-2973-1988-id40845.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2786 de 7 de Junho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53666",
+     "path": "estaduais/PR/decretos/1988/dec-2973-1988-id53666.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2801 de 28 de Junho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2974",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "40836",
+     "path": "estaduais/PR/decretos/1988/dec-2974-1988-id40836.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2786 de 7 de Junho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53667",
+     "path": "estaduais/PR/decretos/1988/dec-2974-1988-id53667.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2790 de 13 de Junho de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "53668",
+     "path": "estaduais/PR/decretos/1988/dec-2974-1988-id53668.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2794 de 17 de Junho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "2983",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "40811",
+     "path": "estaduais/PR/decretos/1988/dec-2983-1988-id40811.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2786 de 7 de Junho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53669",
+     "path": "estaduais/PR/decretos/1988/dec-2983-1988-id53669.md",
+     "data": "1988-06-07",
+     "publicacao": "Diário Oficial nº 2790 de 13 de Junho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3044",
+   "ano": "1988",
+   "classe": "corrigenda",
+   "semelhanca": 0.01,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "40161",
+     "path": "estaduais/PR/decretos/1988/dec-3044-1988-id40161.md",
+     "data": "1988-06-15",
+     "publicacao": "Diário Oficial nº 2792 de 15 de Junho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "56223",
+     "path": "estaduais/PR/decretos/1988/dec-3044-1988-id56223.md",
+     "data": "1988-06-15",
+     "publicacao": "Diário Oficial nº 2794 de 17 de Junho de 1988",
+     "nota": "corrigenda"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3086",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "39921",
+     "path": "estaduais/PR/decretos/1988/dec-3086-1988-id39921.md",
+     "data": "1988-06-21",
+     "publicacao": "Diário Oficial nº 2798 de 23 de Junho de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "53717",
+     "path": "estaduais/PR/decretos/1988/dec-3086-1988-id53717.md",
+     "data": "1988-06-21",
+     "publicacao": "Diário Oficial nº 2796 de 21 de Junho de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3094",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "39895",
+     "path": "estaduais/PR/decretos/1988/dec-3094-1988-id39895.md",
+     "data": "1988-06-21",
+     "publicacao": "Diário Oficial nº 2801 de 28 de Junho de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "53724",
+     "path": "estaduais/PR/decretos/1988/dec-3094-1988-id53724.md",
+     "data": "1988-06-21",
+     "publicacao": "Diário Oficial nº 2796 de 21 de Junho de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3283",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.66,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "38789",
+     "path": "estaduais/PR/decretos/1988/dec-3283-1988-id38789.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2818 de 21 de Julho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53914",
+     "path": "estaduais/PR/decretos/1988/dec-3283-1988-id53914.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2819 de 22 de Julho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3285",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.71,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "38784",
+     "path": "estaduais/PR/decretos/1988/dec-3285-1988-id38784.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2818 de 21 de Julho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53916",
+     "path": "estaduais/PR/decretos/1988/dec-3285-1988-id53916.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2819 de 22 de Julho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3295",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "38760",
+     "path": "estaduais/PR/decretos/1988/dec-3295-1988-id38760.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2824 de 29 de Julho de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "54207",
+     "path": "estaduais/PR/decretos/1988/dec-3295-1988-id54207.md",
+     "data": "1988-07-20",
+     "publicacao": "Diário Oficial nº 2818 de 21 de Julho de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3306",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "38556",
+     "path": "estaduais/PR/decretos/1988/dec-3306-1988-id38556.md",
+     "data": "1988-07-25",
+     "publicacao": "Diário Oficial nº 2820 de 25 de Julho de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53937",
+     "path": "estaduais/PR/decretos/1988/dec-3306-1988-id53937.md",
+     "data": "1988-07-25",
+     "publicacao": "Diário Oficial nº 2824 de 29 de Julho de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3407",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "37966",
+     "path": "estaduais/PR/decretos/1988/dec-3407-1988-id37966.md",
+     "data": "1988-08-03",
+     "publicacao": "Diário Oficial nº 2828 de 4 de Agosto de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54136",
+     "path": "estaduais/PR/decretos/1988/dec-3407-1988-id54136.md",
+     "data": "1988-08-03",
+     "publicacao": "Diário Oficial nº 2831 de 9 de Agosto de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3618",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "27029",
+     "path": "estaduais/PR/decretos/1988/dec-3618-1988-id27029.md",
+     "data": "1988-09-01",
+     "publicacao": "Diário Oficial nº 2848 de 1 de Setembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54420",
+     "path": "estaduais/PR/decretos/1988/dec-3618-1988-id54420.md",
+     "data": "1988-09-01",
+     "publicacao": "Diário Oficial nº 2853 de 13 de Setembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3702",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "25801",
+     "path": "estaduais/PR/decretos/1988/dec-3702-1988-id25801.md",
+     "data": "1988-09-20",
+     "publicacao": "Diário Oficial nº 2868 de 4 de Outubro de 1988",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "54454",
+     "path": "estaduais/PR/decretos/1988/dec-3702-1988-id54454.md",
+     "data": "1988-09-20",
+     "publicacao": "Diário Oficial nº 2858 de 20 de Setembro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3731",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "24381",
+     "path": "estaduais/PR/decretos/1988/dec-3731-1988-id24381.md",
+     "data": "1988-09-22",
+     "publicacao": "Diário Oficial nº 2861 de 23 de Setembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54501",
+     "path": "estaduais/PR/decretos/1988/dec-3731-1988-id54501.md",
+     "data": "1988-09-22",
+     "publicacao": "Diário Oficial nº 2868 de 4 de Outubro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3805",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "22874",
+     "path": "estaduais/PR/decretos/1988/dec-3805-1988-id22874.md",
+     "data": "1988-09-30",
+     "publicacao": "Diário Oficial nº 2866 de 30 de Setembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54603",
+     "path": "estaduais/PR/decretos/1988/dec-3805-1988-id54603.md",
+     "data": "1988-09-30",
+     "publicacao": "Diário Oficial nº 2869 de 5 de Outubro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3850",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.88,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "22248",
+     "path": "estaduais/PR/decretos/1988/dec-3850-1988-id22248.md",
+     "data": "1988-10-04",
+     "publicacao": "Diário Oficial nº 2868 de 4 de Outubro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53239",
+     "path": "estaduais/PR/decretos/1988/dec-3850-1988-id53239.md",
+     "data": "1988-10-04",
+     "publicacao": "Diário Oficial nº 2900 de 23 de Novembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3873",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.85,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "21560",
+     "path": "estaduais/PR/decretos/1988/dec-3873-1988-id21560.md",
+     "data": "1988-10-05",
+     "publicacao": "Diário Oficial nº 2869 de 5 de Outubro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53245",
+     "path": "estaduais/PR/decretos/1988/dec-3873-1988-id53245.md",
+     "data": "1988-10-05",
+     "publicacao": "Diário Oficial nº 2884 de 27 de Outubro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "3910",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 0.86,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "21215",
+     "path": "estaduais/PR/decretos/1988/dec-3910-1988-id21215.md",
+     "data": "1988-10-13",
+     "publicacao": "Diário Oficial nº 2874 de 13 de Outubro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "53260",
+     "path": "estaduais/PR/decretos/1988/dec-3910-1988-id53260.md",
+     "data": "1988-10-13",
+     "publicacao": "Diário Oficial nº 2880 de 21 de Outubro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4243",
+   "ano": "1988",
+   "classe": "mesmo texto sem nota",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "17352",
+     "path": "estaduais/PR/decretos/1988/dec-4243-1988-id17352.md",
+     "data": "1988-11-28",
+     "publicacao": "Diário Oficial nº 2903 de 28 de Novembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55356",
+     "path": "estaduais/PR/decretos/1988/dec-4243-1988-id55356.md",
+     "data": "1988-11-28",
+     "publicacao": "Diário Oficial nº 2908 de 5 de Dezembro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4296",
+   "ano": "1988",
+   "classe": "mesmo texto sem nota",
+   "semelhanca": 0.88,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "17194",
+     "path": "estaduais/PR/decretos/1988/dec-4296-1988-id17194.md",
+     "data": "1988-12-01",
+     "publicacao": "Diário Oficial nº 2907 de 2 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54943",
+     "path": "estaduais/PR/decretos/1988/dec-4296-1988-id54943.md",
+     "data": "1988-12-01",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4305",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "17174",
+     "path": "estaduais/PR/decretos/1988/dec-4305-1988-id17174.md",
+     "data": "1988-12-05",
+     "publicacao": "Diário Oficial nº 2908 de 5 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54950",
+     "path": "estaduais/PR/decretos/1988/dec-4305-1988-id54950.md",
+     "data": "1988-12-05",
+     "publicacao": "Diário Oficial nº 2913 de 12 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4348",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "17007",
+     "path": "estaduais/PR/decretos/1988/dec-4348-1988-id17007.md",
+     "data": "1988-12-08",
+     "publicacao": "Diário Oficial nº 2911 de 8 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54974",
+     "path": "estaduais/PR/decretos/1988/dec-4348-1988-id54974.md",
+     "data": "1988-12-08",
+     "publicacao": "Diário Oficial nº 2913 de 12 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4367",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16958",
+     "path": "estaduais/PR/decretos/1988/dec-4367-1988-id16958.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54986",
+     "path": "estaduais/PR/decretos/1988/dec-4367-1988-id54986.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2925 de 29 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4370",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16946",
+     "path": "estaduais/PR/decretos/1988/dec-4370-1988-id16946.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "54992",
+     "path": "estaduais/PR/decretos/1988/dec-4370-1988-id54992.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2926 de 30 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4373",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16940",
+     "path": "estaduais/PR/decretos/1988/dec-4373-1988-id16940.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55000",
+     "path": "estaduais/PR/decretos/1988/dec-4373-1988-id55000.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2919 de 21 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4388",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16753",
+     "path": "estaduais/PR/decretos/1988/dec-4388-1988-id16753.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55001",
+     "path": "estaduais/PR/decretos/1988/dec-4388-1988-id55001.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2930 de 5 de Janeiro de 1989",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4493",
+   "ano": "1988",
+   "classe": "mesmo texto sem nota",
+   "semelhanca": 0.95,
+   "mesma_data": false,
+   "cadastros": [
+    {
+     "codAto": "16537",
+     "path": "estaduais/PR/decretos/1988/dec-4493-1988-id16537.md",
+     "data": "1988-12-15",
+     "publicacao": "Diário Oficial nº 2916 de 15 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "16744",
+     "path": "estaduais/PR/decretos/1988/dec-4493-1988-id16744.md",
+     "data": "1988-12-13",
+     "publicacao": "Diário Oficial nº 2914 de 13 de Dezembro de 1988",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4506",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16515",
+     "path": "estaduais/PR/decretos/1988/dec-4506-1988-id16515.md",
+     "data": "1988-12-15",
+     "publicacao": "Diário Oficial nº 2916 de 15 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55034",
+     "path": "estaduais/PR/decretos/1988/dec-4506-1988-id55034.md",
+     "data": "1988-12-15",
+     "publicacao": "Diário Oficial nº 2920 de 22 de Dezembro de 1988",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4593",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16377",
+     "path": "estaduais/PR/decretos/1988/dec-4593-1988-id16377.md",
+     "data": "1988-12-30",
+     "publicacao": "Diário Oficial nº 2926 de 30 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55105",
+     "path": "estaduais/PR/decretos/1988/dec-4593-1988-id55105.md",
+     "data": "1988-12-30",
+     "publicacao": "Diário Oficial nº 2930 de 5 de Janeiro de 1989",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "4603",
+   "ano": "1988",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16364",
+     "path": "estaduais/PR/decretos/1988/dec-4603-1988-id16364.md",
+     "data": "1988-12-30",
+     "publicacao": "Diário Oficial nº 2926 de 30 de Dezembro de 1988",
+     "nota": null
+    },
+    {
+     "codAto": "55118",
+     "path": "estaduais/PR/decretos/1988/dec-4603-1988-id55118.md",
+     "data": "1988-12-30",
+     "publicacao": "Diário Oficial nº 2935 de 12 de Janeiro de 1989",
+     "nota": "republicação"
+    }
+   ]
+  },
   {
    "tipo": "decretos",
    "numero": "4717",
