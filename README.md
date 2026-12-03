@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.540.090 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.540.558 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 531.424 | 92,0% |
+| 1 | Legislação federal e leis estaduais | 531.892 | 92,1% |
 | 2 | Infralegal e jurisprudência | 875.652 | 80,1% |
 | 3 | Direito municipal | 133.014 | 1,2% |
-| | **Total** | **1.540.090** | |
+| | **Total** | **1.540.558** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -303,7 +303,8 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
 | **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
 | **RS**: 5.569 leis antigas | estão no índice, mas a página de texto responde "NORMA SEM TEXTO": nunca foram digitalizadas |
-| **ES e SE**: 311 e 411 normas | o servidor da Assembleia derruba a conexão nessas normas, de forma consistente |
+| **ES**: 50 leis | a Assembleia as lista sem texto em HTML (39), só com a imagem em PDF (3), com figura no corpo ou que o site não entrega (7) ou com a epígrafe de outra norma (1); decretos legislativos e resoluções em coleta |
+| **SE**: leis, decretos-lei e resoluções que faltavam | em coleta: o coletor lia a exportação em CSV da Assembleia, que não escapa as aspas da ementa e deslocava o código da norma |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |
 | **MG**: sem o índice anual em CSV | `dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download`, o índice de `scripts/estados/mg.py`, passou a responder 204 sem conteúdo, e o `robots.txt` da fonte só libera `/api/v2/` e a documentação; a API v2 responde, e dela vieram as 2.851 normas do #98 (1947 a 2026). O acervo tem 87.690 |
 
