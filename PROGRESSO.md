@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 03/12/2026 05:46:47 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 03/12/2026 05:59:00 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.540.087 documentos · 1.343.756 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.540.090 documentos · 1.343.759 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -299,11 +299,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-133.011 documentos · 120.030 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+133.014 documentos · 120.033 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 ### Legislação municipal
 
-133.011 documentos · 120.030 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+133.014 documentos · 120.033 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -314,7 +314,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 59.173 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
 | — | Decretos legislativos municipais | 8.944 | desconhecida | `municipais/*/*/decretos-legislativos` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | — | Resoluções municipais | 4.037 | desconhecida | `municipais/*/*/resolucoes` | SAPL/Interlegis; universo nacional ainda desconhecido |
-| 🟦 | Decretos municipais | 58.457 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |
+| 🟦 | Decretos municipais | 58.460 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |
 
 ---
 
