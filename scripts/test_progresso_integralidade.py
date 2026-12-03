@@ -42,6 +42,47 @@ class ProgressoTest(unittest.TestCase):
             self.assertEqual(worktree[0][1], 2)
             self.assertTrue((pasta / 'pendente.md').exists())
 
+    def test_item_por_indice_conta_no_setor_e_nao_nos_totais(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            subprocess.run(['git', 'init', '-q', tmp], check=True)
+            pasta = raiz / 'federal/decretos'
+            pasta.mkdir(parents=True)
+            for nome in ('promulga.md', 'pendente.md', 'outro.md'):
+                (pasta / nome).write_text('# Ato\n')
+            indice = raiz / 'tratados/indice.json'
+            indice.parent.mkdir()
+            indice.write_text(json.dumps({'decretos': [{'path': 'federal/decretos/promulga.md'},
+                                                       {'path': 'federal/decretos/pendente.md'},
+                                                       {'path': 'federal/decretos/fora-do-acervo.md'}]}))
+            subprocess.run(['git', 'add', '.'], cwd=raiz, check=True)
+            decretos = Item('Decretos', 'decretos', 'federal/decretos', 10, 1, 'fonte')
+            tratados = Item('Tratados', 'promulgações', 'tratados/indice.json', 4, 1, 'fonte')
+            sem_indice = Item('Tratados', 'sem índice', 'tratados/nao-existe.json', 4, 1, 'fonte')
+            pendentes = {'federal/decretos/pendente.md': {}}
+            with patch.object(progresso, 'RAIZ', tmp), \
+                    patch.object(progresso, 'PLANO', [decretos, tratados, sem_indice]):
+                index, achadas = progresso.medir_git(pendentes)
+                worktree, _ = progresso.medir(pendentes)
+        self.assertEqual([n for _, n in index], [2, 1, 0])
+        self.assertEqual([n for _, n in worktree], [2, 1, 0])
+        self.assertEqual(achadas, collections.Counter())
+        self.assertEqual(progresso.totais(progresso.proprios(index)), (2, 2, 10, 0))
+        b = Item('setor', 'b', 'federal/b', 10, 2, 'fonte')
+        c = Item('setor', 'c', 'federal/c', 10, 3, 'fonte')
+        medidas = index[:2] + [(b, 5), (c, 3)]
+        with patch.object(progresso, 'por_setor', lambda: {'Decretos': [decretos], 'Tratados': [tratados], 'setor': [b, c]}):
+            texto = progresso.markdown(medidas, collections.Counter())
+            svg = progresso.desenhar(medidas)
+        lido = progresso.ler_progresso(texto)
+        self.assertEqual(lido['total'], 10)
+        self.assertEqual(lido['fases'][1], {'documentos': 2, 'cobertura': 20.0})
+        self.assertIn('### Tratados\n\n1 / ~4 documentos (25.0%)', texto)
+        self.assertIn('| 🟦 | promulgações | 1 | 4 | `tratados/indice.json` | fonte |', texto)
+        self.assertIn('promulgações: contados por esse índice, porque os arquivos ficam na pasta de outra série', texto)
+        self.assertIn('10 documentos em Markdown', svg)
+        self.assertIn('>1 / 4<', svg)
+
     def test_ler_progresso_le_o_markdown_gerado(self):
         a = Item('setor', 'a', 'federal/a', 2, 1, 'fonte')
         sem = Item('setor', 's', 'federal/s', None, 1, 'fonte')

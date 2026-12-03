@@ -16,6 +16,7 @@ import collections
 import datetime as dt
 import fnmatch
 import glob
+import json
 import os
 import re
 import sys
@@ -23,7 +24,7 @@ import subprocess
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from plano import FASES, PLANO, por_setor  # noqa: E402
+from plano import FASES, PLANO, por_indice, por_setor  # noqa: E402
 from pendencias_integralidade import carregar as carregar_pendencias
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -52,10 +53,32 @@ def expandir(caminho_do_item):
         yield from (alvos or ([os.path.join(RAIZ, parte)] if "*" not in parte else []))
 
 
+def caminhos_do_indice(caminho, git_index=False):
+    """Caminhos dos arquivos que um índice do plano aponta, lido do disco ou do index; sem o índice, nenhum."""
+    if git_index:
+        existe = subprocess.run(["git", "ls-files", "--error-unmatch", "--", caminho], cwd=RAIZ,
+                                stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        if existe.returncode == 1:
+            return set()
+        existe.check_returncode()
+        bruto = subprocess.check_output(["git", "show", ":" + caminho], cwd=RAIZ)
+    else:
+        arquivo = os.path.join(RAIZ, caminho)
+        if not os.path.isfile(arquivo):
+            return set()
+        with open(arquivo, "rb") as f:
+            bruto = f.read()
+    return {d["path"] for d in json.loads(bruto)["decretos"]}
+
+
 def medir(pendentes=()):
     """[(item, atual)] na ordem do plano, mais o conjunto de pastas já cobertas."""
     medidas, cobertas = [], set()
     for item in PLANO:
+        if por_indice(item):
+            medidas.append((item, sum(contar_md(os.path.join(RAIZ, p), pendentes)
+                                      for p in caminhos_do_indice(item.caminho))))
+            continue
         n = 0
         for alvo in expandir(item.caminho):
             n += contar_md(alvo, pendentes)
@@ -81,6 +104,9 @@ def medir_git(pendentes=()):
         por_profundidade[path.count("/")].append(path)
     medidas, cobertas = [], set()
     for item in PLANO:
+        if por_indice(item):
+            medidas.append((item, len(caminhos_do_indice(item.caminho, True) & arquivos)))
+            continue
         alvos = set()
         for padrao in item.caminho.split(","):
             padrao = padrao.strip()
@@ -172,6 +198,11 @@ def linha(y, rotulo, atual, meta, destaque=False):
     )
 
 
+def proprios(medidas):
+    """As medidas sem os itens contados por índice: os arquivos deles já contam no item da pasta em que estão."""
+    return [(i, n) for i, n in medidas if not por_indice(i)]
+
+
 def totais(medidas):
     """Total, numerador limitado à meta de cada série, metas e documentos sem meta."""
     return (sum(n for _, n in medidas),
@@ -199,12 +230,12 @@ def resumo(medidas):
 
 def desenhar(medidas):
     atual_item = {id(i): n for i, n in medidas}
-    total, conhecido, meta, desconhecido = totais(medidas)
-    _, f12_conhecido, f12_meta, _ = totais([(i, n) for i, n in medidas if i.fase in (1, 2)])
+    total, conhecido, meta, desconhecido = totais(proprios(medidas))
+    _, f12_conhecido, f12_meta, _ = totais([(i, n) for i, n in proprios(medidas) if i.fase in (1, 2)])
     mostrar_f12 = bool(f12_meta and f12_meta != meta)
     corpo, y = [], (212 if mostrar_f12 else 174)
     for fase in sorted(FASES):
-        itens = [(i, n) for i, n in medidas if i.fase == fase]
+        itens = [(i, n) for i, n in proprios(medidas) if i.fase == fase]
         _, fa, fm, fu = totais(itens)
         titulo, nota = FASES[fase]
         corpo.append(f'<rect x="0" y="{y - 22}" width="{LARG}" height="1" fill="{BORDA}"/>')
@@ -255,14 +286,14 @@ def markdown(medidas, achadas, pendentes=()):
          "Percentuais usam somente documentos e metas das séries com universo estimado ou contado. "
          "Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. "
          "Volume não comprova integralidade das fontes ou qualidade das conversões.", "",
-         f"**{resumo(medidas)}**", "", "![progresso](progresso.svg)", ""]
+         f"**{resumo(proprios(medidas))}**", "", "![progresso](progresso.svg)", ""]
     if pendentes:
         L += [f"Há {mil(len(pendentes))} pendências de integralidade registradas em "
               "[registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). "
               "Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.", ""]
     atual_item = {id(i): n for i, n in medidas}
     for fase in sorted(FASES):
-        itens = [(i, n) for i, n in medidas if i.fase == fase]
+        itens = [(i, n) for i, n in proprios(medidas) if i.fase == fase]
         titulo, nota = FASES[fase]
         L += [f"## {titulo}", "", nota[0].upper() + nota[1:] + ".", "", resumo(itens), ""]
         for setor, itens_setor in por_setor().items():
@@ -277,6 +308,10 @@ def markdown(medidas, achadas, pendentes=()):
                 meta = "desconhecida" if i.meta is None else mil(i.meta)
                 L.append(f"| {marca} | {i.nome} | {mil(n)} | {meta} | {pasta} | {i.fonte} |")
             L.append("")
+            for i, _ in pares:
+                if por_indice(i):
+                    L += [f"{i.nome}: contados por esse índice, porque os arquivos ficam na pasta de outra série e já contam "
+                          "lá. Entram no resumo deste setor e não nos totais da fase e do acervo.", ""]
     L += ["---", "", "## Pastas fora do plano", ""]
     if achadas:
         L += ["| Pasta | Arquivos |", "| --- | ---: |"]
@@ -426,7 +461,7 @@ def main():
         achadas = orfas(cobertas)
     for setor, itens in por_setor().items():
         print(setor + ": " + resumo([(i, n) for i, n in medidas if i in itens]))
-    print("\nTOTAL: " + resumo(medidas))
+    print("\nTOTAL: " + resumo(proprios(medidas)))
     for pasta, n in achadas.most_common():
         print(f"fora do plano: {pasta} ({mil(n)} arquivos)")
 

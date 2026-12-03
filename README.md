@@ -24,7 +24,7 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 531.423 | 91,4% |
+| 1 | Legislação federal e leis estaduais | 531.423 | 92,0% |
 | 2 | Infralegal e jurisprudência | 874.529 | 80,1% |
 | 3 | Direito municipal | 128.773 | 1,1% |
 | | **Total** | **1.534.725** | |
