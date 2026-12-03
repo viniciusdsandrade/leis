@@ -1,11 +1,12 @@
 """Mapa de caracteres para o PDF que embute a fonte sem dizer que letra é cada glifo.
 
 O pdftotext só dá as letras de uma fonte composta (Type0) que traga o mapa `ToUnicode`; sem ele, devolve o número do glifo
-("$1(;2" no lugar de "ANEXO"). O relatório do orçamento do Paraná usa sempre a CumberlandAMT: em 2.774 anexos o PDF traz o
+("$1(;2" no lugar de "ANEXO"). O relatório do orçamento do Paraná usa sempre a CumberlandAMT: em 2.775 anexos o PDF traz o
 mapa dela e em 277, refeitos no PDFCreator, não traz. O contorno de cada glifo é igual, byte a byte, nos dois casos: o mapa
-aprendido nos primeiros (ARQUIVO) dá as letras dos outros. Se um só glifo do PDF estiver fora dele, nada se lê (ValueError).
+aprendido nos primeiros (pdf_glifos_mapa.py) dá as letras dos outros. Se um só glifo do PDF estiver fora dele, nada se lê
+(ValueError).
 
-    python3 scripts/estados/pdf_glifos.py <pasta de anexos .gz>     refaz ARQUIVO (exige pypdf)
+    python3 scripts/estados/pdf_glifos.py <pasta de anexos .gz>     refaz pdf_glifos_mapa.py (exige pypdf)
 """
 import collections
 import gzip
@@ -20,7 +21,14 @@ import subprocess
 import sys
 import tempfile
 
-ARQUIVO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados", "pr-contornos-cumberland.json")
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+try:
+    from pdf_glifos_mapa import MAPA
+except ImportError:  # só na primeira vez, para gerar o arquivo
+    MAPA = {}
+
+ARQUIVO = os.path.join(AQUI, "pdf_glifos_mapa.py")
 FONTES = {"CumberlandAMT", "CumberlandAMT-Bold"}
 INTEIRO = {2: ">H", 4: ">I"}
 
@@ -135,14 +143,12 @@ def completar_mapa(bruto):
     from pypdf import PdfReader, PdfWriter
     from pypdf.generic import NameObject, StreamObject
 
-    with open(ARQUIVO, encoding="utf-8") as f:
-        conhecidos = json.load(f)
     escritor = PdfWriter(clone_from=PdfReader(io.BytesIO(bruto), strict=False))
     feitas = set()
     for nome, fonte, embutida in fontes_compostas(escritor):
-        if nome in conhecidos and "/ToUnicode" not in fonte and embutida:
+        if nome in MAPA and "/ToUnicode" not in fonte and embutida:
             fluxo = StreamObject()
-            fluxo.set_data(escrever_tounicode(mapa_do_pdf(embutida, conhecidos[nome])))
+            fluxo.set_data(escrever_tounicode(mapa_do_pdf(embutida, MAPA[nome])))
             fonte[NameObject("/ToUnicode")] = escritor._add_object(fluxo)
             feitas.add(nome)
     saida = io.BytesIO()
@@ -185,8 +191,8 @@ def main():
 
     mapa, usados = aprender(pdfs(sys.argv[1]))
     with open(ARQUIVO, "w", encoding="utf-8") as f:
-        json.dump(mapa, f, ensure_ascii=False, indent=1, sort_keys=True)
-        f.write("\n")
+        f.write(f'"""Caractere de cada contorno (SHA-1) das fontes de pdf_glifos.py, tirado de {usados} PDF. Gerado; não edite."""\n')
+        f.write("MAPA = " + json.dumps(mapa, ensure_ascii=False, indent=4, sort_keys=True) + "\n")
     print(usados, "PDF com o mapa;", {n: len(m) for n, m in mapa.items()})
 
 

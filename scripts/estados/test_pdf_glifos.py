@@ -1,7 +1,6 @@
 """Testes de scripts/estados/pdf_glifos.py, com uma fonte TrueType montada à mão."""
 import hashlib
 import io
-import json
 import os
 import struct
 import sys
@@ -78,10 +77,8 @@ class Glifos(unittest.TestCase):
                 self.assertEqual(pdf_glifos.completar_mapa(b"%PDF"), (b"%PDF", []))
 
     def test_mapa_gravado(self):
-        with open(pdf_glifos.ARQUIVO, encoding="utf-8") as f:
-            mapa = json.load(f)
-        self.assertEqual(set(mapa), pdf_glifos.FONTES)
-        letras = set(mapa["CumberlandAMT"].values())
+        self.assertEqual(set(pdf_glifos.MAPA), pdf_glifos.FONTES)
+        letras = set(pdf_glifos.MAPA["CumberlandAMT"].values())
         self.assertLessEqual(set("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÇÃÕÁÉÍÓÚçãõáéíóúº§.,-/ "), letras)
 
     @unittest.skipUnless(pypdf, "pypdf não instalado")
@@ -110,7 +107,7 @@ class Glifos(unittest.TestCase):
         mapa, usados = pdf_glifos.aprender([pdf(True), pdf(False)])
         self.assertEqual((mapa, usados), ({"CumberlandAMT": {sha(SIMPLES[1]): "A", "vazio:1": " "}}, 1))
         with mock.patch.object(pdf_glifos, "sem_mapa", return_value={"CumberlandAMT"}), \
-                mock.patch.object(pdf_glifos.json, "load", return_value=mapa):
+                mock.patch.object(pdf_glifos, "MAPA", mapa):
             completo, fontes = pdf_glifos.completar_mapa(pdf(False))
         self.assertEqual(fontes, ["CumberlandAMT"])
         (_, composta, _), = pdf_glifos.fontes_compostas(pypdf.PdfReader(io.BytesIO(completo)))
