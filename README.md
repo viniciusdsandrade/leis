@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.543.235 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.543.450 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.232 | 92,1% |
-| 2 | Infralegal e jurisprudência | 876.885 | 80,1% |
+| 1 | Legislação federal e leis estaduais | 532.455 | 92,1% |
+| 2 | Infralegal e jurisprudência | 876.877 | 80,1% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.543.235** | |
+| | **Total** | **1.543.450** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -294,6 +294,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **Paraná**: 12.826 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem, de camada textual insuficiente ou sem o mapa de caracteres da fonte, ou arquivo que não é PDF: DOC, DOCX, ODT, RTF, JPEG, TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
 | **São Paulo (capital)**: 79 atos de 2022 a 2026 publicados sem o anexo que não dá transcrição fiel (68: PDF com página escaneada, com imagem ou de fonte sem mapa de caracteres, documento do Office ou página HTML), sem a imagem do corpo (10) ou sem o anexo a que remetem, ausente da página (1) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`municipais/SP/sao-paulo/_anexos_pendentes.jsonl`](municipais/SP/sao-paulo/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; os campos `anexos_nao_transcritos` e `imagens_nao_transcritas` do arquivo dizem o que ficou de fora, e eles não contam no progresso |
 | **245 documentos publicados com trecho ilegível** | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_ilegivel_na_transcricao`): em 178 atos de Salvador o PDF do Diário Oficial traz trechos, em geral do anexo, numa fonte sem mapa de caracteres, e o texto os marca; em 57 (19 do Piauí, 15 da Receita Federal, 6 do Tocantins, 5 do Maranhão, 5 do Distrito Federal, 3 do Rio Grande do Norte, 2 de Rondônia, 1 de Alagoas e 1 de Jaguaré) a camada de texto do PDF usa fonte sem mapa e o trecho sai como número de glifo; em 10 (3 do Piauí, 2 de Santa Catarina, 1 da Paraíba, 1 do Tocantins, 1 de Montadas, 1 de Santa Lúcia e 1 de Paulínia) a própria fonte traz caracteres perdidos |
+| **Pernambuco**: 9 atos publicados com o texto de outro | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_de_outro_ato_na_fonte`): as páginas da Assembleia para os Decretos 55.636, 57.255, 59.545, 60.465, 60.598, 60.648, 60.749 e 60.979 e para a Lei 13.588 trazem o texto dos Decretos 55.363, 56.255, 59.546, 60.645, 59.598, 60.548, 60.746 e 60.978 e da Lei 10.588; o campo `observacao_fonte` de cada arquivo diz isso |
 | **CONTRAN**: resoluções 1.020 a 1.031 | não aparecem no DOU sob a hierarquia do CONTRAN |
 
 ### Pendências das fontes estaduais

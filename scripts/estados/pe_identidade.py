@@ -3,7 +3,7 @@ import datetime as dt
 import re
 from zoneinfo import ZoneInfo
 
-from datas import data_do_texto
+from datas import data_do_texto, numero_flexivel
 
 TIPOS_EPIGRAFE = {
     '13': r'EMENDA\s+CONSTITUCIONAL', '2': r'LEI\s+COMPLEMENTAR',
@@ -24,10 +24,9 @@ def identidade_do_texto(item, corpo):
     numero = numero_indice(item)
     linhas = [re.sub(r'^#{1,6}\s+', '', ln.strip()) for ln in corpo.splitlines() if ln.strip()][:6]
     semzeros = numero.lstrip('0') or '0'
-    flex = r'0*' + r'\.?'.join(map(re.escape, semzeros))
-    ep = re.compile(r'^\s*\*{0,2}\s*' + TIPOS_EPIGRAFE[item['tipo']] + r'\s+N[º°o.\s]*' + flex + r'\b', re.I)
+    ep = re.compile(r'^\s*\*{0,2}\s*' + TIPOS_EPIGRAFE[item['tipo']] + r'\s+N[º°o.\s]*' + numero_flexivel(semzeros) + r'\b', re.I)
     proprias = [ln for ln in linhas if ep.search(ln)]
-    data = data_do_texto('\n'.join(proprias), numero=semzeros)
+    data = data_do_texto('\n'.join(proprias), numero=semzeros, mes_aproximado=True)
     if not data or dt.date.fromisoformat(data) > dt.datetime.now(ZoneInfo('America/Recife')).date():
         raise ValueError('tipo/número/data da epígrafe própria não comprovados')
     return numero, data, proprias[0]
