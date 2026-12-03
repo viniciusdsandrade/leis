@@ -39,6 +39,7 @@ test_dpl_planalto_identidade.py
 test_emissores_sapl.py
 test_epigrafe_tipo_literal_ta.py
 test_epigrafes_literais_sapl.py
+test_estatisticas.py
 test_gates_reguladores_cache.py
 test_gates_textos_articulados_sapl.py
 test_granularidade_sapl.py

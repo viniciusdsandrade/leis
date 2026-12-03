@@ -25,10 +25,11 @@ UF_NOME = {
     "RS": "Rio Grande do Sul", "SC": "Santa Catarina", "SE": "Sergipe", "SP": "São Paulo",
     "TO": "Tocantins",
 }
+ESFERA_NOME = {"FED": "União", "MUN": "Municípios", **UF_NOME}
 
 # Categoria pela ementa. A ordem importa: vale a primeira que casar, das mais específicas
-# ("utilidade pública") para as mais genéricas ("dispõe sobre"). Medido sobre as 301.350
-# ementas do acervo: 13,8% não casam com nenhuma e caem em "Outros".
+# ("utilidade pública") para as mais genéricas ("dispõe sobre"). O que não casa com nenhuma cai em
+# "Outros": 13,8% na primeira medição, sobre 301.350 ementas; a página traz a proporção atual.
 REGRAS = [
     ("Utilidade pública", r"utilidade publica"),
     ("Título de cidadão e honrarias",
@@ -97,8 +98,18 @@ def categoria(ementa):
     return "Outros"
 
 
+def esfera_de(caminho):
+    """A esfera de um arquivo, pelo caminho relativo: a UF, "MUN" (municípios) ou "FED" (leis federais, atos dos órgãos
+    reguladores, tratados e jurisprudência)."""
+    partes = caminho.split(os.sep)
+    if partes[0] == "estaduais":
+        return partes[1]
+    return "MUN" if partes[0] == "municipais" else "FED"
+
+
 def coletar():
     por_uf = collections.Counter()
+    municipios = set()
     por_tipo = collections.Counter()
     por_ano = collections.Counter()
     por_cat = collections.Counter()
@@ -119,10 +130,11 @@ def coletar():
             tamanho += len(texto)
             if "obtido por OCR" in texto:
                 ocr += 1
-            partes = os.path.relpath(p, RAIZ).split(os.sep)
-            esfera = "FED" if partes[0] == "federal" else (
-                partes[1] if partes[0] == "estaduais" else "FED")
+            caminho = os.path.relpath(p, RAIZ)
+            esfera = esfera_de(caminho)
             por_uf[esfera] += 1
+            if esfera == "MUN":
+                municipios.add(tuple(caminho.split(os.sep)[1:3]))
             if not texto.startswith("---\n"):
                 continue
             cab = texto.split("---\n", 2)[1]
@@ -146,7 +158,7 @@ def coletar():
                 for w in re.findall(r"[a-zà-ÿ]{4,}", m.group(1).lower()):
                     if sem_acento(w) not in VAZIAS:
                         palavras[w] += 1
-    return dict(por_uf=por_uf, por_tipo=por_tipo, por_ano=por_ano, por_cat=por_cat,
+    return dict(por_uf=por_uf, municipios=len(municipios), por_tipo=por_tipo, por_ano=por_ano, por_cat=por_cat,
                 palavras=palavras, cat_por_uf=cat_por_uf, ocr=ocr, total=total,
                 com_ementa=com_ementa, tamanho=tamanho)
 
@@ -185,7 +197,8 @@ def main():
         "com_ementa": d["com_ementa"],
         "autores": autores,
         "caracteres": d["tamanho"],
-        "ufs": [[u, n, UF_NOME.get(u, "Federal")] for u, n in d["por_uf"].most_common()],
+        "ufs": [[u, n, ESFERA_NOME.get(u, u)] for u, n in d["por_uf"].most_common()],
+        "municipios": d["municipios"],
         "tipos": d["por_tipo"].most_common(),
         "categorias": d["por_cat"].most_common(),
         "ano": serie_ano,
@@ -291,8 +304,8 @@ PAGINA = r"""<!doctype html>
 
 <h2>Normas por esfera</h2>
 <div class="cartao"><table class="barras" id="t-ufs"></table></div>
-<p class="nota">O Rio de Janeiro ainda não aparece: o servidor da ALERJ não respondia durante as coletas.
-O Acre tem acervo só até 2009.</p>
+<p class="nota">A União soma as leis federais, os atos dos órgãos reguladores, os tratados e a jurisprudência. Do Estado
+do Rio de Janeiro só há a Constituição e leis de 2022 a 2026: o servidor da ALERJ não respondia durante as coletas.</p>
 
 <h2>Quando foram aprovadas</h2>
 <div class="cartao"><div id="g-decadas"></div></div>
@@ -301,7 +314,7 @@ O Acre tem acervo só até 2009.</p>
 <h2>Sobre o que as leis tratam</h2>
 <div class="cartao"><table class="barras" id="t-cat"></table></div>
 <div class="aviso">Categoria inferida da ementa por padrões de texto, não por classificação
-oficial. Vale a primeira regra que casa, das mais específicas para as mais genéricas; 13,8% das
+oficial. Vale a primeira regra que casa, das mais específicas para as mais genéricas; <span id="outros">parte</span> das
 ementas não casam com nenhuma e caem em <b>Outros</b>. Serve para ter noção de proporção, não para
 contagem exata.</div>
 
@@ -341,7 +354,8 @@ document.getElementById('f-total').textContent = fmt(D.total);
 
 const cartoes = [
   [fmt(D.total), 'normas em Markdown'],
-  [fmt(D.ufs.length - 1) + ' + 1', 'estados e a União'],
+  [fmt(D.ufs.filter(d => d[0] !== 'FED' && d[0] !== 'MUN').length) + ' + 1', 'estados, DF e a União'],
+  [fmt(D.municipios), 'municípios'],
   [fmt(D.autores), 'autores no histórico'],
   [(D.caracteres / 1e9).toFixed(2) + ' bi', 'caracteres de texto'],
   [fmt(D.ocr), 'vindas de OCR'],
@@ -360,8 +374,10 @@ function barras(alvo, dados, rotulo) {
     </tr>`).join('');
 }
 
-barras('t-ufs', D.ufs, d => d[0] === 'FED' ? 'União' : `${d[2]} <span style="color:var(--suave)">${d[0]}</span>`);
+barras('t-ufs', D.ufs, d => d[0] === 'FED' || d[0] === 'MUN' ? d[2] : `${d[2]} <span style="color:var(--suave)">${d[0]}</span>`);
 barras('t-cat', D.categorias, d => d[0]);
+document.getElementById('outros').textContent =
+  (100 * ((D.categorias.find(d => d[0] === 'Outros') || [0, 0])[1] / D.com_ementa)).toLocaleString('pt-BR', {maximumFractionDigits: 1}) + '%';
 barras('t-tipos', D.tipos, d => d[0]);
 barras('t-pessoas', D.pessoas, d => d[0]);
 
