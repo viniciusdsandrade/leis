@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.532.010 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 03/12/2026 eram **1.539.550 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.153 | 91,9% |
-| 2 | Infralegal e jurisprudência | 865.739 | 80,1% |
+| 1 | Legislação federal e leis estaduais | 532.176 | 91,9% |
+| 2 | Infralegal e jurisprudência | 873.256 | 80,1% |
 | 3 | Direito municipal | 134.118 | 1,2% |
-| | **Total** | **1.532.010** | |
+| | **Total** | **1.539.550** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -294,7 +294,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **Paraná**: 12.826 atos publicados sem o anexo que não dá transcrição fiel (PDF com página escaneada, com imagem, de camada textual insuficiente ou sem o mapa de caracteres da fonte, ou arquivo que não é PDF: DOC, DOCX, ODT, RTF, JPEG, TIFF) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`estaduais/PR/_anexos_pendentes.jsonl`](estaduais/PR/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; o arquivo traz o texto do ato e uma seção que identifica o anexo, o campo `anexos_nao_transcritos` diz quais ficaram de fora, e eles não contam no progresso |
 | **São Paulo (capital)**: 79 atos de 2022 a 2026 publicados sem o anexo que não dá transcrição fiel (68: PDF com página escaneada, com imagem ou de fonte sem mapa de caracteres, documento do Office ou página HTML), sem a imagem do corpo (10) ou sem o anexo a que remetem, ausente da página (1) | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) e listados em [`municipais/SP/sao-paulo/_anexos_pendentes.jsonl`](municipais/SP/sao-paulo/_anexos_pendentes.jsonl), com o endereço e o SHA-256 da página e de cada anexo; os campos `anexos_nao_transcritos` e `imagens_nao_transcritas` do arquivo dizem o que ficou de fora, e eles não contam no progresso |
 | **245 documentos publicados com trecho ilegível** | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_ilegivel_na_transcricao`): em 178 atos de Salvador o PDF do Diário Oficial traz trechos, em geral do anexo, numa fonte sem mapa de caracteres, e o texto os marca; em 57 (19 do Piauí, 15 da Receita Federal, 6 do Tocantins, 5 do Maranhão, 5 do Distrito Federal, 3 do Rio Grande do Norte, 2 de Rondônia, 1 de Alagoas e 1 de Jaguaré) a camada de texto do PDF usa fonte sem mapa e o trecho sai como número de glifo; em 10 (3 do Piauí, 2 de Santa Catarina, 1 da Paraíba, 1 do Tocantins, 1 de Montadas, 1 de Santa Lúcia e 1 de Paulínia) a própria fonte traz caracteres perdidos |
-| **Pernambuco**: 9 atos publicados com o texto de outro | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_de_outro_ato_na_fonte`): as páginas da Assembleia para os Decretos 55.636, 57.255, 59.545, 60.465, 60.598, 60.648, 60.749 e 60.979 e para a Lei 13.588 trazem o texto dos Decretos 55.363, 56.255, 59.546, 60.645, 59.598, 60.548, 60.746 e 60.978 e da Lei 10.588; o campo `observacao_fonte` de cada arquivo diz isso |
+| **Pernambuco e Rio Grande do Sul**: 13 atos publicados com o texto de outro | registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `texto_de_outro_ato_na_fonte`): as páginas da Assembleia para os Decretos 55.636, 57.255, 59.545, 60.465, 60.598, 60.648, 60.749 e 60.979 e para a Lei 13.588 trazem o texto dos Decretos 55.363, 56.255, 59.546, 60.645, 59.598, 60.548, 60.746 e 60.978 e da Lei 10.588, e as do LEGIS para as Leis 6.688/1974, 7.048/1976, 7.197/1978 e 7.539/1981 o das Leis 6.488, 7.748, 7.194 e 7.739; o campo `observacao_fonte` de cada arquivo diz isso |
 | **CONTRAN**: resoluções 1.020 a 1.031 | não aparecem no DOU sob a hierarquia do CONTRAN |
 
 ### Pendências das fontes estaduais
@@ -304,7 +304,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **PR**: 19 atos retidos; leis ordinárias de junho de 1954 | o que o índice da fonte lista está no acervo: decretos (1988 a 2026 e os 10 anteriores, de 1894 a 1987), portarias, resoluções, leis ordinárias e complementares, emendas e a Constituição (ver a frente Paraná no balanço acima); `scripts/estados/pr.py` coleta a 0,2 req/s e para quando o servidor recusa (teto de cerca de 15 req/min); dos 19 retidos em `estaduais/PR/_falhas.jsonl`, 10 têm o anexo vazio na fonte e 2 não têm texto (os 12 pedidos de novo em 03/12/2026, com a mesma resposta), e 7 trazem a epígrafe desmentida pela publicação, pela listagem ou pelo fecho; a fonte não entrega a listagem de junho de 1954 das leis ordinárias, e os atos desse mês ficam fora do índice |
 | **RJ**: só a Constituição e 1.334 leis ordinárias de 2022 a 2026 | o Lotus Notes da ALERJ fecha a conexão ou leva mais de 60 s por página; `scripts/estados/rj.py` está pronto para quando o servidor voltar |
 | **RN**: a partir de 1994 | o acervo da Assembleia não tem PDF anterior |
-| **RS**: 5.569 leis antigas | estão no índice, mas a página de texto responde "NORMA SEM TEXTO": nunca foram digitalizadas |
+| **RS**: 14.129 decretos, 5.566 leis, 631 resoluções e 2 emendas antigas sem texto, e 698 atos retidos | os sem texto estão no índice, mas a página responde "NORMA SEM TEXTO": nunca foram digitalizados; dos retidos em `estaduais/RS/_falhas.jsonl`, 375 decretos têm o campo do texto sem fecho na página, 221 trazem imagem, 58 perdem letra na conversão e 43 trazem o texto de outro ato; os decretos legislativos seguem em coleta |
 | **ES**: 50 leis | a Assembleia as lista sem texto em HTML (39), só com a imagem em PDF (3), com figura no corpo ou que o site não entrega (7) ou com a epígrafe de outra norma (1); decretos legislativos e resoluções em coleta |
 | **SE**: 5 das 12.519 normas que a Assembleia lista | retidas em [`estaduais/SE/_falhas.jsonl`](estaduais/SE/_falhas.jsonl): a página do Decreto-Lei 436/1970 traz a epígrafe do 435, a da Resolução 17/1968 a da 12 e a da Resolução 2-A/1947 a da 2; a Lei 5.852/2006 e a Resolução 2/2003 têm no corpo imagem que o site não entrega |
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas.json`](scripts/dados/pendencias-integralidade-publicadas.json) (estado `somente_ficha_do_catalogo`) |
