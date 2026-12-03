@@ -144,15 +144,26 @@ class Identidade(unittest.TestCase):
             with self.assertRaisesRegex(sp.Retido, "data da epígrafe"):
                 montar(CORPO.replace("1º de DEZembro de 2026", epigrafe), item)
 
+    def test_ano_trocado_no_catalogo_vale_a_epigrafe_confirmada_pelo_fecho(self):
+        item = {**ITEM, "slug": "decreto-65763-de-1-de-dezembro-de-2025", "titulo": "DECRETO Nº 65.763 de 1 de Dezembro de 2025"}
+        ato = montar(CORPO, item, detalhes("02/12/2025", "01/12/2025"))
+        self.assertEqual(ato["caminho"].parent.name, "2026")
+        self.assertIn("o catálogo dá a este ato a data 01/12/2025 e a publicação 02/12/2025; a data deste arquivo é a da epígrafe e do fecho, 01/12/2026",
+                      ato["conteudo"])
+        for antes, depois in (("aos 1º de dezembro de 2026", "aos 1º de dezembro de 2025"), ("aos 1º de dezembro de 2026, ", "")):
+            with self.assertRaisesRegex(sp.Retido, "data da epígrafe"):
+                montar(CORPO.replace(antes, depois), item, detalhes("02/12/2025", "01/12/2025"))
+
     def test_epigrafe_sem_a_preposicao_da_data(self):
         for epigrafe in ("1º DEZembro de 2026", "1º de DEZembro 2026", "1   dezembro   2026", "1º D E DEZembro D E 2026",
-                         "1º DEZEMBRO DE DE 2026"):
+                         "1º DEZEMBRO DE DE 2026", "1º DE DEZEMBRODE 2026"):
             ato = montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
             self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
             self.assertNotIn("observacao_fonte", ato["conteudo"])
 
     def test_epigrafe_com_o_numero_partido(self):
-        self.assertIn('\nnumero: "65763"', montar(CORPO.replace("nº 65.763", "nº 65. 763"))["conteudo"])
+        for numero in ("nº 65. 763", "nº DE 65.763"):
+            self.assertIn('\nnumero: "65763"', montar(CORPO.replace("nº 65.763", numero))["conteudo"])
         with self.assertRaisesRegex(sp.Retido, "epígrafe"):
             montar(CORPO.replace("nº 65.763", "nº 65. 764"))
 
@@ -166,9 +177,19 @@ class Identidade(unittest.TestCase):
         ato = montar(CORPO.replace("1º de DEZembro de 2026", "1º de dezemrbo de 2026"))
         self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
         self.assertIn("a epígrafe traz o mês como 'dezemrbo'; a data deste arquivo é a do título do catálogo, com o mesmo dia e ano", ato["conteudo"])
+        self.assertIn("traz o mês como 'DEZEMBR0'", montar(CORPO.replace("1º de DEZembro de 2026", "1º DE DEZEMBR0 DE 2026"))["conteudo"])
         for epigrafe in ("2 de dezemrbo de 2026", "1º de dezemrbo de 2025", "1º de agsoto de 2026", "31 de abril de 2026"):
             with self.assertRaisesRegex(sp.Retido, "data inválida na epígrafe"):
                 montar(CORPO.replace("1º de DEZembro de 2026", epigrafe))
+
+    def test_ano_mal_digitado_vale_o_do_titulo_confirmado_pelo_fecho(self):
+        corpo = CORPO.replace("1º de DEZembro de 2026", "1º de dezembro de 20226")
+        ato = montar(corpo)
+        self.assertIn('\ndata: "2026-12-01"', ato["conteudo"])
+        self.assertIn("a epígrafe traz o ano como '20226'; a data deste arquivo é a do título do catálogo e do fecho", ato["conteudo"])
+        for antes, depois in (("aos 1º de dezembro de 2026", "aos 2 de dezembro de 2026"), ("1º de dezembro de 20226", "2 de dezembro de 20226")):
+            with self.assertRaisesRegex(sp.Retido, "data inválida na epígrafe"):
+                montar(corpo.replace(antes, depois))
 
     def test_epigrafe_de_outro_ato_retem(self):
         for antes, depois in (("DECRETO nº 65.763", "DECRETO nº 65.673"), ("DECRETO nº 65.763", "LEI nº 65.763"), ("DECRETO nº 65.763, de", "Norma de")):
@@ -297,6 +318,14 @@ class Anexos(unittest.TestCase):
         self.assertIn("TEXTO DO ANEXO\n", ato["conteudo"])
         self.assertIn("\nanexos_transcritos: ", ato["conteudo"])
         self.assertIsNone(ato["pendencia"])
+
+    def test_copia_do_mesmo_arquivo_no_portal_nao_repete_a_transcricao(self):
+        item = f'<li class="item"><a href="/leis/{SLUG}/anexo/66a7/Anexo.pdf" target="_blank">Anexo.pdf (1 MB)</a></li>'
+        with patch.object(sp, "conferir_visuais_pdf", lambda b: ""), patch.object(sp, "extrair_camada_textual", lambda b: ("TEXTO DO ANEXO\n", "")):
+            ato = montar(CORPO + ANEXO_NO_DOC, baixar=lambda url: (200, b"%PDF-1.6"), anexos=item)
+        self.assertEqual(ato["conteudo"].count("TEXTO DO ANEXO"), 1)
+        self.assertIn(": o mesmo arquivo, byte a byte, do documento nº 161503676 do Diário Oficial da Cidade, transcrito acima.", ato["conteudo"])
+        self.assertIn('\nanexos_transcritos: "2 em PDF', ato["conteudo"])
 
     def test_anexo_nao_entregue_retem(self):
         for resposta in ((404, b""), (200, b"")):
