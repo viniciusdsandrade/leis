@@ -48,7 +48,7 @@ A `constituicao.md` na raiz: texto vigente, do Planalto.
 | PB | 17585 | sim | 14610 | 403 | 62 | 2509 | 5117 | sem arquivo: 95; erro: 4; PDF sem texto legível (nem por OCR): 4 |
 | PE | 50387 | sim | 12679 | 499 | 73 | 37135 | 0 | erro: 392 |
 | PI | 6948 | sim | 5367 | 303 | 72 | 1205 | 3622 | sem arquivo: 275; erro: 2 |
-| PR | 86741 | sim | 23791 | 287 | 59 | 62603 | 0 | anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferê: 3999; anexo em PDF sem transcrição fiel: inventário visual do PDF inconclusi: 232; anexo em PDF sem transcrição fiel: camada textual insuficiente; exige : 29 |
+| PR | 125091 | sim | 24478 | 307 | 61 | 100244 | 0 | anexo vazio: a fonte respondeu sem conteúdo: 10; epígrafe com data posterior à publicação e de ano diferente do fecho: 6; texto vazio: 2 |
 | RJ | 1335 | sim | 1334 | 0 | 0 | 0 | 0 |  |
 | RN | 5414 | sim | 4518 | 814 | 0 | 81 | 636 | HTTP 404: 2482; erro: 346 |
 | RO | 12365 | sim | 6493 | 1350 | 180 | 4340 | 7428 | sem arquivo: 57; PDF sem texto legível (nem por OCR): 2 |
@@ -59,4 +59,4 @@ A `constituicao.md` na raiz: texto vigente, do Planalto.
 | SP | 174007 | sim | 35166 | 1421 | 118 | 137293 | 1 | erro: 787; documento vazio: 645; sem link de texto: 167 |
 | TO | 3562 | sim | 3274 | 91 | 19 | 177 | 172 | sem arquivo: 242 |
 
-**Total: 1.076.198 normas em Markdown.**
+**Total: 1.114.548 normas em Markdown.**
