@@ -5,6 +5,7 @@
 # tinycss2, pdfplumber), e test_congelar_agregado_ta_qa_20261027.py, que fixa o hash de
 # baixar_organicas_sapl.py da entrega de 27/10/2026 e falha a cada mudança nele.
 test_anexos_sapl.py
+test_auditar.py
 test_auditar_cache_dou.py
 test_auditar_cache_rfb.py
 test_auditar_lotes_sapl.py
@@ -25,6 +26,7 @@ test_cmbh_sil.py
 test_cmrj.py
 test_colisoes_lote_municipal.py
 test_colunas_sapl.py
+test_comum_decodificar.py
 test_contexto_completo_ta.py
 test_continuacao_indice_ta_coerente_20261027.py
 test_data_captura_ta.py
