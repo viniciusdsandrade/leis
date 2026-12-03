@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import RAIZ_ESTADUAIS, html_para_md, yaml_str  # noqa: E402
 from pe_fidelidade_visivel import assinatura_numerica, texto_visivel_html, texto_visivel_markdown  # noqa: E402
-from tachado import classes_tachadas, marcado_na_fonte, so_letras, tachado_do_markdown  # noqa: E402
+from tachado import marcado_na_fonte, so_letras, tachado_do_markdown, tachado_explicito, tachado_que_aparece  # noqa: E402
 
 REGISTRO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados", "pendencias-integralidade-publicadas.json")
 COMENTARIO = re.compile(r"<!--.*?-->", re.S)
@@ -35,6 +35,11 @@ TACHADO_DEPOIS = re.compile(rf"^{FECHA}\s*{ABRE}<(?:s|strike|del)\b", re.I)
 TABELA = re.compile(r"<table\b(?:(?!<table\b).)*?</table>", re.S | re.I)
 LINHA = re.compile(r"<tr\b.*?</tr>", re.S | re.I)
 CELULA = re.compile(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", re.S | re.I)
+MARCA_DE_TABELA = re.compile(r"</?(?:table|tbody|thead|tfoot|caption|tr|t[dh])\b[^>]*>", re.I)
+LISTA = re.compile(r"<(/?)(ol|ul|li)\b([^>]*)>", re.I)
+ESTILO_DA_LISTA = re.compile(r"list-style(?:-type)?\s*:\s*([a-z-]+)", re.I)
+TIPO_DA_LISTA = re.compile(r"""\btype\s*=\s*["']?([aAiI1])\b""")
+COMECO_DA_LISTA = re.compile(r"""\b(?:start|value)\s*=\s*["']?(\d+)""", re.I)
 TITULO = re.compile(r"(?m)^(#+ .*)$")
 PRIMEIRO_ARTIGO = re.compile(r"(?mi)^[*~_\s]*Art(?:igo)?s?\.?\s*(?:1\b|1[º°o]|[úu]nico)")
 NOTAS_REFEITAS = 40  # palavras que podem sair das notas de cabeçalho
@@ -68,6 +73,8 @@ def desmontar(html):
                 guardadas.append(m[0])
                 return f"\ue000{len(guardadas) - 1}\ue001"
             partes += cheias
+        if texto_visivel_html(" ".join(partes)) != texto_visivel_html(m[0]):  # há texto fora das células: saem só as marcas
+            return "<div>" + MARCA_DE_TABELA.sub("</div><div>", m[0]) + "</div>"
         return "<div>" + "</div><div>".join(partes) + "</div>"
 
     anterior = None
@@ -79,7 +86,8 @@ def desmontar(html):
 
 
 def proteger(html):
-    """Fora das tabelas, o sinal que o Markdown leria como tabela, código ou fio ("|", "`" e a linha de traços) vira marca."""
+    """Fora das tabelas, o sinal que o Markdown leria como tabela, código, ênfase ou fio ("|", "`", "*" e a linha de traços) vira
+    marca."""
     saida, tabelas = [], 0
     for m in re.finditer(r"<(/?)([a-zA-Z0-9]+)[^>]*>|<[^>]*>|[^<]+", html):
         if m[2]:
@@ -88,7 +96,7 @@ def proteger(html):
         elif m[0][0] == "<" or tabelas > 0:
             saida.append(m[0])
         else:
-            saida.append(re.sub(r"^(\s*)-(?=--)", "\\1\ue012", m[0]).replace("|", "\ue010").replace("`", "\ue011"))
+            saida.append(re.sub(r"^(\s*)-(?=--)", "\\1\ue012", m[0]).replace("|", "\ue010").replace("`", "\ue011").replace("*", "\ue013"))
     return "".join(saida)
 
 
@@ -104,7 +112,56 @@ def tentativas(html):
 
 
 def desproteger(md):
-    return md.replace("\ue010", "\\|").replace("\ue011", "\\`").replace("\ue012", "\\-")
+    return md.replace("\ue010", "\\|").replace("\ue011", "\\`").replace("\ue012", "\\-").replace("\ue013", "\\*")
+
+
+def marcador(n, tipo):
+    """O número, a letra ou o algarismo romano que o navegador põe no item de ordem `n` da lista."""
+    if tipo in ("a", "A") or tipo.endswith(("-alpha", "-latin")):
+        texto = ""
+        while n:
+            n, resto = divmod(n - 1, 26)
+            texto = chr(97 + resto) + texto
+    elif tipo in ("i", "I") or tipo.endswith("-roman"):
+        texto = ""
+        for valor, sinal in zip((1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1), "m cm d cd c xc l xl x ix v iv i".split()):
+            texto += sinal * (n // valor)
+            n %= valor
+    else:
+        return str(n)
+    return texto.upper() if tipo in ("A", "I") or tipo.startswith("upper-") else texto
+
+
+def enumerar(html):
+    """As listas numeradas viram parágrafos com a marca que o navegador põe, que não está no texto da página; o item vazio perde a dele."""
+    saida, pilha, fim = [], [], 0
+    achados = list(LISTA.finditer(html))
+    for k, m in enumerate(achados):
+        saida.append(html[fim : m.start()])
+        fim = m.end()
+        fecha, nome, atributos = m[1], m[2].lower(), m[3]
+        marca = m[0]
+        if nome != "li":
+            if not fecha:
+                estilo, comeco = ESTILO_DA_LISTA.search(atributos), COMECO_DA_LISTA.search(atributos)
+                tipo = TIPO_DA_LISTA.search(atributos)
+                pilha.append([nome, estilo[1].lower() if estilo else tipo[1] if tipo else "decimal", int(comeco[1]) - 1 if comeco else 0])
+                marca = "<div>" if nome == "ol" else m[0]
+            elif pilha:
+                marca = "</div>" if pilha.pop()[0] == "ol" else m[0]
+        elif pilha and pilha[-1][0] == "ol":
+            if fecha:
+                marca = "</div>"
+            else:
+                lista = pilha[-1]
+                valor, estilo = COMECO_DA_LISTA.search(atributos), ESTILO_DA_LISTA.search(atributos)
+                lista[2] = int(valor[1]) if valor else lista[2] + 1
+                tipo = estilo[1].lower() if estilo else lista[1]
+                miolo = html[fim : achados[k + 1].start()] if k + 1 < len(achados) else html[fim:]
+                vazio = not re.sub(r"<[^>]*>|&nbsp;|\s", "", miolo)
+                marca = "<div>" + ("" if vazio or tipo == "none" else marcador(lista[2], tipo) + ". ")
+        saida.append(marca)
+    return "".join(saida) + html[fim:]
 
 
 def mesmo_texto(html, md):
@@ -124,6 +181,10 @@ def converter(html, diagramacao=False, aceitos=()):
 
     `diagramacao`: as tabelas sem dados viram parágrafos. `aceitos`: marcações da lista NAO_REPRESENTADO que a fonte usa sem
     que o texto dependa delas. As imagens saem: quem chama decide antes o que fazer com elas."""
+    try:
+        html = tachado_explicito(html)
+    except ValueError as e:
+        raise Retida(str(e)) from e
     html = sem_ordinal_tachado(IMAGEM.sub("", COMENTARIO.sub("", html)))
     if len(re.findall(r"<table\b", html, re.I)) > len(re.findall(r"</table\b", html, re.I)):
         html = TABELA_SEM_LINHA.sub("", html)  # a marca solta, que nada abre
@@ -136,9 +197,6 @@ def converter(html, diagramacao=False, aceitos=()):
     tachado, escondido = marcado_na_fonte(html)
     if escondido:
         raise Retida("trecho oculto na página: " + escondido[:60])
-    usadas = {c for m in re.findall(r"""\bclass\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", corpo, re.I) for c in " ".join(m).split()}
-    if usadas & classes_tachadas(html):
-        raise Retida("tachado por classe de CSS")
     fonte = desmontar(html) if diagramacao else html
     for fragmento in tentativas(fonte):
         try:
@@ -153,7 +211,7 @@ def converter(html, diagramacao=False, aceitos=()):
         raise Retida("o alcance do tachado difere do da página")
     if len(so_letras(md)) < 40:
         raise Retida("texto vazio")
-    return md.strip()
+    return tachado_que_aparece(md).strip()
 
 
 # ------------------------------------------------------------------------------------------------- arquivo publicado
@@ -198,7 +256,7 @@ def do_primeiro_artigo(md):
 def sem_forma(md):
     """O texto com o tachado, os ordinais, os expoentes e os títulos, sem o que só faz a tabela, o negrito e o espaço."""
     sem_fio = re.sub(r"^\|[ :|-]+\|$", "", md, flags=re.M)
-    return re.sub(r"[\s|*\\]+", "", htmllib.unescape(re.sub(r"<(?!/?su[bp]>)[^>]+>", "", sem_fio)))
+    return re.sub(r"[\s|*\\]+", "", htmllib.unescape(re.sub(r"<(?!/?(?:su[bp]|del)>)[^>]+>", "", sem_fio)))
 
 
 def comparar(antigo, novo):

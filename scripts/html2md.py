@@ -21,12 +21,18 @@ HEADINGS = [
 ]
 
 
+NEGRITO = re.compile(r"(?:^|;)font-weight:(?:bold|700)")
+ITALICO = re.compile(r"(?:^|;)font-style:italic")
+TACHADO = re.compile(r"(?:^|;)text-decoration(?:-line)?:[^;]*line-through")
+
+
 def style_flags(attrs):
-    style = (dict(attrs).get("style") or "").replace(" ", "").lower()
+    # só a propriedade que a página mostra: "mso-bidi-font-weight:bold" e "text-line-through:none" são do Word
+    style = re.sub(r"\s+", "", dict(attrs).get("style") or "").lower()
     return {
-        "b": "font-weight:bold" in style or "font-weight:700" in style,
-        "i": "font-style:italic" in style,
-        "s": "line-through" in style,
+        "b": bool(NEGRITO.search(style)),
+        "i": bool(ITALICO.search(style)),
+        "s": bool(TACHADO.search(style)),
         "center": "text-align:center" in style,
     }
 
@@ -343,7 +349,8 @@ def convert(html_text, *, exclude_struck=False):
             title = plain
             if re.fullmatch(r"\S+( \S+)? [IVXLC]+(-[A-Z])?|PARTE (GERAL|ESPECIAL)", plain, re.I) and i + 1 < len(blocks):
                 nk, nc, _ = blocks[i + 1]
-                if nk != "table" and looks_like_name(strip_md(nc)):
+                # o nome revogado não é o do título: o que vale vem depois dele
+                if nk != "table" and looks_like_name(strip_md(nc)) and not nc.startswith("~~"):
                     title = f"{plain} — {strip_md(nc)}"
                     i += 1
             out.append(f"{'#' * lvl} {title}")

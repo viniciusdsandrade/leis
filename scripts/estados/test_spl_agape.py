@@ -104,6 +104,20 @@ class TestTexto(unittest.TestCase):
         md = self.converter(documento(TEXTO + "<table><tr><td>Cargo</td><td>Vagas</td></tr><tr><td>Agente</td><td>3</td></tr></table>"))
         self.assertIn("<table", md)
 
+    def test_classe_da_folha_de_estilo_do_word_tacha(self):
+        folha = "<!-- p.velho {text-decoration:line-through} -->"
+        md = self.converter(documento(TEXTO + "<p class=velho>Art. 2º Esta Lei vigora em 30 dias.</p>", folha))
+        self.assertIn("~~Art. 2º Esta Lei vigora em 30 dias.~~", md.replace("**", ""))
+
+    def test_redacao_vigente_que_o_word_marca_como_nao_tachada(self):
+        velha, nova = "Art. 2º Esta Lei vigora em 30 dias.", "Art. 2º Esta Lei vigora em 60 dias. (Redação dada pela Lei nº 2)"
+        html = documento(TEXTO + f"<p class=velho><span style='text-line-through:none'>Art. </span>{velha[5:]}</p><p class=velho><b>"
+                         f"<span style='font-size:9pt;text-decoration:none;text-line-through:none'>{nova}</span></b></p>", "<!-- .velho {text-decoration:line-through} -->")
+        self.assertIn(f"~~{nova}~~", self.converter(html).replace("**", ""))
+        md = spl.converter(html, URL, lambda endereco: None, [], True).replace("**", "")
+        self.assertIn("\n" + nova, md)
+        self.assertIn("Art. ~~2º Esta Lei vigora em 30 dias.~~", md)
+
     def test_redacao_anterior_fica_tachada(self):
         md = self.converter(documento(TEXTO + "<p><s>Art. 2º Esta Lei vigora em 30 dias.</s> (Revogado)</p>"))
         self.assertIn("~~Art. 2º Esta Lei vigora em 30 dias.~~ (Revogado)", md.replace("**", ""))
@@ -115,7 +129,7 @@ class TestTexto(unittest.TestCase):
             self.retida(documento(TEXTO + f"<p>valor{controle}entre</p>"), "decodificação")
         self.retida(documento(TEXTO + "<ol><li>um</li></ol>"), "ol")
         self.retida(documento(TEXTO + "<p style='display: none'>oculto</p>"), "oculto")
-        self.retida(documento(TEXTO + "<p class='velho'>antes</p>", ".velho, p.x {text-decoration: line-through}"), "classe de CSS")
+        self.retida(documento(TEXTO + "<p class='velho'>antes</p>", "div p.velho {text-decoration: line-through}"), "classe de CSS")
         self.retida(documento("<p>LEI Nº 1.234</p>"), "texto vazio")
 
     def test_imagem_do_ato_vai_para_a_lista(self):
@@ -123,6 +137,28 @@ class TestTexto(unittest.TestCase):
         html = documento("<img src='image001.jpg'>" + TEXTO + "<img src='mapa.png'><img src='mapa.png'>")
         self.assertIn("Art. 1º", spl.converter(html, URL, lambda endereco: None, imagens))  # o brasão que falta abre a página
         self.assertEqual([i.rsplit("/", 1)[-1] for i in imagens], ["mapa.png"])
+
+    def test_brasao_grande_depois_do_texto_esta_no_lugar_de_um_anexo(self):
+        for onde, tamanho, esperado in (("fim", "width=597 height=558", 1), ("fim", "style='width:447.75pt;height:300pt'", 1),
+                                        ("fim", "width=74 height=74", 0), ("fim", "", 0), ("comeco", "width=597 height=558", 0)):
+            img, imagens = f"<img {tamanho} src='image001.jpg'>", []
+            spl.converter(documento(img + TEXTO if onde == "comeco" else TEXTO + img), URL, lambda endereco: BRASAO, imagens)
+            self.assertEqual(len(imagens), esperado, (onde, tamanho))
+
+    def test_fio_e_ponto_nao_sao_conteudo(self):
+        for tamanho, esperado in (("width=600 height=2", 0), ("style='width:1.5pt;height:1.5pt'", 0), ("width='100%' height=30", 1),
+                                  ("width=50 height=50 style='border-width:0'", 1)):
+            imagens = []
+            spl.converter(documento(TEXTO + f"<img {tamanho} src='image002.gif'>"), URL, lambda endereco: "0" * 64, imagens)
+            self.assertEqual(len(imagens), esperado, tamanho)
+
+    def test_quadro_so_em_vml_depois_do_texto_e_conteudo(self):
+        vml = "<v:shape style='width:450pt;height:255pt'><v:imagedata src='image001.wmz'/></v:shape>"
+        for corpo, esperado in ((TEXTO + vml, ["image001.wmz"]), (vml + TEXTO, []), (TEXTO + vml + "<img src='image002.gif' width=600>", ["image002.gif"]),
+                                (TEXTO + f"<!--[if gte vml 1]>{vml}<![endif]--><img src='image002.gif'>", ["image002.gif"])):
+            imagens = []
+            spl.converter(documento(corpo), URL, lambda endereco: "0" * 64, imagens)
+            self.assertEqual([i.rsplit("/", 1)[-1] for i in imagens], esperado)
 
     def test_pdf_com_imagem_desconhecida_ou_arquivo_que_nao_e_do_word(self):
         lido = ("Markdown", "x" * 90 + "\fAnexo\f")
@@ -146,6 +182,9 @@ class TestTexto(unittest.TestCase):
             self.assertTrue(spl.epigrafe_de(linha, it, spl.RESOLUCAO))
         with self.assertRaises(spl.Retida):
             spl.epigrafe_de("RESOLUÇÃO Nº 10.144, DE 2024", it, spl.RESOLUCAO)
+        for vazia in ("(\\*)", "\xad", "**"):  # a linha que se reduz a nada não é a epígrafe
+            with self.assertRaises(spl.Retida):
+                spl.epigrafe_de(vazia + "\n\nRESOLUÇÃO Nº 10.144, DE 2024", it, spl.RESOLUCAO)
 
     def test_brasao_embutido_e_brasao_que_o_site_nao_tem(self):
         html = documento(TEXTO + "<img src='data:image/png;base64,YnJhc8Ojbw=='>")
@@ -181,6 +220,33 @@ class TestTexto(unittest.TestCase):
 
 
 class TestIdentidade(unittest.TestCase):
+    def test_texto_de_outra_norma_nao_muda_a_ementa(self):
+        fonte, corpo = spl.Fonte("ES"), "LEI Nº 1.234, DE 5 DE MARÇO DE 1990\n\nCria o Parque Estadual da Serra.\n\nArt. 1º Fica criado o Parque Estadual da Serra."
+        lei = {**LEI, "ementa": "Declara de utilidade pública a Associação Monte Sinai."}
+        fonte.texto = lambda *a: (URL, b"", "text/html")
+        with mock.patch.object(spl, "converter", lambda *a: corpo):
+            meta = dict(spl.montar(fonte, lei)[3])
+            self.assertEqual(meta["ementa_na_fonte"], lei["ementa"])
+            with mock.patch.dict(spl.CONFERIDAS["ES"], {"7": {"texto_de_outra": "Lei nº 1.235/1990 (código 8)"}}):
+                meta = dict(spl.montar(fonte, lei)[3])
+        self.assertEqual((meta["ementa"], meta.get("ementa_na_fonte")), (lei["ementa"], None))
+        self.assertIn("Lei nº 1.235/1990 (código 8)", meta["observacao_fonte"])
+
+    def test_ementa_da_listagem_que_so_e_mais_especifica_fica(self):
+        propria = "Abre crédito suplementar para o fim que especifica."
+        for ementa, fica in (("Abre Crédito Suplementar no valor de R$ 40.000,00 em favor da Secretaria da Agricultura.", True),
+                             ("Encaminho o projeto que abre crédito suplementar em favor da Secretaria.", False),
+                             ("Abre Crédito Suplementar em favor da Secretaria. * Ver Decreto nº 1.", False),
+                             ("Autoriza a doação de imóvel à Prefeitura de Serra.", False)):
+            self.assertEqual(spl.mais_especifica(ementa, propria), fica, ementa)
+
+    def test_ementa_do_texto_sem_a_redacao_tachada_e_sem_as_notas(self):
+        corpo = ("LEI Nº 1.234, DE 1990\n\n(Norma revogada pela Lei nº 5, de 1999\n\n~~Institui a Comenda A.~~\n\n"
+                 "Institui a Comenda B. (Redação dada pela Lei nº 9)\n\nO GOVERNADOR DO ESTADO\n\nArt. 1º Fica instituída.")
+        self.assertEqual(spl.ementa_do_texto(corpo, "LEI Nº 1.234, DE 1990"), "Institui a Comenda B.")
+        corpo = "LEI Nº 1.234, DE 1990\n\n~~Institui a Comenda A.~~\n\n~~O GOVERNADOR DO ESTADO~~\n\n~~Art. 1º Fica instituída.~~"
+        self.assertEqual(spl.ementa_do_texto(corpo, "LEI Nº 1.234, DE 1990"), "Institui a Comenda A.")
+
     def test_epigrafe_da_propria_norma(self):
         comeco = spl.CONFIG["ES"]["tipos"]["3"][3]
         md = "# t\n\nrevogada pela LEI Nº 9.621, DE 2025\n\n~~**LEI Nº 1.234, DE 5 DE MARÇO DE 1990**~~\n\nArt. 1º"
@@ -219,10 +285,12 @@ class TestIdentidade(unittest.TestCase):
         self.assertEqual(spl.data_do_fecho(corpo, "1971-12-02"), "1971-11-29")
         self.assertEqual(spl.data_do_fecho(corpo, "1972-12-02"), "")
         self.assertEqual(spl.data_do_fecho("Vitória, 31 de fevereiro de 1971.", "1971-03-02"), "")
+        corpo = "Palácio Anchieta, em Vitória, 17 de janeiro de 1955.\n\nPublique-se.\n\nVitória, em 22 de janeiro de 1955."
+        self.assertEqual(spl.data_do_fecho(corpo, "1955-01-22"), "1955-01-17")
 
     def test_ano_que_a_listagem_erra_so_vale_se_o_fecho_confirma_a_epigrafe(self):
         epigrafe = "LEI Nº 1.234, DE 22 DE NOVEMBRO DE 1988\n\nArt. 1º Fica denominada Escola a escola da sede.\n\n"
-        for fecho, ano in (("Vitória, 22 de novembro de 1988.", "1988"), ("Vitória, 5 de março de 1990.", None)):
+        for fecho, ano in (("Vitória, 22 de novembro de 1988.", "1988"), ("Vitória, 7 de maio de 1992.", None)):
             fonte, gravados = spl.Fonte("ES"), []
             fonte.texto = lambda *a: (URL, b"", "text/html")
             with mock.patch.object(spl, "converter", lambda *a: epigrafe + fecho), mock.patch.object(spl, "gravar", lambda *a: gravados.append(a)):
@@ -235,6 +303,68 @@ class TestIdentidade(unittest.TestCase):
                 else:
                     with self.assertRaises(spl.Retida):
                         spl.processar(fonte, LEI)
+
+    def test_assinada_num_ano_e_publicada_meses_depois_fica_no_ano_da_listagem(self):
+        lei = {**LEI, "numero": "2848", "ano": "1974", "data": "11/05/1974"}
+        corpo = "LEI Nº 2.848, DE 28 DE DEZEMBRO DE 1973\n\nArt. 1º Fica aberto o crédito."
+        fonte = spl.Fonte("ES")
+        fonte.texto = lambda *a: (URL, b"", "text/html")
+        with mock.patch.object(spl, "converter", lambda *a: corpo):
+            md, _, _, meta, titulo, _, _ = spl.montar(fonte, lei)
+        self.assertTrue(md.endswith("/leis-ordinarias/1974/lei-2848-1974-id7.md"), md)
+        self.assertEqual((dict(meta)["data"], dict(meta)["data_na_fonte"], titulo), ("1973-12-28", "1974-05-11", "Lei Ordinária nº 2848/1974"))
+        # o mesmo dia e mês em anos seguidos é erro de digitação: só o texto conferido à mão diz de quem
+        self.assertFalse(spl.publicada_no_ano_seguinte("1996-01-07", "1997-01-07"))
+        corpo = "LEI Nº 2.848, DE 11 DE MAIO DE 1973\n\nArt. 1º Fica aberto o crédito."
+        with mock.patch.object(spl, "converter", lambda *a: corpo):
+            with self.assertRaises(spl.Retida):
+                spl.montar(fonte, lei)
+            with mock.patch.dict(spl.CONFERIDAS["ES"], {"7": {"ano_do_texto_errado": True}}):
+                md, _, _, meta, _, _, _ = spl.montar(fonte, lei)
+        self.assertEqual((dict(meta)["data"], dict(meta).get("data_na_fonte")), ("1974-05-11", None))
+        self.assertIn("1973-05-11", dict(meta)["observacao_fonte"])
+
+    def test_fecho_e_listagem_contra_a_epigrafe(self):
+        fonte = spl.Fonte("ES")
+        fonte.texto = lambda *a: (URL, b"", "text/html")
+        corpo = "LEI Nº 1.234, DE 5 DE FEVEREIRO DE 1990\n\nArt. 1º Fica aberto o crédito.\n\nPalácio Anchieta, em Vitória, {} de março de 1990."
+        for dia, data, observada in (("5", "1990-03-05", True), ("4", "1990-02-05", False)):
+            with mock.patch.object(spl, "converter", lambda *a: corpo.format(dia)):
+                meta = dict(spl.montar(fonte, LEI)[3])
+            self.assertEqual((meta["data"], "1990-02-05" in meta.get("observacao_fonte", "")), (data, observada))
+
+    def test_excecoes_conferidas_a_mao(self):
+        texto = "\n\nArt. 1º Fica aberto o crédito.\n\nVitória, em 5 de março de 1990."
+        fonte = spl.Fonte("ES")
+        fonte.texto = lambda *a: (URL, b"", "text/html")
+
+        def montar(corpo, conferida):
+            with mock.patch.object(spl, "converter", lambda *a: corpo + texto), mock.patch.dict(spl.CONFERIDAS["ES"], {"7": conferida} if conferida else {}):
+                return dict(spl.montar(fonte, LEI)[3])
+
+        # a epígrafe com erro de digitação só entra como foi conferida
+        torta = "LEI Nº 1.2334, DE 5 DE MARÇO DE 1990"
+        with self.assertRaises(spl.Retida):
+            montar(torta, {})
+        with self.assertRaises(spl.Retida):
+            montar(torta, {"epigrafe": "LEI Nº 1.2335, DE 5 DE MARÇO DE 1990"})
+        self.assertEqual(montar(torta, {"epigrafe": torta})["data"], "1990-03-05")
+        # sem epígrafe, com a data e a observação conferidas
+        meta = montar("O GOVERNADOR faz saber:", {"sem_epigrafe": True, "data": "1990-03-06", "observacao": "Sem epígrafe."})
+        self.assertEqual((meta["data"], meta["data_na_fonte"], meta["observacao_fonte"]), ("1990-03-06", "1990-03-05", "Sem epígrafe."))
+
+    def test_excecoes_da_listagem_valem_so_na_sua_uf(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(spl.CONFERIDAS["ES"], {"7": {"numero": "1235", "ano": "1991", "epigrafe": "x"}}):
+            for uf, esperado in (("ES", ("1235", "1991")), ("SE", ("1234", "1990"))):
+                fonte = spl.Fonte(uf, so_cache=True)
+                fonte.pasta = os.path.join(d, uf)
+                fonte.especies = lambda relistar=False: {"3": (1, ["1990"])}
+                os.makedirs(os.path.join(fonte.pasta, "listagem"))
+                with open(os.path.join(fonte.pasta, "listagem", "3-1990.json"), "w", encoding="utf-8") as f:
+                    json.dump([LEI], f)
+                (item,), faltou = fonte.indice(["3"])
+                self.assertEqual(((item["numero"], item["ano"]), item["ano_na_lista"], faltou), (esperado, "1990", []))
+                self.assertNotIn("epigrafe", item)
 
     def test_ementa_de_outra_norma(self):
         corpo = ("**RESOLUÇÃO Nº 4.199, DE 30 DE NOVEMBRO DE 2015.**\n\n(Vide Resolução nº 1)\n\nConcede Comenda “Augusto Ruschi” a ANDRÉ RUSCHI, conce-\ndendo o "
@@ -277,6 +407,77 @@ class TestIdentidade(unittest.TestCase):
         for muda in ({"situacao": "Não Emitida. Falha de Sequência."}, {"numero": ""}):
             with self.assertRaises(spl.Retida):
                 spl.processar(fonte, {**LEI, **muda})
+
+
+class TestReleitura(unittest.TestCase):
+    EPIGRAFE, FECHO = "LEI Nº 1.234, DE 22 DE FEVEREIRO DE 1990", "Vitória, 22 de fevereiro de 1990."
+    ARTIGO = "~~**Art. 1º** Fica denominada Escola Estadual a escola da sede do município, com as turmas que hoje tem.~~"
+
+    def reler(self, corpo_gravado, corpo_da_pagina, **campos):
+        fonte = spl.Fonte("ES")
+        fonte.baixar = lambda url, arquivo: (200, b"<p>", "text/html")
+        meta = {"titulo": "Lei Ordinária nº 1234/1990", "uf": "ES", "tipo": "Lei Ordinária", "numero": "1234", "data": "1990-02-22", "ementa": LEI["ementa"],
+                "situacao": LEI["situacao"], "revogada": False, "versao_texto": spl.VERSAO_HTML, "fonte": f"{fonte.base}/legislacao/norma.aspx?id=7",
+                "arquivo": URL, "data_na_fonte": "1990-03-05", **campos}
+        with tempfile.TemporaryDirectory() as pasta:
+            caminho = os.path.join(pasta, "lei-1234-1990-id7.md")
+            with open(caminho, "w", encoding="utf-8") as f:
+                f.write("\n".join(["---", *spl.cabecalho(list(meta.items())), "baixado_em: 2026-10-13", "---", ""]) + f"# {meta['titulo']}\n\n{corpo_gravado}")
+            with mock.patch.object(spl, "converter", lambda *a: corpo_da_pagina), mock.patch.object(spl, "caminhos", lambda *a: (caminho, "")):
+                return spl.reler_norma(fonte, LEI, caminho, "2026-12-03")
+
+    def test_texto_que_faltava_entra(self):
+        inteiro = f"{self.EPIGRAFE}\n\n{self.ARTIGO}\n\n{self.FECHO}"
+        situacao, _, novo, _ = self.reler(f"{self.EPIGRAFE}\n\n{self.FECHO}", inteiro)
+        self.assertEqual(situacao, "com texto novo")
+        self.assertIn(self.ARTIGO, novo)
+        self.assertIn("\nbaixado_em: 2026-12-03\n", novo)
+
+    def test_pagina_sem_o_texto_gravado_nao_muda_o_arquivo(self):
+        situacao, _, novo, _ = self.reler(f"{self.EPIGRAFE}\n\n{self.ARTIGO}\n\n{self.FECHO}", f"{self.EPIGRAFE}\n\n{self.FECHO}")
+        self.assertRegex(situacao, "a página não traz")
+        self.assertIsNone(novo)
+
+    def test_texto_igual_so_muda_o_cabecalho_que_difere(self):
+        texto = f"{self.EPIGRAFE}\n\n{self.ARTIGO}\n\n{self.FECHO}"
+        self.assertEqual(self.reler(texto, texto)[0::2], ("igual", None))
+        situacao, _, novo, _ = self.reler(texto, texto, data="1990-03-05")
+        self.assertEqual(situacao, "só o cabeçalho")
+        self.assertIn("\ndata: 1990-02-22\n", novo)
+
+    def test_texto_de_outra_norma_fica_retido(self):
+        self.assertRegex(self.reler("x", "RESOLUÇÃO Nº 5.107, DE 2 DE MAIO DE 2017")[0], "retida: epígrafe")
+
+    def test_norma_com_imagem_que_muda_de_pasta_deixa_o_caminho_antigo_do_manifesto(self):
+        def linha(path, cod):
+            return {"path": path, "fonte": f"https://www3.al.es.gov.br/legislacao/norma.aspx?id={cod}", "estado": "conteudo_visual_sem_transcricao"}
+
+        velha, outra = linha("estaduais/ES/resolucoes/1982/res-1372-1982-id7.md", 7), linha("estaduais/ES/resolucoes/1982/res-1373-1982-id8.md", 8)
+        nova = linha("estaduais/ES/resolucoes/1983/res-1372-1983-id7.md", 7)
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(spl, "RAIZ_ESTADUAIS", raiz), \
+                mock.patch.object(spl.releitura, "registrar") as registrar:
+            os.makedirs(os.path.join(raiz, "ES"))
+            with open(os.path.join(raiz, "ES", "_anexos_pendentes.jsonl"), "w", encoding="utf-8") as f:
+                f.writelines(json.dumps(d) + "\n" for d in (velha, outra))
+            spl.registrar_imagens("ES", [nova])
+            self.assertEqual(registrar.call_args[0][0], [outra, nova])
+            spl.registrar_imagens("ES", [], {outra["fonte"]})  # a norma lida agora já não tem imagem
+            self.assertEqual(registrar.call_args[0][0], [velha])
+
+    def test_releitura_interrompida_registra_as_imagens_do_que_gravou(self):
+        normas = [{**LEI, "cod": "7"}, {**LEI, "cod": "8"}]
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(spl, "RAIZ_ESTADUAIS", raiz), mock.patch.object(spl, "registrar_imagens") as registrar, \
+                mock.patch.object(spl, "reler_norma") as ler:
+            pasta = os.path.join(raiz, "ES", "leis-ordinarias", "1990")
+            os.makedirs(pasta)
+            for norma in normas:
+                with open(os.path.join(pasta, f"lei-1234-1990-id{norma['cod']}.md"), "w", encoding="utf-8") as f:
+                    f.write("---\nbaixado_em: 2026-10-01\n---\n")
+            ler.side_effect = [("só a forma", os.path.join(pasta, "lei-1234-1990-id7.md"), "---\nnovo\n", {"fonte": "f7"}), KeyboardInterrupt]
+            with self.assertRaises(KeyboardInterrupt):
+                spl.reler(spl.Fonte("ES"), normas, "2026-12-03", True)
+        registrar.assert_called_once()
+        self.assertEqual(registrar.call_args[0][1], [{"fonte": "f7"}])
 
 
 class TestFonte(unittest.TestCase):
