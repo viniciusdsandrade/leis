@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 31 - 2, de 1990"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "31 - 2"
-data: ""
+data: 1990-06-01
 ano: "1990"
 ementa: "EXONERAR, a pedido, a partir de 01 de junho de 1990, o Sr. JOÃO BATISTA FERREIRA JÚNIOR, do cargo de provimento efetivo de \"Assistente Legislativo D\" - PL.AL.608.11, do Quadro Geral de Pessoal da Assembléia Legislativa do Pará, nos termos do Artigo 75, item I, da Lei nº 749, de 24 de dezembro de 1953. * Numeração repetida, porém os assuntos publicados são distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

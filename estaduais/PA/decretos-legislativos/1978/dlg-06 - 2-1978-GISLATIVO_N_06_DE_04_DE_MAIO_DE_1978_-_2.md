@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 06 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "06 - 2"
-data: ""
+data: 1978-05-04
 ano: "1978"
 ementa: "Concede Título Honorífico de “Honra ao Mérito” ao Maestro Manoel Pinto Guiães de Barros. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

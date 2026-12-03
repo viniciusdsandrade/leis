@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 18, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "18"
-data: ""
+data: 1978-03-01
 ano: "1978"
 ementa: "EXONERAR, a pedido, ANTONIO LOPES DO NASCIMENTO, do cargo de “Auxiliar de Portaria”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, a partir de 1º/03/1978."
 versao_texto: "PDF do Banco de Leis da ALEPA"

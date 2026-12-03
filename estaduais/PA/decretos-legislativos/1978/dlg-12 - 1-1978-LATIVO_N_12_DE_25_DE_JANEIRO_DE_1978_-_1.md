@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 12 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "12 - 1"
-data: ""
+data: 1978-01-25
 ano: "1978"
 ementa: "EXONERAR, de acordo com o § 2º do art 104 da Constituição do Estado do Pará, Luiz Antonio de Faria Pinto, do cargo em Comissão de “SECRETÁRIO DE MEMBRO DE MESA DIRETORA”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, a partir de 31.01.78. (Proc. nº 1149/77)."
 versao_texto: "PDF do Banco de Leis da ALEPA"

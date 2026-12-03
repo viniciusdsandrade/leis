@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 87 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "87 - 1"
-data: ""
+data: 1974-10-07
 ano: "1974"
 ementa: "Conceder, à funcionária Iolanda Miranda Ribeiro, ocupante do cargo de “Revisor de Debates Parlamentares”, desta Assembléia Legislativa, vinte (20) dias de prorrogação de licença para tratamento de saúde, de conformidade com o artigo 98 da Lei número 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 23.09 a 12.10.74 (Laudo Médico n. 2784/74). *Legislação com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

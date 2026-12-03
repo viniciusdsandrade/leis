@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 14 - 1, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "14 - 1"
-data: ""
+data: 1978-02-14
 ano: "1978"
 ementa: "CONCEDER ao funcionário Joaquim Esteves de Carvalho Neto, ocupante do cargo em Comissão de “Assessor Legislativo”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Estado do Pará, prorrogação de mais sessenta (60) dias de licença para tratamento de Saúde, de conformidade com o art.98 da Lei 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a 07.01 a 07.03.78"
 versao_texto: "PDF do Banco de Leis da ALEPA"

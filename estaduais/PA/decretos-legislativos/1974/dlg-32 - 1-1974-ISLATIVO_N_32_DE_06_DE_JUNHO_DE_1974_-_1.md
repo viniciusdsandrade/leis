@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 32 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "32 - 1"
-data: ""
+data: 1974-06-06
 ano: "1974"
 ementa: "Concede o Título Honorífico de “Honra ao Mérito” ao Dr. Adriano Guimarães e dá outras providências. *Legislação com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

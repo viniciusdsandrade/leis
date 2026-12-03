@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 88 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "88 - 1"
-data: ""
+data: 1974-10-07
 ano: "1974"
 ementa: "Conceder, de acordo com artigo 116 da Lei número 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios) três (3) meses de licença especial a Lucidalva Maria Paulo de Oliveira, ocupante do cargo de “Diretor Legislativo”, desta Assembléia Legislativa, a partir de 07.10.74 a 04.01.75, correspondente ao decênio de 1961-1971. *Legislação com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

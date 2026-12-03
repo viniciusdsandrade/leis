@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 03, de 1970"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "03"
-data: ""
+data: 1970-05-14
 ano: "1970"
 ementa: "Altera o quadro do Pessoal da Secretaria da Assembléia Legislativa do Estado do Pará, Reajusta Vencimentos, Cria e Transforma Cargos e dá outras providências."
 versao_texto: "PDF do Banco de Leis da ALEPA"

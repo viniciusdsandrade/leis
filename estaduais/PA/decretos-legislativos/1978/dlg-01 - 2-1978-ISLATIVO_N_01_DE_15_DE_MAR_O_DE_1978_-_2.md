@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 01 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "01 - 2"
-data: ""
+data: 1978-03-15
 ano: "1978"
 ementa: "Concede Título de “HONRA AO MÉRITO” ao Dr. LOMELINO DE SOUZA SANTOS FILHO, e dá outras providências. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

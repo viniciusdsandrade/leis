@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 16, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "16"
-data: ""
+data: 1978-03-01
 ano: "1978"
 ementa: "EXONERAR, a pedido, funcionário, DÉBORA FERNANDES DINELLY, do cargo de “Datilógrafo”, do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, a partir de 1º/03/78."
 versao_texto: "PDF do Banco de Leis da ALEPA"

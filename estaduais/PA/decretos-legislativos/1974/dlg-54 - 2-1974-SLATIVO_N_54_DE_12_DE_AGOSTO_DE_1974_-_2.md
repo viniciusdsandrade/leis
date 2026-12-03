@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 54 - 2, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "54 - 2"
-data: ""
+data: 1974-08-12
 ano: "1974"
 ementa: "Aprova o nome do Dr. Arnaldo Corrêa Prado, para o cargo de Conselheiro do Tribunal de Contas do Estado do Pará"
 versao_texto: "PDF do Banco de Leis da ALEPA"

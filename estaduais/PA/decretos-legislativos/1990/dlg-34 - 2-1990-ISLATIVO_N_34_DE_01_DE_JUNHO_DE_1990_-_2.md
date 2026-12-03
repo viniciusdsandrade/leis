@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 34 - 2, de 1990"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "34 - 2"
-data: ""
+data: 1990-06-01
 ano: "1990"
 ementa: "NOMEA, Srª. MARIA TEREZA FURTADO MEDEIROS para o cargo de provimento em comissão de \"Oficial de Liderança\" PL.DAS.10.2 do Quadro Geral de Pessoal da Assembléia Legislativa do Estado do Pará, de acordo com o Art. 37, II, da Constituição Federal, de 05.10.88, Artigo 15, § 1º, II, da Lei nº 7.773, de 08.06.89 e Art. 12, III, da Lei nº 749, de 24.12.53, a partir de 01 de Junho de 1990. * Numeração repetida, porém os assuntos publicados são distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"

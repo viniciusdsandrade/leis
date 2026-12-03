@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 21, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "21"
-data: ""
+data: 1978-03-01
 ano: "1978"
 ementa: "NOMEAR, de acordo com o § I do art. 104 da Constituição Política do Estado do Pará e Lei 4.439 de 12.12.72, combinado com o art.12, item II da Lei 749 de 24.12.53 e Resolução nº 01/78 Letra “C”, item II do art. 15 e 305 do Regimento Interno, PAULO ROBERTO CORREA MONTEIRO, para o cargo vago, isolado de provimento efetivo de “Oficial Escriturário”, do Quadro Geral de Funcionários da Assembléia Legislativa do Estado do Pará, a partir do dia 01.03.1978."
 versao_texto: "PDF do Banco de Leis da ALEPA"

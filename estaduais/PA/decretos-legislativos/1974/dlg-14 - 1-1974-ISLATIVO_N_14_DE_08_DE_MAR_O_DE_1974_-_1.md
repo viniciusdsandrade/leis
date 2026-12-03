@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 14 - 1, de 1974"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "14 - 1"
-data: ""
+data: 1974-03-08
 ano: "1974"
 ementa: "Conceder, à funcionária Maria Neves Seixas, ocupante do cargo de “Revisor de Debates Parlamentares”, lotada no Setor de Taquigrafia, desta Assembleia Legislativa, sessenta (60) dias de licença para tratamento de seu pai, de conformidade com o art. 105 da Lei 749 de 24.12.53 (Estatuto dos Funcionários Públicos Civis do Estado e dos Municípios), a partir de 11.02 a 11.04.74."
 versao_texto: "PDF do Banco de Leis da ALEPA"

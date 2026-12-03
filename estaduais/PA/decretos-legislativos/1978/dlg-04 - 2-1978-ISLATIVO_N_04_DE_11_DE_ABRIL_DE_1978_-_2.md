@@ -3,7 +3,7 @@ titulo: "Decreto Legislativo nº 04 - 2, de 1978"
 uf: "PA"
 tipo: "Decreto Legislativo"
 numero: "04 - 2"
-data: ""
+data: 1978-04-11
 ano: "1978"
 ementa: "Concede Titulo Honorifico de “Honra ao Mérito”, ao Sr. Tolentino Marçal de Vasconcelos, e dá outras providências. *Diploma com numeração repetida, porém tratam de assuntos distintos."
 versao_texto: "PDF do Banco de Leis da ALEPA"
