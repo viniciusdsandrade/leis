@@ -1,7 +1,11 @@
 """Cabeçalho dos atos de Santa Catarina: catálogo da ALESC, epígrafe, fecho e ficha de decreto sem o texto."""
+import gzip
+import hashlib
 import os
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sc  # noqa: E402
@@ -134,6 +138,36 @@ class Ficha(unittest.TestCase):
 
     def test_texto_de_lei_nao_e_ficha(self):
         self.assertEqual(sc.ficha("DECRETO Nº 778, de 12 de abril de 1996\n\nArt. 1º Fica aprovado"), {})
+
+
+class Releitura(unittest.TestCase):
+    def test_imagens_da_pagina(self):
+        html = "<img src='https://leis.alesc.sc.gov.br/anexo-documento/41'><img alt='' src=\"data:image/png;base64,AAAA\">"
+        achadas = sc.imagens_da_pagina(html + html)
+        self.assertEqual(achadas[0], "https://leis.alesc.sc.gov.br/anexo-documento/41")
+        self.assertEqual(achadas[1], "data:image/png;base64, sha256 " + hashlib.sha256(b"\0\0\0").hexdigest())
+        self.assertEqual(len(achadas), 2)
+        with mock.patch.object(sc, "IMAGENS_DE_LEIAUTE", {hashlib.sha256(b"\0\0\0").hexdigest()}):
+            self.assertEqual(sc.imagens_da_pagina(html), achadas[:1])
+
+    def test_relida_ganha_o_tachado_e_guarda_o_cabecalho(self):
+        with tempfile.TemporaryDirectory() as raiz:
+            pasta = os.path.join(raiz, "SC", "_fonte", "respostas")
+            os.makedirs(pasta)
+            with gzip.open(os.path.join(pasta, "9.html.gz"), "wb") as f:
+                f.write("<html><body><p>LEI Nº 1</p><p>Art. 1<s>º</s> Texto do primeiro artigo da lei estadual.</p>"
+                        "<p><s>Art. 2º Redação anterior.</s></p></body></html>".encode())
+            md = os.path.join(raiz, "lei-1-2000-id9.md")
+            with open(md, "w", encoding="utf-8") as f:
+                f.write('---\ntitulo: "LEI Nº 1"\nrevogada: null\nversao_texto: "v"\nbaixado_em: 2026-10-12\n---\n# LEI Nº 1\n\n'
+                        "LEI Nº 1\n\nArt. 1º Texto do primeiro artigo da lei estadual.\n")
+            with mock.patch.object(sc, "RAIZ_ESTADUAIS", raiz):
+                situacao, texto, imagens, _ = sc.reler_ato(md, "9", "2026-12-03")
+                self.assertEqual(sc.reler_ato(md, "10", "2026-12-03")[0], "sem página")
+        self.assertEqual((situacao, imagens), ("com texto novo", []))
+        self.assertIn("**Art. 1º** Texto", texto)
+        self.assertIn("~~Art. 2º Redação anterior.~~", texto)
+        self.assertIn("baixado_em: 2026-12-03\n---\n# LEI Nº 1\n\n", texto)
 
 
 if __name__ == "__main__":
