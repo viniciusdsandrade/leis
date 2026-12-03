@@ -1,5 +1,5 @@
 ---
-titulo: "LEI Nº 15.313, de 23 de setembro de 2010"
+titulo: "LEI Nº 15.313, de setembro de 2010"
 uf: "SC"
 tipo: "Lei Ordinária"
 numero: "15.313"
@@ -9,7 +9,7 @@ versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/17372"
 baixado_em: 2026-10-13
 ---
-# LEI Nº 15.313, de 23 de setembro de 2010
+# LEI Nº 15.313, de setembro de 2010
 
 LEI Nº 15.313, de setembro de 2010
 

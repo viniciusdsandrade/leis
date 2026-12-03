@@ -1,7 +1,8 @@
 """Santa Catarina — Legislação SC (ALESC, leis.alesc.sc.gov.br).
 
-Não há índice estruturado público: percorre os IDs de /ato-normativo/legislativo/{id}, que devolvem o
-documento (Word convertido, com anotações de alterações) e classifica pelo título.
+Não há índice estruturado público: percorre os IDs de /ato-normativo/{id}, que devolvem o documento (Word convertido, com
+anotações de alterações) e, no og:title, o tipo, o número e a data do ato no catálogo. De cerca de um quinto dos atos, quase
+todos decretos da década de 1990, o catálogo só traz a ficha (data, publicação e ementa), sem o texto.
 """
 import html as htmllib
 import datetime as dt
@@ -14,7 +15,6 @@ import tempfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
-from datas import data_do_texto as data_da_epigrafe
 
 UF = "SC"
 BASE = "https://leis.alesc.sc.gov.br"
@@ -26,20 +26,48 @@ ID_MAX = 56000
 TIPOS = [
     (r"^CONSTITUI", "constituicao", "Constituição Estadual", "ce"),
     (r"^EMENDA", "emendas-constitucionais", "Emenda Constitucional", "ec"),
-    (r"^LEI COMPLEMENTAR", "leis-complementares", "Lei Complementar", "lc"),
+    (r"^LEI(?: N[º°])? COM\w*R", "leis-complementares", "Lei Complementar", "lc"),
     (r"^LEI DELEGADA", "leis-delegadas", "Lei Delegada", "ld"),
-    (r"^LEI PROMULGADA", "leis-promulgadas", "Lei Promulgada", "leip"),
+    (r"^LEI(?: I)? P\w{0,2}OMUL\w+", "leis-promulgadas", "Lei Promulgada", "leip"),
     (r"^DECRETO[- ]LEI", "decretos-lei", "Decreto-Lei", "dl"),
     (r"^DECRETO LEGISLATIVO", "decretos-legislativos", "Decreto Legislativo", "dlg"),
     (r"^DEC-\d", "decretos", "Decreto", "dec"),
     (r"^DECRETO\b", "decretos", "Decreto", "dec"),
+    (r"^RES-\d", "resolucoes", "Resolução", "res"),
     (r"^RESOLU[ÇC][ÃA]O", "resolucoes", "Resolução", "res"),
     (r"^LEI\b", "leis-ordinarias", "Lei Ordinária", "lei"),
 ]
 MESES = {m: i for i, m in enumerate(
     "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)}
 MESES["marco"] = 3
-rede = Rede(rps=3)
+MESES["agôsto"] = 8
+# número da norma ("16.443", "8. 419", "4 998", "62-A"), sem o ano que venha depois da barra
+NUMERO = r"(\d{1,3}(?:\s?\.\s?\d{3}|\s\d{3})+(?!\d)|\d+)(?:\s?-\s?([A-Z])\b|([A-Z])\b)?"
+ORDINAL = r"[\Wºª0oO]{0,6}"  # o "º" do "Nº" vem também como "°", "o" ou "0"
+EPIGRAFE = re.compile(
+    r"^[\Wºª]*(?:LEI\s+DELEGADA|LEI(?:\s+I)?(?:\s+COM\w*R)?(?:\s+P\w{0,2}OMUL[GÇ]ADA|\s+\(PARTE PROMULGADA\))?|DECRETO(?:[- ]LEI|\s+LEGISLATIVO)?"
+    r"|RESOLU[ÇC][ÃA]O(?:\s+[A-Z][A-Z/ -]{1,20}?)??|EMENDA\s+(?:CONSTITUCIONAL|À\s+CONSTITUIÇÃO))"
+    r"[\Wºª]*(?:N" + ORDINAL + ")?" + NUMERO + r"(.*)$", re.I)
+# decreto com a sigla da secretaria e a data antes do número ("DECRETO N/SEF – 28-08-75/n° 848") ou depois ("GE – 1.234 de 5-6-62")
+SEPARADOR = r"\s*[°ºo]?\s*[-–—./]\s*"
+SIGLA = re.compile(r"^\W*DECRETO\b[^\n]{0,30}?(?<!\d)(\d\d?)" + SEPARADOR + r"(\d\d?)" + SEPARADOR + r"((?:19)?\d\d)\s*[-–—/ .]\s*-?\s*(?:N"
+                   + ORDINAL + r")?\s*" + NUMERO + r"\W*$", re.I)
+SIGLA_DEPOIS = re.compile(r"^\W*DECRETO\b[^\d\n]{0,30}?(?:N" + ORDINAL + ")?" + NUMERO
+                          + r"\s*,?\s*DE\s+(\d\d?)\s*[-./]\s*(\d\d?)\s*[-./]\s*((?:19)?\d\d)\W*$", re.I)
+# dia com o 1 ou o 0 digitado como letra ("lº", "l0"), preposição colada ("2de", "de14") ou ausente ("12 julho")
+DATA_EPIGRAFE = re.compile(r"(?<!\d)([\dlIO]{1,2})\s*[ºo°ª]?\s*,?\s*(?:d[eo])?\s*(" + "|".join(MESES) + r")\s*,?\s*(?:d[eo])?\s*,?\s*"
+                           r"((?:1[89]|20)\d\d|l9\d\d|[12]\.\s?\d{3})(?!\d)", re.I)
+DATA_EM_NUMEROS = re.compile(r"(?<!\d)(\d\d?)[-./](\d\d?)[-./](\d{4})(?!\d)")
+FECHO = re.compile(r"(?:Florian[óo]polis|Pal[áa]cio|Sala das|Gabinete|Secretaria)[^\n]{0,120}?\b(\d\d?|1[ºo°])\s*[ºo°]?\s+de\s+("
+                   + "|".join(MESES) + r")\s+de\s+((?:1[89]|20)\d\d|[12]\.\d{3})", re.I)
+# título do catálogo da ALESC: "Lei nº 892, de 10 de agosto de 1953", "Lei nº 1285, de sem data", "DEC-001182 21/10/1975"
+CATALOGO = re.compile(r'<meta property="og:title" content="([^"]*)"')
+CATALOGO_NUMERICO = re.compile(r"^(?:DEC|RES)-0*(\d+)([A-Z]?)(?:\s+\d)?\s+(\d\d?)/(\d\d?)/(\d{4})$")
+# ficha do decreto no catálogo da ALESC: origem, vigência, situação, publicação e ementa, sem o texto do ato
+FICHA = re.compile(r"\bORIGEM\s+EXECUTIVO\.?\s*DEC-0*(\d+)([A-Z]?)(?:\s+\d)?\s+(\d\d?)/(\d\d?)/(\d{4})")
+VERSAO_FICHA = "ficha do catálogo da ALESC, sem o texto do ato"
+AGENTE = "Mozilla/5.0 (compatible; coletor/1.0)"
+rede = Rede(rps=3, headers={"User-Agent": AGENTE})
 
 
 def classificar(titulo):
@@ -50,23 +78,107 @@ def classificar(titulo):
     return None
 
 
-def data_do_texto(texto, html="", titulo=""):
-    m = re.search(r'<meta\s+name="Emissao"\s+content="(\d{4})/(\d{2})/(\d{2})"', html, re.I)
+def iso(ano, mes, dia):
+    """Data ISO, ou "" se não existe ou é futura. O ano vem com quatro algarismos ou com dois ("75" é 1975)."""
+    ano = int(re.sub(r"\D", "", str(ano)))
+    try:
+        data = dt.date(ano + 1900 if ano < 100 else ano, int(mes), int(dia))
+    except ValueError:
+        return ""
+    return data.isoformat() if data <= dt.date.today() else ""
+
+
+def data_da_linha(linha):
+    """Data por extenso ou em algarismos; "" se a linha não traz nenhuma."""
+    m = DATA_EPIGRAFE.search(linha)
     if m:
-        try:
-            data = dt.date(*map(int, m.groups()))
-            if data <= dt.date.today():
-                return data.isoformat()
-        except ValueError:
-            pass
-    primeira = next((ln.strip() for ln in texto.splitlines() if ln.strip()), "")
-    data = data_da_epigrafe(primeira, linhas=1)
-    if data and dt.date.fromisoformat(data) <= dt.date.today():
-        return data
-    data = data_da_epigrafe(titulo, linhas=1)
-    if data and dt.date.fromisoformat(data) <= dt.date.today():
-        return data
-    return ""
+        return iso(m[3].replace("l", "1"), MESES[m[2].lower()], re.sub("[lI]", "1", m[1]).replace("O", "0"))
+    m = DATA_EM_NUMEROS.search(linha)
+    return iso(m[3], m[2], m[1]) if m else ""
+
+
+def ano_da_linha(resto):
+    """Ano que segue a barra do número: "Nº 012/2023", "Nº 02/06"."""
+    m = re.match(r"\s*/\s*((?:19|20)\d\d|\d\d)(?!\d)", resto)
+    if not m:
+        return ""
+    if len(m[1]) == 4:
+        return m[1]
+    return f"{'20' if int(m[1]) <= dt.date.today().year % 100 else '19'}{m[1]}"
+
+
+def limpar(linha):
+    """Linha sem marcação, com o número que traz letra no lugar de algarismo ("Nº l.45l") corrigido."""
+    linha = re.sub(r"[*\\#\u00ad]", "", linha).strip()
+    letras = lambda m: m[1] + (m[2].translate(str.maketrans("lIO", "110")) if re.search(r"\d", m[2]) else m[2])  # noqa: E731
+    return re.sub(r"\b(N[º°o.]*\s*)([\dlIO][\dlIO.]*)(?=[\s,])", letras, linha)
+
+
+def epigrafe(corpo):
+    """(número, sufixo, data ISO ou "", ano ou "") da epígrafe nas primeiras linhas do corpo, ou None."""
+    linhas = [ln for ln in map(limpar, corpo.splitlines()) if ln][:8]
+    if len(linhas) > 2 and re.fullmatch(r"(?:LEI|DECRETO)[A-Z ]*\s+N\W*", linhas[0], re.I):  # o número caiu para as linhas de baixo
+        linhas[0] = " ".join(linhas[:3])
+    for linha in linhas[:6]:
+        m = SIGLA.match(linha)
+        if m:
+            return montar(m[4], m[5] or m[6], iso(m[3], m[2], m[1]))
+        m = SIGLA_DEPOIS.match(linha)
+        if m:
+            return montar(m[1], m[2] or m[3], iso(m[6], m[5], m[4]))
+        m = EPIGRAFE.match(linha)
+        if m:
+            return montar(m[1], m[2] or m[3], data_da_linha(m[4]), ano_da_linha(m[4]))
+    return None
+
+
+def montar(numero, sufixo, data, ano=""):
+    return re.sub(r"\D", "", numero).lstrip("0") or "0", (sufixo or "").upper(), data, data[:4] or ano
+
+
+def fecho(corpo):
+    """Datas do fecho ("Florianópolis, 5 de junho de 1962"), na ordem do texto."""
+    datas = [iso(m[3], MESES[m[2].lower()], re.sub(r"\D", "", m[1])) for m in FECHO.finditer(re.sub(r"[*\\\u00ad]", "", corpo))]
+    return [d for d in datas if d]
+
+
+def catalogo(html):
+    """Título, tipo, número, sufixo e data do ato no catálogo da ALESC (og:title), ou {}."""
+    m = CATALOGO.search(html)
+    titulo = " ".join(htmllib.unescape(m[1]).split()) if m else ""
+    tipo = classificar(titulo)
+    if not tipo:
+        return {}
+    m = CATALOGO_NUMERICO.match(titulo)
+    if m:
+        return {"titulo": titulo, "tipo": tipo, "numero": m[1], "sufixo": m[2], "data": iso(m[5], m[4], m[3])}
+    ep = epigrafe(titulo)
+    return {"titulo": titulo, "tipo": tipo, "numero": ep[0] if ep else "", "sufixo": ep[1] if ep else "", "data": ep[2] if ep else ""}
+
+
+def ficha(corpo):
+    """Campos da ficha do catálogo ({} se o corpo não é ficha): numero, data, ementa, publicacao, data_publicacao, revogada."""
+    plano = re.sub(r"\s+", " ", re.sub(r"[*\\]", "", corpo))
+    m = FICHA.search(plano[:600])
+    if not m:
+        return {}
+    campos = {"numero": m[1] + (f"-{m[2]}" if m[2] else ""), "data": iso(m[5], m[4], m[3])}
+    pub = re.search(r"\bFONTE PUB\s+(.+?)\s*(?=\bEMENTA\b|$)", plano)
+    if pub:
+        campos["publicacao"] = pub[1].rstrip(" .")
+        d = re.search(r"(\d\d?)/(\d\d?)/(\d{4})", pub[1])
+        publicado = iso(d[3], d[2], d[1]) if d else ""
+        if publicado and campos["data"] < "1890":  # ano trocado na digitação ("1198"): vale o da publicação
+            campos["data"] = iso(publicado[:4], m[4], m[3])
+        if publicado and campos["data"] and 0 <= int(publicado[:4]) - int(campos["data"][:4]) <= 1:
+            campos["data_publicacao"] = publicado
+    em = re.search(r"\bEMENTA\s+(.+?)\s*(?=\bOBSER|\bINDEXACA|\bCATALOGO|$)", plano)
+    if em:
+        campos["ementa"] = em[1]
+    st = re.search(r"\bSTATUS\s+(VIGENTE|REVOGAD[AO])\b", plano)
+    if st:
+        campos["revogada"] = st[1] != "VIGENTE"
+    return campos
 
 
 def norma_revogada(html, cabeca):
@@ -79,8 +191,62 @@ def norma_revogada(html, cabeca):
     return True if re.search(r"(?m)^\s*(?:CONSOLIDADA E )?REVOGAD[AO] (?:PELAS?|PELOS?|INTEGRALMENTE|TOTALMENTE)\b", notas) else None
 
 
+def por_extenso(data):
+    ano, mes, dia = data.split("-")
+    nomes = [m for m in MESES if m not in ("marco", "agôsto")]
+    return f"{int(dia)}{'º' if int(dia) == 1 else ''} de {nomes[int(mes) - 1]} de {ano}"
+
+
+def com_ponto(numero):
+    """"1182" -> "1.182"; a letra do sufixo fica como está."""
+    m = re.match(r"(\d+)(.*)", numero)
+    return f"{int(m[1]):,}".replace(",", ".") + m[2] if m else numero
+
+
+def cabecalho(html, corpo, titulo):
+    """Título, tipo, número, data e ano do ato.
+
+    Os metadados do documento do Word (dc:title, Numero, Emissao) são restos do modelo de que ele foi copiado e trazem com
+    frequência o número e a data de outro ato: só servem de título, se conferem. Mandam o catálogo da ALESC (og:title) e o
+    texto; quando a data dos dois difere, fica a que o fecho confirma. O catálogo que traz outro número é de outro ato.
+    """
+    cat, ep, linha = catalogo(html), epigrafe(corpo), primeira_linha(corpo)
+    if cat and ep and cat["numero"] != ep[0] and ep[2] and not re.sub(r"\D", "", linha).startswith(cat["numero"]):
+        cat = {}
+    tipo = cat.get("tipo") or classificar(titulo) or classificar(linha)
+    if not tipo:
+        return None
+    if tipo[0] == "leis-ordinarias" and (classificar(linha) or tipo)[0] == "leis-promulgadas":
+        tipo = classificar(linha)  # a promulgada pela Assembleia tinha numeração própria: o catálogo às vezes a diz "Lei"
+    numero = cat.get("numero") or (ep[0] if ep else "")
+    sufixo = cat.get("sufixo") or (ep[1] if ep and ep[0] == numero else "")
+    data = data_do_ato(cat.get("data", ""), ep[2] if ep else "", fecho(corpo))
+    ano = data[:4] or (ep[3] if ep else "")
+    for candidato in (titulo, linha, cat.get("titulo", "")):
+        e = epigrafe(candidato) if candidato and "\ufffd" not in candidato else None
+        if e and not CATALOGO_NUMERICO.match(candidato) and e[0] == numero and (not e[2] or e[2] == data) and classificar(candidato) == tipo:
+            break
+    else:
+        quando = f", de {por_extenso(data)}" if data else f"/{ano}" if ano else ""
+        candidato = f"{tipo[1]} nº {com_ponto(numero + (f'-{sufixo}' if sufixo else ''))}{quando}" if numero else titulo or linha
+    return {"titulo": candidato, "tipo": tipo, "numero": numero + (f"-{sufixo}" if sufixo else ""), "data": data, "ano": ano or "sem-ano"}
+
+
+def data_do_ato(no_catalogo, na_epigrafe, no_fecho):
+    if no_catalogo[5:7] == "01" and na_epigrafe == f"{int(no_catalogo[:4]) - 1}{no_catalogo[4:]}":
+        return no_catalogo  # ano anterior escrito por hábito em janeiro, às vezes também no fecho
+    for data in (na_epigrafe, no_catalogo):
+        if data and data in no_fecho:
+            return data
+    return no_catalogo or na_epigrafe or (no_fecho[0] if len(set(no_fecho)) == 1 else "")
+
+
+def primeira_linha(corpo):
+    return next((ln for ln in map(limpar, corpo.splitlines()) if ln), "")[:150]
+
+
 def processar(id_):
-    url = f"{BASE}/ato-normativo/legislativo/{id_}"
+    url = f"{BASE}/ato-normativo/{id_}"
     st, bruto, ctype = rede.get(url, timeout=180)
     if st == 404:
         return "inexistente", None
@@ -104,37 +270,35 @@ def processar(id_):
     m = re.search(r'<meta name="dc:title" content="([^"]*)"', html)
     titulo = " ".join(htmllib.unescape(m.group(1)).split()) if m else ""
     corpo = html_para_md(html)
-    if not titulo:
-        titulo = re.sub(r"[*\\]", "", corpo.strip().split("\n", 1)[0])[:150]
-    tipo = classificar(titulo) or classificar(re.sub(r"[*\\]", "", corpo.strip())[:80])
-    if not tipo:
+    dados = cabecalho(html, corpo, titulo)
+    if not dados:
         return "fora_escopo", None
-    pasta, nome, prefixo = tipo
-    texto_plano = re.sub(r"[*\\#]", "", corpo)
-    data = data_do_texto(texto_plano, html, titulo=titulo)
-    ano = data[:4] or "sem-ano"
-    # "LEI Nº 8.575" e "DEC-000120" são as duas formas em que o número aparece
-    num = re.search(r"N[º°o.]*\s*([\d.]+)", titulo, re.I) or re.search(r"^[A-Z]{3}-0*(\d+)", titulo)
-    num_meta = re.search(r'<meta\s+name="Numero"\s+content="0*(\d+)"', html, re.I)
-    numero = num_meta.group(1) if num_meta else num.group(1).replace(".", "") if num else ""
-    slug = f"{prefixo}-{numero or 'sn'}-{ano}-id{id_}"
-    md, fonte = caminhos(UF, pasta, ano, slug)
+    campos = ficha(corpo)
+    if campos:
+        dados.update(numero=campos["numero"], data=campos["data"], ano=campos["data"][:4] or "sem-ano",
+                     titulo=f"Decreto nº {com_ponto(campos['numero'])}, de {por_extenso(campos['data'])}")
+    pasta, nome, prefixo = dados["tipo"]
+    slug = f"{prefixo}-{dados['numero'].lower() or 'sn'}-{dados['ano']}-id{id_}"
+    md, fonte = caminhos(UF, pasta, dados["ano"], slug)
     if os.path.exists(md):
         return "pulado", None
     if len(re.sub(r"\W", "", corpo)) < 40:
         return "sem_texto", {"id": id_, "motivo": "texto vazio"}
-    cabeca = texto_plano[:2000].upper()
+    cabeca = re.sub(r"[*\\#]", "", corpo)[:2000].upper()
     meta = [
-        ("titulo", titulo),
+        ("titulo", dados["titulo"]),
         ("uf", UF),
         ("tipo", nome),
-        ("numero", numero),
-        ("data", data),
-        ("revogada", norma_revogada(html, cabeca)),
-        ("versao_texto", "texto anotado da ALESC"),
-        ("fonte", f"{BASE}/ato-normativo/{id_}"),
+        ("numero", dados["numero"]),
+        ("data", dados["data"]),
+        ("ementa", campos.get("ementa")),
+        ("revogada", campos.get("revogada", norma_revogada(html, cabeca))),
+        ("publicacao", campos.get("publicacao")),
+        ("data_publicacao", campos.get("data_publicacao") or None),
+        ("versao_texto", VERSAO_FICHA if campos else "texto anotado da ALESC"),
+        ("fonte", url),
     ]
-    gravar(md, fonte, bruto, meta, f"# {titulo}\n\n{corpo}")
+    gravar(md, fonte, bruto, [(k, v) for k, v in meta if v is not None or k == "revogada"], f"# {dados['titulo']}\n\n{corpo}")
     return "ok", None
 
 

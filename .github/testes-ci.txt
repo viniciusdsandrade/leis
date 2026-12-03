@@ -106,6 +106,7 @@ estados/test_rj_complementar.py
 estados/test_rs_html.py
 estados/test_sapl.py
 estados/test_sapl_conversao.py
+estados/test_sc.py
 estados/test_sinj_tachados.py
 estados/test_sp_cabecalho.py
 estados/test_spl_agape.py
