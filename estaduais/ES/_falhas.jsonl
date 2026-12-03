@@ -14,7 +14,6 @@
 {"cod": "7272", "norma": "Lei Delegada n° 14/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "7273", "norma": "Lei Delegada n° 15/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "7274", "norma": "Lei Delegada n° 16/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "7275", "norma": "Lei Delegada n° 17/1967", "motivo": "a fonte só tem a imagem, em arquivo: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/image/LeD171967.pdf", "status": "sem_texto"}
 {"cod": "7276", "norma": "Lei Delegada n° 18/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "7277", "norma": "Lei Delegada n° 19/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "7278", "norma": "Lei Delegada n° 20/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
@@ -34,709 +33,427 @@
 {"cod": "8283", "norma": "Lei Ordinária n° 3.386/1981", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "8549", "norma": "Lei Complementar n° 3.642/1984", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "9040", "norma": "Lei Ordinária n° 4.134/1988", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "9335", "norma": "Lei Ordinária n° 4.420/1990", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
-{"cod": "10832", "norma": "Lei Ordinária n° 6.317/2000", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI63172000_arquivos/image005.jpg", "status": "sem_texto"}
-{"cod": "11579", "norma": "Lei Ordinária n° 6.273/2000", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI62732000_arquivos/image003.jpg", "status": "sem_texto"}
-{"cod": "11960", "norma": "Lei Ordinária n° 6.462/2000", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI64622000_arquivos/image005.jpg", "status": "sem_texto"}
-{"cod": "11981", "norma": "Lei Ordinária n° 6.483/2000", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI64832000_arquivos/image005.jpg", "status": "sem_texto"}
-{"cod": "13227", "norma": "Lei Complementar n° 213/2001", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC2132001_arquivos/image003.jpg", "status": "sem_texto"}
-{"cod": "13289", "norma": "Lei Complementar n° 224/2002", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC2242002_arquivos/image005.jpg", "status": "sem_texto"}
-{"cod": "20005", "norma": "Lei Ordinária n° 7.748/2004", "motivo": "imagem no corpo que não é o brasão: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI77482004_arquivos/image009.jpg", "status": "sem_texto"}
+{"cod": "10775", "norma": "Resolução n° 1.896/1998", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "10819", "norma": "Resolução n° 1.882/1997", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "10839", "norma": "Resolução n° 1.874/1997", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "10852", "norma": "Resolução n° 1.471/1986", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "10884", "norma": "Resolução n° 1.862/1997", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "10940", "norma": "Resolução n° 1.843/1997", "motivo": "PDF: camada textual insuficiente; exige avaliação visual/OCR", "status": "sem_texto"}
+{"cod": "11193", "norma": "Resolução n° 1.756/1995", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "11383", "norma": "Resolução n° 1.535/1989", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "11418", "norma": "Resolução n° 1.602/1991", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "11428", "norma": "Resolução n° 1.606/1992", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12714", "norma": "Resolução n° 1.182/1968", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12864", "norma": "Resolução n° 1.328/1976", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12920", "norma": "Resolução n° 1.293/1973", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12924", "norma": "Resolução n° 1.297/1973", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12925", "norma": "Resolução n° 1.298/1973", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "12928", "norma": "Resolução n° 1.301/1974", "motivo": "PDF: palavra do ato na faixa do carimbo", "status": "sem_texto"}
+{"cod": "12943", "norma": "Resolução n° 1.316/1974", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "13003", "norma": "Resolução n° 1.377/1983", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "13012", "norma": "Resolução n° 1.386/1984", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "13013", "norma": "Resolução n° 1.387/1984", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "13022", "norma": "Resolução n° 1.396/1984", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "13108", "norma": "Resolução n° 1.653/1993", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "13547", "norma": "Decreto Legislativo n° 04/1971", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "15875", "norma": "Decreto Legislativo n° 2.429/1987", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17200", "norma": "Decreto Legislativo n° 31.984/1984", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17212", "norma": "Decreto Legislativo n° 02/1987", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "17250", "norma": "Decreto Legislativo n° 01/1992", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17257", "norma": "Decreto Legislativo n° 08/1992", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17296", "norma": "Decreto Legislativo n° 01/1998", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17302", "norma": "Decreto Legislativo n° 02/1998", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17315", "norma": "Decreto Legislativo n° 10/2000", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17321", "norma": "Decreto Legislativo n° 14/2001", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17788", "norma": "Decreto Legislativo n° 1.151/1978", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17792", "norma": "Decreto Legislativo n° 1.155/1978", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "17929", "norma": "Decreto Legislativo n° 01/1998", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "20044", "norma": "Decreto Legislativo n° 01/2004", "motivo": "repete o texto da norma de código 23427, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "23419", "norma": "Decreto Legislativo n° 04/2005", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "23420", "norma": "Decreto Legislativo n° 03/2005", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "23422", "norma": "Decreto Legislativo n° 01/2006", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "23423", "norma": "Decreto Legislativo n° 01/2005", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "23424", "norma": "Decreto Legislativo n° 04/2004", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "23425", "norma": "Decreto Legislativo n° 03/2004", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "24456", "norma": "Lei Delegada n° 05/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "24457", "norma": "Lei Delegada n° 06/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "24458", "norma": "Lei Delegada n° 07/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "25666", "norma": "Resolução n° 2.590/2008", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "25873", "norma": "Resolução n° 2.643/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26451", "norma": "Resolução n° 2.761/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26833", "norma": "Decreto Legislativo n° 114/1997", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26854", "norma": "Decreto Legislativo n° 02/2006", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26855", "norma": "Decreto Legislativo n° 03/2006", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26856", "norma": "Decreto Legislativo n° 03/2007", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26857", "norma": "Decreto Legislativo n° 02/2007", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26858", "norma": "Decreto Legislativo n° 01/2007", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26859", "norma": "Decreto Legislativo n° 01/2008", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26860", "norma": "Decreto Legislativo n° 01/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26861", "norma": "Decreto Legislativo n° 02/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26862", "norma": "Decreto Legislativo n° 03/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26863", "norma": "Decreto Legislativo n° 04/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26864", "norma": "Decreto Legislativo n° 05/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26866", "norma": "Decreto Legislativo n° 07/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26867", "norma": "Decreto Legislativo n° 08/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26868", "norma": "Decreto Legislativo n° 09/2009", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "26870", "norma": "Decreto Legislativo n° 11/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26871", "norma": "Decreto Legislativo n° 12/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26872", "norma": "Decreto Legislativo n° 13/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26873", "norma": "Decreto Legislativo n° 14/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26874", "norma": "Decreto Legislativo n° 15/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26875", "norma": "Decreto Legislativo n° 16/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26876", "norma": "Decreto Legislativo n° 17/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26877", "norma": "Decreto Legislativo n° 18/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26878", "norma": "Decreto Legislativo n° 19/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26879", "norma": "Decreto Legislativo n° 20/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26880", "norma": "Decreto Legislativo n° 21/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26881", "norma": "Decreto Legislativo n° 22/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26882", "norma": "Decreto Legislativo n° 23/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26883", "norma": "Decreto Legislativo n° 24/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26884", "norma": "Decreto Legislativo n° 25/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26885", "norma": "Decreto Legislativo n° 26/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26886", "norma": "Decreto Legislativo n° 27/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26887", "norma": "Decreto Legislativo n° 28/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26888", "norma": "Decreto Legislativo n° 29/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26889", "norma": "Decreto Legislativo n° 30/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26890", "norma": "Decreto Legislativo n° 31/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26891", "norma": "Decreto Legislativo n° 32/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26892", "norma": "Decreto Legislativo n° 33/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26893", "norma": "Decreto Legislativo n° 34/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26894", "norma": "Decreto Legislativo n° 35/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26895", "norma": "Decreto Legislativo n° 36/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26896", "norma": "Decreto Legislativo n° 37/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26898", "norma": "Decreto Legislativo n° 39/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26899", "norma": "Decreto Legislativo n° 40/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26900", "norma": "Decreto Legislativo n° 41/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26901", "norma": "Decreto Legislativo n° 42/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26902", "norma": "Decreto Legislativo n° 43/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26903", "norma": "Decreto Legislativo n° 44/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26904", "norma": "Decreto Legislativo n° 45/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26905", "norma": "Decreto Legislativo n° 46/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26906", "norma": "Decreto Legislativo n° 47/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26907", "norma": "Decreto Legislativo n° 48/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26908", "norma": "Decreto Legislativo n° 49/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26909", "norma": "Decreto Legislativo n° 50/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26910", "norma": "Decreto Legislativo n° 51/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26911", "norma": "Decreto Legislativo n° 52/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26912", "norma": "Decreto Legislativo n° 53/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26913", "norma": "Decreto Legislativo n° 54/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26914", "norma": "Decreto Legislativo n° 55/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26915", "norma": "Decreto Legislativo n° 56/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26929", "norma": "Decreto Legislativo n° 57/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26930", "norma": "Decreto Legislativo n° 58/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26956", "norma": "Decreto Legislativo n° 59/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26957", "norma": "Decreto Legislativo n° 60/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26958", "norma": "Decreto Legislativo n° 61/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26959", "norma": "Decreto Legislativo n° 62/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26960", "norma": "Decreto Legislativo n° 64/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26962", "norma": "Decreto Legislativo n° 67/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26963", "norma": "Decreto Legislativo n° 69/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26964", "norma": "Decreto Legislativo n° 68/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26965", "norma": "Decreto Legislativo n° 70/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26970", "norma": "Decreto Legislativo n° 71/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26974", "norma": "Decreto Legislativo n° 72/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26975", "norma": "Decreto Legislativo n° 73/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26976", "norma": "Decreto Legislativo n° 74/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26977", "norma": "Decreto Legislativo n° 75/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26978", "norma": "Decreto Legislativo n° 76/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26979", "norma": "Decreto Legislativo n° 77/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "26980", "norma": "Decreto Legislativo n° 78/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "27095", "norma": "Resolução n° 2.862/2010", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "27134", "norma": "Resolução n° 2.284/2005", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "27258", "norma": "Decreto Legislativo n° 66/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "27261", "norma": "Decreto Legislativo n° 63/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "27288", "norma": "Decreto Legislativo n° 38/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "27463", "norma": "Decreto Legislativo n° 02/2005", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "27466", "norma": "Decreto Legislativo n° 01/2004", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "27467", "norma": "Decreto Legislativo n° 02/2004", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "27468", "norma": "Decreto Legislativo n° 03/2004", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "30040", "norma": "Resolução n° 3.181/2012", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "30135", "norma": "Decreto Legislativo n° 65/2012", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "30252", "norma": "Resolução n° 2.921/2011", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "30636", "norma": "Lei Delegada n° 12/1967", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "30641", "norma": "Lei Delegada n° 26/1967", "motivo": "a fonte só tem a imagem, em arquivo: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/image/LeD261967.pdf", "status": "sem_texto"}
-{"cod": "39525", "norma": "Decreto Legislativo 21/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39528", "norma": "Decreto Legislativo 24/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39935", "norma": "Decreto Legislativo 02/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39936", "norma": "Decreto Legislativo 03/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39937", "norma": "Decreto Legislativo 04/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39938", "norma": "Decreto Legislativo 05/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39939", "norma": "Decreto Legislativo 06/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39940", "norma": "Decreto Legislativo 07/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39941", "norma": "Decreto Legislativo 08/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39942", "norma": "Decreto Legislativo 09/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39943", "norma": "Decreto Legislativo 10/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39944", "norma": "Decreto Legislativo 11/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39945", "norma": "Decreto Legislativo 12/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39946", "norma": "Decreto Legislativo 13/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39947", "norma": "Decreto Legislativo 14/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39948", "norma": "Decreto Legislativo 15/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39949", "norma": "Decreto Legislativo 16/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39950", "norma": "Decreto Legislativo 17/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39951", "norma": "Decreto Legislativo 18/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39952", "norma": "Decreto Legislativo 19/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39953", "norma": "Decreto Legislativo 20/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39954", "norma": "Decreto Legislativo 21/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39955", "norma": "Decreto Legislativo 22/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39956", "norma": "Decreto Legislativo 23/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39957", "norma": "Decreto Legislativo 24/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39958", "norma": "Decreto Legislativo 25/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39959", "norma": "Decreto Legislativo 26/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39960", "norma": "Decreto Legislativo 27/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39961", "norma": "Decreto Legislativo 28/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39962", "norma": "Decreto Legislativo 29/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39963", "norma": "Decreto Legislativo 30/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39964", "norma": "Decreto Legislativo 31/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39965", "norma": "Decreto Legislativo 32/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "31497", "norma": "Decreto Legislativo n° 121/2012", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "31802", "norma": "Resolução n° 3.575/2013", "motivo": "data da epígrafe (2015-12-02) fora do ano da norma (2013)", "status": "sem_texto"}
+{"cod": "32172", "norma": "Decreto Legislativo n° 10/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32179", "norma": "Decreto Legislativo n° 17/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32183", "norma": "Decreto Legislativo n° 22/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32189", "norma": "Decreto Legislativo n° 15/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32190", "norma": "Decreto Legislativo n° 28/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32198", "norma": "Decreto Legislativo n° 35/2014", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32253", "norma": "Decreto Legislativo n° 72/2014", "motivo": "texto em formato que este coletor não lê: DEC. LEG. Nº 72.14.mht", "status": "sem_texto"}
+{"cod": "32254", "norma": "Decreto Legislativo n° 73/2014", "motivo": "texto em formato que este coletor não lê: DEC. LEG. Nº 73.14.mht", "status": "sem_texto"}
+{"cod": "32310", "norma": "Decreto Legislativo n° 83/2014", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32326", "norma": "Resolução n° 3.786/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32362", "norma": "Decreto Legislativo n° 70/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32393", "norma": "Decreto Legislativo n° 84/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32396", "norma": "Decreto Legislativo n° 87/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32398", "norma": "Decreto Legislativo n° 89/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32399", "norma": "Decreto Legislativo n° 85/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32402", "norma": "Decreto Legislativo n° 88/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32404", "norma": "Decreto Legislativo n° 90/2013", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "32527", "norma": "Resolução n° 3.880/2014", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "32568", "norma": "Resolução n° 1.512/1989", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "34022", "norma": "Resolução n° 3.022/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34085", "norma": "Decreto Legislativo n° 09/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "34118", "norma": "Resolução n° 4.446/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34598", "norma": "Decreto Legislativo n° 15/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34629", "norma": "Decreto Legislativo n° 22/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34631", "norma": "Decreto Legislativo n° 24/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34634", "norma": "Decreto Legislativo n° 25/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "34723", "norma": "Decreto Legislativo n° 06/2017", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "34967", "norma": "Resolução n° 4.874/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "35034", "norma": "Resolução n° 4.875/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "35035", "norma": "Resolução n° 4.876/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "35229", "norma": "Decreto Legislativo n° 55/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "35255", "norma": "Decreto Legislativo n° 79/2017", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36544", "norma": "Decreto Legislativo n° 18/2018", "motivo": "repete o texto da norma de código 39522, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "36556", "norma": "Decreto Legislativo n° 20/2018", "motivo": "repete o texto da norma de código 39524, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "36558", "norma": "Decreto Legislativo n° 22/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36638", "norma": "Decreto Legislativo n° 32/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "36639", "norma": "Decreto Legislativo n° 33/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36647", "norma": "Decreto Legislativo n° 49/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36649", "norma": "Decreto Legislativo n° 51/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36650", "norma": "Decreto Legislativo n° 52/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36666", "norma": "Decreto Legislativo n° 56/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36673", "norma": "Decreto Legislativo n° 63/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36680", "norma": "Decreto Legislativo n° 70/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "36681", "norma": "Decreto Legislativo n° 71/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "38195", "norma": "Decreto Legislativo n° 65/2009", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39508", "norma": "Decreto Legislativo n° 03/2018", "motivo": "repete o texto da norma de código 36494, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39510", "norma": "Decreto Legislativo n° 05/2018", "motivo": "repete o texto da norma de código 36497, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39511", "norma": "Decreto Legislativo n° 06/2018", "motivo": "repete o texto da norma de código 36498, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39513", "norma": "Decreto Legislativo n° 09/2018", "motivo": "repete o texto da norma de código 36501, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39514", "norma": "Decreto Legislativo n° 10/2018", "motivo": "repete o texto da norma de código 36502, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39515", "norma": "Decreto Legislativo n° 11/2018", "motivo": "repete o texto da norma de código 36503, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39516", "norma": "Decreto Legislativo n° 12/2018", "motivo": "repete o texto da norma de código 36538, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39517", "norma": "Decreto Legislativo n° 13/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39519", "norma": "Decreto Legislativo n° 15/2018", "motivo": "repete o texto da norma de código 36541, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39521", "norma": "Decreto Legislativo n° 17/2018", "motivo": "repete o texto da norma de código 36543, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39523", "norma": "Decreto Legislativo n° 19/2018", "motivo": "repete o texto da norma de código 36545, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39525", "norma": "Decreto Legislativo n° 21/2019", "motivo": "repete o texto da norma de código 39954, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39527", "norma": "Decreto Legislativo n° 23/2018", "motivo": "repete o texto da norma de código 36559, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39528", "norma": "Decreto Legislativo n° 24/2019", "motivo": "repete o texto da norma de código 39957, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39529", "norma": "Decreto Legislativo n° 25/2018", "motivo": "repete o texto da norma de código 36561, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39530", "norma": "Decreto Legislativo n° 26/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39531", "norma": "Decreto Legislativo n° 27/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39533", "norma": "Decreto Legislativo n° 29/2018", "motivo": "repete o texto da norma de código 36635, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39534", "norma": "Decreto Legislativo n° 30/2018", "motivo": "repete o texto da norma de código 36636, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39538", "norma": "Decreto Legislativo n° 26/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39589", "norma": "Decreto Legislativo n° 27/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39595", "norma": "Decreto Legislativo n° 27/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39629", "norma": "Decreto Legislativo n° 69/2018", "motivo": "repete o texto da norma de código 39628, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39635", "norma": "Decreto Legislativo n° 65/2018", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39638", "norma": "Decreto Legislativo n° 75/2018", "motivo": "repete o texto da norma de código 39637, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "39724", "norma": "Decreto Legislativo n° 82/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39740", "norma": "Decreto Legislativo n° 98/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39742", "norma": "Decreto Legislativo n° 101/2018", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "39849", "norma": "Decreto Legislativo n° 01/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39850", "norma": "Decreto Legislativo n° 02/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39851", "norma": "Decreto Legislativo n° 03/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39852", "norma": "Decreto Legislativo n° 04/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39853", "norma": "Decreto Legislativo n° 05/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39854", "norma": "Decreto Legislativo n° 06/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39855", "norma": "Decreto Legislativo n° 07/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39856", "norma": "Decreto Legislativo n° 08/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39857", "norma": "Decreto Legislativo n° 09/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39858", "norma": "Decreto Legislativo n° 10/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39859", "norma": "Decreto Legislativo n° 10/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39860", "norma": "Decreto Legislativo n° 11/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39861", "norma": "Decreto Legislativo n° 12/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39862", "norma": "Decreto Legislativo n° 12/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39865", "norma": "Decreto Legislativo n° 13/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39866", "norma": "Decreto Legislativo n° 14/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39867", "norma": "Decreto Legislativo n° 15/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39868", "norma": "Decreto Legislativo n° 16/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39869", "norma": "Decreto Legislativo n° 17/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39870", "norma": "Decreto Legislativo n° 18/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39871", "norma": "Decreto Legislativo n° 19/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39872", "norma": "Decreto Legislativo n° 20/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39873", "norma": "Decreto Legislativo n° 21/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39874", "norma": "Decreto Legislativo n° 21/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39875", "norma": "Decreto Legislativo n° 22/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39925", "norma": "Decreto Legislativo n° 23/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39926", "norma": "Decreto Legislativo n° 24/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39927", "norma": "Decreto Legislativo n° 25/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39928", "norma": "Decreto Legislativo n° 25/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39929", "norma": "Decreto Legislativo n° 26/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39930", "norma": "Decreto Legislativo n° 27/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39931", "norma": "Decreto Legislativo n° 28/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39932", "norma": "Decreto Legislativo n° 29/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39933", "norma": "Decreto Legislativo n° 30/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "39934", "norma": "Decreto Legislativo n° 31/2015", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "39966", "norma": "Decreto Legislativo 33/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39968", "norma": "Decreto Legislativo 36/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39969", "norma": "Decreto Legislativo 37/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39970", "norma": "Decreto Legislativo 38/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39971", "norma": "Decreto Legislativo 39/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39972", "norma": "Decreto Legislativo 40/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39973", "norma": "Decreto Legislativo 41/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39974", "norma": "Decreto Legislativo 42/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39975", "norma": "Decreto Legislativo 43/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39976", "norma": "Decreto Legislativo 44/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39977", "norma": "Decreto Legislativo 45/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39978", "norma": "Decreto Legislativo 46/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39979", "norma": "Decreto Legislativo 47/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "39980", "norma": "Decreto Legislativo 48/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40146", "norma": "Decreto Legislativo 49/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40147", "norma": "Decreto Legislativo 50/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40510", "norma": "Decreto Legislativo 51/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40511", "norma": "Decreto Legislativo 52/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40512", "norma": "Decreto Legislativo 53/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40513", "norma": "Decreto Legislativo 54/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40514", "norma": "Decreto Legislativo 55/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40515", "norma": "Decreto Legislativo 56/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40516", "norma": "Decreto Legislativo 57/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40517", "norma": "Decreto Legislativo 58/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40358", "norma": "Resolução n° 515/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "40518", "norma": "Decreto Legislativo 59/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "40519", "norma": "Decreto Legislativo 60/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40520", "norma": "Decreto Legislativo 61/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40521", "norma": "Decreto Legislativo 62/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40522", "norma": "Decreto Legislativo 64/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40523", "norma": "Decreto Legislativo 64/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40524", "norma": "Decreto Legislativo 65/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40525", "norma": "Decreto Legislativo 66/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40526", "norma": "Decreto Legislativo 67/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40527", "norma": "Decreto Legislativo 68/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40528", "norma": "Decreto Legislativo 69/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40529", "norma": "Decreto Legislativo 70/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40530", "norma": "Decreto Legislativo 71/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40531", "norma": "Decreto Legislativo 72/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40532", "norma": "Decreto Legislativo 73/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40533", "norma": "Decreto Legislativo 76/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40534", "norma": "Decreto Legislativo 75/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40535", "norma": "Decreto Legislativo 76/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40536", "norma": "Decreto Legislativo 77/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40537", "norma": "Decreto Legislativo 79/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40538", "norma": "Decreto Legislativo 80/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40539", "norma": "Decreto Legislativo 81/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40540", "norma": "Decreto Legislativo 82/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40541", "norma": "Decreto Legislativo 83/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40542", "norma": "Decreto Legislativo 84/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40543", "norma": "Decreto Legislativo 85/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40544", "norma": "Decreto Legislativo 86/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40545", "norma": "Decreto Legislativo 87/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40546", "norma": "Decreto Legislativo 88/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40547", "norma": "Decreto Legislativo 89/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40548", "norma": "Decreto Legislativo 90/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40549", "norma": "Decreto Legislativo 91/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40550", "norma": "Decreto Legislativo 92/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40551", "norma": "Decreto Legislativo 93/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40552", "norma": "Decreto Legislativo 94/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40554", "norma": "Decreto Legislativo 96/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40555", "norma": "Decreto Legislativo 97/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40556", "norma": "Decreto Legislativo 98/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40557", "norma": "Decreto Legislativo 99/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40558", "norma": "Decreto Legislativo 100/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40559", "norma": "Decreto Legislativo 101/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40560", "norma": "Decreto Legislativo 102/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40561", "norma": "Decreto Legislativo 103/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40562", "norma": "Decreto Legislativo 105/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40563", "norma": "Decreto Legislativo 106/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40564", "norma": "Decreto Legislativo 107/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40565", "norma": "Decreto Legislativo 108/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40566", "norma": "Decreto Legislativo 109/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40567", "norma": "Decreto Legislativo 110/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40568", "norma": "Decreto Legislativo 111/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40569", "norma": "Decreto Legislativo 112/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40570", "norma": "Decreto Legislativo 113/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40572", "norma": "Decreto Legislativo 115/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40573", "norma": "Decreto Legislativo 116/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40574", "norma": "Decreto Legislativo 117/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40575", "norma": "Decreto Legislativo 118/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40576", "norma": "Decreto Legislativo 119/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40577", "norma": "Decreto Legislativo 95/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40602", "norma": "Lei Ordinária n° 5.241/2017", "motivo": "a fonte só tem a imagem, em arquivo: https://www3.al.es.gov.br/Arquivo/Documents/legislacao/image/LEI52412017.pdf", "status": "sem_texto"}
-{"cod": "40707", "norma": "Decreto Legislativo 1/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40759", "norma": "Decreto Legislativo 2/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40760", "norma": "Decreto Legislativo 3/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40761", "norma": "Decreto Legislativo 04/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40762", "norma": "Decreto Legislativo 5/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40763", "norma": "Decreto Legislativo 06/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40764", "norma": "Decreto Legislativo 07/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40765", "norma": "Decreto Legislativo 08/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40766", "norma": "Decreto Legislativo 09/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40767", "norma": "Decreto Legislativo 10/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40768", "norma": "Decreto Legislativo 11/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40769", "norma": "Decreto Legislativo 12/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40770", "norma": "Decreto Legislativo 13/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40771", "norma": "Decreto Legislativo 14/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40772", "norma": "Decreto Legislativo 15/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40773", "norma": "Decreto Legislativo 16/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40774", "norma": "Decreto Legislativo 17/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40776", "norma": "Decreto Legislativo 18/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40787", "norma": "Decreto Legislativo 19/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40788", "norma": "Decreto Legislativo 20/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40789", "norma": "Decreto Legislativo 21/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40790", "norma": "Decreto Legislativo 22/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40791", "norma": "Decreto Legislativo 23/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40792", "norma": "Decreto Legislativo 24/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40793", "norma": "Decreto Legislativo 25/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40794", "norma": "Decreto Legislativo 26/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40795", "norma": "Decreto Legislativo 27/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40796", "norma": "Decreto Legislativo 28/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40797", "norma": "Decreto Legislativo 29/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40798", "norma": "Decreto Legislativo 31/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40836", "norma": "Decreto Legislativo 32/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40837", "norma": "Decreto Legislativo 30/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40838", "norma": "Decreto Legislativo 33/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40839", "norma": "Decreto Legislativo 34/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40840", "norma": "Decreto Legislativo 35/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40841", "norma": "Decreto Legislativo 36/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40842", "norma": "Decreto Legislativo 37/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40843", "norma": "Decreto Legislativo 38/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40844", "norma": "Decreto Legislativo 39/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40845", "norma": "Decreto Legislativo 40/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40846", "norma": "Decreto Legislativo 41/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40847", "norma": "Decreto Legislativo 42/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40848", "norma": "Decreto Legislativo 43/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40849", "norma": "Decreto Legislativo 44/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40850", "norma": "Decreto Legislativo 45/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40851", "norma": "Decreto Legislativo 46/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40852", "norma": "Decreto Legislativo 47/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40853", "norma": "Decreto Legislativo 47/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40854", "norma": "Decreto Legislativo 48/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "40855", "norma": "Decreto Legislativo 49/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45585", "norma": "Decreto Legislativo 50/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45677", "norma": "Decreto Legislativo 51/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45693", "norma": "Decreto Legislativo 52/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45713", "norma": "Decreto Legislativo 53/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45720", "norma": "Decreto Legislativo 54/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45757", "norma": "Decreto Legislativo 55/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45792", "norma": "Decreto Legislativo 56/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45799", "norma": "Decreto Legislativo 57/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "45801", "norma": "Decreto Legislativo 58/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79805", "norma": "Decreto Legislativo 13/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79806", "norma": "Decreto Legislativo 14/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79807", "norma": "Decreto Legislativo 15/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79808", "norma": "Decreto Legislativo 16/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79809", "norma": "Decreto Legislativo 17/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79810", "norma": "Decreto Legislativo 18/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79811", "norma": "Decreto Legislativo 19/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79812", "norma": "Decreto Legislativo 20/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79813", "norma": "Decreto Legislativo 21/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79814", "norma": "Decreto Legislativo 22/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79815", "norma": "Decreto Legislativo 23/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79816", "norma": "Decreto Legislativo 24/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79817", "norma": "Decreto Legislativo 5/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79818", "norma": "Decreto Legislativo 26/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79819", "norma": "Decreto Legislativo 27/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79820", "norma": "Decreto Legislativo 28/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79823", "norma": "Decreto Legislativo 29/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79824", "norma": "Decreto Legislativo 30/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79825", "norma": "Decreto Legislativo 31/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79826", "norma": "Decreto Legislativo 32/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79827", "norma": "Decreto Legislativo 33/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "79828", "norma": "Decreto Legislativo 34/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80697", "norma": "Decreto Legislativo 01/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80698", "norma": "Decreto Legislativo 02/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80699", "norma": "Decreto Legislativo 03/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80700", "norma": "Decreto Legislativo 04/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80702", "norma": "Decreto Legislativo 06/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80704", "norma": "Decreto Legislativo 08/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80705", "norma": "Decreto Legislativo 09/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80706", "norma": "Decreto Legislativo 10/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80707", "norma": "Decreto Legislativo 11/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80708", "norma": "Decreto Legislativo 12/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80709", "norma": "Decreto Legislativo 13/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80710", "norma": "Decreto Legislativo 14/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80711", "norma": "Decreto Legislativo 15/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80712", "norma": "Decreto Legislativo 16/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40523", "norma": "Decreto Legislativo n° 64/2019", "motivo": "repete o texto da norma de código 40522, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "40533", "norma": "Decreto Legislativo n° 76/2019", "motivo": "repete o texto da norma de código 40535, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "40544", "norma": "Decreto Legislativo n° 86/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40550", "norma": "Decreto Legislativo n° 92/2019", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "40602", "norma": "Lei Ordinária n° 5.241/2017", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "40774", "norma": "Decreto Legislativo n° 17/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40788", "norma": "Decreto Legislativo n° 20/2020", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "40797", "norma": "Decreto Legislativo n° 29/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40840", "norma": "Decreto Legislativo n° 35/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40846", "norma": "Decreto Legislativo n° 41/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40848", "norma": "Decreto Legislativo n° 43/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "40853", "norma": "Decreto Legislativo n° 47/2020", "motivo": "repete o texto da norma de código 40852, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "40854", "norma": "Decreto Legislativo n° 48/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "41448", "norma": "Resolução n° 4.878/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "43340", "norma": "Resolução n° 537/1961", "motivo": "data da epígrafe (1962-01-05) fora do ano da norma (1961)", "status": "sem_texto"}
+{"cod": "45585", "norma": "Decreto Legislativo n° 50/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45677", "norma": "Decreto Legislativo n° 51/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45693", "norma": "Decreto Legislativo n° 52/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45713", "norma": "Decreto Legislativo n° 53/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45720", "norma": "Decreto Legislativo n° 54/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45757", "norma": "Decreto Legislativo n° 55/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45792", "norma": "Decreto Legislativo n° 56/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45799", "norma": "Decreto Legislativo n° 57/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "45801", "norma": "Decreto Legislativo n° 58/2020", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "62015", "norma": "Resolução n° 668/1962", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "62609", "norma": "Resolução n° 1.242-A/1971", "motivo": "PDF: palavra do ato na faixa do carimbo", "status": "sem_texto"}
+{"cod": "62636", "norma": "Resolução n° 1.243-A/1971", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "80699", "norma": "Decreto Legislativo n° 03/2022", "motivo": "PDF: rodapé com texto que não é da autenticação", "status": "sem_texto"}
+{"cod": "80702", "norma": "Decreto Legislativo n° 06/2022", "motivo": "PDF: camada textual insuficiente; exige avaliação visual/OCR", "status": "sem_texto"}
 {"cod": "80713", "norma": "Decreto Legislativo 17/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "80763", "norma": "Decreto Legislativo 17/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81004", "norma": "Decreto Legislativo 18/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81005", "norma": "Decreto Legislativo 19/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81006", "norma": "Decreto Legislativo 20/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81007", "norma": "Decreto Legislativo 21/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81008", "norma": "Decreto Legislativo 22/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81009", "norma": "Decreto Legislativo 23/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81010", "norma": "Decreto Legislativo 24/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81011", "norma": "Decreto Legislativo 25/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81012", "norma": "Decreto Legislativo 26/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81013", "norma": "Decreto Legislativo 27/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81014", "norma": "Decreto Legislativo 28/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81015", "norma": "Decreto Legislativo 29/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81016", "norma": "Decreto Legislativo 30/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81017", "norma": "Decreto Legislativo 31/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81018", "norma": "Decreto Legislativo 32/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81019", "norma": "Decreto Legislativo 33/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81029", "norma": "Decreto Legislativo 34/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81030", "norma": "Decreto Legislativo 35/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81473", "norma": "Decreto Legislativo 36/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81474", "norma": "Decreto Legislativo 37/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81475", "norma": "Decreto Legislativo 38/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81476", "norma": "Decreto Legislativo 39/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81477", "norma": "Decreto Legislativo 40/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81478", "norma": "Decreto Legislativo 41/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81479", "norma": "Decreto Legislativo 42/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81480", "norma": "Decreto Legislativo 43/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81481", "norma": "Decreto Legislativo 44/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81482", "norma": "Decreto Legislativo 45/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81483", "norma": "Decreto Legislativo 46/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81484", "norma": "Decreto Legislativo 47/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "81485", "norma": "Decreto Legislativo 48/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81486", "norma": "Decreto Legislativo 49/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81487", "norma": "Decreto Legislativo 48/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "81488", "norma": "Decreto Legislativo 50/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81489", "norma": "Decreto Legislativo 50/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81490", "norma": "Decreto Legislativo 52/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81491", "norma": "Decreto Legislativo 53/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81492", "norma": "Decreto Legislativo 54/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81493", "norma": "Decreto Legislativo 55/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81494", "norma": "Decreto Legislativo 56/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81495", "norma": "Decreto Legislativo 57/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81496", "norma": "Decreto Legislativo 58/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81497", "norma": "Decreto Legislativo 59/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81498", "norma": "Decreto Legislativo 60/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81499", "norma": "Decreto Legislativo 61/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81500", "norma": "Decreto Legislativo 62/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81501", "norma": "Decreto Legislativo 63/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81502", "norma": "Decreto Legislativo 51/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81704", "norma": "Decreto Legislativo 02/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81709", "norma": "Decreto Legislativo 04/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81734", "norma": "Decreto Legislativo 01/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81807", "norma": "Decreto Legislativo 05/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81808", "norma": "Decreto Legislativo 06/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81809", "norma": "Decreto Legislativo 07/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81810", "norma": "Decreto Legislativo 08/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "81875", "norma": "Decreto Legislativo 03/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83206", "norma": "Decreto Legislativo 01/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83207", "norma": "Decreto Legislativo 02/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83267", "norma": "Decreto Legislativo 115/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83268", "norma": "Decreto Legislativo 116/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83269", "norma": "Decreto Legislativo 117/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83271", "norma": "Decreto Legislativo 119/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83272", "norma": "Decreto Legislativo 120/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83273", "norma": "Decreto Legislativo 121/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83275", "norma": "Decreto Legislativo 122/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83276", "norma": "Decreto Legislativo 123/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83277", "norma": "Decreto Legislativo 124/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83278", "norma": "Decreto Legislativo 125/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83279", "norma": "Decreto Legislativo 126/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83280", "norma": "Decreto Legislativo 127/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83281", "norma": "Decreto Legislativo 128/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83282", "norma": "Decreto Legislativo 129/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83283", "norma": "Decreto Legislativo 130/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83284", "norma": "Decreto Legislativo 131/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83285", "norma": "Decreto Legislativo 132/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83286", "norma": "Decreto Legislativo 133/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83287", "norma": "Decreto Legislativo 134/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83288", "norma": "Decreto Legislativo 135/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83289", "norma": "Decreto Legislativo 136/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83290", "norma": "Decreto Legislativo 137/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83291", "norma": "Decreto Legislativo 138/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83292", "norma": "Decreto Legislativo 139/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83293", "norma": "Decreto Legislativo 140/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83294", "norma": "Decreto Legislativo 141/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83302", "norma": "Decreto Legislativo 05/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83305", "norma": "Decreto Legislativo 07/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83313", "norma": "Decreto Legislativo 03/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83315", "norma": "Decreto Legislativo 04/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "83327", "norma": "Decreto Legislativo 30/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "87191", "norma": "Resolução 8560/2022", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "88188", "norma": "Decreto Legislativo 06/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "88217", "norma": "Decreto Legislativo 08/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "88974", "norma": "Decreto Legislativo 07/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89019", "norma": "Decreto Legislativo 09/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89026", "norma": "Decreto Legislativo 10/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89044", "norma": "Decreto Legislativo 05/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89332", "norma": "Resolução 7412/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89334", "norma": "Resolução 7413/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89335", "norma": "Resolução 7415/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89336", "norma": "Resolução 7417/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89337", "norma": "Resolução 7418/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89338", "norma": "Resolução 7419/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89339", "norma": "Resolução 7420/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89340", "norma": "Resolução 7421/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89341", "norma": "Resolução 7422/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89342", "norma": "Resolução 7423/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89343", "norma": "Resolução 7424/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89344", "norma": "Resolução 7425/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89345", "norma": "Resolução 7427/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89346", "norma": "Resolução 7428/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89348", "norma": "Resolução 7565/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89351", "norma": "Resolução 7580/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89579", "norma": "Decreto Legislativo 14/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89589", "norma": "Decreto Legislativo 13/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89592", "norma": "Decreto Legislativo 12/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89597", "norma": "Decreto Legislativo 11/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89918", "norma": "Decreto Legislativo 25/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89922", "norma": "Decreto Legislativo 12/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89928", "norma": "Decreto Legislativo 11/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89929", "norma": "Decreto Legislativo 10/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89930", "norma": "Decreto Legislativo 09/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89931", "norma": "Decreto Legislativo 08/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89934", "norma": "Decreto Legislativo 07/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89936", "norma": "Decreto Legislativo 6/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "89940", "norma": "Decreto Legislativo 04/2021", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "90029", "norma": "Decreto Legislativo 17/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "90030", "norma": "Decreto Legislativo 15/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "90034", "norma": "Decreto Legislativo 16/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94100", "norma": "Decreto Legislativo 20/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94111", "norma": "Decreto Legislativo 23/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94113", "norma": "Decreto Legislativo 25/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94117", "norma": "Decreto Legislativo 19/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94118", "norma": "Decreto Legislativo 21/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94121", "norma": "Decreto Legislativo 18/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94125", "norma": "Decreto Legislativo 60/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94127", "norma": "Decreto Legislativo 59/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94133", "norma": "Decreto Legislativo 56/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94243", "norma": "Decreto Legislativo 38/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94251", "norma": "Decreto Legislativo 29/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94253", "norma": "Decreto Legislativo 31/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94255", "norma": "Decreto Legislativo 54/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94256", "norma": "Decreto Legislativo 52/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94261", "norma": "Decreto Legislativo 45/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94266", "norma": "Decreto Legislativo 46/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94368", "norma": "Decreto Legislativo 42/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94369", "norma": "Decreto Legislativo 47/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94371", "norma": "Decreto Legislativo 50/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94372", "norma": "Decreto Legislativo 48/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94373", "norma": "Decreto Legislativo 49/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94377", "norma": "Decreto Legislativo 24/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94381", "norma": "Decreto Legislativo 22/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94391", "norma": "Decreto Legislativo 26/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94394", "norma": "Decreto Legislativo 28/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94397", "norma": "Decreto Legislativo 43/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94402", "norma": "Decreto Legislativo 36/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94540", "norma": "Decreto Legislativo 32/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94541", "norma": "Decreto Legislativo 51/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94542", "norma": "Decreto Legislativo 33/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94543", "norma": "Decreto Legislativo 53/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94544", "norma": "Decreto Legislativo 57/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94545", "norma": "Decreto Legislativo 34/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94546", "norma": "Decreto Legislativo 35/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94547", "norma": "Decreto Legislativo 37/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94548", "norma": "Decreto Legislativo 55/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94549", "norma": "Decreto Legislativo 39/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94550", "norma": "Decreto Legislativo 40/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "94553", "norma": "Decreto Legislativo 44/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97835", "norma": "Decreto Legislativo 66/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97836", "norma": "Decreto Legislativo 65/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97837", "norma": "Decreto Legislativo 64/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97838", "norma": "Decreto Legislativo 63/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97839", "norma": "Decreto Legislativo 62/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "97840", "norma": "Decreto Legislativo 61/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "98291", "norma": "Decreto Legislativo 58/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "98360", "norma": "Decreto Legislativo 41/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "98434", "norma": "Decreto Legislativo 27/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "99050", "norma": "Decreto Legislativo 68/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "99051", "norma": "Decreto Legislativo 67/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "99454", "norma": "Decreto Legislativo 69/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100004", "norma": "Decreto Legislativo 70/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100005", "norma": "Decreto Legislativo 71/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100068", "norma": "Decreto Legislativo 72/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100069", "norma": "Decreto Legislativo 73/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100070", "norma": "Decreto Legislativo 74/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100071", "norma": "Decreto Legislativo 75/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100072", "norma": "Decreto Legislativo 76/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100074", "norma": "Decreto Legislativo 77/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100076", "norma": "Decreto Legislativo 78/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100078", "norma": "Decreto Legislativo 79/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100143", "norma": "Decreto Legislativo 117/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100144", "norma": "Decreto Legislativo 118/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100145", "norma": "Decreto Legislativo 120/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100146", "norma": "Decreto Legislativo 121/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100147", "norma": "Decreto Legislativo 106/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100148", "norma": "Decreto Legislativo 122/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100149", "norma": "Decreto Legislativo 123/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100150", "norma": "Decreto Legislativo 124/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100151", "norma": "Decreto Legislativo 125/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100152", "norma": "Decreto Legislativo 126/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100153", "norma": "Decreto Legislativo 99/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100161", "norma": "Decreto Legislativo 87/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100162", "norma": "Decreto Legislativo 127/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100163", "norma": "Decreto Legislativo 128/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100165", "norma": "Decreto Legislativo 86/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100167", "norma": "Decreto Legislativo 129/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100168", "norma": "Decreto Legislativo 106/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100170", "norma": "Decreto Legislativo 130/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100171", "norma": "Decreto Legislativo 85/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100172", "norma": "Decreto Legislativo 131/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100173", "norma": "Decreto Legislativo 84/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100175", "norma": "Decreto Legislativo 83/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100176", "norma": "Decreto Legislativo 82/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100177", "norma": "Decreto Legislativo 81/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100178", "norma": "Decreto Legislativo 80/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100184", "norma": "Decreto Legislativo 100/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100185", "norma": "Decreto Legislativo 132/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100188", "norma": "Decreto Legislativo 99/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100191", "norma": "Decreto Legislativo 95/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "81492", "norma": "Decreto Legislativo n° 54/2022", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "81499", "norma": "Decreto Legislativo n° 61/2022", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82085", "norma": "Resolução n° 9.152/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82102", "norma": "Resolução n° 9.165/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82181", "norma": "Resolução n° 9.132/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82237", "norma": "Resolução n° 9.362/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82297", "norma": "Resolução n° 9.402/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82308", "norma": "Resolução n° 9.409/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82335", "norma": "Resolução n° 9.412/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82366", "norma": "Resolução n° 9.425/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82367", "norma": "Resolução n° 9.426/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82383", "norma": "Resolução n° 9.433/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "82432", "norma": "Resolução n° 9.662-A/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83142", "norma": "Resolução n° 9.592/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83195", "norma": "Decreto Legislativo n° 42/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83196", "norma": "Decreto Legislativo n° 43/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83200", "norma": "Decreto Legislativo n° 47/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83228", "norma": "Decreto Legislativo n° 97/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83278", "norma": "Decreto Legislativo n° 125/2023", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83299", "norma": "Decreto Legislativo n° 72/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83305", "norma": "Decreto Legislativo n° 07/2022", "motivo": "PDF: camada textual insuficiente; exige avaliação visual/OCR", "status": "sem_texto"}
+{"cod": "83306", "norma": "Decreto Legislativo n° 72/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83356", "norma": "Decreto Legislativo n° 78/2016", "motivo": "repete o texto da norma de código 83341, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83357", "norma": "Decreto Legislativo n° 77/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83358", "norma": "Decreto Legislativo n° 80/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83403", "norma": "Decreto Legislativo n° 85/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83406", "norma": "Decreto Legislativo n° 85/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83419", "norma": "Decreto Legislativo n° 88/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83662", "norma": "Decreto Legislativo n° 30/2016", "motivo": "repete o texto da norma de código 83178, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83666", "norma": "Decreto Legislativo n° 33/2016", "motivo": "repete o texto da norma de código 83181, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83672", "norma": "Decreto Legislativo n° 32/2016", "motivo": "repete o texto da norma de código 83180, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83674", "norma": "Decreto Legislativo n° 33/2016", "motivo": "repete o texto da norma de código 83181, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83676", "norma": "Decreto Legislativo n° 34/2016", "motivo": "repete o texto da norma de código 83182, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83681", "norma": "Decreto Legislativo n° 37/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83685", "norma": "Decreto Legislativo n° 36/2016", "motivo": "repete o texto da norma de código 83185, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83688", "norma": "Decreto Legislativo n° 37/2016", "motivo": "repete o texto da norma de código 83186, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83692", "norma": "Decreto Legislativo n° 40/2016", "motivo": "repete o texto da norma de código 83190, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83696", "norma": "Decreto Legislativo n° 39/2016", "motivo": "repete o texto da norma de código 83189, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83699", "norma": "Decreto Legislativo n° 40/2016", "motivo": "repete o texto da norma de código 83190, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83757", "norma": "Decreto Legislativo n° 44/2016", "motivo": "repete o texto da norma de código 83197, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83760", "norma": "Decreto Legislativo n° 44/2016", "motivo": "repete o texto da norma de código 83197, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83826", "norma": "Decreto Legislativo n° 49/2016", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "83828", "norma": "Decreto Legislativo n° 48/2016", "motivo": "repete o texto da norma de código 83825, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83868", "norma": "Decreto Legislativo n° 49/2016", "motivo": "repete o texto da norma de código 83863, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "83873", "norma": "Decreto Legislativo n° 51/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "83989", "norma": "Decreto Legislativo n° 61/2016", "motivo": "repete o texto da norma de código 83957, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "84005", "norma": "Decreto Legislativo n° 67/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "84007", "norma": "Decreto Legislativo n° 67/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "84010", "norma": "Decreto Legislativo n° 68/2016", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "84011", "norma": "Decreto Legislativo n° 70/2016", "motivo": "repete o texto da norma de código 83297, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "88223", "norma": "Resolução n° 8.975/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "88832", "norma": "Resolução n° 9.272/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "89332", "norma": "Resolução n° 7.412/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89334", "norma": "Resolução n° 7.413/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89335", "norma": "Resolução n° 7.415/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89336", "norma": "Resolução n° 7.417/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89337", "norma": "Resolução n° 7.418/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89338", "norma": "Resolução n° 7.419/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89339", "norma": "Resolução n° 7.420/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89340", "norma": "Resolução n° 7.421/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89341", "norma": "Resolução n° 7.422/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89342", "norma": "Resolução n° 7.423/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89343", "norma": "Resolução n° 7.424/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89344", "norma": "Resolução n° 7.425/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89345", "norma": "Resolução n° 7.427/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89346", "norma": "Resolução n° 7.428/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89348", "norma": "Resolução n° 7.565/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89349", "norma": "Resolução n° 9.729/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89350", "norma": "Resolução n° 9.737/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89351", "norma": "Resolução n° 7.580/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89420", "norma": "Resolução n° 9.674/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89421", "norma": "Resolução n° 9.675/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89422", "norma": "Resolução n° 9.676/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89423", "norma": "Resolução n° 9.677/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89430", "norma": "Resolução n° 9.678/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89788", "norma": "Resolução n° 9.235/2023", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "89892", "norma": "Resolução n° 9.180/2023", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "89934", "norma": "Decreto Legislativo n° 07/2021", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "90574", "norma": "Resolução n° 10.042/2024", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "94117", "norma": "Decreto Legislativo n° 19/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "94121", "norma": "Decreto Legislativo n° 18/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "94256", "norma": "Decreto Legislativo n° 52/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "94266", "norma": "Decreto Legislativo n° 46/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "99150", "norma": "Resolução n° 10.484/2024", "motivo": "repete o texto da norma de código 99131, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "100168", "norma": "Decreto Legislativo n° 106/2024", "motivo": "repete o texto da norma de código 100147, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "100184", "norma": "Decreto Legislativo n° 100/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "100188", "norma": "Decreto Legislativo n° 99/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "100192", "norma": "Decreto Legislativo 93/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100193", "norma": "Decreto Legislativo 123/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100195", "norma": "Decreto Legislativo 119/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100197", "norma": "Decreto Legislativo 133/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100200", "norma": "Decreto Legislativo 98/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100203", "norma": "Decreto Legislativo 113/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100206", "norma": "Decreto Legislativo 114/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100209", "norma": "Decreto Legislativo 101/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100210", "norma": "Decreto Legislativo 102/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100212", "norma": "Decreto Legislativo 103/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100213", "norma": "Decreto Legislativo 115/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100214", "norma": "Decreto Legislativo 104/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100215", "norma": "Decreto Legislativo 105/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100217", "norma": "Decreto Legislativo 107/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100219", "norma": "Decreto Legislativo 108/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100220", "norma": "Decreto Legislativo 116/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100223", "norma": "Decreto Legislativo 116/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100224", "norma": "Decreto Legislativo 110/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100226", "norma": "Decreto Legislativo 111/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100227", "norma": "Decreto Legislativo 112/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100268", "norma": "Decreto Legislativo 92/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "100563", "norma": "Decreto Legislativo 134/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "101386", "norma": "Decreto Legislativo 01/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103163", "norma": "Decreto Legislativo 03/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103164", "norma": "Decreto Legislativo 04/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103296", "norma": "Decreto Legislativo 02/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103302", "norma": "Decreto Legislativo 05/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103303", "norma": "Decreto Legislativo 06/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103305", "norma": "Decreto Legislativo 07/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103306", "norma": "Decreto Legislativo 08/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103307", "norma": "Decreto Legislativo 09/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103308", "norma": "Decreto Legislativo 10/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103535", "norma": "Resolução 6463/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103537", "norma": "Resolução 6735/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103538", "norma": "Resolução 6736/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103539", "norma": "Resolução 6756/2019", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103553", "norma": "Decreto Legislativo 11/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103637", "norma": "Decreto Legislativo 12/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103638", "norma": "Decreto Legislativo 13/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103639", "norma": "Decreto Legislativo 14/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103640", "norma": "Decreto Legislativo 15/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103641", "norma": "Decreto Legislativo 16/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103642", "norma": "Decreto Legislativo 17/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103643", "norma": "Decreto Legislativo 18/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103644", "norma": "Decreto Legislativo 19/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103645", "norma": "Decreto Legislativo 20/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103647", "norma": "Decreto Legislativo 21/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103648", "norma": "Decreto Legislativo 22/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103649", "norma": "Decreto Legislativo 23/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103650", "norma": "Decreto Legislativo 24/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103651", "norma": "Decreto Legislativo 25/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103731", "norma": "Decreto Legislativo 26/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103732", "norma": "Decreto Legislativo 27/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103758", "norma": "Decreto Legislativo 59/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103759", "norma": "Decreto Legislativo 28/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103760", "norma": "Decreto Legislativo 29/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103761", "norma": "Decreto Legislativo 30/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103762", "norma": "Decreto Legislativo 31/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103763", "norma": "Decreto Legislativo 32/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103768", "norma": "Decreto Legislativo 53/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103769", "norma": "Decreto Legislativo 54/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103770", "norma": "Decreto Legislativo 55/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103771", "norma": "Decreto Legislativo 56/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103772", "norma": "Decreto Legislativo 57/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103773", "norma": "Decreto Legislativo 58/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103779", "norma": "Decreto Legislativo 52/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103780", "norma": "Decreto Legislativo 47/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103781", "norma": "Decreto Legislativo 48/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103782", "norma": "Decreto Legislativo 49/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103783", "norma": "Decreto Legislativo 50/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103784", "norma": "Decreto Legislativo 51/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103785", "norma": "Decreto Legislativo 41/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103786", "norma": "Decreto Legislativo 42/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103787", "norma": "Decreto Legislativo 43/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103788", "norma": "Decreto Legislativo 44/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103789", "norma": "Decreto Legislativo 45/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103790", "norma": "Decreto Legislativo 46/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103791", "norma": "Decreto Legislativo 36/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103792", "norma": "Decreto Legislativo 37/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103793", "norma": "Decreto Legislativo 38/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103794", "norma": "Decreto Legislativo 39/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103795", "norma": "Decreto Legislativo 33/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103796", "norma": "Decreto Legislativo 34/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103797", "norma": "Decreto Legislativo 35/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103798", "norma": "Decreto Legislativo 39/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "103799", "norma": "Decreto Legislativo 40/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "104405", "norma": "Decreto Legislativo 60/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "104440", "norma": "Decreto Legislativo 61/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "106370", "norma": "Decreto Legislativo 62/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "106863", "norma": "Decreto Legislativo 63/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "106865", "norma": "Decreto Legislativo 64/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "106866", "norma": "Decreto Legislativo 76/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107135", "norma": "Decreto Legislativo 78/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107138", "norma": "Decreto Legislativo 79/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107140", "norma": "Decreto Legislativo 80/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107187", "norma": "Decreto Legislativo 84/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107191", "norma": "Decreto Legislativo 65/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107192", "norma": "Decreto Legislativo 66/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107193", "norma": "Decreto Legislativo 67/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107194", "norma": "Decreto Legislativo 71/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107195", "norma": "Decreto Legislativo 72/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107196", "norma": "Decreto Legislativo 74/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107197", "norma": "Decreto Legislativo 81/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107198", "norma": "Decreto Legislativo 82/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107199", "norma": "Decreto Legislativo 83/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107222", "norma": "Decreto Legislativo 70/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107295", "norma": "Decreto Legislativo 85/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107296", "norma": "Decreto Legislativo 86/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107297", "norma": "Decreto Legislativo 90/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107430", "norma": "Decreto Legislativo 75/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107432", "norma": "Decreto Legislativo 142/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107435", "norma": "Decreto Legislativo 140/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107439", "norma": "Decreto Legislativo 139/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107440", "norma": "Decreto Legislativo 138/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107442", "norma": "Decreto Legislativo 137/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107444", "norma": "Decreto Legislativo 92/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107446", "norma": "Decreto Legislativo 89/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107514", "norma": "Decreto Legislativo 128/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107517", "norma": "Decreto Legislativo 129/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107519", "norma": "Decreto Legislativo 130/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107520", "norma": "Decreto Legislativo 131/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107521", "norma": "Decreto Legislativo 133/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107525", "norma": "Decreto Legislativo 134/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107526", "norma": "Decreto Legislativo 135/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "100193", "norma": "Decreto Legislativo n° 123/2024", "motivo": "repete o texto da norma de código 100149, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "100195", "norma": "Decreto Legislativo n° 119/2024", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "100223", "norma": "Decreto Legislativo n° 116/2024", "motivo": "repete o texto da norma de código 100220, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "103535", "norma": "Resolução n° 6.463/2019", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "103537", "norma": "Resolução n° 6.735/2019", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "103538", "norma": "Resolução n° 6.736/2019", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "103539", "norma": "Resolução n° 6.756/2019", "motivo": "não emitida, segundo a fonte (Não Emitida. Falha de Sequência.)", "status": "sem_texto"}
+{"cod": "103795", "norma": "Decreto Legislativo n° 33/2025", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "103798", "norma": "Decreto Legislativo n° 39/2025", "motivo": "repete o texto da norma de código 103794, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "106223", "norma": "Resolução n° 11.715/2025", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "106638", "norma": "Resolução n° 10.844/2025", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "107143", "norma": "Resolução n° 1.933/2025", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "107509", "norma": "Resolução n° 10.063/2025", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "107529", "norma": "Decreto Legislativo 136/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107531", "norma": "Decreto Legislativo 143/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107534", "norma": "Decreto Legislativo 127/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107536", "norma": "Decreto Legislativo 126/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107537", "norma": "Decreto Legislativo 125/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107540", "norma": "Decreto Legislativo 124/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107541", "norma": "Decreto Legislativo 123/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107546", "norma": "Decreto Legislativo 121/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "107548", "norma": "Decreto Legislativo 120/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107550", "norma": "Decreto Legislativo 119/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107551", "norma": "Decreto Legislativo 118/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107553", "norma": "Decreto Legislativo 117/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107555", "norma": "Decreto Legislativo 116/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107558", "norma": "Decreto Legislativo 115/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107560", "norma": "Decreto Legislativo 114/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107561", "norma": "Decreto Legislativo 113/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107562", "norma": "Decreto Legislativo 112/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107563", "norma": "Decreto Legislativo 111/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107568", "norma": "Decreto Legislativo 110/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107569", "norma": "Decreto Legislativo 109/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107573", "norma": "Decreto Legislativo 108/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107607", "norma": "Decreto Legislativo 68/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107613", "norma": "Decreto Legislativo 69/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107614", "norma": "Decreto Legislativo 87/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107615", "norma": "Decreto Legislativo 88/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107616", "norma": "Decreto Legislativo 91/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107618", "norma": "Decreto Legislativo 94/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107619", "norma": "Decreto Legislativo 95/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107620", "norma": "Decreto Legislativo 96/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "107621", "norma": "Decreto Legislativo 97/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107626", "norma": "Decreto Legislativo 99/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107628", "norma": "Decreto Legislativo 100/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107630", "norma": "Decreto Legislativo 101/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107632", "norma": "Decreto Legislativo 102/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107634", "norma": "Decreto Legislativo 103/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107636", "norma": "Decreto Legislativo 104/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107638", "norma": "Decreto Legislativo 105/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107640", "norma": "Decreto Legislativo 106/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "107643", "norma": "Decreto Legislativo 107/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "108459", "norma": "Decreto Legislativo 73/2025", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "108936", "norma": "Decreto Legislativo 01/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "108937", "norma": "Decreto Legislativo 02/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "108938", "norma": "Decreto Legislativo 03/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "108939", "norma": "Decreto Legislativo 04/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109300", "norma": "Decreto Legislativo 07/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109404", "norma": "Decreto Legislativo 05/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109405", "norma": "Decreto Legislativo 08/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109406", "norma": "Decreto Legislativo 09/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109407", "norma": "Decreto Legislativo 10/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109578", "norma": "Decreto Legislativo 11/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109579", "norma": "Decreto Legislativo 12/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109580", "norma": "Decreto Legislativo 13/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109582", "norma": "Decreto Legislativo 14/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109583", "norma": "Decreto Legislativo 15/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109584", "norma": "Decreto Legislativo 16/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109798", "norma": "Decreto Legislativo 20/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109799", "norma": "Decreto Legislativo 21/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109800", "norma": "Decreto Legislativo 17/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109801", "norma": "Decreto Legislativo 18/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109802", "norma": "Decreto Legislativo 19/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109803", "norma": "Decreto Legislativo 22/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109804", "norma": "Decreto Legislativo 23/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "109929", "norma": "Decreto Legislativo 24/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111294", "norma": "Decreto Legislativo 25/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111297", "norma": "Decreto Legislativo 26/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111299", "norma": "Decreto Legislativo 27/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111302", "norma": "Decreto Legislativo 28/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111304", "norma": "Decreto Legislativo 29/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111354", "norma": "Decreto Legislativo 30/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111367", "norma": "Decreto Legislativo 31/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111368", "norma": "Decreto Legislativo 32/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111369", "norma": "Decreto Legislativo 33/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111511", "norma": "Decreto Legislativo 68/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111512", "norma": "Decreto Legislativo 80/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111661", "norma": "Decreto Legislativo 37/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111662", "norma": "Decreto Legislativo 45/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111668", "norma": "Decreto Legislativo 39/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111670", "norma": "Decreto Legislativo 38/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111671", "norma": "Decreto Legislativo 36/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111675", "norma": "Decreto Legislativo 46/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111676", "norma": "Decreto Legislativo 47/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111677", "norma": "Decreto Legislativo 42/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111678", "norma": "Decreto Legislativo 43/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111680", "norma": "Decreto Legislativo 44/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111685", "norma": "Decreto Legislativo 52/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111687", "norma": "Decreto Legislativo 51/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111688", "norma": "Decreto Legislativo 48/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111698", "norma": "Decreto Legislativo 58/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "109108", "norma": "Resolução n° 12.223/2026", "motivo": "data da epígrafe (2021-03-16) fora do ano da norma (2026)", "status": "sem_texto"}
+{"cod": "109578", "norma": "Decreto Legislativo n° 11/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "109582", "norma": "Decreto Legislativo n° 14/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "109686", "norma": "Resolução n° 12.213/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "110020", "norma": "Resolução n° 12.247/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "110455", "norma": "Resolução n° 12.505/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "110793", "norma": "Resolução n° 12.713/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "111203", "norma": "Resolução n° 128/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "111310", "norma": "Resolução n° 12.914/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "111568", "norma": "Resolução n° 12.865/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "111646", "norma": "Resolução n° 12.887/2026", "motivo": "repete o texto da norma de código 111645, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "111666", "norma": "Decreto Legislativo n° 41/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "111680", "norma": "Decreto Legislativo n° 44/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111699", "norma": "Decreto Legislativo 58/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111700", "norma": "Decreto Legislativo 54/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111701", "norma": "Decreto Legislativo 60/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111702", "norma": "Decreto Legislativo 61/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111703", "norma": "Decreto Legislativo 62/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111704", "norma": "Decreto Legislativo 63/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111708", "norma": "Decreto Legislativo 64/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111710", "norma": "Decreto Legislativo 65/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "111704", "norma": "Decreto Legislativo n° 63/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
 {"cod": "111742", "norma": "Decreto Legislativo 66/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111743", "norma": "Decreto Legislativo 67/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111744", "norma": "Decreto Legislativo 71/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111745", "norma": "Decreto Legislativo 72/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111748", "norma": "Decreto Legislativo 69/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111750", "norma": "Decreto Legislativo 70/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111752", "norma": "Decreto Legislativo 74/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111753", "norma": "Decreto Legislativo 75/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111754", "norma": "Decreto Legislativo 76/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111755", "norma": "Decreto Legislativo 77/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111756", "norma": "Decreto Legislativo 78/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111757", "norma": "Decreto Legislativo 79/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111758", "norma": "Decreto Legislativo 81/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111759", "norma": "Decreto Legislativo 83/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111760", "norma": "Decreto Legislativo 84/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111761", "norma": "Decreto Legislativo 85/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111762", "norma": "Decreto Legislativo 86/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111763", "norma": "Decreto Legislativo 87/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111765", "norma": "Decreto Legislativo 88/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111766", "norma": "Decreto Legislativo 89/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
 {"cod": "111767", "norma": "Decreto Legislativo 90/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111768", "norma": "Decreto Legislativo 91/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111769", "norma": "Decreto Legislativo 92/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111770", "norma": "Decreto Legislativo 93/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111775", "norma": "Decreto Legislativo 80/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111776", "norma": "Decreto Legislativo 79/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111777", "norma": "Decreto Legislativo 77/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111796", "norma": "Decreto Legislativo 90/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111797", "norma": "Decreto Legislativo 75/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111798", "norma": "Decreto Legislativo 66/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111799", "norma": "Decreto Legislativo 73/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111841", "norma": "Decreto Legislativo 55/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111842", "norma": "Decreto Legislativo 56/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111843", "norma": "Decreto Legislativo 40/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "111775", "norma": "Decreto Legislativo n° 80/2026", "motivo": "repete o texto da norma de código 111512, que tem a mesma espécie, número e ano", "status": "sem_texto"}
 {"cod": "111844", "norma": "Decreto Legislativo 49/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111845", "norma": "Decreto Legislativo 50/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "111846", "norma": "Decreto Legislativo 73/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "112276", "norma": "Decreto Legislativo 94/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "112277", "norma": "Decreto Legislativo 95/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "112788", "norma": "Decreto Legislativo 96/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "112854", "norma": "Decreto Legislativo 97/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
-{"cod": "112855", "norma": "Decreto Legislativo 98/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "111846", "norma": "Decreto Legislativo n° 73/2026", "motivo": "repete o texto da norma de código 111799, que tem a mesma espécie, número e ano", "status": "sem_texto"}
+{"cod": "112254", "norma": "Resolução n° 973/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "112788", "norma": "Decreto Legislativo n° 96/2026", "motivo": "texto não encontrado", "status": "sem_texto"}
+{"cod": "112888", "norma": "Resolução n° 12.142/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "112900", "norma": "Resolução n° 12.146/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "112906", "norma": "Resolução n° 10.151/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "113192", "norma": "Resolução n° 13.191/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "113197", "norma": "Resolução n° 10.196/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "113322", "norma": "Resolução n° 12.199/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
+{"cod": "113325", "norma": "Resolução n° 10.201/2026", "motivo": "epígrafe da norma não encontrada no texto", "status": "sem_texto"}
