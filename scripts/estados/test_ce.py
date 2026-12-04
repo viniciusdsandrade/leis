@@ -194,6 +194,30 @@ class Releitura(unittest.TestCase):
             self.assertTrue(texto.endswith("\n\n**Art. 1º** Fica criado.\n\n~~Art. 2º Revogado o artigo anterior.~~\n"), texto)
             self.assertEqual(registrar.call_args[0][0], [])
 
+    def test_rodape_sai_do_texto_que_nao_muda(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ce, "RAIZ_ESTADUAIS", os.path.join(d, "estaduais")), \
+                mock.patch.object(comum, "RAIZ_ESTADUAIS", os.path.join(d, "estaduais")), \
+                mock.patch.object(ce, "RESPOSTAS", os.path.join(d, "respostas")), mock.patch.object(ce, "PENDENTES", os.path.join(d, "p.jsonl")), \
+                mock.patch.object(ce.releitura, "registrar"):
+            os.makedirs(os.path.join(d, "respostas"))
+            velho = os.path.join(d, "estaduais", "CE", "leis-ordinarias", "sem-ano", "lei-sn-sem-ano-id7.md")
+            os.makedirs(os.path.dirname(velho))
+            with open(velho, "w", encoding="utf-8") as f:
+                f.write('---\ntitulo: "LEI 14.748, DE 26.07.10 (D.O. DE 02.08.10)"\nuf: "CE"\ntipo: "Lei Ordinária"\nnumero: ""\ndata: ""\n'
+                        'ementa: "Dispõe sobre a carreira."\nversao_texto: "x"\nfonte: "y"\nbaixado_em: 2026-10-13\n---\n'
+                        '# LEI 14.748, DE 26.07.10 (D.O. DE 02.08.10)\n\nArt. 1º Fica criada a carreira de analista do Poder Executivo.\n')
+            with gzip.open(os.path.join(d, "respostas", "7.html.gz"), "wb") as f:
+                f.write(item("LEI 14.748, DE 26.07.10 (D.O. DE 02.08.10)", "<p>Art. 1º Fica criada a carreira de analista do Poder Executivo.</p>").encode())
+            ce.reler(aplicar=True)
+            novo = os.path.join(d, "estaduais", "CE", "leis-ordinarias", "2010", "lei-14748-2010-id7.md")
+            with open(novo, encoding="utf-8") as f:
+                limpo = f.read()
+            with open(novo, "a", encoding="utf-8") as f:
+                f.write("\nLido **12** vezes\n\nTweet\n")
+            ce.reler(aplicar=True)  # o texto é o mesmo da página: só o rodapé do site sai
+            with open(novo, encoding="utf-8") as f:
+                self.assertEqual(f.read(), limpo)
+
     def test_pagina_do_cache_sem_rede(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(ce, "RESPOSTAS", d), mock.patch.object(ce, "rede", None):
             with gzip.open(os.path.join(d, "7.html.gz"), "wb") as f:
