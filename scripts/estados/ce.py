@@ -481,8 +481,7 @@ def ler_publicados():
             novo, situacao = sem_rodape, f"retida: {e}"
         else:
             situacao = releitura.comparar(sem_rodape, novo)
-        corpo = sem_rodape
-        yield {"id": id_, "caminho": caminho, "cabecalho": cabecalho, "corpo": corpo, "rodape": corpo != sem_rodape, "titulo": na_pagina,
+        yield {"id": id_, "caminho": caminho, "cabecalho": cabecalho, "corpo": sem_rodape, "rodape": corpo != sem_rodape, "titulo": na_pagina,
                "numero_do_titulo": do_titulo, "h1": titulo, "pasta": pasta, "nome": nome,
                "prefixo": prefixo, "numero": n, "letra": letra, "ato": do_ato, "diario": diario, "fecho": data_do_fecho(novo), "novo": novo,
                "situacao": situacao, "ementa": ementa_da(html), "pendente": pendencias(id_, html, texto),
