@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.470, de 21 de janeiro de 2025"
+titulo: "LEI ORDINARIA nº 9.470, de 20 de janeiro de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9470"
-data: 2025-01-21
+data: 2025-01-20
 ementa: "DISPÕE SOBRE A GARANTIA DE ACESSO E PERMANÊNCIA DE AMBOS OS PAIS OU RESPONSÁVEL ACOMPANHANDO PACIENTES, MENORES DE IDADE, NO DECORRER DE CONSULTAS E TRATAMENTOS MÉDICOS NAS UNIDADES DE SAÚDE DAS REDES PÚBLICA E PRIVADA NO ESTADO DE ALAGOAS."
+observacao_fonte: "A fonte dá a data 2025-01-21; a epígrafe e o fecho do texto dão 2025-01-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/3279"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3279/lei_no_9.470_de_20_de_janeiro_de_2025.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.470, de 21 de janeiro de 2025
+# LEI ORDINARIA nº 9.470, de 20 de janeiro de 2025
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

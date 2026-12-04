@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.598, de 15 de julho de 2015"
+titulo: "Lei ordinária nº 3.598, de 23 de julho de 2015"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3598"
-data: 2015-07-15
+data: 2015-07-23
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DE DEVOLUÇÃO INTEGRAL, E EM ESPÉCIE, DO TROCO AO CONSUMIDOR DE BENS E SERVIÇOS, NOS ESTABELECIMENTOS SITUADOS NO ESTADO E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2015-07-15; a epígrafe do texto dá 2015-07-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2745"
 fonte: "https://sapl.al.ro.leg.br/norma/7143"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2015/7143/7143_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.598, de 15 de julho de 2015
+# Lei ordinária nº 3.598, de 23 de julho de 2015
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

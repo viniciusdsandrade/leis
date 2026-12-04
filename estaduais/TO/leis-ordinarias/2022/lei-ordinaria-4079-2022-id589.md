@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.079, de 28 de dezembro de 2022"
+titulo: "Lei Ordinária nº 4.079, de 27 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4079"
-data: 2022-12-28
+data: 2022-12-27
 ementa: "Dispõe sobre a obrigatoriedade das farmácias responsáveis pela distribuição de medicamentos, integrantes da Assistência Farmacêutica, no âmbito estadual, a realizarem o cadastro de celular de pacientes para previamente informar acerca da disponibilidade de medicamentos para sua retirada."
+observacao_fonte: "A fonte dá a data 2022-12-28; a epígrafe e o fecho do texto dão 2022-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6238"
 fonte: "https://sapl.al.to.leg.br/norma/589"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/589/lei_4079-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.079, de 28 de dezembro de 2022
+# Lei Ordinária nº 4.079, de 27 de dezembro de 2022
 
 LEI Nº 4.079, DE 27 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.238 de 28/12/2022.
 

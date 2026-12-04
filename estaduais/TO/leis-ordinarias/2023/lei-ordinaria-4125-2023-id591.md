@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.125, de 02 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.125, de 05 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4125"
-data: 2023-02-02
+data: 2023-01-05
 ementa: "Autoriza transferências de recursos públicos a título de subvenções sociais, auxílios ou contribuições correntes e de capital, por meio de emendas parlamentares, ao Instituto de Desenvolvimento Humano – HEBRON."
+observacao_fonte: "A fonte dá a data 2023-02-02; a epígrafe e o fecho do texto dão 2023-01-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.to.leg.br/norma/591"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/591/lei_4125-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.125, de 02 de fevereiro de 2023
+# Lei Ordinária nº 4.125, de 05 de janeiro de 2023
 
 LEI Nº 4.125, DE 5 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

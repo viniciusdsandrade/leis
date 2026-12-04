@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 314, de 06 de junho de 2005"
+titulo: "Lei Complementar nº 314, de 05 de julho de 2005"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "314"
-data: 2005-06-06
+data: 2005-07-05
 ementa: "ALTERA O ANEXO II DA LEI COMPLEMENTAR Nº 224, DE 4 DE JANEIRO DE 2000, QUE DISPÕE SOBRE OS CARGOS DE DIREÇÃO SUPERIOR DO DEPARTAMENTO DE VIAÇÃO E OBRAS PÚBLICAS DO ESTADO DE RONDÔNIA – DEVOP."
+observacao_fonte: "A fonte dá a data 2005-06-06; a epígrafe do texto dá 2005-07-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 305"
 fonte: "https://sapl.al.ro.leg.br/norma/5053"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/5053/5053_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 314, de 06 de junho de 2005
+# Lei Complementar nº 314, de 05 de julho de 2005
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.482, de 16 de maio de 2019"
+titulo: "Lei ordinária nº 4.482, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4482"
-data: 2019-05-16
+data: 2019-05-15
 ementa: "Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 200.000,00, em favor da Unidade Orçamentária: Superintendência da Juventude, Cultura, Esporte e Lazer - SEJUCEL."
+observacao_fonte: "A fonte dá a data 2019-05-16; a epígrafe e o fecho do texto dão 2019-05-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE Nº 083"
 fonte: "https://sapl.al.ro.leg.br/norma/8857"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8857/l4482.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.482, de 16 de maio de 2019
+# Lei ordinária nº 4.482, de 15 de maio de 2019
 
 GOVERNADORIA - CASA CIVIL
 

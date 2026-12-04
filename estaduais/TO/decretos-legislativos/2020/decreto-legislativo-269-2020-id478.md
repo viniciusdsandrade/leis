@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 269, de 17 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 269, de 15 de dezembro de 2020"
 uf: "TO"
 tipo: "Decreto Legislativo"
 numero: "269"
-data: 2020-12-17
+data: 2020-12-15
 ementa: "Prorroga o prazo do Decreto nº 241, de 10 de junho de 2020, que reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública no Município de Pedro Afonso."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2020-12-17; a epígrafe e o fecho do texto dão 2020-12-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.to.leg.br/norma/478"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2020/478/decreto_legislativo_269-2020.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 269, de 17 de dezembro de 2020
+# Decreto Legislativo nº 269, de 15 de dezembro de 2020
 
 DECRETO LEGISLATIVO Nº 269, DE 15 DE DEZEMBRO DE 2020. Publicado no Diário da assembleia nº 3089
 

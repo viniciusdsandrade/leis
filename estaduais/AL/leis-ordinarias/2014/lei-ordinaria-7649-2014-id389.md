@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.649, de 10 de abril de 2014"
+titulo: "LEI ORDINARIA nº 7.649, de 10 de julho de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7649"
-data: 2014-04-10
+data: 2014-07-10
 ementa: "CRIA O CONSELHO ESTADUAL DAS CIDADES DO ESTADO DE ALAGOAS &#8211; CONCIDADES-AL, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2014-04-10; a epígrafe e o fecho do texto dão 2014-07-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/389"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/389/389_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.649, de 10 de abril de 2014
+# LEI ORDINARIA nº 7.649, de 10 de julho de 2014
 
 LEI Nº 7.649, DE 10 DE JULHO DE 2014.
 

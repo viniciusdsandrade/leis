@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.562, de 26 de dezembro de 2005"
+titulo: "Lei ordinária nº 1.562, de 27 de dezembro de 2005"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1562"
-data: 2005-12-26
+data: 2005-12-27
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR ATÉ O MONTANTE DE R$ 1.615.984,72 EM FAVOR DO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL - FEAS, INTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO ESTADO DE RONDÔNIA - IPERON, FUNDO ESTADUAL DE SAÚDE - FES E SECRETARIA DE ESTADO DO ESPORTE, DA CULTURA E DO LAZER - SECEL E CRIAR ELEMENTO DE DESPESA NAS UNIDADES DO FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL - FEAS."
+observacao_fonte: "A fonte dá a data 2005-12-26; a epígrafe do texto dá 2005-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 422, 27/12/05"
 fonte: "https://sapl.al.ro.leg.br/norma/3539"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/3539/3539_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.562, de 26 de dezembro de 2005
+# Lei ordinária nº 1.562, de 27 de dezembro de 2005
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

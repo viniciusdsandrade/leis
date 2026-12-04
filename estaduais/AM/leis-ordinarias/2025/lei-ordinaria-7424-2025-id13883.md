@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.424, de 01 de abril de 2025"
+titulo: "Lei Ordinária nº 7.424, de 24 de março de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7424"
-data: 2025-04-01
+data: 2025-03-24
 ementa: "ALTERA, na forma que especifica, a Lei n° 6.467, de 10 de outubro de 2023, que “Dispõe sobre a obrigação de estabelecimentos comerciais e de lazer a adotarem em suas dependências, o “Protocolo Não Se Cale, Mana”, de prevenção e auxílio às mulheres e meninas em situação de violência.”"
+observacao_fonte: "A fonte dá a data 2025-04-01; a epígrafe do texto dá 2025-03-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.436"
 fonte: "https://sapl.al.am.leg.br/norma/13883"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13883/7424.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.424, de 01 de abril de 2025
+# Lei Ordinária nº 7.424, de 24 de março de 2025
 
 LEI Nº 7.424, DE 24 DE MARÇO DE 2025.
 

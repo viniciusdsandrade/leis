@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 311, de 09 de março de 2010"
+titulo: "Decreto Legislativo nº 311, de 02 de março de 2010"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "311"
-data: 2010-03-09
+data: 2010-03-02
 ementa: "CONCEDE TÍTULO HONORÍFICO DE HONRA AO MÉRITO AO MÉDICO VETERINÁRIO, SENHOR JAMIL GOMES DE SOUZA."
 publicacao: "DOA  015"
+observacao_fonte: "A fonte dá a data 2010-03-09; a epígrafe e o fecho do texto dão 2010-03-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4978"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4978/4978_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 311, de 09 de março de 2010
+# Decreto Legislativo nº 311, de 02 de março de 2010
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

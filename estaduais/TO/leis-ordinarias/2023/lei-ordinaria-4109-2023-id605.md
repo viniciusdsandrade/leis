@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.109, de 02 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.109, de 05 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4109"
-data: 2023-02-02
+data: 2023-01-05
 ementa: "Dispõe sobre a Política Estadual dos Direitos da Pessoa Idosa, e adota outras providências."
+observacao_fonte: "A fonte dá a data 2023-02-02; a epígrafe do texto dá 2023-01-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6244"
 fonte: "https://sapl.al.to.leg.br/norma/605"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/605/lei_4109-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.109, de 02 de fevereiro de 2023
+# Lei Ordinária nº 4.109, de 05 de janeiro de 2023
 
 LEI Nº 4.109, DE 5 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

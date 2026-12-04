@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.044, de 01 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.044, de 20 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4044"
-data: 2023-02-01
+data: 2022-12-20
 ementa: "Homologa termo de acordo definidor de divisa territorial celebrado entre os Estados do Tocantins e da Bahia, com a interveniência da Fundação Instituto Brasileiro de Geografia e Estatística – IBGE."
+observacao_fonte: "A fonte dá a data 2023-02-01; a epígrafe e o fecho do texto dão 2022-12-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.233"
 fonte: "https://sapl.al.to.leg.br/norma/559"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/559/lei_4044-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.044, de 01 de fevereiro de 2023
+# Lei Ordinária nº 4.044, de 20 de dezembro de 2022
 
 LEI Nº 4.044, DE 20 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.233, de 20/12/2022.
 

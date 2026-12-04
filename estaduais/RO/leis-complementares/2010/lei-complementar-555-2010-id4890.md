@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 555, de 27 de janeiro de 2009"
+titulo: "Lei Complementar nº 555, de 27 de janeiro de 2010"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "555"
-data: 2009-01-27
+data: 2010-01-27
 ementa: "ALTERA O ANEXO IV DA LEI COMPLEMENTAR Nº 529, DE 10 DE NOVEMBRO DE 2009."
+observacao_fonte: "A fonte dá a data 2009-01-27; a epígrafe do texto dá 2010-01-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "doe. 1419"
 fonte: "https://sapl.al.ro.leg.br/norma/4890"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4890/4890_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 555, de 27 de janeiro de 2009
+# Lei Complementar nº 555, de 27 de janeiro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

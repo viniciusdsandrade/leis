@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 518, de 01 de abril de 2019"
+titulo: "Decreto Legislativo nº 518, de 09 de abril de 2019"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "518"
-data: 2019-04-01
+data: 2019-04-09
 ementa: "DISPÕE SOBRE A CONCESSÃO DE TÍTULO DE CIDADÃO PIAUIENSE AO CORONEL ALERRANDRO LEAL FARIAS, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2019-04-01; a epígrafe do texto dá 2019-04-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/4497"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2019/4497/decreto_legislativo_51816102019.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 518, de 01 de abril de 2019
+# Decreto Legislativo nº 518, de 09 de abril de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.311, de 19 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.311, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5311"
-data: 2020-11-19
+data: 2020-11-18
 ementa: "DISPÕE sobre a proibição da contratação de cônjuge, companheiro, ou qualquer parente consanguíneo ou afim, em linha reta, até o segundo grau, de Secretário de Estado do Amazonas, como prestador de serviços e/ou produtos."
+observacao_fonte: "A fonte dá a data 2020-11-19; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1590"
 fonte: "https://sapl.al.am.leg.br/norma/11111"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11111/5311.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.311, de 19 de novembro de 2020
+# Lei Ordinária nº 5.311, de 18 de novembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

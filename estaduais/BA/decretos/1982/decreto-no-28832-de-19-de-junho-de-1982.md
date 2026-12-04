@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 28832, de 19/06/1982"
+titulo: "Decreto nº 28832, de 01/06/1982"
 uf: "BA"
 tipo: "Decreto"
 numero: "28832"
-data: 1982-06-19
+data: 1982-06-01
 ementa: "Cria Região de Trânsito - RETRAN, altera o Anexo II do Decreto nº 25.020, de 17 de dezembro de 1975, e das outras providências."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1982-06-19; o fecho do texto dá 1982-06-01, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-28832-de-19-de-junho-de-1982"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 28832, de 19/06/1982
+# Decreto nº 28832, de 01/06/1982
 
 DECRETO Nº 28.832 DE 19 DE JUNHO DE 1982
 

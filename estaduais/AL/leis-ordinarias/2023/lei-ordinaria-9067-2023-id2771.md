@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.067, de 13 de dezembro de 2023"
+titulo: "LEI ORDINARIA nº 9.067, de 13 de novembro de 2023"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9067"
-data: 2023-12-13
+data: 2023-11-13
 ementa: "AUTORIZA O ESTADO DE ALAGOAS A ALIENAR ONEROSAMENTE OS IMÓVEIS A QUE FAZ REFERÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2023-12-13; o fecho do texto dá 2023-11-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2771"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2771/lei_no_9.067_de_13_de_novembro_de_2023_2.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.067, de 13 de dezembro de 2023
+# LEI ORDINARIA nº 9.067, de 13 de novembro de 2023
 
 AUTORIZA O ESTADO DE ALAGOAS A ALIENAR ONEROSAMENTE OS IMÓVEIS A QUE FAZ REFERÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS.
 

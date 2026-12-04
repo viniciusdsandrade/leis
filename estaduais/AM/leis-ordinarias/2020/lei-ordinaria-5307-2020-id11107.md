@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.307, de 26 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.307, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5307"
-data: 2020-11-26
+data: 2020-11-18
 ementa: "DISPÕE SOBRE A IMPLANTAÇÃO DE ESTUDOS SOBRE A HISTÓRIA, OS COSTUMES E TRADIÇÕES DE CADA MUNICÍPIO EM SUAS ESCOLAS DO ENSINO MÉDIO."
+observacao_fonte: "A fonte dá a data 2020-11-26; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.381"
 fonte: "https://sapl.al.am.leg.br/norma/11107"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11107/5307.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.307, de 26 de novembro de 2020
+# Lei Ordinária nº 5.307, de 18 de novembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

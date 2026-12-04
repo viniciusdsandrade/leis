@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 268, de 18 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 268, de 15 de dezembro de 2020"
 uf: "TO"
 tipo: "Decreto Legislativo"
 numero: "268"
-data: 2020-12-18
+data: 2020-12-15
 ementa: "Declara Estado de Calamidade Pública no Município de Mateiros em razão da pandemia decorrente do coronavírus (COVID-19)."
 publicacao: "DIÁRIO DA ASSEMBLEIA"
+observacao_fonte: "A fonte dá a data 2020-12-18; a epígrafe do texto dá 2020-12-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.to.leg.br/norma/173"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2020/173/dl_268_mateiros.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 268, de 18 de dezembro de 2020
+# Decreto Legislativo nº 268, de 15 de dezembro de 2020
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

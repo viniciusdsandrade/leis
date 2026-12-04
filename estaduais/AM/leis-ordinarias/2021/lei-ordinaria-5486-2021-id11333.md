@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.486, de 10 de junho de 2021"
+titulo: "Lei Ordinária nº 5.486, de 9 de junho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5486"
-data: 2021-06-10
+data: 2021-06-09
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS DEPUTADOS E EX-DEPUTADOS DO AMAZONAS (ADEAM), E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2021-06-10; a epígrafe do texto dá 2021-06-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.703"
 fonte: "https://sapl.al.am.leg.br/norma/11333"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11333/5486.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.486, de 10 de junho de 2021
+# Lei Ordinária nº 5.486, de 9 de junho de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

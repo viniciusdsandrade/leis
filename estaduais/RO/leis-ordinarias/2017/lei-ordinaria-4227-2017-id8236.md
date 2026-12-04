@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.227, de 21 de dezembro de 2017"
+titulo: "Lei ordinária nº 4.227, de 18 de dezembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4227"
-data: 2017-12-21
+data: 2017-12-18
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DE APRESENTAR A CADERNETA DE VACINAÇÃO NO ATO DA MATRÍCULA NAS ESCOLAS PÚBLICAS E PRIVADAS DO ESTADO DE RONDÔNIA AOS ALUNOS DE 6 MESES A 14 ANOS DA CRECHE AO ENSINO FUNDAMENTAL."
+observacao_fonte: "A fonte dá a data 2017-12-21; a epígrafe do texto dá 2017-12-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 239"
 fonte: "https://sapl.al.ro.leg.br/norma/8236"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8236/8236_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.227, de 21 de dezembro de 2017
+# Lei ordinária nº 4.227, de 18 de dezembro de 2017
 
 AutOK.:."~~~~~~-l D.O. nO M.o, deg,J-'d:&/~~,-.--
 

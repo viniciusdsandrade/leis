@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.907, de 30 de junho de 2022"
+titulo: "Lei Ordinária nº 5.907, de 26 de maio de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5907"
-data: 2022-06-30
+data: 2022-05-26
 ementa: "ALTERA, na forma que especifica, a Lei n.º 5.633, de 29 de setembro de 2021, que \"INSTITUI o Regime de Previdência Complementar no âmbito do Estado do Amazonas; FIXA o limite máximo para a concessão de aposentadorias e pensões pelo regime de previdência de que trata o artigo 40 da Constituição Federal; AUTORIZA a adesão a plano de benefícios de previdência complementar; e dá outras providências.\", e dá outras providências."
+observacao_fonte: "A fonte dá a data 2022-06-30; a epígrafe do texto dá 2022-05-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 34.753"
 fonte: "https://sapl.al.am.leg.br/norma/11936"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11936/5907.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.907, de 30 de junho de 2022
+# Lei Ordinária nº 5.907, de 26 de maio de 2022
 
 LEI N. 5.907, DE 26 DE MAIO DE 2022.
 

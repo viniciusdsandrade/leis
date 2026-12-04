@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 457, de 27 de fevereiro de 2013"
+titulo: "Decreto Legislativo nº 457, de 21 de fevereiro de 2013"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "457"
-data: 2013-02-27
+data: 2013-02-21
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO A SENHORA VIRNA VALÉRIA DE PAULA RIBEIRO."
 publicacao: "D.O.da ALE/RO nº 025"
+observacao_fonte: "A fonte dá a data 2013-02-27; a epígrafe e o fecho do texto dão 2013-02-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/6143"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6143/6143_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 457, de 27 de fevereiro de 2013
+# Decreto Legislativo nº 457, de 21 de fevereiro de 2013
 
 Assembleia Legislativa do Estado de Rondônia.
 

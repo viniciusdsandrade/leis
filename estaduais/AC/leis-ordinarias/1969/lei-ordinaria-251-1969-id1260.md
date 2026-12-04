@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 251, de 14 de abril de 1968"
+titulo: "Lei Ordinária nº 251, de 14 de abril de 1969"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "251"
-data: 1968-04-14
+data: 1969-04-14
 ementa: "“AUTORIZA O PODER EXECUTIVO DOAR A 4ª CIA. DE FRONTEIRAS UMA RURAL WILLYS.”"
+observacao_fonte: "A fonte dá a data 1968-04-14; a epígrafe e o fecho do texto dão 1969-04-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1260"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1969/1260/1260_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 251, de 14 de abril de 1968
+# Lei Ordinária nº 251, de 14 de abril de 1969
 
 **LEI N. 251, DE 14 DE ABRIL DE 1969**
 

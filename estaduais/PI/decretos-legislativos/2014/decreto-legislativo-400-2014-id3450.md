@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 400, de 18 de dezembro de 2014"
+titulo: "Decreto Legislativo nº 400, de 17 de dezembro de 2014"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "400"
-data: 2014-12-18
+data: 2014-12-17
 ementa: "DISPÕE SOBRE A ATRIBUIÇÃO DE TITULO DE CIDADÃO PIAUIENSE AO PASTOR ABIMAEL FERNANDES PRAXEDES."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2014-12-18; o fecho do texto dá 2014-12-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/3450"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2014/3450/3450_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 400, de 18 de dezembro de 2014
+# Decreto Legislativo nº 400, de 17 de dezembro de 2014
 
 ~ !/)(J PM rl IfSSEMBLEIA. LEGISLATIVA
 

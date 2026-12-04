@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 909, de 04 de abril de 2000"
+titulo: "Lei ordinária nº 909, de 04 de julho de 2000"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "909"
-data: 2000-04-04
+data: 2000-07-04
 ementa: "DECLARA DE UTILIDADE PÚBLICA A CRECHE MENINO JESUS, COM SEDE NO MUNICÍPIO DE JI-PARANÁ/RO."
+observacao_fonte: "A fonte dá a data 2000-04-04; a epígrafe do texto dá 2000-07-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 4526, 04/07/00"
 fonte: "https://sapl.al.ro.leg.br/norma/1432"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2000/1432/1432_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 909, de 04 de abril de 2000
+# Lei ordinária nº 909, de 04 de julho de 2000
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

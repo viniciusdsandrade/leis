@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 289, de 10 de outubro de 2003"
+titulo: "Lei Complementar nº 289, de 10 de dezembro de 2003"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "289"
-data: 2003-10-10
+data: 2003-12-10
 ementa: "DISPÕE SOBRE O SUBSÍDIO DOS AUDITORES E PROCURADORES DO MINISTÉRIO PÚBLICO JUNTO AO TRIBUNAL DE CONTAS DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS"
+observacao_fonte: "A fonte dá a data 2003-10-10; a epígrafe do texto dá 2003-12-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 5373"
 fonte: "https://sapl.al.ro.leg.br/norma/422"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2003/422/422_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 289, de 10 de outubro de 2003
+# Lei Complementar nº 289, de 10 de dezembro de 2003
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

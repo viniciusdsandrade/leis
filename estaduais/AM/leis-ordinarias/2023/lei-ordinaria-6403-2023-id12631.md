@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.403, de 19 de setembro de 2023"
+titulo: "Lei Ordinária nº 6.403, de 18 de setembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6403"
-data: 2023-09-19
+data: 2023-09-18
 ementa: "Dispõe sobre a divulgação, nos sítios eletrônicos de hospitais públicos e privados, de informações sobre pacientes desconhecidos internados, no âmbito do Estado do Amazonas."
+observacao_fonte: "A fonte dá a data 2023-09-19; a epígrafe do texto dá 2023-09-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. 35.069"
 fonte: "https://sapl.al.am.leg.br/norma/12631"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12631/6403.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.403, de 19 de setembro de 2023
+# Lei Ordinária nº 6.403, de 18 de setembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

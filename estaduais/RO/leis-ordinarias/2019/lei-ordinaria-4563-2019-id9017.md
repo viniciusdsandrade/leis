@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.563, de 26 de agosto de 2019"
+titulo: "Lei ordinária nº 4.563, de 23 de agosto de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4563"
-data: 2019-08-26
+data: 2019-08-23
 ementa: "Autoriza o Poder executivo a abrir crédito suplementar por superavit financeiro e por excesso de arrecadação, até o valor de R$ 3.446.750,00, em favor da Unidade Orçamentária: Fundação de Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisas do Estado de Rondônia - FAPERO."
+observacao_fonte: "A fonte dá a data 2019-08-26; a epígrafe do texto dá 2019-08-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 157"
 fonte: "https://sapl.al.ro.leg.br/norma/9017"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/9017/lo._4.563.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.563, de 26 de agosto de 2019
+# Lei ordinária nº 4.563, de 23 de agosto de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

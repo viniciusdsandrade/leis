@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 6880, de 14/10/1997"
+titulo: "Decreto nº 6880, de 13/10/1997"
 uf: "BA"
 tipo: "Decreto"
 numero: "6880"
-data: 1997-10-14
+data: 1997-10-13
 ementa: "Abre, ao Orçamento Fiscal, na Superintendência de Desportos do Estado da Bahia - SUDESB, o crédito suplementar no valor de R$150.000,00 (cento e cinqüenta mil reais), na forma que indica e dá outras providências."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1997-10-14; o fecho do texto dá 1997-10-13, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-6880-de-14-de-outubro-de-1997"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 6880, de 14/10/1997
+# Decreto nº 6880, de 13/10/1997
 
 DECRETO Nº 6.880 DE 14 DE OUTUBRO DE 1997
 

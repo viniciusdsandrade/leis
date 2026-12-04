@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.105, de 31 de janeiro de 2023"
+titulo: "Lei Ordinária nº 4.105, de 2 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4105"
-data: 2023-01-31
+data: 2023-01-02
 ementa: "Dispõe sobre o desligamento do programa de acolhimento institucional para maiores de 18 (dezoito) anos, durante situação de emergência ou estado de calamidade pública no Estado de Tocantins."
+observacao_fonte: "A fonte dá a data 2023-01-31; a epígrafe e o fecho do texto dão 2023-01-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.242"
 fonte: "https://sapl.al.to.leg.br/norma/541"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/541/lei_4105-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.105, de 31 de janeiro de 2023
+# Lei Ordinária nº 4.105, de 2 de janeiro de 2023
 
 LEI Nº 4.105, DE 2 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.242 de 4/01/2023.
 

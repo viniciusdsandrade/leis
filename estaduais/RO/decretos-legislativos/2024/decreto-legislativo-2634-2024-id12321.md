@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.634, de 06 de novembro de 2024"
+titulo: "Decreto Legislativo nº 2.634, de 30 de outubro de 2024"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2634"
-data: 2024-11-06
+data: 2024-10-30
 ementa: "Concede o Título Honorífico de Honra ao Mérito ao Senhor Gilmar Francisco Sapucaia, pelos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "D.O ALE nº 205"
+observacao_fonte: "A fonte dá a data 2024-11-06; a epígrafe do texto dá 2024-10-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/12321"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/12321/dl_2634-24.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.634, de 06 de novembro de 2024
+# Decreto Legislativo nº 2.634, de 30 de outubro de 2024
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

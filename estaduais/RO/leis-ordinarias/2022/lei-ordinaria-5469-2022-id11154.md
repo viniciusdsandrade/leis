@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 5.469, de 08 de dezembro de 2022"
+titulo: "Lei ordinária nº 5.469, de 07 de dezembro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5469"
-data: 2022-12-08
+data: 2022-12-07
 ementa: "Cria a campanha educativa de combate ao crime de importunação sexual nas escolas da rede pública estadual de ensino do Estado de Rondônia."
+observacao_fonte: "A fonte dá a data 2022-12-08; a epígrafe e o fecho do texto dão 2022-12-07."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 234"
 fonte: "https://sapl.al.ro.leg.br/norma/11154"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/11154/l5469.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.469, de 08 de dezembro de 2022
+# Lei ordinária nº 5.469, de 07 de dezembro de 2022
 
 09/12/2022 09:17 SEI/ABC - 0034083407 - Lei
 

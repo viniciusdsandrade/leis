@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.055, de 30 de janeiro de 2023"
+titulo: "Lei Ordinária nº 4.055, de 21 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4055"
-data: 2023-01-30
+data: 2022-12-21
 ementa: "Institui a Campanha “Sinal Vermelho Contra a Violência Doméstica”, no âmbito do Estado do Tocantins, e dá outras providências."
+observacao_fonte: "A fonte dá a data 2023-01-30; a epígrafe e o fecho do texto dão 2022-12-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.234"
 fonte: "https://sapl.al.to.leg.br/norma/520"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/520/lei_4055-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.055, de 30 de janeiro de 2023
+# Lei Ordinária nº 4.055, de 21 de dezembro de 2022
 
 LEI Nº 4.055, DE 21 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.234 de 21/12/2022.
 

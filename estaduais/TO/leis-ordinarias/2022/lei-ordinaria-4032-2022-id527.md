@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.032, de 30 de janeiro de 2023"
+titulo: "Lei Ordinária nº 4.032, de 16 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4032"
-data: 2023-01-30
+data: 2022-12-16
 ementa: "Concede Título de Cidadão Tocantinense ao Senhor Valdiram Cassimiro da Rocha Silva."
+observacao_fonte: "A fonte dá a data 2023-01-30; a epígrafe e o fecho do texto dão 2022-12-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.231"
 fonte: "https://sapl.al.to.leg.br/norma/527"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/527/lei_4032-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.032, de 30 de janeiro de 2023
+# Lei Ordinária nº 4.032, de 16 de dezembro de 2022
 
 LEI Nº 4.032, DE 16 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.231 de 16/12/2022.
 

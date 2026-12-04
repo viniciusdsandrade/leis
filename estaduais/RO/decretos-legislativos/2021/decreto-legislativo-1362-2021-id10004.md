@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 1.362, de 22 de outubro de 2021"
+titulo: "Decreto Legislativo nº 1.362, de 20 de outubro de 2021"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "1362"
-data: 2021-10-22
+data: 2021-10-20
 ementa: "Concede Medalha do Mérito Legislativo ao Capitão da Polícia Militar do Estado de Rondônia Maik Terres da Silva."
 publicacao: "DO-e-ALE nº 190"
+observacao_fonte: "A fonte dá a data 2021-10-22; a epígrafe do texto dá 2021-10-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/10004"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10004/dl_n1.362-21.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.362, de 22 de outubro de 2021
+# Decreto Legislativo nº 1.362, de 20 de outubro de 2021
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

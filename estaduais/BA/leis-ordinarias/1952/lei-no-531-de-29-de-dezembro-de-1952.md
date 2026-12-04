@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 531, de 29/12/1952"
+titulo: "Lei Ordinária nº 531, de 24/12/1952"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "531"
-data: 1952-12-29
+data: 1952-12-24
 ementa: "Orça a Receita e fixa a Despesa do Estado para o exercício de 1953."
+observacao_fonte: "A fonte dá a data 1952-12-29; o fecho do texto dá 1952-12-24, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-531-de-29-de-dezembro-de-1952"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 531, de 29/12/1952
+# Lei Ordinária nº 531, de 24/12/1952
 
 LEI Nº 531 DE 29 DE DEZEMBRO DE 1952
 

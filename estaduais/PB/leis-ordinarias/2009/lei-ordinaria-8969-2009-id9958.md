@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 8.969, de 30 de novembro de 2009"
+titulo: "Lei Ordinária nº 8.969, de 30 de outubro de 2009"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "8969"
-data: 2009-11-30
+data: 2009-10-30
 ementa: "INCLUI NO CALENDÁRIO DE EVENTOS TURÍSTICOS DO ESTADO A FESTA DA COLHEITA, DO MUNICÍPIO DE MOGEIRO,NESTE ESTADO."
+observacao_fonte: "A fonte dá a data 2009-11-30; a epígrafe do texto dá 2009-10-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/9958"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9958/9958_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.969, de 30 de novembro de 2009
+# Lei Ordinária nº 8.969, de 30 de outubro de 2009
 
 i.;F~:-tifi~:ú "dfD tl'!'· d('\" 'jt'~ <', • '"I,' ,', l~
 

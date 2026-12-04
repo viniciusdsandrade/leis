@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.812, de 20 de setembro de 2016"
+titulo: "LEI ORDINARIA nº 7.812, de 19 de setembro de 2016"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7812"
-data: 2016-09-20
+data: 2016-09-19
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR AO ORÇAMENTO VIGENTE CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS NO VALOR QUE MENCIONA, E ADOTA OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2016-09-20; o fecho do texto dá 2016-09-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1211"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2016/1211/1211_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.812, de 20 de setembro de 2016
+# LEI ORDINARIA nº 7.812, de 19 de setembro de 2016
 
 AUTORIZA O PODER EXECUTIVO A ABRIR AO ORÇAMENTO VIGENTE CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DE ALAGOAS NO VALOR QUE MENCIONA, E ADOTA OUTRAS PROVIDÊNCIAS.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 6.200, de 27 de dezembro de 2000"
+titulo: "LEI ORDINARIA nº 6.200, de 27 de setembro de 2000"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6200"
-data: 2000-12-27
+data: 2000-09-27
 ementa: "TORNA OBRIGATÓRIO E NOTAÇÃO EM CÓDIGO BRAILLE, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2000-12-27; a epígrafe e o fecho do texto dão 2000-09-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/178"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/178/178_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 6.200, de 27 de dezembro de 2000
+# LEI ORDINARIA nº 6.200, de 27 de setembro de 2000
 
 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 201, de 08 de abril de 2004"
+titulo: "Decreto Legislativo nº 201, de 08 de outubro de 2004"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "201"
-data: 2004-04-08
+data: 2004-10-08
 ementa: "CONCEDE O TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO SENADOR JOSÉ SARNEY."
 publicacao: "D.ALE.N. 28"
+observacao_fonte: "A fonte dá a data 2004-04-08; a epígrafe do texto dá 2004-10-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4603"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2004/4603/4603_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 201, de 08 de abril de 2004
+# Decreto Legislativo nº 201, de 08 de outubro de 2004
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

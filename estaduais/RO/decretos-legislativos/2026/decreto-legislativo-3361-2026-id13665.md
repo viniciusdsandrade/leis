@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 3.361, de 01 de abril de 2026"
+titulo: "Decreto Legislativo nº 3.361, de 07 de abril de 2026"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "3361"
-data: 2026-04-01
+data: 2026-04-07
 ementa: "Concede Título Honorífico de Honra ao Mérito ao Senhor Bruno Celestino dos Santos."
 publicacao: "D.O.ALE nº 65"
+observacao_fonte: "A fonte dá a data 2026-04-01; a epígrafe do texto dá 2026-04-07."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/13665"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/13665/dl_3.361-26.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 3.361, de 01 de abril de 2026
+# Decreto Legislativo nº 3.361, de 07 de abril de 2026
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

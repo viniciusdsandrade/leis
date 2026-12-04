@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.619, de 16 de julho de 2018"
+titulo: "Lei Ordinária nº 4.619, de 11 de julho de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4619"
-data: 2018-07-16
+data: 2018-07-11
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE POR PARTE DOS HOSPITAIS PÚBLICOS E PRIVADOS, DO REGISTRO E DA COMUNICAÇÃO IMEDIATA DE RECÉM-NASCIDOS COM DEFICIÊNCIA ÀS INSTITUIÇÕES NO ESTADO DO AMAZONAS."
+observacao_fonte: "A fonte dá a data 2018-07-16; a epígrafe do texto dá 2018-07-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.803"
 fonte: "https://sapl.al.am.leg.br/norma/10119"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10119/10119_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.619, de 16 de julho de 2018
+# Lei Ordinária nº 4.619, de 11 de julho de 2018
 
 LEI N. 4.619, DE 11 DE JULHO DE 2018.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 422, de 12 de julho de 2015"
+titulo: "Decreto Legislativo nº 422, de 14 de julho de 2015"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "422"
-data: 2015-07-12
+data: 2015-07-14
 ementa: "DISPÕE SOBRE A APROVAÇÃO DO NOME DE MARIA PEREIRA DA SILVA XAVIER, PARA COMPOR O COLENDO CONSELHO ESTADUAL DE EDUCAÇÃO, QUALIDADE DE TITULAR."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2015-07-12; a epígrafe do texto dá 2015-07-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/3608"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2015/3608/3608_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 422, de 12 de julho de 2015
+# Decreto Legislativo nº 422, de 14 de julho de 2015
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

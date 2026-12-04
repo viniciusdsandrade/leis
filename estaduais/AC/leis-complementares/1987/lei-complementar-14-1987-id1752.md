@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 14, de 18 de dezembro de 1987"
+titulo: "Lei Complementar nº 14, de 9 de dezembro de 1987"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "14"
-data: 1987-12-18
+data: 1987-12-09
 ementa: "“DISPÕE SOBRE A CRIAÇÃO DO PLANO DE CARGOS, SALÁRIOS, BENEFÍCIOS E VANTAGENS DO MAGISTÉRIO ACREANO E DÁ OUTRAS PROVIDÊNCIAS.”"
+observacao_fonte: "A fonte dá a data 1987-12-18; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1987-12-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1752"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1987/1752/1752_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 14, de 18 de dezembro de 1987
+# Lei Complementar nº 14, de 9 de dezembro de 1987
 
 **LEI COMPLEMENTAR N. 14, DE 18 DE NOVEMBRO DE 1987**
 

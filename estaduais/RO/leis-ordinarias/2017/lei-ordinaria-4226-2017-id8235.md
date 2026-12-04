@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.226, de 21 de dezembro de 2017"
+titulo: "Lei ordinária nº 4.226, de 18 de dezembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4226"
-data: 2017-12-21
+data: 2017-12-18
 ementa: "INSTITUI A SEMANA DE INCENTIVO À PARTICIPAÇÃO DA MULHER NO PROCESSO ELEITORAL, A SER REALIZADA, ANUALMENTE, NA PRIMEIRA SEMANA DO MÊS DE JUNHO."
+observacao_fonte: "A fonte dá a data 2017-12-21; a epígrafe do texto dá 2017-12-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 239"
 fonte: "https://sapl.al.ro.leg.br/norma/8235"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8235/8235_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.226, de 21 de dezembro de 2017
+# Lei ordinária nº 4.226, de 18 de dezembro de 2017
 
 \
 

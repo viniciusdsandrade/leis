@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.315, de 19 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.315, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5315"
-data: 2020-11-19
+data: 2020-11-18
 ementa: "DISPÕE SOBRE A CRIAÇÃO DO APLICATIVO PARA SMARTPHONES E TABLETS “APLICATIVO GUIA TURÍSTICO VIRTUAL CONHEÇA O AMAZONAS”."
+observacao_fonte: "A fonte dá a data 2020-11-19; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1590"
 fonte: "https://sapl.al.am.leg.br/norma/11115"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11115/5315.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.315, de 19 de novembro de 2020
+# Lei Ordinária nº 5.315, de 18 de novembro de 2020
 
 LEI N. 5.315, DE 18 DE NOVEMBRO DE 2020.
 

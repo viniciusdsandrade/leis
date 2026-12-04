@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.897, de 09 de agosto de 2008"
+titulo: "Lei ordinária nº 1.897, de 09 de maio de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1897"
-data: 2008-08-09
+data: 2008-05-09
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE MÃES, IDOSOS E CRIANÇAS CARENTES –- AMICC, EM PORTO VELHO."
+observacao_fonte: "A fonte dá a data 2008-08-09; a epígrafe do texto dá 2008-05-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. nº994"
 fonte: "https://sapl.al.ro.leg.br/norma/4152"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4152/4152_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.897, de 09 de agosto de 2008
+# Lei ordinária nº 1.897, de 09 de maio de 2008
 
 T" GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

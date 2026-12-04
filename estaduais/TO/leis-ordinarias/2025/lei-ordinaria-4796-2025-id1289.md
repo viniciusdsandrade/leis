@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.796, de 21 de agosto de 2025"
+titulo: "Lei Ordinária nº 4.796, de 21 de julho de 2025"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4796"
-data: 2025-08-21
+data: 2025-07-21
 ementa: "Institui o Programa de Incentivo ao Turismo Pedagógico no âmbito do Estado do Tocantins."
+observacao_fonte: "A fonte dá a data 2025-08-21; a epígrafe do texto dá 2025-07-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6.861"
 fonte: "https://sapl.al.to.leg.br/norma/1289"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1289/lei_4796-2025.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.796, de 21 de agosto de 2025
+# Lei Ordinária nº 4.796, de 21 de julho de 2025
 
 LEI Nº 4.796 DE 21 DE JULHO DE 2025. Autor: Deputado Léo Barbosa Publicada no Diário Oficial n° 6.861, de 22/07/2025.
 

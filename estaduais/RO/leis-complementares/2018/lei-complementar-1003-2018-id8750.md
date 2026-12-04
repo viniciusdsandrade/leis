@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 1.003, de 28 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.003, de 28 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1003"
-data: 2018-12-28
+data: 2018-11-28
 ementa: "ALTERA A LEI COMPLEMENTAR Nº 117, DE 04 DE NOVEMBRO DE 1994, QUE \"CRIA A DEFENSORIA PÚBLICA DO ESTADO DE RONDÔNIA\"."
+observacao_fonte: "A fonte dá a data 2018-12-28; a epígrafe e o fecho do texto dão 2018-11-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 218"
 fonte: "https://sapl.al.ro.leg.br/norma/8750"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8750/lc1003.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.003, de 28 de dezembro de 2018
+# Lei Complementar nº 1.003, de 28 de novembro de 2018
 
 28/11/2018 SEI/ABC - 3858318 - Lei Complementar
 

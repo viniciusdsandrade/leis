@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.735, de 22 de abril de 2025"
+titulo: "Decreto Legislativo nº 2.735, de 16 de abril de 2025"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2735"
-data: 2025-04-22
+data: 2025-04-16
 ementa: "Concede o Título Honorífico de Cidadão Honorário do Estado de Rondônia ao Senhor Gabriel de Moraes Correia Tomasete."
 publicacao: "D.O.ALE nº 73"
+observacao_fonte: "A fonte dá a data 2025-04-22; a epígrafe do texto dá 2025-04-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/12575"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/12575/dl_2.735.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.735, de 22 de abril de 2025
+# Decreto Legislativo nº 2.735, de 16 de abril de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

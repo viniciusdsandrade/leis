@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 417, de 10 de janeiro de 2008"
+titulo: "Lei Complementar nº 417, de 9 de janeiro de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "417"
-data: 2008-01-10
+data: 2008-01-09
 ementa: "ALTERA ANEXO ÚNICO DA LEI COMPLEMENTAR N° 412, DE 28 DE DEZEMBRO DE 2007 SEAPEN"
+observacao_fonte: "A fonte dá a data 2008-01-10; a epígrafe do texto dá 2008-01-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. n° 913"
 fonte: "https://sapl.al.ro.leg.br/norma/3846"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/3846/3846_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 417, de 10 de janeiro de 2008
+# Lei Complementar nº 417, de 9 de janeiro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

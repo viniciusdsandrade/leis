@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.901, de 16 de maio de 2004"
+titulo: "Lei Ordinária nº 1.901, de 16 de maio de 2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1901"
-data: 2004-05-16
+data: 2007-05-16
 ementa: "\"MODIFICA DISPOSITIVOS DA LEI N. 1566, DE 4 DE JUNHO DE 2004."
+observacao_fonte: "A fonte dá a data 2004-05-16; a epígrafe do texto dá 2007-05-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3306"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3306/3306_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.901, de 16 de maio de 2004
+# Lei Ordinária nº 1.901, de 16 de maio de 2007
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

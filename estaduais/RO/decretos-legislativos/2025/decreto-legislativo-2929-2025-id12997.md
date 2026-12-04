@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.929, de 18 de setembro de 2025"
+titulo: "Decreto Legislativo nº 2.929, de 17 de setembro de 2025"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2929"
-data: 2025-09-18
+data: 2025-09-17
 ementa: "Concede a Medalha do Mérito Legislativo ao 1º SGT PM Josias Pereira Dias."
 publicacao: "D.O.ALE nº 174"
+observacao_fonte: "A fonte dá a data 2025-09-18; a epígrafe do texto dá 2025-09-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/12997"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/12997/dl_2.929-25.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.929, de 18 de setembro de 2025
+# Decreto Legislativo nº 2.929, de 17 de setembro de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

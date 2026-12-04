@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 15661, de 01/11/2014"
+titulo: "Decreto nº 15661, de 17/11/2014"
 uf: "BA"
 tipo: "Decreto"
 numero: "15661"
-data: 2014-11-01
+data: 2014-11-17
 ementa: "Altera o Decreto nº 13.780, de 16 de março de 2012, que regulamenta o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS, e dá outras"
 publicacao: "DOE domingo, 2 de Novembro de 2014"
+observacao_fonte: "A fonte dá a data 2014-11-01; o fecho do texto dá 2014-11-17, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-15661-de-01-de-novembro-de-2014"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 15661, de 01/11/2014
+# Decreto nº 15661, de 17/11/2014
 
 DECRETO Nº 15.661 DE 01 DE NOVEMBRO DE 2014
 

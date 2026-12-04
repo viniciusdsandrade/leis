@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 355, de 20 de novembro de 2002"
+titulo: "Lei Ordinária nº 355, de 20 de dezembro de 2002"
 uf: "RR"
 tipo: "Lei Ordinária"
 numero: "355"
-data: 2002-11-20
+data: 2002-12-20
 ementa: "Dispõe sobre a preferência na aquisição de unidades habitacionais populares para portadores de deficiência física permanente e dá outras providências."
+observacao_fonte: "A fonte dá a data 2002-11-20; a epígrafe do texto dá 2002-12-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.rr.leg.br/norma/357"
 arquivo: "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/2002/357/lei_no_355_de_20.12.02.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 355, de 20 de novembro de 2002
+# Lei Ordinária nº 355, de 20 de dezembro de 2002
 
 O"»
 

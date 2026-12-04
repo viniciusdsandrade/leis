@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.118, de 09 de outubro de 2024"
+titulo: "Lei Ordinária nº 7.118, de 03 de outubro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7118"
-data: 2024-10-09
+data: 2024-10-03
 ementa: "Altera, na forma que especifica, a Lei nº 6.468, de 10 de outubro de 2023, que estabelece o atendimento especializado nas provas realizadas no Departamento Estadual de Trânsito – DETRAN/AM, para as pessoas com dislexia (amplia o atendimento especializado à população com deficiência auditiva, Transtorno do Déficit de Atenção e Hiperatividade - TDAH e/ou Transtorno do Espectro Autista (TEA) na realização dos exames do Detran/AM)."
+observacao_fonte: "A fonte dá a data 2024-10-09; a epígrafe do texto dá 2024-10-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.324"
 fonte: "https://sapl.al.am.leg.br/norma/13490"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13490/7118.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.118, de 09 de outubro de 2024
+# Lei Ordinária nº 7.118, de 03 de outubro de 2024
 
 LEI Nº 7.118, DE 3 DE OUTUBRO DE 2024.
 

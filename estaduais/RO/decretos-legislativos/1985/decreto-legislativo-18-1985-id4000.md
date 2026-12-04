@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 18, de "
+titulo: "Decreto Legislativo nº 18, de 29 de novembro de 1985"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "18"
-data: ""
+data: 1985-11-29
 ementa: "SUSTA PROCESSOS DO DEPUTADO TOMÁS GUILHERME CORREIA."
 publicacao: "DOE. 962"
+observacao_fonte: "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1985-11-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4000"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1985/4000/4000_texto_integral.doc"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 18, de 
+# Decreto Legislativo nº 18, de 29 de novembro de 1985
 
 **DECRETO LEGISLATIVO N° 018, DE 29 DE NOVEBRO DE 1985.**
 

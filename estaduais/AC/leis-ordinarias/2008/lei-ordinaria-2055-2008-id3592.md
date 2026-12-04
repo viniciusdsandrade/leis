@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 2.055, de 12 de outubro de 2008"
+titulo: "Lei Ordinária nº 2.055, de 10 de dezembro de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2055"
-data: 2008-10-12
+data: 2008-12-10
 ementa: "\"CONCEDE O TÍTULO DE CIDADÃO ACREANO AO SR. ARTUR JOSÉ SILVA PALMA DUARTE.\""
+observacao_fonte: "A fonte dá a data 2008-10-12; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2008-12-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3592"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3592/3592_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.055, de 12 de outubro de 2008
+# Lei Ordinária nº 2.055, de 10 de dezembro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

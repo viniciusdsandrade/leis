@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.726, de 09 de setembro de 2015"
+titulo: "LEI ORDINARIA nº 7.726, de 08 de setembro de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7726"
-data: 2015-09-09
+data: 2015-09-08
 ementa: "DISPÕE SOBRE O REAJUSTE DOS SUBSÍDIOS DOS SERVIDORES DO MAGISTÉRIO PÚBLICO ESTADUAL E DOS PROFISSIONAIS DA EDUCAÇÃO DO PODER EXECUTIVO DO ESTADO DE ALAGOAS."
+observacao_fonte: "A fonte dá a data 2015-09-09; a epígrafe e o fecho do texto dão 2015-09-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/674"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/674/674_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.726, de 09 de setembro de 2015
+# LEI ORDINARIA nº 7.726, de 08 de setembro de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

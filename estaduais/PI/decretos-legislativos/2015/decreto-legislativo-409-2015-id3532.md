@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 409, de 07 de maio de 2015"
+titulo: "Decreto Legislativo nº 409, de 13 de maio de 2015"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "409"
-data: 2015-05-07
+data: 2015-05-13
 ementa: "DISPÕE SOBRE A CONCESSÃO DE TÍTULO DE CIDADANIA PIAUIENSE AO SENHOR NIVALDO EXPEDITO DE CARVALHO ( CHAMBINHO DO ACORDEON)"
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2015-05-07; a epígrafe do texto dá 2015-05-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/3532"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2015/3532/decreto_409.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 409, de 07 de maio de 2015
+# Decreto Legislativo nº 409, de 13 de maio de 2015
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

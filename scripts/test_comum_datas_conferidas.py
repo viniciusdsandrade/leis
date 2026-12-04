@@ -1,0 +1,55 @@
+"""comum.caminhos e comum.gravar com a tabela de datas conferidas (scripts/dados/datas-conferidas-estaduais.json)."""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comum  # noqa: E402
+
+
+class DatasConferidas(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        tabela = os.path.join(self.tmp.name, "datas.json")
+        with open(tabela, "w", encoding="utf-8") as f:
+            json.dump({"atos": [{
+                "caminho": "MT/decretos-legislativos/1992/dlg-2744-1992-06-02.md",
+                "caminho_pela_fonte": "MT/decretos-legislativos/1992/dlg-2744-1992-06-12.md",
+                "data_anterior": "1992-06-12", "data": "1992-06-02", "titulo": "Decreto Legislativo nº 2744, de 02/06/1992",
+                "campos": {"observacao_fonte": "A fonte dá a data 1992-06-12; a epígrafe do texto dá 1992-06-02."}}]}, f)
+        raiz = os.path.join(self.tmp.name, "estaduais")
+        for alvo, valor in (("DATAS_CONFERIDAS", tabela), ("RAIZ_ESTADUAIS", raiz)):
+            p = mock.patch.object(comum, alvo, valor)
+            p.start()
+            self.addCleanup(p.stop)
+        comum.datas_conferidas.cache_clear()
+        self.addCleanup(comum.datas_conferidas.cache_clear)
+        self.raiz = raiz
+
+    def gravar(self, data, titulo):
+        md, fonte = comum.caminhos("MT", "decretos-legislativos", 1992, f"dlg-2744-1992-{data[5:]}")
+        meta = [("titulo", titulo), ("uf", "MT"), ("data", data), ("fonte", "https://exemplo")]
+        comum.gravar(md, fonte, "<p>x</p>", meta, f"# {titulo}\n\ntexto\n")
+        with open(md, encoding="utf-8") as f:
+            return os.path.relpath(md, self.raiz), f.read()
+
+    def test_a_fonte_com_a_data_errada_grava_a_conferida(self):
+        caminho, texto = self.gravar("1992-06-12", "Decreto Legislativo nº 2744, de 12/06/1992")
+        self.assertEqual(caminho, "MT/decretos-legislativos/1992/dlg-2744-1992-06-02.md")
+        self.assertIn("\ndata: 1992-06-02\n", texto)
+        self.assertIn("# Decreto Legislativo nº 2744, de 02/06/1992\n", texto)
+        self.assertIn('observacao_fonte: "A fonte dá a data 1992-06-12; a epígrafe do texto dá 1992-06-02."', texto)
+
+    def test_a_fonte_que_corrigiu_a_data_vale_como_esta(self):
+        caminho, texto = self.gravar("1992-06-02", "Decreto Legislativo nº 2744, de 02/06/1992 (fonte)")
+        self.assertEqual(caminho, "MT/decretos-legislativos/1992/dlg-2744-1992-06-02.md")
+        self.assertIn("# Decreto Legislativo nº 2744, de 02/06/1992 (fonte)\n", texto)
+        self.assertNotIn("observacao_fonte", texto)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 14387, de 10/11/2021"
+titulo: "Lei Ordinária nº 14387, de 10/12/2021"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "14387"
-data: 2021-11-10
+data: 2021-12-10
 ementa: "Denomina \"Rodovia Pedro Gonzaga de Menezes” a BA-220, no trecho que interliga os povoados de Poços/Tiquara/Brejão da Caatinga/São Tomé, no Município de Campo Formoso, Estado da Bahia."
+observacao_fonte: "A fonte dá a data 2021-11-10; a epígrafe e o fecho do texto dão 2021-12-10."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE sábado, 11 de Dezembro de 2021"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14387-de-10-de-dezembro-de-2021"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 14387, de 10/11/2021
+# Lei Ordinária nº 14387, de 10/12/2021
 
 LEI Nº 14.387 DE 10 DE DEZEMBRO DE 2021
 

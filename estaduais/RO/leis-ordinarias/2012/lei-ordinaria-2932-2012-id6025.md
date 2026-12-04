@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.932, de 20 de dezembro de 2010"
+titulo: "Lei ordinária nº 2.932, de 20 de dezembro de 2012"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2932"
-data: 2010-12-20
+data: 2012-12-20
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR ATÉ O MONTANTE DE RS 8.302.000,00 EM FAVOR DA UNIDADE ORÇAMENTÁRIA MINISTÉRIO PÚBLICO DO ESTADO DE RONDÔNIA - MP."
+observacao_fonte: "A fonte dá a data 2010-12-20; a epígrafe e o fecho do texto dão 2012-12-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ro.leg.br/norma/6025"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2012/6025/6025_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.932, de 20 de dezembro de 2010
+# Lei ordinária nº 2.932, de 20 de dezembro de 2012
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

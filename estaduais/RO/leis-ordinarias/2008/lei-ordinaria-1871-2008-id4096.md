@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.871, de 13 de abril de 2008"
+titulo: "Lei ordinária nº 1.871, de 13 de março de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1871"
-data: 2008-04-13
+data: 2008-03-13
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR ATÉ O MONTANTE DE R$ 455.350,64, EM FAVOR DA SECRETARIA DE ESTADO DA SEGURANÇA, DEFESA E CIDADANIA –- SESDEC E DA SECRETARIA DE ESTADO DE JUSTIÇA –- SEJUS."
+observacao_fonte: "A fonte dá a data 2008-04-13; a epígrafe do texto dá 2008-03-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 956"
 fonte: "https://sapl.al.ro.leg.br/norma/4096"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4096/4096_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.871, de 13 de abril de 2008
+# Lei ordinária nº 1.871, de 13 de março de 2008
 
 T
 

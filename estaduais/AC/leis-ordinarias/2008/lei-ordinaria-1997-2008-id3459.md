@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.997, de 18 de fevereiro de 2007"
+titulo: "Lei Ordinária nº 1.997, de 18 de fevereiro de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1997"
-data: 2007-02-18
+data: 2008-02-18
 ementa: "\"AUTORIZA O PODER EXECUTIVO A INSTITUIR A SEMANA DE ATENDIMENTO INTEGRAL À SAÚDE DA MULHER.\""
+observacao_fonte: "A fonte dá a data 2007-02-18; a epígrafe do texto dá 2008-02-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3459"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3459/3459_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.997, de 18 de fevereiro de 2007
+# Lei Ordinária nº 1.997, de 18 de fevereiro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

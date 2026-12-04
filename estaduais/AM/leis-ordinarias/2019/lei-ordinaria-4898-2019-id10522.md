@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.898, de 30 de agosto de 2019"
+titulo: "Lei Ordinária nº 4.898, de 30 de julho de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4898"
-data: 2019-08-30
+data: 2019-07-30
 ementa: "INSTITUI, no Calendário Oficial do estado do Amazonas, o “Dezembro Verde”, mês da reflexão sobre o abandono de animais e dá outras providências."
+observacao_fonte: "A fonte dá a data 2019-08-30; a epígrafe do texto dá 2019-07-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.053"
 fonte: "https://sapl.al.am.leg.br/norma/10522"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10522/lei_n._4898.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.898, de 30 de agosto de 2019
+# Lei Ordinária nº 4.898, de 30 de julho de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

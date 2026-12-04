@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.633, de 18 de dezembro de 2023"
+titulo: "Lei Ordinária nº 6.633, de 13 de dezembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6633"
-data: 2023-12-18
+data: 2023-12-13
 ementa: "Veda o protesto em cartório dos débitos relativos ao inadimplemento das faturas de energia dos consumidores do Estado do Amazonas"
+observacao_fonte: "A fonte dá a data 2023-12-18; a epígrafe do texto dá 2023-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2147"
 fonte: "https://sapl.al.am.leg.br/norma/12901"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12901/6633.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.633, de 18 de dezembro de 2023
+# Lei Ordinária nº 6.633, de 13 de dezembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

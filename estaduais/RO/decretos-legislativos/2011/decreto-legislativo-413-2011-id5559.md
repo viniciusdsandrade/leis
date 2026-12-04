@@ -3,9 +3,10 @@ titulo: "Decreto Legislativo nº 413, de 09 de novembro de 201"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "413"
-data: 0201-11-09
+data: 2011-11-09
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO SENHOR SARGENTO DA POLÍCIA MILITAR EDIVALDO SIQUEIRA E SILVA."
 publicacao: "DO/ALE N° 148"
+observacao_fonte: "A fonte dá a data 0201-11-09; a epígrafe do texto dá 2011-11-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/5559"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5559/5559_texto_integral.pdf"

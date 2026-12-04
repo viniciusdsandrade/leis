@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.048, de 01 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.048, de 20 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4048"
-data: 2023-02-01
+data: 2022-12-20
 ementa: "Autoriza o Poder Executivo a contratar operação de crédito externo junto ao Banco Interamericano de Desenvolvimento – BID, com a garantia da União, e adota outras providências."
+observacao_fonte: "A fonte dá a data 2023-02-01; a epígrafe e o fecho do texto dão 2022-12-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6233"
 fonte: "https://sapl.al.to.leg.br/norma/556"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/556/lei_4048-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.048, de 01 de fevereiro de 2023
+# Lei Ordinária nº 4.048, de 20 de dezembro de 2022
 
 LEI Nº 4.048, DE 20 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.233 de 20/12/2022.
 

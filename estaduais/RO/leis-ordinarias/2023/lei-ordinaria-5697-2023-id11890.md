@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 5.697, de 19 de dezembro de 2023"
+titulo: "Lei ordinária nº 5.697, de 18 de dezembro de 2023"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5697"
-data: 2023-12-19
+data: 2023-12-18
 ementa: "Altera e acresce dispositivos à Lei n° 2.204, de 18 de dezembro de 2009."
+observacao_fonte: "A fonte dá a data 2023-12-19; a epígrafe e o fecho do texto dão 2023-12-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 238"
 fonte: "https://sapl.al.ro.leg.br/norma/11890"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11890/l5697.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.697, de 19 de dezembro de 2023
+# Lei ordinária nº 5.697, de 18 de dezembro de 2023
 
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 19/12/2023 Publicação: 19/12/2023
 

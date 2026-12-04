@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.971, de 28 de dezembro de 2007"
+titulo: "Lei Ordinária nº 1.971, de 27 de dezembro de 2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1971"
-data: 2007-12-28
+data: 2007-12-27
 ementa: "\" ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DO ACRE PARA O EXERCÍCIO FINANCEIRO DE 2008 E DÁ OUTRAS PROVIDÊNCIAS.\""
+observacao_fonte: "A fonte dá a data 2007-12-28; a epígrafe e o fecho do texto dão 2007-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3503"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3503/3503_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.971, de 28 de dezembro de 2007
+# Lei Ordinária nº 1.971, de 27 de dezembro de 2007
 
 **LEI N. 1.971, DE 27 DE DEZEMBRO DE 2007**
 

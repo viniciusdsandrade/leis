@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 3.964, de 21 de julho de 2022"
+titulo: "Lei Ordinária nº 3.964, de 20 de julho de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "3964"
-data: 2022-07-21
+data: 2022-07-20
 ementa: "Torna obrigatória a disponibilidade de mesas e cadeiras em Shopping Centers e Centros Comerciais, nas áreas de alimentação, para pessoas com deficiência ou mobilidade reduzida."
+observacao_fonte: "A fonte dá a data 2022-07-21; a epígrafe e o fecho do texto dão 2022-07-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.to.leg.br/norma/441"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/441/lei_3964-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3.964, de 21 de julho de 2022
+# Lei Ordinária nº 3.964, de 20 de julho de 2022
 
 LEI Nº 3.964, DE 20 DE JULHO DE 2022. Publicado no Diário Oficial nº 6133 de 21/07/2022.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.622, de 16 de julho de 2018"
+titulo: "Lei Ordinária nº 4.622, de 11 de julho de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4622"
-data: 2018-07-16
+data: 2018-07-11
 ementa: "INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO ESTADO DO AMAZONAS O FESTIVAL CANTA TARUMÃ E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2018-07-16; a epígrafe do texto dá 2018-07-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.803"
 fonte: "https://sapl.al.am.leg.br/norma/10122"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10122/10122_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.622, de 16 de julho de 2018
+# Lei Ordinária nº 4.622, de 11 de julho de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

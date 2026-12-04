@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 1324, de 14/10/1960"
+titulo: "Lei Ordinária nº 1324, de 14/09/1960"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "1324"
-data: 1960-10-14
+data: 1960-09-14
 ementa: "Autoriza a abertura do crédito especial de Cr$2.145.472,60."
+observacao_fonte: "A fonte dá a data 1960-10-14; o fecho do texto dá 1960-09-14, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1324-de-14-de-outubro-de-1960"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1324, de 14/10/1960
+# Lei Ordinária nº 1324, de 14/09/1960
 
 LEI Nº 1.324 DE 14 DE OUTUBRO DE 1960
 

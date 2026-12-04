@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.365, de 05 de outubro de 2023"
+titulo: "Decreto Legislativo nº 2.365, de 27 de setembro de 2023"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2365"
-data: 2023-10-05
+data: 2023-09-27
 ementa: "Concede o Título Honorífico de Honra ao Mérito ao Senhor João Carlos Rodrigues Venturin pelos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "DO-e-ALE n°179"
+observacao_fonte: "A fonte dá a data 2023-10-05; a epígrafe do texto dá 2023-09-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/11691"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11691/dl_2365-23.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.365, de 05 de outubro de 2023
+# Decreto Legislativo nº 2.365, de 27 de setembro de 2023
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

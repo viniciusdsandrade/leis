@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.723, de 25 de abril de 2011"
+titulo: "Lei ordinária nº 2.723, de 25 de abril de 2012"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2723"
-data: 2011-04-25
+data: 2012-04-25
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR ESPECIAL ATÉ O MONTANTE DE R$ 3.020.960,25, CRIAR PROJETO/ATIVIDADE E ELEMENTO DE DESPESA EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS COORDENADORIA DE APOIO À GOVERNADORIA - CGAG E SECRETARIA DE ESTADO DE JUSTIÇA - SEJUS."
+observacao_fonte: "A fonte dá a data 2011-04-25; o fecho do texto dá 2012-04-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE N° 1963"
 fonte: "https://sapl.al.ro.leg.br/norma/5688"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2012/5688/5688_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.723, de 25 de abril de 2011
+# Lei ordinária nº 2.723, de 25 de abril de 2012
 
 LEIN. 2.723 .DE 25 DE ABRIL DE 2012.
 

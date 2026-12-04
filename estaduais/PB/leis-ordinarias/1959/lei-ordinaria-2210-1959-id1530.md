@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 2.210, de 19 de novembro de 1959"
+titulo: "Lei Ordinária nº 2.210, de 19 de dezembro de 1959"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "2210"
-data: 1959-11-19
+data: 1959-12-19
 ementa: "CRIA NO MUNICÍPIO DE ITAPORANGA O DISTRITO DE CURRAL VELHO."
+observacao_fonte: "A fonte dá a data 1959-11-19; o fecho do texto dá 1959-12-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/1530"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1959/1530/1530_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.210, de 19 de novembro de 1959
+# Lei Ordinária nº 2.210, de 19 de dezembro de 1959
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

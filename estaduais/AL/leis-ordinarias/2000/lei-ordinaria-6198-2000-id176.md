@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 6.198, de 27 de dezembro de 2000"
+titulo: "LEI ORDINARIA nº 6.198, de 27 de setembro de 2000"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6198"
-data: 2000-12-27
+data: 2000-09-27
 ementa: "OBRIGAM OS BARES, RESTAURANTES, LANCHONETES, HOTÉIS E MOTÉIS A COLOCAREM À DISPOSIÇÃO DOS FREGUESES DEFICIENTES VISUAIS, CARDÁPIOS EM BRAILLE E DÁ OUTRAS PROVIDÊNCIAS ."
+observacao_fonte: "A fonte dá a data 2000-12-27; a epígrafe e o fecho do texto dão 2000-09-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/176"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/176/176_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 6.198, de 27 de dezembro de 2000
+# LEI ORDINARIA nº 6.198, de 27 de setembro de 2000
 
 EMBED PBrush
 

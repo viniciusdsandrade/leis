@@ -1,17 +1,18 @@
 ---
-titulo: "EMENDA À CONSTITUIÇÃO nº 26, de 19 de fevereiro de 2002"
+titulo: "EMENDA À CONSTITUIÇÃO nº 26, de 19 de junho de 2002"
 uf: "AL"
 tipo: "Emenda Constitucional"
 numero: "26"
-data: 2002-02-19
+data: 2002-06-19
 ementa: "DÁ NOVA REDAÇÃO AO ART. 74 DA CONSTITUIÇÃO ESTADUAL."
+observacao_fonte: "A fonte dá a data 2002-02-19; o fecho do texto dá 2002-06-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/55"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2002/55/55_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# EMENDA À CONSTITUIÇÃO nº 26, de 19 de fevereiro de 2002
+# EMENDA À CONSTITUIÇÃO nº 26, de 19 de junho de 2002
 
 EMENDA CONSTITUCIONAL Nº 26/2002
 

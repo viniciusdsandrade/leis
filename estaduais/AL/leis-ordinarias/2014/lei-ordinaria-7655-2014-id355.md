@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.655, de 19 de setembro de 2014"
+titulo: "LEI ORDINARIA nº 7.655, de 10 de setembro de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7655"
-data: 2014-09-19
+data: 2014-09-10
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DE PERMANÊNCIA DE PESSOAL TREINADO EM LÍNGUAS BRASILEIRA DE SINAIS &#8211; LIBRAS, NAS UNIDADES DE SAÚDE DO ESTADO DE ALAGOAS"
+observacao_fonte: "A fonte dá a data 2014-09-19; a epígrafe e o fecho do texto dão 2014-09-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/355"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/355/355_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.655, de 19 de setembro de 2014
+# LEI ORDINARIA nº 7.655, de 10 de setembro de 2014
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 

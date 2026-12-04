@@ -1,17 +1,18 @@
 ---
-titulo: "RESOLUÇÃO nº 545, de 12 de dezembro de 2014"
+titulo: "RESOLUÇÃO nº 545, de 2 de dezembro de 2014"
 uf: "AL"
 tipo: "Resolução"
 numero: "545"
-data: 2014-12-12
+data: 2014-12-02
 ementa: "CONCEDE COMENDA TAVARES BASTOS AO CORONEL PM MARCUS AURÉLIO PINHEIRO."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2014-12-12; a epígrafe e o fecho do texto dão 2014-12-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/290"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/290/290_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 545, de 12 de dezembro de 2014
+# RESOLUÇÃO nº 545, de 2 de dezembro de 2014
 
 \* PUBLICADA NO DOE DE 12/122014.
 

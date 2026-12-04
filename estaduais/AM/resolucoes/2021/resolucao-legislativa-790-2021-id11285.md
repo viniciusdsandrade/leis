@@ -1,17 +1,18 @@
 ---
-titulo: "Resolução Legislativa nº 790, de 26 de maio de 2021"
+titulo: "Resolução Legislativa nº 790, de 5 de maio de 2021"
 uf: "AM"
 tipo: "Resolução"
 numero: "790"
-data: 2021-05-26
+data: 2021-05-05
 ementa: "CONCEDE A MEDALHA RUY ARAÚJO AO SR.LUÍS ALBERTO SALDANHA NICOLAU, EMPRESÁRIO E ADMINISTRADOR."
+observacao_fonte: "A fonte dá a data 2021-05-26; a epígrafe do texto dá 2021-05-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.686"
 fonte: "https://sapl.al.am.leg.br/norma/11285"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11285/790.pdf"
 baixado_em: 2026-10-15
 ---
-# Resolução Legislativa nº 790, de 26 de maio de 2021
+# Resolução Legislativa nº 790, de 5 de maio de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

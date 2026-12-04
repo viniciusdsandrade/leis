@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 586, de 29 de maio de 2015"
+titulo: "Decreto Legislativo nº 586, de 29 de abril de 2015"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "586"
-data: 2015-05-29
+data: 2015-04-29
 ementa: "CONCEDE TÍTULO HONORÍFICO DE HONRA AO MÉRITO AO POLICIAL MILITAR CARLOS ALBERTO HOLANDA JÚNIOR."
 publicacao: "D.ALE 69"
+observacao_fonte: "A fonte dá a data 2015-05-29; a epígrafe e o fecho do texto dão 2015-04-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/7059"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2015/7059/7059_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 586, de 29 de maio de 2015
+# Decreto Legislativo nº 586, de 29 de abril de 2015
 
 jAu~~~ i D, .. 069 ,••";1;\)," . ~ I de30 1E!L.J-àJi5:.: sca..~---- '. -:
 

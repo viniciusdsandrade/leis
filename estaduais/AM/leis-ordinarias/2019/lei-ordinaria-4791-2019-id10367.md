@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.791, de 27 de março de 2019"
+titulo: "Lei Ordinária nº 4.791, de 27 de fevereiro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4791"
-data: 2019-03-27
+data: 2019-02-27
 ementa: "ALTERA, NA FORMA QUE ESPECIFICA, A LEI N. 2.826, DE 29 DE SETEMBRO DE 2003, QUE “REGULAMENTA A POLÍTICA ESTADUAL DE INCENTIVOS FISCAIS E EXTRAFISCAIS NOS TERMOS DA CONSTITUIÇÃO DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS”."
+observacao_fonte: "A fonte dá a data 2019-03-27; a epígrafe do texto dá 2019-02-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.952"
 fonte: "https://sapl.al.am.leg.br/norma/10367"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10367/4791.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.791, de 27 de março de 2019
+# Lei Ordinária nº 4.791, de 27 de fevereiro de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

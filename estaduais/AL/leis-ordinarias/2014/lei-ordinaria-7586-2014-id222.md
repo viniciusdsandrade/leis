@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.586, de 13 de abril de 2014"
+titulo: "LEI ORDINARIA nº 7.586, de 13 de março de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7586"
-data: 2014-04-13
+data: 2014-03-13
 ementa: "ALTERA A LEI ESTADUAL Nº 6.705, DE 4 DE ABRIL DE 2006, QUE DISPÕE SOBRE A CRIAÇÃO DA CARREIRA DOS PROFISSIONAIS DA AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DO ESTADO DE ALAGOAS &#8211; ARSAL, E DÁ OUTRAS PROVIDÊNCIAS"
+observacao_fonte: "A fonte dá a data 2014-04-13; a epígrafe e o fecho do texto dão 2014-03-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/222"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/222/222_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.586, de 13 de abril de 2014
+# LEI ORDINARIA nº 7.586, de 13 de março de 2014
 
 LEI Nº 7.586, DE 13 DE MARÇO DE 2014.
 

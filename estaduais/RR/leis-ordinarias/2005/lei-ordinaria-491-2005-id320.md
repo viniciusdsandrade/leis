@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 491, de 28 de maio de 2005"
+titulo: "Lei Ordinária nº 491, de 28 de março de 2005"
 uf: "RR"
 tipo: "Lei Ordinária"
 numero: "491"
-data: 2005-05-28
+data: 2005-03-28
 ementa: "ALTERA A LEI-DELEGADA N° 017, DE 14 DE FEVEREIRO DE 2003, QUE DISPÕE SOBRE A REESTRUTURAÇÃO DO GABINETE MILITAR DO GOVERNO DO ESTADO RORAIMA E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2005-05-28; o fecho do texto dá 2005-03-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.rr.leg.br/norma/320"
 arquivo: "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/2005/320/lei_no_491_de_28.03.05_-_altera_a_lei_delegada_017.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 491, de 28 de maio de 2005
+# Lei Ordinária nº 491, de 28 de março de 2005
 
 " A m a z ô n i a : Patrimônio dos Brasileiros"
 

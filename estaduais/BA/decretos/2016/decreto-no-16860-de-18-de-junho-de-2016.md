@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 16860, de 18/06/2016"
+titulo: "Decreto nº 16860, de 18/07/2016"
 uf: "BA"
 tipo: "Decreto"
 numero: "16860"
-data: 2016-06-18
+data: 2016-07-18
 ementa: "Homologa o Decreto Municipal de \"Situação de Emergência\" que indica."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2016-06-18; o fecho do texto dá 2016-07-18, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-16860-de-18-de-junho-de-2016"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 16860, de 18/06/2016
+# Decreto nº 16860, de 18/07/2016
 
 DECRETO Nº 16.860 DE 18 DE JUNHO DE 2016
 

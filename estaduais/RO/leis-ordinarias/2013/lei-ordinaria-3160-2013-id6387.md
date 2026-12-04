@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.160, de 27 de setembro de 2013"
+titulo: "Lei ordinária nº 3.160, de 27 de agosto de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3160"
-data: 2013-09-27
+data: 2013-08-27
 ementa: "DISPÕE SOBRE A CRIAÇÃO DE ESTÁGIO REMUNERADO NO ÂMBITO DA SECRETARIA DE ESTADO DA EDUCAÇÃO - SEDUC."
+observacao_fonte: "A fonte dá a data 2013-09-27; o fecho do texto dá 2013-08-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2286"
 fonte: "https://sapl.al.ro.leg.br/norma/6387"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6387/l_3160.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.160, de 27 de setembro de 2013
+# Lei ordinária nº 3.160, de 27 de agosto de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

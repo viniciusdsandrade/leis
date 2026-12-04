@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.261, de 28 de dezembro de 2013"
+titulo: "Lei ordinária nº 3.261, de 28 de novembro de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3261"
-data: 2013-12-28
+data: 2013-11-28
 ementa: "TRATA DA OBRIGATORIEDADE DE EXIBIÇÃO EM TODAS AS SALAS DE CINEMA DO ESTADO DE RONDÔNIA, DE INFORME PUBLICITÁRIO COM CAMPANHA DE ESCLARECIMENTO SOBRE AS CONSEQUÊNCIAS DO USO DE DROGAS ILÍCITAS, ANTES DO INÍCIO DE CADA SESSÃO."
+observacao_fonte: "A fonte dá a data 2013-12-28; o fecho do texto dá 2013-11-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2351"
 fonte: "https://sapl.al.ro.leg.br/norma/6548"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6548/6548_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.261, de 28 de dezembro de 2013
+# Lei ordinária nº 3.261, de 28 de novembro de 2013
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

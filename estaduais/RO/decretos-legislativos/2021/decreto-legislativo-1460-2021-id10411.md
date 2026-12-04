@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 1.460, de 24 de novembro de 2021"
+titulo: "Decreto Legislativo nº 1.460, de 23 de novembro de 2021"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "1460"
-data: 2021-11-24
+data: 2021-11-23
 ementa: "Concede a Medalha do Mérito Legislativo à Agente de Segurança Socioeducativa Cristiane Sales da Costa."
 publicacao: "DO-e-ALE nº 212"
+observacao_fonte: "A fonte dá a data 2021-11-24; a epígrafe do texto dá 2021-11-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/10411"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10411/dl_1460-21_20220216085901.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.460, de 24 de novembro de 2021
+# Decreto Legislativo nº 1.460, de 23 de novembro de 2021
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

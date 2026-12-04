@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 1.186, de 30 de abril de 2023"
+titulo: "Lei Complementar nº 1.186, de 30 de março de 2023"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1186"
-data: 2023-04-30
+data: 2023-03-30
 ementa: "Altera dispositivos da Lei Complementar nº 568, de 29 de março de 2010, que dispõe sobre a carreira dos servidores do Poder Judiciário do Estado de Rondônia."
+observacao_fonte: "A fonte dá a data 2023-04-30; a epígrafe e o fecho do texto dão 2023-03-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 60"
 fonte: "https://sapl.al.ro.leg.br/norma/11346"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11346/lc1186.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.186, de 30 de abril de 2023
+# Lei Complementar nº 1.186, de 30 de março de 2023
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 31/03/2023 Publicação: 30/03/2023
 

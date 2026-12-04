@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.774, de 22 de agosto de 1999"
+titulo: "Lei Ordinária nº 6.774, de 22 de julho de 1999"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "6774"
-data: 1999-08-22
+data: 1999-07-22
 ementa: "DISPÕE SOBRE A LICENÇA MATERNIDADE À SERVIDORA PÚBLICA ESTADUAL QUE ADOTAR CRIANÇAS EM NOSSO ESTADO."
+observacao_fonte: "A fonte dá a data 1999-08-22; o fecho do texto dá 1999-07-22."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6535"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1999/6535/6535_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.774, de 22 de agosto de 1999
+# Lei Ordinária nº 6.774, de 22 de julho de 1999
 
 LEI N.º 6. 774 \* ESTADO DA. PARAÍBA.
 

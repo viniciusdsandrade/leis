@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.204, de 21 de dezembro de 2017"
+titulo: "Lei ordinária nº 4.204, de 13 de dezembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4204"
-data: 2017-12-21
+data: 2017-12-13
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS PEQUENOS CRIADORES DE SUÍNOS DE MIRANTE DA SERRA &#8211; APCS &#8211; MIRANTE DA SERRA."
+observacao_fonte: "A fonte dá a data 2017-12-21; a epígrafe e o fecho do texto dão 2017-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 239"
 fonte: "https://sapl.al.ro.leg.br/norma/8237"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8237/8237_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.204, de 21 de dezembro de 2017
+# Lei ordinária nº 4.204, de 13 de dezembro de 2017
 
 Autor.b.<l'q.L:-;~~~~l:::Z!-J.~ D. O. nO 02,,'1
 

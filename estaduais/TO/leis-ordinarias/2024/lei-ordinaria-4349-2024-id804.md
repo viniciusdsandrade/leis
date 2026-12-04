@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.349, de 09 de janeiro de 2024"
+titulo: "Lei Ordinária nº 4.349, de 08 de janeiro de 2024"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4349"
-data: 2024-01-09
+data: 2024-01-08
 ementa: "Institui a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado do Tocantins."
+observacao_fonte: "A fonte dá a data 2024-01-09; a epígrafe do texto dá 2024-01-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6.485"
 fonte: "https://sapl.al.to.leg.br/norma/804"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2024/804/lei_4349.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.349, de 09 de janeiro de 2024
+# Lei Ordinária nº 4.349, de 08 de janeiro de 2024
 
 LEI Nº 4.349 DE 8 DE JANEIRO DE 2024. Publicado no Diário Oficial nº 6.485 de 08/01/2024.
 

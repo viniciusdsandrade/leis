@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.134, de 03 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.134, de 12 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4134"
-data: 2023-02-03
+data: 2023-01-12
 ementa: "Institui a Política Estadual de Turismo de Base Comunitária."
+observacao_fonte: "A fonte dá a data 2023-02-03; a epígrafe e o fecho do texto dão 2023-01-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6249"
 fonte: "https://sapl.al.to.leg.br/norma/610"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/610/lei_4134-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.134, de 03 de fevereiro de 2023
+# Lei Ordinária nº 4.134, de 12 de janeiro de 2023
 
 LEI Nº 4.134, DE 12 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

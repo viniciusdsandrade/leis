@@ -1,17 +1,18 @@
 ---
-titulo: "Emenda Constitucional nº 55, de 27 de junho de 2023"
+titulo: "Emenda Constitucional nº 55, de 27 de junho de 2024"
 uf: "PB"
 tipo: "Emenda Constitucional"
 numero: "55"
-data: 2023-06-27
+data: 2024-06-27
 ementa: "ACRESCENTA O § 7º AO ART. 23 E DÁ NOVA REDAÇÃO AO ART. 77, DA CONSTITUIÇÃO DO ESTADO DA PARAÍBA E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2023-06-27; a epígrafe e o fecho do texto dão 2024-06-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16994"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16994/16994_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Emenda Constitucional nº 55, de 27 de junho de 2023
+# Emenda Constitucional nº 55, de 27 de junho de 2024
 
 Certifico, para os devidos fins, que este DOCUMENTO foi public~do no DOE, /, N~ ( X) Ol fJ:/01, f;.G'3l;fD:7.,~ Gerincia Execufüa dl' Registro de At()s e ASSEMBLEIA L~isi-.-ção da Casa Civil do Governador LEGISLATIVA DO ESTADO DA PARl•IBA
 

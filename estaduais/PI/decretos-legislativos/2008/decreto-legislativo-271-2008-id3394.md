@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 271, de 17 de julho de 2008"
+titulo: "Decreto Legislativo nº 271, de 17 de junho de 2008"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "271"
-data: 2008-07-17
+data: 2008-06-17
 ementa: "DISPÕE SOBRE A ATRIBUIÇÃO DE TÍTULO DE CIDADÃ DO PIAUÍ A SENHORA ELIZABETH MARIA MEMÓRIA AGUIAR, DEFENSORA PÚBLICA DO ESTADO DO PIAUÍ, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2008-07-17; a epígrafe do texto dá 2008-06-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/3394"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2008/3394/3394_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 271, de 17 de julho de 2008
+# Decreto Legislativo nº 271, de 17 de junho de 2008
 
 • ESTADO DO PIAIJI ASSEMBLEIA LEGISLA TIl' A
 

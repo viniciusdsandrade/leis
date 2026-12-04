@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.701, de 22 de novembro de 2004"
+titulo: "Lei Ordinária nº 7.701, de 22 de dezembro de 2004"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "7701"
-data: 2004-11-22
+data: 2004-12-22
 ementa: "DISPÕE SOBRE A INCLUSÃO DO CAMPEONATO DE MOTOCROSS DO MUNICÍPIO DE CUBATI NO CALENDÁRIO DE EVENTOS TURÍSTICOS DO ESTADO."
+observacao_fonte: "A fonte dá a data 2004-11-22; o fecho do texto dá 2004-12-22."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7559"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7559/7559_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.701, de 22 de novembro de 2004
+# Lei Ordinária nº 7.701, de 22 de dezembro de 2004
 
 LEI N° 7. 101 \* ESTADO DA PARAÍBA
 

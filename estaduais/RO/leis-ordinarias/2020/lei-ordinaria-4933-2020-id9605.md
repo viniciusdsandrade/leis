@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.933, de 23 de dezembro de 2020"
+titulo: "Lei ordinária nº 4.933, de 22 de dezembro de 2020"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4933"
-data: 2020-12-23
+data: 2020-12-22
 ementa: "Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, para atender Despesas Correntes com Pessoal e Encargos Sociais, Juros e Encargos da Dívida, Amortização da Dívida e Outras Despesas Correntes e de Capital."
+observacao_fonte: "A fonte dá a data 2020-12-23; a epígrafe e o fecho do texto dão 2020-12-22."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 250"
 fonte: "https://sapl.al.ro.leg.br/norma/9605"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2020/9605/l4933.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.933, de 23 de dezembro de 2020
+# Lei ordinária nº 4.933, de 22 de dezembro de 2020
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 23/12/2020 Publicação: 23/12/2020
 

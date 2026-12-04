@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.515, de 01 de abril de 2025"
+titulo: "LEI ORDINARIA nº 9.515, de 07 de abril de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9515"
-data: 2025-04-01
+data: 2025-04-07
 ementa: "ANTEPROJETO DE LEI QUE DISPÕE SOBRE O AUMENTO DO VENCIMENTO BÁSICO DOS SERVIDORES OCUPANTES DO CARGO DE TÉCNICO JUDICIÁRIO DO ESTADO DE ALAGOAS."
+observacao_fonte: "A fonte dá a data 2025-04-01; o fecho do texto dá 2025-04-07."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/3334"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3334/lei_no_9.515_de_7_de_abril_de_2025.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.515, de 01 de abril de 2025
+# LEI ORDINARIA nº 9.515, de 07 de abril de 2025
 
 DISPÕE SOBRE O AUMENTO DO VENCIMENTO BÁSICO DOS SERVIDORES OCUPANTES DO CARGO DE TÉCNICO JUDICIÁRIO DO PODER JUDICIÁRIO DO ESTADO DE ALAGOAS.
 

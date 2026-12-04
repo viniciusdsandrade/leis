@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.517, de 18 de março de 2015"
+titulo: "Lei ordinária nº 3.517, de 17 de março de 2015"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3517"
-data: 2015-03-18
+data: 2015-03-17
 ementa: "ALTERA O ANEXO ÚNICO DA LEI N. 2.186, DE 25 DE NOVEMBRO DE 2009, ALTERADO PELA LEI N. 2.948, DE 26 DE DEZEMBRO DE 2012."
+observacao_fonte: "A fonte dá a data 2015-03-18; a epígrafe do texto dá 2015-03-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 2662"
 fonte: "https://sapl.al.ro.leg.br/norma/8257"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2015/8257/8257_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.517, de 18 de março de 2015
+# Lei ordinária nº 3.517, de 17 de março de 2015
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

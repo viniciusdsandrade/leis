@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 513, de 29 de novembro de 1973"
+titulo: "Lei Ordinária nº 513, de 23 de novembro de 1973"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "513"
-data: 1973-11-29
+data: 1973-11-23
 ementa: "“AUTORIZA A CONCESSÃO DE ESTÍMULOS FISCAIS A EMPRESAS E ATIVIDADES TURÍSTICAS.”"
+observacao_fonte: "A fonte dá a data 1973-11-29; a epígrafe e o fecho do texto dão 1973-11-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1530"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1973/1530/1530_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 513, de 29 de novembro de 1973
+# Lei Ordinária nº 513, de 23 de novembro de 1973
 
 **LEI N. 513, DE 23 DE NOVEMBRO DE 1973**
 

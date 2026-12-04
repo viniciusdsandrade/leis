@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 3.781, de 10 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 3.781, de 15 de fevereiro de 2021"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "3781"
-data: 2021-02-10
+data: 2021-02-15
 ementa: "Estima a receita e fixa a despesa do Estado do Tocantins para o exercício de 2021."
+observacao_fonte: "A fonte dá a data 2021-02-10; a epígrafe e o fecho do texto dão 2021-02-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.to.leg.br/norma/629"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2021/629/lei_3781-2021.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3.781, de 10 de fevereiro de 2021
+# Lei Ordinária nº 3.781, de 15 de fevereiro de 2021
 
 LEI Nº 3.781, DE 15 DE FEVEREIRO DE 2021. Publicado no Diário Oficial nº 5.789 (Anexos publicados no Suplemento I e II.)
 

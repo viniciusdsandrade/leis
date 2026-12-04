@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 30294, de 10/01/1984"
+titulo: "Decreto nº 30294, de 18/01/1984"
 uf: "BA"
 tipo: "Decreto"
 numero: "30294"
-data: 1984-01-10
+data: 1984-01-18
 ementa: "Declara de utilidade pública, para fins de desapropriação, as áreas de terra que indica, situadas no Município de Itaparica e dá outras providências."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1984-01-10; o fecho do texto dá 1984-01-18, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-30294-de-10-de-janeiro-de-1984"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 30294, de 10/01/1984
+# Decreto nº 30294, de 18/01/1984
 
 DECRETO Nº 30.294 DE 10 DE JANEIRO DE 1984
 

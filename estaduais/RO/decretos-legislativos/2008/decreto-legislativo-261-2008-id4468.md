@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 261, de 30 de junho de 2009"
+titulo: "Decreto Legislativo nº 261, de 25 de junho de 2008"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "261"
-data: 2009-06-30
+data: 2008-06-25
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO SENHOR VALDECI CAVALCANTE MACHADO."
 publicacao: "D.ALE.N. 049"
+observacao_fonte: "A fonte dá a data 2009-06-30; a epígrafe e o fecho do texto dão 2008-06-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4468"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4468/4468_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 261, de 30 de junho de 2009
+# Decreto Legislativo nº 261, de 25 de junho de 2008
 
 ,e.T
 

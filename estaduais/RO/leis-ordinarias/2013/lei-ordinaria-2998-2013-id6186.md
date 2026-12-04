@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.998, de 21 de março de 2012"
+titulo: "Lei ordinária nº 2.998, de 21 de março de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2998"
-data: 2012-03-21
+data: 2013-03-21
 ementa: "DISPÕE SOBRE A COBRANÇA DE DIÁRIAS DE HOSPEDAGEM EM HOTÉIS E POUSADAS E SIMILARES."
+observacao_fonte: "A fonte dá a data 2012-03-21; a epígrafe do texto dá 2013-03-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2184"
 fonte: "https://sapl.al.ro.leg.br/norma/6186"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6186/6186_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.998, de 21 de março de 2012
+# Lei ordinária nº 2.998, de 21 de março de 2013
 
 j ~ I\ I
 

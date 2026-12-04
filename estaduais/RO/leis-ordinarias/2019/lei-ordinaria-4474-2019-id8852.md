@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.474, de 30 de abril de 2019"
+titulo: "Lei ordinária nº 4.474, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4474"
-data: 2019-04-30
+data: 2019-04-29
 ementa: "Dispõe sobre a criação de cargos em comissão, no âmbito da Companhia de Águas e Esgoto de Rondônia - CAERD e dá outras providências."
+observacao_fonte: "A fonte dá a data 2019-04-30; a epígrafe e o fecho do texto dão 2019-04-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
 fonte: "https://sapl.al.ro.leg.br/norma/8852"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8852/l4474.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.474, de 30 de abril de 2019
+# Lei ordinária nº 4.474, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

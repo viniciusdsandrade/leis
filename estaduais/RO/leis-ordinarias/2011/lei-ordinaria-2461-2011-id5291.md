@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.461, de 18 de maio de 2011"
+titulo: "Lei ordinária nº 2.461, de 17 de maio de 2011"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2461"
-data: 2011-05-18
+data: 2011-05-17
 ementa: "ALTERA E ACRESCENTA DISPOSITIVOS À LEI N° 1.053, DE 22 DE FEVEREIRO DE 2002, QUE CRIA O CORPO VOLUNTÁRIO DE MILITARES DO ESTADO DA RESERVA REMUNERADA E DISPÕE SOBRE A CONVOCAÇÃO DOS INSCRITOS PARA SERVIÇO ATIVO EM CARÁTER TRANSITÓRIO, NA FORMA PREVISTA NO ARTIGO 9º DO DECRETO-LEI Nº 09-A, DE 9 DE MARÇO DE 1982."
+observacao_fonte: "A fonte dá a data 2011-05-18; a epígrafe e o fecho do texto dão 2011-05-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1736"
 fonte: "https://sapl.al.ro.leg.br/norma/5291"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5291/5291_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.461, de 18 de maio de 2011
+# Lei ordinária nº 2.461, de 17 de maio de 2011
 
 LEI N° 2461, DE 17 DE MAIO DE 2011.
 

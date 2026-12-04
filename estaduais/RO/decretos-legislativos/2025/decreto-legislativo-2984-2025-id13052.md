@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.984, de 30 de setembro de 2025"
+titulo: "Decreto Legislativo nº 2.984, de 24 de setembro de 2025"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2984"
-data: 2025-09-30
+data: 2025-09-24
 ementa: "Concede o Título Honorífico de Honra ao Mérito à Senhora Tatiana Caudal Magalhães Ávila."
 publicacao: "D.O.ALE nº 182"
+observacao_fonte: "A fonte dá a data 2025-09-30; a epígrafe do texto dá 2025-09-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/13052"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13052/dl_2.984-25.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.984, de 30 de setembro de 2025
+# Decreto Legislativo nº 2.984, de 24 de setembro de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

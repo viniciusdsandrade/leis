@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.682, de 12 de dezembro de 2024"
+titulo: "Decreto Legislativo nº 2.682, de 10 de dezembro de 2024"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2682"
-data: 2024-12-12
+data: 2024-12-10
 ementa: "Concede o Título Honorífico de Cidadão Honorário do Estado de Rondônia ao Sr. Jair Antônio de Lima, pelos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "D.O ALE nº 229"
+observacao_fonte: "A fonte dá a data 2024-12-12; a epígrafe do texto dá 2024-12-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/12404"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/12404/dl_2682-24.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.682, de 12 de dezembro de 2024
+# Decreto Legislativo nº 2.682, de 10 de dezembro de 2024
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

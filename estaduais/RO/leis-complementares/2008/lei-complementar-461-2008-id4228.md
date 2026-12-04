@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 461, de 18 de julho de 2008"
+titulo: "Lei Complementar nº 461, de 11 de julho de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "461"
-data: 2008-07-18
+data: 2008-07-11
 ementa: "CRIA NA ESTRUTURA DO DEPARTAMENTO DE ESTRADAS DE RODAGEM E TRANSPORTES DO ESTADO DE RONDÔNIA – DER/RO, CARGOS DE DIREÇÃO SUPERIOR."
+observacao_fonte: "A fonte dá a data 2008-07-18; a epígrafe do texto dá 2008-07-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. nº 1040"
 fonte: "https://sapl.al.ro.leg.br/norma/4228"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4228/4228_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 461, de 18 de julho de 2008
+# Lei Complementar nº 461, de 11 de julho de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

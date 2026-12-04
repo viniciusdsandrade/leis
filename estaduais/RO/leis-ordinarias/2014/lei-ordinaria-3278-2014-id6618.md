@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.278, de 10 de dezembro de 2013"
+titulo: "Lei ordinária nº 3.278, de 13 de dezembro de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3278"
-data: 2013-12-10
+data: 2013-12-13
 ementa: "AUTORIZA O PODER EXECUTIVO A PROCEDER À AFETAÇÃO, DE BEM IMÓVEL, PERTENCENTE AO SEU PATRIMÔNIO, SITUADO NO MUNICÍPIO DE PORTO VELHO/RO."
+observacao_fonte: "A fonte dá a data 2013-12-10; a epígrafe e o fecho do texto dão 2013-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "doe 2362"
 fonte: "https://sapl.al.ro.leg.br/norma/6618"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2014/6618/6618_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.278, de 10 de dezembro de 2013
+# Lei ordinária nº 3.278, de 13 de dezembro de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

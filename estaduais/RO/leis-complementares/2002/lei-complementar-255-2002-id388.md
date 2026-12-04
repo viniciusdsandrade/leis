@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 255, de 05 de janeiro de 2002"
+titulo: "Lei Complementar nº 255, de 25 de janeiro de 2002"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "255"
-data: 2002-01-05
+data: 2002-01-25
 ementa: "INSTITUI A POLÍTICA, CRIA O SISTEMA DE GERENCIAMENTO DE RECURSOS HÍDRICOS DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2002-01-05; a epígrafe do texto dá 2002-01-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. nº 4909, 25/01/02"
 fonte: "https://sapl.al.ro.leg.br/norma/388"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2002/388/388_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 255, de 05 de janeiro de 2002
+# Lei Complementar nº 255, de 25 de janeiro de 2002
 
 I
 

@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 5836, de 12/06/1990"
+titulo: "Lei Ordinária nº 5836, de 12/07/1990"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "5836"
-data: 1990-06-12
+data: 1990-07-12
 ementa: "Majora os vencimentos, salários, e proventos dos servidores do Departamento de Estradas de Rodagem da Bahia - DERBA e dá outras providências."
+observacao_fonte: "A fonte dá a data 1990-06-12; o fecho do texto dá 1990-07-12, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5836-de-12-de-junho-de-1990"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5836, de 12/06/1990
+# Lei Ordinária nº 5836, de 12/07/1990
 
 LEI Nº 5.836 DE 12 DE JUNHO DE 1990
 

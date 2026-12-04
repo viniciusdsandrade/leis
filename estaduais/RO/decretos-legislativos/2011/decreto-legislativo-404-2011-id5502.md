@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 404, de 20 de outubro de 2010"
+titulo: "Decreto Legislativo nº 404, de 20 de outubro de 2011"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "404"
-data: 2010-10-20
+data: 2011-10-20
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃ DO ESTADO DE RONDÔNIA A SENHORA LÚCIA TEREZA RODRIGUES DOS SANTOS."
 publicacao: "DO/ALE N°  139"
+observacao_fonte: "A fonte dá a data 2010-10-20; a epígrafe do texto dá 2011-10-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/5502"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5502/5502_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 404, de 20 de outubro de 2010
+# Decreto Legislativo nº 404, de 20 de outubro de 2011
 
 '"',,;.1:;:. ,' ,. &:"
 

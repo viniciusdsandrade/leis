@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.398, de 15 de março de 1991"
+titulo: "Lei Ordinária nº 5.398, de 15 de maio de 1991"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "5398"
-data: 1991-03-15
+data: 1991-05-15
 ementa: "AUTORIZA O PODER EXECUTIVO A PROCEDER A FUSÃO DE EMPRESAS ESTATAIS E A INSTITUIR EMPRESA PÚBLICA, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 1991-03-15; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1991-05-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/5017"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1991/5017/5017_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.398, de 15 de março de 1991
+# Lei Ordinária nº 5.398, de 15 de maio de 1991
 
 GOVÊ RNO DA PARAIBA
 

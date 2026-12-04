@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.135, de 05 de janeiro de 2024"
+titulo: "LEI ORDINARIA nº 9.135, de 04 de janeiro de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9135"
-data: 2024-01-05
+data: 2024-01-04
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA A IGREJA EVANGÉLICA DE DEUS - POÇO DAS OVELHAS."
+observacao_fonte: "A fonte dá a data 2024-01-05; a epígrafe e o fecho do texto dão 2024-01-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2839"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/2839/lei_no_9.135_de_4_de_janeiro_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.135, de 05 de janeiro de 2024
+# LEI ORDINARIA nº 9.135, de 04 de janeiro de 2024
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

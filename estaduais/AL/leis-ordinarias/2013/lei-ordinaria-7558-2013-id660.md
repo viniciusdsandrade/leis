@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.558, de 24 de dezembro de 2013"
+titulo: "LEI ORDINARIA nº 7.558, de 24 de outubro de 2013"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7558"
-data: 2013-12-24
+data: 2013-10-24
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO BRASILEIRA DE BARES E RESTAURANTES - SECCIONAL ALAGOAS."
+observacao_fonte: "A fonte dá a data 2013-12-24; a epígrafe e o fecho do texto dão 2013-10-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/660"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2013/660/660_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.558, de 24 de dezembro de 2013
+# LEI ORDINARIA nº 7.558, de 24 de outubro de 2013
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

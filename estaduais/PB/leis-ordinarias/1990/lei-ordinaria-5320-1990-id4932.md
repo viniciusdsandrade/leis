@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.320, de 11 de setembro de 1990"
+titulo: "Lei Ordinária nº 5.320, de 11 de outubro de 1990"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "5320"
-data: 1990-09-11
+data: 1990-10-11
 ementa: "DENOMINA DE JOSÉ MARIA DA SULVA, A PONTE CONSTRUÍDA SOBRE O SANGRADOURO DO AÇUDE DE ENGENHEIROS ÁVIDOS NO RECÉM CRIADO MUNICÍPIO DO MESMO NOME, NO ANTIGO DISTRITO DO MUNICÍPIO DE CAJAZEIRAS."
+observacao_fonte: "A fonte dá a data 1990-09-11; o fecho do texto dá 1990-10-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/4932"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1990/4932/4932_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.320, de 11 de setembro de 1990
+# Lei Ordinária nº 5.320, de 11 de outubro de 1990
 
 GOVÊRNO DA PARAIBA
 

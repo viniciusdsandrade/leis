@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Promulgada nº 312, de 02 de março de 2016"
+titulo: "Lei Promulgada nº 312, de 18 de fevereiro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "312"
-data: 2016-03-02
+data: 2016-02-18
 ementa: "DISPÕE SOBRE O TOMBAMENTO POR SEU INTERESSE ARQUITETÔNICO, HISTÓRICO E CULTURAL DAS EDIFICAÇÕES DE PROJETOS DO ARQUITETO SEVERIANO MÁRIO VIEIRA DE MAGALHÃES PORTO, CONSTRUÍDOS NO ESTADO DO AMAZONAS, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2016-03-02; a epígrafe do texto dá 2016-02-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM-Extra n. 726"
 fonte: "https://sapl.al.am.leg.br/norma/10046"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/10046/10046_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 312, de 02 de março de 2016
+# Lei Promulgada nº 312, de 18 de fevereiro de 2016
 
 LEI PROMULGADA N. 312, DE 18 DE FEVEREIRO DE 2016.
 

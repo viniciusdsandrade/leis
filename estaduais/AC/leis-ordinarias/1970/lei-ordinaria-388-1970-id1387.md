@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 388, de 19 de novembro de 1970"
+titulo: "Lei Ordinária nº 388, de 9 de novembro de 1970"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "388"
-data: 1970-11-19
+data: 1970-11-09
 ementa: "“AUTORIZA A ABERTURA DE CRÉDITO ESPECIAL NO VALOR DE CR$ 1.000,00 PARA INDENIZAR BENFEITORIAS DE UMA ÁREA DE TERRAS OCUPADAS PELA 4ª CIA DE FRONTEIRAS EM BRASILÉIA.”"
+observacao_fonte: "A fonte dá a data 1970-11-19; a epígrafe e o fecho do texto dão 1970-11-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1387"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1970/1387/1387_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 388, de 19 de novembro de 1970
+# Lei Ordinária nº 388, de 9 de novembro de 1970
 
 **LEI N. 388, DE 9 DE NOVEMBRO DE 1970**
 

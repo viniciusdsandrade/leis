@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 2.020, de 05 de agosto de 2008"
+titulo: "Lei Ordinária nº 2.020, de 11 de agosto de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2020"
-data: 2008-08-05
+data: 2008-08-11
 ementa: "\"AUTORIZA O PODER EXECUTIVO ESTADUAL A DOAR A UNIVERSIDADE FEDERAL DO ACRE OS BENS PATRIMONIAIS DO INSTITUTO ESTADUAL DE DESENVOLVIMENTO DE EDUCAÇÃO PROFISSIONAL DOM MOACIR GRECHI.\""
+observacao_fonte: "A fonte dá a data 2008-08-05; o fecho do texto dá 2008-08-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3536"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3536/3536_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.020, de 05 de agosto de 2008
+# Lei Ordinária nº 2.020, de 11 de agosto de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 5.462, de 02 de dezembro de 2022"
+titulo: "Lei ordinária nº 5.462, de 25 de novembro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5462"
-data: 2022-12-02
+data: 2022-11-25
 ementa: "Institui, no âmbito da Defensoria Pública do Estado de Rondônia, o Programa de Aposentadoria Incentivada - PAI, destinado aos membros, membras, servidores e servidoras do seu quadro efetivo que preencham os requisitos para a aposentadoria voluntária, e dá outras providências."
+observacao_fonte: "A fonte dá a data 2022-12-02; a epígrafe e o fecho do texto dão 2022-11-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E n°230"
 fonte: "https://sapl.al.ro.leg.br/norma/11130"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/11130/l5462.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.462, de 02 de dezembro de 2022
+# Lei ordinária nº 5.462, de 25 de novembro de 2022
 
 Diário Oficial do Estado de Rondônia nº 230 Disponibilização: 02/12/2022 Publicação: 02/12/2022
 

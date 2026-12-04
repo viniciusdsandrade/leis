@@ -1,6 +1,7 @@
 """Utilitários compartilhados pelos baixadores estaduais: rede com limite de taxa, gravação de Markdown e execução."""
 import collections
 import datetime as dt
+import functools
 import gzip
 import html as _html
 import hashlib
@@ -22,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from html2md import HEADINGS, LABEL, convert
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
+DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
 UA = "Mozilla/5.0 (compatible; constituicao-md/1.0)"
 
 
@@ -190,10 +192,23 @@ def canonico(bruto):
     return slugify(bruto), bruto
 
 
+@functools.lru_cache(maxsize=None)
+def datas_conferidas():
+    """({caminho pela data da fonte: caminho no acervo}, {caminho no acervo: correção}) dos atos cuja data a fonte erra."""
+    if not os.path.exists(DATAS_CONFERIDAS):
+        return {}, {}
+    with open(DATAS_CONFERIDAS, encoding="utf-8") as f:
+        atos = json.load(f)["atos"]
+    return {a["caminho_pela_fonte"]: a["caminho"] for a in atos if "caminho_pela_fonte" in a}, {a["caminho"]: a for a in atos}
+
+
 def caminhos(uf, pasta, ano, slug):
+    """(.md, HTML da fonte). O ato cuja data a fonte erra fica no caminho da data conferida (scripts/dados/datas-conferidas-estaduais.json)."""
     base = os.path.join(RAIZ_ESTADUAIS, uf)
+    md = os.path.join(base, pasta, str(ano), slug + ".md")
+    conferido = datas_conferidas()[0].get(os.path.relpath(md, RAIZ_ESTADUAIS))
     return (
-        os.path.join(base, pasta, str(ano), slug + ".md"),
+        os.path.join(RAIZ_ESTADUAIS, conferido) if conferido else md,
         os.path.join(base, "_fonte", pasta, str(ano), slug + ".html.gz"),
     )
 
@@ -213,8 +228,20 @@ def cabecalho(meta):
     return linhas
 
 
+def com_data_conferida(meta, corpo_md, correcao):
+    """O cabeçalho e o corpo do ato com a data conferida. A fonte que já não dá a data errada vale como está."""
+    campos = dict(meta)
+    if (campos.get("data") or "") != correcao["data_anterior"]:
+        return meta, corpo_md
+    novos = {"titulo": correcao["titulo"], "data": correcao["data"], **correcao["campos"]}
+    meta = [(k, novos.pop(k, v)) for k, v in meta]
+    return meta + list(novos.items()), corpo_md.replace(f"# {campos.get('titulo')}\n", f"# {correcao['titulo']}\n", 1)
+
+
 def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
+    if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
+        meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:
         f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))

@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 6.199, de 27 de dezembro de 2000"
+titulo: "LEI ORDINARIA nº 6.199, de 27 de setembro de 2000"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6199"
-data: 2000-12-27
+data: 2000-09-27
 ementa: "DISPÕE SOBRE A CRIAÇÃO DE CURSOS OCUPACIONAIS PARA IDOSOS E DÁ OUTRAS PROVIDÊNCIAS"
+observacao_fonte: "A fonte dá a data 2000-12-27; a epígrafe e o fecho do texto dão 2000-09-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/177"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/177/177_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 6.199, de 27 de dezembro de 2000
+# LEI ORDINARIA nº 6.199, de 27 de setembro de 2000
 
 EMBED PBrush
 

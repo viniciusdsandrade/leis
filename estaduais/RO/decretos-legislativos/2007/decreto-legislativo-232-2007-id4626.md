@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 232, de 01 de novembro de 2007"
+titulo: "Decreto Legislativo nº 232, de 08 de novembro de 2007"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "232"
-data: 2007-11-01
+data: 2007-11-08
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO DEPUTADO FEDERAL BISPO DOUTOR MANOEL FERREIRA."
 publicacao: "D.ALE. 131"
+observacao_fonte: "A fonte dá a data 2007-11-01; o fecho do texto dá 2007-11-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4626"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2007/4626/4626_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 232, de 01 de novembro de 2007
+# Decreto Legislativo nº 232, de 08 de novembro de 2007
 
 • ,. ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

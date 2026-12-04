@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.387, de 01 de novembro de 2016"
+titulo: "Lei Ordinária nº 4.387, de 23 de novembro de 2016"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4387"
-data: 2016-11-01
+data: 2016-11-23
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DO AMAZONAS, AO CEL. INF FÁBIO ROBERTO VARGAS, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2016-11-01; a epígrafe do texto dá 2016-11-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.408"
 fonte: "https://sapl.al.am.leg.br/norma/9624"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9624/9624_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.387, de 01 de novembro de 2016
+# Lei Ordinária nº 4.387, de 23 de novembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

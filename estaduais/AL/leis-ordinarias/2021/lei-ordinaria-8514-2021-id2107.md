@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 8.514, de 06 de junho de 2021"
+titulo: "LEI ORDINARIA nº 8.514, de 06 de outubro de 2021"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8514"
-data: 2021-06-06
+data: 2021-10-06
 ementa: "DISPÕE SOBRE A DENOMINAÇÃO DA RODOVIA AL 125."
+observacao_fonte: "A fonte dá a data 2021-06-06; a epígrafe e o fecho do texto dão 2021-10-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO DO PODER LEGISLATIVO"
 fonte: "https://sapl.al.al.leg.br/norma/2107"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2021/2107/lei_no_8.514_de_6_de_outubro_de_2021.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.514, de 06 de junho de 2021
+# LEI ORDINARIA nº 8.514, de 06 de outubro de 2021
 
 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 

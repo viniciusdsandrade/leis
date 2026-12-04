@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.541, de 06 de novembro de 2023"
+titulo: "Lei Ordinária nº 6.541, de 01 de novembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6541"
-data: 2023-11-06
+data: 2023-11-01
 ementa: "Proíbe o vilipêndio de dogmas e crenças relativas à religião cristã sob forma de sátira, ridicularização e menosprezo no âmbito do Estado do Amazonas."
+observacao_fonte: "A fonte dá a data 2023-11-06; a epígrafe do texto dá 2023-11-01."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2127"
 fonte: "https://sapl.al.am.leg.br/norma/12822"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12822/6541.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.541, de 06 de novembro de 2023
+# Lei Ordinária nº 6.541, de 01 de novembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,17 +1,18 @@
 ---
-titulo: "RESOLUÇÃO nº 463, de 13 de dezembro de 2006"
+titulo: "RESOLUÇÃO nº 463, de 2 de janeiro de 2007"
 uf: "AL"
 tipo: "Resolução"
 numero: "463"
-data: 2006-12-13
+data: 2007-01-02
 ementa: "ALTERA O REGIMENTO INTERNO DA ASSEMBLEIA LEGISLATIVA ESTADUAL E ADOTA OUTRAS PROVIDENCIAS"
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2006-12-13; a epígrafe do texto dá 2007-01-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/882"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2007/882/882_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 463, de 13 de dezembro de 2006
+# RESOLUÇÃO nº 463, de 2 de janeiro de 2007
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

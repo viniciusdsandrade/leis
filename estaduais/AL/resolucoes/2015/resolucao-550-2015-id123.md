@@ -1,17 +1,18 @@
 ---
-titulo: "RESOLUÇÃO nº 550, de 03 de março de 2015"
+titulo: "RESOLUÇÃO nº 550, de 03 de junho de 2015"
 uf: "AL"
 tipo: "Resolução"
 numero: "550"
-data: 2015-03-03
+data: 2015-06-03
 ementa: "CONCEDE COMENDA ZUMBI DOS PALMARES AO SENADOR DA REPÚBLICA MARCELO BEZERRA CRIVELLA."
 publicacao: "DOE"
+observacao_fonte: "A fonte dá a data 2015-03-03; a epígrafe e o fecho do texto dão 2015-06-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/123"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/123/123_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 550, de 03 de março de 2015
+# RESOLUÇÃO nº 550, de 03 de junho de 2015
 
 PUBLIP
 

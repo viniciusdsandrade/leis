@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.281, de 28 de junho de 2024"
+titulo: "LEI ORDINARIA nº 9.281, de 27 de junho de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9281"
-data: 2024-06-28
+data: 2024-06-27
 ementa: "INSTITUI A POLÍTICA ESTADUAL DE INCENTIVO AO USO DA ENERGIA SOLAR"
+observacao_fonte: "A fonte dá a data 2024-06-28; a epígrafe e o fecho do texto dão 2024-06-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/3037"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3037/lei_no_9.281_de_27_de_junho_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.281, de 28 de junho de 2024
+# LEI ORDINARIA nº 9.281, de 27 de junho de 2024
 
 LEI Nº 9.281, DE 27 DE JUNHO DE 2024.
 

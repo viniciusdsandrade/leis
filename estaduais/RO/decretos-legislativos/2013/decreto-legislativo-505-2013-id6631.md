@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 505, de 11 de novembro de 2013"
+titulo: "Decreto Legislativo nº 505, de 11 de dezembro de 2013"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "505"
-data: 2013-11-11
+data: 2013-12-11
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃ DO ESTADO DE RONDÔNIA, À SRA DRª ELIANA CALMON ALVES, MINISTRA DO SUPERIOR TRIBUNAL DE JUSTIÇA."
 publicacao: "D. ALE 198"
+observacao_fonte: "A fonte dá a data 2013-11-11; a epígrafe do texto dá 2013-12-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/6631"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6631/6631_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 505, de 11 de novembro de 2013
+# Decreto Legislativo nº 505, de 11 de dezembro de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

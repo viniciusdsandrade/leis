@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.423, de 01 de abril de 2025"
+titulo: "Lei Ordinária nº 7.423, de 24 de março de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7423"
-data: 2025-04-01
+data: 2025-03-24
 ementa: "Institui o “Dia S de valorização e reconhecimento do Sistema Fecomércio/SESC/SENAC e Sindicatos Filiados à Federação do Comércio de Bens, Serviços e Turismo."
+observacao_fonte: "A fonte dá a data 2025-04-01; a epígrafe do texto dá 2025-03-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.436"
 fonte: "https://sapl.al.am.leg.br/norma/13886"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13886/7423.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.423, de 01 de abril de 2025
+# Lei Ordinária nº 7.423, de 24 de março de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

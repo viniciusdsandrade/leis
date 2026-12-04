@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 539, de 17 de dezembro de 1993"
+titulo: "Lei ordinária nº 539, de 27 de dezembro de 1993"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "539"
-data: 1993-12-17
+data: 1993-12-27
 ementa: "PRORROGA O PRAZO CONSTANTE NO ARTIGO 2º DA LEI Nº 518, DE 13 DE OUTUBRO DE 1993, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 1993-12-17; o fecho do texto dá 1993-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O nº 2929, de 28/12/93"
 fonte: "https://sapl.al.ro.leg.br/norma/1062"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1993/1062/1062_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 539, de 17 de dezembro de 1993
+# Lei ordinária nº 539, de 27 de dezembro de 1993
 
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 

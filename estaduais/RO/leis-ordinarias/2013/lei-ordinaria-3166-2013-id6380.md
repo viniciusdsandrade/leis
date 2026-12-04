@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.166, de 27 de setembro de 2013"
+titulo: "Lei ordinária nº 3.166, de 27 de agosto de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3166"
-data: 2013-09-27
+data: 2013-08-27
 ementa: "REGULAMENTA O ACESSO À INFORMAÇÕES PREVISTO NOS ARTIGOS 5º, XXXIII E 216, § 2º, DA CONSTITUIÇÃO FEDERAL E NA LEI FEDERAL N. 12.527, DE 18 DE NOVEMBRO DE 2011."
+observacao_fonte: "A fonte dá a data 2013-09-27; o fecho do texto dá 2013-08-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2286"
 fonte: "https://sapl.al.ro.leg.br/norma/6380"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6380/6380_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.166, de 27 de setembro de 2013
+# Lei ordinária nº 3.166, de 27 de agosto de 2013
 
 LEIN. 3.166, DE 27 DE AGOSTO DE2013.
 

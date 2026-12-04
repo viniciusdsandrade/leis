@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.821, de 22 de maio de 2025"
+titulo: "Decreto Legislativo nº 2.821, de 21 de maio de 2025"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2821"
-data: 2025-05-22
+data: 2025-05-21
 ementa: "Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao pastor Nelson Luchtenberg."
 publicacao: "D.O.ALE nº 93"
+observacao_fonte: "A fonte dá a data 2025-05-22; a epígrafe do texto dá 2025-05-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/12708"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/12708/dl_2.821-25.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.821, de 22 de maio de 2025
+# Decreto Legislativo nº 2.821, de 21 de maio de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

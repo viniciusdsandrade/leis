@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 29694, de 26/06/1983"
+titulo: "Decreto nº 29694, de 28/06/1983"
 uf: "BA"
 tipo: "Decreto"
 numero: "29694"
-data: 1983-06-26
+data: 1983-06-28
 ementa: "Da nova redação a dispositivos, que indica, do Regulamento do ICM, e lhe faz acréscimos."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1983-06-26; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1983-06-28."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29694-de-26-de-junho-de-1983"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 29694, de 26/06/1983
+# Decreto nº 29694, de 28/06/1983
 
 DECRETO Nº 29.694 DE 26 DE JUNHO DE 1983
 
