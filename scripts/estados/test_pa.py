@@ -1,7 +1,10 @@
-"""Data dos atos do Pará: epígrafe com as letras separadas ou coladas, fecho, e o que não dá data."""
+"""Atos do Pará: a data (epígrafe com as letras separadas ou coladas, fecho, e o que não dá data), a listagem e o arquivo
+que a ALEPA troca por outro."""
 import os
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pa  # noqa: E402
@@ -79,6 +82,64 @@ class Data(unittest.TestCase):
         self.assertTrue(pa.mesmo_numero("08", "08 - 2"))
         self.assertTrue(pa.mesmo_numero("06", "06_1"))
         self.assertFalse(pa.mesmo_numero("549", "548B"))
+
+
+
+class Listagem(unittest.TestCase):
+    def test_linha_com_e_sem_arquivo(self):
+        html = """<tbody id="tbody-leis"><tr><td class="td-num">Nº 11.380<small>2026</small></td>
+        <td><span class="badge bg-primary">Lei Ordinária</span></td><td><div class="td-ementa-txt" title="">Denomina a
+        ponte &amp; dá <b>outras</b> providências.</div></td><td></td></tr>
+        <tr><td class="td-num"> Nº 08<small>1972</small></td><td><span class="badge">Resoluções</span></td>
+        <td><div class="td-ementa-txt">Disciplina a audiência.</div></td><td><a href="arquivos/lei08_1972_88592.pdf">PDF</a></td></tr>
+        </tbody>"""
+        self.assertEqual(pa.linhas(html), [
+            {"numero": "11.380", "ano": "2026", "tipo": "Lei Ordinária", "pdf": "",
+             "ementa": "Denomina a ponte & dá outras providências."},
+            {"numero": "08", "ano": "1972", "tipo": "Resoluções", "pdf": "arquivos/lei08_1972_88592.pdf",
+             "ementa": "Disciplina a audiência."}])
+
+    def test_linha_sem_arquivo_vai_para_as_falhas(self):
+        it = {"numero": "11380", "ano": "2026", "tipo": "Lei Ordinária", "pdf": "", "ementa": "Denomina a ponte."}
+        self.assertEqual(pa.processar(it), ("sem_texto", {"norma": "Lei Ordinária 11380/2026", "ementa": "Denomina a ponte.",
+                                                          "motivo": "a listagem não traz o arquivo"}))
+
+
+class Acervo(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.raiz = tmp.name
+        p = mock.patch.object(pa, "RAIZ_ESTADUAIS", self.raiz)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def ato(self, caminho, numero, data, pdf, corpo):
+        arq = os.path.join(self.raiz, "PA", caminho)
+        os.makedirs(os.path.dirname(arq), exist_ok=True)
+        with open(arq, "w", encoding="utf-8") as f:
+            f.write(f'---\nnumero: "{numero}"\ndata: {data}\nfonte: "{pa.BASE}/{pdf}"\n---\n# Decreto\n\n{corpo}\n')
+        return arq
+
+    def test_ano_truncado_ja_gravado_e_pulado(self):
+        self.ato("decretos/2020/dec-800-202-lei800_202_24516.md", "800", "2020-05-31", "arquivos/lei800_202_24516.pdf", "texto")
+        it = {"numero": "800", "ano": "202", "tipo": "Decreto Estadual", "pdf": "arquivos/lei800_202_24516.pdf", "ementa": ""}
+        self.assertEqual(pa.processar(it), ("pulado", None))
+
+    def test_arquivo_trocado(self):
+        texto = "Abre crédito suplementar no valor que especifica " * 20
+        velho = self.ato("decretos/2026/dec-5253-2026-lei5253_2026_17914.md", "5253", "2026-03-11", "arquivos/lei5253_2026_17914.pdf", texto)
+        novo = self.ato("decretos/2026/dec-5253-2026-3_DECRETO.md", "5253", "2026-03-11", "arquivos/3_DECRETO.pdf", texto + "fim")
+        com_anexo = self.ato("decretos/2026/dec-5503-2026-lei_1.md", "5503", "2026-07-02", "arquivos/lei_1.pdf", texto * 3)
+        sem_anexo = self.ato("decretos/2026/dec-5503-2026-2_DECRETO.md", "5503", "2026-07-02", "arquivos/2_DECRETO.pdf", texto)
+        outra_data = self.ato("decretos/2026/dec-5300-2026-lei5300_1.md", "5300", "2026-04-01", "arquivos/lei5300_1.pdf", texto)
+        self.ato("decretos/2026/dec-5300-2026-lei5300_2.md", "5300", "2026-04-02", "arquivos/lei5300_2.pdf", texto)
+        listados = [{"pdf": p} for p in ("arquivos/3_DECRETO.pdf", "arquivos/2_DECRETO.pdf", "arquivos/lei5300_2.pdf")]
+        with mock.patch("builtins.print"):
+            pa.substituidos(listados, aplicar=True)
+        self.assertFalse(os.path.exists(velho))
+        for fica in (novo, com_anexo, sem_anexo, outra_data):
+            self.assertTrue(os.path.exists(fica), fica)
 
 
 if __name__ == "__main__":

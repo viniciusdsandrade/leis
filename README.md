@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 04/12/2026 eram **1.549.908 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 04/12/2026 eram **1.551.724 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 530.727 | 91,6% |
-| 2 | Infralegal e jurisprudência | 883.941 | 80,3% |
+| 1 | Legislação federal e leis estaduais | 530.863 | 91,7% |
+| 2 | Infralegal e jurisprudência | 885.621 | 80,4% |
 | 3 | Direito municipal | 135.240 | 1,2% |
-| | **Total** | **1.549.908** | |
+| | **Total** | **1.551.724** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
