@@ -35,6 +35,32 @@ class RegistroTest(unittest.TestCase):
             self.assertEqual(list(carregar(raiz, True)), [item['path']])
             self.assertEqual(carregar(raiz), {})
 
+    def test_index_le_todos_os_arquivos_e_recusa_conflito(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            git = lambda *a: subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *a], cwd=raiz, check=True,
+                                            stdout=subprocess.DEVNULL)
+            git('init', '-q')
+            go, pr = entrada('estaduais/GO/1/a.md'), entrada('estaduais/PR/1/b.md')
+            gravar(raiz, [go, pr], '2026-12-04')
+            git('add', '.')
+            git('commit', '-q', '-m', 'base')
+            # o arquivo do GO sai do disco, e o índice ainda tem os dois; os acentos não deslocam a leitura do segundo
+            gravar(raiz, [pr], '2026-12-04')
+            self.assertEqual(carregar(raiz, True), {go['path']: go, pr['path']: pr})
+            git('checkout', '-q', '--', '.')
+            git('checkout', '-q', '-b', 'outro')
+            gravar(raiz, [{**go, 'motivo': 'um'}, pr], '2026-12-04')
+            git('commit', '-q', '-am', 'um')
+            git('checkout', '-q', '-')
+            gravar(raiz, [{**go, 'motivo': 'dois'}, pr], '2026-12-04')
+            git('commit', '-q', '-am', 'dois')
+            mescla = subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', 'merge', '-q', 'outro'], cwd=raiz,
+                                    capture_output=True)
+            self.assertNotEqual(mescla.returncode, 0)
+            with self.assertRaisesRegex(ValueError, 'estaduais/GO.json está em conflito'):
+                carregar(raiz, True)
+
     def test_recusa_registro_ambiguo_ou_sem_evidencia(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / fatia('federal/a.md')

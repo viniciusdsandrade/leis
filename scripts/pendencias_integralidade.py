@@ -28,14 +28,46 @@ def formatar(dados):
     return json.dumps(dados, ensure_ascii=False, indent=2) + '\n'
 
 
+def _do_indice(raiz):
+    """{arquivo do registro: conteúdo} no índice do Git, em ordem de nome.
+
+    Um processo lista os arquivos e outro lê todos eles: um `git show` por arquivo carregaria de novo, a cada arquivo, o
+    índice inteiro, que no acervo passa de 240 MB."""
+    objetos = {}
+    listagem = subprocess.check_output(['git', 'ls-files', '-s', '-z', '--', PASTA + '/', ANTIGO], cwd=raiz)
+    for linha in listagem.decode().split('\0'):
+        if not linha:
+            continue
+        meta, nome = linha.split('\t', 1)  # "<modo> <objeto> <estágio>\t<arquivo>"
+        if nome == ANTIGO:
+            raise ValueError(f'{ANTIGO} voltou ao índice: o registro fica em {PASTA}/')
+        _, objeto, estagio = meta.split(' ')
+        if estagio != '0':
+            raise ValueError(f'{nome} está em conflito no índice')
+        if nome.endswith('.json'):
+            objetos[nome] = objeto
+    nomes = sorted(objetos)
+    if not nomes:
+        return {}
+    saida = subprocess.check_output(['git', 'cat-file', '--batch'], cwd=raiz,
+                                    input=''.join(objetos[n] + '\n' for n in nomes).encode())
+    conteudos, pos = {}, 0
+    for nome in nomes:
+        # cada objeto vem como "<objeto> blob <tamanho em bytes>\n<conteúdo>\n"
+        fim = saida.index(b'\n', pos)
+        cabecalho = saida[pos:fim].decode().split(' ')
+        if cabecalho[1:2] != ['blob']:
+            raise ValueError(f'{nome}: o Git não tem o objeto {objetos[nome]}')
+        pos = fim + 1 + int(cabecalho[2])
+        conteudos[nome] = saida[fim + 1:pos]
+        pos += 1
+    return conteudos
+
+
 def _arquivos(raiz, git_index):
     """{arquivo do registro relativo à raiz: conteúdo}, em ordem de nome, lidos do disco ou do índice do Git."""
     if git_index:
-        nomes = subprocess.check_output(['git', 'ls-files', '-z', '--', PASTA + '/', ANTIGO], cwd=raiz).decode().split('\0')
-        if ANTIGO in nomes:
-            raise ValueError(f'{ANTIGO} voltou ao índice: o registro fica em {PASTA}/')
-        nomes = sorted(n for n in nomes if n.endswith('.json'))
-        return {n: subprocess.check_output(['git', 'show', ':' + n], cwd=raiz) for n in nomes}
+        return _do_indice(raiz)
     base = Path(raiz)
     if (base / ANTIGO).exists():
         raise ValueError(f'{ANTIGO} voltou: o registro fica em {PASTA}/')
