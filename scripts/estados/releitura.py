@@ -275,8 +275,9 @@ def comparar(antigo, novo):
 
 
 def registrar(linhas, pendentes, motivos, coletor, hoje):
-    """Grava o manifesto `pendentes` (JSONL) e refaz, no registro de pendências de integralidade, as entradas que vêm dele;
-    as das outras frentes não mudam, e o ato que já está lá por outra frente fica com a entrada dela.
+    """Grava o manifesto `pendentes` (JSONL) e refaz, no registro de pendências de integralidade, as entradas que vêm dele, cada
+    uma no lugar em que estava (a nova vai para o fim); as das outras frentes não mudam, e o ato que já está lá por outra frente
+    fica com a entrada dela.
 
     linhas: [{path, estado, fonte, sha256_html, e o que falta em anexos, anexos_com_imagem ou imagens}]."""
     raiz = os.path.dirname(RAIZ_ESTADUAIS)
@@ -288,21 +289,23 @@ def registrar(linhas, pendentes, motivos, coletor, hoje):
         dados = json.load(f)
     manifesto = os.path.relpath(pendentes, raiz)
     anteriores = {i["path"]: i for i in dados["pendentes"] if isinstance(i["evidencia"], dict) and i["evidencia"].get("manifesto") == manifesto}
-    entradas = [i for i in dados["pendentes"] if i["path"] not in anteriores]
-    ocupados = {i["path"] for i in entradas}
+    ocupados = {i["path"] for i in dados["pendentes"] if i["path"] not in anteriores}
+    novas = {}
     for linha in sorted(linhas, key=lambda x: x["path"]):
         if linha["path"] in ocupados:
             continue
         with open(os.path.join(raiz, linha["path"]), "rb") as f:
             sha = hashlib.sha256(f.read()).hexdigest()
         antes = anteriores.get(linha["path"])
-        entradas.append({
+        novas[linha["path"]] = ({
             "path": linha["path"], "sha256_md": sha, "estado": linha["estado"], "motivo": motivos[linha["estado"]],
             "evidencia": {"manifesto": manifesto, "sha256_manifesto": sha_manifesto, "fonte": linha["fonte"], "sha256_fonte": linha["sha256_html"],
                           "regra": f"{coletor}: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
                           "detectado_por": antes["evidencia"]["detectado_por"] if antes else f"releitura por {coletor}, {hoje}",
                           "trecho": {k: linha[k] for k in ("aviso", "anexos", "anexos_com_imagem", "imagens") if k in linha}}})
-    dados["pendentes"] = entradas
+    entradas = [novas.pop(i["path"]) if i["path"] in anteriores else i for i in dados["pendentes"]
+                if i["path"] not in anteriores or i["path"] in novas]
+    dados["pendentes"] = entradas + list(novas.values())
     with open(REGISTRO + ".tmp", "w", encoding="utf-8") as f:
         f.write(json.dumps(dados, ensure_ascii=False, indent=2) + "\n")
     os.replace(REGISTRO + ".tmp", REGISTRO)

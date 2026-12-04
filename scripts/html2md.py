@@ -353,6 +353,13 @@ def convert(html_text, *, exclude_struck=False):
                 if nk != "table" and looks_like_name(strip_md(nc)) and not nc.startswith("~~"):
                     title = f"{plain} — {strip_md(nc)}"
                     i += 1
+                elif (nk not in ("table", "html_table") and re.fullmatch(r"~~[^~]+~~", nc) and looks_like_name(strip_md(nc.strip("~")))
+                      and i + 2 < len(blocks) and blocks[i + 2][0] not in ("table", "html_table") and "~~" not in blocks[i + 2][1]
+                      and looks_like_name(strip_md(blocks[i + 2][1]))):
+                    # "CAPÍTULO V", "~~DOS AUDITORES~~", "DOS CONSELHEIROS SUBSTITUTOS": o título leva os dois nomes, na ordem
+                    # da página, e sem o tachado fica com o que vale
+                    title = f"{plain} — ~~{strip_md(nc.strip('~'))}~~ {strip_md(blocks[i + 2][1])}"
+                    i += 2
             out.append(f"{'#' * lvl} {title}")
         else:
             # "**Art.** 1.807." -> "**Art. 1.807.**"
