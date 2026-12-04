@@ -5,11 +5,14 @@
 
 Não certifica a completude jurídica nem a fidelidade da conversão à fonte. Texto ilegível (fonte do PDF sem mapa de
 caracteres, acento perdido) só passa no documento registrado em scripts/dados/pendencias-integralidade-publicadas.json.
+O documento desse registro que o lote muda tem de mudar com ele: o hash do registro é o do documento, e o caminho que o
+lote tira do lugar (removido ou renomeado) não pode ficar no registro, senão a pendência se perde.
 """
 import argparse
 import collections
 import contextlib
 import datetime as dt
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -28,6 +31,8 @@ CAMPOS = {"titulo", "tipo", "numero", "data", "versao_texto", "fonte", "baixado_
 SEM_LEITURA = re.compile("[\x00-\x08\x0b\x0e-\x1f\x7f\ufffd]")
 LIMITE_SEM_LEITURA = 20
 ILEGIVEL = f"texto ilegível: {LIMITE_SEM_LEITURA} ou mais caracteres de controle ou U+FFFD"
+OUTRA_VERSAO = "o registro de pendências de integralidade traz o hash de outra versão do documento"
+FORA_DO_LUGAR = "o registro de pendências de integralidade aponta para documento removido ou renomeado"
 
 
 def validar(texto, caminho, hoje):
@@ -121,6 +126,16 @@ def documentos(alvos, staged):
                         yield str(path.relative_to(RAIZ)), path.read_text(encoding="utf-8")
 
 
+def fora_do_lugar(pendentes, alvos, staged):
+    """Os caminhos do registro de pendências que o lote tira do lugar (removidos ou renomeados) ou, no disco, que não existem
+    nas pastas auditadas."""
+    if staged:
+        nomes = subprocess.check_output(["git", "diff", "--cached", "--no-renames", "--diff-filter=D", "--name-only", "-z"], cwd=RAIZ)
+        return sorted(n for n in nomes.decode().split("\0") if n in pendentes)
+    pastas = [a.rstrip("/") + "/" for a in alvos or BASES]
+    return sorted(n for n in pendentes if n.startswith(tuple(pastas)) and not (RAIZ / n).is_file())
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("alvos", nargs="*")
@@ -136,6 +151,10 @@ def main():
     with destino as registro:
         for nome, texto in documentos(a.alvos, a.staged):
             erros, alertas = validar(texto, nome, hoje)
+            if nome in pendentes:
+                bruto = texto.encode("utf-8") if a.staged else (RAIZ / nome).read_bytes()
+                if hashlib.sha256(bruto).hexdigest() != pendentes[nome]["sha256_md"]:
+                    erros.append(OUTRA_VERSAO)
             if ILEGIVEL in erros and nome in pendentes:
                 erros.remove(ILEGIVEL)
                 alertas.append("texto ilegível registrado como pendência de integralidade")
@@ -150,6 +169,14 @@ def main():
                 if registro:
                     registro.write(json.dumps(caso, ensure_ascii=False) + "\n")
                     registro.flush()
+        for nome in fora_do_lugar(pendentes, a.alvos, a.staged):
+            cont["com_erros"] += 1
+            motivos[FORA_DO_LUGAR] += 1
+            caso = {"arquivo": nome, "erros": [FORA_DO_LUGAR]}
+            if len(exemplos) < 25:
+                exemplos.append(caso)
+            if registro:
+                registro.write(json.dumps(caso, ensure_ascii=False) + "\n")
     print(json.dumps({"origem": "index Git" if a.staged else "disco", "contagens": cont,
                       "avisos": avisos, "erros": motivos, "exemplos": exemplos}, ensure_ascii=False))
     return 1 if cont["com_erros"] or not cont["arquivos"] else 0

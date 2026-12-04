@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 04/12/2026 10:19:13 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 04/12/2026 10:27:20 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.538.214 documentos · 1.338.148 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.538.212 documentos · 1.338.146 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -14,7 +14,7 @@ Há 48.963 pendências de integralidade registradas em [registro auditável](scr
 
 Planalto, Senado, Câmara e assembleias.
 
-521.196 documentos · 515.246 / ~570.766 nas séries com meta (90.3%) · 0 sem meta
+521.194 documentos · 515.244 / ~570.766 nas séries com meta (90.3%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -77,14 +77,14 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-315.584 documentos · 309.654 / ~347.467 nas séries com meta (89.1%) · 0 sem meta
+315.582 documentos · 309.652 / ~347.467 nas séries com meta (89.1%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
 | 🟦 | Emendas constitucionais estaduais | 2.078 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 293.761 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis ordinárias estaduais | 293.759 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
 | 🟦 | Leis complementares estaduais | 12.573 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
 | ✅ | Decretos-leis e leis delegadas estaduais | 5.076 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 2.054 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
