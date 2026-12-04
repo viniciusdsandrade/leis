@@ -541,5 +541,52 @@ class TestReconciliacao(unittest.TestCase):
                                                                {"status": "indice", "tipo": "7", "ano": "2026"}])
 
 
+
+class TestDesenhoVml(unittest.TestCase):
+    QUADRO = ("<!--[if gte vml 1]><v:group style='width:300pt;height:60pt' coordsize=\"3000,600\">"
+              "<v:group style='position:absolute;width:3000;height:600' coordsize=\"300,60\">"
+              "<v:rect style='position:absolute;left:10;top:2;width:100;height:15'><v:textbox><div><p>CARGO</p></div></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:200;top:2;width:50;height:15'><v:textbox><p>VAGAS</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:10;top:6;width:60;height:15'><v:textbox><p>Especialista</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:71;top:6;width:3;height:15'><v:textbox><p>,</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:76;top:6;width:3;height:15'><v:textbox><p>e</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:80;top:6;width:40;height:15'><v:textbox><p>M<span>u</span>sico</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:200;top:6.5;width:50;height:15'><v:textbox><p>67</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:280;top:6;width:5;height:15'><v:textbox><p>N</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:280;top:21;width:5;height:15'><v:textbox><p>Í</p></v:textbox></v:rect>"
+              "<v:rect style='position:absolute;left:280;top:36;width:5;height:15'><v:textbox><p>V</p></v:textbox></v:rect>"
+              "</v:group></v:group><![endif]--><![if !vml]><img src='image001.gif' v:shapes='x'><![endif]>")
+
+    def test_caixas_viram_fileiras_e_celulas(self):
+        caixas = spl.caixas_do_desenho(self.QUADRO)
+        vertical = spl.texto_vertical(caixas)
+        self.assertEqual(sorted(caixas[k][4] for k in vertical), ["N", "V", "Í"])
+        self.assertEqual(spl.fileiras(c for k, c in enumerate(caixas) if k not in vertical), ["CARGO | VAGAS", "Especialista, e Musico | 67"])
+
+    def test_texto_vertical(self):
+        def caixa(topo, esquerda, texto, altura=10, largura=4):
+            return (topo, esquerda, altura, largura, texto)
+        caixas = [caixa(0, 0, "estudos", largura=28), caixa(0, 30, "e"), caixa(0, 36, "projetos", largura=32),
+                  caixa(12, 0, "dados", largura=20), caixa(12, 30, "e"), caixa(12, 36, "tabulação", largura=36),
+                  caixa(24, 0, "meio", largura=16), caixa(24, 30, "e"), caixa(24, 36, "fim", largura=12),  # "e" alinhados por acaso
+                  *(caixa(10 * k, 200, letra) for k, letra in enumerate("NÍVEIS")),
+                  caixa(90, 200, "D"), caixa(100, 200, "E"),  # "DE", abaixo de "NÍVEIS", depois de um espaço
+                  caixa(0, 300, "A"), caixa(0, 350, "B"), caixa(0, 400, "C"),  # rótulos das colunas de um quadro
+                  caixa(50, 100, "N I V E I S D E A T U A Ç Ã O", altura=150)]
+        self.assertEqual(sorted(caixas[k][4] for k in spl.texto_vertical(caixas)),
+                         sorted([*"NÍVEIS", "D", "E", "N I V E I S D E A T U A Ç Ã O"]))
+
+    def test_texto_vai_antes_do_paragrafo_e_da_tabela_da_ancora(self):
+        html = f"<p>Art. 1º Texto.</p><p class=x>ANEXO II{self.QUADRO}</p><p>fim</p>"
+        self.assertEqual(spl.desenhos_vml(html), "<p>Art. 1º Texto.</p><p>CARGO | VAGAS<br>Especialista, e Musico | 67</p>"
+                                                 "<p class=x>ANEXO II<![if !vml]><img src='image001.gif' v:shapes='x'><![endif]></p><p>fim</p>")
+        html = f"<p>Art. 1º</p><table><tr><td><p>a{self.QUADRO}</p></td></tr></table>"
+        self.assertTrue(spl.desenhos_vml(html).startswith("<p>Art. 1º</p><p>CARGO | VAGAS<br>Especialista, e Musico | 67</p><table>"))
+
+    def test_desenho_sem_caixa_de_texto_fica(self):
+        html = "<p>a<!--[if gte vml 1]><v:shape style='width:10pt'><v:imagedata src='x.png'/></v:shape><![endif]--></p>"
+        self.assertEqual(spl.desenhos_vml(html), html)
+
+
 if __name__ == "__main__":
     unittest.main()

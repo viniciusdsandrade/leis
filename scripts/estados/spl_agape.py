@@ -414,6 +414,8 @@ CONTROLE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x80-\x9f\ufffd]")
 COMENTARIO = re.compile(r"<!--.*?-->", re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
 VML = re.compile(r"<v:imagedata\b[^>]*>", re.I)
+DESENHO = re.compile(r"<!--\[if gte vml 1\]>(.*?)<!\[endif\]-->", re.S | re.I)  # o desenho do Word, que só o VML mostra
+MARCA_VML = re.compile(r"""<(/?)v:(\w+)\b((?:[^>"']|"[^"]*"|'[^']*')*?)(/?)>""", re.I)
 PONTO, BRASAO_GRANDE = 4, 200  # lado da imagem, em pontos da tela: os brasões e selos vão até 160
 TABELA_INTERNA = re.compile(r"<table\b(?:(?!<table\b).)*?</table>", re.S | re.I)
 
@@ -660,6 +662,175 @@ def quadros_vml(corpo):
             yield m
 
 
+def quadro_vml(atributos):
+    """((esquerda, topo, largura, altura), tamanho e origem do sistema que o grupo dá aos seus elementos) de um elemento VML."""
+    estilo = re.search(r"""\bstyle\s*=\s*(?:'([^']*)'|"([^"]*)")""", atributos, re.I)
+    estilo = next((g for g in estilo.groups() if g is not None), "") if estilo else ""
+
+    def medida(*nomes):
+        return next((float(m[1]) for n in nomes if (m := re.search(rf"(?<![-\w]){n}\s*:\s*(-?[\d.]+)", estilo, re.I))), 0.0)
+
+    def par(nome, padrao):
+        m = re.search(rf"""\b{nome}\s*=\s*["']?\s*(-?[\d.]+)\s*,\s*(-?[\d.]+)""", atributos, re.I)
+        return (float(m[1]), float(m[2])) if m else padrao
+
+    return ((medida("left", "margin-left"), medida("top", "margin-top"), medida("width"), medida("height")),
+            par("coordsize", (1000.0, 1000.0)), par("coordorigin", (0.0, 0.0)))
+
+
+def caixas_do_desenho(vml):
+    """(topo, esquerda, altura, largura, texto) de cada caixa de texto de um desenho VML, no sistema do desenho inteiro."""
+    abertos, caixas, depois = [], [], 0
+    for m in MARCA_VML.finditer(vml):
+        if m.start() < depois:
+            continue
+        fecha, nome, atributos, sozinha = m[1], m[2].lower(), m[3], m[4]
+        if fecha:
+            while abertos and abertos.pop()[0] != nome:
+                pass
+        elif nome == "textbox":
+            fim = vml.lower().find("</v:textbox>", m.end())
+            if fim < 0:
+                break
+            depois = fim + len("</v:textbox>")
+            bloco = re.sub(r"<(?:br|/?(?:p|div|li|td|tr|table|h\d)\b)[^>]*>", " ", vml[m.end() : fim], flags=re.I)
+            texto = " ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", bloco)).split())
+            if texto and abertos:
+                (x, y, largura, altura), _, _ = abertos[-1][1]
+                for dono, ((gx, gy, gl, ga), (cl, ca), (ox, oy)) in reversed(abertos[:-1]):
+                    if dono == "group":
+                        x, y = gx + (x - ox) * gl / (cl or 1), gy + (y - oy) * ga / (ca or 1)
+                        largura, altura = largura * gl / (cl or 1), altura * ga / (ca or 1)
+                caixas.append((y, x, altura, largura, texto))
+        elif not sozinha:
+            abertos.append((nome, quadro_vml(atributos)))
+    return caixas
+
+
+def texto_vertical(caixas):
+    """Os índices das caixas de texto vertical, que o Word escreve uma letra por linha ou por caixa e que, lido em fileira, sai
+    embaralhado: a caixa cheia de letras soltas; e a de letras soltas que não está encostada a uma palavra (a letra que é
+    palavra, como "e" ou "à", está) e fica numa pilha de três ou mais, na mesma coluna e em linhas seguidas, ou na coluna de
+    uma pilha dessas a até cinco alturas dela (a palavra curta do mesmo texto vertical, como "DE")."""
+    def grupos(pares, indices):
+        pai = {k: k for k in indices}
+
+        def raiz(x):
+            while pai[x] != x:
+                pai[x] = pai[pai[x]]
+                x = pai[x]
+            return x
+        for a, b in pares:
+            pai[raiz(a)] = raiz(b)
+        juntos = collections.defaultdict(set)
+        for k in indices:
+            juntos[raiz(k)].add(k)
+        return list(juntos.values())
+
+    def coluna(a, b):  # as duas caixas têm colunas em comum
+        return min(a[1] + a[3], b[1] + b[3]) > max(a[1], b[1])
+
+    def cheia(texto):
+        partes = texto.split()
+        return len(partes) >= 6 and sum(len(p) == 1 for p in partes) >= 0.7 * len(partes)
+
+    def letras(texto):
+        partes = texto.split()
+        return 0 < len(partes) <= 5 and all(len(p) == 1 and p.isalpha() for p in partes)
+
+    ordem = sorted(range(len(caixas)), key=lambda k: caixas[k][0])
+    encostadas = []  # na mesma fileira e sem espaço entre elas, como fileiras() as junta numa célula
+    for i, a in enumerate(ordem):
+        for b in ordem[i + 1:]:
+            x, y = caixas[a], caixas[b]
+            if y[0] - x[0] > x[2] / 4:
+                break
+            if y[0] - x[0] <= min(x[2], y[2]) / 4 and max(x[1], y[1]) - min(x[1] + x[3], y[1] + y[3]) <= 0.3 * max(x[2], y[2]):
+                encostadas.append((a, b))
+    com_palavra = set()
+    for g in grupos(encostadas, ordem):
+        if any(len(p) > 1 for k in g for p in caixas[k][4].split()):
+            com_palavra |= g
+    soltas = [k for k in ordem if k not in com_palavra and letras(caixas[k][4])]
+    alto = max((caixas[k][2] for k in soltas), default=0)
+    seguidas = []
+    for i, a in enumerate(soltas):
+        for b in soltas[i + 1:]:
+            x, y = caixas[a], caixas[b]
+            if y[0] - x[0] > 1.6 * alto:
+                break
+            if y[0] - x[0] <= 1.6 * max(x[2], y[2]) and coluna(x, y):
+                seguidas.append((a, b))
+    pilhas = grupos(seguidas, soltas)
+    longas = [g for g in pilhas if len(g) >= 3]
+    fora = {k for k, c in enumerate(caixas) if cheia(c[4])}
+    for g in pilhas:
+        if len(g) >= 3 or any(coluna(caixas[a], caixas[b]) and abs(caixas[a][0] - caixas[b][0]) <= 5 * max(caixas[a][2], caixas[b][2])
+                              for longa in longas for a in g for b in longa):
+            fora |= g
+    return fora
+
+
+def fileiras(caixas):
+    """As caixas por fileira, de cima para baixo, e cada fileira da esquerda para a direita. A caixa entra na fileira cujo topo
+    está a até um quarto da sua altura (a caixa do Word sobra em volta do texto); na fileira, as caixas encostadas, que o Word
+    faz de pedaços de uma linha, são uma célula só, e as células se separam por " | "."""
+    linhas = []
+    for topo, esquerda, altura, largura, texto in sorted(caixas):
+        if linhas and topo - linhas[-1][0] <= min(linhas[-1][1], altura) / 4:
+            linhas[-1][2].append((esquerda, largura, altura, texto))
+        else:
+            linhas.append((topo, altura, [(esquerda, largura, altura, texto)]))
+    saida = []
+    for _, _, caixas_da_linha in linhas:
+        celulas, fim = [], None
+        for esquerda, largura, altura, texto in sorted(caixas_da_linha):
+            if fim is not None and esquerda - fim <= 0.3 * altura:
+                junta = "" if re.match(r"[,.;:)\]]", texto) or celulas[-1].endswith(("(", "[")) else " "
+                celulas[-1] += junta + texto
+            else:
+                celulas.append(texto)
+            fim = max(fim or 0, esquerda + largura)
+        saida.append(" | ".join(celulas))
+    return saida
+
+
+def desenhos_vml(html):
+    """O desenho do Word que só o VML mostra (organograma, quadro feito de caixas) dá lugar ao texto das suas caixas, um parágrafo
+    com uma linha por fileira; a imagem que a página põe no lugar dele continua a ser a imagem não transcrita, e o texto vertical
+    fica fora. O desenho flutuante está ancorado num parágrafo que pode ser o seguinte (o título do anexo que vem depois dele) ou
+    estar numa tabela: o texto vai antes desse parágrafo, ou da tabela."""
+    poe, tira = collections.defaultdict(list), []
+    for m in DESENHO.finditer(html):
+        caixas = caixas_do_desenho(m[1])
+        vertical = texto_vertical(caixas)
+        linhas = fileiras(c for k, c in enumerate(caixas) if k not in vertical)
+        if not linhas:
+            continue
+        antes = html[: m.start()]
+        ancora = next((p.start() for p in reversed(list(re.finditer(r"<p\b[^>]*>", antes[-20000:], re.I)))), None)
+        ancora = m.start() if ancora is None else len(antes) - len(antes[-20000:]) + ancora
+        if re.search(r"</p\s*>", html[ancora : m.start()], re.I):
+            ancora = m.start()
+        abertas = []
+        for t in re.finditer(r"<(/?)table\b", html[:ancora], re.I):
+            if t[1]:
+                if abertas:
+                    abertas.pop()
+            else:
+                abertas.append(t.start())
+        poe[abertas[0] if abertas else ancora].append("<p>" + "<br>".join(htmllib.escape(linha, quote=False) for linha in linhas) + "</p>")
+        tira.append((m.start(), m.end()))
+    if not tira:
+        return html
+    saida, cortes = [], sorted({0, len(html), *poe, *(a for a, _ in tira), *(b for _, b in tira)})
+    for a, b in zip(cortes, cortes[1:]):
+        saida += poe.get(a, [])
+        if not any(x <= a and b <= y for x, y in tira):
+            saida.append(html[a:b])
+    return "".join(saida)
+
+
 def imagens_do_ato(corpo, url, sha_da_imagem):
     """Endereços das imagens que não são o brasão. A imagem que o site não tem (ou que aponta para o disco de quem salvou a
     página) só é tomada por ele se tem o seu nome ou vem antes de todo o texto; o brasão grande depois do texto está no lugar
@@ -692,7 +863,7 @@ def converter(html, url, sha_da_imagem, imagens=None, do_word=False):
         html = tachado_explicito(html)  # antes de tirar os comentários: a folha de estilo do Word vem dentro de um
     except ValueError as e:
         raise Retida(f"tachado por classe de CSS: {e}") from e
-    html = re.sub(r"<(/?)pre\b", r"<\1div", COMENTARIO.sub("", html), flags=re.I)  # o Word usa o <pre> como parágrafo
+    html = re.sub(r"<(/?)pre\b", r"<\1div", COMENTARIO.sub("", desenhos_vml(html)), flags=re.I)  # o Word usa o <pre> como parágrafo
     if do_word:
         html = tachado_do_word(html)
     corpo = re.sub(r"<head\b.*?</head>", "", html, flags=re.S | re.I)

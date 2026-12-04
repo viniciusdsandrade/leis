@@ -1,4 +1,5 @@
 """Conversão conferida e regras de regravação da releitura de atos publicados; não usam a rede."""
+import hashlib
 import json
 import os
 import sys
@@ -64,9 +65,17 @@ class Conversao(unittest.TestCase):
             with self.subTest(html):
                 self.assertIn(md, r.converter(f"<p>{TEXTO}</p><p>{html}</p>"))
 
-    def test_nome_revogado_nao_entra_no_titulo(self):
+    def test_nome_revogado_fica_tachado_no_titulo_antes_do_que_vale(self):
         md = r.converter(f"<p>CAPÍTULO VII</p><p><s>DA DISPONIBILIDADE</s></p><p>DA EXTINÇÃO DO CARGO</p><p>{TEXTO}</p>")
-        self.assertIn("#### CAPÍTULO VII\n\n~~DA DISPONIBILIDADE~~\n\nDA EXTINÇÃO DO CARGO", md)
+        self.assertIn("#### CAPÍTULO VII — ~~DA DISPONIBILIDADE~~ DA EXTINÇÃO DO CARGO\n", md)
+        md = r.converter(f"<p>CAPÍTULO VII</p><p><s><b>DA DISPONIBILIDADE</b></s></p><p><b>DA EXTINÇÃO DO CARGO</b></p><p>{TEXTO}</p>")
+        self.assertIn("#### CAPÍTULO VII — ~~DA DISPONIBILIDADE~~ DA EXTINÇÃO DO CARGO\n", md)
+
+    def test_nome_revogado_sem_o_que_vale_nao_entra_no_titulo(self):
+        md = r.converter(f"<p>CAPÍTULO VII</p><p><s>DA DISPONIBILIDADE</s></p><p>{TEXTO}</p>")
+        self.assertIn("#### CAPÍTULO VII\n\n~~DA DISPONIBILIDADE~~\n\n", md)
+        md = r.converter(f"<p>TÍTULO I</p><p><s>CAPÍTULO I</s></p><p>DAS DISPOSIÇÕES GERAIS</p><p>{TEXTO}</p>")
+        self.assertNotIn("TÍTULO I — ~~CAPÍTULO I~~", md)
 
     def test_s_aberto_antes_do_fecho_do_span(self):
         self.assertIn("A) ~~**B)**~~ ~~Quadro auxiliar~~", r.converter(f"<p>{TEXTO}</p><p><span>A)<s></span> <b>B)</b> Quadro auxiliar</s></p>"))
@@ -182,6 +191,34 @@ class Regravacao(unittest.TestCase):
         self.assertEqual([i["path"] for i in dados], ["estaduais/XX/b.md", "estaduais/XX/a.md"])
         self.assertEqual(dados[0], de_outra)
         self.assertEqual(dados[1]["evidencia"]["detectado_por"], "releitura por col.py, 2026-12-03")
+
+    def test_registro_refeito_guarda_o_lugar_de_cada_entrada(self):
+        with tempfile.TemporaryDirectory() as raiz:
+            estaduais = os.path.join(raiz, "estaduais")
+            os.makedirs(os.path.join(estaduais, "XX"))
+            for nome in ("a.md", "c.md", "d.md"):
+                with open(os.path.join(estaduais, "XX", nome), "w", encoding="utf-8") as f:
+                    f.write(nome)
+            registro = os.path.join(raiz, "registro.json")
+            de_outra = {"path": "estaduais/YY/z.md", "sha256_md": "0", "estado": "outro", "motivo": "m", "evidencia": {"manifesto": "x"}}
+            with open(registro, "w", encoding="utf-8") as f:
+                json.dump({"pendentes": []}, f)
+            linha = {"estado": "e", "fonte": "u", "sha256_html": "1", "imagens": ["i"]}
+            with mock.patch.object(r, "RAIZ_ESTADUAIS", estaduais), mock.patch.object(r, "REGISTRO", registro):
+                pendentes = os.path.join(estaduais, "XX", "_pend.jsonl")
+                r.registrar([{"path": f"estaduais/XX/{n}.md", **linha} for n in "ac"], pendentes, {"e": "motivo"}, "col.py", "2026-12-03")
+                with open(registro, encoding="utf-8") as f:
+                    dados = json.load(f)
+                dados["pendentes"].append(de_outra)  # outra frente registrou depois
+                with open(registro, "w", encoding="utf-8") as f:
+                    json.dump(dados, f)
+                with open(os.path.join(estaduais, "XX", "c.md"), "w", encoding="utf-8") as f:
+                    f.write("c relido")
+                r.registrar([{"path": f"estaduais/XX/{n}.md", **linha} for n in "acd"], pendentes, {"e": "motivo"}, "col.py", "2026-12-04")
+            with open(registro, encoding="utf-8") as f:
+                dados = json.load(f)["pendentes"]
+        self.assertEqual([i["path"] for i in dados], ["estaduais/XX/a.md", "estaduais/XX/c.md", "estaduais/YY/z.md", "estaduais/XX/d.md"])
+        self.assertEqual(dados[1]["sha256_md"], hashlib.sha256(b"c relido").hexdigest())
 
 
 class TestListaNumerada(unittest.TestCase):
