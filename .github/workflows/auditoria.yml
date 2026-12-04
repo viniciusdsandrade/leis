@@ -21,20 +21,20 @@ jobs:
     steps:
       # O tree de HEAD tem ~21 GB em 1,5 milhão de arquivos, mais do que o disco do runner:
       # clone sem blobs e checkout só dos scripts, dos .md municipais (~0,4 GB) e do PROGRESSO.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 1
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/*.py
-            /scripts/dados/pendencias-integralidade-publicadas.json
+            /scripts/dados/pendencias-integralidade-publicadas/
             /municipais/[A-Z][A-Z]/**/*.md
             /PROGRESSO.md
             /progresso.svg
             /.github/ibge-municipios.json
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -103,7 +103,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 1
           filter: blob:none
@@ -114,7 +114,7 @@ jobs:
             /.github/testes-ci.txt
             /.github/requirements-ci.txt
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
