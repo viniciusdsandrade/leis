@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 61, de "
+titulo: "Decreto Legislativo nº 61, de 27 de junho de 1991"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "61"
-data: ""
+data: 1991-06-27
 ementa: "APROVA A INTERVENÇÃO NO MUNICÍPIO DE JARU."
 publicacao: "D.O Nº 2314,"
+observacao_fonte: "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1991-06-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4061"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1991/4061/4061_texto_integral.doc"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 61, de 
+# Decreto Legislativo nº 61, de 27 de junho de 1991
 
 **DECRETO LEGISLATIVO N° 061, DE 27 DE JUNHODE 1991.**
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.110, de 02 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.110, de 05 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4110"
-data: 2023-02-02
+data: 2023-01-05
 ementa: "Restabelece o Anexo LXVI da Lei 3.174, de 28 de dezembro de 2016, modificativo do Anexo II da Lei 1.609, de 23 de setembro de 2005, e adota outra providência."
+observacao_fonte: "A fonte dá a data 2023-02-02; a epígrafe e o fecho do texto dão 2023-01-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6244"
 fonte: "https://sapl.al.to.leg.br/norma/595"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/595/lei_4110-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.110, de 02 de fevereiro de 2023
+# Lei Ordinária nº 4.110, de 05 de janeiro de 2023
 
 LEI Nº 4.110, DE 5 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

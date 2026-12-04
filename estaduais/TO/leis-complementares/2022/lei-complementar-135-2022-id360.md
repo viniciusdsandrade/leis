@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 135, de 10 de abril de 2022"
+titulo: "Lei Complementar nº 135, de 1 de abril de 2022"
 uf: "TO"
 tipo: "Lei Complementar"
 numero: "135"
-data: 2022-04-10
+data: 2022-04-01
 ementa: "Altera a Lei Complementar nº 55, de 27 de maio de 2009, que organiza a Defensoria Pública do Estado do Tocantins."
+observacao_fonte: "A fonte dá a data 2022-04-10; a epígrafe e o fecho do texto dão 2022-04-01."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.to.leg.br/norma/360"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/360/lei_complementar_135-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 135, de 10 de abril de 2022
+# Lei Complementar nº 135, de 1 de abril de 2022
 
 LEI COMPLEMENTAR N° 135, DE 1º DE ABRIL DE 2022. PUBLICADO NO DIÁRIO OFICIAL Nº 6.061, de 1º/04/2022.
 

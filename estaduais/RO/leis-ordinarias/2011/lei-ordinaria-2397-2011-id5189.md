@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.397, de 03 de fevereiro de 2009"
+titulo: "Lei ordinária nº 2.397, de 03 de fevereiro de 2011"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2397"
-data: 2009-02-03
+data: 2011-02-03
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS SERVIDORES MUNICIPAIS DE PORTO VELHO – ASMUP, LOCALIZADA NO MUNICÍPIO DE PORTO VELHO."
+observacao_fonte: "A fonte dá a data 2009-02-03; a epígrafe do texto dá 2011-02-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1676"
 fonte: "https://sapl.al.ro.leg.br/norma/5189"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5189/5189_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.397, de 03 de fevereiro de 2009
+# Lei ordinária nº 2.397, de 03 de fevereiro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 713, de 07 de janeiro de 1952"
+titulo: "Lei Ordinária nº 713, de 03 de janeiro de 1952"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "713"
-data: 1952-01-07
+data: 1952-01-03
 ementa: "DÁ NOVO PADRÃO DE VENCIMENTO AO CARGO DE DIRETOR GERAL DO DEPARTAMENTO DO SERVIÇO SOCIAL."
+observacao_fonte: "A fonte dá a data 1952-01-07; o fecho do texto dá 1952-01-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6926"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/6926/6926_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 713, de 07 de janeiro de 1952
+# Lei Ordinária nº 713, de 03 de janeiro de 1952
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Emenda Constitucional nº 78, de 28 de abril de 2012"
+titulo: "Emenda Constitucional nº 78, de 28 de março de 2012"
 uf: "RO"
 tipo: "Emenda Constitucional"
 numero: "78"
-data: 2012-04-28
+data: 2012-03-28
 ementa: "DÁ NOVA REDAÇÃO AO INCISO II DO ARTIGO 210 DA CONSTITUIÇÃO ESTADUAL, SESSÃO IV DO DESPORTO E DO LAZER."
+observacao_fonte: "A fonte dá a data 2012-04-28; o fecho do texto dá 2012-03-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE N° 1952"
 fonte: "https://sapl.al.ro.leg.br/norma/5662"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2012/5662/5662_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Emenda Constitucional nº 78, de 28 de abril de 2012
+# Emenda Constitucional nº 78, de 28 de março de 2012
 
 - - Autor ~ . G ucL / bE5 ml)clf:: . . D. cf.l,o 03+ de!i?:lJl!.L/~ , O .~ ~ A q.5~ I to. o <-I. ,-<..
 

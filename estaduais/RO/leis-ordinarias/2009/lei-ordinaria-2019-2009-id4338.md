@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.019, de 19 de janeiro de 2008"
+titulo: "Lei ordinária nº 2.019, de 19 de janeiro de 2009"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2019"
-data: 2008-01-19
+data: 2009-01-19
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO FOLCLÓRICA CULTURAL DO BOI-BUMBÁ MALHADINHO, EM GUAJARÁ-MIRIM"
+observacao_fonte: "A fonte dá a data 2008-01-19; a epígrafe do texto dá 2009-01-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1170"
 fonte: "https://sapl.al.ro.leg.br/norma/4338"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4338/4338_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.019, de 19 de janeiro de 2008
+# Lei ordinária nº 2.019, de 19 de janeiro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

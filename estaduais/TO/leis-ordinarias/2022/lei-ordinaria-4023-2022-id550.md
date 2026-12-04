@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.023, de 31 de janeiro de 2023"
+titulo: "Lei Ordinária nº 4.023, de 13 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4023"
-data: 2023-01-31
+data: 2022-12-13
 ementa: "Concede Título de Cidadão Tocantinense ao Senhor Elfas Cavalcante Lustosa Aragão Elvas."
+observacao_fonte: "A fonte dá a data 2023-01-31; a epígrafe e o fecho do texto dão 2022-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6229"
 fonte: "https://sapl.al.to.leg.br/norma/550"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/550/lei_4023-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.023, de 31 de janeiro de 2023
+# Lei Ordinária nº 4.023, de 13 de dezembro de 2022
 
 LEI Nº 4.023, DE 13 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.229 de 14/12/2022.
 

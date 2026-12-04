@@ -3,9 +3,10 @@ titulo: "Resolução nº 19, de 19 de novembro de 987"
 uf: "RO"
 tipo: "Resolução"
 numero: "19"
-data: 0987-11-19
+data: 1987-11-05
 ementa: "TRANFERE, TEMPORARIAMENTO, A SEDE DO PODER LEGISLATIVO PARA O FIM QUE MENCIONA."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 0987-11-19; o fecho do texto dá 1987-11-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/5895"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1987/5895/5895_texto_integral.pdf"

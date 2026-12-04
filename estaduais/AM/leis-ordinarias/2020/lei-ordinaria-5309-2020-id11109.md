@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.309, de 19 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.309, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5309"
-data: 2020-11-19
+data: 2020-11-18
 ementa: "DISPÕE SOBRE O ACESSO A AGÊNCIAS BANCÁRIAS E CASAS LOTÉRICAS DURANTE O ESTADO DE CALAMIDADE PÚBLICA POR OCASIÃO DA COVID 19."
+observacao_fonte: "A fonte dá a data 2020-11-19; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1590"
 fonte: "https://sapl.al.am.leg.br/norma/11109"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11109/5309.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.309, de 19 de novembro de 2020
+# Lei Ordinária nº 5.309, de 18 de novembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

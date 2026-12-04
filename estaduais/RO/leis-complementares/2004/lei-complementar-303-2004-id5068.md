@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 303, de 26 de junho de 2004"
+titulo: "Lei Complementar nº 303, de 26 de julho de 2004"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "303"
-data: 2004-06-26
+data: 2004-07-26
 ementa: "DISPÕE SOBRE A MODIFICAÇÃO E A REORGANIZAÇÃO DO QUADRO ADMINISTRATIVO DO MINISTÉRIO PÚBLICO DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2004-06-26; a epígrafe do texto dá 2004-07-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 075"
 fonte: "https://sapl.al.ro.leg.br/norma/5068"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2004/5068/5068_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 303, de 26 de junho de 2004
+# Lei Complementar nº 303, de 26 de julho de 2004
 
 LEI COMPLEMENTAR N° 303 , DE 26 DE JULHO DE 2004.
 

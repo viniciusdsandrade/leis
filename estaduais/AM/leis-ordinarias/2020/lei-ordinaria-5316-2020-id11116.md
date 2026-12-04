@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.316, de 19 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.316, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5316"
-data: 2020-11-19
+data: 2020-11-18
 ementa: "INSTITUI A POLÍTICA ESTADUAL DE ATENDIMENTO À GESTANTE NO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2020-11-19; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1590"
 fonte: "https://sapl.al.am.leg.br/norma/11116"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11116/5316.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.316, de 19 de novembro de 2020
+# Lei Ordinária nº 5.316, de 18 de novembro de 2020
 
 LEI N. 5.316, DE 18 DE NOVEMBRO DE 2020.
 

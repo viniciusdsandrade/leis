@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 1.030, de 10 de julho de 2019"
+titulo: "Lei Complementar nº 1.030, de 16 de julho de 2019"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1030"
-data: 2019-07-10
+data: 2019-07-16
 ementa: "Dispõe sobre a criação da Escola Superior do Ministério Publico do Estado de Rondônia."
+observacao_fonte: "A fonte dá a data 2019-07-10; a epígrafe do texto dá 2019-07-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 130"
 fonte: "https://sapl.al.ro.leg.br/norma/8954"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8954/lc_1030.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.030, de 10 de julho de 2019
+# Lei Complementar nº 1.030, de 16 de julho de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

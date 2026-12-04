@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 316, de 06 de junho de 2005"
+titulo: "Lei Complementar nº 316, de 06 de julho de 2005"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "316"
-data: 2005-06-06
+data: 2005-07-06
 ementa: "ACRESCENTA DISPOSITIVOS À LEI COMPLEMENTAR N° 292, DE 29 DE DEZEMBRO DE 2003."
+observacao_fonte: "A fonte dá a data 2005-06-06; a epígrafe do texto dá 2005-07-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 305, 08/07/05"
 fonte: "https://sapl.al.ro.leg.br/norma/449"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/449/449_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 316, de 06 de junho de 2005
+# Lei Complementar nº 316, de 06 de julho de 2005
 
 T
 

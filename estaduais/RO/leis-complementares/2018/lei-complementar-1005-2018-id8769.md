@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 1.005, de 20 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.005, de 6 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1005"
-data: 2018-12-20
+data: 2018-12-06
 ementa: "REGULAMENTA O ARTIGO 146-A DA CONSTITUIÇAO DO ESTADO DE RONDONIA, QUE DISPÕE SOBRE REQUISITOS PARA NOMEAÇÃO DO DELEGADO-GERAL DE POLÍCIA CIVIL."
+observacao_fonte: "A fonte dá a data 2018-12-20; a epígrafe e o fecho do texto dão 2018-12-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 233"
 fonte: "https://sapl.al.ro.leg.br/norma/8769"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8769/lc1005.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.005, de 20 de dezembro de 2018
+# Lei Complementar nº 1.005, de 6 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

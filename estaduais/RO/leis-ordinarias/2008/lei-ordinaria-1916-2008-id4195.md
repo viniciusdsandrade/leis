@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.916, de 30 de julho de 2008"
+titulo: "Lei ordinária nº 1.916, de 30 de junho de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1916"
-data: 2008-07-30
+data: 2008-06-30
 ementa: "DETERMINA A FIXAÇÃO DE PLACAS INDICATIVAS DE PRESTAÇÃO DE SERVIÇOS AO SUS BEM COMO A ESPECIFICAÇÃO DE ESPECIALIDADES E SERVIÇOS PRESTADOS."
+observacao_fonte: "A fonte dá a data 2008-07-30; a epígrafe do texto dá 2008-06-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1029"
 fonte: "https://sapl.al.ro.leg.br/norma/4195"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4195/4195_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.916, de 30 de julho de 2008
+# Lei ordinária nº 1.916, de 30 de junho de 2008
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

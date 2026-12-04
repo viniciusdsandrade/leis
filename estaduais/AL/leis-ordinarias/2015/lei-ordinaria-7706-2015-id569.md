@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.706, de 29 de julho de 2010"
+titulo: "LEI ORDINARIA nº 7.706, de 29 de julho de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7706"
-data: 2010-07-29
+data: 2015-07-29
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O CONSELHO COMUNITÁRIO DE DESENVOLVIMENTO SOCIAL DO BAIRRO DO BENEDITO BENTES -CODEBENTES"
+observacao_fonte: "A fonte dá a data 2010-07-29; a epígrafe e o fecho do texto dão 2015-07-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/569"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/569/569_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.706, de 29 de julho de 2010
+# LEI ORDINARIA nº 7.706, de 29 de julho de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

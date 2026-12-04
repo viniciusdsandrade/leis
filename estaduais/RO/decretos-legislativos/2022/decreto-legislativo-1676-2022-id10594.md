@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 1.676, de 27 de maio de 2022"
+titulo: "Decreto Legislativo nº 1.676, de 27 de abril de 2022"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "1676"
-data: 2022-05-27
+data: 2022-04-27
 ementa: "Concede Medalha do Mérito Legislativo ao escritor jaruense Elias Gonçalves Pereira em reconhecimento aos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "D.O ALE n° 73"
+observacao_fonte: "A fonte dá a data 2022-05-27; a epígrafe do texto dá 2022-04-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/10594"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10594/dl_1676-22.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.676, de 27 de maio de 2022
+# Decreto Legislativo nº 1.676, de 27 de abril de 2022
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

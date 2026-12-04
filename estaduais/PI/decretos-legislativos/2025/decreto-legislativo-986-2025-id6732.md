@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 986, de 17 de julho de 2025"
+titulo: "Decreto Legislativo nº 986, de 15 de julho de 2025"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "986"
-data: 2025-07-17
+data: 2025-07-15
 ementa: "Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Dayse Batista dos Santos e dá outras providências."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2025-07-17; a epígrafe do texto dá 2025-07-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/6732"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2025/6732/decreto_legislativo_no_986_de_15_de_julho_de_2025.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 986, de 17 de julho de 2025
+# Decreto Legislativo nº 986, de 15 de julho de 2025
 
 GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
 

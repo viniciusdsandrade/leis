@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 5.134, de 29 de outubro de 2021"
+titulo: "Lei ordinária nº 5.134, de 28 de outubro de 2021"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5134"
-data: 2021-10-29
+data: 2021-10-28
 ementa: "Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 30.000.000,00, em favor da Unidade Orçamentária Tribunal de Justiça do Estado de Rondônia – TJRO."
+observacao_fonte: "A fonte dá a data 2021-10-29; a epígrafe e o fecho do texto dão 2021-10-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 216"
 fonte: "https://sapl.al.ro.leg.br/norma/10065"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10065/l5134.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.134, de 29 de outubro de 2021
+# Lei ordinária nº 5.134, de 28 de outubro de 2021
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 29/10/2021 Publicação: 29/10/2021
 

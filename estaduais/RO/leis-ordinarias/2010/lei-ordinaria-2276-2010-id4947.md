@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.276, de 01 de abril de 2010"
+titulo: "Lei ordinária nº 2.276, de 31 de março de 2010"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2276"
-data: 2010-04-01
+data: 2010-03-31
 ementa: "DISPÕE SOBRE O SUBSÍDIO DA CARREIRA DO DEFENSOR PÚBLICO DO ESTADO."
+observacao_fonte: "A fonte dá a data 2010-04-01; a epígrafe e o fecho do texto dão 2010-03-31."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1461"
 fonte: "https://sapl.al.ro.leg.br/norma/4947"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4947/4947_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.276, de 01 de abril de 2010
+# Lei ordinária nº 2.276, de 31 de março de 2010
 
 T GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

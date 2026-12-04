@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 342, de 26 de maio de 2006"
+titulo: "Lei Complementar nº 342, de 26 de abril de 2006"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "342"
-data: 2006-05-26
+data: 2006-04-26
 ementa: "DISPÕE SOBRE A CRIAÇÃO DA COMISSÃO DE TOMADA DE CONTAS NO ÂMBITO DO DEPARTAMENTO DE ESTRADAS DE RODAGEM E TRANSPORTES DO ESTADO DE RONDÔNIA - DER/RO, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2006-05-26; a epígrafe do texto dá 2006-04-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 530, 08/06/06"
 fonte: "https://sapl.al.ro.leg.br/norma/473"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2006/473/473_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 342, de 26 de maio de 2006
+# Lei Complementar nº 342, de 26 de abril de 2006
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

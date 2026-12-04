@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.463, de 26 de março de 2019"
+titulo: "Lei ordinária nº 4.463, de 22 de março de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4463"
-data: 2019-03-26
+data: 2019-03-22
 ementa: "DISPÕE SOBRE A REGULAMENTAÇÃO DAS CONDIÇÕES DE REPOUSO DOS PROFISSIONAIS DE ENFERMAGEM NAS INSTITUIÇÕES DE SAÚDE PÚBLICAS E PRIVADAS DO ESTADO DE RONDÔNIA."
+observacao_fonte: "A fonte dá a data 2019-03-26; a epígrafe e o fecho do texto dão 2019-03-22."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 055"
 fonte: "https://sapl.al.ro.leg.br/norma/8817"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8817/l4463.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.463, de 26 de março de 2019
+# Lei ordinária nº 4.463, de 22 de março de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

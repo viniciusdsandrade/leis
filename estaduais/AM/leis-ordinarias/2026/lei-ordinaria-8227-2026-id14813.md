@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 8.227, de 05 de maio de 2026"
+titulo: "Lei Ordinária nº 8.227, de 04 de maio de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8227"
-data: 2026-05-05
+data: 2026-05-04
 ementa: "CONCEDE o Título de Cidadão do Amazonas ao Senhor Luiz de Lavor Marculino."
+observacao_fonte: "A fonte dá a data 2026-05-05; a epígrafe do texto dá 2026-05-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.695"
 fonte: "https://sapl.al.am.leg.br/norma/14813"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14813/8227.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.227, de 05 de maio de 2026
+# Lei Ordinária nº 8.227, de 04 de maio de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

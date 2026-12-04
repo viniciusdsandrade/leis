@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 374, de 27 de abril de 2011"
+titulo: "Decreto Legislativo nº 374, de 25 de abril de 2011"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "374"
-data: 2011-04-27
+data: 2011-04-25
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO SENHOR DIVINO CARDOSO CAMPOS."
 publicacao: "DO. ALE 048"
+observacao_fonte: "A fonte dá a data 2011-04-27; a epígrafe do texto dá 2011-04-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/5275"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5275/5275_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 374, de 27 de abril de 2011
+# Decreto Legislativo nº 374, de 25 de abril de 2011
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

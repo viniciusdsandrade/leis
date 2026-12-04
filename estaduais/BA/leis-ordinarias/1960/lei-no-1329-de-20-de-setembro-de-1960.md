@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 1329, de 20/09/1960"
+titulo: "Lei Ordinária nº 1329, de 20/10/1960"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "1329"
-data: 1960-09-20
+data: 1960-10-20
 ementa: "Considera de utilidade pública a Associação Soteropolitana dos Estudantes Secundários."
+observacao_fonte: "A fonte dá a data 1960-09-20; o fecho do texto dá 1960-10-20, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1329-de-20-de-setembro-de-1960"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1329, de 20/09/1960
+# Lei Ordinária nº 1329, de 20/10/1960
 
 LEI Nº 1.329 DE 20 DE SETEMBRO DE 1960
 

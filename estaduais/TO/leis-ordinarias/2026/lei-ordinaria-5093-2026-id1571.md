@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária-ALTO nº 5.093, de 27 de junho de 2026"
+titulo: "Lei Ordinária-ALTO nº 5.093, de 27 de julho de 2026"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "5093"
-data: 2026-06-27
+data: 2026-07-27
 ementa: "Institui a Política Estadual de Prevenção e Combate à Síndrome de Burnout entre Profissionais de Saúde e dá outras providências"
+observacao_fonte: "A fonte dá a data 2026-06-27; a epígrafe e o fecho do texto dão 2026-07-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 7.111"
 fonte: "https://sapl.al.to.leg.br/norma/1571"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2026/1571/lei_5093-2026_81636_pl_317-2025.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária-ALTO nº 5.093, de 27 de junho de 2026
+# Lei Ordinária-ALTO nº 5.093, de 27 de julho de 2026
 
 LEI Nº 5.093, DE 27 DE JULHO DE 2026 Publicado no Diário Oficial nº 7.111, de 29/07/2026
 

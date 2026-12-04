@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.239, de 18 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.239, de 17 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7239"
-data: 2024-12-18
+data: 2024-12-17
 ementa: "Institui a “Semana Estadual em Prol da Saúde Mental dos Profissionais da Educação”."
+observacao_fonte: "A fonte dá a data 2024-12-18; a epígrafe do texto dá 2024-12-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.369"
 fonte: "https://sapl.al.am.leg.br/norma/13624"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13624/7239.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.239, de 18 de dezembro de 2024
+# Lei Ordinária nº 7.239, de 17 de dezembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

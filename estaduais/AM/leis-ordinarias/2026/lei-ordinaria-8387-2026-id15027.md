@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 8.387, de 22 de junho de 2026"
+titulo: "Lei Ordinária nº 8.387, de 17 de junho de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8387"
-data: 2026-06-22
+data: 2026-06-17
 ementa: "ALTERA, na forma que especifica, a Lei nº 241, de 31 de março de 2015, que “CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.”(prioridade e acessibilidade às mulheres com deficiência na realização dos exames preventivos)"
+observacao_fonte: "A fonte dá a data 2026-06-22; a epígrafe do texto dá 2026-06-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.726"
 fonte: "https://sapl.al.am.leg.br/norma/15027"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15027/8387.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.387, de 22 de junho de 2026
+# Lei Ordinária nº 8.387, de 17 de junho de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Emenda Constitucional nº 114, de 30 de dezembro de 2016"
+titulo: "Emenda Constitucional nº 114, de 30 de novembro de 2016"
 uf: "RO"
 tipo: "Emenda Constitucional"
 numero: "114"
-data: 2016-12-30
+data: 2016-11-30
 ementa: "ACRESCENTA DISPOSITIVO AO ART. 136-A DA CONSTITUIÇÃO ESTADUAL TORNANDO OBRIGATÓRIA A EXECUÇÃO ORÇAMENTÁRIA DAS EMENDAS INDIVIDUAIS."
+observacao_fonte: "A fonte dá a data 2016-12-30; o fecho do texto dá 2016-11-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE Nº 114"
 fonte: "https://sapl.al.ro.leg.br/norma/7723"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2016/7723/7723_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Emenda Constitucional nº 114, de 30 de dezembro de 2016
+# Emenda Constitucional nº 114, de 30 de novembro de 2016
 
 ~' ..-.- ' ~ "--.- .\_ " -. . -\_.\_-\_ ...\_----- ......•.
 

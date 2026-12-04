@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 256, de 18 de dezembro de 2023"
+titulo: "Lei Complementar nº 256, de 13 de dezembro de 2023"
 uf: "AM"
 tipo: "Lei Complementar"
 numero: "256"
-data: 2023-12-18
+data: 2023-12-13
 ementa: "ACRESCENTA o Art. 178-C à Lei Complementar n.º 19, de 29 de dezembro de 1997 (Isenção de taxa de renovação de CNH para idosos)."
+observacao_fonte: "A fonte dá a data 2023-12-18; a epígrafe do texto dá 2023-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2147"
 fonte: "https://sapl.al.am.leg.br/norma/12913"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12913/lc-256.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 256, de 18 de dezembro de 2023
+# Lei Complementar nº 256, de 13 de dezembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

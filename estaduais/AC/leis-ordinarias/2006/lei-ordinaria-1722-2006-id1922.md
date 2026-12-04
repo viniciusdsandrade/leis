@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.722, de 21 de janeiro de 2006"
+titulo: "Lei Ordinária nº 1.722, de 31 de janeiro de 2006"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1722"
-data: 2006-01-21
+data: 2006-01-31
 ementa: "“CONCEDE O TÍTULO DE CIDADÃO ACREANO AO SR. RONAN ZANFORLIN.”"
+observacao_fonte: "A fonte dá a data 2006-01-21; a epígrafe e o fecho do texto dão 2006-01-31."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1922"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/1922/1922_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.722, de 21 de janeiro de 2006
+# Lei Ordinária nº 1.722, de 31 de janeiro de 2006
 
 **LEI N. 1.722, DE 31 DE JANEIRO DE 2006**
 

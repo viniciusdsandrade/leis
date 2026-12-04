@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 1962, de 16/09/1963"
+titulo: "Lei Ordinária nº 1962, de 20/09/1963"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "1962"
-data: 1963-09-16
+data: 1963-09-20
 ementa: "LEI ORGÂNICA DO ENSINO."
+observacao_fonte: "A fonte dá a data 1963-09-16; o fecho do texto dá 1963-09-20, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1962-a-de-16-de-setembro-de-1963"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1962, de 16/09/1963
+# Lei Ordinária nº 1962, de 20/09/1963
 
 LEI Nº 1.962-A DE 16 DE SETEMBRO DE 1963
 

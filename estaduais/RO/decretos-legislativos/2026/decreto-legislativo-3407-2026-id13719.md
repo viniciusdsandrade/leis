@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 3.407, de 14 de abril de 2026"
+titulo: "Decreto Legislativo nº 3.407, de 7 de abril de 2026"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "3407"
-data: 2026-04-14
+data: 2026-04-07
 ementa: "Concede a Medalha do Mérito Legislativo ao Senhor Edilson Ferreira de Alencar."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2026-04-14; a epígrafe do texto dá 2026-04-07."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/13719"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/13719/dl_3.407-26.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 3.407, de 14 de abril de 2026
+# Decreto Legislativo nº 3.407, de 7 de abril de 2026
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

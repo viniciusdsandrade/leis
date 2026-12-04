@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 320, de 12 de maio de 2010"
+titulo: "Decreto Legislativo nº 320, de 4 de maio de 2010"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "320"
-data: 2010-05-12
+data: 2010-05-04
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO DESEMBARGADOR CÁSSIO RODOLFO SBARZI GUEDES."
 publicacao: "DOA."
+observacao_fonte: "A fonte dá a data 2010-05-12; a epígrafe e o fecho do texto dão 2010-05-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4987"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4987/4987_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 320, de 12 de maio de 2010
+# Decreto Legislativo nº 320, de 4 de maio de 2010
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

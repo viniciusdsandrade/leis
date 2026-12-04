@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.542, de 06 de novembro de 2023"
+titulo: "Lei Ordinária nº 6.542, de 01 de novembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6542"
-data: 2023-11-06
+data: 2023-11-01
 ementa: "Autoriza o Poder Executivo a instituir o Programa Auxílio Aluguel no Estado do Amazonas na forma que se especifica, e dá outras providências."
+observacao_fonte: "A fonte dá a data 2023-11-06; a epígrafe do texto dá 2023-11-01."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2127"
 fonte: "https://sapl.al.am.leg.br/norma/12823"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12823/6542.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.542, de 06 de novembro de 2023
+# Lei Ordinária nº 6.542, de 01 de novembro de 2023
 
 LEI Nº 6.542, DE 1º DE NOVEMBRO DE 2023.
 

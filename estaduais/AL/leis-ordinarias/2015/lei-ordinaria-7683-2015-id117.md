@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.683, de 16 de janeiro de 2015"
+titulo: "LEI ORDINARIA nº 7.683, de 13 de janeiro de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7683"
-data: 2015-01-16
+data: 2015-01-13
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO CULTURAL PROFESSORA MARIA LUIZA &#8211; ASMALU."
+observacao_fonte: "A fonte dá a data 2015-01-16; a epígrafe e o fecho do texto dão 2015-01-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/117"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/117/117_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.683, de 16 de janeiro de 2015
+# LEI ORDINARIA nº 7.683, de 13 de janeiro de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

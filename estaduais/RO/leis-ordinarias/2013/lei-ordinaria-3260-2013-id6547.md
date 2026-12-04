@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.260, de 28 de dezembro de 2013"
+titulo: "Lei ordinária nº 3.260, de 28 de novembro de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3260"
-data: 2013-12-28
+data: 2013-11-28
 ementa: "INSTITUI A SEMANA DO RELACIONAMENTO SAUDÁVEL NAS ESCOLAS ESTADUAIS DO ESTADO DE RONDÔNIA."
+observacao_fonte: "A fonte dá a data 2013-12-28; o fecho do texto dá 2013-11-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 23351"
 fonte: "https://sapl.al.ro.leg.br/norma/6547"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6547/6547_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.260, de 28 de dezembro de 2013
+# Lei ordinária nº 3.260, de 28 de novembro de 2013
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

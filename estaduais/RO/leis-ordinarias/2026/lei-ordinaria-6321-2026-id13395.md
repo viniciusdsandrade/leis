@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 6.321, de 05 de janeiro de 2026"
+titulo: "Lei ordinária nº 6.321, de 14 de janeiro de 2026"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6321"
-data: 2026-01-05
+data: 2026-01-14
 ementa: "Acrescenta o § 4º e seus respectivos incisos I e II ao artigo 1º da Lei nº 3.306, de 19 de dezembro de 2013, que “Dispõe sobre a instituição da Ficha de Controle Sanitário da Agência de Defesa Sanitária Agrossilvopastoril do Estado de Rondônia, seus procedimentos e tratamento de suas informações.”"
+observacao_fonte: "A fonte dá a data 2026-01-05; a epígrafe do texto dá 2026-01-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 9"
 fonte: "https://sapl.al.ro.leg.br/norma/13395"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/13395/l6321.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.321, de 05 de janeiro de 2026
+# Lei ordinária nº 6.321, de 14 de janeiro de 2026
 
 Diário Oficial do Estado de Rondônia nº 9 Disponibilização: 15/01/2026 Publicação: 14/01/2026
 

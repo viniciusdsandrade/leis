@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 302, de 26 de junho de 2004"
+titulo: "Lei Complementar nº 302, de 26 de julho de 2004"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "302"
-data: 2004-06-26
+data: 2004-07-26
 ementa: "INTRODUZ ALTERAÇÕES NAS LEIS COMPLEMENTARES NºS 20, DE 2 DE JULHO DE 1987, E 224, DE 4 DE JANEIRO DE 2000, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2004-06-26; a epígrafe do texto dá 2004-07-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 075"
 fonte: "https://sapl.al.ro.leg.br/norma/5069"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2004/5069/5069_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 302, de 26 de junho de 2004
+# Lei Complementar nº 302, de 26 de julho de 2004
 
 Uv
 

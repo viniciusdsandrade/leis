@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 463, de 18 de julho de 2008"
+titulo: "Lei Complementar nº 463, de 11 de julho de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "463"
-data: 2008-07-18
+data: 2008-07-11
 ementa: "ALTERA ANEXOS DA LEI COMPLEMENTAR Nº 254, DE 14 DE JANEIRO DE 2002."
+observacao_fonte: "A fonte dá a data 2008-07-18; a epígrafe e o fecho do texto dão 2008-07-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. nº 1040"
 fonte: "https://sapl.al.ro.leg.br/norma/4230"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4230/4230_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 463, de 18 de julho de 2008
+# Lei Complementar nº 463, de 11 de julho de 2008
 
 T GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

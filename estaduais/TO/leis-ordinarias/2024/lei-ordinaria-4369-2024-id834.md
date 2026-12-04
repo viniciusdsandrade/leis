@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.369, de 08 de março de 2024"
+titulo: "Lei Ordinária nº 4.369, de 08 de janeiro de 2024"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4369"
-data: 2024-03-08
+data: 2024-01-08
 ementa: "Altera a Lei nº 2.252, de 16 de dezembro de 2009, que institui o Quadro de Servidores Auxiliares da Defensoria Publica do Estado do Tocantins e o respectivo Plano de Cargos, Carreira e Vencimentos."
+observacao_fonte: "A fonte dá a data 2024-03-08; a epígrafe do texto dá 2024-01-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6.527"
 fonte: "https://sapl.al.to.leg.br/norma/834"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2024/834/lei_4369.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.369, de 08 de março de 2024
+# Lei Ordinária nº 4.369, de 08 de janeiro de 2024
 
 LEI Nº 4.369 DE 8 DE JANEIRO DE 2024. Publicado no Diário Oficial nº 6.485 de 08/01/2024. Republicada para Correção no D.O. nº 6.527, de 08/03/2024.
 

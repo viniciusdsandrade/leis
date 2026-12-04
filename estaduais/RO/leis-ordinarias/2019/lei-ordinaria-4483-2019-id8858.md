@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.483, de 16 de maio de 2019"
+titulo: "Lei ordinária nº 4.483, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4483"
-data: 2019-05-16
+data: 2019-05-15
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional Especial por superávit financeiro e crédito adicional suplementar por anulação, até o valor de R$ 10.632.240,52, em favor das Unidades Orçamentárias: Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura – SEDI e da Superintendência Estadual de Patrimônio e Regularização Fundiária – SEPAT."
+observacao_fonte: "A fonte dá a data 2019-05-16; a epígrafe e o fecho do texto dão 2019-05-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE Nº 089"
 fonte: "https://sapl.al.ro.leg.br/norma/8858"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8858/l4483.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.483, de 16 de maio de 2019
+# Lei ordinária nº 4.483, de 15 de maio de 2019
 
 GOVERNADORIA - CASA CIVIL
 

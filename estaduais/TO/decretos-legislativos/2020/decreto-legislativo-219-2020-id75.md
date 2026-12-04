@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 219, de 12 de junho de 2020"
+titulo: "Decreto Legislativo nº 219, de 12 de maio de 2020"
 uf: "TO"
 tipo: "Decreto Legislativo"
 numero: "219"
-data: 2020-06-12
+data: 2020-05-12
 ementa: "Reconhece, para fins do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública o Município de Filadélfia."
 publicacao: "DIÁRIO DA ASSEMBLEIA"
+observacao_fonte: "A fonte dá a data 2020-06-12; a epígrafe do texto dá 2020-05-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.to.leg.br/norma/75"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2020/75/dl_219_filadelfia.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 219, de 12 de junho de 2020
+# Decreto Legislativo nº 219, de 12 de maio de 2020
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

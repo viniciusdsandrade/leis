@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.254, de 18 de setembro de 2020"
+titulo: "Lei Ordinária nº 5.254, de 16 de setembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5254"
-data: 2020-09-18
+data: 2020-09-16
 ementa: "ALTERA a lei delegada nº 87, de 18 de maio de 2007, que “Dispõe sobre a Polícia Civil do Estado do Amazonas, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”"
+observacao_fonte: "A fonte dá a data 2020-09-18; a epígrafe do texto dá 2020-09-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.336"
 fonte: "https://sapl.al.am.leg.br/norma/11028"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11028/5254.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.254, de 18 de setembro de 2020
+# Lei Ordinária nº 5.254, de 16 de setembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

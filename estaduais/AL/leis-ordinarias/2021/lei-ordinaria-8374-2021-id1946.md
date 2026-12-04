@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 8.374, de 19 de janeiro de 2021"
+titulo: "LEI ORDINARIA nº 8.374, de 12 de janeiro de 2021"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8374"
-data: 2021-01-19
+data: 2021-01-12
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DA EXECUÇÃO DO HINO DO ESTADO DE ALAGOA EM TODAS AS ESCOLAS PÚBLICAS E PRIVADAS DE ENSINO FUNDAMENTAL E DE ENSINO MÉDIO NO ÂMBITO DO ESTADO DE ALAGOAS."
+observacao_fonte: "A fonte dá a data 2021-01-19; a epígrafe e o fecho do texto dão 2021-01-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/1946"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2021/1946/lei_no_8.374_de_12_de_janeiro_de_2021.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.374, de 19 de janeiro de 2021
+# LEI ORDINARIA nº 8.374, de 12 de janeiro de 2021
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

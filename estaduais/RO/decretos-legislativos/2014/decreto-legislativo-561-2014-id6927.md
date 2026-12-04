@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 561, de 12 de novembro de 2014"
+titulo: "Decreto Legislativo nº 561, de 5 de novembro de 2014"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "561"
-data: 2014-11-12
+data: 2014-11-05
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO CORONEL BOMBEIRO MILITAR \"LIOBERTO UBIRAJARA CAETANO DE SOUZA\"."
 publicacao: "D.ALE 172"
+observacao_fonte: "A fonte dá a data 2014-11-12; a epígrafe e o fecho do texto dão 2014-11-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/6927"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2014/6927/6927_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 561, de 12 de novembro de 2014
+# Decreto Legislativo nº 561, de 5 de novembro de 2014
 
 Assembléia Legislativa do Estado de Rondônia
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 604, de 10 de novembro de 2011"
+titulo: "Lei Complementar nº 604, de 10 de janeiro de 2011"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "604"
-data: 2011-11-10
+data: 2011-01-10
 ementa: "ALTERA O QUADRO DO ANEXO II DA LEI COMPLEMENTAR Nº 224, DE 4 DE JANEIRO DE 2000, QUE DISPÕE SOBRE OS CARGOS DE DIREÇÃO SUPERIOR DO GABINETE DO VICE-GOVERNADOR."
+observacao_fonte: "A fonte dá a data 2011-11-10; a epígrafe do texto dá 2011-01-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1651"
 fonte: "https://sapl.al.ro.leg.br/norma/5171"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5171/5171_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 604, de 10 de novembro de 2011
+# Lei Complementar nº 604, de 10 de janeiro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

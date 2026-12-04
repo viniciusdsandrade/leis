@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 3.000, de 30 de setembro de 2025"
+titulo: "Decreto Legislativo nº 3.000, de 24 de setembro de 2025"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "3000"
-data: 2025-09-30
+data: 2025-09-24
 ementa: "Concede Medalha de Mérito Legislativo do Estado de Rondônia ao Senhor Felipe Bressanim Pereira (Felca)."
 publicacao: "D.O.ALE nº 182"
+observacao_fonte: "A fonte dá a data 2025-09-30; a epígrafe do texto dá 2025-09-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/13070"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13070/dl_3.000-25.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 3.000, de 30 de setembro de 2025
+# Decreto Legislativo nº 3.000, de 24 de setembro de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

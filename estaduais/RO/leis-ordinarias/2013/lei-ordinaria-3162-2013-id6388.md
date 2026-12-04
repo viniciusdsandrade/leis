@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.162, de 27 de setembro de 2013"
+titulo: "Lei ordinária nº 3.162, de 27 de agosto de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3162"
-data: 2013-09-27
+data: 2013-08-27
 ementa: "ALTERA E REVOGA DISPOSITIVOS DA LEI N. 3.018, DE 17 DE ABRIL DE 2013."
+observacao_fonte: "A fonte dá a data 2013-09-27; a epígrafe do texto dá 2013-08-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2286"
 fonte: "https://sapl.al.ro.leg.br/norma/6388"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6388/6388_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.162, de 27 de setembro de 2013
+# Lei ordinária nº 3.162, de 27 de agosto de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

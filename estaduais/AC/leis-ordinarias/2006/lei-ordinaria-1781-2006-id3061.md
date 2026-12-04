@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.781, de 03 de junho de 2006"
+titulo: "Lei Ordinária nº 1.781, de 03 de julho de 2006"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1781"
-data: 2006-06-03
+data: 2006-07-03
 ementa: "DISPÕE SOBRE A INSTITUIÇÃO DO PLANO DE CARGOS, FUNÇÕES, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2006-06-03; a epígrafe do texto dá 2006-07-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3061"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/3061/3061_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.781, de 03 de junho de 2006
+# Lei Ordinária nº 1.781, de 03 de julho de 2006
 
 LEI N. 1.781, DE 3 DE JULHO DE 2006
 

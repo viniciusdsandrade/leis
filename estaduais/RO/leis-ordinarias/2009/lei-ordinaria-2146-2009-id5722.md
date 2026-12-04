@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.146, de 02 de setembro de 2012"
+titulo: "Lei ordinária nº 2.146, de 02 de setembro de 2009"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2146"
-data: 2012-09-02
+data: 2009-09-02
 ementa: "ACRESCENTA PARÁGRAFO ÚNICO AO ARTIGO 16 DA LEI N° 1.918, DE 10 DE JULHO DE 2008."
+observacao_fonte: "A fonte dá a data 2012-09-02; a epígrafe e o fecho do texto dão 2009-09-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE N° 1321"
 fonte: "https://sapl.al.ro.leg.br/norma/5722"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/5722/5722_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.146, de 02 de setembro de 2012
+# Lei ordinária nº 2.146, de 02 de setembro de 2009
 
 »
 

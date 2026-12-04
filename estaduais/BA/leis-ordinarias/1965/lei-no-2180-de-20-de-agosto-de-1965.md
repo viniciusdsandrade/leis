@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2180, de 20/08/1965"
+titulo: "Lei Ordinária nº 2180, de 18/08/1965"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2180"
-data: 1965-08-20
+data: 1965-08-18
 ementa: "Altera o artigo 2º da Lei nº 2.086, de 10 de dezembro de 1964 ."
+observacao_fonte: "A fonte dá a data 1965-08-20; o fecho do texto dá 1965-08-18, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2180-de-20-de-agosto-de-1965"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2180, de 20/08/1965
+# Lei Ordinária nº 2180, de 18/08/1965
 
 LEI Nº 2.180 DE 20 DE AGOSTO DE 1965
 

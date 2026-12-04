@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.136, de 02 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.136, de 12 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4136"
-data: 2023-02-02
+data: 2023-01-12
 ementa: "Autoriza o Poder Executivo Estadual a explorar, sob regime de concessão ou permissão, o serviço público de loterias e dá providências correlatas."
+observacao_fonte: "A fonte dá a data 2023-02-02; a epígrafe e o fecho do texto dão 2023-01-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6249"
 fonte: "https://sapl.al.to.leg.br/norma/597"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/597/lei_4136-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.136, de 02 de fevereiro de 2023
+# Lei Ordinária nº 4.136, de 12 de janeiro de 2023
 
 LEI Nº 4.136, DE 12 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.249 de 13/01/2023.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.756, de 02 de março de 2015"
+titulo: "LEI ORDINARIA nº 7.756, de 02 de dezembro de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7756"
-data: 2015-03-02
+data: 2015-12-02
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DOS AMIGOS E MORADORES DO BAIRRO BAIXÃO-AMOBB."
+observacao_fonte: "A fonte dá a data 2015-03-02; a epígrafe e o fecho do texto dão 2015-12-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1109"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/1109/1109_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.756, de 02 de março de 2015
+# LEI ORDINARIA nº 7.756, de 02 de dezembro de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

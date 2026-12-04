@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.127, de 02 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.127, de 05 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4127"
-data: 2023-02-02
+data: 2023-01-05
 ementa: "Declara de utilidade pública estadual a Associação dos Pedreiros de Paraiso - APP."
+observacao_fonte: "A fonte dá a data 2023-02-02; a epígrafe e o fecho do texto dão 2023-01-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6244"
 fonte: "https://sapl.al.to.leg.br/norma/594"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/594/lei_4127-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.127, de 02 de fevereiro de 2023
+# Lei Ordinária nº 4.127, de 05 de janeiro de 2023
 
 LEI Nº 4.127, DE 5 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

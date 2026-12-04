@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.078, de 09 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.078, de 27 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4078"
-data: 2023-02-09
+data: 2022-12-27
 ementa: "Estima a receita e fixa a despesa do Estado do Tocantins para o exercício de 2023."
+observacao_fonte: "A fonte dá a data 2023-02-09; a epígrafe e o fecho do texto dão 2022-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.239"
 fonte: "https://sapl.al.to.leg.br/norma/628"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/628/lei_4078-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.078, de 09 de fevereiro de 2023
+# Lei Ordinária nº 4.078, de 27 de dezembro de 2022
 
 LEI Nº 4.078, DE 27 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.239 de 29/12/2022.
 

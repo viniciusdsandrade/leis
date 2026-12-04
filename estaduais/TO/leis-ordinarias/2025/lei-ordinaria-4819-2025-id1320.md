@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária-ALTO nº 4.819, de 21 de outubro de 2025"
+titulo: "Lei Ordinária-ALTO nº 4.819, de 15 de outubro de 2025"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4819"
-data: 2025-10-21
+data: 2025-10-15
 ementa: "Declara de Utilidade Pública Estadual o Instituto de Desenvolvimento Humano e Saúde Mental Vida, no município de Palmas – TO."
+observacao_fonte: "A fonte dá a data 2025-10-21; a epígrafe e o fecho do texto dão 2025-10-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.924"
 fonte: "https://sapl.al.to.leg.br/norma/1320"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1320/lei_4819-2025_77639.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária-ALTO nº 4.819, de 21 de outubro de 2025
+# Lei Ordinária-ALTO nº 4.819, de 15 de outubro de 2025
 
 LEI Nº 4.819, DE 15 DE OUTUBRO DE 2025 Autora: Deputada Cláudia Lelis Publicada no Diário Oficial n° 6.924, de 21/10/2025
 

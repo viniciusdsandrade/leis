@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.066, de 11 de dezembro de 2023"
+titulo: "LEI ORDINARIA nº 9.066, de 13 de novembro de 2023"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9066"
-data: 2023-12-11
+data: 2023-11-13
 ementa: "ALTERA A LEI ESTADUAL Nº 8.837, DE 28 DE MARÇO DE 2023, QUE AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÃO DE CRÉDITO COM GARANTIA DA UNIÃO, E DÁ OUTRAS PROVIDÊNCIAS\"."
+observacao_fonte: "A fonte dá a data 2023-12-11; a epígrafe e o fecho do texto dão 2023-11-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2770"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2770/lei_no_9.066-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.066, de 11 de dezembro de 2023
+# LEI ORDINARIA nº 9.066, de 13 de novembro de 2023
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

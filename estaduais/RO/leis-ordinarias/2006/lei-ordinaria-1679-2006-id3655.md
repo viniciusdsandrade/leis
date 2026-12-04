@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.679, de 07 de novembro de 2006"
+titulo: "Lei ordinária nº 1.679, de 06 de dezembro de 2006"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1679"
-data: 2006-11-07
+data: 2006-12-06
 ementa: "ESTABELECE DIRETRIZES PARA A SIMPLIFICAÇÃO E INTEGRAÇÃO DO PROCEDIMENTO DE REGISTRO E LEGALIZAÇÃO DE EMPRESAS INDIVIDUAIS E DE PESSOAS JURÍDICAS, CRIA A REDE ESTADUAL PARA A SIMPLIFICAÇÃO DO REGISTRO E DA LEGALIZAÇÃO DE EMPRESAS E NEGÓCIOS - REDESIM-RO, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2006-11-07; a epígrafe do texto dá 2006-12-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 658, 15/12/06"
 fonte: "https://sapl.al.ro.leg.br/norma/3655"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2006/3655/3655_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.679, de 07 de novembro de 2006
+# Lei ordinária nº 1.679, de 06 de dezembro de 2006
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

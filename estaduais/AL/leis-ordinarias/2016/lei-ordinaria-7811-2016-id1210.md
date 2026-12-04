@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.811, de 20 de setembro de 2016"
+titulo: "LEI ORDINARIA nº 7.811, de 19 de setembro de 2016"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7811"
-data: 2016-09-20
+data: 2016-09-19
 ementa: "CONCEDE PENSÃO ESPECIAL HONORIS CAUSA À SENHORA LIZIANE MARINHO DE MELO."
+observacao_fonte: "A fonte dá a data 2016-09-20; a epígrafe e o fecho do texto dão 2016-09-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1210"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2016/1210/1210_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.811, de 20 de setembro de 2016
+# LEI ORDINARIA nº 7.811, de 19 de setembro de 2016
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

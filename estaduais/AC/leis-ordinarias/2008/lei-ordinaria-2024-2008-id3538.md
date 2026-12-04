@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 2.024, de 23 de setembro de 2008"
+titulo: "Lei Ordinária nº 2.024, de 20 de outubro de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2024"
-data: 2008-09-23
+data: 2008-10-20
 ementa: "\"CRIA O PROGRAMA ESTADUAL DE INCENTIVO À PRODUÇÃO FLORESTAL E AGROFLORESTAL FAMILIAR.\""
+observacao_fonte: "A fonte dá a data 2008-09-23; o fecho do texto dá 2008-10-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3538"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3538/3538_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.024, de 23 de setembro de 2008
+# Lei Ordinária nº 2.024, de 20 de outubro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

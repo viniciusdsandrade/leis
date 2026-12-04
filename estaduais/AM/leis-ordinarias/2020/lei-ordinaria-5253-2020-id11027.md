@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.253, de 18 de setembro de 2020"
+titulo: "Lei Ordinária nº 5.253, de 16 de setembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5253"
-data: 2020-09-18
+data: 2020-09-16
 ementa: "Autoriza o Poder Executivo a realizar convênios com as prefeituras do Estado do Amazonas para execução da atividade de remoção de cadáveres em residências particulares enquanto perdurar o estado de calamidade pública, em decorrência da pandemia do Covid-19."
+observacao_fonte: "A fonte dá a data 2020-09-18; a epígrafe do texto dá 2020-09-16."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.336"
 fonte: "https://sapl.al.am.leg.br/norma/11027"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11027/5253.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.253, de 18 de setembro de 2020
+# Lei Ordinária nº 5.253, de 16 de setembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

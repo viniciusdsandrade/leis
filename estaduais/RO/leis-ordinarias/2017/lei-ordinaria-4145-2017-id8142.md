@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.145, de 04 de outubro de 2017"
+titulo: "Lei ordinária nº 4.145, de 29 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4145"
-data: 2017-10-04
+data: 2017-09-29
 ementa: "ALTERA A EMENTA, ARTIGO E ACRESCENTA DISPOSITIVO À LEI Nº 1.630, DE 18 DE MAIO DE 2006, QUE \"INSTITUI NO ESTADO DE RONDÔNIA A MEIA ENTRADA PARA PROFESSORES EM ESTABELECIMENTOS DE CULTURA, ESPORTES E LAZER, E DÁ OUTRAS PROVIDÊNCIAS\"."
+observacao_fonte: "A fonte dá a data 2017-10-04; a epígrafe e o fecho do texto dão 2017-09-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ro.leg.br/norma/8142"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8142/8142_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.145, de 04 de outubro de 2017
+# Lei ordinária nº 4.145, de 29 de setembro de 2017
 
 Autor~I~~~~~-I D.O.n°..1~0
 

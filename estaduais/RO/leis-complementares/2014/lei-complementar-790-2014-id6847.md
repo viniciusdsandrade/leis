@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 790, de 26 de agosto de 2014"
+titulo: "Lei Complementar nº 790, de 28 de agosto de 2014"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "790"
-data: 2014-08-26
+data: 2014-08-28
 ementa: "DISPÕE SOBRE A CRIAÇÃO DA CLASSE ÚNICA PARA A CARREIRA DE MÉDICO, E ESTABELECE OS REQUISITOS PARA A OCUPAÇÃO DO CARGO DE CHEFE DA SEÇÃO DE ASSISTÊNCIA À SAÚDE DO MINISTÉRIO PÚBLICO DO ESTADO DE RONDÔNIA."
+observacao_fonte: "A fonte dá a data 2014-08-26; o fecho do texto dá 2014-08-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2534"
 fonte: "https://sapl.al.ro.leg.br/norma/6847"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2014/6847/6847_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 790, de 26 de agosto de 2014
+# Lei Complementar nº 790, de 28 de agosto de 2014
 
 Autor ~~. ----~~~~~~~-- LD\_.~O\_ .....n·.===d:.:e::.--=-=! z:..\_ .\_ .\_.~~~\_.\_ ..... .
 

@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 8.097, de 05 de abril de 2019"
+titulo: "LEI ORDINARIA nº 8.097, de 02 de abril de 2019"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8097"
-data: 2019-04-05
+data: 2019-04-02
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ALCANCE FOUNDATION"
+observacao_fonte: "A fonte dá a data 2019-04-05; a epígrafe do texto dá 2019-04-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O-ALE"
 fonte: "https://sapl.al.al.leg.br/norma/1565"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2019/1565/lei_8097_0081.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.097, de 05 de abril de 2019
+# LEI ORDINARIA nº 8.097, de 02 de abril de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

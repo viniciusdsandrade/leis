@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 2.192, de 18 de maio de 2023"
+titulo: "Decreto Legislativo nº 2.192, de 17 de maio de 2023"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "2192"
-data: 2023-05-18
+data: 2023-05-17
 ementa: "Concede a Medalha do Mérito Legislativo ao Ilmo. Sr. Vandre dos Santos Alves, em reconhecimento aos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "DO-e-ALE nº 86"
+observacao_fonte: "A fonte dá a data 2023-05-18; a epígrafe do texto dá 2023-05-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/11409"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11409/dl_2192-23.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 2.192, de 18 de maio de 2023
+# Decreto Legislativo nº 2.192, de 17 de maio de 2023
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

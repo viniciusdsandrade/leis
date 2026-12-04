@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.197, de 05 de dezembro de 2017"
+titulo: "Lei ordinária nº 4.197, de 04 de dezembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4197"
-data: 2017-12-05
+data: 2017-12-04
 ementa: "ESTABELECE DESCONTO DE 1/30 (UM TRINTA AVOS) SOBRE O VALOR DA TARIFA MÍNIMA MENSAL DO SERVIÇO DE ÁGUA E ESGOTO, BEM COMO ENERGIA ELÉTRICA, POR DIA DE FALTA DE ABASTECIMENTO E FORNECIMENTO DOS RESPECTIVOS SERVIÇOS, NO ÂMBITO DO ESTADO DE RONDÔNIA."
+observacao_fonte: "A fonte dá a data 2017-12-05; a epígrafe e o fecho do texto dão 2017-12-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 227"
 fonte: "https://sapl.al.ro.leg.br/norma/8190"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8190/8190_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.197, de 05 de dezembro de 2017
+# Lei ordinária nº 4.197, de 04 de dezembro de 2017
 
 Autor~~~~~~~O{.,I D. O. nO
 

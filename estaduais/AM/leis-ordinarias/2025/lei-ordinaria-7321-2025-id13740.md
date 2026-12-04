@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.321, de 24 de março de 2025"
+titulo: "Lei Ordinária nº 7.321, de 13 de janeiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7321"
-data: 2025-03-24
+data: 2025-01-13
 ementa: "Acrescenta dispositivos à Lei Promulgada n⁰ 241, de 31 de Março de 2015, que “Consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências (obrigatório o uso da Língua Brasileira de Sinais - Libras nas propagandas institucionais realizadas pelos órgãos públicos)"
+observacao_fonte: "A fonte dá a data 2025-03-24; a epígrafe do texto dá 2025-01-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.430"
 fonte: "https://sapl.al.am.leg.br/norma/13740"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13740/7321.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.321, de 24 de março de 2025
+# Lei Ordinária nº 7.321, de 13 de janeiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

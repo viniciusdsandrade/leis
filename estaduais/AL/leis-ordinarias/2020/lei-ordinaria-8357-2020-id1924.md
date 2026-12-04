@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 8.357, de 04 de dezembro de 2020"
+titulo: "LEI ORDINARIA nº 8.357, de 03 de dezembro de 2020"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8357"
-data: 2020-12-04
+data: 2020-12-03
 ementa: "ALTERA A LEI ESTADUAL Nº 8226, DE 3 DE JANEIRO DE 2020, QUE ESTIMA A RECEITA E FIXA A DESPESA DO DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2020, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2020-12-04; a epígrafe e o fecho do texto dão 2020-12-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/1924"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2020/1924/lei_no_8.357_de_3_de_dezembro_de_2020.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.357, de 04 de dezembro de 2020
+# LEI ORDINARIA nº 8.357, de 03 de dezembro de 2020
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

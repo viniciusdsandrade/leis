@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.378, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.378, de 24 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4378"
-data: 2018-09-28
+data: 2018-09-24
 ementa: "TORNA OBRIGATÓRIO AOS HOSPITAIS DA REDE PÚBLICA E PRIVADA, CONTRATADOS OU CONVENIADOS COM O SISTEMA ÚNICO DE SAÚDE (SUS), A DISPONIBILIZAÇÃO DE MEIOS QUE PERMITAM A PRESENÇA DE ACOMPANHANTES PARA PARTURIENTES QUANDO INTERNADAS, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2018-09-28; a epígrafe do texto dá 2018-09-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
 fonte: "https://sapl.al.ro.leg.br/norma/8566"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8566/8566_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.378, de 28 de setembro de 2018
+# Lei ordinária nº 4.378, de 24 de setembro de 2018
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

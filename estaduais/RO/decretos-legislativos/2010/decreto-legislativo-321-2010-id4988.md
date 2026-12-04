@@ -3,9 +3,10 @@ titulo: "Decreto Legislativo nº 321, de 04 de maio de 201"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "321"
-data: 0201-05-04
+data: 2010-05-04
 ementa: "CONCEDE TÍTULO HONORÍFICO DE HONRA AO MÉRITO À SENHORA DAISY MURIEL HOLDER, SECRETÁRIA EXECUTIVA DE MISSÕES, NESTE ATO REPRESENTANDO A SECRETARIA DE MISSÕES DA IGREJA EVANGÉLICA ASSEMBLEIA DE DEUS EM PORTO VELHO – SEMADVEL."
 publicacao: "DOA. 038"
+observacao_fonte: "A fonte dá a data 0201-05-04; a epígrafe do texto dá 2010-05-04."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4988"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4988/4988_texto_integral.pdf"

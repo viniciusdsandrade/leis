@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.120, de 24 de agosto de 2017"
+titulo: "Lei ordinária nº 4.120, de 21 de agosto de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4120"
-data: 2017-08-24
+data: 2017-08-21
 ementa: "ALTERA, ACRESCENTA E REVOGA DISPOSITIVOS À LEI Nº 3.018, DE 17 DE ABRIL DE 2013, QUE \"DISPÕE SOBRE A GESTÃO DEMOCRÁTICA NA REDE PÚBLICA ESTADUAL DE ENSINO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS\"."
+observacao_fonte: "A fonte dá a data 2017-08-24; a epígrafe e o fecho do texto dão 2017-08-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 159"
 fonte: "https://sapl.al.ro.leg.br/norma/8039"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8039/8039_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.120, de 24 de agosto de 2017
+# Lei ordinária nº 4.120, de 21 de agosto de 2017
 
 LEI N° 4.120, DE 21 DE AGOSTO DE 2017.
 

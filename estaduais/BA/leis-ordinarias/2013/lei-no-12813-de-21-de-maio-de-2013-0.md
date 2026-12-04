@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 12813, de 01/01/2018"
+titulo: "Lei Ordinária nº 12813, de 21/05/2013"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "12813"
-data: 2018-01-01
+data: 2013-05-21
 ementa: "Reajusta os vencimentos dos cargos efetivos e comissionados no âmbito do Poder Judiciário do Estado da Bahia."
+observacao_fonte: "A fonte dá a data 2018-01-01; a epígrafe e o fecho do texto dão 2013-05-21."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12813-de-21-de-maio-de-2013-0"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 12813, de 01/01/2018
+# Lei Ordinária nº 12813, de 21/05/2013
 
 LEI Nº 12.813 DE 21 DE MAIO DE 2013
 

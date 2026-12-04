@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.618, de 05 de abril de 2014"
+titulo: "LEI ORDINARIA nº 7.618, de 05 de maio de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7618"
-data: 2014-04-05
+data: 2014-05-05
 ementa: "DISPÕE SOBRE A POLÍTICA ESTADUAL DE DESENVOLVIMENTO SUSTENTÁVEL DA PESCA E AQUICULTURA, CRIA O SISTEMA ESTADUAL DE PESCA E AQUICULTURA, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2014-04-05; a epígrafe e o fecho do texto dão 2014-05-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/258"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/258/258_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.618, de 05 de abril de 2014
+# LEI ORDINARIA nº 7.618, de 05 de maio de 2014
 
 LEI Nº 7.618, DE 5 DE MAIO DE 2014.
 

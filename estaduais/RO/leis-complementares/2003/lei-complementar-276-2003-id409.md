@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 276, de 03 de abril de 2002"
+titulo: "Lei Complementar nº 276, de 03 de abril de 2003"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "276"
-data: 2002-04-03
+data: 2003-04-03
 ementa: "AUTORIZA O PODER EXECUTIVO ACRESCENTAR AO ANEXO II DA LEI COMPLEMENTAR Nº 224, DE 4 DE JANEIRO DE 2000."
+observacao_fonte: "A fonte dá a data 2002-04-03; a epígrafe do texto dá 2003-04-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. nº 5206, 09/04/03"
 fonte: "https://sapl.al.ro.leg.br/norma/409"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2003/409/409_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 276, de 03 de abril de 2002
+# Lei Complementar nº 276, de 03 de abril de 2003
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.402, de 02 de março de 2011"
+titulo: "Lei ordinária nº 2.402, de 03 de fevereiro de 2011"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2402"
-data: 2011-03-02
+data: 2011-02-03
 ementa: "DECLARA DE UTILIDADE PÚBLICA A LOJA MAÇÔNICA SABER E FRATERNIDADE Nº 04, COM SEDE NO MUNICÍPIO DE ARIQUEMES."
+observacao_fonte: "A fonte dá a data 2011-03-02; a epígrafe do texto dá 2011-02-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.1676"
 fonte: "https://sapl.al.ro.leg.br/norma/5194"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5194/5194_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.402, de 02 de março de 2011
+# Lei ordinária nº 2.402, de 03 de fevereiro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

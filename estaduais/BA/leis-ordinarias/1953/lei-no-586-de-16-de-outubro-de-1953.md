@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 586, de 16/10/1953"
+titulo: "Lei Ordinária nº 586, de 15/10/1953"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "586"
-data: 1953-10-16
+data: 1953-10-15
 ementa: "Modifica o artigo 301, da Lei nº 175, de 02 de julho de 1949 ."
+observacao_fonte: "A fonte dá a data 1953-10-16; o fecho do texto dá 1953-10-15, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-586-de-16-de-outubro-de-1953"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 586, de 16/10/1953
+# Lei Ordinária nº 586, de 15/10/1953
 
 LEI Nº 586 DE 16 DE OUTUBRO DE 1953
 

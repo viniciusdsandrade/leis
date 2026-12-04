@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.364, de 13 de janeiro de 2025"
+titulo: "Lei Ordinária nº 7.364, de 14 de janeiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7364"
-data: 2025-01-13
+data: 2025-01-14
 ementa: "Estabelece diretrizes para o acompanhamento psicológico de familiares que convivem com usuários de drogas e entorpecentes, no âmbito do Estado do Amazonas."
+observacao_fonte: "A fonte dá a data 2025-01-13; a epígrafe do texto dá 2025-01-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.384"
 fonte: "https://sapl.al.am.leg.br/norma/13783"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13783/7364.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.364, de 13 de janeiro de 2025
+# Lei Ordinária nº 7.364, de 14 de janeiro de 2025
 
 LEI Nº 7.364, DE 14 DE JANEIRO DE 2025.
 

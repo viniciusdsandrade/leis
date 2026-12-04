@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.310, de 26 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.310, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5310"
-data: 2020-11-26
+data: 2020-11-18
 ementa: "ESTABELECE PROCEDIMENTO VIRTUAL DE INFORMAÇÕES E ACOLHIMENTO DOS FAMILIARES DE PESSOAS INTERNADAS POR COVID-19 EM HOSPITAIS PÚBLICOS, PRIVADOS OU DE CAMPANHA SITUADOS NO ESTADO DO AMAZONAS."
+observacao_fonte: "A fonte dá a data 2020-11-26; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.381"
 fonte: "https://sapl.al.am.leg.br/norma/11110"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11110/5310.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.310, de 26 de novembro de 2020
+# Lei Ordinária nº 5.310, de 18 de novembro de 2020
 
 LEI N. 5.310, DE 18 DE NOVEMBRO DE 2020.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 260, de 25 de julho de 2008"
+titulo: "Decreto Legislativo nº 260, de 25 de junho de 2008"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "260"
-data: 2008-07-25
+data: 2008-06-25
 ementa: "CONCEDE TÍTULO DE CIDADÃO DE RONDÔNIA AO SENHOR CONFÚCIO AIRES MOURA."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2008-07-25; a epígrafe e o fecho do texto dão 2008-06-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/4467"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4467/4467_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 260, de 25 de julho de 2008
+# Decreto Legislativo nº 260, de 25 de junho de 2008
 
 • T
 

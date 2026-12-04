@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.100, de 04 de dezembro de 2023"
+titulo: "LEI ORDINARIA nº 9.100, de 14 de dezembro de 2023"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9100"
-data: 2023-12-04
+data: 2023-12-14
 ementa: "ALTERA O ART. 38 DA LEI ESTADUAL Nº 7.210, DE 22 DE DEZEMBRO DE 2010."
+observacao_fonte: "A fonte dá a data 2023-12-04; a epígrafe e o fecho do texto dão 2023-12-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2804"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2804/lei_no_9.100_de_14_de_dezembro_de_2023.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.100, de 04 de dezembro de 2023
+# LEI ORDINARIA nº 9.100, de 14 de dezembro de 2023
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.022, de 31 de janeiro de 2023"
+titulo: "Lei Ordinária nº 4.022, de 13 de dezembro de 2022"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4022"
-data: 2023-01-31
+data: 2022-12-13
 ementa: "Concede o Título de Cidadão Tocantinense ao Senhor Kledson de Moura Lima."
+observacao_fonte: "A fonte dá a data 2023-01-31; a epígrafe e o fecho do texto dão 2022-12-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.229"
 fonte: "https://sapl.al.to.leg.br/norma/549"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2022/549/lei_4022-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.022, de 31 de janeiro de 2023
+# Lei Ordinária nº 4.022, de 13 de dezembro de 2022
 
 LEI Nº 4.022, DE 13 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.229 de 14/12/2022 .
 

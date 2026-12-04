@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.403, de 24 de março de 2025"
+titulo: "Lei Ordinária nº 7.403, de 10 de março de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7403"
-data: 2025-03-24
+data: 2025-03-10
 ementa: "MODIFICA a base de cálculo da Taxa de Serviços de Regulação e Controle de Serviços Públicos, prevista no inciso VIII do artigo 34 da Lei n.° 3.006, de 29 de novembro de 2005, e no § 1.º do artigo 25 da Lei n.º 5.060, de 27 de dezembro de 2019, e dá outras providências"
+observacao_fonte: "A fonte dá a data 2025-03-24; a epígrafe do texto dá 2025-03-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.430"
 fonte: "https://sapl.al.am.leg.br/norma/13862"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13862/7403.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.403, de 24 de março de 2025
+# Lei Ordinária nº 7.403, de 10 de março de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

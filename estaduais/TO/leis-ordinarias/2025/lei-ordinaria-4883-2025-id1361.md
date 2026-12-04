@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária-ALTO nº 4.883, de 09 de dezembro de 2025"
+titulo: "Lei Ordinária-ALTO nº 4.883, de 26 de novembro de 2025"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4883"
-data: 2025-12-09
+data: 2025-11-26
 ementa: "Concede o Título de Cidadão Tocantinense ao Senhor Luiz Cláudio Veiga Braga."
+observacao_fonte: "A fonte dá a data 2025-12-09; a epígrafe e o fecho do texto dão 2025-11-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE n. 6947"
 fonte: "https://sapl.al.to.leg.br/norma/1361"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1361/lei_4883-2025.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária-ALTO nº 4.883, de 09 de dezembro de 2025
+# Lei Ordinária-ALTO nº 4.883, de 26 de novembro de 2025
 
 LEI Nº 4.883, DE 26 DE NOVEMBRO DE 2025 Autor: Deputado Ivory de Lira Publicada no Diário Oficial n° 6.947, de 26/11/2025
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.291, de 17 de dezembro de 2015"
+titulo: "Lei Ordinária nº 4.291, de 18 de janeiro de 2016"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4291"
-data: 2015-12-17
+data: 2016-01-18
 ementa: "CLASSIFICA o Município de Manacapuru como Área de Interesse Turística Prioritária."
+observacao_fonte: "A fonte dá a data 2015-12-17; a epígrafe do texto dá 2016-01-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.204"
 fonte: "https://sapl.al.am.leg.br/norma/8742"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/8742/8742_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.291, de 17 de dezembro de 2015
+# Lei Ordinária nº 4.291, de 18 de janeiro de 2016
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

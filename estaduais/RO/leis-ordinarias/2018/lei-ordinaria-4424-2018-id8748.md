@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.424, de 12 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.424, de 6 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4424"
-data: 2018-12-12
+data: 2018-12-06
 ementa: "DÁ NOVA REDAÇÃO AOS ARTIGO 1º, PARÁGRAFO ÚNICO E 3º DA LEI Nº 2.089, DE 15 DE JUNHO DE 2009, QUE \"DISPÕE SOBRE A CRIAÇÃO DA GUARDA MIRIM NO ÂMBITO DO ESTADO DE RONDÔNIA\"."
+observacao_fonte: "A fonte dá a data 2018-12-12; a epígrafe do texto dá 2018-12-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 227"
 fonte: "https://sapl.al.ro.leg.br/norma/8748"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8748/l4424.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.424, de 12 de dezembro de 2018
+# Lei ordinária nº 4.424, de 6 de dezembro de 2018
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

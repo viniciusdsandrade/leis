@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 569, de 01 de abril de 2010"
+titulo: "Lei Complementar nº 569, de 29 de março de 2010"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "569"
-data: 2010-04-01
+data: 2010-03-29
 ementa: "TORNA SEM EFEITO INCORPORAÇÕES AOS VENCIMENTOS BÁSICOS DOS SERVIDORES EFETIVOS DA ASSEMBLEIA LEGISLATIVA, REPRISTINA E ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 326, DE 2005, E REVOGA DISPOSITIVO DA LEI COMPLEMENTAR Nº 531, DE 2009."
+observacao_fonte: "A fonte dá a data 2010-04-01; a epígrafe do texto dá 2010-03-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1461"
 fonte: "https://sapl.al.ro.leg.br/norma/4955"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4955/4955_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 569, de 01 de abril de 2010
+# Lei Complementar nº 569, de 29 de março de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

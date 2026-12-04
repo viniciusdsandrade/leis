@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 638, de 12 de abril de 1977"
+titulo: "Lei Ordinária nº 638, de 12 de abril de 1978"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "638"
-data: 1977-04-12
+data: 1978-04-12
 ementa: "“AUTORIZA O PODER EXECUTIVO A CEDER, POR COMODATO, PARA USO DA COMPANHIA BRASILEIRA DE ALIMENTOS - COBAL, OS IMÓVEIS QUE ESPECIFICA.”"
+observacao_fonte: "A fonte dá a data 1977-04-12; a epígrafe e o fecho do texto dão 1978-04-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/918"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1978/918/918_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 638, de 12 de abril de 1977
+# Lei Ordinária nº 638, de 12 de abril de 1978
 
 **LEI N. 638, DE 12 DE ABRIL DE 1978**
 

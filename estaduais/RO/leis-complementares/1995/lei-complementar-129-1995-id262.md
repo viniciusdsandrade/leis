@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 129, de 14 de julho de 1995"
+titulo: "Lei Complementar nº 129, de 14 de junho de 1995"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "129"
-data: 1995-07-14
+data: 1995-06-14
 ementa: "ACRESCENTA PARÁGRAFO AO ART. 33, DA LEI COMPLEMENTAR Nº 94, DE 03 DE NOVEMBRO DE 1993."
+observacao_fonte: "A fonte dá a data 1995-07-14; o fecho do texto dá 1995-06-14, e a epígrafe, outra data."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O nº 3286, de 19/06/95D.O n°"
 fonte: "https://sapl.al.ro.leg.br/norma/262"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1995/262/262_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 129, de 14 de julho de 1995
+# Lei Complementar nº 129, de 14 de junho de 1995
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

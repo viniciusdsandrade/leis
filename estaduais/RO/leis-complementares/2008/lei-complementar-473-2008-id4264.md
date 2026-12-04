@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 473, de 12 de agosto de 2008"
+titulo: "Lei Complementar nº 473, de 8 de setembro de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "473"
-data: 2008-08-12
+data: 2008-09-08
 ementa: "DISPÕE SOBRE A CRIAÇÃO DE ESTÁGIO REMUNERADO NO ÂMBITO DA SECRETARIA DE ESTADO DE JUSTIÇA, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2008-08-12; a epígrafe do texto dá 2008-09-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1077"
 fonte: "https://sapl.al.ro.leg.br/norma/4264"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4264/4264_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 473, de 12 de agosto de 2008
+# Lei Complementar nº 473, de 8 de setembro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

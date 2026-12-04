@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 498, de 01 de abril de 2018"
+titulo: "Decreto Legislativo nº 498, de 10 de abril de 2018"
 uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "498"
-data: 2018-04-01
+data: 2018-04-10
 ementa: "DISPÕE SOBRE A ATRIBUIÇÃO DE TÍTULO DE CIDADÃO HONORÁRIO PIAUIENSE AO CORONEL RONALD LÚCIO CARVALHO BARBOSA."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2018-04-01; a epígrafe do texto dá 2018-04-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/4287"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2018/4287/4287_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 498, de 01 de abril de 2018
+# Decreto Legislativo nº 498, de 10 de abril de 2018
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

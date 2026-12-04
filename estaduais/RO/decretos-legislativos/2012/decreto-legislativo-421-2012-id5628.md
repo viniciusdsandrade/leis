@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 421, de 01 de março de 2011"
+titulo: "Decreto Legislativo nº 421, de 01 de março de 2012"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "421"
-data: 2011-03-01
+data: 2012-03-01
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO SENHOR PEDRO DE OLIVEIRA FILHO."
 publicacao: "DOALE N° 21"
+observacao_fonte: "A fonte dá a data 2011-03-01; a epígrafe do texto dá 2012-03-01."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/5628"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2012/5628/5628_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 421, de 01 de março de 2011
+# Decreto Legislativo nº 421, de 01 de março de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

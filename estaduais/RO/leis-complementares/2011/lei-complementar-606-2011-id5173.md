@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 606, de 10 de novembro de 2011"
+titulo: "Lei Complementar nº 606, de 10 de janeiro de 2011"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "606"
-data: 2011-11-10
+data: 2011-01-10
 ementa: "ALTERA A REDAÇÃO E ACRESCENTA PARÁGRAFO AO ARTIGO 1º DA LEI COMPLEMENTAR Nº 237, DE 20 DE DEZEMBRO DE 2000."
+observacao_fonte: "A fonte dá a data 2011-11-10; a epígrafe do texto dá 2011-01-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1651"
 fonte: "https://sapl.al.ro.leg.br/norma/5173"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5173/5173_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 606, de 10 de novembro de 2011
+# Lei Complementar nº 606, de 10 de janeiro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

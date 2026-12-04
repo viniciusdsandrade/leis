@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.810, de 21 de novembro de 2007"
+titulo: "Lei ordinária nº 1.810, de 20 de novembro de 2007"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1810"
-data: 2007-11-21
+data: 2007-11-20
 ementa: "AUTORIZA A ASSEMBLÉIA LEGISLATIVA A INSTITUIR A FUNDARON –- FUNDAÇÃO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2007-11-21; a epígrafe do texto dá 2007-11-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.882"
 fonte: "https://sapl.al.ro.leg.br/norma/3802"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2007/3802/3802_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.810, de 21 de novembro de 2007
+# Lei ordinária nº 1.810, de 20 de novembro de 2007
 
 "T
 

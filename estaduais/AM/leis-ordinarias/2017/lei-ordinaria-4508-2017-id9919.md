@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.508, de 30 de agosto de 2017"
+titulo: "Lei Ordinária nº 4.508, de 12 de setembro de 2017"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4508"
-data: 2017-08-30
+data: 2017-09-12
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DO ESTADO DO AMAZONAS AO DR. MANOEL JESUS PINHEIRO COELHO."
+observacao_fonte: "A fonte dá a data 2017-08-30; a epígrafe do texto dá 2017-09-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.602"
 fonte: "https://sapl.al.am.leg.br/norma/9919"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9919/9919_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.508, de 30 de agosto de 2017
+# Lei Ordinária nº 4.508, de 12 de setembro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

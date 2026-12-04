@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.563, de 26 de dezembro de 2005"
+titulo: "Lei ordinária nº 1.563, de 27 de dezembro de 2005"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1563"
-data: 2005-12-26
+data: 2005-12-27
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR ATÉ O MONTANTE DE R$ 8.205.152,00 EM FAVOR DA SECRETARIA DE ESTADO DA EDUCAÇÃO SEDUC, FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DO ENSINO FUNDAMENTAL E VALORIZAÇÃO DO MAGISTÉRIO - FUNDEF, FUNDO ESTADUAL DE SAÚDE - FES, SECRETARIA DE ESTADO DA AGRICULTURA, PRODUÇÃO E DO DESENVOVIMENTO ECONÔMICO E SOCIAL - SEAPES E SECRETARIA DE ESTADO DO ESPORTE, DA CULTURA E DO LAZER - SECEL; E CRIAR ELEMENTO DE DESPESA E FONTE DE RECURSOS NA SECRETARIA DE ESTADO DA EDUCAÇÃO - SEDUC."
+observacao_fonte: "A fonte dá a data 2005-12-26; a epígrafe do texto dá 2005-12-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 422, 27/12/05"
 fonte: "https://sapl.al.ro.leg.br/norma/3540"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/3540/3540_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.563, de 26 de dezembro de 2005
+# Lei ordinária nº 1.563, de 27 de dezembro de 2005
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

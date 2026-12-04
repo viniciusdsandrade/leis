@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 2.131, de 07 de julho de 2009"
+titulo: "Lei Ordinária nº 2.131, de 09 de julho de 2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2131"
-data: 2009-07-07
+data: 2009-07-09
 ementa: "\"ALTERA A LEI N. 1.964, DE 4 DE DEZEMBRO DE 2007.\""
+observacao_fonte: "A fonte dá a data 2009-07-07; a epígrafe do texto dá 2009-07-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3715"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3715/3715_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.131, de 07 de julho de 2009
+# Lei Ordinária nº 2.131, de 09 de julho de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

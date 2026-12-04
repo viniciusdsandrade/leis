@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2012, de 30/01/1964"
+titulo: "Lei Ordinária nº 2012, de 24/01/1964"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2012"
-data: 1964-01-30
+data: 1964-01-24
 ementa: "Concede abono aos servidores estaduais, modifica o regime de salário família, reajusta vantagens e dá outras providências."
+observacao_fonte: "A fonte dá a data 1964-01-30; a epígrafe do texto dá 1964-01-24, e o fecho, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2012-de-30-de-janeiro-de-1964"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2012, de 30/01/1964
+# Lei Ordinária nº 2012, de 24/01/1964
 
 LEI Nº 2.012 DE 24 DE JANEIRO DE 1964
 

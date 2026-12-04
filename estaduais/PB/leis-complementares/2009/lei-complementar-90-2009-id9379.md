@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 90, de 23 de julho de 2009"
+titulo: "Lei Complementar nº 90, de 23 de setembro de 2009"
 uf: "PB"
 tipo: "Lei Complementar"
 numero: "90"
-data: 2009-07-23
+data: 2009-09-23
 ementa: "DÁ NOVA REDAÇÃO AO ART.1º,DO CAPÍTULO I, DA LEI COMPLEMENTAR Nº59,DE 30 DE DEZEMBRO DE 2003, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2009-07-23; a epígrafe do texto dá 2009-09-23."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9379"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9379/9379_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 90, de 23 de julho de 2009
+# Lei Complementar nº 90, de 23 de setembro de 2009
 
 Certifico , para os devidos fin s, que ests
 

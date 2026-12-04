@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.363, de 13 de janeiro de 2025"
+titulo: "Lei Ordinária nº 7.363, de 14 de janeiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7363"
-data: 2025-01-13
+data: 2025-01-14
 ementa: "Institui medidas para incentivo aos projetos Audiovisuais de Produção Independente."
+observacao_fonte: "A fonte dá a data 2025-01-13; a epígrafe do texto dá 2025-01-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.384"
 fonte: "https://sapl.al.am.leg.br/norma/13782"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13782/7363.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.363, de 13 de janeiro de 2025
+# Lei Ordinária nº 7.363, de 14 de janeiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

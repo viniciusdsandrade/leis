@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.026, de 28 de janeiro de 2009"
+titulo: "Lei ordinária nº 2.026, de 19 de janeiro de 2009"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2026"
-data: 2009-01-28
+data: 2009-01-19
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DAS SEGURADORAS COMUNICAREM AO DETRAN/RO TODOS OS SINISTROS DE VEÍCULOS REGISTRADOS NO ÂMBITO DO ESTADO DE RONDÔNIA CONSIDERADOS PERDA TOTAL - ADIN Nº 4293/600"
+observacao_fonte: "A fonte dá a data 2009-01-28; a epígrafe do texto dá 2009-01-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.1172"
 fonte: "https://sapl.al.ro.leg.br/norma/4349"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4349/4349_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.026, de 28 de janeiro de 2009
+# Lei ordinária nº 2.026, de 19 de janeiro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

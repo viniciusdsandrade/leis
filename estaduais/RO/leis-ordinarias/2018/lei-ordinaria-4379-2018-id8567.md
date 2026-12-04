@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.379, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.379, de 24 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4379"
-data: 2018-09-28
+data: 2018-09-24
 ementa: "DISPÕE SOBRE OS CRITÉRIOS A SEREM APLICADOS NO MANEJO DE PASSERIFORMES DA FAUNA SILVESTRE, COMO ANIMAIS DE ESTIMAÇÃO, PARA TODAS AS ETAPAS DE CRIAÇÃO, MANUTENÇÃO, COMERCIALIZAÇÃO, TREINAMENTO, TRANSPORTE, TRANSFERÊNCIA, EXPOSIÇÃO, AQUISIÇÃO, GUARDA, DEPÓSITO, UTILIZAÇÃO E REALIZAÇÃO DE TORNEIOS NO ESTADO DE RONDÔNIA, EM RESPEITO À CULTURA DE MANEJO E CRIAÇÃO DA REGIÃO NORTE."
+observacao_fonte: "A fonte dá a data 2018-09-28; a epígrafe do texto dá 2018-09-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
 fonte: "https://sapl.al.ro.leg.br/norma/8567"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8567/8567_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.379, de 28 de setembro de 2018
+# Lei ordinária nº 4.379, de 24 de setembro de 2018
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

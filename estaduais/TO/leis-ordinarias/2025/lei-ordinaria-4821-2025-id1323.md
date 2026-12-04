@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária-ALTO nº 4.821, de 21 de outubro de 2025"
+titulo: "Lei Ordinária-ALTO nº 4.821, de 15 de outubro de 2025"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4821"
-data: 2025-10-21
+data: 2025-10-15
 ementa: "Declara de Utilidade Pública Estadual a Associação de Criadores e Vaqueiros de Peixe - ACVAP, no município de Peixe – TO"
+observacao_fonte: "A fonte dá a data 2025-10-21; a epígrafe e o fecho do texto dão 2025-10-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 6.924"
 fonte: "https://sapl.al.to.leg.br/norma/1323"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1323/lei_4821-2025_77641.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária-ALTO nº 4.821, de 21 de outubro de 2025
+# Lei Ordinária-ALTO nº 4.821, de 15 de outubro de 2025
 
 LEI Nº 4.821, DE 15 DE OUTUBRO DE 2025 Autor: Deputado Léo Barbosa Publicada no Diário Oficial n° 6.924, de 21/10/2025
 

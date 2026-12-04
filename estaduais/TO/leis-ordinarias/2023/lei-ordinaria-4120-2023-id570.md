@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.120, de 01 de fevereiro de 2023"
+titulo: "Lei Ordinária nº 4.120, de 05 de janeiro de 2023"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4120"
-data: 2023-02-01
+data: 2023-01-05
 ementa: "Declara de utilidade pública estadual a Associação ARTE NO FRUTO, no Município de Ananás – TO."
+observacao_fonte: "A fonte dá a data 2023-02-01; a epígrafe e o fecho do texto dão 2023-01-05."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6.244"
 fonte: "https://sapl.al.to.leg.br/norma/570"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2023/570/lei_4120-2023.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.120, de 01 de fevereiro de 2023
+# Lei Ordinária nº 4.120, de 05 de janeiro de 2023
 
 LEI Nº 4.120, DE 5 DE JANEIRO DE 2023. Publicado no Diário Oficial nº 6.244 de 6/01/2023.
 

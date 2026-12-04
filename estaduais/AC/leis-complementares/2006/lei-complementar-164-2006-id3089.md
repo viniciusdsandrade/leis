@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 164, de "
+titulo: "Lei Complementar nº 164, de 03 de julho de 2006"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "164"
-data: ""
+data: 2006-07-03
 ementa: "\"DISPÕE SOBRE O ESTATUTO DOS MILITARES DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+observacao_fonte: "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2006-07-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3089"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/3089/3089_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 164, de 
+# Lei Complementar nº 164, de 03 de julho de 2006
 
 LEI COMPLEMENTAR N. 164, DE 3 JULHO DE 2006
 

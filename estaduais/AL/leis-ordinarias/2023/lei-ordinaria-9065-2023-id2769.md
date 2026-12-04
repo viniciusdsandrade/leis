@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 9.065, de 27 de novembro de 2023"
+titulo: "LEI ORDINARIA nº 9.065, de 10 de novembro de 2023"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9065"
-data: 2023-11-27
+data: 2023-11-10
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO FAF DE APRIMORAMENTO, GERENCIAMENTO E PESQUISA - IFAGP."
+observacao_fonte: "A fonte dá a data 2023-11-27; a epígrafe e o fecho do texto dão 2023-11-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2769"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2769/lei_no_9.065_de_10_de_novembro_de_2023_8.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.065, de 27 de novembro de 2023
+# LEI ORDINARIA nº 9.065, de 10 de novembro de 2023
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

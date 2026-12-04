@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.487, de 10 de junho de 2021"
+titulo: "Lei Ordinária nº 5.487, de 9 de junho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5487"
-data: 2021-06-10
+data: 2021-06-09
 ementa: "DISPÕE SOBRE A AQUISIÇÃO DE VACINAS POR PESSOAS JURÍDICAS DE DIREITO PRIVADO SITUADAS NO ESTADO DO AMAZONAS."
+observacao_fonte: "A fonte dá a data 2021-06-10; a epígrafe do texto dá 2021-06-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.703"
 fonte: "https://sapl.al.am.leg.br/norma/11334"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11334/5487.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.487, de 10 de junho de 2021
+# Lei Ordinária nº 5.487, de 9 de junho de 2021
 
 LEI N. 5.487, DE 9 DE JUNHO DE 2021.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 185, de 03 de julho de 2007"
+titulo: "Lei Complementar nº 185, de 10 de julho de 2008"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "185"
-data: 2007-07-03
+data: 2008-07-10
 ementa: "\"INSTITUI NOVA ESTRUTURA DE VENCIMENTO PARA O PROFESSO NÍVEL SUPERIOR - PNS E PARA O ESPECIALISTA EM EDUCAÇÃO DO ENSINO PÚBLICO ESTADUAL.\""
+observacao_fonte: "A fonte dá a data 2007-07-03; a epígrafe do texto dá 2008-07-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3532"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3532/3532_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 185, de 03 de julho de 2007
+# Lei Complementar nº 185, de 10 de julho de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

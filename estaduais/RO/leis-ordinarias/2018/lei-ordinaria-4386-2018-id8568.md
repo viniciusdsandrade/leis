@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.386, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.386, de 27 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4386"
-data: 2018-09-28
+data: 2018-09-27
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR DESVINCULAÇÃO DE RECEITA, ATÉ O MONTANTE DE R$ 54.225.203,82, EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS: RECURSOS SOB A SUPERVISÃO DA SEFIN - RS-SEFIN E SECRETARIA DE ESTADO DA JUSTIÇA - SEJUS."
+observacao_fonte: "A fonte dá a data 2018-09-28; a epígrafe e o fecho do texto dão 2018-09-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
 fonte: "https://sapl.al.ro.leg.br/norma/8568"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8568/l4386.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.386, de 28 de setembro de 2018
+# Lei ordinária nº 4.386, de 27 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

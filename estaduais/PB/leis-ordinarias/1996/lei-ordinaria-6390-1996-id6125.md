@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.390, de 02 de setembro de 1996"
+titulo: "Lei Ordinária nº 6.390, de 02 de dezembro de 1996"
 uf: "PB"
 tipo: "Lei Ordinária"
 numero: "6390"
-data: 1996-09-02
+data: 1996-12-02
 ementa: "RECONHECE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS PRODUTORES RURAIS DA COMUNIDADE DE CONDADO, MUNICÍPIO DE CONCEIÇÃO E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 1996-09-02; o fecho do texto dá 1996-12-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6125"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1996/6125/6125_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.390, de 02 de setembro de 1996
+# Lei Ordinária nº 6.390, de 02 de dezembro de 1996
 
 \* ESTADO DA PARAÍBA
 

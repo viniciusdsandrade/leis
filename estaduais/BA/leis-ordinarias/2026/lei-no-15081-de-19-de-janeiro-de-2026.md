@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 15081, de 19/01/2025"
+titulo: "Lei Ordinária nº 15081, de 19/01/2026"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "15081"
-data: 2025-01-19
+data: 2026-01-19
 ementa: "Declara de utilidade pública a Fundação de Apoio à Pesquisa e à Extensão (FAPEX), com sede e foro no Município de Salvador."
+observacao_fonte: "A fonte dá a data 2025-01-19; a epígrafe e o fecho do texto dão 2026-01-19."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE segunda-feira, 20 de Janeiro de 2025"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-15081-de-19-de-janeiro-de-2026"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 15081, de 19/01/2025
+# Lei Ordinária nº 15081, de 19/01/2026
 
 LEI Nº 15.081 DE 19 DE JANEIRO DE 2026
 

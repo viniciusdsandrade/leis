@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.220, de 22 de dezembro de 2009"
+titulo: "Lei ordinária nº 2.220, de 21 de dezembro de 2009"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2220"
-data: 2009-12-22
+data: 2009-12-21
 ementa: "DISPÕE SOBRE A REALIZAÇÃO DE EXAME PREVENTIVO DE CÂNCER DE PRÓSTATA EM SERVIDORES PÚBLICOS."
+observacao_fonte: "A fonte dá a data 2009-12-22; a epígrafe do texto dá 2009-12-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1394"
 fonte: "https://sapl.al.ro.leg.br/norma/4853"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4853/4853_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.220, de 22 de dezembro de 2009
+# Lei ordinária nº 2.220, de 21 de dezembro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

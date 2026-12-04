@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 584, de 20 de julho de 2010"
+titulo: "Lei Complementar nº 584, de 19 de julho de 2010"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "584"
-data: 2010-07-20
+data: 2010-07-19
 ementa: "REVOGA O DECRETO N° 4.569, DE 23 DE MARÇO DE 1990, QUE DISPÕE SOBRE A CRIAÇÃO NO MUNICÍPIO DE PIMENTA BUENO, ESTADO DE RONDÔNIA, A FLORESTA ESTADUAL DE RENDIMENTO SUSTENTADO DO RIO ROOSEVELT."
+observacao_fonte: "A fonte dá a data 2010-07-20; a epígrafe do texto dá 2010-07-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1534"
 fonte: "https://sapl.al.ro.leg.br/norma/5044"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/5044/5044_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 584, de 20 de julho de 2010
+# Lei Complementar nº 584, de 19 de julho de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

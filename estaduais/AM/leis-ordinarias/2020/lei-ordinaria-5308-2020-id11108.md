@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.308, de 26 de novembro de 2020"
+titulo: "Lei Ordinária nº 5.308, de 18 de novembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5308"
-data: 2020-11-26
+data: 2020-11-18
 ementa: "DISPÕE SOBRE HORÁRIO ESPECIAL DE TRABALHO DO POLICIAL MILITAR ESTUDANTE E DO BOMBEIRO MILITAR ESTUDANTE, REGULARMENTE CURSANDO E MATRICULADO EM ESTABELECIMENTO DE ENSINO SUPERIOR NO ESTADO AMAZONAS NA FORMA QUE MENCIONA."
+observacao_fonte: "A fonte dá a data 2020-11-26; a epígrafe do texto dá 2020-11-18."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.381"
 fonte: "https://sapl.al.am.leg.br/norma/11108"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11108/5308.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.308, de 26 de novembro de 2020
+# Lei Ordinária nº 5.308, de 18 de novembro de 2020
 
 LEI N. 5.308, DE 18 DE NOVEMBRO DE 2020.
 

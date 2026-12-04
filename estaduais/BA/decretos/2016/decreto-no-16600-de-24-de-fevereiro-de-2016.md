@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 16600, de 24/02/2016"
+titulo: "Decreto nº 16600, de 23/02/2016"
 uf: "BA"
 tipo: "Decreto"
 numero: "16600"
-data: 2016-02-24
+data: 2016-02-23
 ementa: "Declara de utilidade pública, para fins de desapropriação, a área de terra que indica."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 2016-02-24; o fecho do texto dá 2016-02-23, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-16600-de-24-de-fevereiro-de-2016"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 16600, de 24/02/2016
+# Decreto nº 16600, de 23/02/2016
 
 DECRETO Nº 16.600 DE 24 DE FEVEREIRO DE 2016
 

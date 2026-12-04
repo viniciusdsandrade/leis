@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.460, de 18 de maio de 2011"
+titulo: "Lei ordinária nº 2.460, de 17 de maio de 2011"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2460"
-data: 2011-05-18
+data: 2011-05-17
 ementa: "REVOGA AS LEIS NºS 276, DE 19 DE ABRIL DE 1990, E 50, DE 31 DE JULHO DE 1985, QUE DEFINEM PENSÃO PARA EX-GOVERNADORES DO ESTADO."
+observacao_fonte: "A fonte dá a data 2011-05-18; a epígrafe do texto dá 2011-05-17."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.1736"
 fonte: "https://sapl.al.ro.leg.br/norma/5290"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/5290/5290_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.460, de 18 de maio de 2011
+# Lei ordinária nº 2.460, de 17 de maio de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

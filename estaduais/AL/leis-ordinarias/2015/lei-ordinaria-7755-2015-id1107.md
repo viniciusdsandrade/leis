@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.755, de 02 de março de 2015"
+titulo: "LEI ORDINARIA nº 7.755, de 02 de dezembro de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7755"
-data: 2015-03-02
+data: 2015-12-02
 ementa: "DECLARA DE UTILIDADE PUBLICA O INSTITUTO RICARDO CALHEIROS E ADOTA OUTRAS PROVIDENCIAS."
+observacao_fonte: "A fonte dá a data 2015-03-02; a epígrafe e o fecho do texto dão 2015-12-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1107"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/1107/1107_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.755, de 02 de março de 2015
+# LEI ORDINARIA nº 7.755, de 02 de dezembro de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

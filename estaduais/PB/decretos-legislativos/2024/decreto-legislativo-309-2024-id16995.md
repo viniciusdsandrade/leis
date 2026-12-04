@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 309, de 27 de junho de 2023"
+titulo: "Decreto Legislativo nº 309, de 27 de junho de 2024"
 uf: "PB"
 tipo: "Decreto Legislativo"
 numero: "309"
-data: 2023-06-27
+data: 2024-06-27
 ementa: "APROVA A INDICAÇÃO DE FRANCISCO SALES PEREIRA PARA ASSUMIR O CARGO DE DIRETOR EXECUTIVO DE FISCALIZAÇÃO E CONTROLE DA AGÊNCIA DE REGULAÇÃO DO ESTADO DA PARAÍBA – ARPB."
 publicacao: "DOE"
+observacao_fonte: "A fonte dá a data 2023-06-27; a epígrafe e o fecho do texto dão 2024-06-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pb.leg.br/norma/16995"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16995/16995_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 309, de 27 de junho de 2023
+# Decreto Legislativo nº 309, de 27 de junho de 2024
 
 ASSEMBLEIA LEGISLATIVA llO F.~lADO D.\ PARAÍBA
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 3.718, de 10 de julho de 2026"
+titulo: "Decreto Legislativo nº 3.718, de 2 de julho de 2026"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "3718"
-data: 2026-07-10
+data: 2026-07-02
 ementa: "Revoga o Decreto Legislativo nº 2.621, de 30 de outubro de 2024."
 publicacao: "D.O.ALE nº 121-S"
+observacao_fonte: "A fonte dá a data 2026-07-10; a epígrafe do texto dá 2026-07-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/14176"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14176/dl_3.718-26.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 3.718, de 10 de julho de 2026
+# Decreto Legislativo nº 3.718, de 2 de julho de 2026
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

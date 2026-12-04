@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 1.309, de 22 de dezembro de 1999"
+titulo: "Lei Ordinária nº 1.309, de 29 de dezembro de 1999"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1309"
-data: 1999-12-22
+data: 1999-12-29
 ementa: "\"AUTORIZA O PODER EXECUTIVO A ALIENAR BENS MÓVEIS INSERVÍVEIS DOS ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA DIRETA E INDIRETA ESTADUAL.\""
+observacao_fonte: "A fonte dá a data 1999-12-22; a epígrafe e o fecho do texto dão 1999-12-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1600"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1999/1600/1600_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.309, de 22 de dezembro de 1999
+# Lei Ordinária nº 1.309, de 29 de dezembro de 1999
 
 **LEI N. 1.309, DE 29 DE DEZEMBRO DE 1999**
 

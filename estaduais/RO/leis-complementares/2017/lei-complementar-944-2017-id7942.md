@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 944, de 25 de maio de 2017"
+titulo: "Lei Complementar nº 944, de 25 de abril de 2017"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "944"
-data: 2017-05-25
+data: 2017-04-25
 ementa: "INSTITUI O FUNDO DE RECONSTITUIÇÃO DE BENS LESADOS - FRBL, DISPÕE SOBRE SEUS OBJETIVOS, CONSTITUIÇÃO E GESTÃO E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2017-05-25; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2017-04-25."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE Nº 76"
 fonte: "https://sapl.al.ro.leg.br/norma/7942"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/7942/7942_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 944, de 25 de maio de 2017
+# Lei Complementar nº 944, de 25 de abril de 2017
 
 if'." f·t~ , •• ,0,,.;)J) .~ J;9. . iiii~;:.\ : ~~~I~J,; •..i. ~T~"
 

@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 749, de 29/12/1998"
+titulo: "Decreto nº 749, de 28/12/1998"
 uf: "BA"
 tipo: "Decreto"
 numero: "749"
-data: 1998-12-29
+data: 1998-12-28
 ementa: "Abre, ao Orçamento Fiscal, na Secretaria da Cultura e Turismo e na Fundação Cultural do Estado da Bahia - FUNCEB, o crédito suplementar no valor de R$50.650,00 (cinqüenta mil, seiscentos e cinqüenta reais), na forma que indica e dá outras"
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1998-12-29; o fecho do texto dá 1998-12-28, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-financeiro-no-749-de-29-de-dezembro-de-1998"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 749, de 29/12/1998
+# Decreto nº 749, de 28/12/1998
 
 DECRETO FINANCEIRO Nº 749 DE 29 DE DEZEMBRO DE 1998
 

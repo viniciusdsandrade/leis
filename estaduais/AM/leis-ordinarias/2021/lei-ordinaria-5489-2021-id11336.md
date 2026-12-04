@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.489, de 10 de junho de 2021"
+titulo: "Lei Ordinária nº 5.489, de 9 de junho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5489"
-data: 2021-06-10
+data: 2021-06-09
 ementa: "Dispõe sobre instalação de placas de sinalização vertical, nas rodovias e portos de entrada dos municípios, dispondo sobre suas respectivas raízes culturais e/ou potencialidades econômicas."
+observacao_fonte: "A fonte dá a data 2021-06-10; a epígrafe do texto dá 2021-06-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.703"
 fonte: "https://sapl.al.am.leg.br/norma/11336"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11336/5489.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.489, de 10 de junho de 2021
+# Lei Ordinária nº 5.489, de 9 de junho de 2021
 
 LEI N. 5.489, DE 9 DE JUNHO DE 2021.
 

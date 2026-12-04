@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.052, de 02 de maio de 2012"
+titulo: "Lei ordinária nº 3.052, de 02 de maio de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3052"
-data: 2012-05-02
+data: 2013-05-02
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO ESPORTIVA SERRA DOURADA LINHA 94 KM LADO SUL, NO MUNICÍPIO DE SÃO MIGUEL DO GUAPORÉ/RO."
+observacao_fonte: "A fonte dá a data 2012-05-02; a epígrafe do texto dá 2013-05-02."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2208"
 fonte: "https://sapl.al.ro.leg.br/norma/6254"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6254/6254_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.052, de 02 de maio de 2012
+# Lei ordinária nº 3.052, de 02 de maio de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

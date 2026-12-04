@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 5.488, de 10 de junho de 2021"
+titulo: "Lei Ordinária nº 5.488, de 9 de junho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5488"
-data: 2021-06-10
+data: 2021-06-09
 ementa: "ALTERA, na forma que especifica, a Lei n. 4.490, de 05 de novembro de 2019, que “DECLARA as Cachoeiras e as Grutas do Município de Presidente Figueiredo, patrimônio material, histórico e cultural do Estado do Amazonas.”"
+observacao_fonte: "A fonte dá a data 2021-06-10; a epígrafe do texto dá 2021-06-09."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.703"
 fonte: "https://sapl.al.am.leg.br/norma/11335"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11335/5488.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.488, de 10 de junho de 2021
+# Lei Ordinária nº 5.488, de 9 de junho de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

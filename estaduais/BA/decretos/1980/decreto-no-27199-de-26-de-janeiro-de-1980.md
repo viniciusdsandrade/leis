@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 27.199, de 26/01/1980"
+titulo: "Decreto nº 27.199, de 28/01/1980"
 uf: "BA"
 tipo: "Decreto"
 numero: "27.199"
-data: 1980-01-26
+data: 1980-01-28
 ementa: "Cancela o benefício fiscal concedido à M.H.M. ZANINI S.A. - EQUIPAMENTOS INDUSTRIAIS."
 publicacao: ""
+observacao_fonte: "A fonte dá a data 1980-01-26; o fecho do texto dá 1980-01-28, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-27199-de-26-de-janeiro-de-1980"
 baixado_em: 2026-10-16
 ---
-# Decreto nº 27.199, de 26/01/1980
+# Decreto nº 27.199, de 28/01/1980
 
 DECRETO Nº 27.199 DE 26 DE JANEIRO DE 1980
 

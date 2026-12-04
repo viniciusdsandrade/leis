@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 17, de "
+titulo: "Decreto Legislativo nº 17, de 29 de novembro de 1985"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "17"
-data: ""
+data: 1985-11-29
 ementa: "APROVA A INTERVENÇÃO DO ESTADO NO MUNICÍPIO DE PRESIDENTE MÉDICI E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: "DOE. 962"
+observacao_fonte: "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1985-11-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/3999"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1985/3999/3999_texto_integral.doc"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 17, de 
+# Decreto Legislativo nº 17, de 29 de novembro de 1985
 
 **DECRETO LEGISLATIVO N° 017, DE 29 DE NOVEBRO DE 1985.**
 

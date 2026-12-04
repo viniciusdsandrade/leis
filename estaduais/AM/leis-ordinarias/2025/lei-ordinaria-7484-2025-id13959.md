@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.484, de 08 de abril de 2025"
+titulo: "Lei Ordinária nº 7.484, de 08 de maio de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7484"
-data: 2025-04-08
+data: 2025-05-08
 ementa: "Declara como de Utilidade Pública a Associação para Defesa dos Direitos das Pessoas com Transtorno do Espectro do Autista no Estado do Amazonas - ADTEA."
+observacao_fonte: "A fonte dá a data 2025-04-08; a epígrafe do texto dá 2025-05-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.458"
 fonte: "https://sapl.al.am.leg.br/norma/13959"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13959/7484.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.484, de 08 de abril de 2025
+# Lei Ordinária nº 7.484, de 08 de maio de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

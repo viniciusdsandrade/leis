@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 6.775, de 08 de março de 2024"
+titulo: "Lei Ordinária nº 6.775, de 06 de março de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6775"
-data: 2024-03-08
+data: 2024-03-06
 ementa: "DISPÕE sobre o fornecimento de peruca às pessoas vítimas de escalpelamento."
+observacao_fonte: "A fonte dá a data 2024-03-08; a epígrafe do texto dá 2024-03-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2172"
 fonte: "https://sapl.al.am.leg.br/norma/13085"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13085/6775.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.775, de 08 de março de 2024
+# Lei Ordinária nº 6.775, de 06 de março de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

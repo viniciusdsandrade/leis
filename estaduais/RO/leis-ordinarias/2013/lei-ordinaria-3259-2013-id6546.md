@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 3.259, de 28 de dezembro de 2013"
+titulo: "Lei ordinária nº 3.259, de 28 de novembro de 2013"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "3259"
-data: 2013-12-28
+data: 2013-11-28
 ementa: "DETERMINA A COMUNICAÇÃO, POR PARTE DOS HOSPITAIS, CLÍNICAS E POSTOS DE SAÚDE QUE INTEGRAM AS REDES PÚBLICAS E PRIVADA DE SAÚDE, DAS OCORRÊNCIAS ENVOLVENDO EMBRIAGUEZ E OU CONSUMO DE DROGAS POR CRIANÇA OU ADOLESCENTE, NA FORMA QUE ESPECIFICA."
+observacao_fonte: "A fonte dá a data 2013-12-28; o fecho do texto dá 2013-11-28."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 2351"
 fonte: "https://sapl.al.ro.leg.br/norma/6546"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6546/6546_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 3.259, de 28 de dezembro de 2013
+# Lei ordinária nº 3.259, de 28 de novembro de 2013
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

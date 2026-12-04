@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.473, de 30 de abril de 2019"
+titulo: "Lei ordinária nº 4.473, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4473"
-data: 2019-04-30
+data: 2019-04-29
 ementa: "Altera dispositivos da Lei nº 3.018, de 17 de abril de 2013, que \"Dispõe sobre a Gestão Democrática na Rede Pública Estadual de Ensino de Rondônia e dá outras providências.\""
+observacao_fonte: "A fonte dá a data 2019-04-30; a epígrafe e o fecho do texto dão 2019-04-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
 fonte: "https://sapl.al.ro.leg.br/norma/8851"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8851/l4473.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.473, de 30 de abril de 2019
+# Lei ordinária nº 4.473, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

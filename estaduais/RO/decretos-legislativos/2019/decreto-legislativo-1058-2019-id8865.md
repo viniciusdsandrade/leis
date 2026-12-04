@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 1.058, de 17 de maio de 2019"
+titulo: "Decreto Legislativo nº 1.058, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "1058"
-data: 2019-05-17
+data: 2019-05-15
 ementa: "Concede Medalha do Mérito Legislativo ao Policial Civil do Estado de Rondônia, Senhor Vilmar Silva Barros."
 publicacao: "D.O.ALE Nº 081"
+observacao_fonte: "A fonte dá a data 2019-05-17; a epígrafe do texto dá 2019-05-15."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8865"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8865/decreto_legislativo_no_1058.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.058, de 17 de maio de 2019
+# Decreto Legislativo nº 1.058, de 15 de maio de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

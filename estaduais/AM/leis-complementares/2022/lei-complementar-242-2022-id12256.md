@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 242, de 23 de dezembro de 2022"
+titulo: "Lei Complementar nº 242, de 29 de dezembro de 2022"
 uf: "AM"
 tipo: "Lei Complementar"
 numero: "242"
-data: 2022-12-23
+data: 2022-12-29
 ementa: "MODIFICA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n.º 19, de 1997."
+observacao_fonte: "A fonte dá a data 2022-12-23; a epígrafe do texto dá 2022-12-29."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 34.894"
 fonte: "https://sapl.al.am.leg.br/norma/12256"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12256/lc_242.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 242, de 23 de dezembro de 2022
+# Lei Complementar nº 242, de 29 de dezembro de 2022
 
 LEI COMPLEMENTAR N. 242, DE 29 DE DEZEMBRO DE 2022.
 

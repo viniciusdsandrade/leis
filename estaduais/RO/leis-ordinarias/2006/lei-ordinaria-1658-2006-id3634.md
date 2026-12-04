@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 1.658, de 16 de agosto de 2006"
+titulo: "Lei ordinária nº 1.658, de 8 de agosto de 2006"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1658"
-data: 2006-08-16
+data: 2006-08-08
 ementa: "AUTORIZA O PODER EXECUTIVO A ALIENAR VEÍCULOS AUTOOMOTORES, ATRAVÉS DE DOAÇÃO, EM FAVOR DA FEDERAÇÃO DOS PORTADORES DE DEFICIÊNCIA RONDÔNIA."
+observacao_fonte: "A fonte dá a data 2006-08-16; a epígrafe do texto dá 2006-08-08."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. nº 578,de 16/08/006"
 fonte: "https://sapl.al.ro.leg.br/norma/3634"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2006/3634/3634_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.658, de 16 de agosto de 2006
+# Lei ordinária nº 1.658, de 8 de agosto de 2006
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

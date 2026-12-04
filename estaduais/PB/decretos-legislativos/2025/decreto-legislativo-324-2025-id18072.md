@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 324, de 25 de junho de 2025"
+titulo: "Decreto Legislativo nº 324, de 26 de setembro de 2025"
 uf: "PB"
 tipo: "Decreto Legislativo"
 numero: "324"
-data: 2025-06-25
+data: 2025-09-26
 ementa: "Autoriza o Poder Executivo a alterar as programações orçamentárias relativas às Emendas de Apropriação/Impositiva constantes dos Anexos da Lei nº 13.549, de janeiro de 2025 e dá outras providências."
 publicacao: "DOE"
+observacao_fonte: "A fonte dá a data 2025-06-25; a epígrafe e o fecho do texto dão 2025-09-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pb.leg.br/norma/18072"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/18072/decreto_legislativo_324_-_pdl_27_-_republicar.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 324, de 25 de junho de 2025
+# Decreto Legislativo nº 324, de 26 de setembro de 2025
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA
 

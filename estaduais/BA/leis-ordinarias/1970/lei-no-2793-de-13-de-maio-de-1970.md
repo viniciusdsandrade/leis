@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2793, de 13/05/1970"
+titulo: "Lei Ordinária nº 2793, de 15/05/1970"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2793"
-data: 1970-05-13
+data: 1970-05-15
 ementa: "Declara de utilidade pública a Associação Cultural Serrinhense."
+observacao_fonte: "A fonte dá a data 1970-05-13; o fecho do texto dá 1970-05-15, e a epígrafe, outra data."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2793-de-13-de-maio-de-1970"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2793, de 13/05/1970
+# Lei Ordinária nº 2793, de 15/05/1970
 
 LEI Nº 2.793 DE 13 DE MAIO DE 1970
 

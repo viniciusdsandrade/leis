@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 539, de 22 de dezembro de 2009"
+titulo: "Lei Complementar nº 539, de 21 de dezembro de 2009"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "539"
-data: 2009-12-22
+data: 2009-12-21
 ementa: "ALTERA REDAÇÃO DO ARTIGO 2º DA LEI COMPLEMENTAR Nº 527, DE 6 DE OUTUBRO DE 2009."
+observacao_fonte: "A fonte dá a data 2009-12-22; a epígrafe do texto dá 2009-12-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1394"
 fonte: "https://sapl.al.ro.leg.br/norma/4854"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4854/4854_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 539, de 22 de dezembro de 2009
+# Lei Complementar nº 539, de 21 de dezembro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

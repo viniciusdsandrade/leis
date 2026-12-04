@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 2.286, de 06 de abril de 2014"
+titulo: "Lei ordinária nº 2.286, de 06 de abril de 2010"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2286"
-data: 2014-04-06
+data: 2010-04-06
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DESPORTIVA E CULTURAL DO CONJUNTO HABITACIONAL COHAB FLORESTA – ADECOF, COM SEDE NO MUNICÍPIO DE PORTO VELHO"
+observacao_fonte: "A fonte dá a data 2014-04-06; a epígrafe do texto dá 2010-04-06."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 1463 -Suplemento"
 fonte: "https://sapl.al.ro.leg.br/norma/4946"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4946/4946_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.286, de 06 de abril de 2014
+# Lei ordinária nº 2.286, de 06 de abril de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

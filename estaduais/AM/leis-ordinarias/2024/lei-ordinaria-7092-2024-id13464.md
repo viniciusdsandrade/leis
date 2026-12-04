@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 7.092, de 02 de outubro de 2024"
+titulo: "Lei Ordinária nº 7.092, de 30 de setembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7092"
-data: 2024-10-02
+data: 2024-09-30
 ementa: "Altera, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que: CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo - TEA e dá outras providências (turismo acessível e inclusivo)"
+observacao_fonte: "A fonte dá a data 2024-10-02; a epígrafe do texto dá 2024-09-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.319"
 fonte: "https://sapl.al.am.leg.br/norma/13464"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13464/7092.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.092, de 02 de outubro de 2024
+# Lei Ordinária nº 7.092, de 30 de setembro de 2024
 
 LEI Nº 7.092, DE 30 DE SETEMBRO DE 2024.
 

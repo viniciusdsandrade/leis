@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 7.694, de 30 de maio de 2015"
+titulo: "LEI ORDINARIA nº 7.694, de 30 de abril de 2015"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7694"
-data: 2015-05-30
+data: 2015-04-30
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO SANTUÁRIO SÃO FRANCISCO DE ASSIS."
+observacao_fonte: "A fonte dá a data 2015-05-30; a epígrafe e o fecho do texto dão 2015-04-30."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/114"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/114/114_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.694, de 30 de maio de 2015
+# LEI ORDINARIA nº 7.694, de 30 de abril de 2015
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

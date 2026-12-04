@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 4.461, de 26 de março de 2019"
+titulo: "Lei ordinária nº 4.461, de 21 de março de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4461"
-data: 2019-03-26
+data: 2019-03-21
 ementa: "REVOGA AS LEIS NºS 1.776, DE 10 DE AGOSTO DE 2007, 1.843, DE 28 DE DEZEMBRO DE 2008 E 3.277, DE 12 DE DEZEMBRO DE 2013."
+observacao_fonte: "A fonte dá a data 2019-03-26; a epígrafe do texto dá 2019-03-21."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 055"
 fonte: "https://sapl.al.ro.leg.br/norma/8815"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8815/l4461.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.461, de 26 de março de 2019
+# Lei ordinária nº 4.461, de 21 de março de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.557, de 21 de fevereiro de 2018"
+titulo: "Lei Ordinária nº 4.557, de 27 de fevereiro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4557"
-data: 2018-02-21
+data: 2018-02-27
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DO AMAZONAS AO SENHOR WALDEÍSIO FERREIRA CAMPOS."
+observacao_fonte: "A fonte dá a data 2018-02-21; a epígrafe do texto dá 2018-02-27."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.711"
 fonte: "https://sapl.al.am.leg.br/norma/10030"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10030/10030_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.557, de 21 de fevereiro de 2018
+# Lei Ordinária nº 4.557, de 27 de fevereiro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

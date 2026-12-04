@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.283, de 15 de dezembro de 2015"
+titulo: "Lei Ordinária nº 4.283, de 12 de janeiro de 2016"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4283"
-data: 2015-12-15
+data: 2016-01-12
 ementa: "Estabelece que seja disponibilizada a lei maria da penha nos estabelecimentos que indica para consulta da população,em local visível e de fácil acesso"
+observacao_fonte: "A fonte dá a data 2015-12-15; a epígrafe do texto dá 2016-01-12."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.200"
 fonte: "https://sapl.al.am.leg.br/norma/9717"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9717/9717_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.283, de 15 de dezembro de 2015
+# Lei Ordinária nº 4.283, de 12 de janeiro de 2016
 
 PODER LEGISLATIVO
 

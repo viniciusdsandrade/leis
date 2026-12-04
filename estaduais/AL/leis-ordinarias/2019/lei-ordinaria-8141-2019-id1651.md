@@ -1,17 +1,18 @@
 ---
-titulo: "LEI ORDINARIA nº 8.141, de 28 de agosto de 2019"
+titulo: "LEI ORDINARIA nº 8.141, de 19 de agosto de 2019"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8141"
-data: 2019-08-28
+data: 2019-08-19
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS MERENDEIROS DE MACEIÓ - AMEM, E DÁ OUTRAS PROVIDÊNCIAS."
+observacao_fonte: "A fonte dá a data 2019-08-28; a epígrafe e o fecho do texto dão 2019-08-19."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE/AL"
 fonte: "https://sapl.al.al.leg.br/norma/1651"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2019/1651/lei_no_8.141_de_19_de_agosto_de_2019.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.141, de 28 de agosto de 2019
+# LEI ORDINARIA nº 8.141, de 19 de agosto de 2019
 
 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
 

@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 180, de 20 de dezembro de 2003"
+titulo: "Decreto Legislativo nº 180, de 20 de dezembro de 2002"
 uf: "PB"
 tipo: "Decreto Legislativo"
 numero: "180"
-data: 2003-12-20
+data: 2002-12-20
 ementa: "RECONHECE O ESTADO DE CALAMIDADE PÚBLICA NO MUNICÍPIO DE FAGUNDES - PB, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: "DIARIO OFICIAL"
+observacao_fonte: "A fonte dá a data 2003-12-20; o fecho do texto dá 2002-12-20."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pb.leg.br/norma/1022"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2003/1022/1022_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 180, de 20 de dezembro de 2003
+# Decreto Legislativo nº 180, de 20 de dezembro de 2002
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 

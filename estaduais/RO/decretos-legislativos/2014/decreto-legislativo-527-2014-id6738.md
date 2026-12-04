@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 527, de 15 de maio de 2014"
+titulo: "Decreto Legislativo nº 527, de 14 de maio de 2014"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "527"
-data: 2014-05-15
+data: 2014-05-14
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO 1º TENENTE DA POLÍCIA MILITAR RENATO ACÁCIO CONHONI SUFFI."
 publicacao: "D.ALE 71"
+observacao_fonte: "A fonte dá a data 2014-05-15; a epígrafe do texto dá 2014-05-14."
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/6738"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2014/6738/6738_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 527, de 15 de maio de 2014
+# Decreto Legislativo nº 527, de 14 de maio de 2014
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

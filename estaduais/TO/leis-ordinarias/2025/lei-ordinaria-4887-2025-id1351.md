@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária-ALTO nº 4.887, de 09 de dezembro de 2025"
+titulo: "Lei Ordinária-ALTO nº 4.887, de 26 de novembro de 2025"
 uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4887"
-data: 2025-12-09
+data: 2025-11-26
 ementa: "Concede o Título de Cidadão Tocantinense ao Sr. Wagner Martins Borges, Presidente do Sindicato Rural de Araguaína."
+observacao_fonte: "A fonte dá a data 2025-12-09; o fecho do texto dá 2025-11-26."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE n. 6947"
 fonte: "https://sapl.al.to.leg.br/norma/1351"
 arquivo: "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1351/lei_4884-2025.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária-ALTO nº 4.887, de 09 de dezembro de 2025
+# Lei Ordinária-ALTO nº 4.887, de 26 de novembro de 2025
 
 LEI Nº 4.884, DE 26 DE NOVEMBRO DE 2025 Autor: Deputado Gipão Publicada no Diário Oficial n° 6.947, de 26/11/2025
 
