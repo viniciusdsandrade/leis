@@ -1,0 +1,402 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/PI/decretos/2015/decreto-16027-2015-id3795.md",
+      "sha256_md": "4e395cc32f287391a8df00d3c25405363f83eb08b59da82f6d408b96ee915d4a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 36 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/3795",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2015/3795/3795_texto_integral.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 36,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 16072
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/emendas-constitucionais/2015/emenda-constitucional-45-2015-id3503.md",
+      "sha256_md": "4a87e35efc07dee08965e03ced6ef8e7a2b93a0d86246c204ed94aa82752187d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 1 dos 11 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/3503",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2015/3503/ec_45.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1066,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 3948
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/emendas-constitucionais/2021/emenda-constitucional-58-2021-id5006.md",
+      "sha256_md": "82aa0e1fbde313c3b23833e07113a104edc232086c3fbd68e037eb21bcbe1a50",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 4 dos 38 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5006",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2021/5006/emenda_constitucional_no_58.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 61,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 4737
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/emendas-constitucionais/2021/emenda-constitucional-59-2021-id5039.md",
+      "sha256_md": "a8168e64c23021d5b9ebb5120a894ddae0a38aff198dc76f814aa401ace5c181",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 4 dos 14 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5039",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2021/5039/emenda_constitucional_no_59.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 295,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8889
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2011/lei-complementar-179-2011-id6495.md",
+      "sha256_md": "0f74db0b1c53774aab403ff8237ff2409b389c8fd7ce69cfe9be90debd980144",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 62 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/6495",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2011/6495/6131_lc179.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10013,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 83236
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2021/lei-complementar-259-2021-id4841.md",
+      "sha256_md": "3f97f71bcb4ed24cce05512888c65acdb59fb118b1319ec9cd886fccd6a93728",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 50 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/4841",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2021/4841/index.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 30,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 15030
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2021/lei-complementar-260-2021-id4830.md",
+      "sha256_md": "0fe4b91a6fad3d38bf0cb170710cb3748abc3dfa47ada7c0b551bb423e4cb6fe",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 237 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/4830",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2021/4830/lc_260.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 60,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 67487
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2022/lei-complementar-262-2022-id5185.md",
+      "sha256_md": "ae96efdbea9866f708f053dbc9662f08f0a52c0a8748774ff0a80c8476c9730b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 1 dos 85 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5185",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5185/doe_202306.06.pmd.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 23657
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2022/lei-complementar-265-2022-id5324.md",
+      "sha256_md": "1c5d4d8161e898097d36dff38486353cd3b205ab255a4279760b3cabe77d3777",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 3 dos 19 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5324",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5324/lc_265.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 162,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 3546
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-complementares/2022/lei-complementar-268-2022-id5425.md",
+      "sha256_md": "9fef7cd2fc14c809398e2b01c8e28acf330de373334e8e4d143f5d8f9a3c675e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 307 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5425",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5425/doe_202212.05.pmd.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 258,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 114787
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2011/lei-6131-2011-id6494.md",
+      "sha256_md": "3b5f728bd0ff80c0cca9c422eea5e88f806330868376fcd894d7ad05f2006325",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 62 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/6494",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2011/6494/6131_lc179.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10013,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 83225
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2015/lei-6733-2015-id3890.md",
+      "sha256_md": "66c2daf59698d611ac03ce5be1cceb4b4ea8b6c1b7ed058b202574d53bd3891e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 26 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/3890",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2015/3890/3890_texto_integral.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 26,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 141588
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2016/lei-6776-2016-id3876.md",
+      "sha256_md": "15712de286415ca4a6ef2a84c59e3f7ab510d1bf7ee477e3f50fee6c53b42edd",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 1615 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/3876",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2016/3876/3876_texto_integral.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 1615,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 382419
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2020/lei-7381-2020-id4945.md",
+      "sha256_md": "9143fc297d780f8800a2accac55e3f1ec7e4c6aab1152179875bada872860e95",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 6 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/4945",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2020/4945/7381.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 991,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 3919
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2021/lei-7654-2021-id5049.md",
+      "sha256_md": "3de4a358f6f24c60834c831fb793cdbbff44fcc85a3b2424cadbcbf7246a354c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 16 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5049",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2021/5049/doe_202112.10.pmd.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 130,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 3701
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7795-2022-id5277.md",
+      "sha256_md": "2f75c8276c1a236c00fc295c34d9597350551c87f0f3a325f299fced058a83f0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 20 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5277",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5277/doe_202209.08.pmd.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 30,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 2882
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7822-2022-id5307.md",
+      "sha256_md": "e092311fc5b3a91a28865ddd62cc6f094bf33dfdc7ed3fa6a5e7c8814b0fdfbe",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 4 dos 53 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5307",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5307/temp27_f9773637cf.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 58,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 12813
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7823-2022-id5308.md",
+      "sha256_md": "574754ccd8b52aa3d2f1d14b0fa0b236f76eac9cff9ef2452f246e8855a65b69",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 4 dos 53 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5308",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5308/temp27_f9773637cf.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 58,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 12813
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7839-2022-id5328.md",
+      "sha256_md": "24710db96631e7c12e6b9237a1e7d4e6e9b490fd53530d35d2d266376ce354f6",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 22 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5328",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5328/7839_7842.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 29,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 5179
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7840-2022-id5417.md",
+      "sha256_md": "7fef1c858839deab6c019ed9ae70530f4462da8206fa63be883824858a382a31",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 40 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5417",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5417/7840.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 29,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 9588
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7841-2022-id5326.md",
+      "sha256_md": "de813f147cef25bd277230b1b8cae590d1ce3c5df090631a77e57dcc0ccbc5c6",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 40 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5326",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5326/7841.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 29,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 9588
+        }
+      }
+    },
+    {
+      "path": "estaduais/PI/leis-ordinarias/2022/lei-7842-2022-id5327.md",
+      "sha256_md": "2a3b9f2bfe04e3bb2c11a21966904d6818261def7db10d82505b891060097428",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 22 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.pi.leg.br/norma/5327",
+        "arquivo_fonte": "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5327/7842.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 29,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 5179
+        }
+      }
+    }
+  ]
+}

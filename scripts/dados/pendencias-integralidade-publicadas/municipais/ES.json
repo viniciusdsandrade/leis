@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/ES/jaguare/emendas-lei-organica/2009/emendas-lei-organica-824-2009-sapl-972.md",
+      "sha256_md": "690446a45363107fba94bc9a7d0c3f7b5fd61cbbd49e7376a5c72e9250c3575c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 1 dos 14 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.jaguare.es.leg.br/norma/972",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 43,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 1467
+        }
+      }
+    }
+  ]
+}

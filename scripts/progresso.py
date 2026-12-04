@@ -289,7 +289,7 @@ def markdown(medidas, achadas, pendentes=()):
          f"**{resumo(proprios(medidas))}**", "", "![progresso](progresso.svg)", ""]
     if pendentes:
         L += [f"Há {mil(len(pendentes))} pendências de integralidade registradas em "
-              "[registro auditável](scripts/dados/pendencias-integralidade-publicadas.json). "
+              "[registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. "
               "Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.", ""]
     atual_item = {id(i): n for i, n in medidas}
     for fase in sorted(FASES):

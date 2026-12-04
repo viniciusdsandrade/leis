@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/PB/montadas/lei-organica/1990/lei-organica-217-1990-sapl-35.md",
+      "sha256_md": "5bea18ab1f0dab43dfd7e08ba1754b7efa605a4280b223ff116f7f03e2bd9bad",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 122 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.montadas.pb.leg.br/norma/35",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 122,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 124162
+        }
+      }
+    }
+  ]
+}

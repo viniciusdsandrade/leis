@@ -1,0 +1,278 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "reguladores/rfb/2019/rfb-sijut-102140.md",
+      "sha256_md": "45d0361ee1547ebca7a682ffe82f04119eb08962cbfd8925f2792a6c7043b392",
+      "estado": "fidelidade_renderizada_em_revisao",
+      "motivo": "Alerta conservador de renderização de listas, separadores ou apresentação. Exige contexto da estrutura HTML antes de inferir ausência; sem ausência normativa confirmada.",
+      "evidencia": {
+        "manifesto": "scripts/dados/reguladores-fidelidade-renderizada-20261020-009.json",
+        "sha256_manifesto": "3ec5d45cf449fdfde86df5b2424a934146483a541e2955ec2791d20072e05a61",
+        "sha256_fonte": "4b98e1e6b77df24a6c30912e779c826d3ebeb025c3125441e59c0cf67bffbdb5",
+        "contexto": {
+          "posicao": 1396,
+          "fonte": " dar-se-á por consulta via Web Service/API por redes permissionadas blockchain. ------------------------------------------------------------------------------------------------------------------- § 2º A disponibilização de acesso aos dados ",
+          "md": " dar-se-á por consulta via Web Service/API por redes permissionadas blockchain. § 2º A disponibilização de acesso aos dados por meio de fornecimento de réplicas, parciais ou totais, das bases de dados do CPF e do CNPJ poderá ser realizada a"
+        },
+        "assinatura_numerica_igual": false
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140905.md",
+      "sha256_md": "e489792087792f336d587dcd08ae049c14b087aa4ec32ddc950e013347637179",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 11 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140905/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1302,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 6843
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140906.md",
+      "sha256_md": "62b7b8b91c5e738fa606bb0e6250b8fb23a111868da2e6b59f8785e23ea54f59",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 8 dos 14 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140906/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1565,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 9077
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140907.md",
+      "sha256_md": "a89b7e7bad1a2091097e2c695d137287c891089af7314527598e99b4c5b05ad4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 13 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140907/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1714,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 12647
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140908.md",
+      "sha256_md": "0db7c6562f95f6f10f15a6103976915d91adcfcfc5b81c4cef9bf7aa2ffd7bd0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 10 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140908/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1252,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8110
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140909.md",
+      "sha256_md": "f9cebe726b1abf69b54baa74c46b30026f0abe62ad7d9555f8c31b02cd99c899",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 10 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140909/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1729,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 9410
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140910.md",
+      "sha256_md": "da9fade352e9ace09004ecdddf49e5a3eeeacc350ef4cb4372d48283692bfd56",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 15 dos 20 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140910/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1843,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 13184
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140911.md",
+      "sha256_md": "6e50574dd0c404aa5210eb4b884c049e11f6c8c48e2415ebc2e0bb8211a34e7d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 11 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140911/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1388,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 7577
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140912.md",
+      "sha256_md": "5210626e4e4f9647a5bc5dfc9a859589db2e2738a16d61e197aa22e6e8c0d210",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 11 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140912/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1402,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 7441
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140913.md",
+      "sha256_md": "22a9fd751e608957554438fab2de0a430ed8115afd86e91af0053840387f9a7f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 16 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140913/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1451,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8122
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140914.md",
+      "sha256_md": "6ab084dd137d18cc67a2710ec442aba1b7c6b9ba54c48dc6a244d32097b49f19",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 9 dos 14 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140914/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1446,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8133
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-140916.md",
+      "sha256_md": "1dc3e9731b71ffcff44663d54d259f25e1bb7a236800d63e0cb32ba902d733a3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 17 dos 22 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140916/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 2666,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 19912
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-141255.md",
+      "sha256_md": "af125a41665bd992dc1bd71c88f804f867ce1af27b289144f60a3c1efa96d5ef",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 13 dos 18 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141255/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1470,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 11125
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-141257.md",
+      "sha256_md": "7bbeab6ad6d3e5da4be9f8389fcc4348d48d638361314e6184fbeb00589ddf1b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 9 dos 13 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141257/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1505,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 10310
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2024/rfb-sijut-141557.md",
+      "sha256_md": "5b716afe5f59991c42b4f6ab0318cb434bb1e20c1b1f6b6c730a322272e01039",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 14 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141557/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1238,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8318
+        }
+      }
+    },
+    {
+      "path": "reguladores/rfb/2025/rfb-sijut-143114.md",
+      "sha256_md": "14518a2272466eae9d5b31ce72bc49268be37319b27cb1dc357685224948631a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 14 dos 18 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143114/visao/original",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1859,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 9744
+        }
+      }
+    }
+  ]
+}

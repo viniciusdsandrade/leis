@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/PR/arapongas/lei-organica/2015/lei-organica-1-2015-sapl-4841.md",
+      "sha256_md": "d4a63149bbfc112473aea969273ada6235a55094cd9d08b5ce06f02b125b5c4b",
+      "estado": "tipo_divergente_confirmado",
+      "motivo": "Epígrafe é Emenda à Lei Orgânica, não Lei Orgânica completa; tipo/rota exigem correção com controle de duplicatas.",
+      "evidencia": {
+        "manifesto": "municipais/_lotes/20261020-overlay-58los-visual-v2/resultados.json",
+        "sha256_manifesto": "1e0f430103b1ca86b899061c5d569e5e13243dd8cd23b94e27e5ae32e7b978a1",
+        "fonte": "municipais/_fonte/organicas-sapl/sapl.arapongas.pr.leg.br/4841.bin",
+        "sha256_fonte": "c725a6c1e0c8c3caef1b2cfc1dbc82dc4f77c9dcce0d834a3f31b41c925243ae"
+      }
+    },
+    {
+      "path": "municipais/PR/arapongas/lei-organica/2016/lei-organica-2-2016-sapl-4842.md",
+      "sha256_md": "04a6c6c67d5f5fb8289f704dde728147359c9cef50724fba21ec77eeaa4a7b5e",
+      "estado": "tipo_divergente_confirmado",
+      "motivo": "Epígrafe é Emenda à Lei Orgânica, não Lei Orgânica completa; tipo/rota exigem correção com controle de duplicatas.",
+      "evidencia": {
+        "manifesto": "municipais/_lotes/20261020-overlay-58los-visual-v2/resultados.json",
+        "sha256_manifesto": "1e0f430103b1ca86b899061c5d569e5e13243dd8cd23b94e27e5ae32e7b978a1",
+        "fonte": "municipais/_fonte/organicas-sapl/sapl.arapongas.pr.leg.br/4842.bin",
+        "sha256_fonte": "39c536f6f192b09f0bde3c3a476b26c2552c746b50fe1585e5104d2fcb62c789"
+      }
+    },
+    {
+      "path": "municipais/PR/santa-lucia/lei-organica/2014/lei-organica-1-2014-sapl-1313.md",
+      "sha256_md": "38aae1fc721dbffeea01d1d6d8eec65da1b92fa7cbc3bacf6e3fef60a4943dec",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 245 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.santalucia.pr.leg.br/norma/1313",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 245,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 117313
+        }
+      }
+    }
+  ]
+}

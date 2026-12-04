@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "reguladores/mec/portarias/2022/portaria-n-446-de-11-de-marco-de-2022-385463735.md",
+      "sha256_md": "649ce4bae4b6c9c93388f87e5d045891cce284f41c5b2ca84ef6ec2ddde3e29d",
+      "estado": "fidelidade_renderizada_em_revisao",
+      "motivo": "Alerta conservador de renderização de listas, separadores ou apresentação. Exige contexto da estrutura HTML antes de inferir ausência; sem ausência normativa confirmada.",
+      "evidencia": {
+        "manifesto": "scripts/dados/reguladores-fidelidade-renderizada-20261020-009.json",
+        "sha256_manifesto": "3ec5d45cf449fdfde86df5b2424a934146483a541e2955ec2791d20072e05a61",
+        "sha256_fonte": "e31e5d2e659521b5aed562103c4dd0468e695c7fb6599db34994da725c8dabcf",
+        "contexto": {
+          "posicao": 2040,
+          "fonte": "LI GOMES BELEM 5º MARCOS CARNEIRO DOS SANTOS LISTA - NEGROS - ORDEM DE NOMEAÇÃO - NÃO HOUVE APROVADOS LISTA - PCD- ORDEM DE NOMEAÇÃO - NÃO HOUVE APROVADOS NM51 - TÉCNICO DE LABORATÓRIO/ ÁREA: INFORMÁTICA (BENJAMIN CONSTANT) LISTA - GERAL - ",
+          "md": "LI GOMES BELEM 5º MARCOS CARNEIRO DOS SANTOS LISTA - NEGROS - ORDEM DE NOMEAÇÃO NÃO HOUVE APROVADOS LISTA - PCD- ORDEM DE NOMEAÇÃO NÃO HOUVE APROVADOS NM51 - TÉCNICO DE LABORATÓRIO/ ÁREA: INFORMÁTICA (BENJAMIN CONSTANT) LISTA - GERAL - ORDE"
+        },
+        "assinatura_numerica_igual": false
+      }
+    }
+  ]
+}

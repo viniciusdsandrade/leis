@@ -13,6 +13,7 @@ import unittest
 from unittest import mock
 
 import auditar
+from pendencias_integralidade import fatia
 
 CABECALHO = ('---\ntitulo: "Lei 1"\nuf: "PI"\ntipo: "Lei"\nnumero: "1"\ndata: 2020-01-02\nversao_texto: "original"\n'
              'fonte: "https://exemplo.gov.br/1"\nbaixado_em: 2026-12-03\n---\n# Lei 1\n\n')
@@ -39,8 +40,8 @@ class TextoIlegivelTest(unittest.TestCase):
             raiz = Path(tmp)
             (raiz / "estaduais/PI").mkdir(parents=True)
             (raiz / "estaduais/PI/lei-1.md").write_text(CABECALHO + "\x03\x04 " * 20 + "\n", encoding="utf-8")
-            (raiz / "scripts/dados").mkdir(parents=True)
-            registro = raiz / "scripts/dados/pendencias-integralidade-publicadas.json"
+            registro = raiz / fatia("estaduais/PI/lei-1.md")
+            registro.parent.mkdir(parents=True)
             sha = hashlib.sha256((raiz / "estaduais/PI/lei-1.md").read_bytes()).hexdigest()
             for registrado, saida in ((False, 1), (True, 0)):
                 item = {"path": "estaduais/PI/lei-1.md", "sha256_md": sha, "motivo": "ilegível", "evidencia": {"fonte": "x"}}
@@ -64,7 +65,9 @@ class RegistroAcompanhaTest(unittest.TestCase):
 
     def registrar(self, raiz, caminho, sha):
         item = {"path": caminho, "sha256_md": sha, "motivo": "anexo sem transcrição", "evidencia": {"fonte": "x"}}
-        (raiz / "scripts/dados/pendencias-integralidade-publicadas.json").write_text(json.dumps({"pendentes": [item]}), encoding="utf-8")
+        registro = raiz / fatia(caminho)
+        registro.parent.mkdir(parents=True, exist_ok=True)
+        registro.write_text(json.dumps({"pendentes": [item]}), encoding="utf-8")
 
     def test_hash_de_outra_versao(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -99,7 +102,7 @@ class RegistroAcompanhaTest(unittest.TestCase):
             self.assertEqual(self.auditar(raiz, "--staged"), (1, {auditar.FORA_DO_LUGAR: 1}))
             novo = raiz / "estaduais/PI/2020/lei-1.md"
             self.registrar(raiz, "estaduais/PI/2020/lei-1.md", hashlib.sha256(novo.read_bytes()).hexdigest())
-            git("add", "scripts/dados/pendencias-integralidade-publicadas.json")
+            git("add", fatia("estaduais/PI/2020/lei-1.md"))
             self.assertEqual(self.auditar(raiz, "--staged"), (0, {}))
 
 

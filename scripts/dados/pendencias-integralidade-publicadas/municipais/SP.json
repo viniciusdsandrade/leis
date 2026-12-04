@@ -1,0 +1,2719 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/SP/campinas/decretos/1973/decretos-4391-1973-sapl-32498.md",
+      "sha256_md": "9c5384833b0acd4468a2bb2f5076c761e9ed16a9d6f5f89df7f54751009595ab",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A página da Biblioteca Jurídica da Prefeitura (bibjuri) remete a anexo em PDF que o texto não representa; publicado no lote 1970-1979 antes de o coletor reter esse caso.",
+      "evidencia": {
+        "fonte": "https://bibjuri.campinas.sp.gov.br/index/visualizaroriginal/id/99389",
+        "ficha_sapl": "https://sapl.campinas.sp.leg.br/norma/32498",
+        "regra": "scripts/baixar_bibjuri_campinas.py: retenção por remissão a PDF de anexo",
+        "detectado_por": "scripts/municipios/campinas/campinas.py regenerar, 2026-11-01"
+      }
+    },
+    {
+      "path": "municipais/SP/campinas/decretos/1975/decretos-4621-1975-sapl-32756.md",
+      "sha256_md": "e146cedf1aa35d28ec90c554078ca381bce24c2f734b9ea8358ed204ccb5a4f5",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A página da Biblioteca Jurídica da Prefeitura (bibjuri) remete a anexo em PDF que o texto não representa; publicado no lote 1970-1979 antes de o coletor reter esse caso.",
+      "evidencia": {
+        "fonte": "https://bibjuri.campinas.sp.gov.br/index/visualizaroriginal/id/100520",
+        "ficha_sapl": "https://sapl.campinas.sp.leg.br/norma/32756",
+        "regra": "scripts/baixar_bibjuri_campinas.py: retenção por remissão a PDF de anexo",
+        "detectado_por": "scripts/municipios/campinas/campinas.py regenerar, 2026-11-01"
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2026/decreto-65022-2026.md",
+      "sha256_md": "6abe0ec742ee207fe09e1982571871971aec792f0ef96ce2fe39aa6142e90d1f",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-65022-de-16-de-marco-de-2026",
+        "sha256_fonte": "c51f1a5aba911b183d5117996a0fc667df88ed162f36329d8e89bfdd8acb4d4e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 222919,
+              "motivo": "o arquivo é página HTML, não PDF",
+              "nome": "documento nº Resolução nº 28/2025 do Diário Oficial da Cidade",
+              "sha256": "9689ead46861642f6bb1c3ab17aea7e2c026a4658257c437e3447a94ace431b2",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0eCmZVFX1X9IDKtlqbbjhXmbZ5FUBZNIVXd9GA32kegCIS9WZT2eUWKyDU4DvLnUxqgQdOdsYsoO2w3aJ3FeSw,,"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2026/decreto-65466-2026.md",
+      "sha256_md": "923166aa8c9751bb402cf85a4dd2416c46160f87e18cb67442fd822f069c2dec",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-65466-de-25-de-agosto-de-2026",
+        "sha256_fonte": "5f7df262d376de325d8f35f5ac536fe825e54795b46f90e1b20bff032d02ddc0",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 64272429,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 161503676 do Diário Oficial da Cidade",
+              "sha256": "9c7434764a90048379738f916067b5676ed6bfce3faedac4e441cc7f762ed9f8",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1KPe5rb0ZBYI2xyr0DJej84BvBqva0y2yo99o03SQW9Fxp_N-RCBH7EFNDh7TD0mdh4xfJoiETEwZfUMwpJatSex3oMjaObP4Qsg8goD_NPJJXvUwi4Ps65Ro4c5dcGI"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18382-2026.md",
+      "sha256_md": "121127afd2432f46e5ed4fc0c354fb2d5385d1e8b0e673e462cd5a891a4e5c57",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18832-de-7-de-janeiro-de-2026",
+        "sha256_fonte": "4db5ae5d005f7cfbe489cda35f5c200bef1344df43809e256816f01ddcbdf4ef",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3627379,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 148928739 do Diário Oficial da Cidade",
+              "sha256": "a360031340c549d82957a6d112420712f357a94b3b7238a53451e51c87aa3a6c",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?7WwkCJgk3g1f-e6Iwf0YRvg2TVq8RsFKjhvcrrcw8Pe9DOlLTfxAwUqmU1Cn1gEya0UqKVSWbLb7zUvAc144IVxuspF2Rfr3cdbmeR2Ds_wtJjqZ4fbaati794cfNM1j"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18441-2026.md",
+      "sha256_md": "7d8edf9cae734df14a6dc573c76a2ca567a404b9f0028609184408dad1345678",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18441-de-22-de-abril-de-2026",
+        "sha256_fonte": "ea3af0421655d64f2c6b035c8b13d45b151feb80df356cfc2be1661daa5adeec",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 540998,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 155090812 do Diário Oficial da Cidade",
+              "sha256": "1e34f5fe059709f0fc5db7e35d894ed407cfa5b0a3e638a69e399c0be733e8fe",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zAeh_0p0guquuvk6sTZdA295KbrTuMdeItuxRWeUFKy1LVBmb9B8355TTrxJ-JbvDudTkO2qGBzsOp1lJxkAMarYqfayqyb38pImApq7OfzxLAiZGL9wln6InxoV9rwr"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18463-2026.md",
+      "sha256_md": "d58dd758fe16d0e89727d79eec82ca1b5cbc77a45a7bb3015163df71b68a78fd",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18463-de-13-de-maio-de-2026",
+        "sha256_fonte": "ea71d8a2bca334ceee15ac1dcad0c0abe75a2d5f5104ed7b99a266c0caef6e7c",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 280988,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 157388204 do Diário Oficial da Cidade",
+              "sha256": "31760149aff63a51f2169765cd13a33656472e7ac5a3976bd5b4892b8fb0d55f",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Xs_-9764duZ5iC8m0fU0kalRR4GomI3jNgwUQH6UArX4c4lUak8xK04AV8IHl_umvxMIQGL9ntSJfr7JYuumxKlyG38nvkoKK6gz3nMnwaejIA3A5rUg7ynXwAYuPn1e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18515-2026.md",
+      "sha256_md": "c6942b62435fb241724b2b9bc72b8a874d5a47fc897dcd73bb8432938286f1c5",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18515-de-10-de-julho-de-2026",
+        "sha256_fonte": "d2c9baa20dc5700b12d0bcd57baf53e9addfb4306f118039d32075fbbd718c9e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1528305,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 160868652 do Diário Oficial da Cidade",
+              "sha256": "d5eeabc6679e359f30ad25f309445366a1f5da3cb41634c3186fcb6e5c95c3ce",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fSeuca9MKbnNUAJlgioU3HVjAWxvdT39kh6Kt50VKwsGwp9H5tVUH5p1HhggebEvnaLOl5ZzskzoSxQsylB_f1h7v9IAwXGS9WBoiPGzq2M4vScZx3oULwPO0Tz82PpA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18523-2026.md",
+      "sha256_md": "255cdca34f5684c8cf9276237152bf8008b3569539187749fadb92fe090a0c0e",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18523-de-15-de-julho-de-2026",
+        "sha256_fonte": "9abf37022546f78d7616b7279de4efbf941e5e6b0054b0d677f8e9b1e1304880",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 514885,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 160972929 do Diário Oficial da Cidade",
+              "sha256": "4d1002c6e12c2a7baed7293512d73e0b56bc957c7d0c1adc0fef1612b3718293",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yjVpTssAsirhAqZN9lC3u2XnaeJMrSS1NnzTO6JcBEAKYJsSfcJAbPpH1PNsjTa9r4h8KlVMlv8N9VXd5a9B_oYL9TGXdgc6i_Ve5gY9yPT1WABJjUjQTmsR2tdbEZCz"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18524-2026.md",
+      "sha256_md": "0d69c733f8de03400f3ca21d8a30cf8b557287d8d2aa7e58a6ebcb59621e3287",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18524-de-16-de-julho-de-2026",
+        "sha256_fonte": "a17586558a3fdd6bdca3e4403d79dad7c5d9e4efb4d647e6726269dd00ad42f2",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3672112,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 161240704 do Diário Oficial da Cidade",
+              "sha256": "c8f467196129c1210f1d347b29aed6f14c57d48b148aec74f7ca6d0683a9456f",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rF0veWHeXxxeqBwkhpoSrUH1hFUl4MQPIlP2Op5lAZk7ULKh53arJ2X5_Qy0rzw35MhGvEedQ5mKSOldXYIaS3ewdD8Rm2thq74nyqG-OusFyvxj6SIN3KX6AobUjrht"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18550-2026.md",
+      "sha256_md": "157262cb7a65bcd10678acb9cfbdcf26b4475ebe797d37d03847de9b19421fea",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18550-de-24-de-setembro-de-2026",
+        "sha256_fonte": "6adbc6e25640efa09dbc4a4f1d2ad518786e3660f6633f4dd10777cf7a6cc01f",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1377732,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 165779411 do Diário Oficial da Cidade",
+              "sha256": "98c063a32e0323dca79b81a145cb65241c09d629b9d500f0b0bc1a055fb26410",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?VJwOr2i_lFVdW5mZRbayRhcjYNYG-xo6Gp9uegUtE77aO3zV5Wdw2kz5MUfAVlhqaH_mFfE578t-1Gd6o7Q8BtJ4IwEF2mDsp5iw-TWpunlJqsqnqfY3Cyl727yadPQR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18567-2026.md",
+      "sha256_md": "0895110eb39dca6cefad2e0f10d7abcf2b924b254a6f3337849085ac519597b3",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18567-de-23-de-novembro-de-2026",
+        "sha256_fonte": "516e9ee5a6d0aa70a5de1e40a2adec9151124f5c2c9051b66b95b6edd306efe2",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3799479,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 169411662 do Diário Oficial da Cidade",
+              "sha256": "20938746306d11d6db98ee6d1f6e0f93ff141fa04431b6fe9a96aa86c43e68da",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ni4tQPi-x0JIHtmnFUdFlzc6pTcaRDqv9mZHjgkYLuGsEhhgk0N3UaQN-cq6yXDWun7iuMwZxUaXDMxg3_5oGKtNmBoWoadweG4Y7s63_C9x0TGVUJ6g1tqlfHNyiRvL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18576-2026.md",
+      "sha256_md": "b9d5c0b49f6d79b0151621663f94872585d9fc839b70450353c5fa7ed4b43853",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18576-de-25-de-novembro-de-2026",
+        "sha256_fonte": "d47b98251793daf39f6c10d7fe9368e1085c060ae24816dcfa7719ae487a2ac5",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 689367,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 169411516 do Diário Oficial da Cidade",
+              "sha256": "42ee0baade5c66aa321754e922edab84791792548a2ab29a8d75939c3ec45bc3",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tG-z_m2eHSxSYN7gDnCBknv8TLwuMprQ9-uL5BKkhDNV1x8rVsy1KCFutqyNZn-jnWlENIIUpUirqeGdZ595FP58UX9q_p9W_wnZ9RK6yLaBljICklLOtz4Uw8tdYx-U"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18583-2026.md",
+      "sha256_md": "4bab89efd68de650b5e47ee78c92e71fe5ec69794e55e9e67473df8e35600675",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18583-de-1-de-dezembro-de-2026",
+        "sha256_fonte": "0108fbc2b12b9b21d0b65df59d94e59e97c5ec662a32719ce95b679a41e2a330",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 2962270,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 169890710 do Diário Oficial da Cidade",
+              "sha256": "330efc67d03f488303fcd1bf108f43bf726ef5027be32727704f1f4e99f410f2",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Mh9OiCjH0YGkFb3KYLAPSGMpBqp8pkwFElj3m3lNI2m36_YS2rbBRyXZJML-gFX67yDoLmZWeQtJ8KY-3QDxCJAJlZ1ArsmwWHZzHdcEwH87sGwffLjidX5qB8tTADuS"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64005-2025.md",
+      "sha256_md": "6ccaa90f7d11ed6312d2e6aa90d7a85351a0ccc1e19185b55cdfdd261128e0dc",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64005-de-9-de-janeiro-de-2025",
+        "sha256_fonte": "5db80cbe84999139f6f79d01b4ca36c453b09d9f5eb75e25950d60e211022858",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 133402,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos_I__II_e_III___Calendario_2025___6013.2024_0007607_8.pdf",
+              "sha256": "f575f977c78a87725a3c585fc0cac4c4b25f4032c5d5cae95de78ebc8d0af010",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-64005-de-9-de-janeiro-de-2025/anexo/67ee99d04559b4a3bd885c68/Anexos_I__II_e_III___Calendario_2025___6013.2024_0007607_8.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64017-2025.md",
+      "sha256_md": "ab034c4e7176f0f1157fc861f846559a62a5d33bda0a299a28013643eacfbe79",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64017-de-29-de-janeiro-de-2025",
+        "sha256_fonte": "0e354051aa2bb9e27f58f4b32fd812d3b609382387f27d878438bfd4c2ef757a",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 40003,
+              "motivo": "o arquivo é página HTML, não PDF",
+              "nome": "documento nº 119302751 do Diário Oficial da Cidade",
+              "sha256": "39b7adc5694028df732a9201586011b3f6a84d32e0dd873e659434c68aa1142c",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UgzA6Cial1FdMxemZjbQQlDSIIZd_RNBz3k00h2dV7aDKi15DHyvPOgkc2Wm28DgTwjMatrKJvuDAUr1_c0TBNTwVbFVcbFNqi1gEn4uWNXLYeVTshNBGPfuVqijRDuL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64018-2025.md",
+      "sha256_md": "2285d7af9110485bcae2ba0e5a55b1d7e23239ed687788d14f309200c3ce3b97",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64018-de-30-de-janeiro-de-2025",
+        "sha256_fonte": "56d2b608ab0259212767de64dbcc27a1f44d0339e62cf4ae3b90f0a9af911253",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 1123,
+              "formato": "image/png",
+              "sha256": "46028b992d3b6b88aaa82cfe962867ecbdbe914831751b54e9264faf2fa06f0b"
+            },
+            {
+              "bytes": 2045,
+              "formato": "image/png",
+              "sha256": "461aba341803457fa1ebad5e6a5f6fa660c7fa5406668fcc2b4651271d05a598"
+            },
+            {
+              "bytes": 1927,
+              "formato": "image/png",
+              "sha256": "006d1a02d32fb219d153fd9b577ce241649c1aeec58980019cac330fa959cdff"
+            },
+            {
+              "bytes": 2058,
+              "formato": "image/png",
+              "sha256": "9c83832f96a6753228f8e52641744d21a8a276dbd27b3fc47158b41e3f930898"
+            },
+            {
+              "bytes": 1870,
+              "formato": "image/png",
+              "sha256": "7834b6b180ebe98ccc221d94def59562187b8d6dd7f988231ed13a2018f1773e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64472-2025.md",
+      "sha256_md": "8760803738addd5947662f9a4b52553072272e8457fdd1db5eea6d95248a41f5",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64472-de-11-de-agosto-de-2025",
+        "sha256_fonte": "59541a40321550be0c57a5ad96502f749ccaa2e7eb2ca3110bcd7342c06e32e1",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 654584,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 130181562 do Diário Oficial da Cidade",
+              "sha256": "48df4b9b14e3338bdaf075786631fea438397f65e2b95cc2960d261d040c65ea",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?e7mUpEcIc8u7kKsPR9X2aZ2RRo6tsbZbjU0GJCg1PsyfDNE7xEbg8F_ZvNT9ZaQASqJaNlwbSx0EsvoENUCRdPgesaEm-6p_civPiKwVrXnyxFYp28eSXMFQ6AaTXSQe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64610-2025.md",
+      "sha256_md": "acb08e5664cd447ac961186d1eb5eb4b41cc5482bc2cbd2de1edbda729148d16",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64610-de-3-de-outubro-de-2025",
+        "sha256_fonte": "c0c3801225a2b8d8731fdf18f902b684e6f1667d8571d0a2c704d05ecdee19bc",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 623974,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 142150817 do Diário Oficial da Cidade",
+              "sha256": "8aab37864ec678432cb03f962b435712360925966c7e46f37ce1c9213d635f21",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a4LyLxgh_YB6lbi8t4sn-gezEAESuu9eEIOSTUm20Y5hrBc8QMJapwzde6DnEKH7Dp0pUpxYwh6Zo2j1YN0Hs4fR-sf3QaJVQfmDxI4SsTcGhhW4f1huGxvXNoCQAKo2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64698-2025.md",
+      "sha256_md": "bd6a01638d77b0326305fe1810ae4d270c0bf1dcefe6f61ef8157d8754c1c5fb",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64698-de-7-de-novembro-de-2025",
+        "sha256_fonte": "d1870663a7bcbe3d097763dbb5f18be776603c2c2e2d602cbdeafa1c2b7b6809",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 20461813,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 145795622 do Diário Oficial da Cidade",
+              "sha256": "6ba6a6e9185b9fe2218b60d3c16931b1cd06f96b1ee27ab17c4cc4711b7ede49",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-ZxGgVFeHq-hCzCRzSnHPOKln1viRN-IMJL8DGsj4bBg_55IUsuCpF9KSW_f4J95Eo459tewGQF946KWxujwaXCeIcUxr9ma9oFtQK6lgH5tp3-NYEb4zgCbQcpvI5Zl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64750-2025.md",
+      "sha256_md": "80e63c72f14443f9d2765c48b09c3fb989e39f3d5b2990d89a772879dd537a74",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64750-de-27-de-novembro-de-2025",
+        "sha256_fonte": "ed91e7b598d6d321710609cdc42738a67721401488f60ec684a51e777d9ed5b1",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1201146,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 144925775 do Diário Oficial da Cidade",
+              "sha256": "1e5b6dd869356f892ab6ef7fab9fe249a6857aa2dcf7440cb42d7e90d2b0f2e1",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_xPbRGdMeI4jgq0jIXKeGy23ElDGuScyiCVlwUU64HrgopdAa5uEEz_AbkrcUWO-uP0ZlijuLDratGoNA_aXc52SsTR9FeZ9jRCrYIQZYZh8c5qmGCve_i_PttRVTibn"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64779-2025.md",
+      "sha256_md": "cb58985fd7199a4bbd2a2edae641bb5dd5684b30568063b68f5be2bd50df46a4",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64779-de-2-de-dezembro-de-2025",
+        "sha256_fonte": "b63fa4b8156b156c57d52240c0eff77bd928cfe2f54bbcb73f420407f2c0cf56",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 728900,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 145200797 do Diário Oficial da Cidade",
+              "sha256": "cf7cd9096aed66882f3727cc8bf64420af3b7618a837922642a8f73c686183a6",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZEEY6hDkzaODygKBQBpnM9AooCHpp1MoOIjLwyWYWjVAn6Y9bQWTEbqy_Y41hm0pzYZi-2kv2vJ9A8Jy6nCnAHP6CZlt4qmLD5IKIDk44izijTZEJtjmBYhfDiUrXbNB"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64862-2025.md",
+      "sha256_md": "a9ec97d2acbd30f396d9d1c4c4e1b46bfe2e13e9e9fa7bdac4dd7b28fd364fb3",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64862-de-22-de-dezembro-de-2025",
+        "sha256_fonte": "dd7d531fdbdb046a79e4467764810c0d84ba62a5264393ceb10e655e5231a29e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 166693,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 148061891 do Diário Oficial da Cidade",
+              "sha256": "cac32f8b664c37b39396ecf74009995429d6f506fa6a205fa2583beec8b256dc",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3uBUhPuh668FDIcO6Byd94yZn1I656GIErGlNaFTx6jVCR6EffX2x5ksIgAlahyWL6Rwsa8lKzBF1eZvijxjTAzLTuoX2cXpsq5PLfIvppxHo3JMR3OLLp2QOTPBFLl2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2026/decreto-64913-2026.md",
+      "sha256_md": "4a9441015822dc0dea732b3c181fa39ab84d722a09ffc3af07d4e8992d889ec1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-64913-de-26-de-janeiro-de-2026",
+        "sha256_fonte": "ba11f28523f4f3089e633007fe2b160c20355bd4dde17b17dba51045820682e8",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 56131,
+              "formato": "image/png",
+              "sha256": "3e2423d9faeef64e426bc0974d5dc52c0ae72f14c5b0522f8fd585175bc45e80"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18229-2025.md",
+      "sha256_md": "10967af2a27d71ebf9c7ac3769cb797e314a795ed4d1717550d65dcd8a08f709",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18229-de-16-de-janeiro-de-2025",
+        "sha256_fonte": "c46a251e7acec773a262ef4f4f952bae45d763955897f4fab000674ed30e87cf",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 7108986,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 117974994 do Diário Oficial da Cidade",
+              "sha256": "f2293a72b0da7c03a9570e0310781a0883ac69cc089c6975cc241e20b22946ab",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Aa4p1OJtUDBrqS_9AOK2slCUbxDCPumpquExZeIl3bwU4ibTnvjqgfo06wnFwagFlfkwJFOJDLUBwu3UGopaRSuSfUcAj2hF5wc7hqBogU40Q4wQm2DQmXKCS_3mBriw"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18235-2025.md",
+      "sha256_md": "15be6249793865a2fe8d10a7fe53bd56ea590c52bbffbf7c58439dc4627f965b",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18235-de-8-de-maio-de-2025",
+        "sha256_fonte": "2b7953c2a25cd09702ded74dc06d4ce40ac0a95d29ea79a5a834ac9358f3a2ee",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 149500,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos I a IV da Lei nº 18.235.pdf",
+              "sha256": "b63c47447e4fc374899c5ec46dd3ab3140a897e83150eaa9324b6d6dc0e902fc",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18235-de-8-de-maio-de-2025/anexo/681e3af20ce8950b8cc617df/Anexos I a IV da Lei nº 18.235.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18281-2025.md",
+      "sha256_md": "026f52cdf5ee36d16c6a7256f50afc423aa2957aa770cdda9f2805298f185a4e",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18281-de-1-de-julho-de-2025",
+        "sha256_fonte": "4ba1e3c6d3b9ad5e4f8d3e19c45554572bc05ada1a565938770826885a044370",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 988693,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 128507984 do Diário Oficial da Cidade",
+              "sha256": "a5efbee50021878740d9fb17a03ce94ad98f29858284c1e4698fb042cc41291a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QzZkkTj6JCnuUjD3lv5VGkAC2yVDKZuuVkiCSh-IXh0Ps3F3NHqc-F0IrT_wvJJnQDIA5QxEL6_RoCl9nhCXGhtmxUec_bDD92ePdleHuYB63Cl8l2sMjke01HFXRyr1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18282-2025.md",
+      "sha256_md": "4644da355668a806389a47259c92bda772903c8550da209e89638bdbdc39cee8",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18282-de-1-de-julho-de-2025",
+        "sha256_fonte": "697742a0ddd6c5de07fc3196b3fdcb97663d78ac0509adfaab877b08cfbeb07e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 408612,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 128507936 do Diário Oficial da Cidade",
+              "sha256": "f43360bd90f1ee7faa007c9e539ab74a44f59484ca0766ccb36706e11b5d3030",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?mYOr4P8czUwn5hyfimjURRA2ybnDwID_prEy0keIDvH1zBFOZrjQ-e9pR1nNyt3m_7_ESfuNg4ue7MiqFvkSngzcY5TawaX8NiawsWZVUuKFjdr7XwKpo5o2jLpxar80"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18286-2025.md",
+      "sha256_md": "fb4d75bbe1b4cad62b53b3587a5cb6b17ac4ddaba65b930cf20496e0663f8286",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18286-de-22-de-julho-de-2025",
+        "sha256_fonte": "00aef9efb9190d8038e4e79e1566c951826dc503d8d81b80255853e517b49581",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3009661,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 129728023 do Diário Oficial da Cidade",
+              "sha256": "d722c8ab989638caec4d575dcd68bd9bd90140eb93e3fabf59517e51b38ee946",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wQyvyT4Tra3ruTGujM-8jrN3TpGX18Saxcar6JQIPeFjQBKgHhN71n80T3gdp18HbUqG46AWs7zgJC_8nhKS1txKE4gSXcGQtEi43EHbvznC1vaJ-6coarMEskRI2_PD"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18298-2025.md",
+      "sha256_md": "5506541e8ee56efc18f30a7b7b9b72730665be0ddeeda0a56a3ed0e0d8e4312f",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18298-de-17-de-setembro-de-2025",
+        "sha256_fonte": "1980e9d8e558856d973e93f78cd98f90fdd52d62fed39a95b5b235208a99020b",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 6680494,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 142568520 do Diário Oficial da Cidade",
+              "sha256": "5631510098ad02fbc8b19b43df5bbe954bab1c44f1ba6261bd2f12830f366a7a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ezUKjOWKw_yYLW9uOaAFnt2sHEtm3IqIGvHFQ_DwpAG3JABeqbqCsaqgwFhRpvRpeenMbvt0KCqvo5RNIh3-OYZ70zFDHrDuMuF0jYKwWQ7ZLiFTR-0aRG0wXfNXiTzV"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18316-2025.md",
+      "sha256_md": "8dd39636bf7f91190edae4492d622d99e0e8ad1ecec542a3ff1583df3515aeab",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18316-de-6-de-outubro-de-2025",
+        "sha256_fonte": "f1e7bcedffbfc8efa2a4afb8e650fcfd75851cd53510f6b2327617e9e50707cc",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1075030,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 143851615 do Diário Oficial da Cidade",
+              "sha256": "5ffdbfb06f013b306eaef951a957aa5e93704d1d10256ef1273ae0840c5ec7f6",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?1FjYzXBYs5x9ynssv8llNShtJ8UxS1VT1OURWYDFDkbMVlB9QBrhi1rx7d3YCJg0gVoP1zMIQ7n5TshYN9Tk_zm31CRoJJTmgnn1BRU-jkiF2JqOwZOM7LsdJfSIOsIw"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18376-2025.md",
+      "sha256_md": "f64bbaef80cb4325b10f07c606fce5032336c232f2f91fbb390a29b7672ff888",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18376-de-29-de-dezembro-de-2025",
+        "sha256_fonte": "060a052149dcda716445e2a28d0ee38ac534872c22272dc6d47e1f8945dc6edc",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1587789,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 148555049 do Diário Oficial da Cidade",
+              "sha256": "8d2c2090372eecff63c660562b2c50654b7abef09524ca5a206abb56c2607372",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2l-2wwsixT8KdgUJGw7DNt_ioPGDO60SvFdsO_XlT_HPUTcTcRWJOnDiSMhkKl51OVkpJPbTLm65qczgGT2z__XFAIMMkXzjSZNKwZ6cYoeejRfGqQSBhf1SwDEFSbgY"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18377-2025.md",
+      "sha256_md": "7aca556c98b93e1e262b02fbe6644e94b9c38dbf5e1d2dafeb9d80518ccb127d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18377-de-29-de-dezembro-de-2025",
+        "sha256_fonte": "5341e6983cbe29f691746ae13e9f2003c72571bceb29d96f5861959dbb00ff3e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1303002,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 148557724 do Diário Oficial da Cidade",
+              "sha256": "a67d59a9c0c70e63cdf5295b3b8e257373106ede0521fd48b03933e5e9e4e7aa",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?q_3Rs-P9xG0XG_5wQFmxIpVPnIHwnEh3wG10JEjTXcwh1SMQ9sX4nxaej7kW2VfzP4CX0zIuhwjudSXVQG67mNzuc9RUVNfsiv_AQkMCZE3u1Iw8XkER0g0BCWXlUz85"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63368-2024.md",
+      "sha256_md": "580c088ecb8d3849af712b28f8b99c118fdbf02b89dc78b4835b991a2eb08aeb",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63368-de-23-de-abril-de-2024",
+        "sha256_fonte": "444d9c065078fb1e2787b309de6246e8488c79c0d8faf9b88342ef21af5591ca",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 18210222,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 102005326 do Diário Oficial da Cidade",
+              "sha256": "079fcbe44133bf9f2886c13724a9c98b84fb00868b111843db92956ebeb13dfa",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Vzy3qypwOrb6KkLoFW784p7QUGYQKwM-JBxxv1ypJe5xL2sFzhenmeJKd9gGL_qrvY2mpXcd2tWLdwq1BYPAhDl2sLocI4KldLb1FYNVSfuVDtqPeHW7XGl8sW0vUI5W"
+            },
+            {
+              "bytes": 18210222,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Mapa anexo do Decreto 63.368_2024.pdf",
+              "sha256": "079fcbe44133bf9f2886c13724a9c98b84fb00868b111843db92956ebeb13dfa",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-63368-de-23-de-abril-de-2024/anexo/66292b771411925bfd98bc85/Mapa anexo do Decreto 63.368_2024.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63423-2024.md",
+      "sha256_md": "aa582cbba689859dd65e781631258cc2fe31b69c0ca710e5826b8253b28ad447",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63423-de-21-de-maio-de-2024",
+        "sha256_fonte": "ec6fe0336825fd7456ba7c4fa084e04417f48a6613976fc4bd0cc76376e470ed",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 78989771,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 103744715 do Diário Oficial da Cidade",
+              "sha256": "fef698e090a2b00866a8398350a2fc570c288c9aa30d9c635b2b92ea0bc74aa2",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?iAyDjHaHWaFqfWg8-xtxw6bmfeotBLKn1gZze4QBUPvIhfkITUKEH6yiIxklq5Y03jd44xws2Q9s-OI06jg7o95ywzxT7FNFFxpYbnCT_xL7hN2b1X1KzON5Ht_X9HRO"
+            },
+            {
+              "bytes": 6273744,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 103744739 do Diário Oficial da Cidade",
+              "sha256": "a6b5832e630142b01b6e5a03021cf038cd27f95349f0a4226ea10c5d6c2ef501",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JU4LQanzzXngQ92iyiWlTycgMpMb3lH-KGzQBGF5y5UebEnfIhUWWXNAaihbdWLyVBa08P4VfccVHKklt9aGi3YJ200sgLv-KM4z4IBXRCkXE7iPk2myb0XLw-N_-SKt"
+            },
+            {
+              "bytes": 78989771,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_I___SaoPaulo_Carta_Geotecnica_Final_27032024.pdf",
+              "sha256": "fef698e090a2b00866a8398350a2fc570c288c9aa30d9c635b2b92ea0bc74aa2",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-63423-de-21-de-maio-de-2024/anexo/664e1cb31411924fe954d936/ANEXO_I___SaoPaulo_Carta_Geotecnica_Final_27032024.pdf"
+            },
+            {
+              "bytes": 6273744,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_II___Guia_Utilizacao_CGAU_MSP_v3_.pdf",
+              "sha256": "a6b5832e630142b01b6e5a03021cf038cd27f95349f0a4226ea10c5d6c2ef501",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-63423-de-21-de-maio-de-2024/anexo/664e1cb41411924fe954da66/ANEXO_II___Guia_Utilizacao_CGAU_MSP_v3_.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63425-2024.md",
+      "sha256_md": "8d94f1a5b93b0df5c41b2620a4f03343ea65d65f8d949ee8cc77dc6394d35dd9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63425-de-23-de-maio-de-2024",
+        "sha256_fonte": "106973d2a3ae7504d306b461ec91604b3087864568d554347a0c96ad77f72e74",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 238093,
+              "formato": "image/png",
+              "sha256": "cef15c801affbfa7a41b21e55f50be2205b963eea282c1cbd229f951e8b4f838"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63494-2024.md",
+      "sha256_md": "d47c251c3b253829a21bfa0d06755008049f2440876292eed2b1aea2f80c1b38",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63494-de-12-de-junho-de-2024",
+        "sha256_fonte": "b8b87d15696b65ec48193748baeb45610634b384bb824b6d23aa87ccd0d1702e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 867917,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 103645346 do Diário Oficial da Cidade",
+              "sha256": "56f56904bcfdaf3c3884e4ab5765006db5e1a9d5c9ab0cfceb944d7ba6e657bc",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2bAvzJjXxkAv3D5bTv0JX93mnzZjG-DcSCHxuSNT-LcXzFnVm16QsnrYGmypw72uTNMEAFIMqkBlnkWOJ2sJMka27bqYcKrpMI6LLoy4Auxq_44tKGT5X3v6aW8xdhAQ"
+            },
+            {
+              "bytes": 867917,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "DECRETO_Reconhece_Complexo_da_Regiao_das_Clinicas__MAPA____6068.2024_0004295_5.pdf",
+              "sha256": "56f56904bcfdaf3c3884e4ab5765006db5e1a9d5c9ab0cfceb944d7ba6e657bc",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-63494-de-12-de-junho-de-2024/anexo/666b070e14119258ff9b54df/DECRETO_Reconhece_Complexo_da_Regiao_das_Clinicas__MAPA____6068.2024_0004295_5.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63697-2024.md",
+      "sha256_md": "c9077addff5ba111f1b1ded6baf0b86dcf69f29b0b9c3812c5e3c56163f9fbab",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63697-de-27-de-agosto-de-2024",
+        "sha256_fonte": "4916591fe11d1e49fcc97fa70774a11b768eb165a7d619542399f17bdf8a86f4",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 151467,
+              "formato": "image/jpeg",
+              "sha256": "4d5702c3353ec4d9b8a45ed2d0ef7b1364aee8d4b700757213637d0f144288e8"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63698-2024.md",
+      "sha256_md": "9deff7270a40d823833453f57256fb600a003376ee8cb84f9ae8733a9c59253a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63698-de-27-de-agosto-de-2024",
+        "sha256_fonte": "dfd8f193040b0cf63a488136e21cb2bc34228a2cd67458d67af8d9b415a822b4",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 2527789,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo_Unico___Consolidacao_das_Leis_Tributarias.pdf",
+              "sha256": "ced5dea5cc703eafef76a863041cf6218777ed541777885abb86a62ea974641f",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-63698-de-27-de-agosto-de-2024/anexo/6abfbd66532d9baf4b25dd99/Anexo_Unico___Consolidacao_das_Leis_Tributarias.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63745-2024.md",
+      "sha256_md": "4f112db1ab7ec43f4570f0d215e5c7398b44365c6a645bfc11e7783fd19133ef",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63745-de-12-de-setembro-de-2024",
+        "sha256_fonte": "b49380656b9fe478df557ed99e654ce7deca20f27de50bfc8890a21152eaf22c",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 208098,
+              "formato": "image/png",
+              "sha256": "6b039d8919290834af1ba9d53c294ab6cdf7ec32195bc36b02ad4f0a037d260c"
+            },
+            {
+              "bytes": 56131,
+              "formato": "image/png",
+              "sha256": "3e2423d9faeef64e426bc0974d5dc52c0ae72f14c5b0522f8fd585175bc45e80"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2024/decreto-63884-2024.md",
+      "sha256_md": "15f058225a4f0b3546b2c3126bbd59fd338f0705829eb41484b79244136f200a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63884-de-15-de-novembro-de-2024",
+        "sha256_fonte": "ffcc0940594311f483cd2dd21ff49ecb2328ebb9d4f4c3a9aa9dd661be02ad4d",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 224044,
+              "formato": "image/png",
+              "sha256": "b5cd1813bb1edb130120b4930890ef4d8aeb8111e9a8e5101a5d3f3226b3e5f0"
+            },
+            {
+              "bytes": 293874,
+              "formato": "image/png",
+              "sha256": "891622a0624f31d3fe11d3e707f76d992f938222bfb92d0061ae9cd39d2cb84f"
+            },
+            {
+              "bytes": 285506,
+              "formato": "image/png",
+              "sha256": "0d84ab80d0a00891dded703689ffab719b18de647a8937e1ac8610a9cb8b4516"
+            },
+            {
+              "bytes": 301074,
+              "formato": "image/png",
+              "sha256": "2a260394ee840cae7c8fcf02a6c4ec0e4bdcbc722bfc437dfc8706f49e917a00"
+            },
+            {
+              "bytes": 107835,
+              "formato": "image/png",
+              "sha256": "f9a4c39840d7ab0e0296d873c2f409bf8bc6a9548d2314e95f8161d009acce1b"
+            },
+            {
+              "bytes": 101769,
+              "formato": "image/png",
+              "sha256": "3abf20e7401643ee08272eb68c38cf5858b91cec97aa073d627194ffb8007959"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18079-2024.md",
+      "sha256_md": "38a900d87cfbbb02e7f172f4a55f1c30942b97edc03a9bc95806ffd521f44df0",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18079-de-11-de-janeiro-de-2024",
+        "sha256_fonte": "2e38b115a00782037b83fba1f5219c0d8836db65bf849a6e80941ff60a0132e4",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 101819752,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 096600811 do Diário Oficial da Cidade",
+              "sha256": "f03e0ce873e4cc617b41b511fc2ecc937a520190694317a5cf1cad89721c17d6",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wTTqxIQPF4V7UvwafiQUL-8MEN2OucopCKUELYCc17LoFx4QmwRPXggPraHBlajKOGKqV2KqGev7VIHwDplLzh7JTV5QgN7jJqQnYcPw2DwfDewfnGOJtKryXVf2WgfO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18081-2024.md",
+      "sha256_md": "c48a5bbecd6d3e0c1d0dc02d0383dc71397d8cfb8392b1505869d9cc39c2b536",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18081-de-19-de-janeiro-de-2023",
+        "sha256_fonte": "c86755f06be3cf5da899aef05ef6bdb35b932e525f6bf9f454d2573454f32b47",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 93526940,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 101695339 do Diário Oficial da Cidade",
+              "sha256": "7a75def420450928e1b20147012d6398c53fd0d2b8cb1cee1a47dc3816c65a81",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?COd9VV97dEn-IgBVD0xCH79WarVOhV2Y0XBYpY5VjyqgkCuvi-nbPCeuPKNM_PczlWTjOvU8QErgd4bZsP2N1I4K4mcoFK9vVByO0nswqJCzu3xxlAQGasJ1M1szUlvE"
+            },
+            {
+              "bytes": 14395495,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 097088664 do Diário Oficial da Cidade",
+              "sha256": "6e84af14122fb3ed83780a424775b095efacd24b6a9b96c47cea0ec4060f5799",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wTTqxIQPF4V7UvwafiQUL-8MEN2OucopCKUELYCc17JOuMApptqwMYklVbpQlyK7ePlZqey8SXsucIe3RaiuPxkR4gF13YDFHD6IAZOLuwHskgSp3hI8GIPMwGDJNzNl"
+            },
+            {
+              "bytes": 14395495,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "MAPA da Lei nº 18081_2024.pdf",
+              "sha256": "6e84af14122fb3ed83780a424775b095efacd24b6a9b96c47cea0ec4060f5799",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18081-de-19-de-janeiro-de-2023/anexo/69e12e69d76d0bac3df4e012/MAPA da Lei nº 18081_2024.pdf"
+            },
+            {
+              "bytes": 93526940,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Mapa_1___Perimetros_das_Zonas_exceto_ZEPEC.pdf",
+              "sha256": "7a75def420450928e1b20147012d6398c53fd0d2b8cb1cee1a47dc3816c65a81",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18081-de-19-de-janeiro-de-2023/anexo/69e12e69d76d0bac3df4e052/Mapa_1___Perimetros_das_Zonas_exceto_ZEPEC.pdf"
+            },
+            {
+              "bytes": 31984883,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "MAPA_39924_POS_VETOS (1).pdf",
+              "sha256": "d0f3a1606b4f86efc01c194b047956cc41aba95d3876d892f10a175491d4b63e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18081-de-19-de-janeiro-de-2023/anexo/69e12e6ad76d0bac3df4e1ba/MAPA_39924_POS_VETOS (1).pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18173-2024.md",
+      "sha256_md": "8c5aef106bb6465b9da66ec938f541086b217aecc96df85ecaa5e5b813c9a378",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18173-de-25-de-julho-de-2024",
+        "sha256_fonte": "d6969003b3c44fe6894dfca8da76be038a3b08059632e3697df71d2bd802b339",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3074436,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 107392793 do Diário Oficial da Cidade",
+              "sha256": "08003ec11f552b180f5a1ac86878264740de3a5407c0af189bed5b547f2e318a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0492i30CF0GIWZ8z4m-UWZo1RLtw18VTDphFa9GWSDPqgQ1b-H1T7XN6cQs_aYNQNZKlxdx5qVq-dkjGQusuhGtckwiTb2K5-eovUr2ktnmSGKqfxkSvuub15mOwEKow"
+            },
+            {
+              "bytes": 3074436,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos_do_PL_247_2024___LDO.pdf",
+              "sha256": "08003ec11f552b180f5a1ac86878264740de3a5407c0af189bed5b547f2e318a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18173-de-25-de-julho-de-2024/anexo/66a797c01411923f021c8407/Anexos_do_PL_247_2024___LDO.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18174-2024.md",
+      "sha256_md": "7314ac593f0b77cdcbdccefb1b59adc584b9161e16ea72fc90ca8e0dff1e720e",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18174-de-25-de-julho-de-2024",
+        "sha256_fonte": "c23b9a73805bfa59822b3f06c18ac6253b91bb4a7509dcbabb08d7aadafa7d4b",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1455339,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 107499198 do Diário Oficial da Cidade",
+              "sha256": "7e3d4a0289f3e66abca45b99153c0d3e6fb2875a1be15ba2074ec1585e94e00e",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KFI2jnXiaqOJWijYA8dUXLfBGDLQpCVljr98i85U9kCAeyeHqzgX6Qh_YXaNzA-kloMNyl6gKGHCy4zGV3DZm-H6N7D1ZPYVjfMWoT-lRdnHJIoV0OMGH3E2DPxYCsPu"
+            },
+            {
+              "bytes": 1455339,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXOS_PL_400_2024___MAPA.pdf",
+              "sha256": "7e3d4a0289f3e66abca45b99153c0d3e6fb2875a1be15ba2074ec1585e94e00e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18174-de-25-de-julho-de-2024/anexo/68efabed6f549fa5782119a2/ANEXOS_PL_400_2024___MAPA.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18175-2024.md",
+      "sha256_md": "7a3ae93a226c51ee79e200cb533a734955b4f198e0c3f5d1d342cb284668b116",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18175-de-25-de-julho-de-2024",
+        "sha256_fonte": "ef359f988d87649f52b90e88b830efd23ac982e90881cd804f40fff78dab3fb7",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 63169,
+              "formato": "image/jpeg",
+              "sha256": "88e1d0366587a11f31c38dcc5f5ee647951d48db56a211b0af4df37bf525c2ad"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18176-2024.md",
+      "sha256_md": "e52fac6e2d7eab7ca0bf4bc5437d3ae86df2848899f09faf0a7ea02c619bc8ac",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18176-de-25-de-julho-de-2024",
+        "sha256_fonte": "32dbd1629012a45bec947ad034a6fbd1692a57adf3ac1142163a1ed285a5591b",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 1209800,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 107502596 do Diário Oficial da Cidade",
+              "sha256": "f2c84f3590e1f0ab97b6f14b7ca026f855d7a0394ea4927c616f93d01eb3f044",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QwT59NcsPj1VhwZFDG0naXk3qjsGxOVo4q9RtyQdsGUWZWTdnueGGUkdyjtHXFtKxxSW0-0awEPwxRMsVm2cfYyfwQKOGKztsIH5s95vazss79_hycWBfjpYG8LgLJ2Z"
+            },
+            {
+              "bytes": 3107370,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "PL_200_2024___Mapas.pdf",
+              "sha256": "f9b3cbb71a00b664a15c8b22274aed7a6f0f10f30d6d32babd50c93e0043c8a5",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18176-de-25-de-julho-de-2024/anexo/68e52da070b0dd0b2d999567/PL_200_2024___Mapas.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18177-2024.md",
+      "sha256_md": "b3b69f4cc74f5256f516962f29d299173cc4d1029060db99e6aee17ec0bb7a92",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18177-de-25-de-julho-de-2024",
+        "sha256_fonte": "c70ae7c65d5c7e8759307ab066bcd6af793d9e229b3b6642a103245ff8086297",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 31984883,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 107504305 do Diário Oficial da Cidade",
+              "sha256": "d0f3a1606b4f86efc01c194b047956cc41aba95d3876d892f10a175491d4b63e",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Hpk0A71knl6xjp6I5gLiI3OUaAihMppcAN_fb2ol4z9FTJ00Y7adJ1Soo08CmQlOqjB-IbPUPhssIlyQOlCDO8MjiQSIWRoKTJ7xl29ujEf2VLF-rpS-l4J4zkjuQrZP"
+            },
+            {
+              "bytes": 31984883,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "MAPA_39924_POS_VETOS.pdf",
+              "sha256": "d0f3a1606b4f86efc01c194b047956cc41aba95d3876d892f10a175491d4b63e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18177-de-25-de-julho-de-2024/anexo/69e12efd7e219d9af3f4dd87/MAPA_39924_POS_VETOS.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18178-2024.md",
+      "sha256_md": "fe6a19698d19659c9394c63f521d9139f379a0e3b10cdc04bbc59b2ae9bc2fdf",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18178-de-25-de-julho-de-2024",
+        "sha256_fonte": "eb1ac685bbaf44d4b35d44aa440ff3bd18b377c85e96ab4770bb3d9adb9c6d81",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 5424298,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 107503758 do Diário Oficial da Cidade",
+              "sha256": "265905e4682ec363fd2b1549eec8eb7a8d6e8f37f4c74402294d4720e0f18b7a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JtlLBNHe7Ofcq_t3z78FwfWAGUVea-VCasy3i7hK5u2qLhYYVBbmtt-nCiQMEGSi34xb6cCDyQCigbMVCNNsuCR9wgHNMlbazfcyh0kLBlcWPwwvx3Bk67f-8gQgNNd6"
+            },
+            {
+              "bytes": 5424298,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "PL_444_2024__Mapas__Anexo_I_.pdf",
+              "sha256": "265905e4682ec363fd2b1549eec8eb7a8d6e8f37f4c74402294d4720e0f18b7a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18178-de-25-de-julho-de-2024/anexo/66a7d3fa1411923f031c8a1a/PL_444_2024__Mapas__Anexo_I_.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18209-2024.md",
+      "sha256_md": "9e5de144d87d011ac3f189417917b697bf55a64b8b9b4f93c8be4a8f0ad04a4a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18209-de-20-de-dezembro-de-2024",
+        "sha256_fonte": "69f1656c866be4a7639274cf55fcaed3349da99e64dc1573be9a18060a0a6ad9",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 56721189,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 116833653 do Diário Oficial da Cidade",
+              "sha256": "33f2bf137f43c2d8104e4c529056a9475bcc060c2ffa020f0fec9190177cdff4",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B7gkhk-8WJa7pmB5gAyqy6ytD7VmDhXfPiLZJA6LR6hnQ3d_UIZfxe_l0B4VtbVov-0qR7LfETfkfU1oiCkS2G6XQK8173ZDfJQN29ppUN_NvJDcxQZUDv8SEr8a0lUi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18211-2024.md",
+      "sha256_md": "c8bc8cde5dcafd13daae7d7c122215c2a59c7fd7b218109722eabc77f8d4ec6d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18211-de-27-de-dezembro-de-2024",
+        "sha256_fonte": "aa074b508d858358b5fe29b36d335c620a1736e01c1051824a605eeb96569090",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 17101719,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 116910897 do Diário Oficial da Cidade",
+              "sha256": "0018474dbbfcd3c17ea93986717cab8c825ada14a7c175925aae4eb8f36c48c9",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DV5OiijHW64ulbW-F06yK_66r-NWpc-wCihkh1wWK5GQOv0SmRtTcWN7Z3osQXQ7wHRQ1cxClw6QsWr8Id7O69DbqJLGXL_1q1z_eNnqfQ1FIUWCQSIulmMOsbQc_f2E"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18220-2024.md",
+      "sha256_md": "8b67abdba949fe9247eae7d9d7b4a744e02bb5081d17e8d20927fd217bbc4924",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18220-de-27-de-dezembro-de-2024",
+        "sha256_fonte": "993b67560ddc3e136311331ca94a2706d84c258a2f94c159aee060c44ebbf422",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 4198172,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 117119617 do Diário Oficial da Cidade",
+              "sha256": "332b29b80e80fb106b28b4c6ea552a6b18e34e97f7541b5b5d36680a2d9ffe77",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JC4j8QjGtEZ_yKDMXM8hsRt6tCEFI4xZRFV-bfxX5ogA5JpZKXrYLy2YiZOuZgWJvPP9pWSQtJMnp-yd_bbdSzs-4ZuVDkJirrjiYr2rbiCFscUOb1VFXed7iqxZvocb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18222-2024.md",
+      "sha256_md": "47acfa041aa951ebf9613df6b03f2188ef891586e7e4797763d95cd351093436",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18222-de-27-de-dezembro-de-2024",
+        "sha256_fonte": "54b5b775b9c9f7407b9fc456f50d26c8294624373f311a0d852823fe2bfa4779",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 49606065,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 117121727 do Diário Oficial da Cidade",
+              "sha256": "056b617666827881baf17002347c9774303c5bbc26315dc624e0ec91971b997c",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kGnsxwMBOkzkRjpP3S4kAVa--xCS8_QPkoliriWvZdORp1cC2vDKx-x-H9gnC0TlWPeUGTVqStzUytSbOiifnbpz1Lwpf2C7WvQkhIBWNJE6GEi3AvGCG6fZgiKIejJE"
+            },
+            {
+              "bytes": 93449430,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 117121822 do Diário Oficial da Cidade",
+              "sha256": "3fb8ad941796f3cb2b7fc6769f58075f16b64fc873d1f484c4c9b7b436bf5723",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?xbr1A5Phx05FbQwkusxp8YjcvwGv4cOMOmrffK3LfvZdQacJB40Nj9M9Onj3WKPVNG66Gf9GsMThRT3v5MidyLFTIEqhVWR9FOvbei-7InHzGvYJk_SgbG6mB6YIpNgQ"
+            },
+            {
+              "bytes": 866661,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 117121768 do Diário Oficial da Cidade",
+              "sha256": "9a13e9f9114c9b5b6dcac2ea14bfbb66c2bb25dc474993074e87777ab73aff5c",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6cnZu1uD7sPKmJNcJCiW2XLjiP_y8RXsLaKfMvqgKOC4oOGyUkECGzhUF7ibZP6yiomhsbSdQm88B3OIwaQKdaQmcaXnJSuQbMhyPRyXJ_VooHnlOPnZBehn1FtVkhmP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2023/decreto-62610-2023.md",
+      "sha256_md": "cf60db51056bef4b6dc5f11404e9cf2bba7e6233f2c6cc91584748e754babefd",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-62610-de-28-de-julho-de-2023",
+        "sha256_fonte": "1bca92a142b7e7b2ecc854328a1a934b4b48e326056e669edcd968f39750f16c",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 21373958,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 087167940 do Diário Oficial da Cidade",
+              "sha256": "74b832bf834226aa4b76712612ec059c169e327e53cf71ac0316af9f6730a32a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdlvh4SbYHWqvK0OR5h__EP20qI7fshp54_g-wximf9_Xi8_nbf9xyljoezzPYmJJpRaWFOCEJ7NdM30Vu3i-Aks"
+            },
+            {
+              "bytes": 21373958,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_PLANO_MUNICIPAL_RURAL.pdf",
+              "sha256": "74b832bf834226aa4b76712612ec059c169e327e53cf71ac0316af9f6730a32a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-62610-de-28-de-julho-de-2023/anexo/64c7bb9b1411924e3a79373e/ANEXO_PLANO_MUNICIPAL_RURAL.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2023/decreto-63076-2023.md",
+      "sha256_md": "3cc9f336971c3f42a2200193dada691888e692ae4f959f164ff4c824b1483df1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-63076-de-22-de-dezembro-de-2023",
+        "sha256_fonte": "ba3e15029cade9556c802c6aa6261ec44c04cb2533a29cc8153e92c830449bec",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 238093,
+              "formato": "image/png",
+              "sha256": "cef15c801affbfa7a41b21e55f50be2205b963eea282c1cbd229f951e8b4f838"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17939-2023.md",
+      "sha256_md": "2b6c66fb2864dafbcaf6ff209e4384f716f0b6316846cb33a6d0bb80fa448693",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17939-de-4-de-maio-de-2023",
+        "sha256_fonte": "80ec88be26259e059eb62771b0f3b7cbf5a0c410a9b66bf39286587436fa2e66",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 666470,
+              "formato": "image/png",
+              "sha256": "225fad33b4a482224cfdd8ddd6cd86efd3042317d08a5b33a2c1228f546b3608"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17965-2023.md",
+      "sha256_md": "2668405fa4c6660f5d5b95c7464dd74528607d5c027d9bce10a15a25e75121b8",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17965-de-19-de-junho-de-2023",
+        "sha256_fonte": "32207c76a96d159cb00d1c06072912a20ef5811594e3c89871757afe677fed3b",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 23214789,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 084978104 do Diário Oficial da Cidade",
+              "sha256": "63664379d276d399217c94e999fa2302b2dc264c15f244199373cfafb9bee6a7",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdmcoSZynfuA_XYBgYEXY3aMfUpB02YtsUOPIwRebA6sSls_Ci9vUaHKFdOW1FTrE-WgSSvHI0a8_UEkcFVcOtlc"
+            },
+            {
+              "bytes": 31414116,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 084978555 do Diário Oficial da Cidade",
+              "sha256": "3c9efb85582e957feb27f0fc50f67cc01e0b8772e096a481aee3d19d36209efe",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdkrvDUFYqQ-68iL1makXs2URGdSJ9MJjYAebzMJ6vXLtWWdiUsz8zQJ7UQOunwbmD8L0DRh7dJR6IMKArXG5mrI"
+            },
+            {
+              "bytes": 23214789,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Lei nº 17.965_2023 - Mapas_1_a_8.pdf",
+              "sha256": "63664379d276d399217c94e999fa2302b2dc264c15f244199373cfafb9bee6a7",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17965-de-19-de-junho-de-2023/anexo/689b58675557c2d72279dd30/Lei nº 17.965_2023 - Mapas_1_a_8.pdf"
+            },
+            {
+              "bytes": 31414116,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Lei nº 17.965_2023 - Plantas_1_a_26.pdf",
+              "sha256": "3c9efb85582e957feb27f0fc50f67cc01e0b8772e096a481aee3d19d36209efe",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17965-de-19-de-junho-de-2023/anexo/689b58675557c2d72279dd96/Lei nº 17.965_2023 - Plantas_1_a_26.pdf"
+            },
+            {
+              "bytes": 5424298,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "PL_444_2024__Mapas__Anexo_I_.pdf",
+              "sha256": "265905e4682ec363fd2b1549eec8eb7a8d6e8f37f4c74402294d4720e0f18b7a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17965-de-19-de-junho-de-2023/anexo/689b58675557c2d72279de1d/PL_444_2024__Mapas__Anexo_I_.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17968-2023.md",
+      "sha256_md": "e66e24514d691742444d52522a282a133468dd76646d614b69ff2c0742cd00a1",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17968-de-20-de-junho-de-2023",
+        "sha256_fonte": "1c831b4b4e1d57e8689e07d1109d77fde2e2ccb5deb1894636d710827040d887",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 911202,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_1___PL_428_19_PIU_VL.pdf",
+              "sha256": "5a0cbf6ced628fa61e9ce5fccbb0957dc774b9599dd29659e2ca48aff9be52e1",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17968-de-20-de-junho-de-2023/anexo/650afaa914119221fe1f6edc/ANEXO_1___PL_428_19_PIU_VL.pdf"
+            },
+            {
+              "bytes": 180871,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_2___PL_428_19_PIU_VL.pdf",
+              "sha256": "3b1fd1872f95eebdde0c73fe4d551c6acc420a214b7bda311bf6cf92fc096bc0",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17968-de-20-de-junho-de-2023/anexo/650afaa914119221fe1f6ee1/ANEXO_2___PL_428_19_PIU_VL.pdf"
+            },
+            {
+              "bytes": 4442378,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos_3_a_7___PL_428_19.pdf",
+              "sha256": "440eae041864ed0a09bf3ca05caff84cc807a0f4f03d523065aa5c5ff64a3a9e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17968-de-20-de-junho-de-2023/anexo/650afaaa14119221fe1f6ee3/Anexos_3_a_7___PL_428_19.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17975-2023.md",
+      "sha256_md": "004735b635f318c883d5f04e955a423979899158965cede11d4131511611bc90",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17975-de-8-de-julho-de-2023",
+        "sha256_fonte": "b5c54a26ad5f09f7152b428f00675d7f7ace7dc8cc15a60b0b1276fcdcb88dd6",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 269389,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086180394 do Diário Oficial da Cidade",
+              "sha256": "3e4f612c289a3b9c34a0c909a7b601f5f1dd844c9489ee4eb24b3b85e5354198",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdlZjmTqMLQWFOyWHiOybJRVcHHSfw_mL5AkSiTxXgxCsFp1DR4tPjkI5f2BlF7LU5ks7d5AwUuFX9XtWHztpmhh"
+            },
+            {
+              "bytes": 190356253,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086180403 do Diário Oficial da Cidade",
+              "sha256": "95c1023e41cfab7c1dc8037a6a7ff795e5650dc71d8ea065bc5bfdf93b8d186d",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdldH4hni2oy8TaHRZn_RScJl3tKP7lMtwFn_lzknc9I3XR3TQoMecRxWswtrsK617Bqlyw38tM2QBGmKnAz40DI"
+            },
+            {
+              "bytes": 23605681,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086180421 do Diário Oficial da Cidade",
+              "sha256": "fef7c84fb7571cd8d1ec1daad321ca10da08819d39bbfc0930bd93b089e00cf2",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdnkB2zA6kWKG4xuoG8t_xMkzoMqKdnSA5Gnr1kPfpcUXns9aFewRauxCSwrsDaOi4jy1K4KXjSOXgAzguYkxQeg"
+            },
+            {
+              "bytes": 22051131,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086180426 do Diário Oficial da Cidade",
+              "sha256": "5b6ea0221e535a8bdba8f47177fbb2f389f70dc473a6d9e7afb630d54075d757",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdmcsXNoSvqJxDr475d4Wnuxmlf8teNbdVL0-4hniDYbojkaXiz-dnkA6owdf10F9ATj0aFgA8a70N_IqKco5peY"
+            },
+            {
+              "bytes": 413320,
+              "motivo": "camada textual sem mapa de caracteres",
+              "nome": "documento nº 086180437 do Diário Oficial da Cidade",
+              "sha256": "91555413b604fc8884c5681e80c7ee1c4916b9c43fe505cfb214ee6d8ae26b79",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdmWz4L-GJXxXZJFWwgsVgQd-6qdglyN3vflAbQwjM7QzMECp447Uioix6XvdfnlUUW4KAfmNZbOz5fDg3OZ1oXU"
+            },
+            {
+              "bytes": 33158438,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086180449 do Diário Oficial da Cidade",
+              "sha256": "1407dae7f177af3e228be0f2f39648b4a6a629a0832c34b2ce0268b5eb316903",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdmrfSmrrHgtKfktsQt1zfm2mlq_fGbD6R00VTu2swzG8AkaY6WnWQm4FmvHm_ykvCeNwOcEdYLYPisPpA7fVCKv"
+            },
+            {
+              "bytes": 269389,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_1___PL_127_2023_.pdf",
+              "sha256": "3e4f612c289a3b9c34a0c909a7b601f5f1dd844c9489ee4eb24b3b85e5354198",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202b1411924b24fe4c2b/ANEXO_1___PL_127_2023_.pdf"
+            },
+            {
+              "bytes": 148474,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_3__PL_127_2023.pdf",
+              "sha256": "1bcf0c75b6e02083865b9a8961e3392c93ee0f5d9e2dca4bf78e05aaf276f27a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202b1411924b24fe4c31/ANEXO_3__PL_127_2023.pdf"
+            },
+            {
+              "bytes": 23605681,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_4____PL_127_2023.pdf",
+              "sha256": "fef7c84fb7571cd8d1ec1daad321ca10da08819d39bbfc0930bd93b089e00cf2",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202c1411924b24fe4c33/ANEXO_4____PL_127_2023.pdf"
+            },
+            {
+              "bytes": 22051131,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_5____PL_127_2023.pdf",
+              "sha256": "5b6ea0221e535a8bdba8f47177fbb2f389f70dc473a6d9e7afb630d54075d757",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202c1411924b24fe4c8f/ANEXO_5____PL_127_2023.pdf"
+            },
+            {
+              "bytes": 413320,
+              "motivo": "camada textual sem mapa de caracteres",
+              "nome": "ANEXO_6____PL_127_2023.pdf",
+              "sha256": "91555413b604fc8884c5681e80c7ee1c4916b9c43fe505cfb214ee6d8ae26b79",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202c1411924b24fe4ce5/ANEXO_6____PL_127_2023.pdf"
+            },
+            {
+              "bytes": 33158438,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "ANEXO_7____PL_127_2023.pdf",
+              "sha256": "1407dae7f177af3e228be0f2f39648b4a6a629a0832c34b2ce0268b5eb316903",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17975-de-8-de-julho-de-2023/anexo/65b0202c1411924b24fe4ce8/ANEXO_7____PL_127_2023.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17976-2023.md",
+      "sha256_md": "ad61a530f19009871b43e24ad42b7ae82c5a0f9e0fdb50993ad3baf5f14201b2",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17976-de-18-de-julho-de-2023",
+        "sha256_fonte": "1b5f45d26b29e320f893fb8c6b42cdb3174fb1622b695f2eb8fc795993e765f7",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3403026,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 086599495 do Diário Oficial da Cidade",
+              "sha256": "fa69ddd29de31b923fa75fc6f69223384ad062f7eecbc1e6e22ca715c84b459a",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kHdgtACkKWJxjOVDE7BkQy24RK_w0WYcDMI4xNfLbdmAz4MHDT1bxPYANd8rgns6AvObaHoWuUTMh0MSNw2ui5ypvb3jUIMXglBk1gjQbF4fbaJ4S73135dUiw9_uO16"
+            },
+            {
+              "bytes": 3403026,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos I, II e III da Lei nº 17.976_2023.pdf",
+              "sha256": "fa69ddd29de31b923fa75fc6f69223384ad062f7eecbc1e6e22ca715c84b459a",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17976-de-18-de-julho-de-2023/anexo/64b7e5391411927e895ed52f/Anexos I, II e III da Lei nº 17.976_2023.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-17997-2023.md",
+      "sha256_md": "0732c4201ae2a737891eea958bca5ed65b5c68f5e0839350e07eb7ed2738c57f",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17997-de-28-de-setembro-de-2023",
+        "sha256_fonte": "4d3a575ce0e11b3d2d79a1853bbf75cfadd9589c632460073c0e59b745768edb",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 4332890,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos I a IV da Lei.pdf",
+              "sha256": "80c391957a7bb27001a130b27069dc01fe31377acb6f0233086bbb27df67e11d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17997-de-28-de-setembro-de-2023/anexo/657746fa1411927cdf9cb498/Anexos I a IV da Lei.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-18062-2023.md",
+      "sha256_md": "6555ca8dd40987522ae94e66fd6314313330345cf8a05d7a6b03d0b5ed3c66ff",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18062-de-28-de-dezembro-de-2023",
+        "sha256_fonte": "76b1a3f06a9094dd528b3e9c4e0f92921b1bafeb7af9e24164d7467492b33b17",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 17284987,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 095979025 do Diário Oficial da Cidade",
+              "sha256": "d87d11914f7a70efbc8d7e67dc8edc2809c716ee782167b33b4923816dbd188b",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wTTqxIQPF4V7UvwafiQUL-8MEN2OucopCKUELYCc17IhxHNfDQUCrWEuejXu-ZCrDFj--EHIFrmhKDDP7EBLkxyayoAGIlC-kFATYMYCSr-srdWGOcFBHJgYrr6_134C"
+            },
+            {
+              "bytes": 17284987,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I - Área Pública a ser Desafetada - Lei n° 18.062_2023.pdf",
+              "sha256": "d87d11914f7a70efbc8d7e67dc8edc2809c716ee782167b33b4923816dbd188b",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-18062-de-28-de-dezembro-de-2023/anexo/678a47cffb8989168220e7fb/Anexo I - Área Pública a ser Desafetada - Lei n° 18.062_2023.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2023/lei-18065-2023.md",
+      "sha256_md": "a17138c62bc8ce659a17183d852579ddce95f9e6bfa920300e173cb60798770a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-18065-de-28-de-dezembro-de-2023",
+        "sha256_fonte": "449023e04432e2887e3ea355cba646a2348b2736d88bc9f7e97ecf78c80a546f",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 226348,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "documento nº 096063050 do Diário Oficial da Cidade",
+              "sha256": "26246b6b46b552947f75bb10249ac7037753fb26469289d4bdc4fe7a4340a969",
+              "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wTTqxIQPF4V7UvwafiQUL-8MEN2OucopCKUELYCc17IVxF6aM0KlrLFlqEEDkWvpLKlIkDffF089tl1vTzq2iRcESuBgBaXB4C1sOEzosGQaCKCAsJQrmjfknXQHqbKz"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/paulinia/leis-ordinarias/2016/lei-ordinaria-3504-2016-dom-1185.md",
+      "sha256_md": "34bec612663542d22f6dcd90d5c06828585a5922ff9ee774009f201ac49f557a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 71 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/278",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 71,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 1408
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61127-2022.md",
+      "sha256_md": "3570ca2d2ceca75f70d0e1f96147a3bce6875a93dcee2247739945300d440fa5",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61127-de-9-de-marco-de-2022",
+        "sha256_fonte": "77e94d96867a7f9822c2f5134d1e2e8dc58227ae441f70da2a6a22acba5319a5",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 194133,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Tabela - Item 13 - Subitem 13.7 - Decreto nº 61.127_2022.pdf",
+              "sha256": "b875ce78aa86d70532546c5fa87e23cdd4d987b9f4fb22764e8e4074a93363cd",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61127-de-9-de-marco-de-2022/anexo/6229fd1f1411926d8a6ae32d/Tabela - Item 13 - Subitem 13.7 - Decreto nº 61.127_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61636-2022.md",
+      "sha256_md": "af5a7febfba924ba769f7d365c12b8c8136e3729545da8808f6d27e55f2c848a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61636-de-2-de-agosto-de-2022",
+        "sha256_fonte": "c5e3375b4daa1adefb152e7f5313ed77e1879dd4f91cb2a52b75934e0d746af1",
+        "regra": "scripts/baixar_legislacao_sp.py: a imagem no corpo não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "imagens": [
+            {
+              "bytes": 151467,
+              "formato": "image/jpeg",
+              "sha256": "4d5702c3353ec4d9b8a45ed2d0ef7b1364aee8d4b700757213637d0f144288e8"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61706-2022.md",
+      "sha256_md": "af20378b7b95611b9265456db8c839f20d9cfd250cf8dd5e3dd30d0ea548fbb3",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61706-de-17-de-agosto-de-2022",
+        "sha256_fonte": "241099d590f0157679c0b1df7dbb4b4a01fa217e381fd1674c19f216f6facf0d",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 709377,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I - Decreto nº 61.706_2022.pdf",
+              "sha256": "4141aa44907c781109bad3b108a519fbdf749579f183686a1cc41821f2474496",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61706-de-17-de-agosto-de-2022/anexo/64a845be14119248c5a5b08c/Anexo I - Decreto nº 61.706_2022.pdf"
+            },
+            {
+              "bytes": 670791,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo V - Decreto nº 61.706_2022.pdf",
+              "sha256": "0c08d5f74eb71d1737697fbce9592efdd354bb17731ec47cf9d0835d851f800b",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61706-de-17-de-agosto-de-2022/anexo/64a845be14119248c5a5b096/Anexo V - Decreto nº 61.706_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61731-2022.md",
+      "sha256_md": "dd528f5fe78c20c5bb812e65579e43a0d0d9f486b63a7d0b5a51fabd2e006ab8",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61731-de-26-de-agosto-de-2022",
+        "sha256_fonte": "1f7315591dc155dd5ae99afc7165f035e6f2c45e5bf93ceb40509c8ec868e9d5",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 3116774,
+              "motivo": "o arquivo é documento em ZIP do Office ou do LibreOffice, não PDF",
+              "nome": "Anexos I a V - Decreto nº 61.731_2022.xlsx",
+              "sha256": "6d1d7b0241889265288b7ad245951f649ce48bd8de4c0d2a28edd00f705cfdd0",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61731-de-26-de-agosto-de-2022/anexo/6642168d1411923fd552f728/Anexos I a V - Decreto nº 61.731_2022.xlsx"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61732-2022.md",
+      "sha256_md": "c486331275c4ded3b87db6fe0b12154f7f0b823cbf94f0b776982e14d6aabd00",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61732-de-26-de-agosto-de-2022",
+        "sha256_fonte": "b747940f981c17e98122f6d22d064ef129e590162d82bf071de6d423d2cd6df0",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 55842,
+              "motivo": "o arquivo é documento em ZIP do Office ou do LibreOffice, não PDF",
+              "nome": "Anexos I a IV - Decreto nº 61.732_2022.xlsx",
+              "sha256": "f723bcc3ea1e5d179307947ad19e1597409903ae0a48febdf243084643a899a4",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61732-de-26-de-agosto-de-2022/anexo/630e18181411924fe9cc32d9/Anexos I a IV - Decreto nº 61.732_2022.xlsx"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61738-2022.md",
+      "sha256_md": "def6ceeb82453b43fc5e73dfc8dc2c02426bc6956528f683773029f4ea6ce3a1",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61738-de-29-de-agosto-de-2022",
+        "sha256_fonte": "903ea16ddd9ea7750e6b29accd617d1f9c71fc9f5fb9c53a63ce21803aad3cd1",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 279067,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I - Decreto nº 61.738_2022.pdf",
+              "sha256": "57345f619d9a17ecd0b52f7abda2f0707dc430f8eaf76ef261bd82a64e8f57fb",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61738-de-29-de-agosto-de-2022/anexo/630df0961411924fe7cc2f0c/Anexo I - Decreto nº 61.738_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61810-2022.md",
+      "sha256_md": "4a6628a0934a26b0b28da927c21d4ca34c77a1984e1051d3b94de3159b8efb76",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61810-de-14-de-setembro-de-2022",
+        "sha256_fonte": "ba56f1b9036534e1eb9d184efe88b30c729efa8a19481b622a687505f2adccbb",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 5307740,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo Único - Decreto nº 61.810_2022.pdf",
+              "sha256": "c1ab5171761daa5bc0358fb3341d21d44da1a509a2c47e5cf9c3e9a829291c90",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61810-de-14-de-setembro-de-2022/anexo/66cf6da54418433bc1bc96b0/Anexo Único - Decreto nº 61.810_2022.pdf"
+            },
+            {
+              "bytes": 2273899,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo Único - Decreto nº 62.137_2022.pdf",
+              "sha256": "bedce2c54adf1b1ac1455daf0054f33c026f4570794e0f7fff3143b6eefc4130",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61810-de-14-de-setembro-de-2022/anexo/66cf6da54418433bc1bc96c6/Anexo Único - Decreto nº 62.137_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-61819-2022.md",
+      "sha256_md": "4548105a929f4e07c171678788b0fe467d929711f1d99d57dd8ced1b759a8365",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-61819-de-15-de-setembro-de-2022",
+        "sha256_fonte": "00578fa35117fdb08b3676dd0ab23f27ad0c4a5dcad9fcf748445df423e5f630",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 162616,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo Único integrante do Decreto n° 61.819, de 15 de setembro de 2022.pdf",
+              "sha256": "69d0522564efe2f4efbabcaeb98f239bb7fe54d0696d5d7159b813eae84ef037",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-61819-de-15-de-setembro-de-2022/anexo/632897c81411924fe9cc367c/Anexo Único integrante do Decreto n° 61.819, de 15 de setembro de 2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2022/decreto-62137-2022.md",
+      "sha256_md": "5b18472ccd2a78cb34abb85831414724c1c41891db6c30efac0e65c24d9b9aa9",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-62137-de-29-de-dezembro-de-2022",
+        "sha256_fonte": "501c552bedd5727f86195b5195d6ed0ab4da009b8aafc69a243ed8665f6eaa1f",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 2273899,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo Único - Decreto nº 62.137_2022.pdf",
+              "sha256": "bedce2c54adf1b1ac1455daf0054f33c026f4570794e0f7fff3143b6eefc4130",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-62137-de-29-de-dezembro-de-2022/anexo/63af2d6614119226e0e75102/Anexo Único - Decreto nº 62.137_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17733-2022.md",
+      "sha256_md": "c193e96cd33afcdd45a8d6c9897c3e7610039c0e8673268ce390e337b5a70b40",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17733-de-11-de-janeiro-de-2022",
+        "sha256_fonte": "b7670749155d8e5e8b498ba9c6d017eb5056d39ca494a72d4afab9a3138b112a",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 528442,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos da Lei nº 17.733_2022.pdf",
+              "sha256": "53dddad01a29bb9a72e26bfe320a15f30ae2bac23bcdb0fa41a0bbf048ea64f4",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17733-de-11-de-janeiro-de-2022/anexo/65c638301411922efece07b9/Anexos da Lei nº 17.733_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17735-2022.md",
+      "sha256_md": "c074b098829977f55c7ecaffd4a2f0f3defc883a32ec994336a7463659b3382b",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que a página do Catálogo de Legislação Municipal não traz no texto nem em arquivo.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17735-de-11-de-janeiro-de-2022",
+        "sha256_fonte": "034e8cd8b82bda7ef9a4693bb8981297b39bb375b4a556f1f1c57401aa530b09",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "remissoes": [
+            "Anexo Único desta Lei"
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17812-2022.md",
+      "sha256_md": "78d3b46a69743949e40b1233b6256599d50d54ed2f1422d429ccdbe8ef1924f5",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17812-de-9-de-junho-de-2022",
+        "sha256_fonte": "d1ce8823f1c2a4d32fb108e2eea0f45c100370fdcfd16884b199a6519a19ea9f",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 514885,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Tabela A e B do anexo II.pdf",
+              "sha256": "4d1002c6e12c2a7baed7293512d73e0b56bc957c7d0c1adc0fef1612b3718293",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17812-de-9-de-junho-de-2022/anexo/6a590d1e0540d516daa7a149/Tabela A e B do anexo II.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17813-2022.md",
+      "sha256_md": "7653f760b7390bf888468d265fc836df99991cf38e07f3340f98d7b4edf6c877",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17813-de-10-de-junho-de-2022",
+        "sha256_fonte": "f0aed6e101b36ce72309e7403f23de55a2eca22a0a8538a78ec7241547212e34",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 407136,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I - Lei nº 17.813_2022.pdf",
+              "sha256": "7325e199285a9daa64d0f74f5ba0622e3e46da7b2afe15b43536e3e3c98b19d6",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17813-de-10-de-junho-de-2022/anexo/62b3437314119210006dde22/Anexo I - Lei nº 17.813_2022.pdf"
+            },
+            {
+              "bytes": 563715,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II - Lei nº 17.813_2022.pdf",
+              "sha256": "d4bd026c0e0f593023b4ceed1c310eb873ada54f8d5b7b76558772c5718b7f60",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17813-de-10-de-junho-de-2022/anexo/62b3437314119210006dde25/Anexo II - Lei nº 17.813_2022.pdf"
+            },
+            {
+              "bytes": 257760,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo III - Lei nº 17.813_2022.pdf",
+              "sha256": "e9a69069bb6d969d7c5fd21572ed7e3c9884f9ad63177fdf71f5fee4b2c32787",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17813-de-10-de-junho-de-2022/anexo/62b3437314119210006dde29/Anexo III - Lei nº 17.813_2022.pdf"
+            },
+            {
+              "bytes": 329911,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo IV - Lei nº 17.813_2022.pdf",
+              "sha256": "5e980efafa5fb44333c5cfb8f48b7813970e08740719badb47bcb976a5a5306e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17813-de-10-de-junho-de-2022/anexo/62b3437314119210006dde2b/Anexo IV - Lei nº 17.813_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17835-2022.md",
+      "sha256_md": "7a5282967bd6e409ec35b4cc9ba86e20f2de55d34aed7fbdfdd9254ba98f3ce2",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17835-de-11-de-julho-de-2022",
+        "sha256_fonte": "8ec6636d3d6d28ff1dd45a9b7d71ad729a9fbb2e82ac2f2d2de89316c2dcb6f0",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 105927,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo da Lei nº 17.835_2022.pdf",
+              "sha256": "d187c2d1e5aaf2c133200fd33b55d38bba43de73e3d73ee0c0413d1870534216",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17835-de-11-de-julho-de-2022/anexo/62cecd4a1411921e66641116/Anexo da Lei nº 17.835_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17839-2022.md",
+      "sha256_md": "645a908702fd3e36515ceaa65489c72154c70d587dad5e3861913c05098e9462",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17839-de-20-de-julho-de-2022",
+        "sha256_fonte": "aa203453b15f383ab486fea6af8dd428a7edbc53632feaccbcc15add4e5be162",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 848859,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I da Lei nº 17.839_2022 - Riscos fiscais.pdf",
+              "sha256": "1f41d1f4af52f9a8defdf65cd82683ca0bf6cc7874a712e5f96c9c3ae534fba1",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17839-de-20-de-julho-de-2022/anexo/63c6b6d314119226dfe75879/Anexo I da Lei nº 17.839_2022 - Riscos fiscais.pdf"
+            },
+            {
+              "bytes": 3231473,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II da Lei nº 17.839_2022 - Metas fiscais.pdf",
+              "sha256": "4cfc696902049dd8fd903f39358f9f12d119985350863282a1ec9653faa3891b",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17839-de-20-de-julho-de-2022/anexo/63c6b6d314119226dfe7587e/Anexo II da Lei nº 17.839_2022 - Metas fiscais.pdf"
+            },
+            {
+              "bytes": 357315,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo III da Lei nº 17.839_2022 - Metas e prioridades.pdf",
+              "sha256": "4c717ac1b698f176d032aa0ff350d2c9b50d86a7e1421d95bdc0cf1e85bc3dda",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17839-de-20-de-julho-de-2022/anexo/63c6b6d314119226dfe7588c/Anexo III da Lei nº 17.839_2022 - Metas e prioridades.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17841-2022.md",
+      "sha256_md": "95f5a862497ebce4a620ec5567a97ca9fa02da685c1cb363cf98de251db32c52",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17841-de-19-de-agosto-de-2022",
+        "sha256_fonte": "212b8de6b5a767e022494edea6c7d1a29b9bbe8e6d16eb0793581dfff9e377d8",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 2962270,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos da LEI Nº 18.583, DE 1º DE DEZEMBRO DE 2026.pdf",
+              "sha256": "330efc67d03f488303fcd1bf108f43bf726ef5027be32727704f1f4e99f410f2",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17841-de-19-de-agosto-de-2022/anexo/6b1026b841b8357f5458ff52/Anexos da LEI Nº 18.583, DE 1º DE DEZEMBRO DE 2026.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17844-2022.md",
+      "sha256_md": "3819016653ffd8ad072303c9e08dbbc3b48dbd588537ec119ff50430b25fb908",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17844-de-14-de-setembro-de-2022",
+        "sha256_fonte": "60a301e0f0716a976fcc39aea3a26bcf2dbb6172643dce9c08fbffcbf5516198",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 41755249,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Mapas 1 a 9.pdf",
+              "sha256": "3d86640abd7380230576597b5b079eda185325221936c93ba6a0db20c77a4e5e",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17844-de-14-de-setembro-de-2022/anexo/6929970e30a79e518360c999/Mapas 1 a 9.pdf"
+            },
+            {
+              "bytes": 1409953,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "PLANTAS.pdf",
+              "sha256": "3a6ad105ad211959849b5822c9518c0eaba780fc29a10d35f96fde2fb310b0c8",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17844-de-14-de-setembro-de-2022/anexo/6929970e30a79e518360ca3f/PLANTAS.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17873-2022.md",
+      "sha256_md": "23b3ab1e14eba246e6e76636a5d812c7250351eecf7fc7071025e822a667a72e",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17873-de-28-de-dezembro-de-2022",
+        "sha256_fonte": "81845d798dde973ac7a3aaa1d61b8ecc44e736b5db8c9e19d87c6f4b1c35f8be",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 559277,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo - Lei nº 17.873_2022.pdf",
+              "sha256": "9f1d17fbb59d8b8d80dc7e7d85c17f79dda86d9a5c6a0e3ac84ed2a2f0a33ab4",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17873-de-28-de-dezembro-de-2022/anexo/63ad966614119226dfe75589/Anexo - Lei nº 17.873_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/decretos/2021/decreto-60972-2021.md",
+      "sha256_md": "6c04a3d020dde2906c3a7728ab6bd0f99b63b72b69cedbc5164178fcb7e02ede",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/decreto-60972-de-30-de-dezembro-de-2021",
+        "sha256_fonte": "a3defe454fd67cba0b5dd42d7ea74600623c0e108a4590ffc31a5d7105e17532",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 194133,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Tabela - Item 13 - Subitem 13.7 - Decreto nº 61.127_2022.pdf",
+              "sha256": "b875ce78aa86d70532546c5fa87e23cdd4d987b9f4fb22764e8e4074a93363cd",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/decreto-60972-de-30-de-dezembro-de-2021/anexo/63aaed1514119226dfe754e2/Tabela - Item 13 - Subitem 13.7 - Decreto nº 61.127_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17552-2021.md",
+      "sha256_md": "b472b1d9a26a2ca0a5882786b6141b730b835b8944261b3c580ff81295a26563",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17552-de-18-de-janeiro-de-2021",
+        "sha256_fonte": "29c933c1ced5c3a5cdb9da64fed73de3b786457da82cc1d555376917500b6b0d",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 853526,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos da Lei nº 17.552_2021.pdf",
+              "sha256": "368b7cdd799da63e20178638cd8ae48a731e0d964d9344a9025c8dd9ba7be0df",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17552-de-18-de-janeiro-de-2021/anexo/62a64c6b14119210006ddc63/Anexos da Lei nº 17.552_2021.pdf"
+            },
+            {
+              "bytes": 563715,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II - Lei nº 17.813_2022.pdf",
+              "sha256": "d4bd026c0e0f593023b4ceed1c310eb873ada54f8d5b7b76558772c5718b7f60",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17552-de-18-de-janeiro-de-2021/anexo/62a64c6b14119210006ddc68/Anexo II - Lei nº 17.813_2022.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17590-2021.md",
+      "sha256_md": "bb2606892c5e0c84f638e561eafaaca07930c90f0b6f3a8fbdc05fed76c6ddee",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17590-de-4-de-agosto-de-2021",
+        "sha256_fonte": "ecba8345bcd4257ff9cf9d66932fd351264fff45696d66bb77fca7d23d47eb1a",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 12333749,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Plantas - Lei nº 17.590_2021.pdf",
+              "sha256": "980a29bfdf8bf109b792a49a56a2da7b4aa29e2bc5e65751393081880d29ea96",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17590-de-4-de-agosto-de-2021/anexo/610bdbef1411927057f6286d/Plantas - Lei nº 17.590_2021.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17595-2021.md",
+      "sha256_md": "89a61cb41fe873f5094bf8bdc0e5002358167889e0407cc195c4b174c8925482",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17595-de-10-de-agosto-de-2021",
+        "sha256_fonte": "1d74eab3c9a63b2006849b420117ea04ae895d3f20a95af8d13ac87318b01203",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 52337045,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "LDO 2021 - Anexos I a III(2).pdf",
+              "sha256": "a08b7f76c9f7e8f8f30d159c800ffe761dad566963a72b7dbe1d80949e9d1d99",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17595-de-10-de-agosto-de-2021/anexo/621393ec14119209b672b66d/LDO 2021 - Anexos I a III(2).pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17719-2021.md",
+      "sha256_md": "7de18f64bf630a3de53aeec322ccc52ca94003e9c556e61016cb58d36a8ec020",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17719-de-26-de-novembro-de-2021",
+        "sha256_fonte": "f3cc2f22b74f4b469be3447e345a86670ca37fff0b335f10b23333af2feb4d4b",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 7915438,
+              "motivo": "camada textual sem mapa de caracteres",
+              "nome": "Anexo II da Lei nº 17.719_2021.pdf",
+              "sha256": "73b050296fd180da9565fdc1ad9ba32b4676abcce7b24c25fc98083f5e72761c",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17719-de-26-de-novembro-de-2021/anexo/699f3b49005f59fb44848a02/Anexo II da Lei nº 17.719_2021.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17720-2021.md",
+      "sha256_md": "a5ef76f1ce697dfc3c984c0a4561da7af298bd9c6dc1f1a00e018c33154e3345",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17720-de-2-de-dezembro-de-2021",
+        "sha256_fonte": "0370f4ab2f6f59447334291f259f13831ab674e5ee8196fcc9e9987ed5c9bdc5",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 26732,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II da Lei nº 17.720_2021.pdf",
+              "sha256": "f72767f8e978304cbef86f6472bbd1e164364d80ac70166a111bc888c3864865",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17720-de-2-de-dezembro-de-2021/anexo/6499be7014119248c8a5a424/Anexo II da Lei nº 17.720_2021.pdf"
+            },
+            {
+              "bytes": 48646,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo III da Lei nº 17.720_2021.pdf",
+              "sha256": "15559dcabad4ab3a10cdb58d6ec31311d87e440750e532d4eefa8940ac4a5d23",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17720-de-2-de-dezembro-de-2021/anexo/6499be7014119248c8a5a42c/Anexo III da Lei nº 17.720_2021.pdf"
+            },
+            {
+              "bytes": 9586,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I da Lei nº 17.720_2021.pdf",
+              "sha256": "ad0bebeef6f27e55404f47e8b1a5d2f3fb678ccd3de51776a1fa0b0b7b30c749",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17720-de-2-de-dezembro-de-2021/anexo/6499be7014119248c8a5a42e/Anexo I da Lei nº 17.720_2021.pdf"
+            },
+            {
+              "bytes": 12491,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo IV da Lei nº 17.720_2021.pdf",
+              "sha256": "5b649fa1a178d5f192f96e05da077bd05e6035026be99e8d7aec529e7a7c952d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17720-de-2-de-dezembro-de-2021/anexo/6499be7014119248c8a5a430/Anexo IV da Lei nº 17.720_2021.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17721-2021.md",
+      "sha256_md": "ae6718983d54172cc724077643a100fcae4d8e1b24be2405d935a0decd3d171b",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17721-de-7-de-dezembro-de-2021",
+        "sha256_fonte": "ccc149d9a08d3ed0d27ba35ca0d5a0c3b279e53f36dc7fb2e0ffdde1c49868fd",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 294113,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo IV da Lei nº 17.721_2021.pdf",
+              "sha256": "6af32a32868801880c4a5304c5a5c626cb82106c621a9f7d666c1a46e2a2494c",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17721-de-7-de-dezembro-de-2021/anexo/657739f61411927cdc9cb481/Anexo IV da Lei nº 17.721_2021.pdf"
+            },
+            {
+              "bytes": 902160,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II da Lei nº 17.721_2021.pdf",
+              "sha256": "2d7ca7c0166c44194f7970dd44dd68167f6555b34882b78704d300bb24523623",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17721-de-7-de-dezembro-de-2021/anexo/657739f61411927cdc9cb484/Anexo II da Lei nº 17.721_2021.pdf"
+            },
+            {
+              "bytes": 1494884,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo III da Lei nº 17.721_2021.pdf",
+              "sha256": "5698b935ab34813f93058e916842c3b8450b6eb90b73050a5342504f221d8f38",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17721-de-7-de-dezembro-de-2021/anexo/657739f61411927cdc9cb490/Anexo III da Lei nº 17.721_2021.pdf"
+            },
+            {
+              "bytes": 266724,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo V da Lei nº 17.721_2021.pdf",
+              "sha256": "31084ba6a6eac6bb5bcf5614baacc9089783e306cbe68ddcf3502522a726c44f",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17721-de-7-de-dezembro-de-2021/anexo/657739f61411927cdc9cb497/Anexo V da Lei nº 17.721_2021.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17722-2021.md",
+      "sha256_md": "70988bc2339d7cf96e40acde118b36ef615007a8a90df8d0deb47a7f46b9f8a1",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17722-de-7-de-dezembro-de-2021",
+        "sha256_fonte": "f57619d0fbfacd6acaa576f2ab86fba88638708a11c7d2d0457bd6e0d3b6b8ad",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 93000,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo IV da Lei nº 17.722_2021.pdf",
+              "sha256": "9a00aeea448ae3ad5b343e41c98f38cb3ef629940304419d9d099d35bcab6b51",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17722-de-7-de-dezembro-de-2021/anexo/69c6c4db4446b32c52bbef62/Anexo IV da Lei nº 17.722_2021.pdf"
+            },
+            {
+              "bytes": 43587,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo I da Lei nº 17.722_2021.pdf",
+              "sha256": "9e93f5491d569b6fd23fd77050cda3f2b8b7a08381a227ec4a641612c9c271bd",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17722-de-7-de-dezembro-de-2021/anexo/69c6c4db4446b32c52bbef64/Anexo I da Lei nº 17.722_2021.pdf"
+            },
+            {
+              "bytes": 93632,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo V da Lei nº 17.722_2021.pdf",
+              "sha256": "3870d1c2c86b3576147f4585f2c52d7cc3efb7e4a3fe3f0797821510269f7efc",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17722-de-7-de-dezembro-de-2021/anexo/69c6c4db4446b32c52bbef66/Anexo V da Lei nº 17.722_2021.pdf"
+            },
+            {
+              "bytes": 66893,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo II da Lei nº 17.722_2021.pdf",
+              "sha256": "a161d5b6e427437ba6ede0ee6640956e10b25812a4f2b60fbbad4e85cbc6021d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17722-de-7-de-dezembro-de-2021/anexo/69c6c4db4446b32c52bbef68/Anexo II da Lei nº 17.722_2021.pdf"
+            },
+            {
+              "bytes": 64650,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexo III da Lei nº 17.722_2021.pdf",
+              "sha256": "f386062444c1d53f05fe1ab94a77016234f84ad3231a5c18b7ae6a4da19665a4",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17722-de-7-de-dezembro-de-2021/anexo/69c6c4db4446b32c52bbef6a/Anexo III da Lei nº 17.722_2021.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/SP/sao-paulo/leis-ordinarias/2021/lei-17728-2021.md",
+      "sha256_md": "5c968836ed95455dac63aa990aa77bf51b38bc6538c44f8c8cc1c70b4f6f92a2",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "municipais/SP/sao-paulo/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "e99db93b9f89346126a3a21c2b37f929ed3e8f81e1552e0fedae5474efe59505",
+        "fonte": "https://legislacao.prefeitura.sp.gov.br/lei-17728-de-27-de-dezembro-de-2021",
+        "sha256_fonte": "fac00b22c2db9b0c869768d33b0cd1293503452c07c796e809f4948490fa779e",
+        "regra": "scripts/baixar_legislacao_sp.py: o anexo sem transcrição fiel, ou ausente da página, não retém o ato; as demais travas valem",
+        "detectado_por": "coleta por scripts/baixar_legislacao_sp.py, 2026-12-03",
+        "trecho": {
+          "anexos": [
+            {
+              "bytes": 4849876,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Anexos I e II.pdf",
+              "sha256": "05cbaaa6b51c4a3691064f02e2724594936352bca12035e04c7d801b05f5509d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4e7141192368bbe6723/Anexos I e II.pdf"
+            },
+            {
+              "bytes": 4043529,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Audiências Públicas.pdf",
+              "sha256": "b7df66775d1ecf7e526716a42db8dbc35f8a6c2175d8d3b97557f79cedca7547",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4e7141192368bbe6737/Audiências Públicas.pdf"
+            },
+            {
+              "bytes": 11982391,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 1 - Demonstrativos Gerais.pdf",
+              "sha256": "b3a6455db9a86e6abaeb2201b04c406201255b2dd22288baf416ccff65609638",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4e7141192368bbe6748/Volume 1 - Demonstrativos Gerais.pdf"
+            },
+            {
+              "bytes": 18924517,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 2 - Legislação e Atribuição.pdf",
+              "sha256": "30480f6048a4c6db44136d22165a9acdd797c2cc26dbbaaedafad594bebf684d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4e8141192368bbe6777/Volume 2 - Legislação e Atribuição.pdf"
+            },
+            {
+              "bytes": 16210294,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 3 - Demonstrativos dos Órgãos.pdf",
+              "sha256": "65f43bd0c4c249e25c3e7920531a954df0c232b8fa7b4e7541a05dbc69de9246",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4e9141192368bbe67c1/Volume 3 - Demonstrativos dos Órgãos.pdf"
+            },
+            {
+              "bytes": 13602722,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 4 - Demonstrativos das Subprefeituras - v2.pdf",
+              "sha256": "d0811d58c9eb14a70efe4458f1148a596fc45bde54aea8b0f9d1d701455628f4",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4ea141192368bbe6801/Volume 4 - Demonstrativos das Subprefeituras - v2.pdf"
+            },
+            {
+              "bytes": 8768351,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 5 - Demonstrativos dos Fundos.pdf",
+              "sha256": "8ea640efaaa636881c986500cbd7afc5eb73bea088a8793dd35ba6e7c370e2cf",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4eb141192368bbe6837/Volume 5 - Demonstrativos dos Fundos.pdf"
+            },
+            {
+              "bytes": 5698788,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 6 - Demonstrativos das Autarquias, Fundações e Empresas.pdf",
+              "sha256": "f390dd0fa43c81228b4137419619005c9078557b9c386ab0d2db1d368449557d",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4eb141192368bbe685a/Volume 6 - Demonstrativos das Autarquias, Fundações e Empresas.pdf"
+            },
+            {
+              "bytes": 9491416,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 7 - Regionalização e Detalhamento das Ações.pdf",
+              "sha256": "f1a91e9e780de4abede176716e0c7fd244c9a323c026044730a106a4bfbc55d3",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4ec141192368bbe6871/Volume 7 - Regionalização e Detalhamento das Ações.pdf"
+            },
+            {
+              "bytes": 6649576,
+              "motivo": "PDF contém imagem que exige conferência visual",
+              "nome": "Volume 8 - Análise de viabilidade das propostas populares eleita .pdf",
+              "sha256": "3dc2409ab98b6975ae479ae8258c56f98129f608f1d8091a3d25b6f64a0b2570",
+              "url": "https://legislacao.prefeitura.sp.gov.br/leis/lei-17728-de-27-de-dezembro-de-2021/anexo/6266e4ec141192368bbe6897/Volume 8 - Análise de viabilidade das propostas populares eleita .pdf"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
