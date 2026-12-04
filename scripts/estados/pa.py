@@ -1,15 +1,18 @@
 """Pará — Banco de Leis da ALEPA (bancodeleis.alepa.pa.gov.br).
 
-Índice: listagem paginada index.php?p=N (10 por página, todos os tipos; o filtro por tipo limita a 50).
-Texto: PDF de cada norma (OCR quando escaneado).
+Índice: listagem paginada index.php?p=N (10 por página, todos os tipos; o filtro por tipo limita a 50), guardada em
+_indice/listagem. A linha sem arquivo vai para _falhas.jsonl.
+Texto: PDF ou Word de cada norma (OCR quando escaneado), guardado em _indice/arquivos.
 
 Uso: python3 scripts/estados/pa.py [N] [--refazer]
-     python3 scripts/estados/pa.py --datas [--aplica]   confere no texto a data dos atos publicados
+     python3 scripts/estados/pa.py --datas [--aplica]         confere no texto a data dos atos publicados
+     python3 scripts/estados/pa.py --substituidos [--aplica]  retira o ato cujo arquivo a ALEPA trocou por outro
 """
 import collections
 import datetime as dt
 import difflib
 import glob
+import gzip
 import html as htmllib
 import json
 import os
@@ -29,39 +32,69 @@ TIPOS = {
     # a listagem do Banco de Leis traz também estes dois, que ficavam de fora
     "Decreto Estadual": ("decretos", "Decreto", "dec"),
     "Decreto Legislativo": ("decretos-legislativos", "Decreto Legislativo", "dlg"),
+    "Resoluções": ("resolucoes", "Resolução", "res"),
 }
+FORA = {"Emendas Constitucionais Federais"}  # estão em federal/
 rede = Rede(rps=2, headers={"User-Agent": "Mozilla/5.0 (compatible; coletor/1.0)"})
-LINHA = re.compile(
-    r'class="td-num">Nº ([^<]*)<small>(\d*)</small>.*?class="badge[^"]*">([^<]+)<.*?'
-    r'class="td-ementa-txt"[^>]*>(.*?)</div>.*?href="(arquivos/[^"]+\.pdf)"',
-    re.S,
-)
+CELULAS = re.compile(
+    r'class="td-num">\s*Nº([^<]*)<small>([^<]*)</small>.*?class="badge[^"]*">([^<]+)<.*?class="td-ementa-txt"[^>]*>(.*?)</div>(.*)', re.S)
+
+
+def linhas(html):
+    """Os atos de uma página da listagem; `pdf` é o endereço do arquivo, vazio se a linha não o traz."""
+    tabela = html.partition('id="tbody-leis"')[2].partition("</tbody>")[0]
+    saida = []
+    for linha in re.findall(r"<tr>(.*?)</tr>", tabela, re.S):
+        numero, ano, tipo, ementa, resto = CELULAS.search(linha).groups()
+        arquivo = re.search(r'href="(arquivos/[^"]+)"', resto)
+        saida.append({"numero": " ".join(htmllib.unescape(numero).split()), "ano": ano.strip(), "tipo": htmllib.unescape(tipo).strip(),
+                      "pdf": arquivo[1] if arquivo else "",
+                      "ementa": " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", ementa)).split())})
+    return saida
+
+
+def guardado(pasta, nome, url, refazer=False):
+    """(situação HTTP, bytes, tipo) do endereço, de _indice/<pasta>/<nome>.gz ou da rede, que o grava lá."""
+    arq = os.path.join(RAIZ_ESTADUAIS, UF, "_indice", pasta, nome + ".gz")
+    if os.path.exists(arq) and not refazer:
+        with gzip.open(arq, "rb") as f:
+            return 200, f.read(), ""
+    st, dados, ctype = rede.get(url, timeout=300)
+    if st == 200 and dados:
+        os.makedirs(os.path.dirname(arq), exist_ok=True)
+        with gzip.open(arq + ".tmp", "wb", 6) as f:
+            f.write(dados)
+        os.replace(arq + ".tmp", arq)
+    return st, dados, ctype
+
+
+def pagina(p, refazer=False):
+    for _ in range(4):
+        st, dados, _ = guardado("listagem", f"p{p:04d}.html", f"{BASE}/index.php?p={p}", refazer)
+        if st == 200 and b"tbody-leis" in dados:
+            return decodificar(dados)
+        refazer = True
+    raise RuntimeError(f"a página {p} da listagem não veio (HTTP {st})")
 
 
 def indice(refazer=False):
-    pasta = os.path.join(RAIZ_ESTADUAIS, UF, "_indice")
-    arq = os.path.join(pasta, "banco.json")
-    if os.path.exists(arq) and not refazer:
-        return json.load(open(arq, encoding="utf-8"))
-    st, dados, _ = rede.get(f"{BASE}/index.php?p=1")
-    ultima = max(int(p) for p in re.findall(r"[?&]p=(\d+)", decodificar(dados)))
-    itens = {}
+    primeira = pagina(1, refazer)
+    ultima = max(int(p) for p in re.findall(r"[?&]p=(\d+)", primeira))
+    itens, sem_arquivo, vistos = [], [], set()
     for p in range(1, ultima + 1):
-        for _ in range(4):
-            st, dados, _ = rede.get(f"{BASE}/index.php?p={p}")
-            if st == 200:
-                break
-        for numero, ano, tipo, ementa, pdf in LINHA.findall(decodificar(dados)):
-            if tipo.strip() in TIPOS:
-                itens[pdf] = {"numero": numero.strip(), "ano": ano, "tipo": tipo.strip(), "pdf": pdf,
-                              "ementa": " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", ementa)).split())}
+        for it in linhas(primeira if p == 1 else pagina(p, refazer)):
+            if it["tipo"] in FORA:
+                continue
+            if it["tipo"] not in TIPOS:
+                raise ValueError(f"espécie desconhecida na página {p}: {it['tipo']}")
+            if not it["pdf"]:
+                sem_arquivo.append(it)
+            elif it["pdf"] not in vistos:
+                vistos.add(it["pdf"])
+                itens.append(it)
         if p % 200 == 0:
-            print(f"[{UF}] índice página {p}/{ultima}: {len(itens)} leis", flush=True)
-    lista = list(itens.values())
-    os.makedirs(pasta, exist_ok=True)
-    with open(arq, "w", encoding="utf-8") as f:
-        json.dump(lista, f, ensure_ascii=False)
-    return lista
+            print(f"[{UF}] índice página {p}/{ultima}: {len(itens)} atos", flush=True)
+    return itens, sem_arquivo
 
 
 # ---------------------------------------------------------------------------------------------------------------- data
@@ -69,7 +102,8 @@ def indice(refazer=False):
 MESES = {m: i + 1 for i, m in enumerate(
     "JANEIRO FEVEREIRO MARCO ABRIL MAIO JUNHO JULHO AGOSTO SETEMBRO OUTUBRO NOVEMBRO DEZEMBRO".split())}
 ESPECIES = {"leis-ordinarias": "LEI(?:ORDINARIA|DELEGADA)?", "leis-complementares": "LEI(?:COMPLEMENTAR)?", "decretos": "DECRETO(?:-?LEI)?",
-            "decretos-legislativos": "DECRETOLEGISLATIVO", "emendas-constitucionais": "EMENDACONSTITUCIONAL"}
+            "decretos-legislativos": "DECRETOLEGISLATIVO", "emendas-constitucionais": "EMENDACONSTITUCIONAL",
+            "resolucoes": "RESOLUCAO(?:NORMATIVA)?"}
 NUMERO = (r"(?:ESTADUAL)?[,.:-]*(?:N[.:O]*)?-?(\d(?:[\d.]*\d)?)(?:-?[A-Z](?=[,.-]|DE\d))?(?:/(?:\d{4}|\d{2}))?(?:[-,.;:]|DE)+")
 EXTENSO = re.compile(r"(\d{1,2})O?(?:DE|/|-|\.)*([A-Z]{3,12}?0?)(?:DE|/|-|\.|,)*(\d\.?\d{3})(?!\d)")
 CURTA = re.compile(r"(\d{1,2})(?:[/.-]|DE)(\d{1,2})(?:[/.-]|DE)(\d{4}|\d{2})(?!\d)")
@@ -171,18 +205,23 @@ def data_da_norma(corpo, pasta, numero, ano):
 
 def processar(it):
     pasta, nome, prefixo = TIPOS[it["tipo"]]
+    if not it["pdf"]:
+        return "sem_texto", {"norma": f"{nome} {it['numero']}/{it['ano']}", "ementa": it["ementa"], "motivo": "a listagem não traz o arquivo"}
     ano = it["ano"] or "sem-ano"
     arq_id = re.sub(r"\W+", "-", os.path.splitext(os.path.basename(it["pdf"]))[0])[-40:]
     slug = f"{prefixo}-{it['numero'] or 'sn'}-{ano}-{arq_id}"
-    # alguns PDFs da ALEPA trazem o ano truncado na própria URL (lei9016_202_85959.pdf). Nesse caso
-    # o ano sai da epígrafe do texto, o que só se sabe depois de baixar — daí não haver "pulado".
+    # alguns PDFs da ALEPA trazem o ano truncado na própria URL (lei9016_202_85959.pdf). Nesse caso o ano sai da
+    # epígrafe do texto, o que só se sabe depois de baixar; o ato já gravado está numa das pastas de ano, com o mesmo nome.
     truncado = not re.fullmatch(r"\d{4}", ano)
-    if not truncado:
+    if truncado:
+        if glob.glob(os.path.join(RAIZ_ESTADUAIS, UF, pasta, "*", glob.escape(slug) + ".md")):
+            return "pulado", None
+    else:
         md, fonte = caminhos(UF, pasta, ano, slug)
         if os.path.exists(md):
             return "pulado", None
     url = f"{BASE}/{it['pdf']}"
-    st, doc, ctype = rede.get(url, timeout=300)
+    st, doc, ctype = guardado("arquivos", os.path.basename(it["pdf"]), url)
     if st != 200 or not doc:
         return "sem_texto", {"pdf": it["pdf"], "http": st}
     corpo, motivo = documento_para_md(doc, url, ctype)
@@ -242,12 +281,54 @@ def conferir_datas(aplicar):
     print(f"[{UF}]", dict(conta), flush=True)
 
 
+# --------------------------------------------------------------------------------------------- arquivos substituídos
+def palavras(texto):
+    return len(re.findall(r"\w+", texto))
+
+
+def substituidos(itens, aplicar):
+    """Retira o ato publicado cujo arquivo saiu da listagem quando ela traz o mesmo ato (espécie, número, ano e data) em
+    outro arquivo, já publicado: a ALEPA troca o arquivo de um ato sem mudar o resto da linha. O antigo fica se o novo
+    não traz nem metade das palavras dele."""
+    listados = {it["pdf"] for it in itens}
+    atos = collections.defaultdict(list)
+    for caminho in sorted(glob.glob(os.path.join(RAIZ_ESTADUAIS, UF, "[a-z]*", "*", "*.md"))):
+        pasta, ano = caminho.split(os.sep)[-3:-1]
+        if pasta not in ESPECIES:
+            continue
+        with open(caminho, encoding="utf-8") as f:
+            cabecalho, _, corpo = f.read().partition("\n---\n")
+        numero = json.loads(re.search(r"^numero: (.*)$", cabecalho, re.M)[1])
+        data = re.search(r"^data: (.*)$", cabecalho, re.M)[1].strip('"')
+        pdf = re.search(r"^fonte: (.*)$", cabecalho, re.M)[1].strip('"').removeprefix(BASE + "/")
+        atos[pasta, re.sub(r"\s+", "", numero).lstrip("0"), ano, data].append((caminho, pdf in listados, palavras(corpo)))
+    conta = collections.Counter()
+    for grupo in atos.values():
+        ficam = [a for a in grupo if a[1]]
+        for caminho, listado, n in grupo:
+            if listado or not ficam:
+                continue
+            if max(a[2] for a in ficam) * 2 < n:
+                conta["fica: o arquivo novo traz menos da metade do texto"] += 1
+                print(f"[{UF}] fica {os.path.relpath(caminho, RAIZ_ESTADUAIS)}: o arquivo novo traz menos da metade do texto", flush=True)
+                continue
+            conta["retirado"] += 1
+            print(f"[{UF}] {os.path.relpath(caminho, RAIZ_ESTADUAIS)} -> {os.path.basename(ficam[0][0])}", flush=True)
+            if aplicar:
+                os.remove(caminho)
+    print(f"[{UF}]", dict(conta), flush=True)
+
+
 if __name__ == "__main__":
+    if "--substituidos" in sys.argv:
+        substituidos(indice()[0], aplicar="--aplica" in sys.argv)
+        sys.exit()
     if "--datas" in sys.argv:
         conferir_datas(aplicar="--aplica" in sys.argv)
         sys.exit()
-    itens = indice(refazer="--refazer" in sys.argv)
-    print(f"[{UF}] {len(itens)} leis no índice", flush=True)
+    itens, sem_arquivo = indice(refazer="--refazer" in sys.argv)
+    print(f"[{UF}] {len(itens)} atos no índice e {len(sem_arquivo)} sem arquivo", flush=True)
+    itens += sem_arquivo
     limite = [a for a in sys.argv[1:] if a.isdigit()]
     if limite:
         itens = itens[: int(limite[0])]

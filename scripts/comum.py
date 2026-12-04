@@ -273,6 +273,10 @@ def executar(uf, itens, processar, workers=4):
     falhas_path = os.path.join(RAIZ_ESTADUAIS, uf, "_falhas.jsonl")
     cont = collections.Counter({"ok": 0, "pulado": 0, "sem_texto": 0, "erro": 0})
     inicio = time.time()
+    vistas = set()  # uma falha que já está no arquivo, de uma coleta anterior, não se repete nele
+    if os.path.exists(falhas_path):
+        with open(falhas_path, encoding="utf-8") as f:
+            vistas = {linha.rstrip("\n") for linha in f}
     with ThreadPoolExecutor(workers) as ex, open(falhas_path, "a", encoding="utf-8") as falhas:
         futs = {ex.submit(processar, it): it for it in itens}
         for n, fut in enumerate(as_completed(futs), 1):
@@ -283,8 +287,11 @@ def executar(uf, itens, processar, workers=4):
             cont[status] += 1
             if extra:
                 extra["status"] = status
-                falhas.write(json.dumps(extra, ensure_ascii=False) + "\n")
-                falhas.flush()
+                linha = json.dumps(extra, ensure_ascii=False)
+                if linha not in vistas:
+                    vistas.add(linha)
+                    falhas.write(linha + "\n")
+                    falhas.flush()
             if n % 100 == 0 or n == len(itens):
                 taxa = n / max(1, time.time() - inicio)
                 print(f"[{uf}] {n}/{len(itens)} {dict(cont)} ~{(len(itens) - n) / max(taxa, 1e-9) / 60:.0f} min restantes", flush=True)
