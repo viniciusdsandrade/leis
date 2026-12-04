@@ -1,155 +1,3 @@
-{"item": "11411", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11411: HTTP Error 504: Gateway Time-out", "status": "erro"}
-{"item": "11412", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11412: HTTP Error 504: Gateway Time-out", "status": "erro"}
-{"item": "11410", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11410: HTTP Error 504: Gateway Time-out", "status": "erro"}
-{"item": "11061", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11061: HTTP Error 504: Gateway Time-out", "status": "erro"}
-{"item": "11059", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11059: HTTP Error 504: Gateway Time-out", "status": "erro"}
-{"item": "11060", "erro": "falhou após 4 tentativas: https://belt.al.ce.gov.br/index.php?option=com_k2&view=item&id=11060: <urlopen error [Errno 61] Connection refused>", "status": "erro"}
-{"id": 10550, "titulo": "LEI N.° 10.214, DE 17/11/76 (D.O. DE 23/11/78). (Revogado pela lei n.° 10.300, de 06.09.79)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10353, "titulo": "LEI N.° 10.256, DE 25/04/79 (D.O. 27/04/79) (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10342, "titulo": "LEI N.° 10.246, DE 16/02/79 (D.O. de 19/02/79) (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10277, "titulo": "LEI N.° 10.325, DE 24/10/79 (D.O.29/10/79) (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10256, "titulo": "LEI N.° 9.634, DE 30 DE OUTUBRO DE 1972 (D.O. 08.11.72)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10144, "titulo": "LEI N.° 9.679,DE 18 DE DEZEMBRO DE 1972 (D.O. 22.12.72)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10096, "titulo": "LEI N°. 9.450, DE 14 DE MAIO DE 1971 (D.O. 20.05.71)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10092, "titulo": "LEI N.° 9.496, DE 19 DE JULHO DE 1971 (D.O. 23.07.71)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 10036, "titulo": "LEI N.° 9.567, DE 20 DE DEZEMBRO DE 1971. (D.O. 04.01.72)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9993, "titulo": "LEI N.º 10.044, DE 20 DE JULHO DE 1976. D.O. 23/07/76", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9917, "titulo": "LEI N.° 10.325, DE 24/10/79 (D.O.29/10/79) (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9888, "titulo": "LEI N°. 9.443, 09 DE MARÇO DE 1971 (D.O. 12.03.71)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9713, "titulo": "LEI N.º 10.452, DE 24 DE NOVEMBRO DE 1980 D.O. DE 24/11/80 (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9710, "titulo": "LEI N.º 10.455, DE 28 DE NOVEMBRO DE 1980 D.O. DE 1.0/12/80 (Revogado pela Lei n.º 12.192, de 25.10.93)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9514, "titulo": "LEI N.° 9.839 (NÃO HÁ LEI COM ESSE NÚMERO. HÁ UM SALTO NA NUMERAÇÃO.)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9510, "titulo": "LEI N.° 9.835, DE 07 DE JUNHO DE 1974 (D.O. 14.06.74) (Revogada pela Lei n.º 10.521, de 2 de junho de 1981)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9488, "titulo": "LEI N.º 9.814, DE 09 DE ABRIL DE 1974 (D.O. 16.04.74) (Revogada pela lei n.° 10.319, de 26.10.79)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9413, "titulo": "LEI N.° 9.731, DE 04 DE SETEMBRO DE 1973 (D.O. 11.09.73)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9225, "titulo": "LEI Nº 10.823, DE 22.07.83 (D.O. DE 22.07.83) (revogada pela lei n.° 15.716, de 19.12.14)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9134, "titulo": "LEI Nº 10.715, DE 27.09.82 (D.O. DE 28.09.82)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9020, "titulo": "LEI N.º 10.515, DE 29 DE MAIO DE 1981", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 9016, "titulo": "LEI Nº 10.784, DE 17.01.83 (D.O. DE 20.01.83) Revogada pela lei n.° 12.124, de 06.07.93", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 8764, "titulo": "LEI N.º 10.616, DE 11 DE DEZEMBRO DE 1981. (D.O. 16/12/81)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 8455, "titulo": "LEI Nº 10.784, DE 17.01.83 (D.O. DE 20.01.83)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 8116, "titulo": "LEI COMPLEMENTAR Nº 241, 03 de maio de 2021 (REVOGADO PELA LEI COMPLEMENTAR N.º 244, DE 2021)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 7742, "titulo": "LEI Nº17.637, 06.09.2021 (D.O. 08.09.21)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6428, "titulo": "LEI N.º 15.195, DE 19.07.12 (D.O. 25.07.12) Revogado pela Lei n.º 15.232, de 08.11.12", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6302, "titulo": "LEI N.º 13.767, DE 28.04.06 (D.O. DE 28.04.06)( Revogado pela Lei n.º 15.797, de 25.05.15)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6300, "titulo": "LEI N° 13.765, DE 20.04.06 (D.O. DE 26.04.06)(Revogado pela Lei n.º 15.797, DE 25.05.15)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6269, "titulo": "LEI Nº 13.729, DE 11.01.06 (D.O. 13.01.06). ( Proj. Lei nº 6.790 / 6.795/05 – Executivo)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6260, "titulo": "LEI N.º 13.624, DE 15.07.05 (D.O. DE 29.07.05).( Plei nº 02/05 – MP )(Revogado pela Lei n° 14.093, DE 03.04.08)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6228, "titulo": "LEI Nº 13.290, DE 15.01.03 (D.O. DE 17.01.03). (Lei revogada pela Lei n° 13.330, DE 15.07.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6163, "titulo": "LEI Nº 12.342, DE 28.07.94 (D.O DE 03.08.94). REPUBLICADA – D.O 09.08.94", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6159, "titulo": "LEI Nº 12.077, DE 01.03.93 (D.O. DE 04.03.93) (LEI REVOGADA PELA LEI 13.104, DE 24.01.01)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6134, "titulo": "LEI Nº 11.271, DE 18.12.86 (D.O. DE 23.12.86)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 6119, "titulo": "LEI Nº 11.234, DE 27.11.86 (D.O. DE 28.11.86(Revogada pela Lei n.º 15.716, de 19.12.14)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5782, "titulo": "LEI Nº 12.385, DE 09.12.94 (D.O. DE 13.12.94) (Lei Revogada pela Lei n° 12.670, de 30.12.96)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5610, "titulo": "LEI Nº 12.262, DE 02.02.94 (D.O. DE 03.02.94) REVOGADO PELA LEI Nº 14.255, DE 27.11.08", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5609, "titulo": "LEI Nº 12.250, DE 06.01.94 (D.O. DE 11.01.94) (Lei revogada pela Lei n° 13.327, DE 15.07.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5379, "titulo": "LEI Nº 14.139, DE 16.06.08 (D.O. DE 25.06.08) (Revogado pela Lei 14.258, de 04.12.08)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5365, "titulo": "LEI N° 14.371, DE 19.06.09 (D.O. DE 19.06.09) Revogado pela Lei n.º 15.923, de 15.12.15", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5364, "titulo": "LEI Nº 14.147, DE 01.07.08 (D.O. DE 01.07.08) (Revogada pela Lei n.º 15.716, de 19.12.14)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5336, "titulo": "LEI N° 14.157, DE 01.07.08 (D.O. DE 01.07.08)(Revogado pela Lei nº 14.262, de 08.12.08)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5024, "titulo": "LEI N.° 13.684, DE 19.10.05 (D.O. DE 31.10.05).(Mensagem Nº6.783/05 – Executivo) Revogada pela Lei n.º 15.217, de 05.09.12", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 5018, "titulo": "LEI N.º 15.733, DE 29.12.14 (Republicado por incorreção no D.O. 31.12.14) Revogado pela Lei n.º 15.781, de 29.04.15", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4915, "titulo": "LEI Nº 12.896, de 28.04.99 (D.O. 28.04.99) Revogado pela Lei Complementar n.º 82, de 20.10.99", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4862, "titulo": "LEI N° 14.515, DE 01.12.09 (.D.O. DE 07.12.09)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4795, "titulo": "LEI Nº 13.904, DE 21.06.07 (D.O. DE 28.06.07) (Revogado pela Lei n.º 15.716, de 19.12.14)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4393, "titulo": "LEI Nº 14.001, DE 09.11.07 (D.O. DE 14.11.07) Revogada pela Lei nº 14.239, de 11.11.08", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4181, "titulo": "LEI Nº 13.557, DE 30.12.04 (D.O. DE 30.12.04) (Revogada pela Lei N° 14.391, de 07.07.09)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4117, "titulo": "LEI Nº 13.541, DE 22.11.04 (D.O. DE 24.11.04); REVOGADA PELA LEI 14.484, DE 08.10.09 (D.O. DE 20.10.09);", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4073, "titulo": "LEI N.º 13.623, DE 15.07.05 (D.O. DE 29.07.05).( Plei nº 6.758/05 – Executivo ) (Revogado pela Lei n.º 15.066, de 27.12.11)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 4001, "titulo": "LEI N° 13.480, DE 26.05.04 (D.O. DE 27.05.04)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3876, "titulo": "LEI Nº 13.437, DE 07.01.04 (D.O. DE 12.01.04) (Revogado pela Lei n.º 15.716, de 19.12.14)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3561, "titulo": "LEI 13.052, de 04.09.00 (D.O 04.09.00) (Lei revogada pela Lei nº 13.301, de 14.04.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3509, "titulo": "LEI Nº 13.173, DE 20.12.01 (D.O. 20.12.01) (Revogado pela Lei nº 11.891, de 20.12.91)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3422, "titulo": "LEI Nº 13.203, DE 21.02.02 (DO 25.02.02) (Lei revogada pela Lei n° 13.541, de 22.11.04)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3408, "titulo": "LEI Nº 13.189, DE 04.01.02 (D.O. 09.01.02). (LEI REVOGADA PELA LEI N° 13.620, DE 15.07.05)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3388, "titulo": "LEI Nº 13.370, DE 22.09.03 (D.O. DE 24.09.03) LEI REVOGADA PELA LEI Nº 13.438, DE 07.01.04", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3368, "titulo": "LEI N° 13.357, DE 10.09.03 (D.O. DE 11.09.03) (Lei revogada pela Lei N° 13.369, de 22.09.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3350, "titulo": "LEI N° 13.353, DE 01.09.03 (D.O. DE 03.09.03) (Lei revogada pela Lei nº 13.781, DE 21.06.06)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3241, "titulo": "LEI N.º 15.454, DE 25.10.13 (D.O. 29.10.13) (Revogado pela Lei n.º 15.878, de 29.10.15)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3198, "titulo": "LEI N° 13.314, DE 02.07.03 (D.O. DE 02.07.03) (LEI REVOGADA PELA LEI N° 13.568, DE 30.12.04)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3051, "titulo": "LEI Nº 13.103, DE 24.01.01 (D.O. 05.02.01) (REVOGADA PELA LEI N.º 16.032, DE 20.06.16)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3028, "titulo": "LEI Nº 12.629, DE 24.09.96 (D.O. DE 01.10.96) LEI REVOGADA PELA LEI N°13.045, DE 17.07.00", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3027, "titulo": "LEI Nº 12.627, DE 24.09.96 (D.O. DE 01.10.96) (Lei revogada pela Lei n° 13.327, DE 15.07.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3021, "titulo": "LEI Nº 12.582, DE 30.04.96 (D.O. DE 30.04.96) (Lei revogada pela Lei nº 13.778, de 06.06.06)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 3019, "titulo": "LEI Nº 12.581, DE 30.04.96 (D.O. DE 30.04.96) (Revogada pela Lei n.º 15.716, de 19.12.14) REPUBLICADO – D.O. 31.05.96", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2960, "titulo": "LEI Nº 13.074, DE 21.11.00(DO 24.11.00)(Lei revogada pela Lei n° 13.330, DE 15.07.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2932, "titulo": "LEI Nº 12.540, DE 27.12.95 (D.O. DE 28.12.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2833, "titulo": "LEI Nº 12.805, DE 30.04.98 (D.O. DE 12.05.98)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2792, "titulo": "LEI Nº 15.052, DE 06.12.11 (DO 12.12.11) (Revogado pela Lei nº 15.923, de 15.12.15)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2694, "titulo": "LEI Nº 12.490, DE 27.09.95 (D.O. DE 29.09.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2613, "titulo": "LEI Nº 12.477, DE 21.07.95 (D.O. DE 28.07.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2604, "titulo": "LEI Nº 12.474, DE 21.07.95 (D.O. DE 28.07.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2546, "titulo": "LEI Nº 11.809, DE 22.05.91 (D.O. DE 24.05.91)(LEI REVOGADA PELA LEI N° 13.297, DE 07.03.03)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2447, "titulo": "LEI Nº 12.469, DE 21.07.95 (D.O. DE 26.07.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2431, "titulo": "LEI Nº 12.464, DE 29.07.95 (D.O. DE 12.07.95) (Lei revogada pela Lei n° 13811, de 16.08.06)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2393, "titulo": "LEI Nº 12.449, DE 05.06.95 (D.O. DE 06.06.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2388, "titulo": "LEI Nº 11.779, DE 28.12.90 (DO 28.12.90) Lei revogada pela Lei n° 12.023, de 20.11.92", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2320, "titulo": "LEI Nº 11.752, DE 12.11.90 (D.O. DE 14.11.90) (LEI REVOGADA PELA LEI 13.104, DE 24.01.01)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2297, "titulo": "LEI Nº 12.446, DE 01.06.95 (D.O. DE 01.06.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2282, "titulo": "LEI Nº 12.442, DE 18.05.95 (D.O. DE 19.05.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2279, "titulo": "LEI Nº 12.699, DE 30.05.97 (D.O. DE 30.05.97)(Revogado pela Lei n° 12.745, de 03.11.97)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 2247, "titulo": "LEI Nº 12.436, DE 11.05.95 (D.O. DE 15.05.95)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 1806, "titulo": "LEI Nº 11.639, DE 30.11.89 (D.O. DE 30.11.89) Revogada pela Lei n.º 15.716, de 19.12.14", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 1607, "titulo": "LEI N° 14.931, DE 02.06.11 (DO DE 07.06.11) (Revogado pela Lei nº 15.797, de 25.05.15)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 1509, "titulo": "LEI N° 14.904, DE 25.04.11 (DO DE 02.05.11) (Revogado pela Lei n.º 14.989, de 06.09.11)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 1072, "titulo": "LEI Nº 12.104, DE 14.05.93 (D.O. DE 18.05.93)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 828, "titulo": "LEI Nº 12.064, DE 12.01.93 (D.O. DE 12.01.93)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 396, "titulo": "LEI Nº 12.991, DE 30.12.99 (D.O. 30.12.99)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 385, "titulo": "LEI Nº 11.271, DE 18.12.86 (D.O. DE 23.12.86)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"id": 167, "titulo": "LEI Nº 10.964, DE 06.12.84 (D.O. DE 12.12.84)", "motivo": "sem texto na página", "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl557.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl556.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl555.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl554.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl553.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl552.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl551.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl550.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl549.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl548.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl547.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl546.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl545.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl544.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl543.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl542.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl540.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl539.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl538.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl537.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl535.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl534.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl533.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl532.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl531.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl530.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl529.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl528.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl527.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl526.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl524.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl523.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl522.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl521.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl520.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl519.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl518.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl517.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl516.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl515.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl514.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl513.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl512.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl511.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl510.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl509.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl508.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl507.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl506.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl505.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl504.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl503.htm", "http": 404, "status": "sem_texto"}
-{"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl502.htm", "http": 404, "status": "sem_texto"}
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl557.htm", "http": 404, "status": "sem_texto"}
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl556.htm", "http": 404, "status": "sem_texto"}
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl555.htm", "http": 404, "status": "sem_texto"}
@@ -354,3 +202,300 @@
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl191.htm", "http": 404, "status": "sem_texto"}
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl168.htm", "http": 404, "status": "sem_texto"}
 {"url": "https://www2.al.ce.gov.br/legislativo/decleg/dl166.htm", "http": 404, "status": "sem_texto"}
+{"id": 9514, "titulo": "LEI N.° 9.839 (NÃO HÁ LEI COM ESSE NÚMERO. HÁ UM SALTO NA NUMERAÇÃO.)", "motivo": "texto vazio", "status": "sem_texto"}
+{"id": 6790, "titulo": "EMENDA CONSTITUCIONAL Nº 96, de 03.10.19 (D.O. 07.10.19)", "motivo": "repete o ato do item 6788", "status": "sem_texto"}
+{"id": 5435, "titulo": "LEI COMPLEMENTAR N.º 122, DE 12.08.13 (D.O. 20.08.13)", "motivo": "repete o ato do item 3800", "status": "sem_texto"}
+{"id": 5436, "titulo": "LEI COMPLEMENTAR N.º 123, DE16.09.13 (D.O. 19.09.13)", "motivo": "repete o ato do item 3801", "status": "sem_texto"}
+{"id": 5434, "titulo": "LEI COMPLEMENTAR N.º 121, DE 15.04.13 (D.O. 17.04.13)", "motivo": "repete o ato do item 3798", "status": "sem_texto"}
+{"id": 8161, "titulo": "LEI COMPLEMENTAR Nº 276, DE 11 DE JANEIRO DE 2022", "motivo": "repete o ato do item 8160", "status": "sem_texto"}
+{"id": 8499, "titulo": "LEI COMPLEMENTAR N° 312, DE 01.09.23 (D.O. 04.09.23)", "motivo": "repete o ato do item 8472", "status": "sem_texto"}
+{"id": 8500, "titulo": "LEI COMPLEMENTAR N° 313, DE 01.09.23 (D.O. 04.09.23)", "motivo": "repete o ato do item 8471", "status": "sem_texto"}
+{"id": 8420, "titulo": "LEI COMPLEMENTAR N° 308, DE 10.07.23 (D.O. 11.07.23)", "motivo": "repete o ato do item 8408", "status": "sem_texto"}
+{"id": 8421, "titulo": "LEI COMPLEMENTAR N° 309 , DE 10.07.23 (D.O. 11.07.23)", "motivo": "repete o ato do item 8409", "status": "sem_texto"}
+{"id": 8419, "titulo": "LEI COMPLEMENTAR N° 307, DE 10.07.23 (D.O. 11.07.23)", "motivo": "repete o ato do item 8407", "status": "sem_texto"}
+{"id": 5543, "titulo": "LEI COMPLEMENTAR Nº 02, DE 24.05.94 (DO 26.05.94)", "motivo": "repete o ato do item 5186", "status": "sem_texto"}
+{"id": 5545, "titulo": "LEI COMPLEMENTAR Nº 04, DE 04.10.95 (DO 30.10.95)", "motivo": "repete o ato do item 5311", "status": "sem_texto"}
+{"id": 5571, "titulo": "LEI COMPLEMENTAR N.º 59, DE 14.07.06 (D.O. DE 14.06.06)", "motivo": "repete o ato do item 5214", "status": "sem_texto"}
+{"id": 5572, "titulo": "LEI COMPLEMENTAR N.º 60, DE 06.12.06 (D.O. DE 13.12.06)", "motivo": "repete o ato do item 5215", "status": "sem_texto"}
+{"id": 5568, "titulo": "LEI COMPLEMENTAR N.° 55, DE 29.03.06 (D.O. DE 29.03.06)", "motivo": "repete o ato do item 5211", "status": "sem_texto"}
+{"id": 5570, "titulo": "LEI COMPLEMENTAR N.º 57, DE 29.03.06 (D.O. DE 30.03.06)", "motivo": "repete o ato do item 5213", "status": "sem_texto"}
+{"id": 5569, "titulo": "LEI COMPLEMENTAR N.° 56, DE 29.03.06 (D.O. DE 30.03.06)", "motivo": "repete o ato do item 5212", "status": "sem_texto"}
+{"id": 5801, "titulo": "LEI COMPLEMENTAR Nº 85, DE 21.12.09 (D.O. 21.12.09).", "motivo": "repete o ato do item 5498", "status": "sem_texto"}
+{"id": 5541, "titulo": "LEI COMPLEMENTAR Nº 86, DE 09.03.2010 (D.O. 11.03.10).", "motivo": "repete o ato do item 2465", "status": "sem_texto"}
+{"id": 6139, "titulo": "LEI COMPLEMENTAR Nº 86, DE 09.03.2010 (D.O. 11.03.10)", "motivo": "repete o ato do item 2465", "status": "sem_texto"}
+{"id": 6479, "titulo": "LEI COMPLEMENTAR N.º 187, DE 21.12.18 (D.O. 26.12.18)", "motivo": "repete o ato do item 6477", "status": "sem_texto"}
+{"id": 6478, "titulo": "LEI COMPLEMENTAR N.º 186, DE 21.11.18 (D.O. 23.11.18)", "motivo": "repete o ato do item 6476", "status": "sem_texto"}
+{"id": 6466, "titulo": "LEI COMPLEMENTAR N.º 178, DE 10.05.18 (D.O. 11.05.18)", "motivo": "repete o ato do item 6245", "status": "sem_texto"}
+{"id": 6473, "titulo": "LEI COMPLEMENTAR N.º 183, DE 21.11.18 (D.O. 22.11.18)", "motivo": "repete o ato do item 6471", "status": "sem_texto"}
+{"id": 6465, "titulo": "LEI COMPLEMENTAR N.º 177, DE 06.04.18 (D.O. 24.04.18)", "motivo": "repete o ato do item 6156", "status": "sem_texto"}
+{"id": 6095, "titulo": "LEI COMPLEMENTAR N.º 176, DE 15.03.18 (D.O. 16.03.18)", "motivo": "repete o ato do item 6464", "status": "sem_texto"}
+{"id": 6137, "titulo": "LEI COMPLEMENTAR Nº 94, DE 27.01.2011 (D.O. DE 31.01.11)", "motivo": "repete o ato do item 5243", "status": "sem_texto"}
+{"id": 4990, "titulo": "LEI COMPLEMENTAR Nº 01, DE 05.11.91 (DO 12.11.91)", "motivo": "repete o ato do item 2205", "status": "sem_texto"}
+{"id": 5542, "titulo": "LEI COMPLEMENTAR Nº 01, DE 05.11.91 (DO 12.11.91)", "motivo": "repete o ato do item 2205", "status": "sem_texto"}
+{"id": 5567, "titulo": "LEI COMPLEMENTAR N.° 54, DE 25.11.05(D.O. 30.11.05)", "motivo": "repete o ato do item 5240", "status": "sem_texto"}
+{"id": 5799, "titulo": "LEI COMPLEMENTAR Nº 32, de 30.12.02 (DO 31.12.02).", "motivo": "repete o ato do item 5552", "status": "sem_texto"}
+{"id": 5800, "titulo": "LEI COMPLEMENTAR Nº 31, de 05 de agosto de 20002. (DO. 06.08.02).", "motivo": "repete o ato do item 5551", "status": "sem_texto"}
+{"id": 5792, "titulo": "LEI COMPLEMENTAR Nº 50, DE 30.12.04 (DO 30.12.04)", "motivo": "repete o ato do item 5563", "status": "sem_texto"}
+{"id": 5797, "titulo": "LEI COMPLEMENTAR N° 42, de 28.05.04 (D.O 31.05.04)", "motivo": "repete o ato do item 5556", "status": "sem_texto"}
+{"id": 5584, "titulo": "LEI COMPLEMENTAR Nº 51, DE 30.12.04 (DO 30.12.04)", "motivo": "repete o ato do item 5564", "status": "sem_texto"}
+{"id": 5798, "titulo": "LEI COMPLEMENTAR Nº40 de 29.01.04 (DO 04.02.04)", "motivo": "repete o ato do item 5554", "status": "sem_texto"}
+{"id": 5796, "titulo": "LEI COMPLEMENTAR Nº 44, DE 30 DE JUNHO DE 2004.", "motivo": "repete o ato do item 5558", "status": "sem_texto"}
+{"id": 5793, "titulo": "LEI COMPLEMENTAR N° 47, DE 16.07.04 (DO.23.07.04)", "motivo": "repete o ato do item 5561", "status": "sem_texto"}
+{"id": 5795, "titulo": "LEI COMPLEMENTAR N° 45, DE 15.07.04 (DO. 16.07.04).", "motivo": "repete o ato do item 5559", "status": "sem_texto"}
+{"id": 5794, "titulo": "LEI COMPLEMENTAR Nº 46, DE 15.07.04 (DO. 16.07.04).Mens. Nº 6.699/04 - Substitutiva", "motivo": "repete o ato do item 5560", "status": "sem_texto"}
+{"id": 7617, "titulo": "LEI N.º 15.335, DE 12.04.13 (D.O. 17.04.13)", "motivo": "repete o ato do item 2783", "status": "sem_texto"}
+{"id": 7760, "titulo": "LEI Nº18.178, de 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7759", "status": "sem_texto"}
+{"id": 7812, "titulo": "LEI Nº18.190, de 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7829", "status": "sem_texto"}
+{"id": 7630, "titulo": "LEI Nº18.150, 05.07.2022 (D.O. 07.07.22)", "motivo": "repete o ato do item 7622", "status": "sem_texto"}
+{"id": 7268, "titulo": "LEI Nº18.009, 01.04.2022 (D.O. 01.04.22)", "motivo": "repete o ato do item 7267", "status": "sem_texto"}
+{"id": 7263, "titulo": "LEI Nº18.007, 31.03.2022 (D.O. 01.04.22)", "motivo": "repete o ato do item 7262", "status": "sem_texto"}
+{"id": 7264, "titulo": "LEI Nº18.007, 31.03.2022 (D.O. 01.04.22)", "motivo": "repete o ato do item 7262", "status": "sem_texto"}
+{"id": 7265, "titulo": "LEI Nº18.007, 31.03.2022 (D.O. 01.04.22)", "motivo": "repete o ato do item 7262", "status": "sem_texto"}
+{"id": 7690, "titulo": "LEI Nº 18.175, de 12.08.2022.(D.O 16.08.2022)", "motivo": "repete o ato do item 7689", "status": "sem_texto"}
+{"id": 7645, "titulo": "LEI Nº18.162, 20.07.2022 (D.O. 21.07.22)", "motivo": "repete o ato do item 7644", "status": "sem_texto"}
+{"id": 7646, "titulo": "LEI Nº18.162, 20.07.2022 (D.O. 21.07.22)", "motivo": "repete o ato do item 7644", "status": "sem_texto"}
+{"id": 7638, "titulo": "LEI Nº18.157, 13.07.2022 (D.O. 13.07.22)", "motivo": "repete o ato do item 7637", "status": "sem_texto"}
+{"id": 7808, "titulo": "LEI Nº18.188, DE 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7807", "status": "sem_texto"}
+{"id": 7981, "titulo": "LEI Nº 18.199, de 06.09.2022 (D.O 08.09.2022)", "motivo": "repete o ato do item 7979", "status": "sem_texto"}
+{"id": 7805, "titulo": "LEI Nº18.186, DE 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7770", "status": "sem_texto"}
+{"id": 7696, "titulo": "LEI Nº18.176, de 12.08.2022.(D.O 16.08.2022)", "motivo": "repete o ato do item 7694", "status": "sem_texto"}
+{"id": 7764, "titulo": "LEI Nº 18.181, de 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7763", "status": "sem_texto"}
+{"id": 7703, "titulo": "LEI Nº18.177, de 29.08.2022 (D.O 30.08.22)", "motivo": "repete o ato do item 7700", "status": "sem_texto"}
+{"id": 7239, "titulo": "LEI Nº18.000, 29.03.2022 (D.O. 31.03.22)", "motivo": "repete o ato do item 7238", "status": "sem_texto"}
+{"id": 8075, "titulo": "LEI Nº18.202, de 20.09.2022.(D.O 20.09.22)", "motivo": "repete o ato do item 8074", "status": "sem_texto"}
+{"id": 7547, "titulo": "LEI Nº 18.065, 17.05.2022 (D.O. 17.05.22)", "motivo": "repete o ato do item 7546", "status": "sem_texto"}
+{"id": 7050, "titulo": "LEI Nº17.881, 04.01.2022 (D.O. 06.01.22)", "motivo": "repete o ato do item 7049", "status": "sem_texto"}
+{"id": 7815, "titulo": "LEI Nº18.191, de 29.08.2022 (D.O 30.01.22)", "motivo": "repete o ato do item 7813", "status": "sem_texto"}
+{"id": 7642, "titulo": "LEI Nº18.160, 20.07.2022 (D.O. 20.07.22)", "motivo": "repete o ato do item 7641", "status": "sem_texto"}
+{"id": 7649, "titulo": "LEI Nº18.164, 20.07.2022 (D.O. 21.07.22)", "motivo": "repete o ato do item 7648", "status": "sem_texto"}
+{"id": 7971, "titulo": "LEI Nº 18.196, de 31.08.2022 (D.O 31.08.22)", "motivo": "repete o ato do item 7970", "status": "sem_texto"}
+{"id": 7769, "titulo": "LEI Nº18.185, de 29.08.2022 (D.O 01.09.2022)", "motivo": "repete o ato do item 7768", "status": "sem_texto"}
+{"id": 11060, "titulo": "LEI Nº 19.260, de 16 de maio de 2025.", "motivo": "repete o ato do item 11059", "status": "sem_texto"}
+{"id": 11061, "titulo": "LEI Nº 19.260, de 16 de maio de 2025.", "motivo": "repete o ato do item 11059", "status": "sem_texto"}
+{"id": 11144, "titulo": "LEI Nº 19.337, de 24 de junho de 2025. (D.O.27.06.2025)", "motivo": "repete o ato do item 11143", "status": "sem_texto"}
+{"id": 10952, "titulo": "LEI Nº 19.168, de 09 de janeiro de 2025.", "motivo": "repete o ato do item 10951", "status": "sem_texto"}
+{"id": 10953, "titulo": "LEI Nº 19.168, de 09 de janeiro de 2025.", "motivo": "repete o ato do item 10951", "status": "sem_texto"}
+{"id": 10954, "titulo": "LEI Nº 19.168, de 09 de janeiro de 2025.", "motivo": "repete o ato do item 10951", "status": "sem_texto"}
+{"id": 11411, "titulo": "LEI Nº 19.586, de 15 de dezembro de 2025. (D.O.15.12.2025)", "motivo": "repete o ato do item 11410", "status": "sem_texto"}
+{"id": 11412, "titulo": "LEI Nº 19.586, de 15 de dezembro de 2025. (D.O.15.12.2025)", "motivo": "repete o ato do item 11410", "status": "sem_texto"}
+{"id": 10750, "titulo": "LEI N° 18.984, DE 26.08.24 (D.O. 28.08.24)", "motivo": "repete o ato do item 10749", "status": "sem_texto"}
+{"id": 10751, "titulo": "LEI N° 18.984, DE 26.08.24 (D.O. 28.08.24)", "motivo": "repete o ato do item 10749", "status": "sem_texto"}
+{"id": 10742, "titulo": "LEI Nº 18.979, de 21 de agosto de 2024.", "motivo": "repete o ato do item 10741", "status": "sem_texto"}
+{"id": 9360, "titulo": "LEI N° 18.715, DE 10.04.24 (D.O. 11.04.24)", "motivo": "repete o ato do item 9359", "status": "sem_texto"}
+{"id": 10614, "titulo": "LEI N° 18.855, DE 10.06.24 (D.O. 12.06.24)", "motivo": "repete o ato do item 10613", "status": "sem_texto"}
+{"id": 8501, "titulo": "LEI N° 18.481, DE 21.09.23 (D.O. 22.09.23)", "motivo": "repete o ato do item 8497", "status": "sem_texto"}
+{"id": 8621, "titulo": "LEI N° 18.595, DE 29.11.23 (D.O. 1º.12.23)", "motivo": "repete o ato do item 8620", "status": "sem_texto"}
+{"id": 5789, "titulo": "LEI N.º 15.228, DE 08.11.12 (D.O. 12.11.12)", "motivo": "repete o ato do item 2213", "status": "sem_texto"}
+{"id": 1751, "titulo": "LEI Nº 11.450, DE 02.06.88 (D.O. DE 07.06.88)", "motivo": "repete o ato do item 134", "status": "sem_texto"}
+{"id": 8769, "titulo": "LEI N.º 10.612, DE 09 DE DEZEMBRO DE 1981. (D.O. 11/12/81)", "motivo": "repete o ato do item 8768", "status": "sem_texto"}
+{"id": 9049, "titulo": "LEI N.º 10.486, DE 13 DE MAIO DE 1981", "motivo": "repete o ato do item 9048", "status": "sem_texto"}
+{"id": 10381, "titulo": "LEI N.° 9.960, DE 06/11/75 (D.O.07/11/75)", "motivo": "repete o ato do item 10373", "status": "sem_texto"}
+{"id": 10050, "titulo": "LEI N.º 9.927, DE 03 DE SETEMBRO DE 1975. Diário Oficial de 05/09/75", "motivo": "repete o ato do item 10049", "status": "sem_texto"}
+{"id": 9939, "titulo": "LEI N.º 9.912, DE 18 DE JUNHO DE 1975. Diário Oficial de 24/06/75", "motivo": "repete o ato do item 9829", "status": "sem_texto"}
+{"id": 10159, "titulo": "LEI N.° 9.588, DE 31 DE MAIO DE 1972 (D.O. 05.06.72)", "motivo": "repete o ato do item 10158", "status": "sem_texto"}
+{"id": 10194, "titulo": "LEI N.° 9.642, DE 08 DE NOVEMBRO DE 1972 (D.O. 08.11.72)", "motivo": "repete o ato do item 10193", "status": "sem_texto"}
+{"id": 10201, "titulo": "LEI N.° 9.652, DE 17 DE NOVEMBRO DE 1972 (D.O 20.11.72)", "motivo": "repete o ato do item 10200", "status": "sem_texto"}
+{"id": 6134, "titulo": "LEI Nº 11.271, DE 18.12.86 (D.O. DE 23.12.86)", "motivo": "repete o ato do item 385", "status": "sem_texto"}
+{"id": 9589, "titulo": "LEI N.º 10.473, DE 30 DE DEZEMBRO DE 1980 (D.O. DE 31.12.80)", "motivo": "repete o ato do item 9587", "status": "sem_texto"}
+{"id": 5781, "titulo": "LEI Nº 11.530, DE 27.01.89 (D.O. DE 27.01.89)", "motivo": "repete o ato do item 2019", "status": "sem_texto"}
+{"id": 8845, "titulo": "LEI N.° 9.287, DE 20 DE JUNHO DE 1969 (D.O. 30.06.1969)", "motivo": "repete o ato do item 8844", "status": "sem_texto"}
+{"id": 1161, "titulo": "LEI Nº 12.045, DE 30.12.92 (D.O. DE 30.12.92)", "motivo": "repete o ato do item 127", "status": "sem_texto"}
+{"id": 7618, "titulo": "LEI Nº 14.248, DE 19.11.08 (D.O. 24.11.08)", "motivo": "repete o ato do item 365", "status": "sem_texto"}
+{"id": 7619, "titulo": "LEI N° 14.253, DE 26.11.08 (D.O. DE 12.12.08)", "motivo": "repete o ato do item 360", "status": "sem_texto"}
+{"id": 6472, "titulo": "LEI Nº 13.097, DE 12.01.01 (DO 09.02.01)", "motivo": "repete o ato do item 3007", "status": "sem_texto"}
+{"id": 5816, "titulo": "LEI N.º 13.778, DE 06.06.06 (D.O DE 08.06.06).(Mens. nº 6.843/06 – Executivo)", "motivo": "repete o ato do item 4609", "status": "sem_texto"}
+{"id": 5774, "titulo": "LEI N.º 13.830, DE 16.11.06 (D.O. DE 27.11.06)(Proj. Lei nº 100/06 – Dep. Sílvio Frota)", "motivo": "repete o ato do item 4980", "status": "sem_texto"}
+{"id": 6307, "titulo": "LEI N° 13. 825, DE 10.11.06 (D.O 17.11.06)", "motivo": "repete o ato do item 4975", "status": "sem_texto"}
+{"id": 6336, "titulo": "LEI N° 13. 825, DE 10.11.06 (D.O 17.11.06)", "motivo": "repete o ato do item 4975", "status": "sem_texto"}
+{"id": 5767, "titulo": "LEI N.º 13.811, DE 16.08.06 (D.O. DE 22.08.06)", "motivo": "repete o ato do item 4833", "status": "sem_texto"}
+{"id": 6408, "titulo": "LEI Nº 13.945, DE 31.07.07 (D.O. DE 31.07.07)", "motivo": "repete o ato do item 6292", "status": "sem_texto"}
+{"id": 4297, "titulo": "LEI N° 14. 036, DE 19.12.07 (D.O. 19.12.07)", "motivo": "repete o ato do item 3034", "status": "sem_texto"}
+{"id": 6295, "titulo": "LEI N° 14. 036, DE 19.12.07 (D.O. 19.12.07)", "motivo": "repete o ato do item 3034", "status": "sem_texto"}
+{"id": 6308, "titulo": "LEI N° 14. 036, DE 19.12.07 (D.O. 19.12.07)", "motivo": "repete o ato do item 3034", "status": "sem_texto"}
+{"id": 6337, "titulo": "LEI N° 14. 036, DE 19.12.07 (D.O. 19.12.07)", "motivo": "repete o ato do item 3034", "status": "sem_texto"}
+{"id": 6194, "titulo": "LEI Nº 13.017, DE 23.05.00(DO 29.05.00)", "motivo": "repete o ato do item 3391", "status": "sem_texto"}
+{"id": 6192, "titulo": "LEI Nº 12.997, DE 10.01.00 (DO 14.01.00)", "motivo": "repete o ato do item 3559", "status": "sem_texto"}
+{"id": 5825, "titulo": "LEI N° 14.348, DE 19.05.09 (D.O. 21.05.09)", "motivo": "repete o ato do item 5416", "status": "sem_texto"}
+{"id": 5824, "titulo": "LEI N° 14.347, DE 19.05.09 (D.O. DE 21.05.09)", "motivo": "repete o ato do item 5415", "status": "sem_texto"}
+{"id": 5807, "titulo": "LEI N° 14.491, DE 29.10.09 (D.O. DE 17.11.09)", "motivo": "repete o ato do item 4908", "status": "sem_texto"}
+{"id": 5826, "titulo": "LEI N° 14.350, DE 19.05.09 (D.O. DE 21.05.09)", "motivo": "repete o ato do item 5418", "status": "sem_texto"}
+{"id": 5849, "titulo": "LEI N.º 16.317, DE 14.08.17 (D.O. 17.08.17)", "motivo": "repete o ato do item 5848", "status": "sem_texto"}
+{"id": 5856, "titulo": "LEI N.º 16.313, DE 07.08.17 (D.O. 08.08.17)", "motivo": "repete o ato do item 5855", "status": "sem_texto"}
+{"id": 5852, "titulo": "LEI N.º 16.315, DE 07.08.17 (D.O. 08.08.17)", "motivo": "repete o ato do item 5851", "status": "sem_texto"}
+{"id": 6543, "titulo": "LEI Nº 14.853, DE 28.12.10. ( DO 31.12.10)", "motivo": "repete o ato do item 371", "status": "sem_texto"}
+{"id": 6419, "titulo": "LEI Nº 14.825, DE 20 DE DEZEMBRO DE 2010 (DO27.12.10)", "motivo": "repete o ato do item 582", "status": "sem_texto"}
+{"id": 6960, "titulo": "LEI N.º 16.929, DE 09.07.19 (D.O. 10.07.19)", "motivo": "repete o ato do item 6705", "status": "sem_texto"}
+{"id": 7489, "titulo": "LEI Nº17.557, 14.07.2021 (D.O. 14.07.21)", "motivo": "repete o ato do item 7013", "status": "sem_texto"}
+{"id": 7250, "titulo": "LEI Nº17.453, 20.04.2021 (D.O. 22.04.21)", "motivo": "repete o ato do item 7027", "status": "sem_texto"}
+{"id": 7483, "titulo": "LEI Nº17.551, 07.07.2021 (D.O. 08.07.21)", "motivo": "repete o ato do item 7016", "status": "sem_texto"}
+{"id": 7909, "titulo": "LEI Nº17.769, 11.11.2021 (D.O. 12.11.21)", "motivo": "repete o ato do item 7012", "status": "sem_texto"}
+{"id": 7668, "titulo": "LEI Nº 17.315, 06.10.2020 (D.O. 08.10.20)", "motivo": "repete o ato do item 7029", "status": "sem_texto"}
+{"id": 6531, "titulo": "LEI N.º 16.715, DE 21.12.18 (D.O. 26.12.18)", "motivo": "repete o ato do item 6530", "status": "sem_texto"}
+{"id": 6390, "titulo": "LEI N.º 16.634, DE 19.07.18 (D.O. 23.07.18)", "motivo": "repete o ato do item 6389", "status": "sem_texto"}
+{"id": 6492, "titulo": "LEI N.º 16.688, DE 07.12.18 (D.O. 10.12.18)", "motivo": "repete o ato do item 6490", "status": "sem_texto"}
+{"id": 6436, "titulo": "LEI Nº 15.007, DE 04.10.11 (DO 07.10.11)", "motivo": "repete o ato do item 6424", "status": "sem_texto"}
+{"id": 6437, "titulo": "LEI Nº 15.064, DE 13.12.11 (DO 14.12.11)", "motivo": "repete o ato do item 6425", "status": "sem_texto"}
+{"id": 6435, "titulo": "LEI N° 14.898, DE 25.04.11 (D.O. DE 02.05.11)", "motivo": "repete o ato do item 6422", "status": "sem_texto"}
+{"id": 6223, "titulo": "LEI N.º 16.044, DE 28.06.16 (D.O. 30.06.16)", "motivo": "repete o ato do item 4173", "status": "sem_texto"}
+{"id": 5780, "titulo": "LEI N.º 16.094, DE 27.07.16 (D.O. 29.07.16)", "motivo": "repete o ato do item 4485", "status": "sem_texto"}
+{"id": 4460, "titulo": "LEI N.º 15.983, DE 03.03.16 (D.O. 07.03.16)", "motivo": "repete o ato do item 3810", "status": "sem_texto"}
+{"id": 9207, "titulo": "LEI Nº 10.688, DE 22.07.82 (D.O. DE 28.07.08) (republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9172", "status": "sem_texto"}
+{"id": 9202, "titulo": "LEI Nº 10.693, DE 22.07.82. (D.O. DE 29.07.89)", "motivo": "repete o ato do item 9157", "status": "sem_texto"}
+{"id": 9340, "titulo": "LEI Nº 10.631, DE 22.03.82 (D.O. DE 24.03.82)", "motivo": "repete o ato do item 8360", "status": "sem_texto"}
+{"id": 9206, "titulo": "LEI Nº 10.689, DE 22.07.82 (D.O. DE 28.07.82) (Republicação por incorreção 29.07.82)", "motivo": "repete o ato do item 9167", "status": "sem_texto"}
+{"id": 9203, "titulo": "LEI Nº 10.692, DE 22.07.82 (D.O. DE 28.07.82) (Republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9159", "status": "sem_texto"}
+{"id": 9344, "titulo": "LEI N° 10.627, DE 17.03.82 (D.O DE 17.03.82)", "motivo": "repete o ato do item 8356", "status": "sem_texto"}
+{"id": 9330, "titulo": "LEI Nº 10.642, DE 27.04.82 (D.O. DE 04.05.82)", "motivo": "repete o ato do item 8372", "status": "sem_texto"}
+{"id": 9291, "titulo": "LEI Nº 10.679, DE 14.07.82 (D.O. DE 16.07.82)", "motivo": "repete o ato do item 9222", "status": "sem_texto"}
+{"id": 9200, "titulo": "LEI Nº 10.695, DE 22.07.82 (D.O. DE 28.07.82) (Republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9155", "status": "sem_texto"}
+{"id": 9199, "titulo": "LEI Nº 10.696, DE 22.07.82. (D.O. DE 28.07.82) (Republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9154", "status": "sem_texto"}
+{"id": 9209, "titulo": "LEI Nº 10.686, DE 22.07.82. (D.O. DE 23.07.82)", "motivo": "repete o ato do item 9175", "status": "sem_texto"}
+{"id": 9198, "titulo": "LEI Nº 10.697, DE 22.07.82 (D.O. DE 30.07.82)", "motivo": "repete o ato do item 9153", "status": "sem_texto"}
+{"id": 9193, "titulo": "LEI Nº 10.702, DE 29.07.82. (D.O. DE 30.07.82)", "motivo": "repete o ato do item 9148", "status": "sem_texto"}
+{"id": 9331, "titulo": "LEI N.° 10.641, DE 22.04.82 (D.O. DE 30.04.82)", "motivo": "repete o ato do item 8370", "status": "sem_texto"}
+{"id": 9335, "titulo": "LEI Nº 10.636, DE 15.04.82 (D.O. DE 20.04.82) (Republicada por incorreção em 29.04.82)", "motivo": "repete o ato do item 8365", "status": "sem_texto"}
+{"id": 9290, "titulo": "LEI Nº 10.680, DE 14.07.82 (D.O. DE 16.07.82)", "motivo": "repete o ato do item 9221", "status": "sem_texto"}
+{"id": 9341, "titulo": "LEI N° 10.630, DE 22.03.82 (D.O. DE 23.03.82)", "motivo": "repete o ato do item 8359", "status": "sem_texto"}
+{"id": 9123, "titulo": "LEI Nº 10.726, DE 21.10.82 (D.O. DE 29.10.82)", "motivo": "repete o ato do item 9122", "status": "sem_texto"}
+{"id": 9336, "titulo": "LEI Nº 10.635, DE 15.04.82 (D.O. DE 16.04.82)", "motivo": "repete o ato do item 8364", "status": "sem_texto"}
+{"id": 9197, "titulo": "LEI Nº 10.698, DE 22.07.82 (D.O. DE 30.07.82)", "motivo": "repete o ato do item 9152", "status": "sem_texto"}
+{"id": 9150, "titulo": "LEI Nº 10.700, DE 22.07.82 (D.O. DE 02.08.82)", "motivo": "repete o ato do item 9195", "status": "sem_texto"}
+{"id": 9334, "titulo": "LEI Nº 10.637, DE 16.04.82 (D.O. DE 16.04.82)", "motivo": "repete o ato do item 8366", "status": "sem_texto"}
+{"id": 9196, "titulo": "LEI Nº 10.699, DE 22.07.82 (D.O. DE 30.07.82)", "motivo": "repete o ato do item 9151", "status": "sem_texto"}
+{"id": 9219, "titulo": "LEI Nº 10.681, DE 14.07.82 (D.O. DE 15.07.82)", "motivo": "repete o ato do item 9218", "status": "sem_texto"}
+{"id": 9289, "titulo": "LEI Nº 10.681, DE 14.07.82 (D.O. DE 15.07.82)", "motivo": "repete o ato do item 9218", "status": "sem_texto"}
+{"id": 9287, "titulo": "LEI Nº 10.682, DE 14.07.82 (D.O. DE 15.07.32)", "motivo": "repete o ato do item 9217", "status": "sem_texto"}
+{"id": 9288, "titulo": "LEI Nº 10.682, DE 14.07.82 (D.O. DE 15.07.32)", "motivo": "repete o ato do item 9217", "status": "sem_texto"}
+{"id": 9208, "titulo": "LEI Nº 10.687, DE 22.07.82 (D.O. DE 28.07.82) (Republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9173", "status": "sem_texto"}
+{"id": 9339, "titulo": "LEI N° 10.632, DE 23.03.82 (D.O. DE 24.03.82)", "motivo": "repete o ato do item 8361", "status": "sem_texto"}
+{"id": 9337, "titulo": "LEI Nº 10.634, DE 15.04.82 (D.O. DE 16.04.82)", "motivo": "repete o ato do item 8363", "status": "sem_texto"}
+{"id": 9329, "titulo": "LEI N.° 10.643, DE 29.04.82 (D.O. DE 11.05.82)", "motivo": "repete o ato do item 8373", "status": "sem_texto"}
+{"id": 9338, "titulo": "LEI N° 10.633, DE 15.04.82 (D.O. DE 16.04.82)", "motivo": "repete o ato do item 8362", "status": "sem_texto"}
+{"id": 9166, "titulo": "LEI Nº 10.690, DE 22.07.82 (D.O. DE 28.07.82)", "motivo": "repete o ato do item 9205", "status": "sem_texto"}
+{"id": 9194, "titulo": "LEI Nº 10.701, DE 27.07.82 (D.O. DE 12.08.82)", "motivo": "repete o ato do item 9149", "status": "sem_texto"}
+{"id": 9286, "titulo": "LEI Nº 10.683, DE 14.07.82. (D.O. DE 16.07.82)", "motivo": "repete o ato do item 9211", "status": "sem_texto"}
+{"id": 9333, "titulo": "LEI Nº 10.639, DE 22.04.82 (D.O. DE 23.04.82)", "motivo": "repete o ato do item 8368", "status": "sem_texto"}
+{"id": 9204, "titulo": "LEI Nº 10.691, DE 22.07.82 (D.O. DE 28.07.82 (republicada por incorreção em 29.07.82)", "motivo": "repete o ato do item 9163", "status": "sem_texto"}
+{"id": 9210, "titulo": "LEI Nº 10.685, DE 22.07.82. (D.O. DE 23.07.82)", "motivo": "repete o ato do item 9177", "status": "sem_texto"}
+{"id": 9332, "titulo": "LEI N.° 10.640, DE 22.04.82 (D.O. DE 23.04.82)", "motivo": "repete o ato do item 8369", "status": "sem_texto"}
+{"id": 9343, "titulo": "LEI N° 10.628, DE 22.03.82 (D.O. DE 22.03.82)", "motivo": "repete o ato do item 8357", "status": "sem_texto"}
+{"id": 9318, "titulo": "LEI Nº 10.638, DE 22.04.82 (D. O. DE 29.04.82)", "motivo": "repete o ato do item 8367", "status": "sem_texto"}
+{"id": 9319, "titulo": "LEI Nº 10.638, DE 22.04.82 (D. O. DE 29.04.82)", "motivo": "repete o ato do item 8367", "status": "sem_texto"}
+{"id": 9201, "titulo": "LEI Nº 10.694, DE 22.07.82. (D.O. DE 28.07.82)", "motivo": "repete o ato do item 9156", "status": "sem_texto"}
+{"id": 9147, "titulo": "LEI Nº 10.703, DE 13.08.82 (D.O. 13.08.82)", "motivo": "repete o ato do item 9146", "status": "sem_texto"}
+{"id": 9292, "titulo": "LEI Nº 10.678, DE 14.07.82 (D.O. DE 15.07.82)", "motivo": "repete o ato do item 9224", "status": "sem_texto"}
+{"id": 9342, "titulo": "LEI N° 10.629, DE 22.03.82 (D.O. DE 23.03.82)", "motivo": "repete o ato do item 8358", "status": "sem_texto"}
+{"id": 9171, "titulo": "LEI Nº 10.800, DE 01.06.83 (D.O. DE 10.06.83)", "motivo": "repete o ato do item 8465", "status": "sem_texto"}
+{"id": 9083, "titulo": "LEI Nº 10.788, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8352", "status": "sem_texto"}
+{"id": 8457, "titulo": "LEI Nº 10.786, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8350", "status": "sem_texto"}
+{"id": 9017, "titulo": "LEI Nº 10.786, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8350", "status": "sem_texto"}
+{"id": 9188, "titulo": "LEI Nº 10.812, DE 07.07.83 (D.O. DE 07.07.83)", "motivo": "repete o ato do item 9187", "status": "sem_texto"}
+{"id": 9282, "titulo": "LEI Nº 10.880, DE 29.12.83 (D.O. DE 29.12.83)", "motivo": "repete o ato do item 9281", "status": "sem_texto"}
+{"id": 9160, "titulo": "LEI Nº 10.792, DE 04.05.83 (D.O. DE 18.05.83)", "motivo": "repete o ato do item 8371", "status": "sem_texto"}
+{"id": 9082, "titulo": "LEI Nº 10.787, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8351", "status": "sem_texto"}
+{"id": 9164, "titulo": "LEI Nº 10.795, DE 04.05.83 (D.O. DE 04.05.83)", "motivo": "repete o ato do item 8460", "status": "sem_texto"}
+{"id": 9284, "titulo": "LEI Nº 10.881, DE 29.12.83 (D.O. DE 29.12.83)", "motivo": "repete o ato do item 9283", "status": "sem_texto"}
+{"id": 9161, "titulo": "LEI Nº 10.793, DE 04.05.83 (D.O. DE 14.06.83)", "motivo": "repete o ato do item 8458", "status": "sem_texto"}
+{"id": 9165, "titulo": "LEI Nº 10.796, DE 04.05.83 (D.O. DE 14.06.83)", "motivo": "repete o ato do item 8461", "status": "sem_texto"}
+{"id": 9015, "titulo": "LEI Nº 10.783, DE 10.01.83 (D.O. DE 25.01.83)", "motivo": "repete o ato do item 8348", "status": "sem_texto"}
+{"id": 9169, "titulo": "LEI Nº 10.798, DE 01.06.83 (D.O. DE 10.06.83)", "motivo": "repete o ato do item 8463", "status": "sem_texto"}
+{"id": 9162, "titulo": "LEI Nº 10.794, DE 04.05.83 (D.O. DE 04.05.83) (REPUBLICADO POR INCORREÇÃO 16/06/83 e 22/06/83)", "motivo": "repete o ato do item 8459", "status": "sem_texto"}
+{"id": 8456, "titulo": "LEI 10.785, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8349", "status": "sem_texto"}
+{"id": 9013, "titulo": "LEI Nº 10.785, DE 25.04.83 (D.O. DE 02.05.83)", "motivo": "repete o ato do item 8349", "status": "sem_texto"}
+{"id": 9168, "titulo": "LEI Nº 10.797, DE 23.05.83 (D.O. DE 24.05.83)", "motivo": "repete o ato do item 8462", "status": "sem_texto"}
+{"id": 9170, "titulo": "LEI Nº 10.799, DE 01.06.83 (D.O. DE 10.06.83)", "motivo": "repete o ato do item 8464", "status": "sem_texto"}
+{"id": 9084, "titulo": "LEI Nº 10.789, DE 26.04.83 (D.O. DE 29.04.83)", "motivo": "repete o ato do item 8353", "status": "sem_texto"}
+{"id": 9016, "titulo": "LEI Nº 10.784, DE 17.01.83 (D.O. DE 20.01.83) Revogada pela lei n.° 12.124, de 06.07.93", "motivo": "repete o ato do item 8455", "status": "sem_texto"}
+{"id": 9085, "titulo": "LEI Nº 10.790, DE 26.04.83 (D.O. DE 02.05.83) (Revogada pela lei n.° 10.966, de 14.12.84)", "motivo": "repete o ato do item 8354", "status": "sem_texto"}
+{"id": 9158, "titulo": "LEI Nº 10.791, DE 04.05.83 (D.O. DE 17.05.83)", "motivo": "repete o ato do item 8355", "status": "sem_texto"}
+{"id": 195, "titulo": "LEI Nº 10.910, DE 31.07.84 (D.O. DE 10.09.84)", "motivo": "repete o ato do item 124", "status": "sem_texto"}
+{"id": 160, "titulo": "LEI Nº 10.972, DE 10.12.84 (D.O. DE 12.12.84)", "motivo": "repete o ato do item 159", "status": "sem_texto"}
+{"id": 8748, "titulo": "LEI N.° 9.432, DE 30 DE NOVEMBRO DE 1970. (D.O.1°.12.70)", "motivo": "repete o ato do item 8741", "status": "sem_texto"}
+{"id": 8987, "titulo": "LEI N.° 9.376,DE 13 DE JULHO DE 1970 (D.O. 17.07.1970)", "motivo": "repete o ato do item 8986", "status": "sem_texto"}
+{"id": 10281, "titulo": "LEI N.º 10.329, DE 30/10/79 (D.O.07/11/79)", "motivo": "repete o ato do item 9876", "status": "sem_texto"}
+{"id": 10325, "titulo": "LEI N. 10.372, DE 07/12/79 (D.O. 13/12/79)", "motivo": "repete o ato do item 9833", "status": "sem_texto"}
+{"id": 10306, "titulo": "LEI N. 10.353, DE 29/11/79 D.O.03-12-79", "motivo": "repete o ato do item 9852", "status": "sem_texto"}
+{"id": 10266, "titulo": "LEI N.° 10.314, DE 28/09/79 (D.O.28/09/79)", "motivo": "repete o ato do item 9928", "status": "sem_texto"}
+{"id": 10307, "titulo": "LEI N.° 10 354, DE 29/11/79 (D.O.29-11-79)", "motivo": "repete o ato do item 9851", "status": "sem_texto"}
+{"id": 10308, "titulo": "LEI N. 10.355, DE 29/11/79 (D.O. 03/12/79)", "motivo": "repete o ato do item 9850", "status": "sem_texto"}
+{"id": 10279, "titulo": "LEI N.º 10.327, DE 24/10/79 (D.O. 06/11/79)", "motivo": "repete o ato do item 9915", "status": "sem_texto"}
+{"id": 10323, "titulo": "LEI N.° 10.370, DE 07/12/79 (D.O. 13/12/79)", "motivo": "repete o ato do item 9835", "status": "sem_texto"}
+{"id": 10290, "titulo": "LEI N. 10.337, DE 16/11/79 (D.O.16/11/79)", "motivo": "repete o ato do item 9868", "status": "sem_texto"}
+{"id": 10294, "titulo": "LEI Nº. 10.341, DE 22/11/79 (D.O.28/11/79)", "motivo": "repete o ato do item 9864", "status": "sem_texto"}
+{"id": 10273, "titulo": "LEI N.º 10.321, DE 24/10/79 (D.O. 30/10/79)", "motivo": "repete o ato do item 9921", "status": "sem_texto"}
+{"id": 10274, "titulo": "LEI N.º 10.322, DE 24/10/1979 (D.O.31/10/79)", "motivo": "repete o ato do item 9920", "status": "sem_texto"}
+{"id": 10293, "titulo": "LEI N.º 10.340, DE 22/11/79 (D.O. 03/12/1979)", "motivo": "repete o ato do item 9865", "status": "sem_texto"}
+{"id": 10271, "titulo": "LEI N. 10.319, DE 26/10/79 (D.O. 16/11/79)", "motivo": "repete o ato do item 9923", "status": "sem_texto"}
+{"id": 10304, "titulo": "LEI N.° 10.351, DE 29/11/79 (D.O.03/12/79)", "motivo": "repete o ato do item 9854", "status": "sem_texto"}
+{"id": 10275, "titulo": "LEI N.° 10.323, DE 24/10/79 (D.O. 31/10/1979)", "motivo": "repete o ato do item 9919", "status": "sem_texto"}
+{"id": 10282, "titulo": "LEI N.° 10.331, DE 30/10/79 (D.O. 08/11/1979)", "motivo": "repete o ato do item 9874", "status": "sem_texto"}
+{"id": 10365, "titulo": "LEI N.° 10.280, DE 05 DE JULHO DE 1979 (D.O 10/07/79)", "motivo": "repete o ato do item 10021", "status": "sem_texto"}
+{"id": 10291, "titulo": "LEI N.° 10.338, DE 16/11/79 (D.O. 23/11/79)", "motivo": "repete o ato do item 9867", "status": "sem_texto"}
+{"id": 10367, "titulo": "LEI N. 10.294, DE 17/07/79 (D.O.19/07/79)", "motivo": "repete o ato do item 9963", "status": "sem_texto"}
+{"id": 10301, "titulo": "LEI N.° 10.347, DE 27 DE NOVEMBRO DE 1979 (D.O.03/12/79)", "motivo": "repete o ato do item 9858", "status": "sem_texto"}
+{"id": 10295, "titulo": "LEI N.º 10.342, DE 22 DE NOVEMBRO DE 1979 (D.O.10/12/79).", "motivo": "repete o ato do item 9863", "status": "sem_texto"}
+{"id": 10366, "titulo": "LEI N. 10.291, DE 10/07/79 (D.O. 18/07/79)", "motivo": "repete o ato do item 9967", "status": "sem_texto"}
+{"id": 10322, "titulo": "LEI N. 10.369, DE 07/12/79 (D.O.20/12/79)", "motivo": "repete o ato do item 9836", "status": "sem_texto"}
+{"id": 10326, "titulo": "LEI N. 10.373, DE 10/12/79 (D.O.13/12/79)", "motivo": "repete o ato do item 9832", "status": "sem_texto"}
+{"id": 10321, "titulo": "LEI N. 10.368, DE 07/12/79 (D.O. 13/12/1979)", "motivo": "repete o ato do item 9837", "status": "sem_texto"}
+{"id": 10272, "titulo": "LEI N.º 10.320, DE 24.10.1979 (D.O. 26/10/79)", "motivo": "repete o ato do item 9922", "status": "sem_texto"}
+{"id": 9838, "titulo": "LEI N. 10.367, DE 07/12/79 (D.O. 13/12/79)", "motivo": "repete o ato do item 10320", "status": "sem_texto"}
+{"id": 10267, "titulo": "LEI N.° 10.315, DE 28/09/79 (D.O. 04/10/79).", "motivo": "repete o ato do item 9927", "status": "sem_texto"}
+{"id": 10318, "titulo": "LEI N. 10.366, DE 07/12/79 (D.O. 13.12.1979)", "motivo": "repete o ato do item 9839", "status": "sem_texto"}
+{"id": 10286, "titulo": "LEI N.° 10.333, DE 06/11/79 (D.O 06/11/1979)", "motivo": "repete o ato do item 9872", "status": "sem_texto"}
+{"id": 10280, "titulo": "LEI N.º 10.328, DE 30/10/79 (D.O. 16/11/1979)", "motivo": "repete o ato do item 9914", "status": "sem_texto"}
+{"id": 10313, "titulo": "LEI N. 10. 360, DE 05/12/79 (D.O. 13.12.79)", "motivo": "repete o ato do item 9845", "status": "sem_texto"}
+{"id": 10310, "titulo": "LEI N. 10.357, DE 05/12/79 (D.O.09/12/79)", "motivo": "repete o ato do item 9848", "status": "sem_texto"}
+{"id": 10288, "titulo": "LEI N. 10.335, DE 06/11/79 (D.O. 9/11/79)", "motivo": "repete o ato do item 9870", "status": "sem_texto"}
+{"id": 10299, "titulo": "LEI N. 10.345, DE 27/11/79 (D.O. 27/11/1979)", "motivo": "repete o ato do item 9860", "status": "sem_texto"}
+{"id": 9843, "titulo": "LEI N°. 10.362, DE 06.12.79 (D.O. 06.12.79)", "motivo": "repete o ato do item 10315", "status": "sem_texto"}
+{"id": 10287, "titulo": "LEI N. 10.334, DE 06/11/79 (D.O.09/11/1979)", "motivo": "repete o ato do item 9871", "status": "sem_texto"}
+{"id": 10278, "titulo": "LEI N.º 10.326, DE 24/10/79 (D.O.31/10/1979)", "motivo": "repete o ato do item 9916", "status": "sem_texto"}
+{"id": 10270, "titulo": "LEI N.° 10.318, DE 18/10/79 (D.O.30/10/79)", "motivo": "repete o ato do item 9924", "status": "sem_texto"}
+{"id": 10303, "titulo": "LEI N. 10.350, DE 29/11/79 (D.O.05/12/1979)", "motivo": "repete o ato do item 9855", "status": "sem_texto"}
+{"id": 10319, "titulo": "LEI N. 10.363, DE 06.12.79. (D.O. DE 06/12/79)", "motivo": "repete o ato do item 9842", "status": "sem_texto"}
+{"id": 10311, "titulo": "LEI N. 10.358, DE 05/12/79 (D.O. 07/12/1979)", "motivo": "repete o ato do item 9847", "status": "sem_texto"}
+{"id": 10300, "titulo": "LEI N.º 10.346, DE 27/11/79 (D.O.22/02/80)", "motivo": "repete o ato do item 9859", "status": "sem_texto"}
+{"id": 10316, "titulo": "LEI N. 10.364, DE 06 DE DEZEMBRO DE 1979 (D.O. 06/12/79)", "motivo": "repete o ato do item 9841", "status": "sem_texto"}
+{"id": 10305, "titulo": "LEI N. 10.352, DE 29/11/79 D.O. 07/12/1979", "motivo": "repete o ato do item 9853", "status": "sem_texto"}
+{"id": 10297, "titulo": "LEI N. 10.343, DE 22/11/79 (D.O.22/11/79)", "motivo": "repete o ato do item 9862", "status": "sem_texto"}
+{"id": 10328, "titulo": "LEI N. 10.375, DE 20/12/79 (D.O. 21.12.79)", "motivo": "repete o ato do item 9830", "status": "sem_texto"}
+{"id": 10317, "titulo": "LEI N. 10.365, DE 07/12/79 (D.O. 10/12/79)", "motivo": "repete o ato do item 9840", "status": "sem_texto"}
+{"id": 10289, "titulo": "LEI N. 10.336, DE 13/11/79 (D.O. 13/11/79)", "motivo": "repete o ato do item 9869", "status": "sem_texto"}
+{"id": 10327, "titulo": "LEI N°. 10.374, DE 20.12.79 (D.O. 21.12.79)", "motivo": "repete o ato do item 9831", "status": "sem_texto"}
+{"id": 10324, "titulo": "LEI N. 10.371, DE 07/12/79 (D.O.13/12/79)", "motivo": "repete o ato do item 9834", "status": "sem_texto"}
+{"id": 10368, "titulo": "LEI N. 10.294-A, DE 31/07/79 (D.O. 31/08/79)", "motivo": "repete o ato do item 9961", "status": "sem_texto"}
+{"id": 10277, "titulo": "LEI N.° 10.325, DE 24/10/79 (D.O.29/10/79) (Revogada pela Lei n.º 10.809, de 27 de junho de 1983)", "motivo": "repete o ato do item 9917", "status": "sem_texto"}
+{"id": 10309, "titulo": "LEI N. 10.356, DE 05/12/79 (D.O.05/12/79)", "motivo": "repete o ato do item 9849", "status": "sem_texto"}
+{"id": 10285, "titulo": "LEI N.º 10.332, DE 30/10/79 (D.O.05/11/79)", "motivo": "repete o ato do item 9873", "status": "sem_texto"}
+{"id": 10292, "titulo": "LEI N.° 10.339, DE 19/11/79 (D.O. 22/11/79)", "motivo": "repete o ato do item 9866", "status": "sem_texto"}
+{"id": 10364, "titulo": "LEI N.° 10.279, DE 05 DE JULHO DE 1979 (D.O. 10/07/79)", "motivo": "repete o ato do item 10022", "status": "sem_texto"}
+{"id": 10312, "titulo": "LEI N. 10.359, DE 05/12/79 (D.O. 13/12/79)", "motivo": "repete o ato do item 9846", "status": "sem_texto"}
+{"id": 10276, "titulo": "LEI N.° 10.324, DE 24/10/79 (D.O. 31/10/1979)", "motivo": "repete o ato do item 9918", "status": "sem_texto"}
+{"id": 10314, "titulo": "LEI N. 10.361, DE 06.12.79 (D.O. 13/12/1979)", "motivo": "repete o ato do item 9844", "status": "sem_texto"}
+{"id": 10302, "titulo": "LEI N. 10.348, DE 28/11/79 (D.O. 28.11.79)", "motivo": "repete o ato do item 9857", "status": "sem_texto"}
+{"id": 10269, "titulo": "LEI N.º 10.317 DE 10/10/1979 (D.O.15/10/79)", "motivo": "repete o ato do item 9925", "status": "sem_texto"}
+{"id": 8317, "titulo": "LEI Nº 12.781, DE 30.12.97 (D.O. DE 30.12.97)", "motivo": "repete o ato do item 8292", "status": "sem_texto"}
+{"id": 5814, "titulo": "LEI Nº 13.720, DE 21.12.05 (D.O. 06.01.06).( Proj. Lei Nº01/05 – TCE)", "motivo": "repete o ato do item 5195", "status": "sem_texto"}
+{"id": 5810, "titulo": "LEI Nº 13.573, DE 17.01.05 (D.O. DE 21.01.05)", "motivo": "repete o ato do item 3446", "status": "sem_texto"}
+{"id": 3477, "titulo": "LEI Nº 13. 578, DE 21.01.05 (D.O. DE 25.01.05)", "motivo": "repete o ato do item 3476", "status": "sem_texto"}
+{"id": 5811, "titulo": "LEI Nº 13. 578, DE 21.01.05 (D.O. DE 25.01.05)", "motivo": "repete o ato do item 3476", "status": "sem_texto"}
+{"id": 6257, "titulo": "LEI Nº 13.578, DE 21.01.05 (D.O. DE 25.01.05).", "motivo": "repete o ato do item 3476", "status": "sem_texto"}
+{"id": 5838, "titulo": "LEI N.° 13.708 DE 07.12.05 (D.O. DE 13.12.05).(Proj. Lei nº 6.766/05 – Executivo)", "motivo": "repete o ato do item 5161", "status": "sem_texto"}
+{"id": 5812, "titulo": "LEI N.° 13.658, DE 20.09.05 (D.O. DE 23.09.05)( Mens. Nº 6.772/05 – Executivo)", "motivo": "repete o ato do item 4624", "status": "sem_texto"}
+{"id": 6281, "titulo": "LEI Nº 13.419, DE 30.12.03 (D.O. DE 31.12.03)", "motivo": "repete o ato do item 6226", "status": "sem_texto"}
+{"id": 6273, "titulo": "LEI Nº 13.411, DE 15.12.03. (D.O. DE 17.12.03)", "motivo": "repete o ato do item 6219", "status": "sem_texto"}
+{"id": 5784, "titulo": "LEI Nº 13.298, DE 02.04.03 (D.O. DE 02.04.03)", "motivo": "repete o ato do item 3169", "status": "sem_texto"}
+{"id": 5764, "titulo": "LEI Nº 13.496, DE 02.07.04 (D.O. DE 05.07.04)", "motivo": "repete o ato do item 4034", "status": "sem_texto"}
+{"id": 5242, "titulo": "LEI COMPLEMENTAR N.º 53, DE 10.06.05 (D.O. DE 14.06.05)", "motivo": "repete o ato do item 5566", "status": "sem_texto"}
+{"id": 1710, "titulo": "LEI N.º 15.192, DE 19.07.12 (D.O. 24.07.12)", "motivo": "repete o ato do item 6573", "status": "sem_texto"}
+{"id": 8537, "titulo": "LEI Nº 18.515, DE 23.10.23 (D.O. 24.10.23)", "motivo": "repete o ato do item 8535", "status": "sem_texto"}
+{"id": 8543, "titulo": "LEI N° 18.522, DE 23.10.23 (D.O. 25.10.23)", "motivo": "repete o ato do item 8542", "status": "sem_texto"}
+{"id": 8730, "titulo": "LEI N.° 9.354, DE 9 DE DEZEMBRO DE 1969 (D.O. 11.12.1969)", "motivo": "repete o ato do item 8740", "status": "sem_texto"}
+{"id": 8744, "titulo": "LEI N.° 9.431, DE 30 DE NOVEMBRO DE 1970. (D.O. 08.12.70)", "motivo": "repete o ato do item 8749", "status": "sem_texto"}
+{"id": 8374, "titulo": "LEI N.° 10.644, DE 29.04.82 (D.O. DE 03.05.82)", "motivo": "repete o ato do item 9328", "status": "sem_texto"}
+{"id": 9604, "titulo": "LEI N.° 9.780, DE 29 DE NOVEMBRO DE 1973 (D.O. 30.11.73)", "motivo": "repete o ato do item 9607", "status": "sem_texto"}
+{"id": 9926, "titulo": "LEI N.º 10.316, DE 08/10/1979 (D.O. 09/10/79)", "motivo": "repete o ato do item 10268", "status": "sem_texto"}
+{"id": 8422, "titulo": "LEI N° 18.442, DE 31.07.23 (D.O. 31.07.23)", "motivo": "repete o ato do item 8441", "status": "sem_texto"}
+{"id": 1432, "titulo": "LEI N° 14662, DE 14.04.10 (D.O. DE 19.04.10)", "motivo": "repete o ato do item 6410", "status": "sem_texto"}
+{"id": 10590, "titulo": "LEI N° 18.835, DE 03.06.24 (D.O. 05.06.24)", "motivo": "repete o ato do item 10589", "status": "sem_texto"}

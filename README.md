@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 03/12/2026 eram **1.550.250 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 04/12/2026 eram **1.549.906 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 531.069 | 91,7% |
+| 1 | Legislação federal e leis estaduais | 530.725 | 91,6% |
 | 2 | Infralegal e jurisprudência | 883.941 | 80,3% |
 | 3 | Direito municipal | 135.240 | 1,2% |
-| | **Total** | **1.550.250** | |
+| | **Total** | **1.549.906** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -208,7 +208,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
-| CE | BELT (Banco Eletrônico de Leis Temáticas) | HTML |
+| CE | BELT (Banco Eletrônico de Leis Temáticas) | HTML; PDF em duas leis cuja página não traz o texto |
 | DF | SINJ-DF | texto compilado |
 | ES, SE | sistema de legislação das Assembleias | HTML, compilado quando disponível; no ES, com a redação revogada tachada, e PDF ou Word quando o ato só existe assim (quase todos de 2018 em diante) |
 | GO | Legisla Goiás (Casa Civil) | HTML |
