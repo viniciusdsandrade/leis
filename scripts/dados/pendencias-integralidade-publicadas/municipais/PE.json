@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/PE/surubim/lei-organica/1990/lei-organica-1-1990-sapl-208.md",
+      "sha256_md": "38623f093c9f11fd74e2f7aa954568e7643aac5d116a950c02e3f44e748a0b21",
+      "estado": "cor_sem_significado_juridico_esclarecido",
+      "motivo": "Disposição em vermelho sem nota suficiente para inferir seu status; manter cor/rótulo e edição ou obter esclarecimento oficial.",
+      "evidencia": {
+        "manifesto": "municipais/_lotes/20261020-overlay-58los-visual-v2/resultados.json",
+        "sha256_manifesto": "1e0f430103b1ca86b899061c5d569e5e13243dd8cd23b94e27e5ae32e7b978a1",
+        "fonte": "municipais/_fonte/organicas-sapl/sapl.surubim.pe.leg.br/208.bin",
+        "sha256_fonte": "018406aa3d520d00aba4317c6afed6ea533d28c62a0a890575e65491dcc2b68e"
+      }
+    }
+  ]
+}

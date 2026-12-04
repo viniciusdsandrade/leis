@@ -4,11 +4,13 @@ import json
 import os
 import sys
 import tempfile
+from pathlib import Path
 import unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import releitura as r  # noqa: E402
+import pendencias_integralidade as pi  # noqa: E402
 
 TEXTO = "Texto do artigo com tamanho bastante para o documento."
 
@@ -177,17 +179,14 @@ class Regravacao(unittest.TestCase):
             for nome in ("a.md", "b.md", "c.md"):
                 with open(os.path.join(estaduais, "XX", nome), "w", encoding="utf-8") as f:
                     f.write(nome)
-            registro = os.path.join(raiz, "registro.json")
             de_outra = {"path": "estaduais/XX/b.md", "sha256_md": "0", "estado": "outro", "motivo": "m", "evidencia": {"manifesto": "x"}}
-            with open(registro, "w", encoding="utf-8") as f:
-                json.dump({"pendentes": [de_outra]}, f)
+            pi.gravar(raiz, [de_outra], "2026-12-01")
             linha = {"estado": "e", "fonte": "u", "sha256_html": "1", "imagens": ["i"]}
-            with mock.patch.object(r, "RAIZ_ESTADUAIS", estaduais), mock.patch.object(r, "REGISTRO", registro):
+            with mock.patch.object(r, "RAIZ_ESTADUAIS", estaduais):
                 pendentes = os.path.join(estaduais, "XX", "_pend.jsonl")
                 r.registrar([{"path": f"estaduais/XX/{n}.md", **linha} for n in "cab"], pendentes, {"e": "motivo"}, "col.py", "2026-12-03")
                 r.registrar([{"path": "estaduais/XX/a.md", **linha}], pendentes, {"e": "motivo"}, "col.py", "2026-12-04")
-            with open(registro, encoding="utf-8") as f:
-                dados = json.load(f)["pendentes"]
+            dados = pi.ler(raiz)
         self.assertEqual([i["path"] for i in dados], ["estaduais/XX/b.md", "estaduais/XX/a.md"])
         self.assertEqual(dados[0], de_outra)
         self.assertEqual(dados[1]["evidencia"]["detectado_por"], "releitura por col.py, 2026-12-03")
@@ -199,25 +198,21 @@ class Regravacao(unittest.TestCase):
             for nome in ("a.md", "c.md", "d.md"):
                 with open(os.path.join(estaduais, "XX", nome), "w", encoding="utf-8") as f:
                     f.write(nome)
-            registro = os.path.join(raiz, "registro.json")
-            de_outra = {"path": "estaduais/YY/z.md", "sha256_md": "0", "estado": "outro", "motivo": "m", "evidencia": {"manifesto": "x"}}
-            with open(registro, "w", encoding="utf-8") as f:
-                json.dump({"pendentes": []}, f)
+            de_outra = {"path": "estaduais/XX/z.md", "sha256_md": "0", "estado": "outro", "motivo": "m", "evidencia": {"manifesto": "x"}}
+            de_outra_pasta = {**de_outra, "path": "estaduais/YY/y.md"}
             linha = {"estado": "e", "fonte": "u", "sha256_html": "1", "imagens": ["i"]}
-            with mock.patch.object(r, "RAIZ_ESTADUAIS", estaduais), mock.patch.object(r, "REGISTRO", registro):
+            with mock.patch.object(r, "RAIZ_ESTADUAIS", estaduais):
                 pendentes = os.path.join(estaduais, "XX", "_pend.jsonl")
                 r.registrar([{"path": f"estaduais/XX/{n}.md", **linha} for n in "ac"], pendentes, {"e": "motivo"}, "col.py", "2026-12-03")
-                with open(registro, encoding="utf-8") as f:
-                    dados = json.load(f)
-                dados["pendentes"].append(de_outra)  # outra frente registrou depois
-                with open(registro, "w", encoding="utf-8") as f:
-                    json.dump(dados, f)
+                pi.gravar(raiz, pi.ler(raiz) + [de_outra, de_outra_pasta], "2026-12-03")  # outras frentes registraram depois
+                yy = Path(raiz, pi.fatia(de_outra_pasta["path"])).read_bytes()
                 with open(os.path.join(estaduais, "XX", "c.md"), "w", encoding="utf-8") as f:
                     f.write("c relido")
                 r.registrar([{"path": f"estaduais/XX/{n}.md", **linha} for n in "acd"], pendentes, {"e": "motivo"}, "col.py", "2026-12-04")
-            with open(registro, encoding="utf-8") as f:
-                dados = json.load(f)["pendentes"]
-        self.assertEqual([i["path"] for i in dados], ["estaduais/XX/a.md", "estaduais/XX/c.md", "estaduais/YY/z.md", "estaduais/XX/d.md"])
+            dados = pi.ler(raiz)
+            self.assertEqual(Path(raiz, pi.fatia(de_outra_pasta["path"])).read_bytes(), yy)
+        self.assertEqual([i["path"] for i in dados], ["estaduais/XX/a.md", "estaduais/XX/c.md", "estaduais/XX/z.md", "estaduais/XX/d.md",
+                                                     "estaduais/YY/y.md"])
         self.assertEqual(dados[1]["sha256_md"], hashlib.sha256(b"c relido").hexdigest())
 
 

@@ -1,0 +1,57 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/RN/emendas-constitucionais/2020/ec-20-2020-09-29-mykoc6n9xf.md",
+      "sha256_md": "334485ae1aba89beaab7b8ad2a3ba8dcf936eb8242119ebbd6cd5212bb4dd704",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 32 dos 33 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.rn.leg.br/storage/legislacao/2023/vfjp7qfeox58gsfvyvujmykoc6n9xf.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11177,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 48747
+        }
+      }
+    },
+    {
+      "path": "estaduais/RN/leis-ordinarias/2024/lei-11671-2024-01-10-i4tns9ok9l.md",
+      "sha256_md": "f5a8508d26e45850596d062839c815c33c851cd6e7b85a58fb433b30e4620f85",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 67 dos 18668 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.rn.leg.br/storage/legislacao/2024/a63xgc5p3ul3gmrb7dp2i4tns9ok9l.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17932,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 2419988
+        }
+      }
+    },
+    {
+      "path": "estaduais/RN/leis-ordinarias/2012/lei-9648-2012-08-01-07bee2819c.md",
+      "sha256_md": "b3d2edbc63163ca8720cd370e9f55f565fbb27297f2a2443c37ca1dbf40c34f2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 12 dos 764 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.rn.leg.br/storage/legislacao//arq50507bee2819c.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 753,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 205381
+        }
+      }
+    }
+  ]
+}

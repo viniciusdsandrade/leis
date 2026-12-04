@@ -34,7 +34,8 @@ O que não passa fica em reguladores/confaz/_falhas.jsonl, com o motivo.
 Com `--imagem-pendente`, o ato retido só pela imagem no corpo (o modelo de documento, o mapa ou a tabela escaneada)
 entra sem ela: todas as outras condições continuam valendo, o front matter diz quantas imagens ficaram de fora
 (`imagens_nao_transcritas`) e o arquivo é anotado em reguladores/confaz/_imagens_pendentes.jsonl, de onde vai para o
-registro de pendências de integralidade (scripts/dados/pendencias-integralidade-publicadas.json).
+registro de pendências de integralidade
+(scripts/dados/pendencias-integralidade-publicadas/reguladores/confaz.json).
 
 Despachos e atos COTEPE (`--secoes despacho,atos`, desde 28/11/2026): os despachos do Secretário-Executivo e da
 Diretoria do CONFAZ (/legislacao/despacho/<ano>/dp032_24, despacho-48-26) e os atos da Comissão Técnica Permanente do

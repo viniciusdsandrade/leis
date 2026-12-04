@@ -24,7 +24,8 @@ Com `--anexos --anexo-pendente`, esse ato entra sem o arquivo que não dá trans
 transcritos ficam como sempre, o arquivo de fora ganha uma seção que só o identifica (nome, código e SHA-256), o
 cabeçalho diz quais ficaram de fora (`anexos_nao_transcritos`) e o arquivo é anotado em estaduais/PR/
 _anexos_pendentes.jsonl, de onde vai para o registro de pendências de integralidade
-(scripts/dados/pendencias-integralidade-publicadas.json). O anexo que a fonte não entrega segue retendo o ato.
+(scripts/dados/pendencias-integralidade-publicadas/estaduais/PR.json). O anexo que a fonte não entrega segue retendo o
+ato.
 """
 import datetime as dt
 import glob

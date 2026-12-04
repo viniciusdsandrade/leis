@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/MA/vitoria-do-mearim/lei-organica/1990/lei-organica-1-1990-sapl-1.md",
+      "sha256_md": "94c9456b7848a0078f9786ebe808b7640687772b7f7ca7dc45d826d91efef4c5",
+      "estado": "cor_sem_significado_juridico_esclarecido",
+      "motivo": "Disposição em vermelho sem nota suficiente para inferir seu status; manter cor/rótulo e edição ou obter esclarecimento oficial.",
+      "evidencia": {
+        "manifesto": "municipais/_lotes/20261020-overlay-58los-visual-v2/resultados.json",
+        "sha256_manifesto": "1e0f430103b1ca86b899061c5d569e5e13243dd8cd23b94e27e5ae32e7b978a1",
+        "fonte": "municipais/_fonte/organicas-sapl/sapl.vitoriadomearim.ma.leg.br/1.bin",
+        "sha256_fonte": "aa06f3f61b7fe9f556e7397b6fcfe19b1818b62e9d8eec51f7b45425a7c5573a"
+      }
+    }
+  ]
+}

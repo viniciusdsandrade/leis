@@ -64,6 +64,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "estados"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from anexos_fonte import remissoes_sem_representacao  # noqa: E402
 from comum import Rede, canonico, html_para_md, yaml_str  # noqa: E402
+import pendencias_integralidade  # noqa: E402
 from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual  # noqa: E402
 from portal_diario_oficial import vedados_pelo_robots  # noqa: E402
 
@@ -77,7 +78,6 @@ FONTE = RAIZ / "municipais/_fonte/legislacao-sao-paulo"
 INDICE = RAIZ / "municipais/_indice/legislacao-sao-paulo"
 FALHAS = DESTINO / "_falhas.jsonl"
 PENDENTES = DESTINO / "_anexos_pendentes.jsonl"
-REGISTRO = RAIZ / "scripts/dados/pendencias-integralidade-publicadas.json"
 AGENTE = "Mozilla/5.0 (compatible; coletor/1.0)"
 RPS_DOC = 0.2  # o Diário Oficial serve só os anexos, alguns com dezenas de megabytes
 CAMINHOS = {HOST: ["/busca", "/leis/", "/lei-", "/decreto-"], HOST_DOC: ["/md_epubli_visualizar.php"]}
@@ -741,13 +741,13 @@ def registrar_pendencias(hoje=None):
     As entradas das outras frentes não mudam. Devolve (novas, retiradas, total de São Paulo)."""
     hoje = hoje or dt.date.today()
     manifesto = "municipais/SP/sao-paulo/_anexos_pendentes.jsonl"
-    bruto = REGISTRO.read_bytes()
-    dados = json.loads(bruto)
-    if (json.dumps(dados, ensure_ascii=False, indent=2) + "\n").encode("utf-8") != bruto:
-        raise SystemExit("o registro não tem a formatação esperada (indent=2, ensure_ascii=False, quebra no fim)")
+    try:
+        registro = pendencias_integralidade.ler(RAIZ)
+    except ValueError as erro:
+        raise SystemExit(str(erro))
     linhas = {p["path"]: p for p in ler_jsonl(PENDENTES) if (RAIZ / p["path"]).exists()}
     sha_manifesto = hashlib.sha256(PENDENTES.read_bytes()).hexdigest() if PENDENTES.exists() else ""
-    anteriores = {i["path"]: i for i in dados["pendentes"]
+    anteriores = {i["path"]: i for i in registro
                   if isinstance(i["evidencia"], dict) and i["evidencia"].get("manifesto") == manifesto}
 
     def entrada(caminho):
@@ -762,14 +762,13 @@ def registrar_pendencias(hoje=None):
                               f"coleta por scripts/baixar_legislacao_sp.py, {hoje.isoformat()}",
                               "trecho": {k: p[k] for k in ("anexos", "remissoes", "imagens") if k in p}}}
 
-    pendentes = [entrada(i["path"]) if i["path"] in anteriores else i for i in dados["pendentes"]
+    pendentes = [entrada(i["path"]) if i["path"] in anteriores else i for i in registro
                  if i["path"] not in anteriores or i["path"] in linhas]
     novas = sorted(set(linhas) - set(anteriores))
     pendentes += [entrada(c) for c in novas]
     if len({i["path"] for i in pendentes}) != len(pendentes):
         raise SystemExit("caminho repetido no registro de pendências")
-    dados["pendentes"] = pendentes
-    escrever(REGISTRO, json.dumps(dados, ensure_ascii=False, indent=2) + "\n")
+    pendencias_integralidade.gravar(RAIZ, pendentes, hoje)
     return len(novas), len(set(anteriores) - set(linhas)), len(linhas)
 
 

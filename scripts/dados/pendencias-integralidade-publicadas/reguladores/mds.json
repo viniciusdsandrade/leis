@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "reguladores/mds/resolucoes/2024/resolucao-ggpaa-n-11-de-5-de-setembro-de-2024-582904842.md",
+      "sha256_md": "8ba7c17dc1dfbfcd398392313baa85f39a53e682423f85b60bdf25d4124dcb07",
+      "estado": "fidelidade_renderizada_em_revisao",
+      "motivo": "Alerta conservador de renderização de listas, separadores ou apresentação. Exige contexto da estrutura HTML antes de inferir ausência; sem ausência normativa confirmada.",
+      "evidencia": {
+        "manifesto": "scripts/dados/reguladores-fidelidade-renderizada-20261020-009.json",
+        "sha256_manifesto": "3ec5d45cf449fdfde86df5b2424a934146483a541e2955ec2791d20072e05a61",
+        "sha256_fonte": "cbf7289ad449a807ac0797249be08cc2eca92d3eb5fdd4462bf06456f57cff33",
+        "contexto": {
+          "posicao": 2617,
+          "fonte": "----------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------\" (NR) Art. 2º Esta Resolução entra em vigor na dat",
+          "md": "--------------------------------------------------------------------------------\" (NR) Art. 2º Esta Resolução entra em vigor na data de sua publicação. GILSON ALCEU BITTENCOURT p/Presidência da República KELMA CHRISTINA MELO DOS SANTOS CRUZ"
+        },
+        "assinatura_numerica_igual": false
+      }
+    }
+  ]
+}

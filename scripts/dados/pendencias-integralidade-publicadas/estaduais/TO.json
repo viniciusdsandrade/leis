@@ -1,0 +1,126 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/TO/leis-ordinarias/1998/lei-1004-1998.md",
+      "sha256_md": "fec77798ac6a29a1190de6dc9c678bb3851ce95b66272704281245d70ecfcc53",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 28 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7256",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 42,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8336
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/1998/lei-982-1998.md",
+      "sha256_md": "1ab63ad61d7166d553c5928034f5a76d0094c390973480489819ae8a8f7dcb9d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 42 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7234",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 40,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8947
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/1998/lei-983-1998.md",
+      "sha256_md": "c528d569164e22f5d59c27068c676fd388f94db5d7a5f21fd5a69dcee2b14025",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 1 dos 36 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7235",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 4975
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/1998/lei-984-1998.md",
+      "sha256_md": "44b6a66931d9b42a1f7f77fb289b3f1f6fe8c6311df7e96f355274d86efcb043",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 42 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7236",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 40,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8947
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/1999/lei-1058-1999.md",
+      "sha256_md": "7950fab7bda4f47b47a7c9f9218b0048032b343b2589747b4a83e924e70e2ba3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 7 dos 255 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7307",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 104,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 35199
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/1999/lei-1109-1999.md",
+      "sha256_md": "8683f2d86bb4a30c9ba19c1b69db96b8aa8957b856ce2d5ca9b1011e0630964c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 2 dos 104 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7357",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 40,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 16259
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2025/lei-ordinaria-4904-2025-id1453.md",
+      "sha256_md": "287ff9bc31eb2bc1b7f943f6c9e4caef5c43582b45ced2c640f606fcea6d57d3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto da fonte traz 199 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
+      "evidencia": {
+        "fonte": "https://sapl.al.to.leg.br/norma/1453",
+        "arquivo_fonte": "https://sapl.al.to.leg.br/media/sapl/public/normajuridica/2025/1453/lei_4904-2025.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 199,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 216327
+        }
+      }
+    }
+  ]
+}

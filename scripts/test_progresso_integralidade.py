@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
-from pendencias_integralidade import REGISTRO, carregar
+from pendencias_integralidade import carregar, fatia
 from plano import Item
 import progresso
 
@@ -27,7 +27,7 @@ class ProgressoTest(unittest.TestCase):
             pasta.mkdir(parents=True)
             for nome in ('apto.md', 'pendente.md'):
                 (pasta / nome).write_text('# Ato\n')
-            registro = raiz / REGISTRO
+            registro = raiz / fatia('federal/decretos/pendente.md')
             registro.parent.mkdir(parents=True)
             registro.write_text(json.dumps({'pendentes': [{'path': 'federal/decretos/pendente.md',
                 'sha256_md': 'a' * 64, 'motivo': 'anexo pendente', 'evidencia': 'fonte oficial'}]}))

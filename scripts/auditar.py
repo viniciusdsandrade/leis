@@ -4,7 +4,7 @@
     python3 -I scripts/auditar.py --staged
 
 Não certifica a completude jurídica nem a fidelidade da conversão à fonte. Texto ilegível (fonte do PDF sem mapa de
-caracteres, acento perdido) só passa no documento registrado em scripts/dados/pendencias-integralidade-publicadas.json.
+caracteres, acento perdido) só passa no documento registrado em scripts/dados/pendencias-integralidade-publicadas/.
 O documento desse registro que o lote muda tem de mudar com ele: o hash do registro é o do documento, e o caminho que o
 lote tira do lugar (removido ou renomeado) não pode ficar no registro, senão a pendência se perde.
 """

@@ -1,0 +1,3210 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33082-2020-dom-7834-dec-33082.md",
+      "sha256_md": "3121392f31681f51d72be1efdea868ff693eb36022dd5856025803f9bd98e6c3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 46 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f3ad7bfe-43b3-4692-b801-ed04d85ca97c_dom-7834-06-11-2020.pdf",
+        "sha256_fonte": "86814b0cf84a9ec6dbcb4a3932bc5f09da1f24850a7c1d7344ff77c94bcb2495",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 18,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 46,
+          "caracteres_no_corpo": 3892
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33090-2020-dom-7835-dec-33090.md",
+      "sha256_md": "634369b0d91e080945750b256af8995e391efdd2303553d8587440d2ce6bc68b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f603b66a-3ee9-4b40-96bd-4cd583f014fa_dom-7835-07-11-2020.pdf",
+        "sha256_fonte": "d6f35b6ce385d008d3f8b0b2e1ab8beb7090681efa714a9d0ffbdce1b5b0efd4",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2707
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33094-2020-dom-7836-dec-33094.md",
+      "sha256_md": "09a5949ef12489925c078786b433fef5fc7ddfb4394cd178e32ae264601d0539",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5d7886d9-90d8-441a-8ad8-1548516f63f3_dom-7836-10-11-2020.pdf",
+        "sha256_fonte": "e3832652345e87c1e6e49f5a4a7ac16c43a00143a166502bc88fcd32cb37d842",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2820
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33096-2020-dom-7836-dec-33096.md",
+      "sha256_md": "1a77ab6aea7c83a7dfaf40d75237b41725afbba02e048ac68f635a0446b064c7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5d7886d9-90d8-441a-8ad8-1548516f63f3_dom-7836-10-11-2020.pdf",
+        "sha256_fonte": "e3832652345e87c1e6e49f5a4a7ac16c43a00143a166502bc88fcd32cb37d842",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2720
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33099-2020-dom-7836-dec-33099.md",
+      "sha256_md": "ec3005c60595d57e4d32a5efa31f4132d66ce26fc4cf2ef9a5bc720ab4598c9d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5d7886d9-90d8-441a-8ad8-1548516f63f3_dom-7836-10-11-2020.pdf",
+        "sha256_fonte": "e3832652345e87c1e6e49f5a4a7ac16c43a00143a166502bc88fcd32cb37d842",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2975
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33113-2020-dom-7840-dec-33113.md",
+      "sha256_md": "dc91735034a5715111afcde248f8e40e62800dab0ff59b1c9194901f9aed2bbd",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 63 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e5edff12-c1c9-4eef-8590-d227a18def63_dom-7840-13-11-2020.pdf",
+        "sha256_fonte": "b2734ecea1d35d45b4e150719aeee7bdfa1cb6602144fef3bdc961b184bae78a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 22,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 63,
+          "caracteres_no_corpo": 4833
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33114-2020-dom-7840-dec-33114.md",
+      "sha256_md": "72eba05f8073f339bccad8b63d6daf795050635b5f259c96263c3d1d1da08d02",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e5edff12-c1c9-4eef-8590-d227a18def63_dom-7840-13-11-2020.pdf",
+        "sha256_fonte": "b2734ecea1d35d45b4e150719aeee7bdfa1cb6602144fef3bdc961b184bae78a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 49,
+          "caracteres_no_corpo": 4121
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33117-2020-dom-7842-dec-33117.md",
+      "sha256_md": "cb6a6a27ea5436311866bd8aeeeab02cc8a5a0a2d58c298b07c7088ec180f302",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/19c05c7f-f2ab-4431-b427-6133561d0ce6_dom-7842-14-11-2020.pdf",
+        "sha256_fonte": "df3b1778bf933938bae01e48302371d3566c4e9158310ed933d02070c898fdac",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 18,
+          "caracteres_no_corpo": 2645
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33127-2020-dom-7844-dec-33127.md",
+      "sha256_md": "e629ff26584e1759dccc4f87ca8b0c0a3d079c07fc03d1f3d1da692554a1fafa",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1ba29dd1-0d34-4945-8b4f-0c9c8f9f95eb_dom-7844-18-11-2020.pdf",
+        "sha256_fonte": "60ae99ead924adb948494a84bf94b0aef4e96eca150907cef85f2c1f3bab78b7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 53,
+          "caracteres_no_corpo": 4354
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33129-2020-dom-7844-dec-33129.md",
+      "sha256_md": "2a86d8f24942262f662df2314231de6fcd1498688e137c506fb8d30faad06329",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 70 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1ba29dd1-0d34-4945-8b4f-0c9c8f9f95eb_dom-7844-18-11-2020.pdf",
+        "sha256_fonte": "60ae99ead924adb948494a84bf94b0aef4e96eca150907cef85f2c1f3bab78b7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 26,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 70,
+          "caracteres_no_corpo": 5190
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33131-2020-dom-7844-dec-33131.md",
+      "sha256_md": "458e126acc84e06dd42da0cd8f3b27eb190cecf32237dd2ab056ed431700f7f9",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 44 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1ba29dd1-0d34-4945-8b4f-0c9c8f9f95eb_dom-7844-18-11-2020.pdf",
+        "sha256_fonte": "60ae99ead924adb948494a84bf94b0aef4e96eca150907cef85f2c1f3bab78b7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 44,
+          "caracteres_no_corpo": 3825
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33142-2020-dom-7846-dec-33142.md",
+      "sha256_md": "3e076bd051a865a0fcd4a7e702b20e860ded582e6e96a72698eef9b5216d6483",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5409512a-7171-4a37-ac01-c2ac77a99fcc_dom-7846-20-11-2020.pdf",
+        "sha256_fonte": "05925aaea24f3c7ed9677d11d75ff4567330a4b9473528e7c44cdacb500efbdc",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2809
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33143-2020-dom-7846-dec-33143.md",
+      "sha256_md": "a3f6d0180381b2c7be32559c6f2790084e8b8d80165f420c1a20b078797eeca7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 41 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5409512a-7171-4a37-ac01-c2ac77a99fcc_dom-7846-20-11-2020.pdf",
+        "sha256_fonte": "05925aaea24f3c7ed9677d11d75ff4567330a4b9473528e7c44cdacb500efbdc",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 41,
+          "caracteres_no_corpo": 3652
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33145-2020-dom-7846-dec-33145.md",
+      "sha256_md": "8099424bf94a57110967906f851223eac40da61e9d3f452f9f89e324f6482442",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 8 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5409512a-7171-4a37-ac01-c2ac77a99fcc_dom-7846-20-11-2020.pdf",
+        "sha256_fonte": "05925aaea24f3c7ed9677d11d75ff4567330a4b9473528e7c44cdacb500efbdc",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 9,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 8,
+          "caracteres_no_corpo": 1894
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33156-2020-dom-7847-dec-33156.md",
+      "sha256_md": "d5b0d694e08158b4b0630b0aeb278d0646b3296af46df9da9c4bb75bd9aa63c7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 89 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9422438f-95c8-4990-8cef-a522cb08c898_dom-7847-21-11-2020.pdf",
+        "sha256_fonte": "ae74dcfe9cfafa9cb92f4d1ea3ffb6eb04c588e0d118904db49a4283f07d5bd5",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 29,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 89,
+          "caracteres_no_corpo": 6216
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33160-2020-dom-7847-dec-33160.md",
+      "sha256_md": "044385b6d178a20f9845c0cc238ca8d710d414d72c03640872d8cb64e0eb4f2f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 17 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9422438f-95c8-4990-8cef-a522cb08c898_dom-7847-21-11-2020.pdf",
+        "sha256_fonte": "ae74dcfe9cfafa9cb92f4d1ea3ffb6eb04c588e0d118904db49a4283f07d5bd5",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 17,
+          "caracteres_no_corpo": 2380
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33162-2020-dom-7847-dec-33162.md",
+      "sha256_md": "4e7b4349cdeab55bb615b6cdefbfac09eb27d4e99e194084cb4650a02374a8c3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9422438f-95c8-4990-8cef-a522cb08c898_dom-7847-21-11-2020.pdf",
+        "sha256_fonte": "ae74dcfe9cfafa9cb92f4d1ea3ffb6eb04c588e0d118904db49a4283f07d5bd5",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 33,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3138
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2020/decretos-33163-2020-dom-7847-dec-33163.md",
+      "sha256_md": "50381b310da5ff94c425e4d094b301f8223f630307ad7609f64d71e330af2240",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 6 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9422438f-95c8-4990-8cef-a522cb08c898_dom-7847-21-11-2020.pdf",
+        "sha256_fonte": "ae74dcfe9cfafa9cb92f4d1ea3ffb6eb04c588e0d118904db49a4283f07d5bd5",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 6,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 6,
+          "caracteres_no_corpo": 1805
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34161-2021-dom-8070-dec-34161.md",
+      "sha256_md": "01a1ec38e5dc4754991bebe930818c3595f6b5a79f97c41db0acdaef61c563e0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 37 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d5c513e6-e4b2-428b-8251-8af120b5941d_dom-8070-20-07-2021.pdf",
+        "sha256_fonte": "3cba829f34fcc208e4685b034d30a594bc7a74ad2e622c644d21ae1e110cb5a1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 37,
+          "caracteres_no_corpo": 3492
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34162-2021-dom-8070-dec-34162.md",
+      "sha256_md": "5bdadb538f0af06c8d3ba6c882e8ac58b9db9cf9608de824a6700efaf2787a0e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 46 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d5c513e6-e4b2-428b-8251-8af120b5941d_dom-8070-20-07-2021.pdf",
+        "sha256_fonte": "3cba829f34fcc208e4685b034d30a594bc7a74ad2e622c644d21ae1e110cb5a1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 21,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 46,
+          "caracteres_no_corpo": 3979
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34163-2021-dom-8070-dec-34163.md",
+      "sha256_md": "66d7ce89bdf1996804143f16977b4be94adb3f22a5aee756b4ca917c2edbb99b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 71 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d5c513e6-e4b2-428b-8251-8af120b5941d_dom-8070-20-07-2021.pdf",
+        "sha256_fonte": "3cba829f34fcc208e4685b034d30a594bc7a74ad2e622c644d21ae1e110cb5a1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 22,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 71,
+          "caracteres_no_corpo": 5257
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34178-2021-dom-8072-dec-34178.md",
+      "sha256_md": "e62b7cc8520eeaada99d99854da1a9d7e414c4ac28b192898237fc18144b575d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 33 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d89ea17a-21c0-4d11-abe3-7b9e47b0a3b1_dom-8072-22-07-2021.pdf",
+        "sha256_fonte": "ed562685edb7302b3364e5cca8df1350ff1c7aa2690cbf3f5cc02a50db785127",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 33,
+          "caracteres_no_corpo": 3226
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34179-2021-dom-8072-dec-34179.md",
+      "sha256_md": "9432426184db0954938c478ad4acc8c8a4825c02f53e47fe7a0b7e4e177ba3a2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 44 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d89ea17a-21c0-4d11-abe3-7b9e47b0a3b1_dom-8072-22-07-2021.pdf",
+        "sha256_fonte": "ed562685edb7302b3364e5cca8df1350ff1c7aa2690cbf3f5cc02a50db785127",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 44,
+          "caracteres_no_corpo": 3812
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34188-2021-dom-8073-dec-34188.md",
+      "sha256_md": "da7d7e7cd8a4a163125f5253e017e16ff0b3f7060e5b4d5ebe69dc32dea47654",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 21 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/87219edd-05af-44bd-a8e2-01c31d3ce00d_dom-8073-23-07-2021.pdf",
+        "sha256_fonte": "830b6c61561357aa9f5615fc7d28e0098791b47af407222d6d54bab01386f996",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 21,
+          "caracteres_no_corpo": 2634
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34199-2021-dom-8075-dec-34199.md",
+      "sha256_md": "c6104dbc4aea9347700752dd742aae7ee72318fc5fa661decdeca0c786718dc7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 37 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/2901e4a6-0585-4c33-9484-23b8c5d70d2c_dom-8075-27-07-2021.pdf",
+        "sha256_fonte": "3c6018ca9c619f0e6af767afe2efde7caa09ab4e1bb7da200e25e50bcf3130b5",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 37,
+          "caracteres_no_corpo": 3517
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34202-2021-dom-8076-dec-34202.md",
+      "sha256_md": "3682c6f0a88fcfa77f6c544b30e6ccf23ef51f918aea36195011f1c258830e6a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 59 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9c62304f-85bf-4789-8b4d-6f56501db6a6_dom-8076-28-07-2021.pdf",
+        "sha256_fonte": "f04394b71dd83db659f893cf61df06f182b9db24b7f1b260a68f5a77df0acc40",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 24,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 59,
+          "caracteres_no_corpo": 4783
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34206-2021-dom-8077-dec-34206.md",
+      "sha256_md": "b090a494abedc7aff4a4943c65a95f8173fd6690df5ce58613b929f4f2e07333",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bee5f744-778d-49e6-b1bc-99e28953d9d0_dom-8077-29-07-2021.pdf",
+        "sha256_fonte": "2d9fba9ccad45a89390e84968c6f4cfefb8cd394ef7056ec4466e9c81a35e8ed",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2759
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34207-2021-dom-8077-dec-34207.md",
+      "sha256_md": "d52cc7a576aa72fe0fb50e1f895e4c77e626218bf1498de489f3f6bb4e5f21ce",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bee5f744-778d-49e6-b1bc-99e28953d9d0_dom-8077-29-07-2021.pdf",
+        "sha256_fonte": "2d9fba9ccad45a89390e84968c6f4cfefb8cd394ef7056ec4466e9c81a35e8ed",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 2686
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34223-2021-dom-8079-dec-34223.md",
+      "sha256_md": "96f949d6b96229f012b0dcd76e6f952027b097582dc1ca3cff06c9033dd55479",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 21 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/73b7ecac-c78f-46e8-bdb7-25c3edd24acb_dom-8079-31-07-2021.pdf",
+        "sha256_fonte": "4c5c87a8ee020d597005d04f69b7cb364c4a8832aca39ecbaf251b045eb34f70",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 21,
+          "caracteres_no_corpo": 2607
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34227-2021-dom-8080-dec-34227.md",
+      "sha256_md": "6df3e536212265d9cedb727906d402c166ae47da689a932ff271e3230fc70c62",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ac561d6d-1629-4e84-a667-8bb330f9f494_dom-8080-03-08-2021.pdf",
+        "sha256_fonte": "ac3d7aaa9957a36be8489fdfa5fa85b17e9e909f6f11b71a782019df5cfc2448",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 20,
+          "caracteres_no_corpo": 2802
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34228-2021-dom-8080-dec-34228.md",
+      "sha256_md": "8622d15250cbaa81a38f55476e10e12449058379c7cd1eec2b9974e1ec5a0ef8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ac561d6d-1629-4e84-a667-8bb330f9f494_dom-8080-03-08-2021.pdf",
+        "sha256_fonte": "ac3d7aaa9957a36be8489fdfa5fa85b17e9e909f6f11b71a782019df5cfc2448",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2825
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34229-2021-dom-8080-dec-34229.md",
+      "sha256_md": "b12a6021bb12a916b36956ff5fd5740b1b9c08f018829e6578185bd02c32e3a3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 21 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ac561d6d-1629-4e84-a667-8bb330f9f494_dom-8080-03-08-2021.pdf",
+        "sha256_fonte": "ac3d7aaa9957a36be8489fdfa5fa85b17e9e909f6f11b71a782019df5cfc2448",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 21,
+          "caracteres_no_corpo": 2606
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34230-2021-dom-8080-dec-34230.md",
+      "sha256_md": "18afde4fba748f3479e54a0338742d3f02b0ea1ce2f1736c64c4b79a907d70e1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ac561d6d-1629-4e84-a667-8bb330f9f494_dom-8080-03-08-2021.pdf",
+        "sha256_fonte": "ac3d7aaa9957a36be8489fdfa5fa85b17e9e909f6f11b71a782019df5cfc2448",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 9,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1961
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34234-2021-dom-8081-dec-34234.md",
+      "sha256_md": "794dffda6ee1b296e85325665fce86fb3bc7d951a52178b68203e94136ba0d92",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/a9bf40fc-0222-4e24-bbbe-6c77b2977fe2_dom-8081-04-08-2021.pdf",
+        "sha256_fonte": "31b83728a6b70152dac321cc984a1bb045e95399960ced7bc16f30ccbe807999",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2852
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34238-2021-dom-8082-dec-34238.md",
+      "sha256_md": "2ea305a0b855eca8b827ff6a6f391bcea64c3fbf21e447acf8cf3b096ac3762c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 7 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/c42d09f0-3280-477a-a9b5-8f3e0036dec4_dom-8082-05-08-2021.pdf",
+        "sha256_fonte": "1b5069bfdb83968fd9e0c6fe2cc7310512b4cbbd0bc6871392c6105b201b35bc",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 7,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 7,
+          "caracteres_no_corpo": 1734
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34240-2021-dom-8082-dec-34240.md",
+      "sha256_md": "afc81b9675fd3b490fb55b580f3ce4991bc50283016df253fba549d7b939e23e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/c42d09f0-3280-477a-a9b5-8f3e0036dec4_dom-8082-05-08-2021.pdf",
+        "sha256_fonte": "1b5069bfdb83968fd9e0c6fe2cc7310512b4cbbd0bc6871392c6105b201b35bc",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 7,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1933
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34245-2021-dom-8084-dec-34245.md",
+      "sha256_md": "dc4d2a52d4eab00582275c150c2f1d3840b0fbd027b8cb7dd385be24b340223d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 33 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b794b14f-fdf7-4293-b291-1ff1c1165c63_dom-8084-07-08-2021.pdf",
+        "sha256_fonte": "73b2422b098a6ea525d46173a8a7e523d3f17745612d196b114b10c737c5941e",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 33,
+          "caracteres_no_corpo": 3308
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34246-2021-dom-8084-dec-34246.md",
+      "sha256_md": "687ba3fbcb1fcc57cfd99b5f44d184d49f94a1b6c750a7e898fcd6c148480714",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b794b14f-fdf7-4293-b291-1ff1c1165c63_dom-8084-07-08-2021.pdf",
+        "sha256_fonte": "73b2422b098a6ea525d46173a8a7e523d3f17745612d196b114b10c737c5941e",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 29,
+          "caracteres_no_corpo": 3013
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34247-2021-dom-8084-dec-34247.md",
+      "sha256_md": "15e0b4e0e991c607435bb8cd2b83eae219dbbd591212249108f471a4100c1f5d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 42 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b794b14f-fdf7-4293-b291-1ff1c1165c63_dom-8084-07-08-2021.pdf",
+        "sha256_fonte": "73b2422b098a6ea525d46173a8a7e523d3f17745612d196b114b10c737c5941e",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 42,
+          "caracteres_no_corpo": 3688
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34251-2021-dom-8085-dec-34251.md",
+      "sha256_md": "6dbd96dafd47492a3ef52cf5747ac1df15b9619cad674cd287aec08ad0f81d52",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/6573aa65-87e5-4d46-9e28-baf74c04c5e7_dom-8085-10-08-2021.pdf",
+        "sha256_fonte": "318bee7ed6cdbcad63573b09d5e6459be892f11cc135f66df8b18ae24e012cea",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3297
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34271-2021-dom-8089-dec-34271.md",
+      "sha256_md": "fa75be7f43da6cbb6b7abc5c3b7d5c06ea4eef1b3cdbda4e9edebd82f8eea0cb",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 33 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f2557830-fdf7-4af4-8184-bd1a640ea296_dom-8089-13-08-2021.pdf",
+        "sha256_fonte": "82c0c335ab8000045abd167bca20dd5850c006c16d93405c299de80baed3e729",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 18,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 33,
+          "caracteres_no_corpo": 3224
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34288-2021-dom-8092-dec-34288.md",
+      "sha256_md": "2efeb211e101a0adde8890df7e2766e5fec4d73b1d55626c491e18103e33f217",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/33c58272-657d-4e49-bc35-01b15edb070c_dom-8092-18-08-2021.pdf",
+        "sha256_fonte": "dbdcf558319dcba958b3de8a3024d1c480e54e5d4de41d22ead4e8304a0a0fd3",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 2701
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34297-2021-dom-8093-dec-34297.md",
+      "sha256_md": "692666eadf92c46549044e133da5272ac2baf7a82abfe770254942d88603f069",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2754
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34301-2021-dom-8093-dec-34301.md",
+      "sha256_md": "5d405f01b871041334dbd8988c9028f225846b350e791c2c129a3a319df61a53",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 8 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 8,
+          "caracteres_no_corpo": 1887
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34302-2021-dom-8093-dec-34302.md",
+      "sha256_md": "10d96b2e7b1029d88f99b9291efe94190ffa596f91028e93f68a2013a68cc249",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 2677
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34303-2021-dom-8093-dec-34303.md",
+      "sha256_md": "44cad3ce029b97a2c498ad6de7cc928ad6b201bb58cac136d27facc6c789b4fb",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 21 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 21,
+          "caracteres_no_corpo": 2607
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34304-2021-dom-8093-dec-34304.md",
+      "sha256_md": "7426a85ce0a521d78727a5c0d21bc8b41c627501cb6dfabb8a8d0b50abc65ba0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 30 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 30,
+          "caracteres_no_corpo": 3097
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34308-2021-dom-8093-dec-34308.md",
+      "sha256_md": "dcf1ad0ade4e42ccf3d8dc238d26eb4aff6c2020fbfa6b34df59bbaab1f47377",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 27 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ee07bfbf-db0b-4f6f-8138-44f744642034_dom-8093-19-08-2021.pdf",
+        "sha256_fonte": "73095e08af15ca3389eb7759a1830b1f76216395a6f78556bf5f30b0b76e972f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 27,
+          "caracteres_no_corpo": 2946
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34321-2021-dom-8095-dec-34321.md",
+      "sha256_md": "b6a19c388e33fe024d3d2fad7eebf8fe4e61f935c7457422f74115c759b9f5cb",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/52c8f7de-1d45-49c3-ba51-4f09df5e2bfd_dom-8095-21-08-2021.pdf",
+        "sha256_fonte": "b00cb09304ee7748e9e7b59585efafd697e36696c516cb7c241f012c20c1fd9c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 2646
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34328-2021-dom-8096-dec-34328.md",
+      "sha256_md": "3e47dd0af278d7b5d9a21d089bbf0eefe2591607a28f83edb0a1f7e2bd37c925",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 40 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b6077978-fb18-4463-a7c1-279edea2ffd2_dom-8096-24-08-2021.pdf",
+        "sha256_fonte": "7330aa2ce0701f266865481dfda8df2b17ad15810973c419e6a88a500fcc483c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 40,
+          "caracteres_no_corpo": 3646
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34330-2021-dom-8096-dec-34330.md",
+      "sha256_md": "c6c2c38a27154861ef6ab276f287bcd8fe9ef2b1293bc97e9785864e07ecfec4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 28 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b6077978-fb18-4463-a7c1-279edea2ffd2_dom-8096-24-08-2021.pdf",
+        "sha256_fonte": "7330aa2ce0701f266865481dfda8df2b17ad15810973c419e6a88a500fcc483c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 28,
+          "caracteres_no_corpo": 2964
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34338-2021-dom-8097-dec-34338.md",
+      "sha256_md": "fdaccabf826de6df6309f59c07f929112d15675c55b866545c38392d9de4ce4b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/df8822af-14f0-4b35-a35f-b9a938143443_dom-8097-25-08-2021.pdf",
+        "sha256_fonte": "af86fa2e9378020669ab98b2ab701462e7054ec088926461b8b4ad08e56c1229",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2842
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34339-2021-dom-8097-dec-34339.md",
+      "sha256_md": "b0187a5739f3abbc5b2b8cdf5ca91f44e4422c615c4f956845b385cac4f091e0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 11 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/df8822af-14f0-4b35-a35f-b9a938143443_dom-8097-25-08-2021.pdf",
+        "sha256_fonte": "af86fa2e9378020669ab98b2ab701462e7054ec088926461b8b4ad08e56c1229",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 11,
+          "caracteres_no_corpo": 2004
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34348-2021-dom-8098-dec-34348.md",
+      "sha256_md": "8a9bf0611c1e8914c0d0e72d1bd5b989bf3f4312cde0dc6ed5a0cd8b892ad408",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9fc77aae-2969-4f2e-90be-be8dcd794702_dom-8098-26-08-2021.pdf",
+        "sha256_fonte": "a24ece2ab25bf49b2109a0d8cf5eda5fc419e0a4778bbc4d1c9e13a52456f1df",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 18,
+          "caracteres_no_corpo": 2681
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34363-2021-dom-8100-dec-34363.md",
+      "sha256_md": "96fc5b3d6b3ad4a15d380453ad2b105ee2b0af00c7c30546dcdbd48475f6880c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 52 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/14f5f41d-c7d7-4198-9479-d840b7e77b32_dom-8100-28-08-2021.pdf",
+        "sha256_fonte": "9a37a0b2b646c0b30d9949fc21a775dfa10344401f68c7abeae6f29b6ce100ba",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 21,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 52,
+          "caracteres_no_corpo": 4241
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34364-2021-dom-8100-dec-34364.md",
+      "sha256_md": "d4035fb06d340fa3cb20596134325d35520f9b1423251bbe17337b504ce95cb6",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/14f5f41d-c7d7-4198-9479-d840b7e77b32_dom-8100-28-08-2021.pdf",
+        "sha256_fonte": "9a37a0b2b646c0b30d9949fc21a775dfa10344401f68c7abeae6f29b6ce100ba",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 29,
+          "caracteres_no_corpo": 3074
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34365-2021-dom-8101-dec-34365.md",
+      "sha256_md": "55ba7d4c1c85dc6159f1f005908c3b2b6f772cd448b79de92d3775c1875e567a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/a3446c63-9737-4d17-9e32-e076915f96f3_dom-8101-31-08-2021.pdf",
+        "sha256_fonte": "df9df62ee457ac5f24406d673a431bc3f43c1f8edb533aa6a100efbb57bb4dd1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 9,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1948
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34366-2021-dom-8101-dec-34366.md",
+      "sha256_md": "8eac00ef6967d66496a96063d7e58cc271c1d78f04c70d5d5185eda0115edbc3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 8 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/a3446c63-9737-4d17-9e32-e076915f96f3_dom-8101-31-08-2021.pdf",
+        "sha256_fonte": "df9df62ee457ac5f24406d673a431bc3f43c1f8edb533aa6a100efbb57bb4dd1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 8,
+          "caracteres_no_corpo": 1893
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34387-2021-dom-8104-dec-34387.md",
+      "sha256_md": "0a61afd5476a86646354f34090f9585c870f6cf709001c97832ba050c3a0c1d1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 43 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/05abf63c-2b21-488f-a970-f964ce38c2e7_dom-8104-03-09-2021.pdf",
+        "sha256_fonte": "6db7ac6ded848068ab37d2f81c454d97c89f1bedb7c429a2c5756cd473a37eaa",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 43,
+          "caracteres_no_corpo": 3830
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34390-2021-dom-8104-dec-34390.md",
+      "sha256_md": "94a0af8eab53cc1e9ab8fdf288b1dbcf1c5f48a822a628d6314b5ffdd399b270",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 44 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/05abf63c-2b21-488f-a970-f964ce38c2e7_dom-8104-03-09-2021.pdf",
+        "sha256_fonte": "6db7ac6ded848068ab37d2f81c454d97c89f1bedb7c429a2c5756cd473a37eaa",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 44,
+          "caracteres_no_corpo": 3852
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34393-2021-dom-8104-dec-34393.md",
+      "sha256_md": "05246c81cb0651fe68519a2b8201df2d460325c34b5dec976803b1a13031a82d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/05abf63c-2b21-488f-a970-f964ce38c2e7_dom-8104-03-09-2021.pdf",
+        "sha256_fonte": "6db7ac6ded848068ab37d2f81c454d97c89f1bedb7c429a2c5756cd473a37eaa",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2840
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34394-2021-dom-8104-dec-34394.md",
+      "sha256_md": "64a5c45f621453176b42202125b7eb564a7856e3e3efd0297653e447c689d572",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 66 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/05abf63c-2b21-488f-a970-f964ce38c2e7_dom-8104-03-09-2021.pdf",
+        "sha256_fonte": "6db7ac6ded848068ab37d2f81c454d97c89f1bedb7c429a2c5756cd473a37eaa",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 66,
+          "caracteres_no_corpo": 5049
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34403-2021-dom-8106-dec-34403.md",
+      "sha256_md": "f06318f1951fb9bffc34b46ff3c11e072cfa17e1b3b47ac4a750fe3f35dbfcd7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 30 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e25d4e72-6216-46a4-82d8-289100e38b07_dom-8106-04-09-2021.pdf",
+        "sha256_fonte": "d96757457aa2118a2499105693f3fc3915d8c84931f0f73c8bc16f1d56b5ffd1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 30,
+          "caracteres_no_corpo": 3070
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34404-2021-dom-8106-dec-34404.md",
+      "sha256_md": "8c2357f54c1d71464ad8e4922fbd43e1358ec6e0693b5a88927dd6b798b220e4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 27 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e25d4e72-6216-46a4-82d8-289100e38b07_dom-8106-04-09-2021.pdf",
+        "sha256_fonte": "d96757457aa2118a2499105693f3fc3915d8c84931f0f73c8bc16f1d56b5ffd1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 27,
+          "caracteres_no_corpo": 2849
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34412-2021-dom-8108-dec-34412.md",
+      "sha256_md": "449f0d4d2d24bee228cfc4f2bef9b15b43958c6f9b1fbf946cb7aaa3b8a54639",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ed39e969-79c1-431b-afd8-ab2c49de7bbf_dom-8108-10-09-2021.pdf",
+        "sha256_fonte": "ee88b3ce14ca864d205057f6907727b8fa42bad206492f4be551e5a0da2efef6",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 26,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 53,
+          "caracteres_no_corpo": 4271
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34413-2021-dom-8108-dec-34413.md",
+      "sha256_md": "38d2ece1f46a59ca1f442cac485a7db806a21d208b5fede5d0accc410c81425e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ed39e969-79c1-431b-afd8-ab2c49de7bbf_dom-8108-10-09-2021.pdf",
+        "sha256_fonte": "ee88b3ce14ca864d205057f6907727b8fa42bad206492f4be551e5a0da2efef6",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3109
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34416-2021-dom-8109-dec-34416.md",
+      "sha256_md": "49bf6fc863d84da70765d8d626feda542a34a270637665b4af6f3e04db4d489d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 51 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4f1538ab-16a6-4918-8a6e-2c593ca57d72_dom-8109-11-09-2021.pdf",
+        "sha256_fonte": "c935d333a93a8082bf46e29ef6664d16b5e2074a3421039a80efe41339960a3a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 21,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 51,
+          "caracteres_no_corpo": 4207
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34418-2021-dom-8109-dec-34418.md",
+      "sha256_md": "f86e09dfe2c270c2c98fb2faa4f2297cafc4a31efdb505fe9a98fd0c89d5d6b7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4f1538ab-16a6-4918-8a6e-2c593ca57d72_dom-8109-11-09-2021.pdf",
+        "sha256_fonte": "c935d333a93a8082bf46e29ef6664d16b5e2074a3421039a80efe41339960a3a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2691
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34419-2021-dom-8109-dec-34419.md",
+      "sha256_md": "306e49fccba6be9b3996781f3b1f70b2337b892ae6f1418d63a86595d55a0fed",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 35 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4f1538ab-16a6-4918-8a6e-2c593ca57d72_dom-8109-11-09-2021.pdf",
+        "sha256_fonte": "c935d333a93a8082bf46e29ef6664d16b5e2074a3421039a80efe41339960a3a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 35,
+          "caracteres_no_corpo": 3318
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34420-2021-dom-8109-dec-34420.md",
+      "sha256_md": "8e752d1c9953f366b45103408ec1f38a61f89d89a38f1e86ce78872dc5d96e80",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4f1538ab-16a6-4918-8a6e-2c593ca57d72_dom-8109-11-09-2021.pdf",
+        "sha256_fonte": "c935d333a93a8082bf46e29ef6664d16b5e2074a3421039a80efe41339960a3a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1925
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34433-2021-dom-8111-dec-34433.md",
+      "sha256_md": "a9226c3d39d561a219920e4c11c9ac75672015d26a1a1ab4f2dae2d006771676",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/73c2d144-7e6a-4415-b431-399a867ea6fb_dom-8111-15-09-2021.pdf",
+        "sha256_fonte": "8311d43bf557d9f779c0599361ea7705401814e3bd4ee4c0cf869d7ebc74ad72",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 3028
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34436-2021-dom-8111-dec-34436.md",
+      "sha256_md": "00ce8415ade43f14809b94f60f97ac116e02b66288036cb784ac6de71233315e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 28 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/73c2d144-7e6a-4415-b431-399a867ea6fb_dom-8111-15-09-2021.pdf",
+        "sha256_fonte": "8311d43bf557d9f779c0599361ea7705401814e3bd4ee4c0cf869d7ebc74ad72",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 28,
+          "caracteres_no_corpo": 3001
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34440-2021-dom-8111-dec-34440.md",
+      "sha256_md": "94413debc219bc2fd4a91a6e58046f7f6e8b9c875b60c2aed905932878e716f5",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 27 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/73c2d144-7e6a-4415-b431-399a867ea6fb_dom-8111-15-09-2021.pdf",
+        "sha256_fonte": "8311d43bf557d9f779c0599361ea7705401814e3bd4ee4c0cf869d7ebc74ad72",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 27,
+          "caracteres_no_corpo": 2938
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34456-2021-dom-8114-dec-34456.md",
+      "sha256_md": "ea74f3732c1413f775a740aa6cf8dfddc1c153ec0d4a5afb4a449d68a91ee67e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 93 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/cdcd8e54-bc5b-46e9-bf31-bc02a10ff697_dom-8114-18-09-2021.pdf",
+        "sha256_fonte": "2e5a6eb4189ac2651f3cabe3e6a020281c5b7010e3ff622e9bb434b3e70d1069",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 39,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 93,
+          "caracteres_no_corpo": 6372
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34459-2021-dom-8114-dec-34459.md",
+      "sha256_md": "17db914210c510c070a85cb0a7b577967df49c0768e2b1e4f79461cfbade3e42",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 83 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/cdcd8e54-bc5b-46e9-bf31-bc02a10ff697_dom-8114-18-09-2021.pdf",
+        "sha256_fonte": "2e5a6eb4189ac2651f3cabe3e6a020281c5b7010e3ff622e9bb434b3e70d1069",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 35,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 83,
+          "caracteres_no_corpo": 5826
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34472-2021-dom-8116-dec-34472.md",
+      "sha256_md": "3809987a80d98907d98b8503add61bc67c49e840c6fb55306647a103ca96fc28",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 12 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/50b72481-c25b-4d29-8653-39cf49de42ba_dom-8116-22-09-2021.pdf",
+        "sha256_fonte": "ba1baa69ef18c60e36db7890052c00f8969b1d223255cf6b28e4fb4e7052d279",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 12,
+          "caracteres_no_corpo": 2078
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34474-2021-dom-8116-dec-34474.md",
+      "sha256_md": "cada1c2d419e8e4a72f77a3458e917280b1920337e4ca467296a48246fec7211",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 32 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/50b72481-c25b-4d29-8653-39cf49de42ba_dom-8116-22-09-2021.pdf",
+        "sha256_fonte": "ba1baa69ef18c60e36db7890052c00f8969b1d223255cf6b28e4fb4e7052d279",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 32,
+          "caracteres_no_corpo": 3155
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34480-2021-dom-8117-dec-34480.md",
+      "sha256_md": "0b99b49720ed03b1483243c992c90629d984719a4e34645136f1a4bbb857fa88",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/974ede50-8e78-4637-a937-1d3e778f9b2f_dom-8117-23-09-2021.pdf",
+        "sha256_fonte": "7b50f830826943f2373a6967eae47b005f5dd7413588bbddbd07e792ba0db593",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3292
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34485-2021-dom-8117-dec-34485.md",
+      "sha256_md": "ba91eb8a004baafd10d9189d38fbdc2914698064fb7bcb795146aa5fc622ff59",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 34 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/974ede50-8e78-4637-a937-1d3e778f9b2f_dom-8117-23-09-2021.pdf",
+        "sha256_fonte": "7b50f830826943f2373a6967eae47b005f5dd7413588bbddbd07e792ba0db593",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 34,
+          "caracteres_no_corpo": 3264
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34487-2021-dom-8117-dec-34487.md",
+      "sha256_md": "acff1b0e21a12b7e61c9006850d55d022dbd9d36e209e9843b8e0415d08ac537",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/974ede50-8e78-4637-a937-1d3e778f9b2f_dom-8117-23-09-2021.pdf",
+        "sha256_fonte": "7b50f830826943f2373a6967eae47b005f5dd7413588bbddbd07e792ba0db593",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3110
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34493-2021-dom-8118-dec-34493.md",
+      "sha256_md": "abd5f950da4c264198fffa0326233b6a1d191439efb2ad85a7a70eb5e91707c4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/87597c2a-0993-4078-a004-9c33365bd148_dom-8118-23-09-2021.pdf",
+        "sha256_fonte": "c8302afbb4b5ccd844529f617298aea996438e2bc9d4162276b21f0fdaf26a4c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1913
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34496-2021-dom-8119-dec-34496.md",
+      "sha256_md": "130bb002d9f8d0365a1fc1d10932253df6e5ce60b8c17abe9e79d4755c58c67d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 28 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d9a28088-9d1d-4e3c-a758-1542a9332365_dom-8119-24-09-2021.pdf",
+        "sha256_fonte": "d931593ddf05edc8b4fa02b6aecbbbd80ef98f874d3b57dccab930a27b2fdd74",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 28,
+          "caracteres_no_corpo": 2983
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34497-2021-dom-8119-dec-34497.md",
+      "sha256_md": "1bfacfe0dda0efb19337579a37993addda0f6478e93caded212c3a7488cfacb0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d9a28088-9d1d-4e3c-a758-1542a9332365_dom-8119-24-09-2021.pdf",
+        "sha256_fonte": "d931593ddf05edc8b4fa02b6aecbbbd80ef98f874d3b57dccab930a27b2fdd74",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2810
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34499-2021-dom-8119-dec-34499.md",
+      "sha256_md": "b816c54c0f9418325e597bc7364d660e0efc7823f984878b5c5c4ebad9e2e4c6",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 34 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d9a28088-9d1d-4e3c-a758-1542a9332365_dom-8119-24-09-2021.pdf",
+        "sha256_fonte": "d931593ddf05edc8b4fa02b6aecbbbd80ef98f874d3b57dccab930a27b2fdd74",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 34,
+          "caracteres_no_corpo": 3332
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34505-2021-dom-8120-dec-34505.md",
+      "sha256_md": "d64a8ac8220ec1b0c7c3046f13bc2b4a041ee337cb5ead21edc3f97a067ee0d2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 38 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9a2489ca-8313-47ce-be49-5038d16494f0_dom-8120-25-09-2021.pdf",
+        "sha256_fonte": "1fdd3c41cea5129dd82608ffdfae50bb6ee65419d807306f535de7d81536d76d",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 18,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 38,
+          "caracteres_no_corpo": 3503
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34509-2021-dom-8121-dec-34509.md",
+      "sha256_md": "3717a69f45fc5f329a63b28ac25a8eacfae3f5c7773a433003c3e1d253833727",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 27 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/50bbf980-a05b-41d4-b0b2-b6215e6368a0_dom-8121-28-09-2021.pdf",
+        "sha256_fonte": "af07e25c5a198a868c95b6135b6f95cca477ea5a04ca3e2ab830c2a1aaa2cd9d",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 27,
+          "caracteres_no_corpo": 2932
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34519-2021-dom-8123-dec-34519.md",
+      "sha256_md": "58b9996aa82a9b452ccacc44c1462f52452c40a44f742fe45bdaed1cc5eee2f1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9fefbadf-ac6e-43f4-bb1f-7d5299ae11f2_dom-8123-30-09-2021.pdf",
+        "sha256_fonte": "9ae5673daa33e0e48f51afab5c2155eea066ea7b38a1e7c5b0daf9309a91304f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 53,
+          "caracteres_no_corpo": 4367
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34521-2021-dom-8123-dec-34521.md",
+      "sha256_md": "545a0847d44f3a5047bc119aa2c5e39a95e10745f9584ee4278f5d7c842a7ab0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 10 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9fefbadf-ac6e-43f4-bb1f-7d5299ae11f2_dom-8123-30-09-2021.pdf",
+        "sha256_fonte": "9ae5673daa33e0e48f51afab5c2155eea066ea7b38a1e7c5b0daf9309a91304f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 10,
+          "caracteres_no_corpo": 2012
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34524-2021-dom-8124-dec-34524.md",
+      "sha256_md": "58a49768419084a9bd4d4156bb254229e5b5349fbc2a399854b6b5c0da0b2889",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 27 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/faab0fff-178b-4375-af17-19d387709544_dom-8124-01-10-2021.pdf",
+        "sha256_fonte": "96b7a9e1339ef355b964437d14ff3d6312891af833f56b1b771cca06a1d1dbc6",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 27,
+          "caracteres_no_corpo": 2922
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34527-2021-dom-8125-dec-34527.md",
+      "sha256_md": "636a886df3fac074693373a95f7800ef923c8cc5c09171e46094f33bf60dbdd1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 10 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/27cf2623-494e-497e-8570-f8efdae530f8_dom-8125-02-10-2021.pdf",
+        "sha256_fonte": "c07482827b2b10e4688bfafa05b92d709b066a04237056c30f04355db14e4c8a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 10,
+          "caracteres_no_corpo": 2183
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34528-2021-dom-8125-dec-34528.md",
+      "sha256_md": "0a77dba27ad06b0d39384f91afd979ee25bb6eb05dd3ea97d44d9615e49b6b6d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/27cf2623-494e-497e-8570-f8efdae530f8_dom-8125-02-10-2021.pdf",
+        "sha256_fonte": "c07482827b2b10e4688bfafa05b92d709b066a04237056c30f04355db14e4c8a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 20,
+          "caracteres_no_corpo": 2766
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34541-2021-dom-8127-dec-34541.md",
+      "sha256_md": "ac9167c9089ca0529f6709216e761f47b2385df34c148a3aa61ebc506e12f1bf",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 137 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e595f767-87cb-4092-862c-8b7311e34071_dom-8127-06-10-2021.pdf",
+        "sha256_fonte": "347071e762fc3c2cfb8381273546efef1b1703b3f504cebb8a7256d5c06e1c10",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 45,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 137,
+          "caracteres_no_corpo": 8704
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34559-2021-dom-8129-dec-34559.md",
+      "sha256_md": "bda268c3d23c9193fc9f8e2e87d94a782b9e1773bdae4f652a6551590a1e0ac2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 36 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5b1ae8b3-cb05-4fc3-897f-e14526c9e9bf_dom-8129-08-10-2021.pdf",
+        "sha256_fonte": "b0b8c7bf768914f1a839d99e1cda41f3e144c66aa7dc392906ac09108a8f43db",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 18,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 36,
+          "caracteres_no_corpo": 3417
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34570-2021-dom-8131-dec-34570.md",
+      "sha256_md": "db6174fc6874c0c4bee54f093290ef6cb73b290821239bbb165f1aeb07b80b56",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 32 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f9e3f834-5b85-4936-b410-470b6ab4edfa_dom-8131-09-10-2021.pdf",
+        "sha256_fonte": "d338cd0e1fb5700b7f78903da051e736afd1645970e6b0e3b635b4ecb8f24219",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 32,
+          "caracteres_no_corpo": 3220
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34571-2021-dom-8131-dec-34571.md",
+      "sha256_md": "fb05ec925610333e1b110c1b92ad5a7c87b071a4d6823f1580fdabeda0d99c7c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f9e3f834-5b85-4936-b410-470b6ab4edfa_dom-8131-09-10-2021.pdf",
+        "sha256_fonte": "d338cd0e1fb5700b7f78903da051e736afd1645970e6b0e3b635b4ecb8f24219",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2831
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34574-2021-dom-8131-dec-34574.md",
+      "sha256_md": "d4fa085312b0a49098e05528ffd309ead0aa96a17e10c29eff9ca14afd470010",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f9e3f834-5b85-4936-b410-470b6ab4edfa_dom-8131-09-10-2021.pdf",
+        "sha256_fonte": "d338cd0e1fb5700b7f78903da051e736afd1645970e6b0e3b635b4ecb8f24219",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2700
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34577-2021-dom-8131-dec-34577.md",
+      "sha256_md": "df49d7108171b44b8479c5d290cc0f97be8626f16e71327b22a856c466cfd74f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 31 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f9e3f834-5b85-4936-b410-470b6ab4edfa_dom-8131-09-10-2021.pdf",
+        "sha256_fonte": "d338cd0e1fb5700b7f78903da051e736afd1645970e6b0e3b635b4ecb8f24219",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 31,
+          "caracteres_no_corpo": 3120
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34583-2021-dom-8132-dec-34583.md",
+      "sha256_md": "c1e39eb1a6e8cfa1e819eba9a5d78918d4a6beee7cb3568b70c34a69e854489b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 9 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/517c5666-be34-4a13-9562-0dc8fb59fec7_dom-8132-14-10-2021.pdf",
+        "sha256_fonte": "5d6e380ee7ad55071509c18cddec747e3311e3fba464cfda646fe52d7230ddfa",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 9,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 9,
+          "caracteres_no_corpo": 1950
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34601-2021-dom-8133-dec-34601.md",
+      "sha256_md": "781d7dc6fc7220bd6a6ca8dd200a17d9a55b962ccff460577083730e779e299a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b591fcc3-df67-4c0f-bb56-35ce88ecf873_dom-8133-15-10-2021.pdf",
+        "sha256_fonte": "0be395738e7d12e7e0be672b1039f129654b4379deb62efa24581393d0e89005",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 29,
+          "caracteres_no_corpo": 3002
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34609-2021-dom-8134-dec-34609.md",
+      "sha256_md": "aa1f3d48a581130452945616919035ca19543bff9f1363aabfa9ee16ea086d7b",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 32 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5aabd4a7-e786-46d8-839d-16870aec77d5_dom-8134-16-10-2021.pdf",
+        "sha256_fonte": "9553a710d1e6ceb87315821bc882524f0ef978b3ea88439a3c5924c4640c13c1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 32,
+          "caracteres_no_corpo": 3201
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34628-2021-dom-8136-dec-34628.md",
+      "sha256_md": "87dcb85f7385d3d030162bca0ef04c1e838c812c66782eedc6c7e681cbe271f0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/33187ed6-b476-492d-9df5-448a9a16212f_dom-8136-20-10-2021.pdf",
+        "sha256_fonte": "ce4e6d41ff333b719a72b1cbf6f98c3ef599683ad6e93231fe14d2a0ac02b5b1",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2752
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34634-2021-dom-8137-dec-34634.md",
+      "sha256_md": "fe996f8a0639ff4b956409274e5feb87516a9e5fba6662d5180013714ef4705d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 18,
+          "caracteres_no_corpo": 2660
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34642-2021-dom-8137-dec-34642.md",
+      "sha256_md": "bcc4c7a467e3b62245859e9972f28565d3c256b94aa748798d0f9f1ee9e6bdf8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 54 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 23,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 54,
+          "caracteres_no_corpo": 4387
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34644-2021-dom-8137-dec-34644.md",
+      "sha256_md": "b75bf4d4781b9dba1729fc81160c56b898ac04279354172f8e13e04f17cf8244",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 20,
+          "caracteres_no_corpo": 2562
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34645-2021-dom-8137-dec-34645.md",
+      "sha256_md": "551c3d96b49bcdf0bcb043bbc43bdc840694fc91c678a44664f86e8a9cc0ab80",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2885
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34647-2021-dom-8137-dec-34647.md",
+      "sha256_md": "b38d1014a4ad7ac18a935866a8c553bf0171600cbb41e4001c8750fdf7a0410d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 28 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 28,
+          "caracteres_no_corpo": 3002
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34648-2021-dom-8137-dec-34648.md",
+      "sha256_md": "bd96dcecf3e4e44cdf885e348e477f7773c92ecae8cc444616fd1e58304c3d6d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/422b2135-6431-46c5-862e-b031da4edc89_dom-8137-21-10-2021.pdf",
+        "sha256_fonte": "41c9c3968d22ac635ff21fa2551d08f8821478b1682d2900279fdddc95951f69",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2763
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34659-2021-dom-8139-dec-34659.md",
+      "sha256_md": "d02b2f27bbcbf3d5f57a73ee4b6a51827316de56bceaa785c05161c437ad7cd1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 30 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e646b9fd-9f7c-4e1c-ae6e-5e203f88bd5a_dom-8139-23-10-2021.pdf",
+        "sha256_fonte": "62fec5a5c412e45f266fb09df630ed618cfcb1c0a01122ff820a586a19d176c7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 30,
+          "caracteres_no_corpo": 3114
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34660-2021-dom-8139-dec-34660.md",
+      "sha256_md": "139af3a0ec2c6f3fea3cb75e0b4791cd3169baae5256ebab414c9035e6513a78",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e646b9fd-9f7c-4e1c-ae6e-5e203f88bd5a_dom-8139-23-10-2021.pdf",
+        "sha256_fonte": "62fec5a5c412e45f266fb09df630ed618cfcb1c0a01122ff820a586a19d176c7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2801
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34664-2021-dom-8140-dec-34664.md",
+      "sha256_md": "10c80c959b735e7b8a9298dd6318ec00b6f4b799cc026190edbbcaf360d21d54",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9d07c2d0-253c-40b1-b2ca-7645f2ec5cf6_dom-8140-26-10-2021.pdf",
+        "sha256_fonte": "e57e767c8f0a0f68b9b41591a243353a22f124e227e6f768f46aac5f1714cf24",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2781
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34675-2021-dom-8142-dec-34675.md",
+      "sha256_md": "3dede220a7436d6badf3e645fe722de6b62f4dfef96beddb57544a4fe1877942",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/3b48c49a-e156-43dc-887a-cf52b2ded2c2_dom-8142-28-10-2021.pdf",
+        "sha256_fonte": "ac758dc92b0d5093241d9f604c24ee9720575467c6f28c7f3145e53817a66e18",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 22,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 49,
+          "caracteres_no_corpo": 4194
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34697-2021-dom-8145-dec-34697.md",
+      "sha256_md": "10890e597ebbdc537fc133474ef52cea8070451b33ac8d96433f006828fd7b27",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/6b0caa26-c783-4327-9278-324e75131c3d_dom-8145-04-11-2021.pdf",
+        "sha256_fonte": "6de916e17832daec5c26fbecc1adea232b621e48e08b73c6125bba4e82a27aec",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2871
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34706-2021-dom-8146-dec-34706.md",
+      "sha256_md": "73f617155f8cb70b90f2a70c7cfa68ddfd45b04a9c874e173e37fda17f8649e0",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/915f70ac-bb86-4ec6-9a73-f0efb1c29566_dom-8146-05-11-2021.pdf",
+        "sha256_fonte": "9474e0c41ed5fd76deace31b6140fca881dc92da32a2abd112c4bfc931226de7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2836
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34708-2021-dom-8146-dec-34708.md",
+      "sha256_md": "554a40a52ebde0d0004d901235ebbd61b06895127c896d7b3600683663f7d616",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/915f70ac-bb86-4ec6-9a73-f0efb1c29566_dom-8146-05-11-2021.pdf",
+        "sha256_fonte": "9474e0c41ed5fd76deace31b6140fca881dc92da32a2abd112c4bfc931226de7",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2858
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34714-2021-dom-8147-dec-34714.md",
+      "sha256_md": "bcd2b55c7fb3bd1a27b76165a60a661175231e0a47aa2fef55e2a45a476ac2b7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 25 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/786e8c60-da63-4c17-af7b-00fbd3d1b76e_dom-8147-06-11-2021.pdf",
+        "sha256_fonte": "45adb197f50f1fcb00b96d394744e33a2f8640d563a32a0b1800fa2fe202e80a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 25,
+          "caracteres_no_corpo": 2814
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34729-2021-dom-8149-dec-34729.md",
+      "sha256_md": "64e0a3348afb14692dbc298652d1904f2711ea89c5fd892ea15a98c5f097a736",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4fae113f-4419-468e-90e5-f524b4621245_dom-8149-10-11-2021.pdf",
+        "sha256_fonte": "273253ff312b6e7a6bd9dbb366533d971afdb29a83bc73ae8a7c868a599f2b3b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 2661
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34731-2021-dom-8149-dec-34731.md",
+      "sha256_md": "59d57e5f1ba0ad3735839068c63e0d874c9f196143bf74c8925989f84a2ac293",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 36 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4fae113f-4419-468e-90e5-f524b4621245_dom-8149-10-11-2021.pdf",
+        "sha256_fonte": "273253ff312b6e7a6bd9dbb366533d971afdb29a83bc73ae8a7c868a599f2b3b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 36,
+          "caracteres_no_corpo": 3454
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34733-2021-dom-8149-dec-34733.md",
+      "sha256_md": "8137c42ad6a75c5cdf00dd185e5b874743f61bc6375f65202219569b87c496ab",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4fae113f-4419-468e-90e5-f524b4621245_dom-8149-10-11-2021.pdf",
+        "sha256_fonte": "273253ff312b6e7a6bd9dbb366533d971afdb29a83bc73ae8a7c868a599f2b3b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 14,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2729
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34734-2021-dom-8149-dec-34734.md",
+      "sha256_md": "92e1c10f35b124b66ec1164cc57782c017f483422956cb362c281b46bd24df26",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 8 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/4fae113f-4419-468e-90e5-f524b4621245_dom-8149-10-11-2021.pdf",
+        "sha256_fonte": "273253ff312b6e7a6bd9dbb366533d971afdb29a83bc73ae8a7c868a599f2b3b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 8,
+          "caracteres_no_corpo": 1887
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34738-2021-dom-8150-dec-34738.md",
+      "sha256_md": "c83f642ae71caa3cbf79753d96215d059cbc9ed95722bae50f18806a5aea9be2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 40 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/c919889e-f5a7-4a45-802d-4cd9873f31ca_dom-8150-11-11-2021.pdf",
+        "sha256_fonte": "a780ea749c335ef4bb7422892eb97926eaa1444af1e3ecdddcd4218d520306e8",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 18,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 40,
+          "caracteres_no_corpo": 3677
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34739-2021-dom-8150-dec-34739.md",
+      "sha256_md": "fdf5e46f2fcd6a8fc8bb61b76733007f96543441482c7313e0444cf79a82e4a3",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 64 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/c919889e-f5a7-4a45-802d-4cd9873f31ca_dom-8150-11-11-2021.pdf",
+        "sha256_fonte": "a780ea749c335ef4bb7422892eb97926eaa1444af1e3ecdddcd4218d520306e8",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 23,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 64,
+          "caracteres_no_corpo": 4934
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34742-2021-dom-8151-dec-34742.md",
+      "sha256_md": "f850c8d12dc7d947e66f36361dfbcc9dd837ef18a9b63632970634e817fd5c38",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 33 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5e8d7414-46e5-401f-93b6-4a8a995795c7_dom-8151-12-11-2021.pdf",
+        "sha256_fonte": "a3d139abfe3515c44dd303988106e7b3747cda05c6c80494fc9114de49de1b78",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 33,
+          "caracteres_no_corpo": 3284
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34753-2021-dom-8152-dec-34753.md",
+      "sha256_md": "dd754dd31e829fcec797c3c1563cb54a22a4ca7aed80212f235ee13307be36c8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bc62f063-f99e-4d68-b7d2-0ba3f1d0ffaf_dom-8152-13-11-2021.pdf",
+        "sha256_fonte": "343772dcb693f1c3cbd680ba852776a2cd4fa841256dfd78c2860214e20befde",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 18,
+          "caracteres_no_corpo": 2669
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34754-2021-dom-8152-dec-34754.md",
+      "sha256_md": "ec4472bb8bfdca3344263f8a1ed8bd231524f927d4244e4a44953c636ce4d862",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 34 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bc62f063-f99e-4d68-b7d2-0ba3f1d0ffaf_dom-8152-13-11-2021.pdf",
+        "sha256_fonte": "343772dcb693f1c3cbd680ba852776a2cd4fa841256dfd78c2860214e20befde",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 34,
+          "caracteres_no_corpo": 3303
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34755-2021-dom-8152-dec-34755.md",
+      "sha256_md": "cd8cf347fa57bb462ff968c2829a6be7ebf3f27389054d9ec504752732a54762",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bc62f063-f99e-4d68-b7d2-0ba3f1d0ffaf_dom-8152-13-11-2021.pdf",
+        "sha256_fonte": "343772dcb693f1c3cbd680ba852776a2cd4fa841256dfd78c2860214e20befde",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2710
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34756-2021-dom-8152-dec-34756.md",
+      "sha256_md": "1004357007a78941c7ccf1cc7398c02012971450056738922f9f728a172d888f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 46 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/bc62f063-f99e-4d68-b7d2-0ba3f1d0ffaf_dom-8152-13-11-2021.pdf",
+        "sha256_fonte": "343772dcb693f1c3cbd680ba852776a2cd4fa841256dfd78c2860214e20befde",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 23,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 46,
+          "caracteres_no_corpo": 15143
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34760-2021-dom-8153-dec-34760.md",
+      "sha256_md": "db33571b76643e69c85c3baa051ccab97373a5d6c2b48041992e700df11f40db",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/51ffe5d3-360d-4bf0-9f8f-3dad499334de_dom-8153-17-11-2021.pdf",
+        "sha256_fonte": "efbe7e4c7cdc342b9ce0bf620ac26d5bb147704b37754343d69406ab0224a892",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 20,
+          "caracteres_no_corpo": 2775
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34761-2021-dom-8153-dec-34761.md",
+      "sha256_md": "12ce3c9a7bb6660972c78002cbd3c03274592b9057fca6e68418f63620354f95",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 23 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/51ffe5d3-360d-4bf0-9f8f-3dad499334de_dom-8153-17-11-2021.pdf",
+        "sha256_fonte": "efbe7e4c7cdc342b9ce0bf620ac26d5bb147704b37754343d69406ab0224a892",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 23,
+          "caracteres_no_corpo": 2752
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34763-2021-dom-8153-dec-34763.md",
+      "sha256_md": "649a208277cfbfe6b11a4c99fee826a0d8a9fafc1f96909615bc4757a8a2b306",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/51ffe5d3-360d-4bf0-9f8f-3dad499334de_dom-8153-17-11-2021.pdf",
+        "sha256_fonte": "efbe7e4c7cdc342b9ce0bf620ac26d5bb147704b37754343d69406ab0224a892",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2793
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34769-2021-dom-8154-dec-34769.md",
+      "sha256_md": "534e93575abe2da09b5a0fc9b5c4f917cbeef8c751533c5434d026208176ffaf",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/5084f8e7-bb7a-4d52-b1e4-27f0f678d716_dom-8154-18-11-2021.pdf",
+        "sha256_fonte": "6424e0a14e4acfc126d54e48d223400c1f0b1a5581bb6485aaf60e8739bf278e",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 21,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 49,
+          "caracteres_no_corpo": 4120
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34781-2021-dom-8155-dec-34781.md",
+      "sha256_md": "4a2ed5939a8fc5db2b355da9aac06e2b0d23b601ede2daf418706faeb653eed2",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 35 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/26ff10f0-a573-4e91-ab28-f0795bd321cb_dom-8155-19-11-2021.pdf",
+        "sha256_fonte": "a2f3209de396aadce0cbdd91a8f98af263b9d621c7a09914d878e5c61f5ab862",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 35,
+          "caracteres_no_corpo": 3392
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34788-2021-dom-8155-dec-34788.md",
+      "sha256_md": "77cbcb872e8040b23821a4c049eab143449d9a5ac41cf57f01eb650b1dae8245",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/26ff10f0-a573-4e91-ab28-f0795bd321cb_dom-8155-19-11-2021.pdf",
+        "sha256_fonte": "a2f3209de396aadce0cbdd91a8f98af263b9d621c7a09914d878e5c61f5ab862",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 29,
+          "caracteres_no_corpo": 3017
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34794-2021-dom-8156-dec-34794.md",
+      "sha256_md": "27ab81c3a24dc3d26edd34ef2b8eee9ff1120aa8d5778bbef8855062ff7d5a6a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 7 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1e345b28-8484-4488-9e1b-840cf4d45538_dom-8156-20-11-2021.pdf",
+        "sha256_fonte": "83f237495fa3d77b7fcab69c589465c7cf32bdd59f41f7592692dbc2dc57a5c9",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 7,
+          "caracteres_no_corpo": 2110
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34795-2021-dom-8156-dec-34795.md",
+      "sha256_md": "b896827fe53961550ae3f2f6a4dd4116381472d080691764ad62730a86e0343a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 83 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1e345b28-8484-4488-9e1b-840cf4d45538_dom-8156-20-11-2021.pdf",
+        "sha256_fonte": "83f237495fa3d77b7fcab69c589465c7cf32bdd59f41f7592692dbc2dc57a5c9",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 28,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 83,
+          "caracteres_no_corpo": 6008
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34797-2021-dom-8156-dec-34797.md",
+      "sha256_md": "ae1e8da79960391c6593e8c6a1563b256736c1ef228ce4be6a2a14e51e1282a7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 8 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1e345b28-8484-4488-9e1b-840cf4d45538_dom-8156-20-11-2021.pdf",
+        "sha256_fonte": "83f237495fa3d77b7fcab69c589465c7cf32bdd59f41f7592692dbc2dc57a5c9",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 8,
+          "caracteres_no_corpo": 1906
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34798-2021-dom-8156-dec-34798.md",
+      "sha256_md": "ba48b158e5b33853160e337d4979d59f4d742aced05a820d43f986a49b7124e5",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 16 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1e345b28-8484-4488-9e1b-840cf4d45538_dom-8156-20-11-2021.pdf",
+        "sha256_fonte": "83f237495fa3d77b7fcab69c589465c7cf32bdd59f41f7592692dbc2dc57a5c9",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 16,
+          "caracteres_no_corpo": 2375
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34815-2021-dom-8159-dec-34815.md",
+      "sha256_md": "85d850257c2dc9452b28e892587eb6989966adc90cc9319e9c953ed51c82c4ef",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/fefdbfe7-6d14-4fb5-9a10-536fcc2ffec4_dom-8159-24-11-2021.pdf",
+        "sha256_fonte": "e29e5f33249aad9e8d1d03f10aa1d32c11206ebcded02ec0ab70ac9914fa979b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2754
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34831-2021-dom-8161-dec-34831.md",
+      "sha256_md": "46bc288a584171acc2870133a9dd98f470fce823bdbcd697b960bb253cf531fb",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 11 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/17eed4e1-6622-42ec-a28f-080c5ad3e855_dom-8161-26-11-2021.pdf",
+        "sha256_fonte": "ac5a973d84e9135199865f4b406abc43a709aab187965f50ffce1c8a0c0b6722",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 11,
+          "caracteres_no_corpo": 2035
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34835-2021-dom-8162-dec-34835.md",
+      "sha256_md": "7d4ffc9ae1e147e1a86c897b3e2e3802afb868c123dea05ab6c95d3a0eb834ae",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 40 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/02dda26f-bb34-432c-b770-144f5393c7af_dom-8162-27-11-2021.pdf",
+        "sha256_fonte": "c4c390c914b6ed89471f63342f97d592e3375626767c63b25076f50f249de756",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 40,
+          "caracteres_no_corpo": 3634
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34840-2021-dom-8162-dec-34840.md",
+      "sha256_md": "52074a05fa42fc2302732790730bf586cd86f23f081502b86e22f9427f582bcf",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 21 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/02dda26f-bb34-432c-b770-144f5393c7af_dom-8162-27-11-2021.pdf",
+        "sha256_fonte": "c4c390c914b6ed89471f63342f97d592e3375626767c63b25076f50f249de756",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 21,
+          "caracteres_no_corpo": 2596
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34853-2021-dom-8164-dec-34853.md",
+      "sha256_md": "2cc41797bc0f496296b3b15a3e3861fdefa74f4123b1de40f56d175e92619087",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/fc5ea983-4f71-441f-b7d0-e3917f120fa8_dom-8164-01-12-2021.pdf",
+        "sha256_fonte": "4a7c15cadf00a822751cb9e903f11d69cd0cca46260ebb08fc3a1591b24e141e",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 20,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 49,
+          "caracteres_no_corpo": 4122
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34867-2021-dom-8166-dec-34867.md",
+      "sha256_md": "c9e9970bf78ea181e40a00ef729836a5517dd2d1186e24d7787a7334d672fa53",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 26 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/6d122c8b-c522-4ed6-b12a-6ed09cd8e901_dom-8166-03-12-2021.pdf",
+        "sha256_fonte": "1276d724054996892b6d79eb493987885632d43a2538927e8a338fa78af22be9",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 26,
+          "caracteres_no_corpo": 2855
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34879-2021-dom-8167-dec-34879.md",
+      "sha256_md": "9293e43a78f4dfab6666b3cccb4c34fc52cb3d9893d4d930027802ab48a58dc4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 28 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/44d34973-2d2f-4e02-96f6-aa53f080ab0f_dom-8167-04-12-2021.pdf",
+        "sha256_fonte": "7f13f1b3f9c22c7e847fdd6fec6ec89e70ba241f19a3168d290d1b61fb46ca9c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 28,
+          "caracteres_no_corpo": 2996
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34880-2021-dom-8167-dec-34880.md",
+      "sha256_md": "8e08b88690c905d196b041350039254ae92367016d094109d8a85669640271aa",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 30 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/44d34973-2d2f-4e02-96f6-aa53f080ab0f_dom-8167-04-12-2021.pdf",
+        "sha256_fonte": "7f13f1b3f9c22c7e847fdd6fec6ec89e70ba241f19a3168d290d1b61fb46ca9c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 30,
+          "caracteres_no_corpo": 3093
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34882-2021-dom-8167-dec-34882.md",
+      "sha256_md": "865e5cf16e05d6e7692b657d851fa799aa223bcc09b58e56a13233da1461acf4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 36 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/44d34973-2d2f-4e02-96f6-aa53f080ab0f_dom-8167-04-12-2021.pdf",
+        "sha256_fonte": "7f13f1b3f9c22c7e847fdd6fec6ec89e70ba241f19a3168d290d1b61fb46ca9c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 13,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 36,
+          "caracteres_no_corpo": 3425
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2021/decretos-34883-2021-dom-8167-dec-34883.md",
+      "sha256_md": "9713f5a26d8e0fd0383ba490d31c89b0c8bb479c74decfbc373bbe29c57e7b3c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 55 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/44d34973-2d2f-4e02-96f6-aa53f080ab0f_dom-8167-04-12-2021.pdf",
+        "sha256_fonte": "7f13f1b3f9c22c7e847fdd6fec6ec89e70ba241f19a3168d290d1b61fb46ca9c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 55,
+          "caracteres_no_corpo": 4477
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37033-2023-dom-8555-dec-37033.md",
+      "sha256_md": "589136a232c5f948c8b295984edeab942e4bd05282ecab1ebbf78af9b0fcee46",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b75d332a-a094-41d4-a33b-bd820e51aaf0_dom-8555-13-06-2023.pdf",
+        "sha256_fonte": "2e1303e8bf1e7a6683eddd3d0212b9256563b1218cb7a729450f72a38e824230",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 24,
+          "caracteres_no_corpo": 2800
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37050-2023-dom-8560-dec-37050.md",
+      "sha256_md": "de4504f11e0ef721e3d7efb35ee84b7fe709d6e4d648d4c25d3538d602ede3a5",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 65 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/2c9a0960-dc6c-4e42-84eb-d612ce74342e_dom-8560-20-06-2023.pdf",
+        "sha256_fonte": "04949727048841ccf3c9695b76491ced1af4db3666639cb6bed6cc60146df41a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 19,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 65,
+          "caracteres_no_corpo": 5196
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37052-2023-dom-8560-dec-37052.md",
+      "sha256_md": "e6239d25255b30711b8950d119cd5af04233a4faa5d3e661abd572d2b9d9183f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 19 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/2c9a0960-dc6c-4e42-84eb-d612ce74342e_dom-8560-20-06-2023.pdf",
+        "sha256_fonte": "04949727048841ccf3c9695b76491ced1af4db3666639cb6bed6cc60146df41a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 19,
+          "caracteres_no_corpo": 2775
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37053-2023-dom-8560-dec-37053.md",
+      "sha256_md": "76f21bd295a502ea13efc97697a75bd37d3bee75748e761606e114462cfabb46",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/2c9a0960-dc6c-4e42-84eb-d612ce74342e_dom-8560-20-06-2023.pdf",
+        "sha256_fonte": "04949727048841ccf3c9695b76491ced1af4db3666639cb6bed6cc60146df41a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 18,
+          "caracteres_no_corpo": 2744
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37072-2023-dom-8561-dec-37072.md",
+      "sha256_md": "5eabf5bb5fe9ba94edc5da9dfe162eac8284461179c72c76ce787f678aeeb044",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/74504a9f-c065-4ba2-ad08-9711f3457764_dom-8561-21-06-2023.pdf",
+        "sha256_fonte": "adf79a40f1f10effb40a992c08550304e6f1548924551b3a7da966a81351364c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 29,
+          "caracteres_no_corpo": 3113
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37078-2023-dom-8562-dec-37078.md",
+      "sha256_md": "7343dec6387f18d1de12e5b6a564b725c818b572387d877c9eda23d7ef312766",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 247 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/683bfc2e-4a0d-4bfc-8ff7-44fffd84521a_dom-8562-22-06-2023.pdf",
+        "sha256_fonte": "f04a0e07623615f3aa266ce6d8a3564b48e0cafafb0d6c09c1ab9a0ff4b4e385",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 65,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 247,
+          "caracteres_no_corpo": 14436
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37139-2023-dom-8573-dec-37139.md",
+      "sha256_md": "4cf1195921b7088b0eb7e7997ba503fb6f5beba1cd3c8099826fbee200220d0c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 45 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1401b115-609c-4cb7-8a54-5039849648cf_dom-8573-08-07-2023.pdf",
+        "sha256_fonte": "10937a76ee19228d4e8dc8ff8a68a0267c2fe14b6f9f2842a741306a44737028",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 45,
+          "caracteres_no_corpo": 4018
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37143-2023-dom-8572-dec-37143.md",
+      "sha256_md": "ee47c84c0ac71d82d4f164c694b8d536351a1db99e2d162a923fe2e85aeae07c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 162 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f1e29fcc-cc4f-40e7-94e1-93e87868fff4_dom-8572-07-07-2023.pdf",
+        "sha256_fonte": "74f58f5b1d660b52671fdcfe4ff5c2830c3e5b1fa726232a207568d1cc18b07c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 57,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 162,
+          "caracteres_no_corpo": 10057
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37161-2023-dom-8575-dec-37161.md",
+      "sha256_md": "e4bb9f3cf6b0fbf1742c3e67bdb1be4d769bea4bafc3f8cf9c3f4d65962b49ad",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 13 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9f941cf4-7e1a-4f25-bbe8-72fb28d54dc6_dom-8575-12-07-2023.pdf",
+        "sha256_fonte": "03862fbeb47875aeeb8a8efcfeebc9c83803e820b19b0b805a443249135af6ce",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 15,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 13,
+          "caracteres_no_corpo": 2487
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37202-2023-dom-8581-dec-37202.md",
+      "sha256_md": "8b6a54c1abb744535a04183cbcc9d032bfaa7a16f928a116159ab4c6e23b34db",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 47 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/aadf3728-1fbc-42a7-b867-17f8bcba8781_dom-8581-20-07-2023.pdf",
+        "sha256_fonte": "ee4807df4e2c3104113fcf0be4f8aa959e176f1d5cc4e0d3bf49cae5563df8bb",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 21,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 47,
+          "caracteres_no_corpo": 4055
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37209-2023-dom-8583-dec-37209.md",
+      "sha256_md": "138a621b54c4c1bf9e9d2f69d6306ed38515d77d89509b474f36e125758733e8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b4559d00-27a0-44f0-ba89-aafb3ca3c5cb_dom-8583-22-07-2023.pdf",
+        "sha256_fonte": "4912529c556cac15c1d4055520476af965de9b5ca0193f43341a973127dd0f1a",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 22,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 53,
+          "caracteres_no_corpo": 4499
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37250-2023-dom-8590-dec-37250.md",
+      "sha256_md": "0071f0acf3e6cdd2f06b85d6ff5b2e221a8d15d7ca6eca97b44b81e409ae5042",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/7e9602d4-6d38-409e-ad18-cb333cb1f136_dom-8590-02-08-2023.pdf",
+        "sha256_fonte": "6cd55e624494078eff61c014f21f3ac6f8cd401b99c95614b880b302e13abae4",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 11,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 20,
+          "caracteres_no_corpo": 2795
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37252-2023-dom-8590-dec-37252.md",
+      "sha256_md": "9be73363f488a69c0b9deabcee23ca19dab01e89a789e2187723a62fb1c766ef",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 61 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/7e9602d4-6d38-409e-ad18-cb333cb1f136_dom-8590-02-08-2023.pdf",
+        "sha256_fonte": "6cd55e624494078eff61c014f21f3ac6f8cd401b99c95614b880b302e13abae4",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 27,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 61,
+          "caracteres_no_corpo": 4817
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37253-2023-dom-8590-dec-37253.md",
+      "sha256_md": "7dfcc6e7c4fd5f8a766abb895c3c9e80ebc54c9ba282586a9f458c6224fff7de",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 74 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/7e9602d4-6d38-409e-ad18-cb333cb1f136_dom-8590-02-08-2023.pdf",
+        "sha256_fonte": "6cd55e624494078eff61c014f21f3ac6f8cd401b99c95614b880b302e13abae4",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 12,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 74,
+          "caracteres_no_corpo": 5460
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37268-2023-dom-8593-dec-37268.md",
+      "sha256_md": "b138f1bae73591546f2f225012363e0e465b88a96ffddfd0797885b02d387b56",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 48 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/1573e325-c985-45f7-a198-a9f974b92b5d_dom-8593-05-08-2023.pdf",
+        "sha256_fonte": "68e01360ac68d0668742948eebc442aa29fc4688d14dbacc995b3cc5c1956d68",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 16,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 48,
+          "caracteres_no_corpo": 4113
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37309-2023-dom-8603-dec-37309.md",
+      "sha256_md": "f87b124579777249df919b0bd63a6e73fe93db653ac9d29556bbda497befd391",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 114 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/414c0a16-706e-4eba-a6ac-6f70a7473248_dom-8603-19-08-2023.pdf",
+        "sha256_fonte": "4ef2da7037b06adb971567dce0c224273608c6a5634690fc8758e5ef0e848d21",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 33,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 114,
+          "caracteres_no_corpo": 7605
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37313-2023-dom-8603-dec-37313.md",
+      "sha256_md": "9e8462ed30dbf1ccb0101022f501d5e1b693aac18fe3fc4477539e8a8a9eee0f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/414c0a16-706e-4eba-a6ac-6f70a7473248_dom-8603-19-08-2023.pdf",
+        "sha256_fonte": "4ef2da7037b06adb971567dce0c224273608c6a5634690fc8758e5ef0e848d21",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 23,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 49,
+          "caracteres_no_corpo": 4111
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37355-2023-dom-8608-dec-37355.md",
+      "sha256_md": "d4cce7a520c1d200be64df93eb1837db5e2072bb27d17d1314255244b9c84d02",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/94a72636-1aa7-45fa-89e3-f8d1763c56e7_dom-8608-26-08-2023.pdf",
+        "sha256_fonte": "fb8cbae54039e9c035dac85a11cbe9712853395b5d51b7fd6087b1b76ac4c606",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 22,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 53,
+          "caracteres_no_corpo": 4315
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2023/decretos-37423-2023-dom-8618-dec-37423.md",
+      "sha256_md": "57695137dfb5646ca59c4163b44cd7f9c9cb30d04d19706dd22fb39a82f3c81d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 58 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/376bdd7b-2795-4f86-985e-e122b523b121_dom-8618-13-09-2023.pdf",
+        "sha256_fonte": "7ac8bd9e4bb8bcf21bc732c80c2bd8467e2a4b8f574fef59a92ba9202460a24c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 17,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 58,
+          "caracteres_no_corpo": 4592
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2026/decretos-41966-2026-dom-9306-dec-41966.md",
+      "sha256_md": "afeecb66b74de9a1ee279818df5134f86ce4f2d3ea0d4f4f41acf4092f5cbfbb",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 85 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b5d6048f-1571-4412-ac17-b90197ab685a_dom-9306-14-07-2026.pdf",
+        "sha256_fonte": "fce021ed1cc072b97c9ce3b8688e21f8475e0495acc71cca99a4044b82218e12",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 112,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 85,
+          "caracteres_no_corpo": 18613
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2016/leis-ordinarias-9069-2016-dom-6620-lo-9069.md",
+      "sha256_md": "df77af4182bd7b76546e4a4cf3a35716fe85a55e7f27859c7ce189f7f81a21b7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/59331b95-e95d-401a-8fef-80b5220dc737_dom-6620-30-06-2016.pdf",
+        "sha256_fonte": "6cf26a689176938aded93d511088d1ee5f3f7649bff3f48b48677400a7c635a2",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 3,
+          "caracteres_no_corpo": 586237
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2017/leis-ordinarias-9227-2017-dom-6876-lo-9227.md",
+      "sha256_md": "363b615f2f5480d76411c3236f8eb80fbba1eb735643547d1478d4c764bf77ef",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 1 ponto.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/eb676f09-5acb-4ede-8257-5d84b0777b63_dom-6876-06-07-2017.pdf",
+        "sha256_fonte": "066c8eaca0201c9f178138773a4bed0bdeb6144756e348b57b2aad00a3ce3d16",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 1,
+          "marcas_de_trecho_ilegivel": 1,
+          "caracteres_no_corpo": 3670
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2020/leis-ordinarias-9509-2020-dom-7585-lo-9509.md",
+      "sha256_md": "96f610f4cc2238a9e084b5c86431998329efa4b101b4c4aaf7fdee7462095bf1",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 6 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/9906e92a-39c1-471d-8a55-6d5d748710e1_dom-7585-05-03-2020.pdf",
+        "sha256_fonte": "1d6427eda865b230c02c4c750cd6a8fd6cb05f01cef94ea7fcd8e6e93f5c59a3",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 3,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 6,
+          "caracteres_no_corpo": 44754
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9624-2022-dom-8231-lo-9624.md",
+      "sha256_md": "1051c48e82110f53f06ea4573b8d60b8540a839d48cca70f9c3c7ef6a132e211",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/0eab0e2a-320d-4dd7-98f6-5e9a6126d77a_dom-8231-25-02-2022.pdf",
+        "sha256_fonte": "d25349407ffc57f12962d909074a1d55facb0cee20b51c6b6c9c76a05aed967c",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 4,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 3,
+          "caracteres_no_corpo": 1492
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9648-2022-dom-8429-lo-9648.md",
+      "sha256_md": "bfcce91bc4e4e8bd310052dc4fcecabb2f18205de6401f3e31c96d287a0e970a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 1 ponto.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e6b81b0d-d85f-471a-a014-b41c26b837de_dom-8429-15-12-2022.pdf",
+        "sha256_fonte": "5484f2aa35083ef00ea0af9c3b9d54de713019b43f1b6d78bcfa6200561caf0b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 1,
+          "marcas_de_trecho_ilegivel": 1,
+          "caracteres_no_corpo": 1766
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9652-2022-dom-8429-lo-9652.md",
+      "sha256_md": "0cc8b838b34db28fc0860c2db8ec7d35834f3d0c08a916f018092d63ce6e39c8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/e6b81b0d-d85f-471a-a014-b41c26b837de_dom-8429-15-12-2022.pdf",
+        "sha256_fonte": "5484f2aa35083ef00ea0af9c3b9d54de713019b43f1b6d78bcfa6200561caf0b",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 2,
+          "caracteres_no_corpo": 1782
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2023/leis-ordinarias-9662-2023-dom-8488-lo-9662.md",
+      "sha256_md": "81a83022060b2197da3e4eab65544c16ef934e251678ddcb6958256e7421efea",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/f2f492ac-906c-474b-8630-269ff3309299_dom-8488-07-03-2023.pdf",
+        "sha256_fonte": "450964027ea7fc14459eeb6782a2933faaa051e681e5fe7a42d1831bae7f6c68",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 1,
+          "marcas_de_trecho_ilegivel": 2,
+          "caracteres_no_corpo": 1987
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2024/leis-ordinarias-9827-2024-dom-8941-lo-9827.md",
+      "sha256_md": "84c718b84798bd0641fce13cba1c2962b2e21ed93be4bf70c7b3624814105e2a",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/d6793a73-882f-4f73-b96c-c8f1f0283ee8_dom-8941-28-12-2024.pdf",
+        "sha256_fonte": "4c162c3fc41112acda1f4ccea6529d00361e14638262d88e4de5256853c7d661",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 2,
+          "caracteres_no_corpo": 815880
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2025/leis-ordinarias-9829-2025-dom-8943-lo-9829.md",
+      "sha256_md": "4e2437357f7d86347069aa16913e984ce1afb8c6e96b34ea087ec61ee8ac91e7",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 153 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/41f7b58f-3bdc-4408-9ba6-59f4c13841d6_dom-8943-03-01-2025.pdf",
+        "sha256_fonte": "e195dc3e09abf22a97c77cd186770d7aa3ab0f21cce9b14058bb3553dc364a66",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 67,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 153,
+          "caracteres_no_corpo": 82193
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2025/leis-ordinarias-9865-2025-dom-9037-lo-9865.md",
+      "sha256_md": "8c36e44fbc972b5bf80217a9f86973e3a0a4673d7ec5208d903fbdc83a67470d",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 1 ponto.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/dfff7515-1e79-41c7-a4b4-1a1e5685ef3f_dom-9037-27-05-2025.pdf",
+        "sha256_fonte": "a6aeb09b3214fb190f3236f76a8d67778ae303f800864b7e5a7a9693e236b47f",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 1,
+          "caracteres_no_corpo": 47859
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2025/leis-ordinarias-9868-2025-dom-9061-lo-9868.md",
+      "sha256_md": "7933fc65b49aa249a57d3e35aa21045e42125fc3fd7e3cb58f89be7e35a4bc57",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 77 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/b6338262-7eda-477a-b75f-c935bfe6a2aa_dom-9061-05-07-2025.pdf",
+        "sha256_fonte": "b7ec6a48086d6613c0b8ee7e538f670fe6d441fc37a53fa220123205f84d4948",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 10,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 77,
+          "caracteres_no_corpo": 222157
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/leis-ordinarias/2025/leis-ordinarias-9921-2025-dom-9182-lo-9921.md",
+      "sha256_md": "233e3eb51f7f5c0906667a6dd6c50453d3587ccdc996741df64be17fe04c9b9f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
+      "evidencia": {
+        "fonte": "https://portal-api.dioly.com.br/uploads/pdfs/ecae6423-abdb-4fd4-acfe-09cc8639f27e_dom-9182-31-12-2025.pdf",
+        "sha256_fonte": "ca9e8a5206560ee0419f9417935fea604f53c846bb036b2ac1bf419d5727a744",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 0,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 22,
+          "caracteres_no_corpo": 809681
+        }
+      }
+    }
+  ]
+}

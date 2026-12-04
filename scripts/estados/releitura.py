@@ -16,10 +16,10 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import RAIZ_ESTADUAIS, html_para_md, yaml_str  # noqa: E402
+import pendencias_integralidade  # noqa: E402
 from pe_fidelidade_visivel import assinatura_numerica, texto_visivel_html, texto_visivel_markdown  # noqa: E402
 from tachado import marcado_na_fonte, so_letras, tachado_do_markdown, tachado_explicito, tachado_que_aparece  # noqa: E402
 
-REGISTRO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados", "pendencias-integralidade-publicadas.json")
 COMENTARIO = re.compile(r"<!--.*?-->", re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
 ITALICO = re.compile(r"</?(?:i|em)\b[^>]*>", re.I)
@@ -285,11 +285,10 @@ def registrar(linhas, pendentes, motivos, coletor, hoje):
         f.writelines(json.dumps(x, ensure_ascii=False, sort_keys=True) + "\n" for x in sorted(linhas, key=lambda x: x["path"]))
     with open(pendentes, "rb") as f:
         sha_manifesto = hashlib.sha256(f.read()).hexdigest()
-    with open(REGISTRO, encoding="utf-8") as f:
-        dados = json.load(f)
+    registro = pendencias_integralidade.ler(raiz)
     manifesto = os.path.relpath(pendentes, raiz)
-    anteriores = {i["path"]: i for i in dados["pendentes"] if isinstance(i["evidencia"], dict) and i["evidencia"].get("manifesto") == manifesto}
-    ocupados = {i["path"] for i in dados["pendentes"] if i["path"] not in anteriores}
+    anteriores = {i["path"]: i for i in registro if isinstance(i["evidencia"], dict) and i["evidencia"].get("manifesto") == manifesto}
+    ocupados = {i["path"] for i in registro if i["path"] not in anteriores}
     novas = {}
     for linha in sorted(linhas, key=lambda x: x["path"]):
         if linha["path"] in ocupados:
@@ -303,9 +302,6 @@ def registrar(linhas, pendentes, motivos, coletor, hoje):
                           "regra": f"{coletor}: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
                           "detectado_por": antes["evidencia"]["detectado_por"] if antes else f"releitura por {coletor}, {hoje}",
                           "trecho": {k: linha[k] for k in ("aviso", "anexos", "anexos_com_imagem", "imagens") if k in linha}}})
-    entradas = [novas.pop(i["path"]) if i["path"] in anteriores else i for i in dados["pendentes"]
+    entradas = [novas.pop(i["path"]) if i["path"] in anteriores else i for i in registro
                 if i["path"] not in anteriores or i["path"] in novas]
-    dados["pendentes"] = entradas + list(novas.values())
-    with open(REGISTRO + ".tmp", "w", encoding="utf-8") as f:
-        f.write(json.dumps(dados, ensure_ascii=False, indent=2) + "\n")
-    os.replace(REGISTRO + ".tmp", REGISTRO)
+    pendencias_integralidade.gravar(raiz, entradas + list(novas.values()), hoje)

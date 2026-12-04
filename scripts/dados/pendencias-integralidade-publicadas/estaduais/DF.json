@@ -1,0 +1,91 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/DF/pareceres-normativos/2012/pn-1130-2012-11-23.md",
+      "sha256_md": "7035c41d8a13e31709e0ccfdef440f0ff4379cd38f6d74fda9412e2bf0c24131",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 13 dos 18 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.sinj.df.gov.br/sinj/Norma/79523/ea446141.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 1006,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 21483
+        }
+      }
+    },
+    {
+      "path": "estaduais/DF/pareceres-normativos/2012/pn-140-2012-04-17.md",
+      "sha256_md": "9a85a1e17c3d4b3ea60d6ec60b49b40d25bf04d08763eba091567dd2317e0853",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 10 dos 21 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.sinj.df.gov.br/sinj/Norma/72693/19f47a1e.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 755,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 32726
+        }
+      }
+    },
+    {
+      "path": "estaduais/DF/pareceres-normativos/2012/pn-186-2012-04-09.md",
+      "sha256_md": "139774b10254612ae811a51a86a223e7d02a129b9077bf66c6cbdfbe13d87e5c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 11 dos 31 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.sinj.df.gov.br/sinj/Norma/72616/3b4b8c07.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 989,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 28050
+        }
+      }
+    },
+    {
+      "path": "estaduais/DF/pareceres-normativos/2021/pn-525-2021-12-06.md",
+      "sha256_md": "e66ba1681a01a9abce0c74cf2ba5057a8ae75da985b3ce8966292b205490adc5",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 12 dos 110 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.sinj.df.gov.br/sinj/Norma/6ce9e370d9c14b43a72427fc6e6100a9/PGCONS.0525.2021SEI (1).pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 9311,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 70731
+        }
+      }
+    },
+    {
+      "path": "estaduais/DF/pareceres-normativos/2022/pn-76-2022-03-17.md",
+      "sha256_md": "4c6a6df24751bca0f4ceae35cb6816098a87221493022f0d6da7210c8964a2cd",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 12 dos 95 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://www.sinj.df.gov.br/sinj/Norma/2d4321417d5349a78c35cdd5ac4ab443/PARECER NORMATIVO PGCONS.0076.2022SEI.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 8159,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 88832
+        }
+      }
+    }
+  ]
+}

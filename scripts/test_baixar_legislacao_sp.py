@@ -437,9 +437,9 @@ class Coleta(unittest.TestCase):
         raiz = Path(self.tmp.name)
         self.addCleanup(self.tmp.cleanup)
         destino = raiz / "municipais/SP/sao-paulo"
-        self.registro = raiz / "scripts/dados/pendencias-integralidade-publicadas.json"
+        self.registro = raiz / sp.pendencias_integralidade.fatia("municipais/SP/sao-paulo/x.md")
         for nome, valor in (("RAIZ", raiz), ("DESTINO", destino), ("FONTE", raiz / "_fonte"), ("FALHAS", destino / "_falhas.jsonl"),
-                            ("PENDENTES", destino / "_anexos_pendentes.jsonl"), ("REGISTRO", self.registro)):
+                            ("PENDENTES", destino / "_anexos_pendentes.jsonl")):
             troca = patch.object(sp, nome, valor)
             troca.start()
             self.addCleanup(troca.stop)

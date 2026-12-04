@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-03",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/RO/leis-ordinarias/2024/lei-ordinaria-5744-2024-id11960.md",
+      "sha256_md": "0ee6cb22435e27ac77fd8b8d3489a9ee783f092119c5ebf804b9b63662aeda9f",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 11 dos 18 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.ro.leg.br/norma/11960",
+        "arquivo_fonte": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/11960/l5744.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 412,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 2316
+        }
+      }
+    },
+    {
+      "path": "estaduais/RO/leis-ordinarias/2025/lei-ordinaria-6297-2025-id13347.md",
+      "sha256_md": "b28caddf5938b0bcda5b7fbe4f2c4fa8dcdabe1b7e23407cc719637a4b603bb4",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 3 dos 9 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
+      "evidencia": {
+        "fonte": "https://sapl.al.ro.leg.br/norma/13347",
+        "arquivo_fonte": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13347/l6297_1.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "varredura dos .md do acervo em 2026-12-03",
+        "trecho": {
+          "caracteres_de_controle": 76,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 15259
+        }
+      }
+    }
+  ]
+}
