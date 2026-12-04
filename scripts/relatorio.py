@@ -88,7 +88,8 @@ def falhas(base):
         if ja_tem_arquivo(chave, nomes):
             continue
         motivo = d.get("motivo") or (f"HTTP {d['http']}" if d.get("http") else d.get("status"))
-        c[re.sub(r"\s+", " ", str(motivo))[:70]] += 1
+        motivo = re.sub(r"repete o ato do item \d+", "repete o ato de outro item", str(motivo))  # um motivo, não um por item
+        c[re.sub(r"\s+", " ", motivo)[:70]] += 1
     return c
 
 

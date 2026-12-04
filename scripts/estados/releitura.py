@@ -301,7 +301,7 @@ def registrar(linhas, pendentes, motivos, coletor, hoje):
             "evidencia": {"manifesto": manifesto, "sha256_manifesto": sha_manifesto, "fonte": linha["fonte"], "sha256_fonte": linha["sha256_html"],
                           "regra": f"{coletor}: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
                           "detectado_por": antes["evidencia"]["detectado_por"] if antes else f"releitura por {coletor}, {hoje}",
-                          "trecho": {k: linha[k] for k in ("anexos", "anexos_com_imagem", "imagens") if k in linha}}})
+                          "trecho": {k: linha[k] for k in ("aviso", "anexos", "anexos_com_imagem", "imagens") if k in linha}}})
     dados["pendentes"] = entradas
     with open(REGISTRO + ".tmp", "w", encoding="utf-8") as f:
         f.write(json.dumps(dados, ensure_ascii=False, indent=2) + "\n")

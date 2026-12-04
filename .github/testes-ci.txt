@@ -88,6 +88,7 @@ estados/test_ap.py
 estados/test_avisos_fonte.py
 estados/test_ba_numero_epigrafe.py
 estados/test_cadastros_repetidos_pr.py
+estados/test_ce.py
 estados/test_go_cache_edicao.py
 estados/test_integridade_por_tipo.py
 estados/test_integridade_texto.py
@@ -97,6 +98,7 @@ estados/test_ms.py
 estados/test_pa.py
 estados/test_pdf_com_carimbo.py
 estados/test_pdf_glifos.py
+estados/test_pdf_tachado.py
 estados/test_pdf_texto_fiel.py
 estados/test_pe_auditoria_cache.py
 estados/test_pe_commonmark_contexto.py
