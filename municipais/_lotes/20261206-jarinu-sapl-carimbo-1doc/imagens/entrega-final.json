@@ -1,0 +1,23 @@
+{
+  "obtido_em": "2026-12-06T19:28:41.862108",
+  "controle_integral": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/integral",
+  "sha256_controle_integral": "b93846465bf9f4aaa730d589d00c01c2af870e7e7034721ad79ef5809bb31525",
+  "aprovados": 0,
+  "retidos": 114,
+  "criterio": "Passou controle integral e proveniência anterior; PDF só aprovado se não contém imagem embutida. Imagens sem revisão, OCR e outras divergências seguem retidos.",
+  "artefatos": [
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/imagens/aprovados.paths.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/imagens/resultados.jsonl",
+      "sha256": "6fcc3e1ab737279cb1333576f2e61909be1463d205f0959ec6e820f18e5c89d5"
+    },
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/imagens/retidos.paths.txt",
+      "sha256": "9c95b866361a016ff4901410812e20c6a2f6efdeda1d5343f9178365e746bfb3"
+    }
+  ],
+  "script_sha256": "765b112281ef4a9da8a72dfca1266c5f3b222f53a041c7c2151eadf20b8e8f8e"
+}

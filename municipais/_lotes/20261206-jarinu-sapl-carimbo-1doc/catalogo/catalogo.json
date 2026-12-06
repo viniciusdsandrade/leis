@@ -1,0 +1,2572 @@
+{
+  "criterio": "Extrai imagens pequenas de PDFs SAPL para revisão visual por hash, sem aprovar.\n\nSó inclui documentos cujo texto já passou o confronto integral. A dimensão é um\nfiltro de triagem, nunca prova de decoração. Imagens só serão liberadas após\nrevisão explícita de pixels; tabelas/páginas rasterizadas continuam retidas.\n",
+  "imagens": [
+    {
+      "sha256": "9743e42dda086d4d2b3086ce56edd4e962027402f385460bcd0f00c019fee716",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-001.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-225-2023-sapl-405.md",
+          "sha256_fonte": "df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-226-2023-sapl-228.md",
+          "sha256_fonte": "13809752c4b85830f6ea79c487ca9fcc710f7ce5d5c86d0fa30ccad8f7402c17",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2024/leis-complementares-228-2024-sapl-346.md",
+          "sha256_fonte": "12815d81ed2879489c737d387c23ab4c92a3d87f199ce98ac0cb951003ac148c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2025/leis-complementares-239-2025-sapl-244.md",
+          "sha256_fonte": "a8cb3fc357541ba7fc13ea6d3e1d597c1e9f86a5497ab38e5d453fdbbc1dfc43",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2214-2023-sapl-124.md",
+          "sha256_fonte": "2c4b5023c20e3f70c70506224031ee63fa93ff70848f31dc3a89dfd76c0d5467",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2215-2023-sapl-75.md",
+          "sha256_fonte": "9c56d25087634ed0cfdf5a4029f9ac4cc2e11c5213a9daf05022701d9c0f6bd8",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2216-2023-sapl-119.md",
+          "sha256_fonte": "68548df1f969c6a8a7312bc01cb8e262ac5b411d1dac02c9362999d4fc7cff4f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2218-2023-sapl-170.md",
+          "sha256_fonte": "a31f5b90abf6544f53c4d8053771855ede6ba975d8778686db64bd25949e7a18",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2220-2023-sapl-15.md",
+          "sha256_fonte": "a22e1a9abe461177a8a99c73091d3ffe855dcb759186e2335f1e1caddfc31923",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2223-2023-sapl-247.md",
+          "sha256_fonte": "359fb7d98242cbc55db99e49415299239bf668dcaff477a514057961052640af",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2224-2023-sapl-64.md",
+          "sha256_fonte": "59b02948b57bbe939d41dc08884847c4d72e3689ffd4f40e19396fb71f6976d4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2228-2023-sapl-53.md",
+          "sha256_fonte": "5fc674c11a7a01348c00824706a5f4efdfaa24810013dee39d42f5238082f920",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2229-2023-sapl-117.md",
+          "sha256_fonte": "277938e792f4409c681246dc1e92580c8256566a746d1d6f1613a09ce9aa181e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2230-2023-sapl-66.md",
+          "sha256_fonte": "775fd0f4294fc6bd42eb75c607e4c5507a828c71b617e3e1a8a3196016dc55d7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2231-2023-sapl-147.md",
+          "sha256_fonte": "474438b47b26cd9638f7ff1d472cdeaa6e447e2e9194155d9b4e3c46583e7725",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2235-2023-sapl-225.md",
+          "sha256_fonte": "775ae056f92984931641be5f9a8dbe8603b9ca64319959d50a1a3ad3653b436b",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2236-2023-sapl-204.md",
+          "sha256_fonte": "fbcb997ccde63246898bdf6a8ca4fa43408dbe8d4d112a6eafca58c98eddb5a6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2238-2023-sapl-114.md",
+          "sha256_fonte": "1e81533868ee0a1189fe13a1bab42810a69558db3868b829515a4d6fdaf2051d",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2239-2023-sapl-115.md",
+          "sha256_fonte": "c731ddca258e4413952a511d0b317b915ce481b7b2d88645c0348610db5c5971",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2241-2023-sapl-112.md",
+          "sha256_fonte": "a45171a1a35d42c52501470e6b8916f1674158b3add686ede988b9037648e4ad",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2242-2023-sapl-232.md",
+          "sha256_fonte": "678fed17602f9e64ba751d616efdb64d144721a4a27dde3729a49192fac40fbf",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2243-2023-sapl-227.md",
+          "sha256_fonte": "6e548a3bbb4397644887de07d98477a2008aba13af7f74deae8adc2c69691db6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2244-2023-sapl-102.md",
+          "sha256_fonte": "5ae2febb816ccfe49d88db5d4af3e6b80a5413e4963094ed37c1d4cb6e8a99af",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2246-2023-sapl-226.md",
+          "sha256_fonte": "447fe8892db6fda2dca0307c6e846325e4604dfe07098cc88a6869219d08ca60",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2247-2023-sapl-67.md",
+          "sha256_fonte": "d9c5e754dc19b34b790a2fcb05fd7d78ac1d6a2b57fc8268a5dfe60cbd6aafa4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2251-2023-sapl-125.md",
+          "sha256_fonte": "168b2dd865100b77d3b222cf8853dc9834f50f0350668a57fe4c8d87be58e080",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2252-2023-sapl-12.md",
+          "sha256_fonte": "9f6e21261f5117e74ffd6d2bd90d2bf9316d274af6ae701c8ddffe4e5324e8dc",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2253-2023-sapl-238.md",
+          "sha256_fonte": "41d25a219c01d71722d4cd24a72ff7586d7f6e036dc4e0d38b03049bcb49d5c6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2257-2023-sapl-725.md",
+          "sha256_fonte": "ce29abcc507c96dd5384fe432f8e3210446134d8320d97aab2beb9313563ea38",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2262-2023-sapl-159.md",
+          "sha256_fonte": "cf2f2671af521d15786541d65c47195e1560d7834d5f5be4c9a361adddb27b0a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2263-2023-sapl-77.md",
+          "sha256_fonte": "336bc04a2c650037870026745a0b512ff27ec91966f50e53a9dedd8e02f29788",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2264-2023-sapl-603.md",
+          "sha256_fonte": "02cf2b7f32cf7985c62a8ee334fb1074660967700a8a5e89bd3dd725de74443c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2265-2023-sapl-65.md",
+          "sha256_fonte": "d8b17c590da627f0914711ac7caebd6c5afc6f86087d15e4f3846d84364f65c7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2266-2023-sapl-198.md",
+          "sha256_fonte": "2cea2383428d144580bf25b4b58b04b335dcf16546a80309a15fc6144c5479b2",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2267-2023-sapl-137.md",
+          "sha256_fonte": "d10aaca1394f2980d4d53178009b6c9abb9db1ce2862cc26baa9193f9696f6d9",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2268-2023-sapl-78.md",
+          "sha256_fonte": "be43278078424f64d6ec48669ee121435a55588484140961edcb1c6a00f02f84",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2269-2023-sapl-146.md",
+          "sha256_fonte": "59f4f01d115b53547c5dbedfc6b735a75777d2a8951415fd25161129db1a8bd1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2270-2023-sapl-105.md",
+          "sha256_fonte": "45b7f410301e61d332c33812c35b6fa4eeaca3682d613bd44596540aee1c357e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2275-2024-sapl-106.md",
+          "sha256_fonte": "f6958f232677a26c0bbb38baf70b4a5783e2732b04d6d84efb5cfbba36ab16b0",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2279-2024-sapl-203.md",
+          "sha256_fonte": "54302c8573d98ece8f8ce1c226c7cfc1d51099d2a59dbb2a18aa798a333bad08",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2282-2024-sapl-109.md",
+          "sha256_fonte": "2ca8a904710ed26f0884d5129a009c956fb60af11651bd1b7ecca52c4c114444",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2284-2024-sapl-71.md",
+          "sha256_fonte": "674e994418ce7e292e7f0f05ebda9ff0c5e5ca337ef0ae8e08e3a70e862850e1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2285-2024-sapl-70.md",
+          "sha256_fonte": "094d6edcf38cb448323e535e964fc36ed5d9179576e320e4d8e0899ebe84b864",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2288-2024-sapl-59.md",
+          "sha256_fonte": "136d91974d08b5cbda4e1790fbfc86ce6379bbc3eb3923b76afe2bef4e325d30",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2294-2024-sapl-162.md",
+          "sha256_fonte": "6f9403c0b6f377bcb2576dfbd6994c776874756bd9c288373c8a5bbf4edcc0a3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2303-2024-sapl-163.md",
+          "sha256_fonte": "1c6b3b2cd8de40eeac3986526fd0ad5e01d471494afe9d3723dbc23355e5f58a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2304-2024-sapl-175.md",
+          "sha256_fonte": "34548471e7b3439bb39e6ea8a59165cf32b4b67551cb80f02e1de530a54d6308",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2306-2024-sapl-142.md",
+          "sha256_fonte": "0d5a924637aadf4c9bce6a599d98becad2360be71628adcf0ae3d8c584d8cf20",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2312-2024-sapl-82.md",
+          "sha256_fonte": "1569311390c6c60393c69c50d68c417337ab54d63769a7f448a07e2136f6cb04",
+          "pagina": 1,
+          "object_id": [
+            "57",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2318-2024-sapl-144.md",
+          "sha256_fonte": "bbf1897b151c61361e987ad06690ff2617500f99465d2ee2bfe5814608a43292",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2319-2024-sapl-154.md",
+          "sha256_fonte": "d8b17dbcbdbe6e6d46001f58d808e101301b35e89d025ff03e8de3d64e61a177",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2320-2024-sapl-224.md",
+          "sha256_fonte": "55e834d2bb7a12d7ec4b3f947cea273520c9c538c2ea3ac0e81ce4cdf2dbe3f2",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2323-2024-sapl-194.md",
+          "sha256_fonte": "711e34525e6bd59a2bcd78889b67be9b9b6cdcaca76ac4505454ae2eb02286bb",
+          "pagina": 1,
+          "object_id": [
+            "57",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2348-2024-sapl-221.md",
+          "sha256_fonte": "0cc23d544555a9635180fad4439897dc458e61786e1ed60026188de3540ee655",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2349-2024-sapl-200.md",
+          "sha256_fonte": "0dd4fbe1aa649de907f55dc33332a8ec9e4630dfc606eb5ae315a5bd63aa76ae",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2352-2024-sapl-683.md",
+          "sha256_fonte": "10d69ef3bd31b888d6a6a0aff71e0ffb90aaff8df817577c366d0ff19009ece3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2365-2025-sapl-689.md",
+          "sha256_fonte": "da08d8c9cafdf1102af56e45ac27ad55184b1a203cdddc6dd34969701363b35f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2377-2025-sapl-537.md",
+          "sha256_fonte": "3e5ce9912e8a7331885f18297caada45fdf3e6a33c8df13600786db0ecbfa4b7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2379-2025-sapl-593.md",
+          "sha256_fonte": "530872ca4f6fb44ddc5a2dd0c12fbc331d5366b8d902a6df29825fc95920061c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2391-2025-sapl-497.md",
+          "sha256_fonte": "fae4fd418952f0527683e206350dca0e63cf8adfccf29be92c748da0b6c40bc3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2397-2025-sapl-693.md",
+          "sha256_fonte": "2842e6700f051951347764f0d266d73bd66d57160d24f1a78c2a63a90d902e68",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2399-2025-sapl-534.md",
+          "sha256_fonte": "627ed5d81d5729e7f86fb6b27ce2fa28ba8771997a9ba780d518f7c19d708466",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2401-2025-sapl-715.md",
+          "sha256_fonte": "ffd8d91307ca932bac9b291541af87eedd49108823f73166f8a3cb5ed126f740",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2403-2025-sapl-243.md",
+          "sha256_fonte": "3332c93c4d67fb442c8bd85cf88ba5f61f1de8ef7a0b5448586316522d3a7d85",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2404-2025-sapl-260.md",
+          "sha256_fonte": "779da34919c4236d771c5eeb3b750ca8bc130b0622a3907b7d1121c7a35aa90f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2424-2025-sapl-773.md",
+          "sha256_fonte": "f8bbfcc68f9eed4180f9136dcb6ce5e7ebf9aa2c57427e171367cfd94f4d65f6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2432-2026-sapl-586.md",
+          "sha256_fonte": "32073085cca57ffa84936db8d78aa2bf7c13eca0a41183dc1c5926c283c42a46",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2433-2026-sapl-483.md",
+          "sha256_fonte": "a76fced21e4e61dd7843caaed707f46fbbf57954966208573dc9c26b9ba1e9b1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2452-2026-sapl-749.md",
+          "sha256_fonte": "e36e443ebfd4be1ab19e80b93d07bb675cadbb1169acfa06ed145d712a246291",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2456-2026-sapl-783.md",
+          "sha256_fonte": "6b454731a44e7822b0564cee1a612417517cdab549b0f8bcee824a9d26751348",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2458-2026-sapl-784.md",
+          "sha256_fonte": "90f9f8bf12ec7a732deee95eb88238aefda284ee7b6298eb06778a00ec75a532",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2460-2026-sapl-786.md",
+          "sha256_fonte": "4d37a9f75640d4e23ef786de352b0869d4b3edb4c3c2b8a0baef585d1a4cbd63",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2461-2026-sapl-787.md",
+          "sha256_fonte": "51c6ec431da4f1430f870b79b2c2dd7d04adfb135291b62f143b62259adde7cd",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2462-2026-sapl-788.md",
+          "sha256_fonte": "edb9096591e396c95fd31a8bd9ce19026d1c14f0606420a3aafbebdad4422b03",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2463-2026-sapl-789.md",
+          "sha256_fonte": "f0db7e7ae0d9462b263e9bbd6d08b8223c8cb0f94d9099dadd7471f366b8eb03",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2464-2026-sapl-790.md",
+          "sha256_fonte": "d0010aa541607ebfe26129df322f6bf5220a155cdfd19213d51d5dde3d94b308",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2465-2026-sapl-791.md",
+          "sha256_fonte": "e943aa17afbe7490ccab70a33185ebcad2eed72f414dd3514974fb1f5bd7e103",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2467-2026-sapl-792.md",
+          "sha256_fonte": "767ccd9d7630c8395b0f240f65b7aaff11fa0b2024d086997bc3a8da2d34df5e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2468-2026-sapl-793.md",
+          "sha256_fonte": "43d2e175bde5921612e8de7e8806a47c8ef1cd76e1592601f3b57b4e14fd906a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2469-2026-sapl-794.md",
+          "sha256_fonte": "edb495bd4ead286ebb9392982ee5583bdc8190b74fd421432e599275c6bcf5e4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2470-2026-sapl-795.md",
+          "sha256_fonte": "148760d21e355542dd5c880d6607bed6c3ac3315fbe75a9083fa5b2e35c55484",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2471-2026-sapl-796.md",
+          "sha256_fonte": "625066ee57df86983782174bd8c3fd4ba74d4ccc7bff21fb427bd108d8280b71",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2472-2026-sapl-797.md",
+          "sha256_fonte": "b919fa7541269ad56bc0362eec19ce69e1e5f6c59237b11fdda675a194a4bffa",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2473-2026-sapl-798.md",
+          "sha256_fonte": "bb818d8bda291dda09deb0ab059c90e51694c9e982e2fe6383b477120087705f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2474-2026-sapl-799.md",
+          "sha256_fonte": "16eebbce8443a6eeae10e16ccc6208e3fed90cbdf5246eeeb9c7cf24811a87c1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2475-2026-sapl-800.md",
+          "sha256_fonte": "295e7ee560bcd98bac9c945d6bfdf56fed8d79600fa1eed76a5762fb8f187aed",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2476-2026-sapl-801.md",
+          "sha256_fonte": "016a61aec1aa32b1f38a2b01b178edc180c57ee1dde1052fb72af1d16b148baf",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2477-2026-sapl-802.md",
+          "sha256_fonte": "d1754060cc386e8effd8d97ead71dd22308a7e026f2066d9dbac35d65bf769a1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2478-2026-sapl-803.md",
+          "sha256_fonte": "1e4bad4e5fa71dd3af6a4d6f20887a5092dcb2c79b52ccd6fd8b463d94b5a373",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "dae49fd420e0272f49f023020307f66a90f0e2a09872d1b9346b198a9c5c991b",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-002.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-225-2023-sapl-405.md",
+          "sha256_fonte": "df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-226-2023-sapl-228.md",
+          "sha256_fonte": "13809752c4b85830f6ea79c487ca9fcc710f7ce5d5c86d0fa30ccad8f7402c17",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2024/leis-complementares-228-2024-sapl-346.md",
+          "sha256_fonte": "12815d81ed2879489c737d387c23ab4c92a3d87f199ce98ac0cb951003ac148c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2025/leis-complementares-239-2025-sapl-244.md",
+          "sha256_fonte": "a8cb3fc357541ba7fc13ea6d3e1d597c1e9f86a5497ab38e5d453fdbbc1dfc43",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2214-2023-sapl-124.md",
+          "sha256_fonte": "2c4b5023c20e3f70c70506224031ee63fa93ff70848f31dc3a89dfd76c0d5467",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2215-2023-sapl-75.md",
+          "sha256_fonte": "9c56d25087634ed0cfdf5a4029f9ac4cc2e11c5213a9daf05022701d9c0f6bd8",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2216-2023-sapl-119.md",
+          "sha256_fonte": "68548df1f969c6a8a7312bc01cb8e262ac5b411d1dac02c9362999d4fc7cff4f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2218-2023-sapl-170.md",
+          "sha256_fonte": "a31f5b90abf6544f53c4d8053771855ede6ba975d8778686db64bd25949e7a18",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2220-2023-sapl-15.md",
+          "sha256_fonte": "a22e1a9abe461177a8a99c73091d3ffe855dcb759186e2335f1e1caddfc31923",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2223-2023-sapl-247.md",
+          "sha256_fonte": "359fb7d98242cbc55db99e49415299239bf668dcaff477a514057961052640af",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2224-2023-sapl-64.md",
+          "sha256_fonte": "59b02948b57bbe939d41dc08884847c4d72e3689ffd4f40e19396fb71f6976d4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2228-2023-sapl-53.md",
+          "sha256_fonte": "5fc674c11a7a01348c00824706a5f4efdfaa24810013dee39d42f5238082f920",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2229-2023-sapl-117.md",
+          "sha256_fonte": "277938e792f4409c681246dc1e92580c8256566a746d1d6f1613a09ce9aa181e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2230-2023-sapl-66.md",
+          "sha256_fonte": "775fd0f4294fc6bd42eb75c607e4c5507a828c71b617e3e1a8a3196016dc55d7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2231-2023-sapl-147.md",
+          "sha256_fonte": "474438b47b26cd9638f7ff1d472cdeaa6e447e2e9194155d9b4e3c46583e7725",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2235-2023-sapl-225.md",
+          "sha256_fonte": "775ae056f92984931641be5f9a8dbe8603b9ca64319959d50a1a3ad3653b436b",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2236-2023-sapl-204.md",
+          "sha256_fonte": "fbcb997ccde63246898bdf6a8ca4fa43408dbe8d4d112a6eafca58c98eddb5a6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2238-2023-sapl-114.md",
+          "sha256_fonte": "1e81533868ee0a1189fe13a1bab42810a69558db3868b829515a4d6fdaf2051d",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2239-2023-sapl-115.md",
+          "sha256_fonte": "c731ddca258e4413952a511d0b317b915ce481b7b2d88645c0348610db5c5971",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2241-2023-sapl-112.md",
+          "sha256_fonte": "a45171a1a35d42c52501470e6b8916f1674158b3add686ede988b9037648e4ad",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2242-2023-sapl-232.md",
+          "sha256_fonte": "678fed17602f9e64ba751d616efdb64d144721a4a27dde3729a49192fac40fbf",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2243-2023-sapl-227.md",
+          "sha256_fonte": "6e548a3bbb4397644887de07d98477a2008aba13af7f74deae8adc2c69691db6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2244-2023-sapl-102.md",
+          "sha256_fonte": "5ae2febb816ccfe49d88db5d4af3e6b80a5413e4963094ed37c1d4cb6e8a99af",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2246-2023-sapl-226.md",
+          "sha256_fonte": "447fe8892db6fda2dca0307c6e846325e4604dfe07098cc88a6869219d08ca60",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2247-2023-sapl-67.md",
+          "sha256_fonte": "d9c5e754dc19b34b790a2fcb05fd7d78ac1d6a2b57fc8268a5dfe60cbd6aafa4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2251-2023-sapl-125.md",
+          "sha256_fonte": "168b2dd865100b77d3b222cf8853dc9834f50f0350668a57fe4c8d87be58e080",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2252-2023-sapl-12.md",
+          "sha256_fonte": "9f6e21261f5117e74ffd6d2bd90d2bf9316d274af6ae701c8ddffe4e5324e8dc",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2253-2023-sapl-238.md",
+          "sha256_fonte": "41d25a219c01d71722d4cd24a72ff7586d7f6e036dc4e0d38b03049bcb49d5c6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2257-2023-sapl-725.md",
+          "sha256_fonte": "ce29abcc507c96dd5384fe432f8e3210446134d8320d97aab2beb9313563ea38",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2262-2023-sapl-159.md",
+          "sha256_fonte": "cf2f2671af521d15786541d65c47195e1560d7834d5f5be4c9a361adddb27b0a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2263-2023-sapl-77.md",
+          "sha256_fonte": "336bc04a2c650037870026745a0b512ff27ec91966f50e53a9dedd8e02f29788",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2264-2023-sapl-603.md",
+          "sha256_fonte": "02cf2b7f32cf7985c62a8ee334fb1074660967700a8a5e89bd3dd725de74443c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2265-2023-sapl-65.md",
+          "sha256_fonte": "d8b17c590da627f0914711ac7caebd6c5afc6f86087d15e4f3846d84364f65c7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2266-2023-sapl-198.md",
+          "sha256_fonte": "2cea2383428d144580bf25b4b58b04b335dcf16546a80309a15fc6144c5479b2",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2267-2023-sapl-137.md",
+          "sha256_fonte": "d10aaca1394f2980d4d53178009b6c9abb9db1ce2862cc26baa9193f9696f6d9",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2268-2023-sapl-78.md",
+          "sha256_fonte": "be43278078424f64d6ec48669ee121435a55588484140961edcb1c6a00f02f84",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2269-2023-sapl-146.md",
+          "sha256_fonte": "59f4f01d115b53547c5dbedfc6b735a75777d2a8951415fd25161129db1a8bd1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2270-2023-sapl-105.md",
+          "sha256_fonte": "45b7f410301e61d332c33812c35b6fa4eeaca3682d613bd44596540aee1c357e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2275-2024-sapl-106.md",
+          "sha256_fonte": "f6958f232677a26c0bbb38baf70b4a5783e2732b04d6d84efb5cfbba36ab16b0",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2279-2024-sapl-203.md",
+          "sha256_fonte": "54302c8573d98ece8f8ce1c226c7cfc1d51099d2a59dbb2a18aa798a333bad08",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2282-2024-sapl-109.md",
+          "sha256_fonte": "2ca8a904710ed26f0884d5129a009c956fb60af11651bd1b7ecca52c4c114444",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2284-2024-sapl-71.md",
+          "sha256_fonte": "674e994418ce7e292e7f0f05ebda9ff0c5e5ca337ef0ae8e08e3a70e862850e1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2285-2024-sapl-70.md",
+          "sha256_fonte": "094d6edcf38cb448323e535e964fc36ed5d9179576e320e4d8e0899ebe84b864",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2288-2024-sapl-59.md",
+          "sha256_fonte": "136d91974d08b5cbda4e1790fbfc86ce6379bbc3eb3923b76afe2bef4e325d30",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2294-2024-sapl-162.md",
+          "sha256_fonte": "6f9403c0b6f377bcb2576dfbd6994c776874756bd9c288373c8a5bbf4edcc0a3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2303-2024-sapl-163.md",
+          "sha256_fonte": "1c6b3b2cd8de40eeac3986526fd0ad5e01d471494afe9d3723dbc23355e5f58a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2304-2024-sapl-175.md",
+          "sha256_fonte": "34548471e7b3439bb39e6ea8a59165cf32b4b67551cb80f02e1de530a54d6308",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2306-2024-sapl-142.md",
+          "sha256_fonte": "0d5a924637aadf4c9bce6a599d98becad2360be71628adcf0ae3d8c584d8cf20",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2312-2024-sapl-82.md",
+          "sha256_fonte": "1569311390c6c60393c69c50d68c417337ab54d63769a7f448a07e2136f6cb04",
+          "pagina": 1,
+          "object_id": [
+            "57",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2318-2024-sapl-144.md",
+          "sha256_fonte": "bbf1897b151c61361e987ad06690ff2617500f99465d2ee2bfe5814608a43292",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2319-2024-sapl-154.md",
+          "sha256_fonte": "d8b17dbcbdbe6e6d46001f58d808e101301b35e89d025ff03e8de3d64e61a177",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2320-2024-sapl-224.md",
+          "sha256_fonte": "55e834d2bb7a12d7ec4b3f947cea273520c9c538c2ea3ac0e81ce4cdf2dbe3f2",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2323-2024-sapl-194.md",
+          "sha256_fonte": "711e34525e6bd59a2bcd78889b67be9b9b6cdcaca76ac4505454ae2eb02286bb",
+          "pagina": 1,
+          "object_id": [
+            "57",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2348-2024-sapl-221.md",
+          "sha256_fonte": "0cc23d544555a9635180fad4439897dc458e61786e1ed60026188de3540ee655",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2349-2024-sapl-200.md",
+          "sha256_fonte": "0dd4fbe1aa649de907f55dc33332a8ec9e4630dfc606eb5ae315a5bd63aa76ae",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2352-2024-sapl-683.md",
+          "sha256_fonte": "10d69ef3bd31b888d6a6a0aff71e0ffb90aaff8df817577c366d0ff19009ece3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2365-2025-sapl-689.md",
+          "sha256_fonte": "da08d8c9cafdf1102af56e45ac27ad55184b1a203cdddc6dd34969701363b35f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2377-2025-sapl-537.md",
+          "sha256_fonte": "3e5ce9912e8a7331885f18297caada45fdf3e6a33c8df13600786db0ecbfa4b7",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2379-2025-sapl-593.md",
+          "sha256_fonte": "530872ca4f6fb44ddc5a2dd0c12fbc331d5366b8d902a6df29825fc95920061c",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2391-2025-sapl-497.md",
+          "sha256_fonte": "fae4fd418952f0527683e206350dca0e63cf8adfccf29be92c748da0b6c40bc3",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2397-2025-sapl-693.md",
+          "sha256_fonte": "2842e6700f051951347764f0d266d73bd66d57160d24f1a78c2a63a90d902e68",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2399-2025-sapl-534.md",
+          "sha256_fonte": "627ed5d81d5729e7f86fb6b27ce2fa28ba8771997a9ba780d518f7c19d708466",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2401-2025-sapl-715.md",
+          "sha256_fonte": "ffd8d91307ca932bac9b291541af87eedd49108823f73166f8a3cb5ed126f740",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2403-2025-sapl-243.md",
+          "sha256_fonte": "3332c93c4d67fb442c8bd85cf88ba5f61f1de8ef7a0b5448586316522d3a7d85",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2404-2025-sapl-260.md",
+          "sha256_fonte": "779da34919c4236d771c5eeb3b750ca8bc130b0622a3907b7d1121c7a35aa90f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2424-2025-sapl-773.md",
+          "sha256_fonte": "f8bbfcc68f9eed4180f9136dcb6ce5e7ebf9aa2c57427e171367cfd94f4d65f6",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2432-2026-sapl-586.md",
+          "sha256_fonte": "32073085cca57ffa84936db8d78aa2bf7c13eca0a41183dc1c5926c283c42a46",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2433-2026-sapl-483.md",
+          "sha256_fonte": "a76fced21e4e61dd7843caaed707f46fbbf57954966208573dc9c26b9ba1e9b1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2452-2026-sapl-749.md",
+          "sha256_fonte": "e36e443ebfd4be1ab19e80b93d07bb675cadbb1169acfa06ed145d712a246291",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2456-2026-sapl-783.md",
+          "sha256_fonte": "6b454731a44e7822b0564cee1a612417517cdab549b0f8bcee824a9d26751348",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2458-2026-sapl-784.md",
+          "sha256_fonte": "90f9f8bf12ec7a732deee95eb88238aefda284ee7b6298eb06778a00ec75a532",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2460-2026-sapl-786.md",
+          "sha256_fonte": "4d37a9f75640d4e23ef786de352b0869d4b3edb4c3c2b8a0baef585d1a4cbd63",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2461-2026-sapl-787.md",
+          "sha256_fonte": "51c6ec431da4f1430f870b79b2c2dd7d04adfb135291b62f143b62259adde7cd",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2462-2026-sapl-788.md",
+          "sha256_fonte": "edb9096591e396c95fd31a8bd9ce19026d1c14f0606420a3aafbebdad4422b03",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2463-2026-sapl-789.md",
+          "sha256_fonte": "f0db7e7ae0d9462b263e9bbd6d08b8223c8cb0f94d9099dadd7471f366b8eb03",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2464-2026-sapl-790.md",
+          "sha256_fonte": "d0010aa541607ebfe26129df322f6bf5220a155cdfd19213d51d5dde3d94b308",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2465-2026-sapl-791.md",
+          "sha256_fonte": "e943aa17afbe7490ccab70a33185ebcad2eed72f414dd3514974fb1f5bd7e103",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2467-2026-sapl-792.md",
+          "sha256_fonte": "767ccd9d7630c8395b0f240f65b7aaff11fa0b2024d086997bc3a8da2d34df5e",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2468-2026-sapl-793.md",
+          "sha256_fonte": "43d2e175bde5921612e8de7e8806a47c8ef1cd76e1592601f3b57b4e14fd906a",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2469-2026-sapl-794.md",
+          "sha256_fonte": "edb495bd4ead286ebb9392982ee5583bdc8190b74fd421432e599275c6bcf5e4",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2470-2026-sapl-795.md",
+          "sha256_fonte": "148760d21e355542dd5c880d6607bed6c3ac3315fbe75a9083fa5b2e35c55484",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2471-2026-sapl-796.md",
+          "sha256_fonte": "625066ee57df86983782174bd8c3fd4ba74d4ccc7bff21fb427bd108d8280b71",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2472-2026-sapl-797.md",
+          "sha256_fonte": "b919fa7541269ad56bc0362eec19ce69e1e5f6c59237b11fdda675a194a4bffa",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2473-2026-sapl-798.md",
+          "sha256_fonte": "bb818d8bda291dda09deb0ab059c90e51694c9e982e2fe6383b477120087705f",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2474-2026-sapl-799.md",
+          "sha256_fonte": "16eebbce8443a6eeae10e16ccc6208e3fed90cbdf5246eeeb9c7cf24811a87c1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2475-2026-sapl-800.md",
+          "sha256_fonte": "295e7ee560bcd98bac9c945d6bfdf56fed8d79600fa1eed76a5762fb8f187aed",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2476-2026-sapl-801.md",
+          "sha256_fonte": "016a61aec1aa32b1f38a2b01b178edc180c57ee1dde1052fb72af1d16b148baf",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2477-2026-sapl-802.md",
+          "sha256_fonte": "d1754060cc386e8effd8d97ead71dd22308a7e026f2066d9dbac35d65bf769a1",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2478-2026-sapl-803.md",
+          "sha256_fonte": "1e4bad4e5fa71dd3af6a4d6f20887a5092dcb2c79b52ccd6fd8b463d94b5a373",
+          "pagina": 1,
+          "object_id": [
+            "9",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "33c83be89080270c6a5171a86f8e74a387c41cbe55e3cb06dbaffa10e53b6be1",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-225-2023-sapl-405.md",
+          "sha256_fonte": "df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2023/leis-complementares-226-2023-sapl-228.md",
+          "sha256_fonte": "13809752c4b85830f6ea79c487ca9fcc710f7ce5d5c86d0fa30ccad8f7402c17",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2024/leis-complementares-228-2024-sapl-346.md",
+          "sha256_fonte": "12815d81ed2879489c737d387c23ab4c92a3d87f199ce98ac0cb951003ac148c",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2218-2023-sapl-170.md",
+          "sha256_fonte": "a31f5b90abf6544f53c4d8053771855ede6ba975d8778686db64bd25949e7a18",
+          "pagina": 1,
+          "object_id": [
+            "92",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2220-2023-sapl-15.md",
+          "sha256_fonte": "a22e1a9abe461177a8a99c73091d3ffe855dcb759186e2335f1e1caddfc31923",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2223-2023-sapl-247.md",
+          "sha256_fonte": "359fb7d98242cbc55db99e49415299239bf668dcaff477a514057961052640af",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2224-2023-sapl-64.md",
+          "sha256_fonte": "59b02948b57bbe939d41dc08884847c4d72e3689ffd4f40e19396fb71f6976d4",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2230-2023-sapl-66.md",
+          "sha256_fonte": "775fd0f4294fc6bd42eb75c607e4c5507a828c71b617e3e1a8a3196016dc55d7",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2231-2023-sapl-147.md",
+          "sha256_fonte": "474438b47b26cd9638f7ff1d472cdeaa6e447e2e9194155d9b4e3c46583e7725",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2235-2023-sapl-225.md",
+          "sha256_fonte": "775ae056f92984931641be5f9a8dbe8603b9ca64319959d50a1a3ad3653b436b",
+          "pagina": 1,
+          "object_id": [
+            "66",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2236-2023-sapl-204.md",
+          "sha256_fonte": "fbcb997ccde63246898bdf6a8ca4fa43408dbe8d4d112a6eafca58c98eddb5a6",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2238-2023-sapl-114.md",
+          "sha256_fonte": "1e81533868ee0a1189fe13a1bab42810a69558db3868b829515a4d6fdaf2051d",
+          "pagina": 1,
+          "object_id": [
+            "73",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2239-2023-sapl-115.md",
+          "sha256_fonte": "c731ddca258e4413952a511d0b317b915ce481b7b2d88645c0348610db5c5971",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2241-2023-sapl-112.md",
+          "sha256_fonte": "a45171a1a35d42c52501470e6b8916f1674158b3add686ede988b9037648e4ad",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2242-2023-sapl-232.md",
+          "sha256_fonte": "678fed17602f9e64ba751d616efdb64d144721a4a27dde3729a49192fac40fbf",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2246-2023-sapl-226.md",
+          "sha256_fonte": "447fe8892db6fda2dca0307c6e846325e4604dfe07098cc88a6869219d08ca60",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2247-2023-sapl-67.md",
+          "sha256_fonte": "d9c5e754dc19b34b790a2fcb05fd7d78ac1d6a2b57fc8268a5dfe60cbd6aafa4",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2251-2023-sapl-125.md",
+          "sha256_fonte": "168b2dd865100b77d3b222cf8853dc9834f50f0350668a57fe4c8d87be58e080",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2253-2023-sapl-238.md",
+          "sha256_fonte": "41d25a219c01d71722d4cd24a72ff7586d7f6e036dc4e0d38b03049bcb49d5c6",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2264-2023-sapl-603.md",
+          "sha256_fonte": "02cf2b7f32cf7985c62a8ee334fb1074660967700a8a5e89bd3dd725de74443c",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2265-2023-sapl-65.md",
+          "sha256_fonte": "d8b17c590da627f0914711ac7caebd6c5afc6f86087d15e4f3846d84364f65c7",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2266-2023-sapl-198.md",
+          "sha256_fonte": "2cea2383428d144580bf25b4b58b04b335dcf16546a80309a15fc6144c5479b2",
+          "pagina": 1,
+          "object_id": [
+            "80",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2267-2023-sapl-137.md",
+          "sha256_fonte": "d10aaca1394f2980d4d53178009b6c9abb9db1ce2862cc26baa9193f9696f6d9",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2268-2023-sapl-78.md",
+          "sha256_fonte": "be43278078424f64d6ec48669ee121435a55588484140961edcb1c6a00f02f84",
+          "pagina": 1,
+          "object_id": [
+            "90",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2269-2023-sapl-146.md",
+          "sha256_fonte": "59f4f01d115b53547c5dbedfc6b735a75777d2a8951415fd25161129db1a8bd1",
+          "pagina": 1,
+          "object_id": [
+            "83",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2270-2023-sapl-105.md",
+          "sha256_fonte": "45b7f410301e61d332c33812c35b6fa4eeaca3682d613bd44596540aee1c357e",
+          "pagina": 1,
+          "object_id": [
+            "83",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2275-2024-sapl-106.md",
+          "sha256_fonte": "f6958f232677a26c0bbb38baf70b4a5783e2732b04d6d84efb5cfbba36ab16b0",
+          "pagina": 1,
+          "object_id": [
+            "66",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2279-2024-sapl-203.md",
+          "sha256_fonte": "54302c8573d98ece8f8ce1c226c7cfc1d51099d2a59dbb2a18aa798a333bad08",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2282-2024-sapl-109.md",
+          "sha256_fonte": "2ca8a904710ed26f0884d5129a009c956fb60af11651bd1b7ecca52c4c114444",
+          "pagina": 1,
+          "object_id": [
+            "87",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2284-2024-sapl-71.md",
+          "sha256_fonte": "674e994418ce7e292e7f0f05ebda9ff0c5e5ca337ef0ae8e08e3a70e862850e1",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2285-2024-sapl-70.md",
+          "sha256_fonte": "094d6edcf38cb448323e535e964fc36ed5d9179576e320e4d8e0899ebe84b864",
+          "pagina": 1,
+          "object_id": [
+            "83",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2288-2024-sapl-59.md",
+          "sha256_fonte": "136d91974d08b5cbda4e1790fbfc86ce6379bbc3eb3923b76afe2bef4e325d30",
+          "pagina": 1,
+          "object_id": [
+            "83",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2294-2024-sapl-162.md",
+          "sha256_fonte": "6f9403c0b6f377bcb2576dfbd6994c776874756bd9c288373c8a5bbf4edcc0a3",
+          "pagina": 1,
+          "object_id": [
+            "76",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2303-2024-sapl-163.md",
+          "sha256_fonte": "1c6b3b2cd8de40eeac3986526fd0ad5e01d471494afe9d3723dbc23355e5f58a",
+          "pagina": 1,
+          "object_id": [
+            "87",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2312-2024-sapl-82.md",
+          "sha256_fonte": "1569311390c6c60393c69c50d68c417337ab54d63769a7f448a07e2136f6cb04",
+          "pagina": 1,
+          "object_id": [
+            "54",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2318-2024-sapl-144.md",
+          "sha256_fonte": "bbf1897b151c61361e987ad06690ff2617500f99465d2ee2bfe5814608a43292",
+          "pagina": 1,
+          "object_id": [
+            "60",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2319-2024-sapl-154.md",
+          "sha256_fonte": "d8b17dbcbdbe6e6d46001f58d808e101301b35e89d025ff03e8de3d64e61a177",
+          "pagina": 1,
+          "object_id": [
+            "60",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2320-2024-sapl-224.md",
+          "sha256_fonte": "55e834d2bb7a12d7ec4b3f947cea273520c9c538c2ea3ac0e81ce4cdf2dbe3f2",
+          "pagina": 1,
+          "object_id": [
+            "60",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2323-2024-sapl-194.md",
+          "sha256_fonte": "711e34525e6bd59a2bcd78889b67be9b9b6cdcaca76ac4505454ae2eb02286bb",
+          "pagina": 1,
+          "object_id": [
+            "54",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2348-2024-sapl-221.md",
+          "sha256_fonte": "0cc23d544555a9635180fad4439897dc458e61786e1ed60026188de3540ee655",
+          "pagina": 1,
+          "object_id": [
+            "87",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2349-2024-sapl-200.md",
+          "sha256_fonte": "0dd4fbe1aa649de907f55dc33332a8ec9e4630dfc606eb5ae315a5bd63aa76ae",
+          "pagina": 1,
+          "object_id": [
+            "87",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2365-2025-sapl-689.md",
+          "sha256_fonte": "da08d8c9cafdf1102af56e45ac27ad55184b1a203cdddc6dd34969701363b35f",
+          "pagina": 1,
+          "object_id": [
+            "90",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2377-2025-sapl-537.md",
+          "sha256_fonte": "3e5ce9912e8a7331885f18297caada45fdf3e6a33c8df13600786db0ecbfa4b7",
+          "pagina": 1,
+          "object_id": [
+            "94",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2379-2025-sapl-593.md",
+          "sha256_fonte": "530872ca4f6fb44ddc5a2dd0c12fbc331d5366b8d902a6df29825fc95920061c",
+          "pagina": 1,
+          "object_id": [
+            "94",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2452-2026-sapl-749.md",
+          "sha256_fonte": "e36e443ebfd4be1ab19e80b93d07bb675cadbb1169acfa06ed145d712a246291",
+          "pagina": 1,
+          "object_id": [
+            "90",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "0dcbdee67250269708a8d83264349905e6ae90e904decef4eb47390daf7449be",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/2c4b5023c20e3f70c70506224031ee63fa93ff70848f31dc3a89dfd76c0d5467/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2214-2023-sapl-124.md",
+          "sha256_fonte": "2c4b5023c20e3f70c70506224031ee63fa93ff70848f31dc3a89dfd76c0d5467",
+          "pagina": 1,
+          "object_id": [
+            "79",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2215-2023-sapl-75.md",
+          "sha256_fonte": "9c56d25087634ed0cfdf5a4029f9ac4cc2e11c5213a9daf05022701d9c0f6bd8",
+          "pagina": 1,
+          "object_id": [
+            "79",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2216-2023-sapl-119.md",
+          "sha256_fonte": "68548df1f969c6a8a7312bc01cb8e262ac5b411d1dac02c9362999d4fc7cff4f",
+          "pagina": 1,
+          "object_id": [
+            "79",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2228-2023-sapl-53.md",
+          "sha256_fonte": "5fc674c11a7a01348c00824706a5f4efdfaa24810013dee39d42f5238082f920",
+          "pagina": 1,
+          "object_id": [
+            "56",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2229-2023-sapl-117.md",
+          "sha256_fonte": "277938e792f4409c681246dc1e92580c8256566a746d1d6f1613a09ce9aa181e",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2243-2023-sapl-227.md",
+          "sha256_fonte": "6e548a3bbb4397644887de07d98477a2008aba13af7f74deae8adc2c69691db6",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2244-2023-sapl-102.md",
+          "sha256_fonte": "5ae2febb816ccfe49d88db5d4af3e6b80a5413e4963094ed37c1d4cb6e8a99af",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2252-2023-sapl-12.md",
+          "sha256_fonte": "9f6e21261f5117e74ffd6d2bd90d2bf9316d274af6ae701c8ddffe4e5324e8dc",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2257-2023-sapl-725.md",
+          "sha256_fonte": "ce29abcc507c96dd5384fe432f8e3210446134d8320d97aab2beb9313563ea38",
+          "pagina": 1,
+          "object_id": [
+            "63",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2262-2023-sapl-159.md",
+          "sha256_fonte": "cf2f2671af521d15786541d65c47195e1560d7834d5f5be4c9a361adddb27b0a",
+          "pagina": 1,
+          "object_id": [
+            "69",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2023/leis-ordinarias-2263-2023-sapl-77.md",
+          "sha256_fonte": "336bc04a2c650037870026745a0b512ff27ec91966f50e53a9dedd8e02f29788",
+          "pagina": 1,
+          "object_id": [
+            "80",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2304-2024-sapl-175.md",
+          "sha256_fonte": "34548471e7b3439bb39e6ea8a59165cf32b4b67551cb80f02e1de530a54d6308",
+          "pagina": 1,
+          "object_id": [
+            "73",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2306-2024-sapl-142.md",
+          "sha256_fonte": "0d5a924637aadf4c9bce6a599d98becad2360be71628adcf0ae3d8c584d8cf20",
+          "pagina": 1,
+          "object_id": [
+            "73",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2024/leis-ordinarias-2352-2024-sapl-683.md",
+          "sha256_fonte": "10d69ef3bd31b888d6a6a0aff71e0ffb90aaff8df817577c366d0ff19009ece3",
+          "pagina": 1,
+          "object_id": [
+            "85",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2391-2025-sapl-497.md",
+          "sha256_fonte": "fae4fd418952f0527683e206350dca0e63cf8adfccf29be92c748da0b6c40bc3",
+          "pagina": 1,
+          "object_id": [
+            "91",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2397-2025-sapl-693.md",
+          "sha256_fonte": "2842e6700f051951347764f0d266d73bd66d57160d24f1a78c2a63a90d902e68",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2399-2025-sapl-534.md",
+          "sha256_fonte": "627ed5d81d5729e7f86fb6b27ce2fa28ba8771997a9ba780d518f7c19d708466",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2401-2025-sapl-715.md",
+          "sha256_fonte": "ffd8d91307ca932bac9b291541af87eedd49108823f73166f8a3cb5ed126f740",
+          "pagina": 1,
+          "object_id": [
+            "72",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2403-2025-sapl-243.md",
+          "sha256_fonte": "3332c93c4d67fb442c8bd85cf88ba5f61f1de8ef7a0b5448586316522d3a7d85",
+          "pagina": 1,
+          "object_id": [
+            "78",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2404-2025-sapl-260.md",
+          "sha256_fonte": "779da34919c4236d771c5eeb3b750ca8bc130b0622a3907b7d1121c7a35aa90f",
+          "pagina": 1,
+          "object_id": [
+            "85",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2025/leis-ordinarias-2424-2025-sapl-773.md",
+          "sha256_fonte": "f8bbfcc68f9eed4180f9136dcb6ce5e7ebf9aa2c57427e171367cfd94f4d65f6",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2432-2026-sapl-586.md",
+          "sha256_fonte": "32073085cca57ffa84936db8d78aa2bf7c13eca0a41183dc1c5926c283c42a46",
+          "pagina": 1,
+          "object_id": [
+            "85",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2433-2026-sapl-483.md",
+          "sha256_fonte": "a76fced21e4e61dd7843caaed707f46fbbf57954966208573dc9c26b9ba1e9b1",
+          "pagina": 1,
+          "object_id": [
+            "84",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2462-2026-sapl-788.md",
+          "sha256_fonte": "edb9096591e396c95fd31a8bd9ce19026d1c14f0606420a3aafbebdad4422b03",
+          "pagina": 1,
+          "object_id": [
+            "80",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2467-2026-sapl-792.md",
+          "sha256_fonte": "767ccd9d7630c8395b0f240f65b7aaff11fa0b2024d086997bc3a8da2d34df5e",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2468-2026-sapl-793.md",
+          "sha256_fonte": "43d2e175bde5921612e8de7e8806a47c8ef1cd76e1592601f3b57b4e14fd906a",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2469-2026-sapl-794.md",
+          "sha256_fonte": "edb495bd4ead286ebb9392982ee5583bdc8190b74fd421432e599275c6bcf5e4",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2470-2026-sapl-795.md",
+          "sha256_fonte": "148760d21e355542dd5c880d6607bed6c3ac3315fbe75a9083fa5b2e35c55484",
+          "pagina": 1,
+          "object_id": [
+            "78",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2472-2026-sapl-797.md",
+          "sha256_fonte": "b919fa7541269ad56bc0362eec19ce69e1e5f6c59237b11fdda675a194a4bffa",
+          "pagina": 1,
+          "object_id": [
+            "95",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2473-2026-sapl-798.md",
+          "sha256_fonte": "bb818d8bda291dda09deb0ab059c90e51694c9e982e2fe6383b477120087705f",
+          "pagina": 1,
+          "object_id": [
+            "93",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2474-2026-sapl-799.md",
+          "sha256_fonte": "16eebbce8443a6eeae10e16ccc6208e3fed90cbdf5246eeeb9c7cf24811a87c1",
+          "pagina": 1,
+          "object_id": [
+            "86",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2475-2026-sapl-800.md",
+          "sha256_fonte": "295e7ee560bcd98bac9c945d6bfdf56fed8d79600fa1eed76a5762fb8f187aed",
+          "pagina": 1,
+          "object_id": [
+            "92",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2476-2026-sapl-801.md",
+          "sha256_fonte": "016a61aec1aa32b1f38a2b01b178edc180c57ee1dde1052fb72af1d16b148baf",
+          "pagina": 1,
+          "object_id": [
+            "93",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "11bbf7a40c64fee87add79aef08ef9b223e4d85bd212b95651e96863b98083cf",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/a8cb3fc357541ba7fc13ea6d3e1d597c1e9f86a5497ab38e5d453fdbbc1dfc43/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2025/leis-complementares-239-2025-sapl-244.md",
+          "sha256_fonte": "a8cb3fc357541ba7fc13ea6d3e1d597c1e9f86a5497ab38e5d453fdbbc1dfc43",
+          "pagina": 1,
+          "object_id": [
+            "78",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2458-2026-sapl-784.md",
+          "sha256_fonte": "90f9f8bf12ec7a732deee95eb88238aefda284ee7b6298eb06778a00ec75a532",
+          "pagina": 1,
+          "object_id": [
+            "84",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2460-2026-sapl-786.md",
+          "sha256_fonte": "4d37a9f75640d4e23ef786de352b0869d4b3edb4c3c2b8a0baef585d1a4cbd63",
+          "pagina": 1,
+          "object_id": [
+            "85",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2461-2026-sapl-787.md",
+          "sha256_fonte": "51c6ec431da4f1430f870b79b2c2dd7d04adfb135291b62f143b62259adde7cd",
+          "pagina": 1,
+          "object_id": [
+            "102",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2463-2026-sapl-789.md",
+          "sha256_fonte": "f0db7e7ae0d9462b263e9bbd6d08b8223c8cb0f94d9099dadd7471f366b8eb03",
+          "pagina": 1,
+          "object_id": [
+            "80",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2464-2026-sapl-790.md",
+          "sha256_fonte": "d0010aa541607ebfe26129df322f6bf5220a155cdfd19213d51d5dde3d94b308",
+          "pagina": 1,
+          "object_id": [
+            "71",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2465-2026-sapl-791.md",
+          "sha256_fonte": "e943aa17afbe7490ccab70a33185ebcad2eed72f414dd3514974fb1f5bd7e103",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2471-2026-sapl-796.md",
+          "sha256_fonte": "625066ee57df86983782174bd8c3fd4ba74d4ccc7bff21fb427bd108d8280b71",
+          "pagina": 1,
+          "object_id": [
+            "84",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "42b4867695c6b3b2cd1159a13ec3bfb641bfa99e8365232a18a118a0130f0277",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/d1754060cc386e8effd8d97ead71dd22308a7e026f2066d9dbac35d65bf769a1/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2477-2026-sapl-802.md",
+          "sha256_fonte": "d1754060cc386e8effd8d97ead71dd22308a7e026f2066d9dbac35d65bf769a1",
+          "pagina": 1,
+          "object_id": [
+            "82",
+            "0"
+          ]
+        },
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2478-2026-sapl-803.md",
+          "sha256_fonte": "1e4bad4e5fa71dd3af6a4d6f20887a5092dcb2c79b52ccd6fd8b463d94b5a373",
+          "pagina": 1,
+          "object_id": [
+            "85",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "db9a125ae7d609df182c9e91b9eee7b2d7f2babec63a588feb560f80691e0f93",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 1,
+          "object_id": [
+            "18",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "9ae5149e850a3a637e57e5be3236ebe56899efb308c61513a8c32c4f5a718fe1",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/1/imagem-001.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 1,
+          "object_id": [
+            "2",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "094bd0bc135810b64201f38efe26627dce81b6f9ce2a371b778032ff0f2cf8ac",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "36",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "68817c8a8422e4156962185960647c934862951b07d8c585a45c02f71c51cc4b",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-001.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "36",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "0749bf57a82c41a174f754acd3023172dd96693800901895f6d5cb8d36560fdc",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-002.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "37",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "c062442b576584812d5bff91cc668293774be10826a35215fc40b712de68164a",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-003.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "37",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "c988d527c2cd777ea6f91097d85eefcef203a7920e9359d1ed53b4d974278535",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-005.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "55",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "5566e233649d6b99ee1372f0f88aeceb8039c31d694eb05d409bbe809c14c8fd",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-006.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-complementares/2026/leis-complementares-250-2026-sapl-263.md",
+          "sha256_fonte": "4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e",
+          "pagina": 3,
+          "object_id": [
+            "55",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "975823698de630714689a625d429dc384fd118dab32e9df736bb271316ca3917",
+      "imagem": "municipais/_fonte/auditorias/catalogo-imagens-sapl/6b454731a44e7822b0564cee1a612417517cdab549b0f8bcee824a9d26751348/1/imagem-000.png",
+      "fontes": [
+        {
+          "norma": "municipais/SP/jarinu/leis-ordinarias/2026/leis-ordinarias-2456-2026-sapl-783.md",
+          "sha256_fonte": "6b454731a44e7822b0564cee1a612417517cdab549b0f8bcee824a9d26751348",
+          "pagina": 1,
+          "object_id": [
+            "90",
+            "0"
+          ]
+        }
+      ]
+    }
+  ],
+  "documentos": 97,
+  "pendentes": 7
+}

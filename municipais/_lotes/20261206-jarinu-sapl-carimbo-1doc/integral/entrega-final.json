@@ -1,0 +1,27 @@
+{
+  "verificado_em": "2026-12-06T19:28:41.792607",
+  "listas_substituidas": [
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/lista.paths.txt",
+      "sha256": "910f17f2d8f45256cdfc00bf4c83f818ff48a302412d2ded54970ba6f962066e"
+    }
+  ],
+  "aprovados": 97,
+  "retidos": 17,
+  "criterio": "Confronto integral de tokens fonte/Markdown; somente margens repetidas com coordenadas, fólios sequenciais e o carimbo 1Doc na vertical da margem direita, comprovados, podem ser descontados; nenhuma norma é recortada.",
+  "artefatos": [
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/integral/aprovados.paths.txt",
+      "sha256": "eb94e0cbae3e93639542a52d29b8876dce822bb0db8c96ae3079ec55a36f2b4a"
+    },
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/integral/resultados.jsonl",
+      "sha256": "f3e4bc6067024902d6324b5fa5c97363685b2a233808128426c11dc8b7b79e33"
+    },
+    {
+      "path": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/integral/retidos.paths.txt",
+      "sha256": "467c874123abae6dc91d3a5d3878830fb68f17e9c7e55e46645ec17dc5731629"
+    }
+  ],
+  "script_sha256": "576e42ca70f4b8ec7fdceb5d840cb6a44d50aa0db997da3ae176ae5fedb20198"
+}
