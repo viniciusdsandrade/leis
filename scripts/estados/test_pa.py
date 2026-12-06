@@ -141,6 +141,19 @@ class Acervo(unittest.TestCase):
         for fica in (novo, com_anexo, sem_anexo, outra_data):
             self.assertTrue(os.path.exists(fica), fica)
 
+    def test_data_conferida_nao_volta_para_a_da_epigrafe(self):
+        corpo = ("L E I N° 7.490, DE 3 DE NOVEMBRO DE 2010.\n\nEstabelece a obrigatoriedade de serviço de segurança.\n\n"
+                 "PALÁCIO CABANAGEM, GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ, EM 27 DE DEZEMBRO DE 2010.")
+        conferido = self.ato("leis-ordinarias/2010/lei-7490-2010-a.md", "7490", "2010-12-27", "arquivos/a.pdf", corpo)
+        livre = self.ato("leis-ordinarias/2010/lei-7490-2010-b.md", "7490", "2010-12-27", "arquivos/b.pdf", corpo)
+        conferidas = {"PA/leis-ordinarias/2010/lei-7490-2010-a.md": {"data": "2010-12-27"}}
+        with mock.patch.object(pa, "datas_conferidas", return_value=({}, conferidas)), mock.patch("builtins.print"):
+            pa.conferir_datas(aplicar=True)
+        with open(conferido, encoding="utf-8") as f:
+            self.assertIn("data: 2010-12-27\n", f.read())
+        with open(livre, encoding="utf-8") as f:
+            self.assertIn("data: 2010-11-03\n", f.read())
+
 
 if __name__ == "__main__":
     unittest.main()
