@@ -7003,6 +7003,23 @@
           "maior_imagem_bytes": 47205
         }
       }
+    },
+    {
+      "path": "reguladores/confaz/convenios/2020/convenio-icms-59-2020.md",
+      "sha256_md": "3afc5e7422f62ae9779b18f46cda13b666b5a8e1ed28df1e094f58c0b5c2dd5e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A página da fonte traz o caractere de controle U+007F no lugar das caixas de seleção dos formulários do anexo: 55 vezes, em 4 dos 68 parágrafos. O resto do texto é legível.",
+      "evidencia": {
+        "fonte": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2020/CV059_20",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "auditoria completa da main em 2026-12-04",
+        "trecho": {
+          "caracteres_de_controle": 55,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 18244
+        }
+      }
     }
   ]
 }

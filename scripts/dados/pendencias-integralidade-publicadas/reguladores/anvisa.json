@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-06",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "reguladores/anvisa/resolucoes/2021/resolucao-de-diretoria-colegiada-rdc-n-503-de-27-de-maio-de-2021-333312501.md",
+      "sha256_md": "f5ce405fddf8022689c8be550e74d23a1fe973ed081be2a6d5720d2db49e1334",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto publicado traz o caractere de controle U+007F no lugar das caixas de seleção dos formulários (\"PRESENTE\"/\"AUSENTE\", \"PARCIAL\"/\"TOTAL\"): 50 vezes, em 2 dos 603 parágrafos. O resto do texto é legível.",
+      "evidencia": {
+        "fonte": "https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-503-de-27-de-maio-de-2021-*-333312501",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "auditoria completa da main em 2026-12-04",
+        "trecho": {
+          "caracteres_de_controle": 50,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 213693
+        }
+      }
+    }
+  ]
+}

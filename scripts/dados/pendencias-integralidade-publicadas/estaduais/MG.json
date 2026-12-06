@@ -16326,6 +16326,23 @@
         "sha256_fonte": "4785de4ef448018b848d2979b28f55fd404af0673f63a5384813a44bef624de3",
         "trecho": "Art. 1º - É aprovado o Regulamento que acompanha este decreto, dele fazendo parte, e pelo qual se regerão os Conservatórios Estaduais de Música, a partir do ano letivo de 1969.\n"
       }
+    },
+    {
+      "path": "estaduais/MG/decretos/1994/dec-36600-1994.md",
+      "sha256_md": "c69677ee2e8c5a21aadb629e6168cae4f483b761fd1d21f3cfa0d971181a935e",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "O texto publicado traz o caractere de controle U+007F no lugar das caixas de seleção do formulário anexo (Termo de Apreensão, Depósito e Ocorrência): 27 vezes, em 2 dos 29 parágrafos. O resto do texto é legível.",
+      "evidencia": {
+        "fonte": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/DEC/36600/1994/documento?tipoDoc=572",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "auditoria completa da main em 2026-12-04",
+        "trecho": {
+          "caracteres_de_controle": 27,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 8106
+        }
+      }
     }
   ]
 }
