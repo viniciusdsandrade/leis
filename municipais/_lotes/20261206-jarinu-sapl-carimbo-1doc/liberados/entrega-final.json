@@ -1,0 +1,17 @@
+{
+  "lotes": [
+    {
+      "manifesto": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/liberados/lote-0001.json",
+      "sha256_manifesto": "d08611f0ca0692a5c57ba50840a10c763acb0cc7855245cbcd8f5d4bd35fbb34",
+      "lista": "municipais/_lotes/20261206-jarinu-sapl-carimbo-1doc/liberados/lote-0001.paths.txt",
+      "sha256_lista": "f8413786fa32af437ed0e0ae1ca789953f1d79cda659dbd1aaf3cc4da0540c64",
+      "aprovados": 89
+    }
+  ],
+  "aprovados": 89,
+  "retidos": 8,
+  "criterio": "Libera só PDFs já integrais cujas imagens exatas receberam revisão visual.",
+  "sha256_controle_imagens": "2abf6088183cb56de3030524623809494033a7b228e3ba50a5ccd41a7a35bfe6",
+  "sha256_catalogo": "98645629b3c6252b3f71c1b2911168424032e9b62643ad62e457a6d7938f7497",
+  "script_sha256": "17def7e477a31485f466dfbb4debfb8ac3e5cf96f4a6d9be890cb63ef68abae1"
+}

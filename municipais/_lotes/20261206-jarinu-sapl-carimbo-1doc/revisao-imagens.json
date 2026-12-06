@@ -1,0 +1,112 @@
+{
+  "catalogo_sha256": "98645629b3c6252b3f71c1b2911168424032e9b62643ad62e457a6d7938f7497",
+  "revisado_em": "2026-12-06",
+  "criterio": "Revisão visual dos pixels de cada imagem única do catálogo, por hash. Só brasão, máscara, timbre institucional e a logomarca do carimbo 1Doc, sem redação normativa, são liberados; código QR, código de barras e assinatura manuscrita ficam para revisão própria. As imagens totalmente brancas foram conferidas pixel a pixel.",
+  "imagens": [
+    {
+      "sha256": "9743e42dda086d4d2b3086ce56edd4e962027402f385460bcd0f00c019fee716",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-001.png",
+      "documentos": 89,
+      "aprovado_como_decorativo": true,
+      "tipo": "logomarca da plataforma de assinatura eletrônica 1Doc, do carimbo de assinatura, sem redação normativa"
+    },
+    {
+      "sha256": "dae49fd420e0272f49f023020307f66a90f0e2a09872d1b9346b198a9c5c991b",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-002.png",
+      "documentos": 89,
+      "aprovado_como_decorativo": true,
+      "tipo": "máscara da logomarca 1Doc: imagem toda branca (todos os pixels 255), sem conteúdo"
+    },
+    {
+      "sha256": "33c83be89080270c6a5171a86f8e74a387c41cbe55e3cb06dbaffa10e53b6be1",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/df5295125eb06a32626d93fa2e5a4d6702f5064478d3c1c584e73f46497768e2/1/imagem-000.png",
+      "documentos": 45,
+      "aprovado_como_decorativo": true,
+      "tipo": "brasão do Município de Jarinu, sem redação normativa"
+    },
+    {
+      "sha256": "0dcbdee67250269708a8d83264349905e6ae90e904decef4eb47390daf7449be",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/2c4b5023c20e3f70c70506224031ee63fa93ff70848f31dc3a89dfd76c0d5467/1/imagem-000.png",
+      "documentos": 33,
+      "aprovado_como_decorativo": true,
+      "tipo": "timbre institucional: brasão e o nome \"Prefeitura Municipal de Jarinu\", sem redação normativa"
+    },
+    {
+      "sha256": "11bbf7a40c64fee87add79aef08ef9b223e4d85bd212b95651e96863b98083cf",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/a8cb3fc357541ba7fc13ea6d3e1d597c1e9f86a5497ab38e5d453fdbbc1dfc43/1/imagem-000.png",
+      "documentos": 8,
+      "aprovado_como_decorativo": true,
+      "tipo": "timbre institucional: brasão e o nome \"Prefeitura Municipal de Jarinu\", sem redação normativa"
+    },
+    {
+      "sha256": "42b4867695c6b3b2cd1159a13ec3bfb641bfa99e8365232a18a118a0130f0277",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/d1754060cc386e8effd8d97ead71dd22308a7e026f2066d9dbac35d65bf769a1/1/imagem-000.png",
+      "documentos": 2,
+      "aprovado_como_decorativo": true,
+      "tipo": "timbre institucional: brasão e o nome \"Prefeitura Municipal de Jarinu\", sem redação normativa"
+    },
+    {
+      "sha256": "db9a125ae7d609df182c9e91b9eee7b2d7f2babec63a588feb560f80691e0f93",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/1/imagem-000.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": true,
+      "tipo": "brasão do Município de Jarinu, sem redação normativa"
+    },
+    {
+      "sha256": "9ae5149e850a3a637e57e5be3236ebe56899efb308c61513a8c32c4f5a718fe1",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/1/imagem-001.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": false,
+      "tipo": "código QR: não é brasão nem marca institucional; o documento fica para revisão própria"
+    },
+    {
+      "sha256": "094bd0bc135810b64201f38efe26627dce81b6f9ce2a371b778032ff0f2cf8ac",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-000.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": true,
+      "tipo": "brasão do Município de Jarinu, sem redação normativa"
+    },
+    {
+      "sha256": "68817c8a8422e4156962185960647c934862951b07d8c585a45c02f71c51cc4b",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-001.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": true,
+      "tipo": "máscara de brasão, sem redação normativa"
+    },
+    {
+      "sha256": "0749bf57a82c41a174f754acd3023172dd96693800901895f6d5cb8d36560fdc",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-002.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": false,
+      "tipo": "código de barras: não é brasão nem marca institucional; o documento fica para revisão própria"
+    },
+    {
+      "sha256": "c062442b576584812d5bff91cc668293774be10826a35215fc40b712de68164a",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-003.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": false,
+      "tipo": "código de barras: não é brasão nem marca institucional; o documento fica para revisão própria"
+    },
+    {
+      "sha256": "c988d527c2cd777ea6f91097d85eefcef203a7920e9359d1ed53b4d974278535",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-005.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": false,
+      "tipo": "assinatura manuscrita: não é brasão nem marca institucional; o documento fica para revisão própria"
+    },
+    {
+      "sha256": "5566e233649d6b99ee1372f0f88aeceb8039c31d694eb05d409bbe809c14c8fd",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/4ba63d361f62adb9cd0019bed97b1e3bdf63c527cad67bad6334a30a7b16429e/3/imagem-006.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": false,
+      "tipo": "máscara da assinatura manuscrita (toda branca); o documento fica para revisão própria"
+    },
+    {
+      "sha256": "975823698de630714689a625d429dc384fd118dab32e9df736bb271316ca3917",
+      "path": "municipais/_fonte/auditorias/catalogo-imagens-sapl/6b454731a44e7822b0564cee1a612417517cdab549b0f8bcee824a9d26751348/1/imagem-000.png",
+      "documentos": 1,
+      "aprovado_como_decorativo": true,
+      "tipo": "timbre institucional: brasão e o nome \"Prefeitura Municipal de Jarinu\", sem redação normativa"
+    }
+  ]
+}
