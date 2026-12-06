@@ -37,6 +37,42 @@
           "caracteres_no_corpo": 15259
         }
       }
+    },
+    {
+      "path": "estaduais/RO/leis-ordinarias/2019/lei-ordinaria-4454-2019-id8807.md",
+      "sha256_md": "54a6a2b35bc82e7bec1aa97081e9969f177b0464ad95adbbea76f4847b13b69c",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa sinais sem mapa de caracteres: em 29 dos 8.432 parágrafos, aspas e travessões viram outros sinais (±, ³, ´) seguidos de caractere de controle (39 caracteres).",
+      "evidencia": {
+        "fonte": "https://sapl.al.ro.leg.br/norma/8807",
+        "arquivo_fonte": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8807/l4454.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "auditoria completa da main em 2026-12-04",
+        "trecho": {
+          "caracteres_de_controle": 39,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 1189764
+        }
+      }
+    },
+    {
+      "path": "estaduais/RO/leis-ordinarias/2019/lei-ordinaria-4455-2019-id8806.md",
+      "sha256_md": "2d69e0aae801df375edb1f8a9ad9b0bed6310c0c22b856c97664bc35c1740246",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "A camada de texto do PDF da fonte usa sinais sem mapa de caracteres: em 28 dos 3.158 parágrafos, aspas e travessões viram outros sinais (±, ³, ´) seguidos de caractere de controle (60 caracteres).",
+      "evidencia": {
+        "fonte": "https://sapl.al.ro.leg.br/norma/8806",
+        "arquivo_fonte": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8806/l4455.pdf",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de controle ou U+FFFD) no documento publicado",
+        "detectado_por": "auditoria completa da main em 2026-12-04",
+        "trecho": {
+          "caracteres_de_controle": 60,
+          "caracteres_perdidos": 0,
+          "marcas_de_trecho_ilegivel": 0,
+          "caracteres_no_corpo": 444804
+        }
+      }
     }
   ]
 }
