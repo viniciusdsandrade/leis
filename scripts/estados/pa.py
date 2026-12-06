@@ -21,7 +21,8 @@ import sys
 import unicodedata
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, documento_para_md, executar, gravar  # noqa: E402
+from comum import (RAIZ_ESTADUAIS, Rede, caminhos, datas_conferidas, decodificar, documento_para_md, executar,  # noqa: E402
+                   gravar)
 
 UF = "PA"
 BASE = "https://bancodeleis.alepa.pa.gov.br"
@@ -251,10 +252,17 @@ def processar(it):
 
 # ------------------------------------------------------------------------------------------------- datas já publicadas
 def conferir_datas(aplicar):
-    """Preenche a data que faltava e corrige a que a epígrafe desmente."""
+    """Preenche a data que faltava e corrige a que a epígrafe desmente.
+
+    Fica como está o ato cuja data já foi conferida (scripts/dados/datas-conferidas-estaduais.json): a conferência leu
+    a epígrafe, o fecho, as normas vizinhas e as que citam o ato, e vale mais que a epígrafe sozinha."""
     conta = collections.Counter()
     raiz = os.path.dirname(RAIZ_ESTADUAIS)
+    conferidas = datas_conferidas()[1]
     for caminho in sorted(glob.glob(os.path.join(RAIZ_ESTADUAIS, UF, "[a-z]*", "*", "*.md"))):
+        if os.path.relpath(caminho, RAIZ_ESTADUAIS) in conferidas:
+            conta["conferida em datas-conferidas-estaduais.json"] += 1
+            continue
         with open(caminho, encoding="utf-8") as f:
             texto = f.read()
         cabecalho, _, corpo = texto.partition("\n---\n")
