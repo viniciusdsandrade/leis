@@ -110,6 +110,15 @@ CONFERIDAS = {
         "8978": {"numero": "4072"},  # 4072-1988
         "11453": {"ano": "2000"},
         "11642": {"ano": "1993"},  # 1983
+        # Assinadas num ano e publicadas no seguinte: ficam no ano da listagem, como as outras 348. A primeira coleta as pôs no
+        # ano da epígrafe, e a releitura só muda de pasta a norma que está aqui.
+        "8129": {"ano": "1979"},  # 3.224, de 25/7/1978, publicada em 10/1/1979
+        "8293": {"ano": "1981"},  # 3.396, de 18/12/1980, publicada em 26/6/1981
+        "8532": {"ano": "1984"},  # 3.626, de 28/12/1983, publicada em 15/8/1984
+        "8600": {"ano": "1985"},  # 3.694, de 3/12/1984, publicada em 1º/6/1985
+        "8601": {"ano": "1985"},  # 3.695, de 11/12/1984, publicada em 5/6/1985
+        "8602": {"ano": "1985"},  # 3.696, de 11/12/1984, publicada em 5/6/1985
+        "9085": {"ano": "1989"},  # 4.179, de 22/11/1988, publicada em 16/5/1989
         "99294": {"tipo": "3", "numero": "3196", "observacao": "A listagem da fonte a dá como lei complementar sem número; a mesma lei está no código "
                   "8101, em compilação mais recente."},
         "6883": {"sem_epigrafe": True, "data": "1964-03-23", "observacao": "O texto da fonte começa sem a epígrafe."},
