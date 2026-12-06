@@ -248,7 +248,9 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 
 Cada coletor documenta no cabeçalho a API ou o caminho que usa. Todos limitam a taxa a 1 a 4
 requisições por segundo, são retomáveis (pulam o que já existe) e guardam o original em
-`_fonte/`. **Bloqueios de acesso automatizado não são contornados.** As exceções registradas são duas, ambas
+`_fonte/`. Os coletores do SAPL seguem também o `robots.txt` de cada host
+([`scripts/robots_txt.py`](scripts/robots_txt.py)): não pedem caminho vedado e adotam o `Crawl-delay`, que nos SAPL
+é de 60 segundos. **Bloqueios de acesso automatizado não são contornados.** As exceções registradas são duas, ambas
 autorizadas expressamente pelo mantenedor do acervo, a uma requisição a cada cinco segundos:
 
 - os PDFs do Diário Oficial no portal das Prefeituras de Paulínia, Valinhos e Vinhedo, que o `robots.txt` desses

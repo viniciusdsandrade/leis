@@ -14,7 +14,7 @@ class AnexosTest(unittest.TestCase):
             def get(self,url,**kw):
                 n=int(url.rsplit('=',1)[1]);return 200,json.dumps(pages[n-1]).encode(),'application/json'
         with tempfile.TemporaryDirectory() as tmp:
-            with patch.object(a,'RAIZ',Path(tmp)),patch.object(a,'CACHE',Path(tmp)/'cache'),patch.object(a,'Rede',Rede):return a.consultar_host('sapl.exemplo.leg.br')
+            with patch.object(a,'RAIZ',Path(tmp)),patch.object(a,'CACHE',Path(tmp)/'cache'),patch.object(a,'RedeConformeRobots',Rede):return a.consultar_host('sapl.exemplo.leg.br')
 
     def test_anexo_relacionado_exige_paginacao_completa(self):
         row={'id':1,'norma':55,'anexo_arquivo':'https://sapl.exemplo.leg.br/anexo.pdf'}

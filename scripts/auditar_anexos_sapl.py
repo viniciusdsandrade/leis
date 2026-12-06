@@ -1,6 +1,6 @@
 """Consulta a relação oficial completa de anexos SAPL e sinaliza conteúdo omitido.
 
-Cache imutável por URL, serialização por host com as travas dos coletores,1rps.
+Cache imutável por URL, serialização por host com as travas dos coletores, 1 rps ou o Crawl-delay do robots.txt.
 Nenhum erro/bloqueio significa ausência de anexo. Não altera documentos/lotes.
 """
 import argparse
@@ -15,7 +15,7 @@ import sys
 from urllib.parse import urlsplit
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from auditar_municipal import metadados
-from comum import Rede
+from robots_txt import RedeConformeRobots
 RAIZ=Path(__file__).resolve().parent.parent
 CACHE=RAIZ/'municipais/_fonte/auditorias/anexos-sapl'
 
@@ -47,7 +47,7 @@ def consultar_host(host):
     with trava.open('a') as f:
         try:fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError:return {'host':host,'estado':'pendente_coletor_ativo','anexos':[],'evidencias':[]}
-        rede=Rede(rps=1);pagina=1;vistos=set();anexos={};evidencias=[];total=None
+        rede=RedeConformeRobots(rps=1);pagina=1;vistos=set();anexos={};evidencias=[];total=None
         try:
             while pagina:
                 if pagina in vistos:raise ValueError('paginação cíclica')

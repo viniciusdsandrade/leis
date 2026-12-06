@@ -10,7 +10,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import AVISO_OCR_COLUNAS, Rede, decodificar, documento_para_md, normalizar_chave, yaml_str
+from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, yaml_str
+from robots_txt import RedeConformeRobots
 from granularidade_sapl import EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, numero_base
 
 RAIZ = Path(__file__).resolve().parent.parent / "municipais"
@@ -34,7 +35,8 @@ def rede_host(host, rps):
         fcntl.flock(trava, fcntl.LOCK_EX)
         TRAVAS_HOST[host] = trava
     if host not in REDES_HOST:
-        REDES_HOST[host] = Rede(rps=rps)
+        # O ritmo segue o robots.txt do host: os SAPL pedem 60 s entre pedidos.
+        REDES_HOST[host] = RedeConformeRobots(rps, host=host)
     return REDES_HOST[host]
 
 
@@ -889,7 +891,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
 def catalogo_sigi(rps):
     ibge = json.loads((RAIZ / "_indice/ibge-municipios.json").read_text())
     lookup = {(normalizar_chave(x["nome"]), x["regiao-imediata"]["regiao-intermediaria"]["UF"]["sigla"]): str(x["id"]) for x in ibge}
-    rede = Rede(rps=rps)
+    rede = RedeConformeRobots(rps)
     pasta = RAIZ / "_indice/organicas-sapl/sigi"
     url = "https://sigi.interlegis.leg.br/api/servicos/"
     registros = []
@@ -930,7 +932,7 @@ def catalogo_sigi(rps):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--catalogo-sigi", action="store_true", help="captura catálogo oficial de candidatos, sem baixar normas")
-    ap.add_argument("--rps", type=float, default=1)
+    ap.add_argument("--rps", type=float, default=1, help="teto por host; o Crawl-delay do robots.txt pode baixá-lo")
     ap.add_argument("--modo", choices=["organicas", "legislacao"], default="organicas")
     ap.add_argument("--max-documentos", type=int, default=0, help="limita novas conversões; índice permanece completo")
     ap.add_argument("--host", help="reexecuta uma fonte já identificada")

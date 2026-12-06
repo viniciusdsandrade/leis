@@ -76,6 +76,7 @@ def prevalidar(item):
     elif path.exists() or meta.exists():
         raise ValueError('Cache incompleto exige revisão; não sobrescrever')
     else:
+        rede.conferir(url)  # o caminho vedado pelo robots.txt não é pedido
         rede.limite.esperar()
         req = urllib.request.Request(url, headers={**rede.headers, 'Accept-Encoding': 'identity'})
         try:
