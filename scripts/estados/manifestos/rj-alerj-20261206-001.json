@@ -1,0 +1,38 @@
+{
+  "auditado_em": "2026-12-06",
+  "base_commit": "ea43a868cf566437cfddaf5e2113393e84cf0549",
+  "total_auditado": 10388,
+  "total_publicavel": 7899,
+  "total_retido": 2489,
+  "por_especie": {
+    "emendas-constitucionais": {
+      "auditado": 91,
+      "publicavel": 83
+    },
+    "leis-complementares": {
+      "auditado": 234,
+      "publicavel": 174
+    },
+    "leis-ordinarias": {
+      "auditado": 10063,
+      "publicavel": 7642
+    }
+  },
+  "criterio": "Coleta da base de legislação da ALERJ (leis ordinárias, complementares e emendas), auditada por auditar_rj_complementar.py sobre o snapshot datado de 6/12/2026: UID e índice oficiais, epígrafe própria, fim do campo provado pela seção seguinte da espécie, íntegra, CommonMark visível, tachados, tabelas, imagens com identidade exata e CSS local. Os ícones de interface do Lotus Notes dispensados além do snapshot ficam no recibo. Hardbreaks normalizados para <br> só com DOM CommonMark idêntico, antes desta auditoria. Publica-se só o publicável; o retido fica fora da árvore.",
+  "codigo": {
+    "scripts/estados/rj.py": "dc808b487897475c39753802643f95c0cd486ad26a9b4d5af00cee9f35c3642b",
+    "scripts/estados/auditar_rj_complementar.py": "b16993e10cd550b3cee6c33a8a82e5d8809b6d70f7bd6f49a8509f64897e41bf",
+    "scripts/estados/snapshots/auditar_rj_cache_20261206_001.py": "139dc4fa00b6fb38b035746671e507451c17d7cb39c1ee10dc981d169802bffb",
+    "scripts/estados/normalizar_rj_apresentacao.py": "eef635064d2db94bbb271983f98ae1af86fc70252facf5212fb91503e370007d"
+  },
+  "recibo": {
+    "path": "estaduais/RJ/_fonte/auditorias/rj-alerj-20261206-001.jsonl.gz",
+    "sha256": "b3cbeb61ed6e2b2e60586526e591788cb83136e7001c0dca56c31d390e304c37",
+    "sha256_jsonl": "7c50ba9db09947bc8357e8ce930f83bad7208918ef375994d5cc731cf1ee4941",
+    "linhas": 10388
+  },
+  "falhas_da_coleta": {
+    "erro": 11,
+    "sem_texto": 23
+  }
+}

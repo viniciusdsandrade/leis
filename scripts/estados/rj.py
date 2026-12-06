@@ -9,12 +9,15 @@ import fcntl
 import gzip
 import hashlib
 import html as htmllib
+import http.client
 import json
 import os
 import re
+import socket
 import sys
 import threading
 import urllib.parse
+import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -30,8 +33,71 @@ FORMS = {
     "EmendaInt": (51, "emendas-constitucionais", "Emenda Constitucional", "ec"),
 }
 CACHE = Path(RAIZ_ESTADUAIS) / UF / "_indice" / "paginas-wrapper"
+# O índice vem em páginas de 200 linhas, e não nas 15 do formulário: 13 vezes menos pedidos.
+POR_PAGINA = 200
+# Registros de teste que a base lista entre as normas, como (número, ano, ementa), vistos em 6/12/2026: um nas leis
+# ordinárias, sem número nem ano; outro nas emendas, ao lado da Emenda nº 1, que é de 1991. A coleta os pula. Outra linha
+# fora do formato a interrompe.
+REGISTROS_DE_TESTE = {("0", "0", "lll"), ("1", "95", "teste")}
 rede = Rede(rps=3)
 bloqueado = threading.Event()
+
+# A ALERJ responde por dois endereços, e um deles pode passar dias sem aceitar conexão: em
+# dezembro de 2026, cada pedido esperava de 60 a 75 s por ele antes de tentar o outro. A conexão
+# tenta cada endereço com espera curta e começa pelo último que respondeu.
+ESPERA_CONEXAO = 10
+_endereco_bom = {}
+
+
+def conectar(endereco, timeout=None, source_address=None, *_, **__):
+    host, porta = endereco[:2]
+    if not isinstance(timeout, (int, float)):
+        timeout = socket.getdefaulttimeout()
+    opcoes = socket.getaddrinfo(host, porta, 0, socket.SOCK_STREAM)
+    bom = _endereco_bom.get((host, porta))
+    opcoes.sort(key=lambda opcao: opcao[4] != bom)
+    erro = None
+    for familia, tipo, proto, _, alvo in opcoes:
+        sock = socket.socket(familia, tipo, proto)
+        try:
+            sock.settimeout(ESPERA_CONEXAO)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(alvo)
+            sock.settimeout(timeout)
+            _endereco_bom[(host, porta)] = alvo
+            return sock
+        except OSError as e:
+            erro = e
+            sock.close()
+    raise erro or OSError(f"nenhum endereço para {host}")
+
+
+class _ConexaoHTTP(http.client.HTTPConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = conectar
+
+
+class _ConexaoHTTPS(http.client.HTTPSConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = conectar
+
+
+class _HTTP(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_ConexaoHTTP, req)
+
+
+class _HTTPS(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_ConexaoHTTPS, req, context=self._context)
+
+
+def usar_conexao_com_espera_curta():
+    """Só a coleta troca o abridor do urllib; importar o módulo não muda nada."""
+    urllib.request.install_opener(urllib.request.build_opener(_HTTP, _HTTPS))
 
 
 def limpar(s):
@@ -59,6 +125,33 @@ def obter(form, route):
     return raw
 
 
+ICONES_NOTES = "http://alerjln1.alerj.rj.gov.br/icons/"
+# Larguras do espaçador transparente (ecblank.gif, 1 px de altura) nas tabelas de leiaute das páginas, vistas nas leis
+# ordinárias e complementares e nas emendas em 6/12/2026.
+LARGURAS_DO_ESPACADOR = {"1", "76", "113", "150", "151", "170", "178"}
+# O alt da seta que abre a seção do texto repete o título da seção, com a situação da norma. Fica de fora a situação
+# "Trabalhando o texto", de texto ainda em edição na base.
+SECAO_DO_TEXTO = re.compile(r"Hide details for Texto da (?:Lei|Lei Complementar|Emenda Constitucional)   \[ "
+                            r"(?:Em Vigor|Em Vigor com alterações|Revogado|Declarado Inconstitucional"
+                            r"|Declarado Parcialmente Inconstitucional|Suspenso|) \]")
+
+
+def imagem_de_interface(attrs):
+    """Os ícones do Lotus Notes comprovados no fragmento oficial, que não são texto: o espaçador das tabelas de leiaute,
+    a seta da seção do texto e o ícone de link para outro documento da base. Este fica sempre sozinho dentro do seu
+    <a>, e o texto da remissão vem depois dele (1.101 dos 1.102 vistos em 6/12/2026). Outras imagens são do texto."""
+    src = attrs.get("src")
+    if src == ICONES_NOTES + "ecblank.gif":
+        return (attrs == {"width": attrs.get("width"), "height": "1", "src": src, "border": "0", "alt": ""}
+                and attrs["width"] in LARGURAS_DO_ESPACADOR)
+    if src == ICONES_NOTES + "collapse.gif":
+        return (attrs == {"width": "16", "height": "16", "border": "0", "src": src, "alt": attrs.get("alt")}
+                and SECAO_DO_TEXTO.fullmatch(attrs["alt"] or "") is not None)
+    if src == ICONES_NOTES + "doclink.gif":
+        return attrs == {"src": src, "border": "0", "alt": attrs.get("alt")}
+    return False
+
+
 def corpo_normativo(pagina):
     # O HTML legado contém divs desbalanceadas; os marcadores Notes delimitam o texto.
     inicio = re.search(r'<a\s+name\s*=\s*["\']TOPO["\']', pagina, re.I)
@@ -74,17 +167,7 @@ def corpo_normativo(pagina):
                 self.attrs = dict(attrs)
         parser = Imagem()
         parser.feed(m[0])
-        attrs = parser.attrs
-        # Ícones Notes comprovados no fragmento oficial; outras imagens permanecem.
-        if attrs == {"width": attrs.get("width"), "height": "1",
-                     "src": "http://alerjln1.alerj.rj.gov.br/icons/ecblank.gif",
-                     "border": "0", "alt": ""} and attrs["width"] in {"1", "76", "113", "151"}:
-            return ""
-        if attrs == {"width": "16", "height": "16", "border": "0",
-                     "src": "http://alerjln1.alerj.rj.gov.br/icons/collapse.gif",
-                     "alt": "Hide details for Texto da Lei   [ Em Vigor ]"}:
-            return ""
-        return m[0]
+        return "" if imagem_de_interface(parser.attrs) else m[0]
     trecho = re.sub(r"<img\b[^>]*>", remover_interface, trecho, flags=re.I)
     return html_para_md(trecho)
 
@@ -92,12 +175,16 @@ def corpo_normativo(pagina):
 def pagina_indice(form, route):
     raw = obter(form, route)
     pagina = decodificar(raw, "text/html; charset=utf-8")
-    itens = {}
+    itens, ignorados = {}, 0
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", pagina, re.S | re.I):
         m = re.search(r'data-role="(/contlei\.nsf/[0-9a-f]+/[0-9a-f]+\?OpenDocument)"[^>]*>(.*?)</a>', tr, re.S | re.I)
         if not m:
             continue
         cols = [limpar(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S | re.I)]
+        if len(cols) >= 5 and (cols[0], cols[1], cols[4]) in REGISTROS_DE_TESTE:
+            print(f"[RJ] {form}: registro de teste da base ignorado: {cols[0]}/{cols[1]} \"{cols[4]}\"", flush=True)
+            ignorados += 1
+            continue
         if len(cols) < 5 or not re.fullmatch(r"\d{4}", cols[1]):
             raise RuntimeError(f"linha de índice desconhecida: {form} {route}")
         href = htmllib.unescape(m[1])
@@ -109,7 +196,7 @@ def pagina_indice(form, route):
     proximos = [(int(m[1]), x) for x in links
                 if (m := re.search(r"[?&]Start=(\d+)", x)) and int(m[1]) > inicio]
     proximo = min(proximos)[1] if proximos else None
-    registro = {"rota": route, "itens": list(itens.values()), "proximo": proximo}
+    registro = {"rota": route, "itens": list(itens.values()), "ignorados": ignorados, "proximo": proximo}
     destino = CACHE / form / (hashlib.sha256(route.encode()).hexdigest() + ".json")
     destino.write_text(json.dumps(registro, ensure_ascii=False))
     return registro
@@ -136,6 +223,11 @@ def processar(it):
     m = re.search(r"Data da (?:Lei|Emenda(?: Constitucional)?)\s*(\d{2})/(\d{2})/(\d{4})", plano)
     data = ""
     raw_data = ""
+    if not m:
+        data = data_do_texto(corpo, numero) or ""
+        # A epígrafe das emendas só traz o ano; a data fica no cabeçalho do campo, como data da promulgação.
+        if not data:
+            m = re.search(r"Data da promulgação\s*(\d{2})/(\d{2})/(\d{4})", plano[:600])
     if m:
         raw_data = "/".join(m.groups())
         try:
@@ -143,8 +235,6 @@ def processar(it):
             data = d.isoformat() if d <= dt.date.today() else ""
         except ValueError:
             pass
-    else:
-        data = data_do_texto(corpo, numero) or ""
     titulo = f"{nome} nº {it['numero']}/{it['ano']}"
     meta = [("titulo", titulo), ("uf", UF), ("tipo", nome), ("numero", it["numero"]),
             ("data", data), ("ementa", it["ementa"]), ("situacao", it["situacao"]),
@@ -161,14 +251,15 @@ def processar(it):
 def main():
     limite = int(sys.argv[1]) if len(sys.argv) > 1 else None
     for form in FORMS:
-        route = f"/contlei.nsf/{form}?OpenForm"
+        route = f"/contlei.nsf/{form}?OpenForm&Start=1&Count={POR_PAGINA}"
         vistos, documentos = set(), set()
         while route and route not in vistos:
             vistos.add(route)
             pagina = pagina_indice(form, route)
             itens = [it for it in pagina["itens"] if it["href"] not in documentos]
             documentos.update(it["href"] for it in itens)
-            if not pagina["itens"]:
+            # A última página das leis ordinárias só traz o registro de teste.
+            if not pagina["itens"] and not pagina["ignorados"]:
                 raise RuntimeError(f"índice sem normas: {form} {route}")
             if limite is not None:
                 itens = itens[:limite]
@@ -184,4 +275,5 @@ if __name__ == "__main__":
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     trava = (CACHE.parent / "rj-coleta.lock").open("w")
     fcntl.flock(trava, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    usar_conexao_com_espera_curta()
     main()
