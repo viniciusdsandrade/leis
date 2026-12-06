@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 06/12/2026 19:30:33 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 06/12/2026 19:47:27 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.538.296 documentos · 1.338.232 / ~11.775.292 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.538.296 documentos · 1.383.469 / ~12.894.880 nas séries com meta (10.7%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-881.775 documentos · 700.642 / ~871.813 nas séries com meta (80.4%) · 16.059 sem meta
+881.775 documentos · 745.879 / ~1.991.401 nas séries com meta (37.5%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -278,13 +278,46 @@ Diários oficiais e portais de órgãos e tribunais.
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Súmulas, incluindo canceladas | 136 | 136 | `jurisprudencia/trf4/sumulas` | https://www.trf4.jus.br/trf4/controlador.php?acao=sumulas_trf4 |
 
-### Infralegal estadual
+### Decretos dos governadores
 
-568.443 documentos · 487.217 / ~577.054 nas séries com meta (84.4%) · 0 sem meta
+450.498 documentos · 445.237 / ~1.519.588 nas séries com meta (29.3%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ✅ | Decretos dos governadores (27 UF) | 450.498 | 400.000 | `estaduais/*/decretos`, `estaduais/*/decretos-nao-numerados` | Casas Civis e diários oficiais estaduais |
+| ⬜️ | Acre (AC) | 0 | 41.452 | `estaduais/AC/decretos` | LEGIS, da Casa Civil (só os normativos, desde 2020), e Diário Oficial |
+| 🟦 | Alagoas (AL) | 1 | 152.455 | `estaduais/AL/decretos` | Diário Oficial |
+| ⬜️ | Amazonas (AM) | 0 | 56.487 | `estaduais/AM/decretos` | Diário Oficial (por matéria desde 2020) e SILT, da SEFAZ (tributários e concessivos) |
+| ⬜️ | Amapá (AP) | 0 | 150.000 | `estaduais/AP/decretos` | Diário Oficial |
+| 🟦 | Bahia (BA) | 23.601 | 63.713 | `estaduais/BA/decretos` | Legisla Bahia, da Casa Civil |
+| ⬜️ | Ceará (CE) | 0 | 37.635 | `estaduais/CE/decretos` | Diário Oficial |
+| 🟦 | Distrito Federal (DF) | 37.694 | 49.556 | `estaduais/DF/decretos` | SINJ-DF |
+| ⬜️ | Espírito Santo (ES) | 0 | 36.084 | `estaduais/ES/decretos` | Diário Oficial (por matéria) |
+| 🟦 | Goiás (GO) | 16.433 | 26.093 | `estaduais/GO/decretos` | Legisla Goiás, da Casa Civil |
+| 🟦 | Maranhão (MA) | 4 | 43.038 | `estaduais/MA/decretos` | Legisla, da Secretaria de Transparência, e Diário Oficial |
+| 🟦 | Minas Gerais (MG) | 51.901 | 67.578 | `estaduais/MG/decretos`, `estaduais/MG/decretos-nao-numerados` | ALMG (dados abertos) |
+| 🟦 | Mato Grosso do Sul (MS) | 15.173 | 16.806 | `estaduais/MS/decretos` | Legislação da Governadoria |
+| ⬜️ | Mato Grosso (MT) | 0 | 20.000 | `estaduais/MT/decretos` | IOMAT (módulo Legislação do Diário Oficial) |
+| 🟦 | Pará (PA) | 13.731 | 40.483 | `estaduais/PA/decretos` | Banco de Leis da ALEPA |
+| 🟦 | Paraíba (PB) | 2 | 49.220 | `estaduais/PB/decretos` | DonaVera (desde 2023) e Diário Oficial |
+| 🟦 | Pernambuco (PE) | 34.356 | 61.462 | `estaduais/PE/decretos` | Alepe Legis |
+| 🟦 | Piauí (PI) | 140 | 24.870 | `estaduais/PI/decretos` | Diário Oficial |
+| 🟦 | Paraná (PR) | 81.216 | 94.925 | `estaduais/PR/decretos` | Sistema Estadual de Legislação, da Casa Civil |
+| ⬜️ | Rio de Janeiro (RJ) | 0 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
+| ⬜️ | Rio Grande do Norte (RN) | 0 | 36.087 | `estaduais/RN/decretos` | Diário Oficial |
+| ⬜️ | Rondônia (RO) | 0 | 32.330 | `estaduais/RO/decretos` | Consulegis, da Casa Civil |
+| ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
+| 🟦 | Rio Grande do Sul (RS) | 30.357 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
+| 🟦 | Santa Catarina (SC) | 16.709 | 94.897 | `estaduais/SC/decretos` | Legislação SC, da ALESC |
+| ⬜️ | Sergipe (SE) | 0 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
+| ✅ | São Paulo (SP) | 129.180 | 123.919 | `estaduais/SP/decretos` | ALESP (dados abertos) |
+| ⬜️ | Tocantins (TO) | 0 | 7.270 | `estaduais/TO/decretos` | Diário Oficial |
+
+### Infralegal estadual
+
+117.945 documentos · 87.217 / ~177.054 nas séries com meta (49.3%) · 0 sem meta
+
+| | Tipo de norma | Tem | Meta | Pasta | Fonte |
+| :-: | --- | ---: | ---: | --- | --- |
 | ⬜️ | Regulamentos do ICMS (RICMS das 27 UF) | 0 | 27 | `estaduais/*/regulamentos` | Secretarias de Fazenda |
 | 🟦 | Instruções normativas e portarias das SEFAZ | 1.433 | 50.000 | `estaduais/*/instrucoes-normativas` | Secretarias de Fazenda |
 | ⬜️ | Resoluções e decisões normativas dos TCE | 0 | 10.000 | `estaduais/*/resolucoes-tce` | Tribunais de Contas estaduais |
