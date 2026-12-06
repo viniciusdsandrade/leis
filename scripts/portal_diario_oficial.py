@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import Rede, slugify  # noqa: E402
+from robots_txt import vedados_pelo_robots  # noqa: E402  (baixar_dom_paulinia e baixar_legislacao_sp o importam daqui)
 
 RAIZ = Path(__file__).resolve().parent.parent / "municipais"
 RPS_APESAR_DO_ROBOTS = 0.2  # com o download vedado pelo robots.txt, no máximo uma requisição a cada cinco segundos
@@ -133,33 +134,6 @@ def resumo(numeros, limite=20):
     """Lista de números de edição para o log, cortada em `limite` itens."""
     numeros = sorted(numeros, key=lambda n: (len(n), n))
     return ", ".join(numeros[:limite]) + (f" e mais {len(numeros) - limite}" if len(numeros) > limite else "")
-
-
-def vedados_pelo_robots(robots, caminhos, agente="*"):
-    """Os `caminhos` que o `robots.txt` veda ao `agente`: somados todos os grupos que o nomeiam (RFC 9309, seção 2.2.1),
-    vale a regra de caminho mais longo, e Allow vence Disallow no empate."""
-    regras, grupo, nomes, em_regras = [], False, [], False
-    for linha in robots.splitlines():
-        linha = linha.split("#", 1)[0].strip()
-        if ":" not in linha:
-            continue
-        campo, valor = (x.strip() for x in linha.split(":", 1))
-        campo = campo.lower()
-        if campo == "user-agent":
-            if em_regras:
-                nomes, em_regras = [], False
-            nomes.append(valor.lower())
-            grupo = agente.lower() in nomes
-        elif campo in ("allow", "disallow"):
-            em_regras = True
-            if grupo and valor:
-                regras.append((len(valor), campo == "allow", valor))
-    vedados = []
-    for caminho in caminhos:
-        casadas = sorted((r for r in regras if caminho.startswith(r[2])), key=lambda r: (r[0], r[1]))
-        if casadas and not casadas[-1][1]:
-            vedados.append(caminho)
-    return vedados
 
 
 def conferir_robots(rede, municipio, apesar_do_robots, de, ate, rps):

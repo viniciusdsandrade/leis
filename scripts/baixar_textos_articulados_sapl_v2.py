@@ -95,6 +95,7 @@ def executar(host, folder, reference):
             if info['status'] in (403, 429):
                 raise PortalBloqueado('Bloqueio registrado; parar portal sem contornar')
             return raw, info, path
+        rede.conferir(url)  # o caminho vedado pelo robots.txt não é pedido
         rede.limite.esperar()
         req = urllib.request.Request(url, headers={**rede.headers, 'Accept-Encoding': 'identity'})
         try:

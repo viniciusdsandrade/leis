@@ -4,6 +4,8 @@ Uso:
   python3 -I scripts/estados/sapl.py indice AM        # baixa o índice e mostra a cobertura
   python3 -I scripts/estados/sapl.py baixar AM [N]    # baixa e converte os textos
   python3 -I scripts/estados/sapl.py reconciliar AL [--aplicar]  # aliases comprovados
+
+O ritmo segue o robots.txt de cada SAPL (robots_txt.RedeConformeRobots), que pede 60 s entre pedidos.
 """
 import collections
 import datetime as dt
@@ -18,11 +20,12 @@ import subprocess
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import (  # noqa: E402
-    RAIZ_ESTADUAIS, Rede, _ACENTOS, caminhos, canonico, documento_para_md, executar, gravar,
+    RAIZ_ESTADUAIS, _ACENTOS, caminhos, canonico, documento_para_md, executar, gravar,
     extrair_texto, html_para_md, imagem_bruta,
 )
 
 from integridade_texto import motivo_retencao
+from robots_txt import RedeConformeRobots
 from avisos_fonte import avisos_de_omissao
 from anexos_fonte import remissoes_sem_representacao
 from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual
@@ -47,7 +50,7 @@ TIPO_NORMA = re.compile(r"constitui|emenda|\blei\b|decreto|resolu|regimento", re
 # O que fica de fora não é norma: proposição em tramitação, veto, ato interno de mesa diretora.
 TIPO_EXCLUIR = re.compile(r"projeto|proposta|veto|requerimento|indica[çc][ãa]o|mensagem"
                           r"|portaria|ato da mesa|ato normativo da mesa", re.I)
-rede = Rede(rps=3)
+rede = RedeConformeRobots(rps=3)
 
 
 def api(uf, caminho):
