@@ -335,9 +335,87 @@ PLANO = [
          "estaduais/*/leis-promulgadas, estaduais/*/leis-constitucionais, estaduais/*/emendas-lei-organica",
          600, 1, "Assembleias"),
 
+    # --------------------------------------------- Estadual: decretos dos governadores, um item por UF
+    # A meta de cada UF estima, pela numeração, quantos decretos numerados o governador já assinou: numa série contínua,
+    # o último número; quando a numeração recomeça (a cada ano ou mandato), o último número de cada período, somados;
+    # mais o último número de cada série encerrada, quando se sabe. Nas UFs com coleta, a numeração vem dos decretos do
+    # acervo; nas outras, das fontes oficiais sondadas em 6/12/2026 (o último número foi conferido no diário ou na base;
+    # os marcos antigos às vezes vêm de agregador). Uma série paralela de pessoal entra quando o número dela é conhecido.
+    # Antes, uma só meta de 400.000 para as 27 UF: as 11 com coleta já passavam dela, e as outras 16 não apareciam.
+    # 5.972 (2007-2010), ao menos 7.977 (2011-2014) e 2.716 (2015-2018), 11.873 (2019-2026) e 12.914 da série -P, de
+    # pessoal, desde 2023
+    Item("Decretos dos governadores", "Acre (AC)", "estaduais/AC/decretos", 41452, 2,
+         "LEGIS, da Casa Civil (só os normativos, desde 2020), e Diário Oficial"),
+    # série desde 2001 até 114.149 (3/12/2026) e a anterior até 38.306 (2000)
+    Item("Decretos dos governadores", "Alagoas (AL)", "estaduais/AL/decretos", 152455, 2, "Diário Oficial"),
+    # série contínua, até 56.487 (27/11/2026)
+    Item("Decretos dos governadores", "Amazonas (AM)", "estaduais/AM/decretos", 56487, 2,
+         "Diário Oficial (por matéria desde 2020) e SILT, da SEFAZ (tributários e concessivos)"),
+    # a numeração recomeça a cada ano, com 4 mil a 10 mil decretos por ano desde 1991: ordem de grandeza
+    Item("Decretos dos governadores", "Amapá (AP)", "estaduais/AP/decretos", 150000, 2, "Diário Oficial"),
+    # série desde 1991 até 24.879, a de 1987 a 1991 até 4.409 e a encerrada em 1987 até 34.425
+    Item("Decretos dos governadores", "Bahia (BA)", "estaduais/BA/decretos", 63713, 2, "Legisla Bahia, da Casa Civil"),
+    # série contínua, até 37.635 (4/12/2026)
+    Item("Decretos dos governadores", "Ceará (CE)", "estaduais/CE/decretos", 37635, 2, "Diário Oficial"),
+    # série desde 1960, até 49.556
+    Item("Decretos dos governadores", "Distrito Federal (DF)", "estaduais/DF/decretos", 49556, 2, "SINJ-DF"),
+    # série -N até 4.566 (1999, pelas leis do acervo), -R desde 2000 até 6.518 e -S, de pessoal, que recomeça a cada
+    # ano: 2.500 por ano de 2017, o ano mais antigo citado, a 2026
+    Item("Decretos dos governadores", "Espírito Santo (ES)", "estaduais/ES/decretos", 36084, 2,
+         "Diário Oficial (por matéria)"),
+    # série desde 1974 até 11.002, as anuais de 1961 a 1973 (2.696 nos anos com decreto no acervo), a dos anos 1930 até
+    # 5.557 e as anuais dos decretos orçamentários de 2004 a 2019 (6.838)
+    Item("Decretos dos governadores", "Goiás (GO)", "estaduais/GO/decretos", 26093, 2, "Legisla Goiás, da Casa Civil"),
+    # série contínua (3.905 em 1969), até 43.038 (4/12/2026)
+    Item("Decretos dos governadores", "Maranhão (MA)", "estaduais/MA/decretos", 43038, 2,
+         "Legisla, da Secretaria de Transparência, e Diário Oficial"),
+    # DEC até 49.309, DNE (numeração especial, anual desde 2012) 11.062 e os 7.207 sem número que a ALMG lista
+    Item("Decretos dos governadores", "Minas Gerais (MG)", "estaduais/MG/decretos, estaduais/MG/decretos-nao-numerados",
+         67578, 2, "ALMG (dados abertos)"),
+    # série desde 1979, até 16.806
+    Item("Decretos dos governadores", "Mato Grosso do Sul (MS)", "estaduais/MS/decretos", 16806, 2,
+         "Legislação da Governadoria"),
+    # a numeração recomeça a cada mandato: 11 mil a 13 mil de 2007 a 2026 e uns 8 mil de 2003 a 2006; ordem de grandeza
+    Item("Decretos dos governadores", "Mato Grosso (MT)", "estaduais/MT/decretos", 20000, 2,
+         "IOMAT (módulo Legislação do Diário Oficial)"),
+    # a numeração recomeça a cada mandato desde 1991: 3.178, 5.796 (1995-2002), 2.758, 2.715, 2.314 (2011-2018) e
+    # 5.826 (2019-2026); antes, 7.120 (1979-1990) e 10.776 (até 1978)
+    Item("Decretos dos governadores", "Pará (PA)", "estaduais/PA/decretos", 40483, 2, "Banco de Leis da ALEPA"),
+    # série contínua, até 49.220 (3/12/2026)
+    Item("Decretos dos governadores", "Paraíba (PB)", "estaduais/PB/decretos", 49220, 2,
+         "DonaVera (desde 2023) e Diário Oficial"),
+    # série contínua, até 61.462
+    Item("Decretos dos governadores", "Pernambuco (PE)", "estaduais/PE/decretos", 61462, 2, "Alepe Legis"),
+    # série contínua, até 24.870 (4/12/2026)
+    Item("Decretos dos governadores", "Piauí (PI)", "estaduais/PI/decretos", 24870, 2, "Diário Oficial"),
+    # a numeração recomeça a cada mandato desde 1987: 7.759, 4.542, 5.112, 6.807, 7.719, 9.203, 12.926, 12.184, 12.906
+    # e 15.767
+    Item("Decretos dos governadores", "Paraná (PR)", "estaduais/PR/decretos", 94925, 2,
+         "Sistema Estadual de Legislação, da Casa Civil"),
+    # série contínua desde 1975, até 50.564
+    Item("Decretos dos governadores", "Rio de Janeiro (RJ)", "estaduais/RJ/decretos", 50564, 2,
+         "ALERJ (1994 a 2009) e Diário Oficial (desde 2010)"),
+    # série contínua, até 36.087 (3/12/2026)
+    Item("Decretos dos governadores", "Rio Grande do Norte (RN)", "estaduais/RN/decretos", 36087, 2, "Diário Oficial"),
+    # série contínua desde 1981, até 32.330
+    Item("Decretos dos governadores", "Rondônia (RO)", "estaduais/RO/decretos", 32330, 2, "Consulegis, da Casa Civil"),
+    # série -E, contínua desde os anos 1990, até 42.004; a -P, de pessoal, fica fora até ser contada
+    Item("Decretos dos governadores", "Roraima (RR)", "estaduais/RR/decretos", 42004, 2, "Diário Oficial"),
+    # série desde 1940 até 59.102 e a anterior até 7.858
+    Item("Decretos dos governadores", "Rio Grande do Sul (RS)", "estaduais/RS/decretos", 66960, 2, "LEGIS da Assembleia"),
+    # a numeração recomeça a cada mandato desde 1975: 31.773, 7.976, 5.117, 3.684, 6.241, 5.032, 3.774, 2.525, 1.875,
+    # 2.400 e 1.745; antes de 1975, 22.755, estimativa grosseira pelos poucos decretos que a base tem
+    Item("Decretos dos governadores", "Santa Catarina (SC)", "estaduais/SC/decretos", 94897, 2,
+         "Legislação SC, da ALESC"),
+    # série antiga até 41.078 (2021), menos os 9 mil números saltados em 2018, e a nova, desde 2022, até 1.622; o
+    # LegisOn conta 29.519
+    Item("Decretos dos governadores", "Sergipe (SE)", "estaduais/SE/decretos", 33700, 2, "LegisOn, da PGE"),
+    # a série encerrada em 1972, até 52.969, e a desde 1973, até 70.950
+    Item("Decretos dos governadores", "São Paulo (SP)", "estaduais/SP/decretos", 123919, 2, "ALESP (dados abertos)"),
+    # série contínua desde 1989, até 7.270
+    Item("Decretos dos governadores", "Tocantins (TO)", "estaduais/TO/decretos", 7270, 2, "Diário Oficial"),
+
     # ----------------------------------------------------------- Estadual: infralegal (lacuna)
-    Item("Infralegal estadual", "Decretos dos governadores (27 UF)", "estaduais/*/decretos, estaduais/*/decretos-nao-numerados", 400000, 2,
-         "Casas Civis e diários oficiais estaduais"),
     Item("Infralegal estadual", "Regulamentos do ICMS (RICMS das 27 UF)", "estaduais/*/regulamentos", 27, 2,
          "Secretarias de Fazenda"),
     Item("Infralegal estadual", "Instruções normativas e portarias das SEFAZ", "estaduais/*/instrucoes-normativas",
