@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11756.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11756/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769234fd1701925212f64b007d"
 sha256_fonte: "12380d32e3df3b74313326d9db2f7c281fed495de0eb44aabab4ec21288ae007"
-sha256_texto: "1c0e97c3565f1048d053bef55097ef0fd1ae5d8989bb75d9b4e1da8b52d81367"
+sha256_texto: "896eaa327391c8b45fae57e6e01fea1c1fb501d7205af1e61dbe0bfd9659252a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.756, de 2 de outubro de 2024
 
-LEI Nº 11.756, DE 2 DE OUTUBRO DE 2024
+**LEI Nº 11.756, DE 2 DE OUTUBRO DE 2024**
 
-Estabelece o conceito de cidades-irmãs no âmbito do Município e dá outras providências.
+**Estabelece o conceito de cidades-irmãs no âmbito do Município e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,7 @@ V - VETADO
 
 **Art. 6º** - O poder público municipal levará ao conhecimento do Ministério das Relações Exteriores do Brasil - MRE - o acordo de irmanamento celebrado entre as cidades de que trata esta lei e solicitará o apoio do referido órgão para a concretização de seus objetivos.
 
-**Art. 7º** - Ficam acrescentados ao art. 4º da Lei nº 11.413, de 23 de setembro de 2022, os seguintes incisos XV, XVI e XVII:
+**Art. 7º** - Ficam acrescentados ao **art. 4º da Lei nº 11.413, de 23 de setembro de 2022**, os seguintes incisos XV, XVI e XVII:
 
 “Art. 4º - [...]
 
@@ -75,7 +75,9 @@ XVII - Pleiku, no Vietnã.”.
 
 Belo Horizonte, 2 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 742/23, de autoria da vereadora Marcela Trópia e dos vereadores Ciro Pereira, Irlan Melo e Reinaldo Gomes Preto Sacolão)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 742/23, de autoria da vereadora Marcela Trópia e dos vereadores Ciro Pereira, Irlan Melo e Reinaldo Gomes Preto Sacolão)*
 

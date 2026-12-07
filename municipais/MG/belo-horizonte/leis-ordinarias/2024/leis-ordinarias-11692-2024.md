@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11692.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11692/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768f82e40c018f95bd346b0035"
 sha256_fonte: "2be9dd62fd7776a18eacd0fa96471eb5243f38b777c52253c4af14e17220d9ff"
-sha256_texto: "37345bde5b05a5bf3a5909c6ff406c34ebaa9c972feaf1ab353ced4e2fb59570"
+sha256_texto: "fa568a0b90d3db2da0d99692424cdf883fc48404287a18c25431f2a29d978eac"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.692, de 17 de maio de 2024
 
-LEI Nº 11.692, DE 17 DE MAIO DE 2024
+**LEI Nº 11.692, DE 17 DE MAIO DE 2024**
 
-Institui o Plano Municipal da Primeira Infância de Belo Horizonte.
+**Institui o Plano Municipal da Primeira Infância de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -89,7 +89,9 @@ VI - dos pais.
 
 Belo Horizonte, 17 de maio de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 603/23, de autoria do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 603/23, de autoria do vereador Wagner Ferreira)*
 

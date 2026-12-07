@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11791.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11791/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e490193d997f3070019"
 sha256_fonte: "996a3828f04985dda5529bec644822c159594c857eb5e8f52758791477909544"
-sha256_texto: "17f22e018185535119fff09bdda0b6207758cb7f58831d2fa903afd551cb4909"
+sha256_texto: "9dbe160a6a4f424ae5e25e82204a776bd5e64567856501b1559abeb41389b18b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.791, de 17 de dezembro de 2024
 
-LEI Nº 11.791, DE 17 DE DEZEMBRO DE 2024
+**LEI Nº 11.791, DE 17 DE DEZEMBRO DE 2024**
 
-Dá o nome de Omara Batista de Oliveira à Praça 5188, no Bairro São Paulo.
+**Dá o nome de Omara Batista de Oliveira à Praça 5188, no Bairro São Paulo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 992/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 992/24, de autoria do vereador Bruno Miranda)*
 

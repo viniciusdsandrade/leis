@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11750.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11750/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769215955a0192239c33c60042"
 sha256_fonte: "b0ebab779e36ad1386afbf33aa68a1185dca50b9547475b5beb4626a6f7913fb"
-sha256_texto: "3731c13b2a27d53d53d2c26fd65499cb0c21a2c96dd47d434310becd3bfa329e"
+sha256_texto: "f995f3fe46703460daa1bdff8de2fe679d2fcff96a433ac4d169a5f76be07606"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.750, de 23 de setembro de 2024
 
-LEI Nº 11.750, DE 23 DE SETEMBRO DE 2024
+**LEI Nº 11.750, DE 23 DE SETEMBRO DE 2024**
 
-Institui o Programa Capoeira nas Escolas.
+**Institui o Programa Capoeira nas Escolas.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -37,7 +37,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 23 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 780/23, de autoria das vereadoras Cida Falabella e Iza Lourença)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 780/23, de autoria das vereadoras Cida Falabella e Iza Lourença)*
 

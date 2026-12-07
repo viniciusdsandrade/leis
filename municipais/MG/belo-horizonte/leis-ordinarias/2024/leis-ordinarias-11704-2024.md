@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11704.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11704/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690351dd80190475c55bc003c"
 sha256_fonte: "8df2f037101b218f053d2777a21793e4f42dc5d1d5085ca9f3cb90d1ca7c920f"
-sha256_texto: "e133ba64e5d3e18b778f468add3e6252f9ccd7f1118c2f2bea147a736b5fd1f0"
+sha256_texto: "ff3f687db0b0682ffccc41ce6a3afffdb26cd5d0365a7ab0934cc98b25f0caa2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.704, de 21 de junho de 2024
 
-LEI Nº 11.704, DE 21 DE JUNHO DE 2024
+**LEI Nº 11.704, DE 21 DE JUNHO DE 2024**
 
-Institui o Programa Arte da Saúde - Ateliê da Cidadania.
+**Institui o Programa Arte da Saúde - Ateliê da Cidadania.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,7 +49,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 693/23, de autoria das vereadoras Cida Falabella e Iza Lourença)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 693/23, de autoria das vereadoras Cida Falabella e Iza Lourença)*
 

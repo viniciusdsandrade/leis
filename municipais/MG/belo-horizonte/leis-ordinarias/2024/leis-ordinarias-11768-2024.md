@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11768.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11768/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7692d03b3a0192e26306360067"
 sha256_fonte: "d597442c25d8e9a6328f164fd25f2d50d100aaacdb0607979ad50c01da1fbe63"
-sha256_texto: "bbeb16b4924bd19ff67c4573a798e89af690b3d68ad003a36ddaddaef661993f"
+sha256_texto: "8a65cefd33dd6810cd9f74f502ddcac6ad3d2ed0275d6dc979ae69246ba9989d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.768, de 30 de outubro de 2024
 
-LEI Nº 11.768, DE 30 DE OUTUBRO DE 2024
+**LEI Nº 11.768, DE 30 DE OUTUBRO DE 2024**
 
-Dá o nome de Hélio Rabelo à Rua A, no Bairro Califórnia.
+**Dá o nome de Hélio Rabelo à Rua A, no Bairro Califórnia.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 30 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 928/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 928/24, de autoria do vereador Bruno Miranda)*
 

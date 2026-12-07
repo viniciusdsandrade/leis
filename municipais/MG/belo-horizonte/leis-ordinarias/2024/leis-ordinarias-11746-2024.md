@@ -12,16 +12,18 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11746-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11746/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f1d869dde004d"
 sha256_fonte: "eaae88effea3227c05c6fbe0dd32c057a2f96e300dc5df05bbf031e1c4dd8986"
-sha256_texto: "d9d9034434d9c9dc28209621009805855d7f9d45071c61f16671ff6f0ff01bee"
+sha256_texto: "3bf77f6459b0c9239e5b71f994c580da9059d5344c83f637ab2ba36bc58b19fd"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.746, de 17 de setembro de 2024
 
-LEI Nº 11.746, DE 17 DE SETEMBRO DE 2024 REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, VII)
+**LEI Nº 11.746, DE 17 DE SETEMBRO DE 2024**
 
-Institui o Selo Autista a Bordo no Município.
+***REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, VII)***
+
+**Institui o Selo Autista a Bordo no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +47,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 832/24, de autoria do vereador Miltinho CGE)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 832/24, de autoria do vereador Miltinho CGE)*
 

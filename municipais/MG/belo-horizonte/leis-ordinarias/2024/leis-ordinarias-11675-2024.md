@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11675.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11675/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e74f885018e94ecf2770044"
 sha256_fonte: "86039a007a61047065c1e4b33b1649d3401d6c8378ffb399d1590ec4b666325c"
-sha256_texto: "52fb2ae264a321ecf7390b8ef82a789302759937e1939a6ab068449f8fd5359a"
+sha256_texto: "5686983266e1c879a3fa7c3fdf28cacc9fcde595c2bb488d434a3e051e96df0f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.675, de 27 de março de 2024
 
-LEI Nº 11.675, DE 27 DE MARÇO DE 2024
+**LEI Nº 11.675, DE 27 DE MARÇO DE 2024**
 
-Reajusta a remuneração dos servidores da CMBH.
+**Reajusta a remuneração dos servidores da CMBH.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 27 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 838/24, de autoria da Mesa)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 838/24, de autoria da Mesa)*
 

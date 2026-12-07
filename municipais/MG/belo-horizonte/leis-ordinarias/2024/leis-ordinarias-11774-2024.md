@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11774.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11774/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7692d03b3a0192e2a44c61008c"
 sha256_fonte: "962d1b7c9f56a2b9ae674c7cd68b2526875f1b0119c2712ecabcc3393d8b58e9"
-sha256_texto: "441bbf7d40a8e0b238f31db81966b43ca63110ecb8d4cc21ad0be1fa01fdd77e"
+sha256_texto: "5d8624b4318771ef3baaf044ba95acf8fff09ad58076a325792b683ca69db0d8"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.774, de 30 de outubro de 2024
 
-LEI Nº 11.774, DE 30 DE OUTUBRO DE 2024
+**LEI Nº 11.774, DE 30 DE OUTUBRO DE 2024**
 
-Institui normas de proteção e defesa dos direitos dos equídeos no Município de Belo Horizonte.
+**Institui normas de proteção e defesa dos direitos dos equídeos no Município de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 **Art. 1º** - Esta lei institui normas de proteção e defesa dos direitos dos equídeos no Município de Belo Horizonte, nos termos do inciso VII do § 1º do art. 225 da Constituição da República Federativa do Brasil.
 
@@ -51,7 +51,7 @@ III - abuso: qualquer conduta humana comissiva ou omissiva que implique o uso de
 
 IV - morte injustificável de animal: aquela que ocorre sem previsão legal autorizativa, tal como possibilita a legislação em vigor que regulamenta os casos de eutanásia.
 
-#### CAPÍTULO II DOS DEVERES DOS RESPONSÁVEIS POR EQUÍDEOS
+#### CAPÍTULO II — DOS DEVERES DOS RESPONSÁVEIS POR EQUÍDEOS
 
 **Art. 4º** - São deveres dos responsáveis por equídeos prover condições de bem-estar a todo momento, que compreendem, ao menos:
 
@@ -67,7 +67,7 @@ V - espaço suficiente e adequado para que o animal possa exercer seus comportam
 
 VI - local adequado para descanso.
 
-#### CAPÍTULO III DOS MAUS-TRATOS
+#### CAPÍTULO III — DOS MAUS-TRATOS
 
 **Art. 5º** - Caracterizam maus-tratos, para os fins de aplicação desta lei, sem prejuízo de outras sanções ou consequências previstas no ordenamento jurídico:
 
@@ -145,7 +145,7 @@ XXXVI - utilizar alojamento que restrinja severamente a movimentação e a expre
 
 XXXVII - utilizar fêmeas em terço final ou gestação aparente para atividade de tração, montaria ou cavalgada;
 
-XXXVIII - utilizar animal como meio de transporte, atrelado a veículo de tração animal ou não, e mantê-lo amarrado, em espera, em casas de shows, restaurantes e eventos noturnos;
+XXXVIII - utilizar animal como meio de transporte, atrelado a veículo de tração animal ou não, e mantê-lo amarrado, em espera, em casas de *shows*, restaurantes e eventos noturnos;
 
 XXXIX - utilizar animal montado ou atrelado a instrumentos sonoros que lhe tragam desconforto.
 
@@ -159,7 +159,7 @@ XXXIX - utilizar animal montado ou atrelado a instrumentos sonoros que lhe traga
 
 **Parágrafo único** - em caso de óbito do animal, a multa será de R$800,00 (oitocentos reais).
 
-#### CAPÍTULO IV DA MONTARIA
+#### CAPÍTULO IV — DA MONTARIA
 
 **Art. 8º** - Na montaria de equídeos, devem ser observadas:
 
@@ -173,7 +173,7 @@ IV - a proibição do uso de equipamentos que causem lesões ou desconforto para
 
 **Art. 9º** - A violação do art. 8º desta lei implicará pagamento de multa no valor de R$400,00 (quatrocentos reais).
 
-#### CAPÍTULO V DISPOSIÇÕES FINAIS
+#### CAPÍTULO V — DISPOSIÇÕES FINAIS
 
 **Art. 10** - Se o infrator cometer simultaneamente 2 (duas) ou mais infrações, serão aplicadas cumulativamente as sanções a elas cominadas, somando-se seus respectivos valores, considerando-se, ainda, cada animal atingido individualmente.
 
@@ -193,7 +193,9 @@ II - VETADO
 
 Belo Horizonte, 30 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 772/23, de autoria do vereador Miltinho CGE)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 772/23, de autoria do vereador Miltinho CGE)*
 

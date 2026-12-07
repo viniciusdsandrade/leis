@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11765.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11765/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769294aa9b01929a538877003c"
 sha256_fonte: "ece0ba9b255311d998c8c8df62fa2fbd16ef152823171a4190a38e0f10c20e8a"
-sha256_texto: "c2d7e114cd6433026a5d053746fe2cffffc21a014eb508499a90b56a678d2e57"
+sha256_texto: "ab56f1b69f1369039a7bc61b1dd3e31584381edadd9633f2eb86f6ab6816e88c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.765, de 16 de outubro de 2024
 
-LEI Nº 11.765, DE 16 DE OUTUBRO DE 2024
+**LEI Nº 11.765, DE 16 DE OUTUBRO DE 2024**
 
-Dá o nome de Juarez Araújo à Rua 3271, no Bairro Eymard.
+**Dá o nome de Juarez Araújo à Rua 3271, no Bairro Eymard.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 16 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 929/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 929/24, de autoria do vereador Bruno Miranda)*
 

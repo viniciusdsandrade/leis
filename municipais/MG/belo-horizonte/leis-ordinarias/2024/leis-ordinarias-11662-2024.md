@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11662.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11662/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e1929e1b200de"
 sha256_fonte: "48be661494e3a79b182fa65301c270a881f5f37ce52a0bc56b34a9dffbb756ad"
-sha256_texto: "534d4cd14b1d5e70eddf0a14a8e39b52013460b1e55329d1ffc33b716b14541c"
+sha256_texto: "759ae61cd05cfc10702f84db997de3ded91a31b6446ef2592e87a474016c37f3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.662, de 6 de março de 2024
 
-LEI Nº 11.662, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.662, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de Montaltino à Rua 4005, no Bairro Pindorama.
+**Dá o nome de Montaltino à Rua 4005, no Bairro Pindorama.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 755/23, de autoria do vereador José Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 755/23, de autoria do vereador José Ferreira)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11657.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11657/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e1916a1d500c3"
 sha256_fonte: "6ba81f01469354d393e31470e6635b7c9ca2fa9c39311e1755ce6de1f58b4e64"
-sha256_texto: "0a8705bb6031f099a56a87692ccde724379d5859359520fb8ce4502bc6a4ebd7"
+sha256_texto: "5b378f6c1f3d2efdae2c22320f77b61535ad0e8696b0e1539ba4c47cff4dcf40"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.657, de 6 de março de 2024
 
-LEI Nº 11.657, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.657, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de Rita Maria de Jesus à Praça Sete, no Bairro Vale do Jatobá.
+**Dá o nome de Rita Maria de Jesus à Praça Sete, no Bairro Vale do Jatobá.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 717/23, de autoria do vereador Wesley Moreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 717/23, de autoria do vereador Wesley Moreira)*
 

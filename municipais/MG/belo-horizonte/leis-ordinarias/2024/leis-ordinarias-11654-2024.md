@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11654.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11654/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e190bd73000b4"
 sha256_fonte: "370fdeafc1e9480d1cc0a3d18f8a321b484238f7c0468795f6044e5be4212dac"
-sha256_texto: "194a0c1003bf0d1c7bcf02fa9469f89e8a67718e149cfbf486dc2a7d64e8b7bf"
+sha256_texto: "3ab41215477149544d109505c495a0e2ef73ac3603aba3fdac71f8b510c75b3b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.654, de 6 de março de 2024
 
-LEI Nº 11.654, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.654, DE 6 DE MARÇO DE 2024**
 
-Dispõe sobre a Política de Cozinhas Comunitárias no Município.
+**Dispõe sobre a Política de Cozinhas Comunitárias no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,9 @@ VIII - organização e estruturação de sistemas locais de abastecimento alimen
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 679/23, de autoria do vereador Pedro Patrus)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 679/23, de autoria do vereador Pedro Patrus)*
 

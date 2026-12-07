@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11743.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11743/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc50191faf615ca006d"
 sha256_fonte: "241cb138b4c25c0852377d652e6210e6e0332b7dc201553102726c4c193d44e2"
-sha256_texto: "6a77b8ccda35360fcec4515dc8e4f64c7e705f2ed2c75add1849bb1ac14ed0fd"
+sha256_texto: "2fd7dc23536df118b3dc5271525d2dd48e463bc2f0de0a91a61682dc09794c53"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.743, de 13 de setembro de 2024
 
-LEI Nº 11.743, DE 13 DE SETEMBRO DE 2024
+**LEI Nº 11.743, DE 13 DE SETEMBRO DE 2024**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-AR:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-AR**:
 
 “Art. 65-AR - O Dia Municipal do Agente Comunitário de Saúde, do Agente de Combate a Endemias e do Agente Sanitário, constante no Anexo I desta lei, observará o disposto neste artigo.
 
@@ -35,11 +35,13 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **§ 3º** - VETADO”.
 
-**Art. 2º** - A letra J do Anexo I da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - **A letra J do Anexo I da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I J - Dias comemorativos de outubro:
+“ANEXO I
 
-|DATA |COMEMORAÇÃO | |4/10 |Dia Municipal do Agente Comunitário de Saúde, do Agente de Combate a Endemias e do Agente | | |Sanitário |
+J - Dias comemorativos de outubro:
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>4/10</p>       </td>       <td>         <p>Dia Municipal do Agente Comunitário de Saúde, do Agente de Combate a Endemias e do Agente Sanitário</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -47,7 +49,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 13 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
+
+Prefeito de Belo Horizonte
 
 (Originária do Projeto de Lei nº 924/24, de autoria do vereador Dr. Bruno Pedralva)
 

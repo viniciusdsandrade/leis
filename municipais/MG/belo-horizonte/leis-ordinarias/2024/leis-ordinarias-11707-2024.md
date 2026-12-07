@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11707.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11707/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690351dd801904766c7cd0049"
 sha256_fonte: "04cbe6361263337ed2bad348535c2d0cf8c73dfa33b079fc38eabb9e3792dc4e"
-sha256_texto: "c32c52dab7fa67b8940bf50493c18917aa8c05024afbf661f09e15eaf255bdb2"
+sha256_texto: "5259ddeedcc0dfdcd3ab4468e8ba62bdb8aec3e356c4b3d079bdea009ebc9a33"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.707, de 21 de junho de 2024
 
-LEI Nº 11.707, DE 21 DE JUNHO DE 2024
+**LEI Nº 11.707, DE 21 DE JUNHO DE 2024**
 
-Autoriza a desafetação da área que menciona.
+**Autoriza a desafetação da área que menciona.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 775/23, de autoria do vereador Jorge Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 775/23, de autoria do vereador Jorge Santos)*
 

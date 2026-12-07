@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11764.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11764/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769294aa9b01929a50baf20037"
 sha256_fonte: "97bb4669179ed34dc22574997e7d97fbdff71e6c0e5733773b42cf7a783a8fa5"
-sha256_texto: "b5467479aa2f326e1f5eb0b61872788c0622e81ee044013900de16293b3a3cd5"
+sha256_texto: "38f7a82100d04c61916c4246f8396c5a1362150120d602b746d674f0a4b1aec0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.764, de 16 de outubro de 2024
 
-LEI Nº 11.764, DE 16 DE OUTUBRO DE 2024
+**LEI Nº 11.764, DE 16 DE OUTUBRO DE 2024**
 
-Dá o nome de Alice Neves à Rua 4820, no Bairro Califórnia.
+**Dá o nome de Alice Neves à Rua 4820, no Bairro Califórnia.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 16 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 926/24, de autoria dos vereadores Bruno Miranda e Sérgio Fernando Pinho Tavares)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 926/24, de autoria dos vereadores Bruno Miranda e Sérgio Fernando Pinho Tavares)*
 

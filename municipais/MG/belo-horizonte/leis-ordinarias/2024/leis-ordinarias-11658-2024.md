@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11658.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11658/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e1919d4f800c8"
 sha256_fonte: "013624b5afce9fbfb7ae793fee3b5da7e488b39c7a11bc6cbc7a443309e8261d"
-sha256_texto: "448c697d674fc5c8147d6c75613e0c62ea06eb99893622fb793325a92420ddea"
+sha256_texto: "779edc28600286ad26ac4bca26b9f04a922e69c506a1c65b4f50484a30154e2f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.658, de 6 de março de 2024
 
-LEI Nº 11.658, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.658, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de Ney Francisco do Vale à Praça 4652, no Bairro Bernadete.
+**Dá o nome de Ney Francisco do Vale à Praça 4652, no Bairro Bernadete.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 728/23, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 728/23, de autoria do vereador Bruno Miranda)*
 

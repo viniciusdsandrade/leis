@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11737.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11737/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76914b093101919de2841f0128"
 sha256_fonte: "eb1ab861b3b4de6cc4d3009a1ba7ec4d5c43f799e49c10c10d8ac48e9a7fb656"
-sha256_texto: "cf8eecc8852de6eda4a33bae6b05fd49c7d71150dbb6b8978bd648fa47435448"
+sha256_texto: "5bdaa84ab77d2edf27ab9bcbdf56b1b401b921b84ee873e9590f2b5095ace066"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.737, de 28 de agosto de 2024
 
-LEI Nº 11.737, DE 28 DE AGOSTO DE 2024
+**LEI Nº 11.737, DE 28 DE AGOSTO DE 2024**
 
-Institui o Programa de Apoio à Vítima de Violência Doméstica.
+**Institui o Programa de Apoio à Vítima de Violência Doméstica.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,7 +49,9 @@ IV - a elaboração de um sistema de monitoramento para avaliar os resultados do
 
 Belo Horizonte, 28 de agosto de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 683/23, de autoria das vereadoras Cida Falabella, Fernanda Pereira Altoé, Flávia Borja, lza Lourença, Janaina Cardoso, Loíde Gonçalves, Marcela Trópia e Professora Marli)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 683/23, de autoria das vereadoras Cida Falabella, Fernanda Pereira Altoé, Flávia Borja, lza Lourença, Janaina Cardoso, Loíde Gonçalves, Marcela Trópia e Professora Marli)*
 

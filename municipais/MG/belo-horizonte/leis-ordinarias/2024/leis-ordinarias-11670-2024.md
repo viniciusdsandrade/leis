@@ -12,16 +12,18 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11670-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11670/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019be0503f9300b8"
 sha256_fonte: "b00805bcea5a951c782e6a0466654cc29f22a9d9176f4dbad0cc3e49bc04ac4e"
-sha256_texto: "0f0b517acc89aa4c986c76c95cbf44dde5543b48826b744f4661f3eb9e8365cf"
+sha256_texto: "39d6b65bf7a86ac214f66acbeea2181faa7f11ff83409e3314d8636228e8cc95"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.670, de 13 de março de 2024
 
-LEI Nº 11.670, DE 13 DE MARÇO DE 2024 REVOGADA PELA LEI Nº 11.965, DE 20/1/2026 (ART. 3º)
+**LEI Nº 11.670, DE 13 DE MARÇO DE 2024**
 
-Altera o nome do Parque Municipal Fazenda Lagoa do Nado, localizado no Bairro Itapoã.
+***REVOGADA PELA LEI Nº 11.965, DE 20/1/2026 (ART. 3º)***
+
+**Altera o nome do Parque Municipal Fazenda Lagoa do Nado, localizado no Bairro Itapoã.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 13 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 723/23, de autoria dos vereadores Ciro Pereira, Cleiton Xavier, Fernando Luiz, Gilson Guimarães, Irlan Melo, Jorge Santos e Ramon Bibiano da Casa de Apoio)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 723/23, de autoria dos vereadores Ciro Pereira, Cleiton Xavier, Fernando Luiz, Gilson Guimarães, Irlan Melo, Jorge Santos e Ramon Bibiano da Casa de Apoio)*
 

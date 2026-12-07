@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11661.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11661/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e1924f6f900d9"
 sha256_fonte: "48ac3c0990956a0cf390e873b02e8b947bf6fe3705014baf0d9f71481e8a94fd"
-sha256_texto: "aa49de165adf85343a4954ee40d2cd1b8e991197b4e8d8fb3d6ea546ee3cd065"
+sha256_texto: "198c65ea6df3dc3f74ae5c05f4aebe30c765619a0f60adda4ec7290f17b7ed19"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.661, de 6 de março de 2024
 
-LEI Nº 11.661, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.661, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de Antônio Ribeiro Romanelli à Praça 3682, no Bairro Tirol.
+**Dá o nome de Antônio Ribeiro Romanelli à Praça 3682, no Bairro Tirol.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 733/23, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 733/23, de autoria do vereador Bruno Miranda)*
 

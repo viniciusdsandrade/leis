@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11717.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11717/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a6ebd0c7008a"
 sha256_fonte: "650fb57d431e99ad691cf68a5e6ad0106428f3e49300a4cf042c4e04335791ee"
-sha256_texto: "5418525f0d9278774cc637417cee4139d5dd82243dc6f063134d0b9533d542bb"
+sha256_texto: "b20a6105dded236d6d9d6484e555f09cf154dfc194aeb05da5948d4189f787ee"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.717, de 11 de julho de 2024
 
-LEI Nº 11.717, DE 11 DE JULHO DE 2024
+**LEI Nº 11.717, DE 11 DE JULHO DE 2024**
 
-Acrescenta o parágrafo § 3º ao art. 227 da Lei nº 8.616/03, que contém o Código de Posturas do Município de Belo Horizonte.
+**Acrescenta o parágrafo § 3º ao art. 227 da Lei nº 8.616/03, que contém o Código de Posturas do Município de Belo Horizonte.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao art. 227 da Lei nº 8.616, de 14 de julho de 2003, o seguinte § 3º:
+**Art. 1º** - Fica acrescentado ao **art. 227 da Lei nº 8.616, de 14 de julho de 2003**, o seguinte **§ 3º**:
 
 “Art. 227 - [...]
 
@@ -35,7 +35,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 11 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 793/23, de autoria do vereador Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 793/23, de autoria do vereador Wanderley Porto)*
 

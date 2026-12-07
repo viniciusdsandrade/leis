@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11674.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11674/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e3c5873018e562c3b180080"
 sha256_fonte: "2245170cce4c33c2f2d806e3d479f4e1f903adbcd3b016dfdb4148f3ac0db0fe"
-sha256_texto: "2be02bd81ccebf11e9ef78e901b66188be3e5ebd2e73b750140d3806cba73ed2"
+sha256_texto: "b636bee6469f51a14e466302469ed4d81424fb64329f34867de0ae3db627fbfb"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.674, de 18 de março de 2024
 
-LEI Nº 11.674, DE 18 DE MARÇO DE 2024
+**LEI Nº 11.674, DE 18 DE MARÇO DE 2024**
 
-Dá o nome de João Bibiano Filho à Praça 5158, no Bairro Jardim Montanhês.
+**Dá o nome de João Bibiano Filho à Praça 5158, no Bairro Jardim Montanhês.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
@@ -31,7 +31,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 18 de março de 2024
 
-Gabriel Sousa Marques de Azevedo Presidente
+Gabriel Sousa Marques de Azevedo
 
-(Originária do Projeto de Lei nº 704/23, de autoria do vereador Ramon Bibiano da Casa de Apoio)
+Presidente
+
+*(Originária do Projeto de Lei nº 704/23, de autoria do vereador Ramon Bibiano da Casa de Apoio)*
 

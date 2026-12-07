@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11698.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11698/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768fefa4b4019001f3a6b70023"
 sha256_fonte: "105c33d94a2295e98f8bc3d13decf8d41b2f778badd912d6291873c427da7635"
-sha256_texto: "fdca2eb84c499d08b303d3a256c278490204519c964c1776574fee763b0c90c2"
+sha256_texto: "9066f75bd3c7abc51e1c2c07321382a6e22f36e5f3ee39020173231e5d08dcca"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.698, de 7 de junho de 2024
 
-LEI Nº 11.698, DE 7 DE JUNHO DE 2024
+**LEI Nº 11.698, DE 7 DE JUNHO DE 2024**
 
-Dispõe sobre acordo de parceria para pesquisa, desenvolvimento e inovação para realização de atividades conjuntas de pesquisa científica e tecnológica e de desenvolvimento de tecnologia, produto, serviço ou processo no Município.
+**Dispõe sobre acordo de parceria para pesquisa, desenvolvimento e inovação para realização de atividades conjuntas de pesquisa científica e tecnológica e de desenvolvimento de tecnologia, produto, serviço ou processo no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,9 @@ V - quando aplicável, o requerimento de transferência de dados pessoais consta
 
 **§ 1º** - O plano de trabalho constará como anexo do acordo de parceria e será parte integrante e indissociável deste, e somente poderá ser modificado segundo os critérios e a forma definidos em comum acordo entre os partícipes.
 
-**§ 2º** - O requerimento de transferência de dados pessoais constantes de bases de dados municipais a que se refere o inciso V do caput do art. 2º desta lei deverá mencionar, quando aplicável para finalidades pretendidas, a possibilidade de anonimização completa dos dados pessoais, nos termos da Lei Federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais - LGPD.
+**§ 2º** - O requerimento de transferência de dados pessoais constantes de bases de dados municipais a
+
+que se refere o inciso V do caput do art. 2º desta lei deverá mencionar, quando aplicável para finalidades pretendidas, a possibilidade de anonimização completa dos dados pessoais, nos termos da Lei Federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais - LGPD.
 
 **§ 3º** - Não sendo possível a anonimização completa de dados pessoais no requerimento de transferência de dados pessoais constantes de bases de dados municipais, deverão incluir-se as principais características do tratamento de dados a ser realizada, tais como os dados necessários, as finalidades para as quais o tratamento será realizado, as entidades públicas ou privadas com as quais os dados pessoais serão compartilhados, as medidas de segurança a serem empregadas, os riscos identificados e as medidas de transparência a serem adotadas pela Instituição Científica, Tecnológica e de Inovação - ICT - privada e demais agentes de tratamento que venham a ter acesso aos dados pessoais.
 
@@ -233,7 +235,9 @@ III - de lavagem ou ocultação de bens, direitos e valores.
 
 Belo Horizonte, 7 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 598/23, de autoria das vereadoras Marcela Trópia, Fernanda Pereira Altoé e Professora Marli, e dos vereadores Braulio Lara, Ciro Pereira, Professor Juliano Lopes e Rubão)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 598/23, de autoria das vereadoras Marcela Trópia, Fernanda Pereira Altoé e Professora Marli, e dos vereadores Braulio Lara, Ciro Pereira, Professor Juliano Lopes e Rubão)*
 

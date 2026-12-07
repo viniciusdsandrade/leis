@@ -12,28 +12,28 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11793.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11793/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e490194224cb539018c"
 sha256_fonte: "e6d2cd397f526ebda45abd9bed0f3ee3658c55e7ac4ce214bd98925748a40ae1"
-sha256_texto: "52e104002bd3ce33040eb561ca93778dd2304efecc156f2061293b1e1123f681"
+sha256_texto: "670706489d9662792b352843cc9f00d4263ee263f6bf045732691bea818779f0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.793, de 27 de dezembro de 2024
 
-LEI Nº 11.793, DE 27 DE DEZEMBRO DE 2024
+**LEI Nº 11.793, DE 27 DE DEZEMBRO DE 2024**
 
-Institui a Política Municipal de Enfrentamento à Emergência Climática.
+**Institui a Política Municipal de Enfrentamento à Emergência Climática.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 **Art. 1º** - Fica instituída a Política Municipal de Enfrentamento à Emergência Climática, que orientará a elaboração de planos, programas, projetos e ações relacionados direta ou indiretamente aos desafios gerados pelo aumento global da temperatura e à promoção do desenvolvimento territorial resiliente ao clima e de baixo carbono.
 
 **Parágrafo único** - Entende-se por emergência climática a urgência em mobilizar soluções e transformações frente ao cenário de intensificação das mudanças climáticas que têm ocasionado maior frequência de eventos extremos e seus efeitos adversos.
 
-#### CAPÍTULO II DOS CONCEITOS, DOS PRINCÍPIOS, DOS OBJETIVOS E DAS DIRETRIZES
+#### CAPÍTULO II — DOS CONCEITOS, DOS PRINCÍPIOS, DOS OBJETIVOS E DAS DIRETRIZES
 
-##### Seção I Dos Conceitos
+##### Seção I — Dos Conceitos
 
 **Art. 2º** - Para os fins desta lei, considera-se:
 
@@ -81,7 +81,7 @@ XXI - sustentabilidade: relação equilibrada com o ambiente em sua totalidade, 
 
 XXII - vulnerabilidade: grau de suscetibilidade e incapacidade de um sistema, em função de sua sensibilidade, capacidade de adaptação e do caráter, magnitude e taxa de mudança e variação do clima a que está exposto, de lidar com os efeitos adversos das mudanças do clima.
 
-##### Seção II Dos Princípios
+##### Seção II — Dos Princípios
 
 **Art. 3º** - A Política Municipal de Enfrentamento à Emergência Climática tem como princípios:
 
@@ -97,7 +97,7 @@ V - a sustentabilidade e o desenvolvimento socialmente justo como condições pa
 
 VI - a prevenção e a precaução.
 
-##### Seção III Dos Objetivos
+##### Seção III — Dos Objetivos
 
 **Art. 4º** - São objetivos da Política Municipal de Enfrentamento à Emergência Climática:
 
@@ -121,7 +121,7 @@ IX - articular com coerência as diferentes iniciativas governamentais desenvolv
 
 X - promover a cooperação subnacional, nacional e internacional entre as esferas do poder público, setores produtivos público e privado e demais segmentos sociais, voltada para mitigação e adaptação às mudanças climáticas.
 
-##### Seção IV Das Diretrizes
+##### Seção IV — Das Diretrizes
 
 **Art. 5º** - A Política Municipal de Enfrentamento à Emergência Climática tem como diretrizes:
 
@@ -153,7 +153,7 @@ XIII - a potencialização da discussão dos efeitos da emergência climática;
 
 XIV - a integração das ações promovidas por entidades públicas e privadas nas ações de âmbito municipal para o enfrentamento das alterações climáticas.
 
-#### CAPÍTULO III DAS ESTRATÉGIAS DE MITIGAÇÃO E ADAPTAÇÃO ÀS MUDANÇAS CLIMÁTICAS
+#### CAPÍTULO III — DAS ESTRATÉGIAS DE MITIGAÇÃO E ADAPTAÇÃO ÀS MUDANÇAS CLIMÁTICAS
 
 **Art. 6º** - O Poder Executivo, baseado nos princípios da justiça climática e da proteção aos direitos fundamentais, utilizará as seguintes estratégias de mitigação e adaptação às mudanças climáticas:
 
@@ -201,9 +201,9 @@ XXI - promoção de educação climática com ampla abrangência na sociedade e 
 
 XXII - preservação ambiental dos remanescentes de biomas nativos no Município.
 
-#### CAPÍTULO IV DA GESTÃO, DOS INSTRUMENTOS INSTITUCIONAIS E DAS METAS
+#### CAPÍTULO IV — DA GESTÃO, DOS INSTRUMENTOS INSTITUCIONAIS E DAS METAS
 
-##### Seção I Da Gestão
+##### Seção I — Da Gestão
 
 **Art. 7º** - A Política Municipal de Enfrentamento à Emergência Climática será coordenada pela Secretaria Municipal de Meio Ambiente - SMMA, mediante amplo processo participativo e integrado.
 
@@ -215,7 +215,7 @@ XXII - preservação ambiental dos remanescentes de biomas nativos no Município
 
 **§ 3º** - Os membros do Comclima-BH deverão promover a divulgação dos instrumentos desta política pública e o engajamento das instituições que representam nas ações que envolvam a disponibilização de dados, bem como incorporar as premissas climáticas nas políticas setoriais ou empresariais desenvolvidas pelas entidades de origem.
 
-##### Seção II Dos Instrumentos Institucionais
+##### Seção II — Dos Instrumentos Institucionais
 
 **Art. 9º** - Consideram-se instrumentos institucionais da Política Municipal de Enfrentamento à Emergência Climática, sob coordenação e articulação do Poder Executivo municipal:
 
@@ -231,7 +231,7 @@ V - o Sistema de Monitoramento Climático e Hidrológico: possibilita ações pr
 
 VI - a Conferência Municipal do Clima: realizada quadrienalmente, com ampla divulgação e participação de delegados representantes dos setores com assento no Comclima-BH.
 
-##### Seção III Das Metas
+##### Seção III — Das Metas
 
 **Art. 10** - Fica estabelecida como meta a redução de 100% (cem por cento), até 2050, das emissões líquidas de dióxido de carbono equivalente - CO2e.
 
@@ -247,13 +247,15 @@ II - 100% (cem por cento) das emissões de CO2 oriundas da frota de ônibus do s
 
 **Parágrafo único** - As emissões totais das frotas no ano de 2019 serão a referência para o acompanhamento da meta estabelecida no caput deste artigo.
 
-#### CAPÍTULO V DISPOSIÇÕES FINAIS
+#### CAPÍTULO V — DISPOSIÇÕES FINAIS
 
 **Art. 12** - Esta lei entra em vigor na data de sua publicação.
 
 Belo Horizonte, 27 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 915/24, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 915/24, de autoria do Executivo)*
 

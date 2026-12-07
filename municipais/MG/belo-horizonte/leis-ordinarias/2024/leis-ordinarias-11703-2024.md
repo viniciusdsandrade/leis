@@ -12,26 +12,26 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11703.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11703/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690351dd801904748de570036"
 sha256_fonte: "85c14256cd6509b7cdc729e0e7dfb3ef8714e4acdb3557052adb53dfb256eb94"
-sha256_texto: "6bbe957f25237025f638e841fc51ef2dc0a20b83539944b856e693e0e3073fb0"
+sha256_texto: "ba189d0f7ffff19fb98308fe14a26a1ad11b7a06024a2ba0ec190489c0f5651f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.703, de 21 de junho de 2024
 
-LEI Nº 11.703, DE 21 DE JUNHO DE 2024
+**LEI Nº 11.703, DE 21 DE JUNHO DE 2024**
 
-Institui o Programa Municipal da Pessoa com Câncer e dá outras providências.
+**Institui o Programa Municipal da Pessoa com Câncer e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** - Fica instituído o Programa Municipal da Pessoa com Câncer, destinado a assegurar e a promover o acesso ao tratamento adequado e ao exercício dos direitos e das liberdades fundamentais da pessoa com câncer.
 
 **Parágrafo único** - Esta lei estabelece princípios e objetivos essenciais à proteção dos direitos da pessoa com câncer e à efetivação de políticas públicas de prevenção e combate ao câncer, com base na Lei Federal nº 14.238, de 19 de novembro de 2021.
 
-#### CAPÍTULO II DOS PRINCÍPIOS E OBJETIVOS
+#### CAPÍTULO II — DOS PRINCÍPIOS E OBJETIVOS
 
 **Art. 2º** - São princípios do Programa Municipal da Pessoa com Câncer:
 
@@ -99,7 +99,7 @@ XIX - estimular a expansão contínua, sustentável e responsável da rede de at
 
 XX - estimular a humanização do tratamento, prestando atenção diferenciada ao paciente e à sua família.
 
-#### CAPÍTULO III DISPOSIÇÕES FINAIS
+#### CAPÍTULO III — DISPOSIÇÕES FINAIS
 
 **Art. 4º** - O poder público municipal poderá regulamentar esta lei.
 
@@ -107,7 +107,9 @@ XX - estimular a humanização do tratamento, prestando atenção diferenciada a
 
 Belo Horizonte, 21 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 532/23, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 532/23, de autoria do vereador Fernando Luiz)*
 

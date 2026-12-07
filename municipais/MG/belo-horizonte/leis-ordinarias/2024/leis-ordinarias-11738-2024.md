@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11738.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11738/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76914b09310191a302d8fe0168"
 sha256_fonte: "d2a3cb6b5c6e5df9f83df07e3b35f9630a39a0a2628238e6ef1c223f99b81c6d"
-sha256_texto: "48fc91045353839e8033ab84f706b514bd00b0760e421fde405538b497ec126e"
+sha256_texto: "c1f235b618a20cbc6f443a07fe6922b99a7522ec5056f0b4d7d1401d4c8b75db"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.738, de 29 de agosto de 2024
 
-LEI Nº 11.738, DE 29 DE AGOSTO DE 2024
+**LEI Nº 11.738, DE 29 DE AGOSTO DE 2024**
 
-Altera a Lei nº 8.565/03, que “Dispõe sobre o controle da população de cães e gatos e dá outras providências”.
+**Altera a Lei nº 8.565/03, que “Dispõe sobre o controle da população de cães e gatos e dá outras providências”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ficam acrescentados ao art. 23 da Lei nº 8.565, de 13 de maio de 2003, os seguintes incisos VII e VIII:
+**Art. 1º** - Ficam acrescentados ao **art. 23 da Lei nº 8.565, de 13 de maio de 2003**, os seguintes **incisos VII e VIII**:
 
 “Art. 23 - [...]
 
@@ -37,7 +37,9 @@ VIII - cuja posse seja de pessoa que tenha sofrido a pena administrativa de perd
 
 Belo Horizonte, 29 de agosto de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 800/23, de autoria dos vereadores Wanderley Porto e Juninho Los Hermanos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 800/23, de autoria dos vereadores Wanderley Porto e Juninho Los Hermanos)*
 

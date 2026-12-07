@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11748.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11748/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc501920513285c00c0"
 sha256_fonte: "3a4ab52cce72a0eb66b98b5096827f730231025434a9617d1451542a9cef12a8"
-sha256_texto: "806d8412465508c406e99ecc859be553347b281b74b0995720427e402e92d26d"
+sha256_texto: "2b76616119a9bacb4bfb083e57a0dd6d5a8ceb67107c1b6d2716776fca93c88e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.748, de 17 de setembro de 2024
 
-LEI Nº 11.748, DE 17 DE SETEMBRO DE 2024
+**LEI Nº 11.748, DE 17 DE SETEMBRO DE 2024**
 
-Proíbe o uso de abraçadeira de nylon em procedimento cirúrgico veterinário realizado no Município.
+**Proíbe o uso de abraçadeira de *nylon* em procedimento cirúrgico veterinário realizado no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica proibido o uso de abraçadeira de nylon em procedimento cirúrgico veterinário realizado no Município.
+**Art. 1º** - Fica proibido o uso de abraçadeira de *nylon* em procedimento cirúrgico veterinário realizado no Município.
 
 **Art. 2º** - O descumprimento do disposto no art. 1º desta lei sujeita o infrator às seguintes sanções:
 
@@ -51,7 +51,9 @@ III - VETADO
 
 Belo Horizonte, 17 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 816/23, de autoria da vereadora Janaina Cardoso)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 816/23, de autoria da vereadora Janaina Cardoso)*
 

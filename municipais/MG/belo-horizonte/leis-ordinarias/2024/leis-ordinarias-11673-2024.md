@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11673-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11673/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019be04b6c6f00b5"
 sha256_fonte: "00c037a3aef4048d8bb1aa57c4912b3ef7299029782ff6ec3fcece05c8c3f7da"
-sha256_texto: "2af52ae96874c7c1d3d04559110ec982528af06f9c5e6554032d63683e027cf3"
+sha256_texto: "7f152c22748bf73fc0b524a3b0a46d9c07de5e3d655f2d814284062d966ed145"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.673, de 13 de março de 2024
 
-LEI Nº 11.673, DE 13 DE MARÇO DE 2024
+**LEI Nº 11.673, DE 13 DE MARÇO DE 2024**
 
-Consolida a legislação que institui os parques públicos do Município.
+**Consolida a legislação que institui os parques públicos do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -183,7 +183,9 @@ LXXVI - o Parque José Dazinho Pimenta, também conhecido como Parque Cenáculo,
 
 LXXVII - o Parque José Lopes dos Reis, também conhecido como Parque Baleares, localizado na Rua Albânia, 17, Bairro Europa.
 
-LXXVIII - o Parque Municipal Fazenda Lagoa do Nado, localizado na Rua Desembargador Lincoln Prates, 240, Bairro Itapoã. Inciso LXXVIII acrescentado pela Lei nº 11.965, de 20/1/2026 (Art. 2º)
+LXXVIII - o Parque Municipal Fazenda Lagoa do Nado, localizado na Rua Desembargador Lincoln Prates, 240, Bairro Itapoã.
+
+***Inciso LXXVIII acrescentado pela Lei nº 11.965, de 20/1/2026 (Art. 2º)***
 
 **Parágrafo único** - VETADO
 
@@ -197,7 +199,9 @@ LXXVIII - o Parque Municipal Fazenda Lagoa do Nado, localizado na Rua Desembarga
 
 Belo Horizonte, 13 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 651/23, de autoria das vereadoras Cida Falabella, Iza Lourença, Janaina Cardoso, Marcela Trópia, Marilda Portela e Professora Marli, e dos vereadores Marcos Crispim, Professor Juliano Lopes, Ramon Bibiano da Casa de Apoio, Rubão e Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 651/23, de autoria das vereadoras Cida Falabella, Iza Lourença, Janaina Cardoso, Marcela Trópia, Marilda Portela e Professora Marli, e dos vereadores Marcos Crispim, Professor Juliano Lopes, Ramon Bibiano da Casa de Apoio, Rubão e Wanderley Porto)*
 

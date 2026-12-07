@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11778.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11778/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76933f120301936306660f003c"
 sha256_fonte: "5dd01f38f32044a905204a27154642fd3e0d0ba68f62def89150d3e53e39c918"
-sha256_texto: "7b3102ff5bb12ac4bbd473dcc0da23c718a592329d5a695b992dda3b0901e0ee"
+sha256_texto: "b5df74fa31d2ce7951db2b6637e074e88998ef18dcee8b746f9cc79398bf57b2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.778, de 21 de novembro de 2024
 
-LEI Nº 11.778, DE 21 DE NOVEMBRO DE 2024
+**LEI Nº 11.778, DE 21 DE NOVEMBRO DE 2024**
 
-Autoriza o Executivo a contratar operações de crédito com o BNDES ou com outra instituição financeira e dá outras providências.
+**Autoriza o Executivo a contratar operações de crédito com o BNDES ou com outra instituição financeira e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +45,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de novembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 900/24, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 900/24, de autoria do Executivo)*
 

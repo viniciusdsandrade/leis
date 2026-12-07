@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11711.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11711/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a1c77a420047"
 sha256_fonte: "32aed5dd9717f8447268de56ce5a9a03ba7aff2fba0f33299488bf895d7f71df"
-sha256_texto: "7b99ba2e69c170f8daf118d4dc90d4cbf45217d0c7d371558c3e74a6e2778dde"
+sha256_texto: "2f78a67d93216634d16cf96bd5537d25dd185fb18e97eff8ab6b89e145c8a36d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.711, de 10 de julho de 2024
 
-LEI Nº 11.711, DE 10 DE JULHO DE 2024
+**LEI Nº 11.711, DE 10 DE JULHO DE 2024**
 
-Dispõe sobre a desafetação da área pública que menciona e autoriza sua alienação.
+**Dispõe sobre a desafetação da área pública que menciona e autoriza sua alienação.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 6º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, tendo sido rejeitado o Veto Total oposto pelo Excelentíssimo Senhor Prefeito à Proposição de Lei nº 49/24, promulga a seguinte lei:
 
@@ -33,7 +33,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 10 de julho de 2024
 
-Gabriel Sousa Marques de Azevedo Presidente
+Gabriel Sousa Marques de Azevedo
 
-(Originária do Projeto de Lei nº 678/23, de autoria do vereador Ciro Pereira)
+Presidente
+
+*(Originária do Projeto de Lei nº 678/23, de autoria do vereador Ciro Pereira)*
 

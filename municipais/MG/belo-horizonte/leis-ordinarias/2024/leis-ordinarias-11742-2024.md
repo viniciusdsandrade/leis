@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11742.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11742/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc50191fac3e4be0066"
 sha256_fonte: "43bbe638b4ddd06353fe0fa8c28207fa19f0499da9cadc9ed76cba3679c4eedb"
-sha256_texto: "9a6c55a3368992131153c3ad10c4da35a30c6a118b5cd0f8ecd3c7c53f45bb2c"
+sha256_texto: "902018641fd16462889a1fa0edb16df39d1a7e9c70bab2c7c712e6822f54d7db"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.742, de 13 de setembro de 2024
 
-LEI Nº 11.742, DE 13 DE SETEMBRO DE 2024
+**LEI Nº 11.742, DE 13 DE SETEMBRO DE 2024**
 
-Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual de 2025 e dá outras providências.
+**Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual de 2025 e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÃO PRELIMINAR
+#### CAPÍTULO I — DISPOSIÇÃO PRELIMINAR
 
 **Art. 1º** - Ficam estabelecidas, em cumprimento ao disposto no art. 131 da Lei Orgânica do Município de Belo Horizonte - LOMBH, na Lei Federal nº 4.320, de 17 de março de 1964, e na Lei Complementar Federal nº 101, de 4 de maio de 2000, as diretrizes para a elaboração do orçamento do Município para o exercício de 2025, compreendendo:
 
@@ -41,7 +41,7 @@ V - disposições sobre alterações da legislação tributária do Município;
 
 VI - disposições finais.
 
-#### CAPÍTULO II DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL
+#### CAPÍTULO II — DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL
 
 **Art. 2º** - As prioridades e metas da administração pública municipal para o exercício de 2025, conforme o art. 127 da LOMBH, respeitadas as disposições constitucionais e legais, correspondem, para o Poder Executivo, às metas relativas ao exercício de 2025 definidas e constantes no Plano Plurianual de Ação Governamental - PPAG - para o período 2022-2025 e sua revisão para 2025, e serão adequadas às condições de implementação e gerenciamento dos projetos estratégicos, que terão precedência na alocação de recursos na Lei do Orçamento Anual - LOA - de 2025, bem como na sua execução, não se constituindo, entretanto, em limite à programação de despesas, observando-se as seguintes diretrizes gerais, destacadas por Área de Resultado:
 
@@ -97,7 +97,21 @@ x) promoção e divulgação de plataforma digital para agendamento, acompanhame
 
 y) promoção de ações de apoio a pacientes com doenças crônicas, como diabetes e hipertensão, incluindo orientação nutricional e prática de atividades físicas;
 
-z) adoção de medidas para garantir a melhoria contínua da infraestrutura das UBSs, incluindo a ampliação de suas instalações e a compra de novos equipamentos; aa) adoção de medidas para contratação e capacitação de equipes multiprofissionais, incluindo nutricionistas, fisioterapeutas, terapeutas ocupacionais e assistentes sociais, para atendimento integral dos pacientes; bb) adoção de medidas para incentivar a pesquisa e a inovação em saúde, promovendo parcerias com universidades e institutos de pesquisa, para desenvolver novas tecnologias e tratamentos; cc) intensificação do mutirão oftalmológico nas escolas, garantindo a realização contínua de exames de visão, tratamentos preventivos e curativos e a distribuição de óculos para estudantes que necessitem; dd) promoção de ações que promovam a saúde auditiva nas escolas e unidades de saúde, garantindo a realização de exames auditivos, tratamentos preventivos e curativos e a entrega de aparelhos auditivos para estudantes e população que necessitem; ee) implementação de serviços de telemedicina para ampliar o acesso aos cuidados de saúde; ff) promoção de ações que promovam a saúde bucal nas escolas e unidades de saúde, garantindo acesso a tratamentos odontológicos preventivos e curativos; gg) promoção de ações de proteção à saúde mental para estudantes, com a presença de psicólogos e assistentes sociais nas escolas municipais;
+z) adoção de medidas para garantir a melhoria contínua da infraestrutura das UBSs, incluindo a ampliação de suas instalações e a compra de novos equipamentos;
+
+aa) adoção de medidas para contratação e capacitação de equipes multiprofissionais, incluindo nutricionistas, fisioterapeutas, terapeutas ocupacionais e assistentes sociais, para atendimento integral dos pacientes;
+
+bb) adoção de medidas para incentivar a pesquisa e a inovação em saúde, promovendo parcerias com universidades e institutos de pesquisa, para desenvolver novas tecnologias e tratamentos;
+
+cc) intensificação do mutirão oftalmológico nas escolas, garantindo a realização contínua de exames de visão, tratamentos preventivos e curativos e a distribuição de óculos para estudantes que necessitem;
+
+dd) promoção de ações que promovam a saúde auditiva nas escolas e unidades de saúde, garantindo a realização de exames auditivos, tratamentos preventivos e curativos e a entrega de aparelhos auditivos para estudantes e população que necessitem;
+
+ee) implementação de serviços de telemedicina para ampliar o acesso aos cuidados de saúde;
+
+ff) promoção de ações que promovam a saúde bucal nas escolas e unidades de saúde, garantindo acesso a tratamentos odontológicos preventivos e curativos;
+
+gg) promoção de ações de proteção à saúde mental para estudantes, com a presença de psicólogos e assistentes sociais nas escolas municipais;
 
 II - Área de Resultado Educação:
 
@@ -143,7 +157,7 @@ t) fortalecimento das ações para combater a evasão escolar, com estratégias 
 
 u) promoção de ações para fortalecimento da educação socioemocional, visando ao desenvolvimento das habilidades emocionais e sociais dos estudantes;
 
-v) ampliação da utilização de tecnologias educacionais inovadoras, como plataforma de ensino online, aplicativos educativos e ferramentas de aprendizado interativo;
+v) ampliação da utilização de tecnologias educacionais inovadoras, como plataforma de ensino *online*, aplicativos educativos e ferramentas de aprendizado interativo;
 
 w) garantia de acesso à tecnologia e à internet para todos os alunos da RME, promovendo a inclusão digital e a igualdade de oportunidades;
 
@@ -151,7 +165,9 @@ x) adoção de estratégias para aproveitamento do espaço escolar pela comunida
 
 y) fortalecimento das parcerias com universidades e faculdades para a realização de projetos e atividades extracurriculares que complementem o currículo escolar;
 
-z) implementação de estratégias que possibilitem a presença de psicólogos e assistentes sociais nas escolas, para oferecer apoio psicológico e social aos estudantes e às suas famílias; aa) promoção de ações para a formação continuada dos professores, garantindo a atualização constante dos conhecimentos e das práticas pedagógicas;
+z) implementação de estratégias que possibilitem a presença de psicólogos e assistentes sociais nas escolas, para oferecer apoio psicológico e social aos estudantes e às suas famílias;
+
+aa) promoção de ações para a formação continuada dos professores, garantindo a atualização constante dos conhecimentos e das práticas pedagógicas;
 
 III - Área de Resultado Segurança:
 
@@ -177,7 +193,7 @@ j) manutenção e ampliação do programa de videomonitoramento da cidade em via
 
 k) fortalecimento de ações para instalação de câmeras de vigilância em pontos estratégicos do Município, integradas a um centro de monitoramento, para aumentar a segurança pública e a capacidade de resposta a incidentes;
 
-l) fortalecimento de ações que promovam a adoção de tecnologias inovadoras, como drones e aplicativos de segurança, para monitoramento e resposta rápida a crimes e emergências;
+l) fortalecimento de ações que promovam a adoção de tecnologias inovadoras, como *drones* e aplicativos de segurança, para monitoramento e resposta rápida a crimes e emergências;
 
 m) zelo pela saúde mental dos agentes de segurança pública, promovendo acompanhamento especializado quando necessário e mantendo programa permanente de acompanhamento psicológico;
 
@@ -289,11 +305,11 @@ p) adoção de postura preventiva para impedir a deterioração dos pontos turí
 
 q) estímulo ao desenvolvimento de aplicativos e plataformas digitais para promover o turismo no Município, oferecendo informações sobre pontos turísticos, eventos e serviços;
 
-r) viabilização de espaços de coworking públicos em diferentes regiões do Município, facilitando o trabalho de micro e pequenos empresários, freelancers e empreendedores;
+r) viabilização de espaços de *coworking* públicos em diferentes regiões do Município, facilitando o trabalho de micro e pequenos empresários, *freelancers* e empreendedores;
 
 s) ampliação das estratégias para aumentar os investimentos em infraestrutura turística, como melhoria de acesso a pontos turísticos, sinalização adequada e criação de centros de atendimento ao turista;
 
-t) fortalecimento das políticas de estímulo à inovação e ao desenvolvimento de startups, com foco em tecnologias emergentes e soluções inovadoras para solução de problemas urbanos;
+t) fortalecimento das políticas de estímulo à inovação e ao desenvolvimento de *startups*, com foco em tecnologias emergentes e soluções inovadoras para solução de problemas urbanos;
 
 u) fortalecimento de parcerias com universidades e instituições educacionais para desenvolver programas de pesquisa e inovação em setores estratégicos;
 
@@ -369,7 +385,7 @@ s) mapeamento detalhado das áreas que apresentam risco geológico de deslizamen
 
 t) estímulos e incentivos à promoção de medidas que busquem a implantação de sistemas de reaproveitamento e de reutilização de água;
 
-u) investimento em containers de coleta seletiva subterrâneos;
+u) investimento em *containers* de coleta seletiva subterrâneos;
 
 v) estímulo ao uso de tecnologias verdes e práticas sustentáveis em construções e reformas;
 
@@ -457,7 +473,7 @@ o) viabilização da criação de laboratórios de inovação dentro da administ
 
 p) promoção de ações que assegurem a ampliação da transparência, da produção e da disseminação de informações em linguagem cidadã e da execução das metas financeiras e físicas das leis orçamentárias.
 
-#### CAPÍTULO III DA ORGANIZAÇÃO E DA ESTRUTURA DOS ORÇAMENTOS
+#### CAPÍTULO III — DA ORGANIZAÇÃO E DA ESTRUTURA DOS ORÇAMENTOS
 
 **Art. 3º** - Para os efeitos desta lei, entende-se por:
 
@@ -555,13 +571,13 @@ XV - demonstrativo com as obras aprovadas pelo OP que compõem o valor mínimo p
 
 XVI - discriminação da receita e da despesa de forma a evidenciar a política econômica e financeira e o programa de trabalho do governo, obedecidos os princípios de unidade, universalidade e anualidade.
 
-**§ 1º** - O demonstrativo de aplicação de recursos públicos na manutenção e no desenvolvimento do ensino de que trata o inciso X do caput deste artigo apresentará a despesa discriminada por função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa e modalidade de aplicação.
+**§ 1º** - O demonstrativo de aplicação de recursos públicos na manutenção e no desenvolvimento do ensino de que trata o inciso X do *caput* deste artigo apresentará a despesa discriminada por função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa e modalidade de aplicação.
 
 **§ 2º** - O PLOA, seus anexos e suas alterações serão disponibilizados em meio eletrônico, inclusive em banco de dados, quando for o caso.
 
-#### CAPÍTULO IV DAS DIRETRIZES PARA A ELABORAÇÃO E PARA A EXECUÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
+#### CAPÍTULO IV — DAS DIRETRIZES PARA A ELABORAÇÃO E PARA A EXECUÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
 
-##### Seção I Das Diretrizes Gerais
+##### Seção I — Das Diretrizes Gerais
 
 **Art. 8º** - A LOA para o exercício de 2025, que compreende o Orçamento Fiscal, o Orçamento da Seguridade Social e o Orçamento de Investimento das Empresas controladas pelo Município, será elaborada conforme as diretrizes, os objetivos e as metas estabelecidas na revisão do PPAG 2022-2025 para o ano de 2025 e nesta lei, observadas as normas da Lei Federal nº 4.320/64 e da Lei Complementar Federal nº 101/00.
 
@@ -585,11 +601,11 @@ VI - Relatório de Execução do OP em suas diversas modalidades, contendo a rel
 
 VII - Relatório de Execução das Despesas por Regional, contendo despesas previstas e executadas, discriminadas conforme o parágrafo único, além do valor total por regional;
 
-VIII - Relatório de Execução de Emendas Parlamentares, contendo, no mínimo, nome do vereador autor, número da emenda, objeto da emenda, órgão executor, valor da emenda em reais e status de execução da emenda;
+VIII - Relatório de Execução de Emendas Parlamentares, contendo, no mínimo, nome do vereador autor, número da emenda, objeto da emenda, órgão executor, valor da emenda em reais e *status* de execução da emenda;
 
 IX - Relatório de Operação de Crédito estimada, contratada e não contratada, com o número da lei que autorizou o empréstimo, o órgão financiador, o valor estimado para o exercício de 2025, o valor de contrapartidas detalhado por fonte de recursos, o objeto, a etapa executada e o valor correspondente.
 
-**Parágrafo único** - As despesas a que se referem os incisos I, III, IV, V, VI e VII do caput deste artigo serão discriminadas por órgão, unidade orçamentária, função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento, esfera orçamentária e fonte de recurso.
+**Parágrafo único** - As despesas a que se referem os incisos I, III, IV, V, VI e VII do *caput* deste artigo serão discriminadas por órgão, unidade orçamentária, função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento, esfera orçamentária e fonte de recurso.
 
 **Art. 11** - A CMBH, com base nos princípios de transparência e publicidade, publicará relatórios de execução orçamentária e de gestão fiscal de seu orçamento, conforme estabelece o art. 9º desta lei.
 
@@ -621,7 +637,7 @@ e) outras atividades realizadas no respectivo quadrimestre.
 
 **Art. 14** - Além de observar as demais diretrizes estabelecidas nesta lei, a alocação de recursos na LOA e em seus créditos adicionais será feita de forma a propiciar o controle dos custos de ações e a avaliação dos resultados de programas de governo.
 
-**Parágrafo único** - O controle de custos de que trata o caput deste artigo será orientado para o estabelecimento da relação entre a despesa pública e o resultado obtido, de forma a priorizar a análise da eficiência na alocação dos recursos, permitindo o acompanhamento das gestões orçamentária, financeira e patrimonial.
+**Parágrafo único** - O controle de custos de que trata o *caput* deste artigo será orientado para o estabelecimento da relação entre a despesa pública e o resultado obtido, de forma a priorizar a análise da eficiência na alocação dos recursos, permitindo o acompanhamento das gestões orçamentária, financeira e patrimonial.
 
 **Art. 15** - A avaliação dos programas municipais definidos na LOA será realizada periodicamente por meio do comparativo das metas físicas e financeiras planejadas e executadas, com base nos principais indicadores de políticas públicas.
 
@@ -631,9 +647,9 @@ I - elaboração de metodologia de acompanhamento e avaliação dos benefícios 
 
 II - designação dos órgãos responsáveis pela supervisão, pelo acompanhamento e pela avaliação dos resultados alcançados.
 
-**§ 2º** - O resultado da avaliação de que trata o caput deste artigo será disponibilizado em linguagem clara e compreensível ao cidadão em meio eletrônico, inclusive em banco de dados.
+**§ 2º** - O resultado da avaliação de que trata o *caput* deste artigo será disponibilizado em linguagem clara e compreensível ao cidadão em meio eletrônico, inclusive em banco de dados.
 
-**§ 3º** - O Poder Executivo apresentará o resultado da avaliação de que trata o caput deste artigo com um comparativo das metas físicas e financeiras planejadas e executadas, nas audiências públicas de prestação de contas realizadas quadrimestralmente pela Comissão de Orçamento e Finanças Públicas da CMBH.
+**§ 3º** - O Poder Executivo apresentará o resultado da avaliação de que trata o *caput* deste artigo com um comparativo das metas físicas e financeiras planejadas e executadas, nas audiências públicas de prestação de contas realizadas quadrimestralmente pela Comissão de Orçamento e Finanças Públicas da CMBH.
 
 **§ 4º** – VETADO
 
@@ -669,7 +685,7 @@ IV - na hipótese de descumprimento do percentual mínimo de aplicação dos rec
 
 V - na hipótese de manutenção do descumprimento dos percentuais a que se refere o inciso IV deste parágrafo, todas as emendas individuais do parlamentar serão desconsideradas para fins de apuração do cumprimento das regras estabelecidas na LOMBH referentes à obrigatoriedade de execução das emendas individuais;
 
-VI - o valor das emendas individuais por autor corresponderá a 1/41 (um quarenta e um avos) do montante previsto no caput deste artigo e servirá como base para apuração do cumprimento dos percentuais a que se referem os incisos IV e V deste parágrafo;
+VI - o valor das emendas individuais por autor corresponderá a 1/41 (um quarenta e um avos) do montante previsto no *caput* deste artigo e servirá como base para apuração do cumprimento dos percentuais a que se referem os incisos IV e V deste parágrafo;
 
 VII - na hipótese de o remanejamento previsto no inciso I deste parágrafo ser de ordem orçamentária e não depender da aprovação do projeto de lei a que se refere o inciso III deste parágrafo, o Poder Executivo publicará decreto de suplementação em atendimento à correção necessária para viabilização daquelas programações;
 
@@ -723,7 +739,7 @@ XIV - impedimentos cujo prazo para superação inviabilize o empenho ou o pagame
 
 **§ 6º** - Os impedimentos de ordem técnica de que trata este artigo serão apurados pelos gestores responsáveis pela execução das respectivas programações orçamentárias nos órgãos setoriais e nas unidades orçamentárias e comporão relatório a ser formalmente comunicado pelo Poder Executivo.
 
-**§ 7º** - A parcela da Reserva de Recursos a que se refere o caput deste artigo que não for utilizada pelos parlamentares para indicação de emendas individuais durante o processo de tramitação da LOA de 2025 poderá ser utilizada pelo Poder Executivo como fonte de recursos para abertura de créditos adicionais.
+**§ 7º** - A parcela da Reserva de Recursos a que se refere o *caput* deste artigo que não for utilizada pelos parlamentares para indicação de emendas individuais durante o processo de tramitação da LOA de 2025 poderá ser utilizada pelo Poder Executivo como fonte de recursos para abertura de créditos adicionais.
 
 **§ 8º** - As entidades privadas eventualmente indicadas como beneficiadas deverão, para fins de operacionalização das emendas individuais de execução obrigatória a elas destinadas, apresentar plano de trabalho, sujeito à avaliação técnica do Poder Executivo, que deverá conter:
 
@@ -741,7 +757,7 @@ III - informações de conta corrente específica.
 
 **Art. 23** - A CMBH encaminhará ao Poder Executivo sua proposta orçamentária para 2025, para inserção no PLOA, até o último dia útil do mês de julho de 2024, observado o disposto nesta lei.
 
-##### Seção II Da Execução e das Alterações da Lei do Orçamento Anual
+##### Seção II — Da Execução e das Alterações da Lei do Orçamento Anual
 
 **Art. 24** - O Poder Executivo poderá, mediante instrumento jurídico específico, fazer transferências, nos termos do disposto no art. 25 da Lei Complementar Federal nº 101/00, observado o interesse do Município.
 
@@ -751,13 +767,13 @@ III - informações de conta corrente específica.
 
 **Art. 27** - No prazo previsto no art. 26 desta lei, o Poder Executivo publicará as receitas previstas, desdobradas em metas bimestrais, com as medidas de combate à evasão e à sonegação, bem como com as quantidades e os valores das ações ajuizadas para a cobrança da dívida ativa e o montante dos créditos tributários passíveis de cobrança administrativa, nos termos do art. 13 da Lei Complementar Federal nº 101/00.
 
-**Parágrafo único** - Os dados a que se refere o caput deste artigo serão atualizados a cada quadrimestre e publicados no Portal da Transparência.
+**Parágrafo único** - Os dados a que se refere o *caput* deste artigo serão atualizados a cada quadrimestre e publicados no Portal da Transparência.
 
 **Art. 28** - Os critérios e a forma de limitação de empenho de que trata a alínea “b” do inciso I do art. 4º da Lei Complementar Federal nº 101/00 serão processados mediante os seguintes procedimentos operacional e contábil:
 
 I - revisão física e financeira contratual, adequando-se aos limites definidos por órgãos responsáveis pela política econômica e financeira do Município, formalizadas pelo respectivo aditamento contratual;
 
-II - contingenciamento do saldo da nota de empenho a liquidar, ajustando-se à revisão contratual determinada no inciso I do caput deste artigo.
+II - contingenciamento do saldo da nota de empenho a liquidar, ajustando-se à revisão contratual determinada no inciso I do *caput* deste artigo.
 
 **Art. 29** - O critério para limitação dos valores financeiros da CMBH de que trata o § 3º do art. 9º da Lei Complementar Federal nº 10100 levará em consideração as medidas contingenciadoras do Poder Executivo constantes nesta lei.
 
@@ -789,7 +805,7 @@ VIII - despesas com o Programa de Formação do Patrimônio do Servidor Público
 
 **Art. 31** - O Poder Executivo poderá, mediante autorização legislativa, transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadas na LOA de 2025 e em créditos adicionais, em decorrência da extinção, da transformação, da transferência, da incorporação, da criação ou do desmembramento de órgãos e entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, conforme definida no art. 5º desta lei, assim como as diretrizes, os objetivos e as metas estabelecidas nesta lei.
 
-**Parágrafo único** - A transposição, o remanejamento e a transferência a que se refere o caput deste artigo não poderão resultar em alteração dos valores das programações aprovadas na LOA de 2025, podendo haver adequação das classificações institucional, funcional, programática e econômica ao novo órgão.
+**Parágrafo único** - A transposição, o remanejamento e a transferência a que se refere o *caput* deste artigo não poderão resultar em alteração dos valores das programações aprovadas na LOA de 2025, podendo haver adequação das classificações institucional, funcional, programática e econômica ao novo órgão.
 
 **Art. 32** - As alterações decorrentes da abertura e da reabertura de créditos adicionais integrarão os quadros de detalhamento de despesa.
 
@@ -811,7 +827,7 @@ IV - orçamento final ajustado da dotação após as alterações decorrentes do
 
 I - cópia com inteiro teor do contrato;
 
-II - relatório contendo as seguintes informações dos contratos previstos no inciso I do caput deste artigo:
+II - relatório contendo as seguintes informações dos contratos previstos no inciso I do *caput* deste artigo:
 
 a) credor;
 
@@ -825,7 +841,7 @@ e) cronograma de desembolso;
 
 f) lei autorizativa;
 
-III - relatórios contendo as seguintes informações da dívida prevista no caput e por contrato previsto nos incisos I e II do caput deste artigo:
+III - relatórios contendo as seguintes informações da dívida prevista no *caput* e por contrato previsto nos incisos I e II do *caput* deste artigo:
 
 a) saldo anterior;
 
@@ -839,7 +855,7 @@ e) saldo final.
 
 **Art. 37** - Na hipótese de substituição do SOF por outro sistema de acompanhamento da gestão orçamentária e financeira, qualquer alteração na estrutura de discriminação da despesa respeitará o disposto no art. 5º desta lei e as dotações orçamentárias aprovadas na LOA de 2025.
 
-##### Seção III Do Controle e da Transparência
+##### Seção III — Do Controle e da Transparência
 
 **Art. 38** - Para fins de transparência da gestão fiscal e em observância ao princípio da publicidade, o Poder Executivo tornará disponíveis no Portal da Transparência da PBH, sem prejuízo das informações que lá constam, informações de interesse público relativas a:
 
@@ -923,7 +939,7 @@ d) dados gerais de acompanhamento de programas, ações, projetos e obras.
 
 **Parágrafo único** - VETADO
 
-#### CAPÍTULO V DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL E COM ENCARGOS SOCIAIS
+#### CAPÍTULO V — DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL E COM ENCARGOS SOCIAIS
 
 **Art. 39** - Para fins de atendimento ao disposto nos incisos I e II do § 1º do art. 169 da Constituição Federal, ficam autorizados para o exercício de 2025, de acordo com os limites estabelecidos na Emenda Constitucional nº 58, de 23 de setembro de 2009, e na Lei Complementar Federal nº 101/00:
 
@@ -939,9 +955,9 @@ IV - a criação de abono para despesas extraordinárias de deslocamento por mot
 
 **Art. 40** - O disposto no § 1º do art. 18 da Lei Complementar Federal nº 101/00 aplica-se exclusivamente para fins de cálculo do limite da despesa total com pessoal, independentemente da legalidade ou da validade dos contratos.
 
-**Parágrafo único** - Considera-se como substituição de servidores e empregados públicos, para efeito do disposto no caput deste artigo, os contratos de terceirização relativos à execução de atividades que sejam inerentes a categorias funcionais existentes, abrangidas por planos de cargos do quadro de pessoal do órgão ou da entidade, salvo expressa disposição legal em contrário.
+**Parágrafo único** - Considera-se como substituição de servidores e empregados públicos, para efeito do disposto no *caput* deste artigo, os contratos de terceirização relativos à execução de atividades que sejam inerentes a categorias funcionais existentes, abrangidas por planos de cargos do quadro de pessoal do órgão ou da entidade, salvo expressa disposição legal em contrário.
 
-**Art. 41** - Os poderes Executivo e Legislativo disponibilizarão e manterão atualizada, nos respectivos sítios na internet, no Portal Transparência ou equivalente, preferencialmente no link destinado à divulgação de informações sobre recursos humanos, em formato de dados abertos, tabela por órgão, autarquia, fundação e empresa estatal dependente, com os quantitativos, por níveis e o total geral, de:
+**Art. 41** - Os poderes Executivo e Legislativo disponibilizarão e manterão atualizada, nos respectivos sítios na internet, no Portal Transparência ou equivalente, preferencialmente no *link* destinado à divulgação de informações sobre recursos humanos, em formato de dados abertos, tabela por órgão, autarquia, fundação e empresa estatal dependente, com os quantitativos, por níveis e o total geral, de:
 
 I - cargos efetivos vagos ou ocupados por servidores estáveis ou não estáveis, agrupados por nível e denominação;
 
@@ -949,17 +965,17 @@ II - cargos em comissão e funções de confiança vagos ou ocupados por servido
 
 III - pessoal contratado por tempo determinado.
 
-#### CAPÍTULO VI DAS TRANSFERÊNCIAS PARA AS ORGANIZAÇÕES DA SOCIEDADE CIVIL
+#### CAPÍTULO VI — DAS TRANSFERÊNCIAS PARA AS ORGANIZAÇÕES DA SOCIEDADE CIVIL
 
 **Art. 42** - A transferência de recursos a título de parcerias voluntárias para as OSCs atenderá as entidades privadas sem fins lucrativos que contemplem os requisitos legais de idoneidade e regularidade documental, que desenvolvam, em regime de mútua cooperação, atividades ou projetos para a consecução de finalidades de interesse público, observadas as diretrizes e legislações específicas de cada política pública setorial.
 
-**§ 1º** - Para celebração das parcerias de que trata o caput deste artigo, serão obedecidas as disposições legais vigentes à época da assinatura do instrumento jurídico.
+**§ 1º** - Para celebração das parcerias de que trata o *caput* deste artigo, serão obedecidas as disposições legais vigentes à época da assinatura do instrumento jurídico.
 
 **§ 2º** - Quando se tratar de termos de fomento e colaboração, serão observadas a Lei Federal nº 13.019, de 31 de julho de 2014, e as respectivas resoluções e demais legislações que regem a matéria.
 
 **§ 3º** - Quando se tratar de termos de parcerias a serem firmados com as Organizações da Sociedade Civil de Interesse Público - Oscips, serão observados a Lei Federal nº 9.790, de 23 de março de 1999, e o Decreto Federal nº 3.100, de 30 de junho de 1999, observando-se, no que couber, as disposições das instruções normativas do TCEMG relativas à matéria.
 
-#### CAPÍTULO VII DAS DISPOSIÇÕES SOBRE ALTERAÇÕES DA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO
+#### CAPÍTULO VII — DAS DISPOSIÇÕES SOBRE ALTERAÇÕES DA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO
 
 **Art. 43** - Poderão ser apresentados à CMBH projetos de lei sobre matéria tributária pertinente, visando ao seu aperfeiçoamento, à adequação a normas constitucionais e ao ajustamento a leis complementares e resoluções federais, tendo como diretrizes o interesse público, a isonomia, a capacidade econômica do contribuinte, a equidade e a justa distribuição de renda na perspectiva da justiça tributária, observando:
 
@@ -987,7 +1003,7 @@ XI - a concessão, a revisão ou o cancelamento de benefícios fiscais, com base
 
 XII - a ampla defesa e o contraditório no âmbito dos processos tributários administrativos, bem como o julgamento equânime considerando o sistema de precedentes correlato ao tema sob exame.
 
-#### CAPÍTULO VIII DISPOSIÇÕES FINAIS
+#### CAPÍTULO VIII — DISPOSIÇÕES FINAIS
 
 **Art. 44** - Os projetos de lei de concessão de anistia, remissão, subsídio, crédito presumido, concessão de isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo que impliquem redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado, atenderão ao interesse público e ao disposto no art. 14 da Lei Complementar Federal n° 101/00, devendo ser instruídos com:
 
@@ -1019,11 +1035,11 @@ IV - promover as medidas necessárias para ajustar os dispêndios ao efetivo com
 
 V - designar órgãos centrais para movimentar dotações comuns atribuídas às diversas unidades orçamentárias e unidades administrativas regionalizadas.
 
-**Parágrafo único** - A abertura de crédito suplementar a que se refere o inciso I do caput deste artigo deverá trazer limites específicos para as movimentações orçamentárias que envolvam a CMBH, o grupo de natureza de despesa Pessoal e Encargos Sociais, código 01, e o Fundo Municipal de Saúde.
+**Parágrafo único** - A abertura de crédito suplementar a que se refere o inciso I do *caput* deste artigo deverá trazer limites específicos para as movimentações orçamentárias que envolvam a CMBH, o grupo de natureza de despesa Pessoal e Encargos Sociais, código 01, e o Fundo Municipal de Saúde.
 
 **Art. 48** - A abertura de crédito suplementar proveniente do superávit financeiro apurado no balanço patrimonial do exercício de 2024 não será considerada para fins de limite de movimentações orçamentárias a que se refere o inciso I do art. 47 desta lei, tendo em vista que as receitas previstas na LOA seguem o regime de caixa e, portanto, não incluem eventuais recursos arrecadados em exercícios anteriores.
 
-**Parágrafo único** - Em atendimento ao inciso VII do caput do art. 167 da Constituição Federal, a abertura de crédito suplementar a que se refere o caput deste artigo limitar-se-á aos valores apurados no balanço patrimonial do exercício de 2024.
+**Parágrafo único** - Em atendimento ao inciso VII do *caput* do art. 167 da Constituição Federal, a abertura de crédito suplementar a que se refere o *caput* deste artigo limitar-se-á aos valores apurados no balanço patrimonial do exercício de 2024.
 
 **Art. 49** - Não poderão ser apresentadas emendas ao PLOA que aumentem o valor de dotações orçamentárias com recursos provenientes de:
 
@@ -1085,7 +1101,9 @@ II - Anexo II - Dos Riscos Fiscais.
 
 Belo Horizonte, 13 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
+
+Prefeito de Belo Horizonte
 
 (Originária do Projeto de Lei nº 917/24, de autoria do Executivo)
 

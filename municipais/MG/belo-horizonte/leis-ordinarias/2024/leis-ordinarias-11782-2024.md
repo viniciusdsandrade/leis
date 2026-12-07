@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11782.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11782/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693724f64019387065bc70047"
 sha256_fonte: "08a154a42b3e43b40ffd53fb6ffa3fc15a71e8a423135e5596b33ffac3ef8fc1"
-sha256_texto: "dde647e63adc1d2297efad77c00770d086c14b059c127604297f4d1da6b324aa"
+sha256_texto: "afd24b83dfe31058f76f4d1ef9c944c1114dc4d2ceaecb28bc57f5ee6c91d41d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.782, de 29 de novembro de 2024
 
-LEI Nº 11.782, DE 29 DE NOVEMBRO DE 2024
+**LEI Nº 11.782, DE 29 DE NOVEMBRO DE 2024**
 
-Acrescenta o art. 12-A à Lei n° 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”, e dá outras providências.
+**Acrescenta o art. 12-A à Lei n° 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”, e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado à Lei nº 11.416, de 3 de outubro de 2022, o seguinte art. 12-A:
+**Art. 1º** - Fica acrescentado à **Lei nº 11.416, de 3 de outubro de 2022**, o seguinte **art. 12-A**:
 
 “Art. 12-A - É obrigatório disponibilizar em hospital, pronto-socorro, posto de atendimento ambulatorial e outras unidades de saúde públicas e privadas, no mínimo, 1 (uma) maca, 1 (uma) cadeira de rodas e 1 (uma) cama dimensionadas para atendimento exclusivo à pessoa obesa.”.
 
@@ -35,7 +35,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 29 de novembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 658/23, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 658/23, de autoria do vereador Fernando Luiz)*
 

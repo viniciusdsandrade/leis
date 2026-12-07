@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11671.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11671/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e3c5873018e3ca7a0f70008"
 sha256_fonte: "b40826d352096ace49c0578a45742a8af59100139704e1f30b0a09d499533cb6"
-sha256_texto: "217afb63a2037a82eb04a9d12fb2280ad488de2b5e73a8f9aa9bfe8efbdedc58"
+sha256_texto: "893589a403664b810ce77c8caf3ead622cd5fb85804bc35a09015b17c8f0d32c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.671, de 13 de março de 2024
 
-LEI Nº 11.671, DE 13 DE MARÇO DE 2024
+**LEI Nº 11.671, DE 13 DE MARÇO DE 2024**
 
-Dá nome à praça que menciona no Bairro Diamante.
+**Dá nome à praça que menciona no Bairro Diamante.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 13 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 702/23, de autoria do vereador Helinho da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 702/23, de autoria do vereador Helinho da Farmácia)*
 

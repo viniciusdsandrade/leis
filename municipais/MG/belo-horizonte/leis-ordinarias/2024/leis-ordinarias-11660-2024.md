@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11660.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11660/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e19211dd000d3"
 sha256_fonte: "a014486022551d7cb8f20f53ebcd044243da1c485ce493fbedc976178d05540b"
-sha256_texto: "bdc82d07c6e5a2fee6b41f1544fcbc2c1d207aa7b261422db3c6076b9d577c91"
+sha256_texto: "03d459d2dd437fb559fd8fb1320c2c0a18d414785a51cc177d60dad7e312a740"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.660, de 6 de março de 2024
 
-LEI Nº 11.660, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.660, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de Professor Tomaz Santos à Avenida 2429, no Bairro Lagoinha.
+**Dá o nome de Professor Tomaz Santos à Avenida 2429, no Bairro Lagoinha.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 730/23, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 730/23, de autoria do vereador Bruno Miranda)*
 

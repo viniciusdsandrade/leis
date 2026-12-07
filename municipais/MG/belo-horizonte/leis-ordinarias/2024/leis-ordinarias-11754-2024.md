@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11754.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11754/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769234fd17019247db36df006c"
 sha256_fonte: "4b138a85fe7e12ff078c1c0ab4c2ad56f79caaf24b7bfd60590e063063b71e2a"
-sha256_texto: "e1c92319d4a62747290286de446f45ee1970a9a2135e8495d63d84784718299e"
+sha256_texto: "7544e74e4c89c38c12b03ebab2b12fe00885b45bce7305344935a5f7d9a21bb4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.754, de 30 de setembro de 2024
 
-LEI Nº 11.754, DE 30 DE SETEMBRO DE 2024
+**LEI Nº 11.754, DE 30 DE SETEMBRO DE 2024**
 
-Institui o Programa Leandro Lo - Jiu-Jítsu na Escola.
+**Institui o Programa Leandro Lo - Jiu-Jítsu na Escola.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,9 @@ V - federação do esporte.
 
 Belo Horizonte, 30 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 855/24, de autoria do vereador César Gordin)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 855/24, de autoria do vereador César Gordin)*
 

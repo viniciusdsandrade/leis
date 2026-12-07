@@ -12,22 +12,28 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11680.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11680/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e74f885018eae0ba78e00f1"
 sha256_fonte: "8db6eb2ebfae526408560c14d4a578a6a7cc16ebc47778ba24824b517400ffa8"
-sha256_texto: "52e50961c588a40b7a0446d0808c8d909a25ec65d8d67d1263862e1512a6bbc2"
+sha256_texto: "1d18df33e7eda5680925ab11ba05b5be4b8592eb0e938fa55eaa7e40e4571291"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.680, de 4 de abril de 2024
 
-LEI Nº 11.680, DE 4 DE ABRIL DE 2024
+**LEI Nº 11.680, DE 4 DE ABRIL DE 2024**
 
-Altera a Lei Municipal nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei Municipal nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica instituído o feriado municipal do Dia da Consciência Negra, a ser comemorado anualmente no dia 20 de novembro, passando o Anexo V da Lei Municipal nº 11.397/22 a vigorar com o seguinte acréscimo:
+**Art. 1º** - Fica instituído o feriado municipal do Dia da Consciência Negra, a ser comemorado anualmente no dia 20 de novembro, passando **o Anexo V da Lei Municipal nº 11.397/22** a vigorar com **o seguinte acréscimo**:
 
-“FERIADO RELIGIOSO [...] FERIADO CIVIL |DATA |COMEMORAÇÃO | |20 de novembro |Dia da Consciência Negra |
+“FERIADO RELIGIOSO
+
+[...]
+
+FERIADO CIVIL
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>20 de novembro</p>       </td>       <td>         <p>Dia da Consciência Negra</p>       </td>     </tr>   </tbody> </table>
 
 ”.”
 
@@ -35,7 +41,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 4 de abril de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 798/23, de autoria da vereadora Iza Lourença e do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 798/23, de autoria da vereadora Iza Lourença e do vereador Wagner Ferreira)*
 

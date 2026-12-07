@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11651.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11651/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768cb64008018cf89db20100f9"
 sha256_fonte: "ffcb6f436d6997247cbea02bd153621869c22ac99e396e9bd566db59dbc198b9"
-sha256_texto: "e5b181032dc47afa6363e164d75331fbadc76a7f6116f0ac30693c15cc6008d9"
+sha256_texto: "3c801367292b46ee3155707617e3c5750eeb405a8946a9ac07fadb368c8f341f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.651, de 10 de janeiro de 2024
 
-LEI Nº 11.651, DE 10 DE JANEIRO DE 2024
+**LEI Nº 11.651, DE 10 DE JANEIRO DE 2024**
 
-Dá o nome de Dona Duca ao Beco da Sopa, no Bairro Bernadete.
+**Dá o nome de Dona Duca ao Beco da Sopa, no Bairro Bernadete.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de janeiro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 692/23, de autoria do vereador Roberto da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 692/23, de autoria do vereador Roberto da Farmácia)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11682.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11682/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e74f885018eccff714e015a"
 sha256_fonte: "489211faee06511aa0bce5c626faecac4d848046c3b329ab60de240fc0d28192"
-sha256_texto: "de30668281c7fc27c7027ac391bae04ffbe58939d3a938deeeff618597b5e934"
+sha256_texto: "865d0860145562c80e3a2605815d4ec26ec1a00d38fc4a2a2d99013c72b34156"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.682, de 10 de abril de 2024
 
-LEI Nº 11.682, DE 10 DE ABRIL DE 2024
+**LEI Nº 11.682, DE 10 DE ABRIL DE 2024**
 
-Dá o nome de Padre Djalma Ferreira à Rua 3341, no Bairro Santa Rita.
+**Dá o nome de Padre Djalma Ferreira à Rua 3341, no Bairro Santa Rita.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de abril de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 754/23, de autoria do vereador Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 754/23, de autoria do vereador Wanderley Porto)*
 

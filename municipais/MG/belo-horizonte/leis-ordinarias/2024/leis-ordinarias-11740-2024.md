@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11740.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11740/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691b2137a0191b2493c2f0003"
 sha256_fonte: "6ccd5a6009bddf0e8c4f8a5ec002bb7abf80492f06be0c3f10c3b45b8b015434"
-sha256_texto: "d6a9cf9bd5f18e0868833b2ca19c52a944d1d16f2c94c6e77df3e652841b3c55"
+sha256_texto: "40703a9080f24e3138b9fc7c767c56c76299e3c9eead4c00c8730f78fa68c1af"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.740, de 30 de agosto de 2024
 
-LEI Nº 11.740, DE 30 DE AGOSTO DE 2024
+**LEI Nº 11.740, DE 30 DE AGOSTO DE 2024**
 
-Assegura à mulher o direito de ser acompanhada por pessoa de sua escolha em consultas e exames, inclusive ginecológicos, nos estabelecimentos públicos e privados de saúde do Município.
+**Assegura à mulher o direito de ser acompanhada por pessoa de sua escolha em consultas e exames, inclusive ginecológicos, nos estabelecimentos públicos e privados de saúde do Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -41,7 +41,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 30 de agosto de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 662/23, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 662/23, de autoria do vereador Irlan Melo)*
 

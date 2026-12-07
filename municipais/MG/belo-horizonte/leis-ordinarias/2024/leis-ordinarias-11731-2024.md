@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11731.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11731/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690eb973c01910358666e002a"
 sha256_fonte: "92268c560db6f8a44b1254bae4ca7fc1a0c85ead81adade19ddea3f58356f088"
-sha256_texto: "60b11320d9cf8a23263cf9b29b8097cfe567fbeb19366cac9980e5975d9b73c8"
+sha256_texto: "2469a0f116aa64e3b9e62744d85a3614c7d1951bf40112154a2eb962f00ccb29"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.731, de 29 de julho de 2024
 
-LEI Nº 11.731, DE 29 DE JULHO DE 2024
+**LEI Nº 11.731, DE 29 DE JULHO DE 2024**
 
-Torna de uso preferencial todos os assentos dos veículos do sistema de transporte público coletivo rodoviário do Município.
+**Torna de uso preferencial todos os assentos dos veículos do sistema de transporte público coletivo rodoviário do Município.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
@@ -41,7 +41,9 @@ III - pessoa com mobilidade reduzida, incluindo-se idoso, gestante, lactante, pe
 
 Belo Horizonte, 29 de julho de 2024
 
-Gabriel Sousa Marques de Azevedo Presidente
+Gabriel Sousa Marques de Azevedo
 
-(Originária do Projeto de Lei nº 607/23, de autoria do vereador Reinaldo Gomes Preto Sacolão)
+Presidente
+
+*(Originária do Projeto de Lei nº 607/23, de autoria do vereador Reinaldo Gomes Preto Sacolão)*
 
