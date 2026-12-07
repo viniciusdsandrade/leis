@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 07/12/2026 03:46:44 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 07/12/2026 04:04:14 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.557.690 documentos · 1.402.863 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
+**1.557.717 documentos · 1.402.890 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -332,11 +332,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-135.328 documentos · 122.347 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+135.355 documentos · 122.374 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 ### Legislação municipal
 
-135.328 documentos · 122.347 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+135.355 documentos · 122.374 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -344,7 +344,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Planos diretores | 11 | 5.571 | `municipais/*/*/plano-diretor` | portais municipais |
 | 🟦 | Códigos tributários municipais | 11 | 5.571 | `municipais/*/*/codigo-tributario` | portais municipais |
 | 🟦 | Códigos de obras, posturas e zoneamento | 11 | 16.000 | `municipais/*/*/codigos` | portais municipais |
-| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 59.568 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
+| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 59.595 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
 | — | Decretos legislativos municipais | 8.944 | desconhecida | `municipais/*/*/decretos-legislativos` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | — | Resoluções municipais | 4.037 | desconhecida | `municipais/*/*/resolucoes` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | 🟦 | Decretos municipais | 60.383 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |
