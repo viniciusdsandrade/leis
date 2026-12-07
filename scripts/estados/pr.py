@@ -19,7 +19,7 @@ que não estão no HTML. Sem `--anexos` ele fica retido. Com `--anexos`, cada ar
 (exibirAto.do?action=abrirAnexo&codArquivoAnexado=N, guardado em _indice/anexos) e entra no fim do texto pela camada
 textual do PDF, página por página, com a disposição das linhas preservada (pdf_texto_fiel), ou pelo texto do documento
 do Word ou do LibreOffice (word_fiel). O ato continua retido, com o motivo, quando um dos arquivos é de outro formato,
-traz imagem ou não tem camada textual.
+traz imagem (salvo a que o programa gerador carimba na página, ver DIMENSOES_DE_INTERFACE) ou não tem camada textual.
 Com `--anexos --anexo-pendente`, esse ato entra sem o arquivo que não dá transcrição fiel: o texto do ato e os anexos
 transcritos ficam como sempre, o arquivo de fora ganha uma seção que só o identifica (nome, código e SHA-256), o
 cabeçalho diz quais ficaram de fora (`anexos_nao_transcritos`) e o arquivo é anotado em estaduais/PR/
@@ -77,6 +77,13 @@ ANEXOS_NAO_COLETADOS = "anexos em PDF não coletados: o texto do ato ficaria inc
 SEM_TRANSCRICAO_FIEL = "anexo em PDF sem transcrição fiel: "
 NAO_E_PDF = "o arquivo não é PDF"
 ANEXO_VAZIO = "anexo vazio: a fonte respondeu sem conteúdo"
+# Imagem que o programa que gerou o PDF carimba em cada página e que não traz nada do ato. Ela vale como recurso de
+# interface só com as duas provas: as dimensões no inventário do pdfimages e o SHA-256 do PNG que ele extrai. Hoje é uma
+# só: o anúncio da versão de avaliação vencida do PDF Complete ("Your complimentary use period has ended. Thank you for
+# using PDF Complete."), no canto superior esquerdo das páginas (52 anexos de decretos de 2012, em 7/12/2026). O texto
+# que o anúncio cobre está na camada textual.
+DIMENSOES_DE_INTERFACE = {(1000, 350)}
+HASHES_DE_INTERFACE = {"c9857e8f59f80ab2bbca4b22fbffc16a4492018072c222f04e6b03036aef0f9e"}
 TABELA_DE_ANEXOS = re.compile(r'ANEXOS:\s*<table id="list_tabela"')
 LINHA_DE_ANEXO = re.compile(
     r"javascript:exibirAnexo\((\d+)\);.*?_labelArquivoAnexadoHtml\">(.*?)</div>.*?_observacao\">(.*?)</div>"
@@ -649,7 +656,8 @@ def transcrever_anexos(anexos, pendente=False):
                 falha = {"motivo": SEM_TRANSCRICAO_FIEL + NAO_E_PDF, "detalhe": detalhe, "codArquivoAnexado": cod}
         else:
             try:
-                conferir_visuais_pdf(bruto)  # qualquer imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
+                # qualquer outra imagem no PDF (quadro escaneado, mapa, brasão) pede conferência visual
+                conferir_visuais_pdf(bruto, DIMENSOES_DE_INTERFACE, HASHES_DE_INTERFACE)
                 legivel, fontes = completar_mapa(bruto)
                 transcricao, _ = extrair_camada_textual(legivel)
             except (ValueError, OSError, subprocess.SubprocessError) as e:
