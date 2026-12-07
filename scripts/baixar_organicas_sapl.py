@@ -626,7 +626,20 @@ def tipo_selecionado(descricao, modo, categorias):
     return modo == "legislacao" or cat[0] in ("lei-organica", "emendas-lei-organica")
 
 
-def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, siglas=(), categorias=None, ano_minimo=0):
+def tipos_da_coleta(tipos_reais, modo, categorias, siglas=(), ids=()):
+    """Os tipos do SAPL que a coleta pede: os municipais com categoria canônica e, se dados, só as siglas e os ids
+    pedidos. A sigla pode se repetir entre tipos (em Porto Alegre, DLE está em três); o id, não. O id pedido que fica
+    fora da seleção, por não existir, não ser municipal ou não ter categoria, interrompe a coleta do host."""
+    tipos = [t for t in tipos_reais if tipo_selecionado(t["descricao"], modo, categorias)
+             and (not siglas or t["sigla"] in siglas) and (not ids or t["id"] in ids)]
+    fora = sorted(set(ids) - {t["id"] for t in tipos})
+    if fora:
+        raise RuntimeError(f"tipos pedidos fora da seleção (inexistentes, não municipais ou sem categoria): {fora}")
+    return tipos
+
+
+def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, siglas=(), categorias=None, ano_minimo=0,
+             tipos_ids=()):
     ibge = json.loads((RAIZ / "_indice/ibge-municipios.json").read_text())
     registro_path = RAIZ / "_indice/organicas-sapl/municipios.json"
     registro = json.loads(registro_path.read_text()) if registro_path.exists() else {
@@ -664,17 +677,15 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
             registro[str(codigo)]["fontes"].setdefault(host, {"identidade": f"https://{host}/api/base/casalegislativa/",
                                                   "estado": "índice em processamento"})
             salvar_registro(registro_path, registro, codigo, host)
-            tipos = []
             tipos_reais = []
             page = 1
             while True:
                 d = api(f"norma/tiponormajuridica/?page_size=100&page={page}")
                 tipos_reais.extend(d["results"])
-                tipos += [t for t in d["results"] if tipo_selecionado(t["descricao"], modo, categorias)
-                          and (not siglas or t["sigla"] in siglas)]
                 if not d["pagination"].get("next_page"):
                     break
                 page += 1
+            tipos = tipos_da_coleta(tipos_reais, modo, categorias, siglas, tipos_ids)
             excluidos_esfera = [{"id": t["id"], "sigla": t.get("sigla"), "descricao": t["descricao"]}
                                 for t in tipos_reais if not esfera_municipal(t["descricao"])]
             print(host, "tipos municipais", [(t["id"], t.get("sigla"), t["descricao"]) for t in tipos], flush=True)
@@ -855,10 +866,13 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             raise RuntimeError("contagem do índice diverge do total oficial")
                         break
                     page += 1
-            parcial = bool(ano_filtro or siglas)
+            parcial = bool(ano_filtro or siglas or tipos_ids)
             nome_indice = "indice.json" if modo == "organicas" else "indice-legislacao.json"
             if parcial:
-                nome_indice = f"indice-legislacao-parcial-{'-'.join(sorted(siglas)) or 'todos'}-{ano_filtro or 'todos'}.json"
+                filtro_tipos = "-".join(sorted(siglas)) or "todos"
+                if tipos_ids:
+                    filtro_tipos += "-ids-" + "-".join(str(i) for i in sorted(tipos_ids))
+                nome_indice = f"indice-legislacao-parcial-{filtro_tipos}-{ano_filtro or 'todos'}.json"
             escrever(cache / nome_indice, json.dumps({"fonte": f"https://{host}/api/norma/normajuridica/",
                      "municipio": nome, "uf": uf, "codigo_ibge": codigo, "modo": modo, "tipos_reais": tipos_reais, "tipos": tipos,
                      "tipos_excluidos_esfera": excluidos_esfera, "filtro_esfera": "municipal",
@@ -866,6 +880,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
             presentes = {n["id"] for n in indice if "https://" + host + "/norma/" + str(n["id"]) in fontes_md}
             if parcial:
                 print(host, "IBGE", codigo, "PARCIAL", f"ano={ano_filtro or 'todos'} siglas={','.join(sorted(siglas)) or 'todas'}",
+                      f"ids={','.join(str(i) for i in sorted(tipos_ids)) or 'todos'}",
                       "novos", ok, "já existentes", pulado, "índice", len(indice), "com md", len(presentes), flush=True)
                 continue
             registro = json.loads(registro_path.read_text())
@@ -938,6 +953,8 @@ if __name__ == "__main__":
     ap.add_argument("--host", help="reexecuta uma fonte já identificada")
     ap.add_argument("--ano", type=int, help="processa só as normas deste ano (coleta em frações; não atualiza o registro de índice completo)")
     ap.add_argument("--siglas", default="", help="siglas de tipo do SAPL separadas por vírgula, p.ex. LEI,LC")
+    ap.add_argument("--tipos", default="", help="ids de tipo do SAPL separados por vírgula, p.ex. 5,3,6; a sigla pode se "
+                    "repetir entre tipos, o id não (coleta em frações; não atualiza o registro de índice completo)")
     ap.add_argument("--descobrir", metavar="HOST", help="valida um SAPL oficial e registra sua identidade IBGE")
     ap.add_argument("--categorias", help="filtra categorias canônicas, separadas por vírgula")
     ap.add_argument("--ano-minimo", type=int, default=0, help="não converte normas com ano de cadastro inferior")
@@ -971,5 +988,8 @@ if __name__ == "__main__":
     if a.host and not any(f[2] == a.host for f in fontes):
         ap.error("host não identificado; use --descobrir")
     categorias = [c.strip() for c in (a.categorias or "").split(",") if c.strip()]
+    if not re.fullmatch(r"(?:\d+(?:,\d+)*)?", a.tipos.replace(" ", "")):
+        ap.error("--tipos leva ids numéricos separados por vírgula, p.ex. 5,3,6")
+    tipos_ids = tuple(int(x) for x in a.tipos.replace(" ", "").split(",") if x)
     raise SystemExit(executar([f for f in fontes if not a.host or f[2] == a.host], a.rps, a.modo, a.max_documentos,
-                              a.ano, tuple(x for x in a.siglas.split(",") if x), categorias, a.ano_minimo))
+                              a.ano, tuple(x for x in a.siglas.split(",") if x), categorias, a.ano_minimo, tipos_ids))

@@ -1,9 +1,19 @@
 """Filtros de categoria/ano e texto oficial apontado na observação do SAPL."""
+import re
 import unittest
 
 from baixar_organicas_sapl import (
-    esfera_municipal, html_sem_imagens, https_mesmo_host, texto_integral_alternativo, tipo_selecionado,
+    esfera_municipal, html_sem_imagens, https_mesmo_host, texto_integral_alternativo, tipo_selecionado, tipos_da_coleta,
 )
+
+# Tipos como os do SAPL de Porto Alegre: a sigla DLE se repete, e o mesmo SAPL guarda tipos estaduais.
+TIPOS_POA = [{"id": 5, "sigla": "LEI", "descricao": "Lei municipal"},
+             {"id": 3, "sigla": "DEC", "descricao": "Decreto municipal"},
+             {"id": 4, "sigla": "DLE", "descricao": "Decreto Legislativo municipal"},
+             {"id": 164, "sigla": "DLE", "descricao": "Decreto-Lei municipal"},
+             {"id": 176, "sigla": "DLE", "descricao": "Decreto Legislativo estadual"},
+             {"id": 6, "sigla": "LC", "descricao": "Lei Complementar municipal"},
+             {"id": 90, "sigla": "LES", "descricao": "Lei estadual Sirel"}]
 
 
 class FiltrosSAPLTest(unittest.TestCase):
@@ -56,6 +66,20 @@ class FiltrosSAPLTest(unittest.TestCase):
         self.assertFalse(tipo_selecionado("Lei complementar estadual", "legislacao", None))
         self.assertFalse(tipo_selecionado("Decreto federal", "legislacao", ["decretos"]))
         self.assertTrue(tipo_selecionado("Decreto municipal", "legislacao", ["decretos"]))
+
+    def test_tipos_pelo_id_e_nao_pela_sigla(self):
+        ids = lambda tipos: [t["id"] for t in tipos]
+        self.assertEqual(ids(tipos_da_coleta(TIPOS_POA, "legislacao", None)), [5, 3, 4, 164, 6])
+        self.assertEqual(ids(tipos_da_coleta(TIPOS_POA, "legislacao", None, siglas=("DLE",))), [4, 164])
+        self.assertEqual(ids(tipos_da_coleta(TIPOS_POA, "legislacao", None, ids=(6, 5, 3))), [5, 3, 6])
+        self.assertEqual(ids(tipos_da_coleta(TIPOS_POA, "legislacao", ["decretos"], ids=(3,))), [3])
+
+    def test_id_pedido_fora_da_selecao_interrompe(self):
+        for pedidos, fora in (((5, 999), "[999]"), ((5, 90), "[90]"), ((5, 176), "[176]")):
+            with self.subTest(pedidos), self.assertRaisesRegex(RuntimeError, re.escape(fora)):
+                tipos_da_coleta(TIPOS_POA, "legislacao", None, ids=pedidos)
+        with self.assertRaisesRegex(RuntimeError, re.escape("[5]")):
+            tipos_da_coleta(TIPOS_POA, "legislacao", ["decretos"], ids=(3, 5))
 
 
 if __name__ == "__main__":
