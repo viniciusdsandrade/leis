@@ -3,8 +3,16 @@
 Em João Pessoa, o PDF impresso pelo "Microsoft: Print To PDF" desenha o texto como contorno, e o OCR da página inteira
 punha as linhas verticais do carimbo no meio dos parágrafos ("Realocação de CÍCERO DE LUCENA FILHO Dotações
 Orçamentárias", Lei 15.415/2024) e o lema do brasão ("INTREPIDA & ORIGIND") no começo de cada página.
+
+Nas leis dos anos 1990, o timbre é o da Câmara ("Casa de Napoleão Laureano"), e a epígrafe é um formulário com o número
+e a data datilografados nas lacunas, que o OCR só lê na ordem quando lê a página por linha, da esquerda para a direita
+(ocr.swift --linhas). O PDF com camada de texto traz o mesmo timbre.
+
+O texto recortado já vem sem o timbre e sem o rodapé, e nele o valor de uma célula de tabela que cai na borda de mais da
+metade das páginas não sai como rodapé repetido, nem o dia datilografado na lacuna da epígrafe como número de página.
 """
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -134,6 +142,68 @@ class TimbreSemFio(unittest.TestCase):
             self.assertEqual(comum.sem_timbre_repetido(texto, self.CHAVES), texto)
         self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + self.LEI, set()), self.TIMBRE + self.LEI)
 
+    def test_nome_da_casa_e_timbre(self):
+        # o timbre da Câmara numa lei de 1998, com a epígrafe do formulário lida por linha
+        timbre = ("TREPIDA AS ORIGINE\nESTADO DA PARAÍBA\nCÂMARA MUNICIPAL DE JOÃO PESSOA\n"
+                  "- Casa de Napoleão Laureano -\n")
+        lei = "LEI N.° 8.747_, DE 30 _DE DEZEMBRO DE 1998.\nAUTOR: VEREADOR RICARDO VIEIRA COUTINHO"
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(timbre + lei),
+                         (lei, {"estadodaparaiba", "camaramunicipaldejoaopessoa", "casadenapoleaolaureano"}))
+        self.assertTrue(comum._linha_de_timbre("Casa Napoleão Laureano"))
+        # "Casa" com dispositivo ou numa frase longa não é o nome da Casa
+        for ln in ("Casa da Lei Municipal", "Casa de apoio às famílias atingidas pelas chuvas de março"):
+            self.assertFalse(comum._linha_de_timbre(ln), ln)
+
+    def test_epigrafe_colada_pelo_ocr(self):
+        # 1998: o OCR cola o "LEI" ao "N.°", e a epígrafe ainda fecha o timbre da Câmara
+        timbre = "ESTADO DA PARAÍBA\nCÂMARA MUNICIPAL DE JOÃO PESSOA\n•\n- Casa de Napoleão Laureano -\n"
+        lei = "LEIN.° 8.748 _ DE 30 DE DEZEMBRO DE 1998.\nAUTOR: VEREADOR HUMBERTO TROCOLLI JÚNIOR"
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(timbre + lei)[0], lei)
+        # outra palavra começada por "LEIN" não é epígrafe: sem epígrafe, o texto fica
+        texto = timbre + "LEINE DA SILVA, MORADORA DO BAIRRO DOS ESTADOS\nArt. 1º Fica reconhecida."
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(texto), (texto, set()))
+
+    def test_ruido_entre_os_nomes_so_quando_a_primeira_pagina_tem(self):
+        # 2021: o logotipo põe "cidade que cuida" entre as linhas de nome, e o OCR lê cada página de um jeito
+        timbre = "JOÃO\nPESSOA\nPREFEITURA\ncidade que cuida\nGABINETE DO PREFEITO\n"
+        lei = "LEI COMPLEMENTAR N° 143, DE 07 DE DEZEMBRO DE 2021.\nPROMOVE ADEQUAÇÕES"
+        texto, chaves = comum.sem_timbre_antes_da_epigrafe(timbre + lei)
+        self.assertEqual((texto, chaves), (lei, {"prefeitura", "gabinetedoprefeito", comum.RUIDO_ENTRE_NOMES}))
+        resto = "VI - atuar nos processos perante o Tribunal de Contas"
+        self.assertEqual(comum.sem_timbre_repetido(timbre.replace("cidade", "cidado") + resto, chaves), resto)
+        # o ruído depois do último nome fica: o corte é no último nome
+        self.assertEqual(comum.sem_timbre_repetido(timbre + "CAPÍTULO VI\nArt. 10.", chaves), "CAPÍTULO VI\nArt. 10.")
+        # sem ruído entre os nomes na primeira página, o "ÓRGÃO" da tabela fecha o timbre, como antes
+        self.assertNotIn(comum.RUIDO_ENTRE_NOMES, self.CHAVES)
+        tabela = "ÓRGÃO\nGabinete do Prefeito\nSecretaria da Fazenda"
+        self.assertEqual(comum.sem_timbre_repetido("Estado da Paraíba\nPrefeitura Municipal de João Pessoa\n" + tabela,
+                                                   self.CHAVES), tabela)
+
+    def test_lema_e_slogan_de_2015(self):
+        # o lema do brasão e o slogan, na mesma altura, saem do OCR por linha como dois ruídos curtos
+        timbre = "PREFEITURA DE\nJOAO\nPESSOA\nTREPIDA A ORIGINE\nPRA VIVER MELHOR\nGABINETE DO PREFEITO\n"
+        lei = "LEI ORDINÁRIA N° 13.155, DE 30 DE DEZEMBRO DE 2015.\nINCLUI O CULTO ESPECIAL DE NATAL"
+        texto, chaves = comum.sem_timbre_antes_da_epigrafe(timbre + lei)
+        self.assertEqual((texto, chaves), (lei, {"prefeiturade", "gabinetedoprefeito", comum.RUIDO_ENTRE_NOMES}))
+        pagina = timbre.replace("TREPIDA A", "B") + "Art. 2º Esta Lei entra em vigor."
+        self.assertEqual(comum.sem_timbre_repetido(pagina, chaves), "Art. 2º Esta Lei entra em vigor.")
+
+
+class TimbreNaCamadaDeTexto(unittest.TestCase):
+    """O timbre da Câmara na camada de texto do PDF (Lei 10.703/2005) e o da Lei Orgânica, que não tem epígrafe."""
+
+    TIMBRE = "ESTADO DA PARAÍBA\nCâmara Municipal de João Pessoa\nCasa de Napoleão Laureano\n"
+    LEI = "LEI Nº 10.703, DE 30 DE DEZEMBRO DE 2005.\nDISPÕE SOBRE O PLANO PLURIANUAL DO MUNICÍPIO"
+
+    def test_sai_da_primeira_pagina_e_do_topo_das_outras(self):
+        texto = self.TIMBRE + self.LEI + "\f" + self.TIMBRE + "Art. 5º Esta Lei entra em vigor.\f"
+        self.assertEqual(comum.sem_timbre_na_camada_de_texto(texto),
+                         self.LEI + "\fArt. 5º Esta Lei entra em vigor.\f")
+
+    def test_sem_epigrafe_nada_muda(self):
+        texto = self.TIMBRE.replace("Casa de", "Casa") + "LEI ORGÂNICA\nDO MUNICÍPIO DE JOÃO PESSOA\f" + self.TIMBRE
+        self.assertEqual(comum.sem_timbre_na_camada_de_texto(texto), texto)
+
 
 class CarimboNoOCR(unittest.TestCase):
     def test_pedacos_do_carimbo_lidos_pelo_ocr(self):
@@ -147,12 +217,32 @@ class CarimboNoOCR(unittest.TestCase):
             self.assertFalse(comum.CARIMBO_1DOC_OCR.search(texto), texto)
 
 
+class OcrPorLinha(unittest.TestCase):
+    """O _ocr_de_png pede ao Vision a leitura por linha e não aceita calado o binário que não a conhece."""
+
+    def ler(self, linhas, returncode=0, stdout="LEI N.° 8.747, DE 30 DE DEZEMBRO DE 1998.\n".encode(), stderr=b""):
+        resposta = subprocess.CompletedProcess([], returncode, stdout, stderr)
+        with tempfile.NamedTemporaryFile() as binario, patch.object(comum, "OCR_BIN", binario.name), \
+                patch.object(comum.subprocess, "run", return_value=resposta) as run:
+            return comum._ocr_de_png("p1.png", linhas=linhas), run.call_args.args[0][1:]
+
+    def test_pede_a_leitura_por_linha(self):
+        self.assertEqual(self.ler(True), ("LEI N.° 8.747, DE 30 DE DEZEMBRO DE 1998.\n", ["--linhas", "p1.png"]))
+        self.assertEqual(self.ler(False)[1], ["p1.png"])
+
+    def test_binario_sem_a_opcao_recusa(self):
+        with self.assertRaisesRegex(RuntimeError, "documento não reconhecido.*recompile"):
+            self.ler(True, returncode=2, stdout=b"", stderr="documento não reconhecido\n".encode())
+        # sem a opção, o erro do OCR segue como antes: página vazia
+        self.assertEqual(self.ler(False, returncode=2, stdout=b"")[0], "")
+
+
 class OcrPdfRecortado(unittest.TestCase):
     """A ordem do recorte, com o pdftoppm e o OCR trocados por imagens sintéticas e textos prontos."""
 
     def rodar(self, pgm, ocr, carimbo_1doc=True, timbre=True, paginas=1):
         """`ocr`: o texto de cada recorte, pelo nome ("p2") ou pela primeira letra ("t", timbre; "p", página)."""
-        pedidos = []
+        pedidos, self.linhas = [], []
         with tempfile.TemporaryDirectory() as tmp:
             arquivo = os.path.join(tmp, "g.pgm")
             with open(arquivo, "wb") as f:
@@ -162,9 +252,13 @@ class OcrPdfRecortado(unittest.TestCase):
                 pedidos.append((nome, args))
                 return arquivo if nome.startswith("g") else nome
 
+            def ler(png, linhas=False):
+                self.linhas.append(linhas)
+                return ocr[png] if png in ocr else ocr[png[0]]
+
             with patch.object(comum, "numero_de_paginas", return_value=paginas), \
                     patch.object(comum, "_pagina_em_imagem", side_effect=imagem), \
-                    patch.object(comum, "_ocr_de_png", side_effect=lambda png: ocr[png] if png in ocr else ocr[png[0]]):
+                    patch.object(comum, "_ocr_de_png", side_effect=ler):
                 return comum.ocr_pdf_recortado(b"%PDF-1.4", carimbo_1doc=carimbo_1doc, timbre=timbre), pedidos
 
     @staticmethod
@@ -180,6 +274,8 @@ class OcrPdfRecortado(unittest.TestCase):
         self.assertEqual((texto, motivo), ("Art. 1º Fica autorizado.", None))
         self.assertEqual(self.recorte(pedidos, "p1"), {"-x": 0, "-y": 63 * 3, "-W": 361 * 3, "-H": (600 - 63) * 3})
         self.assertEqual(self.recorte(pedidos, "t1"), {"-x": 0, "-y": 0, "-W": 361 * 3, "-H": 62 * 3})
+        # o timbre e a página são lidos por linha
+        self.assertEqual(self.linhas, [True, True])
 
     def test_acima_do_fio_com_dispositivo_nao_e_timbre(self):
         # o fio de cima de uma tabela, com o título do anexo acima dele, não é timbre: a página é lida inteira
@@ -210,6 +306,38 @@ class OcrPdfRecortado(unittest.TestCase):
         (texto, motivo), _ = self.rodar(pgm, {"p": "Art. 1º Fica autorizado.\nvalidade das assinaturas\n"}, timbre=False)
         self.assertIsNone(texto)
         self.assertIn("sobrou parte do carimbo", motivo)
+
+
+class NumeroNaBorda(unittest.TestCase):
+    """O valor de 6.588.012,00 da Lei 15.416/2024 de João Pessoa, no fim da página 1 e no total do anexo: duas das três
+    páginas, como o rodapé repetido. O timbre que se repete em todas sai do mesmo jeito."""
+
+    PAGINAS = [
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nLEI Nº 15.416, DE 26 DE DEZEMBRO DE 2024.\n"
+        "Art. 1º Fica aberto crédito especial no valor de\nR$\n6.588.012,00",
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nArt. 2º Esta Lei entra em vigor na data de sua publicação.",
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nANEXO I\nSUBTOTAL\n6.588.012,00",
+    ]
+
+    def test_so_com_manter_numeros(self):
+        texto = "\f".join(self.PAGINAS)
+        for manter, vezes in ((False, 0), (True, 2)):
+            md = comum.texto_pdf_para_md(texto, manter_numeros=manter)
+            self.assertEqual((md.count("6.588.012,00"), "PREFEITURA" in md), (vezes, False), manter)
+        for numero in ("R$ 1.967.578,00", "04.122.5001.112587", "100,00"):
+            self.assertTrue(comum.NUMERO_SO.fullmatch(numero), numero)
+        self.assertFalse(comum.NUMERO_SO.fullmatch("Lei 15.416"))
+
+    def test_dia_sozinho_na_linha(self):
+        # 1990: o dia datilografado na lacuna sai sozinho na linha; o número de página fica na ponta da página
+        texto = ("LEI N° 6.603\n28\nDE Dezembro DE 1990.\nDenomina de rua ROSILDA GONDIM DA SILVA.\f"
+                 "2\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n3")
+        for manter in (False, True):
+            md = comum.texto_pdf_para_md(texto, manter_numeros=manter)
+            palavras = md.split()
+            self.assertEqual(("28" in palavras, "2" in palavras, "3" in palavras), (manter, False, False), manter)
+            # sem o dia, a linha vazia que fica no lugar dele parte a epígrafe em dois parágrafos
+            self.assertEqual("LEI N° 6.603 28 DE Dezembro DE 1990." in md, manter, manter)
 
 
 class DocumentoParaMd(unittest.TestCase):
@@ -244,6 +372,30 @@ class DocumentoParaMd(unittest.TestCase):
         corpo, motivo, chamadas = self.converter(self.CORPO + "a validade das assinaturas")
         self.assertEqual((chamadas, motivo), ([], None))
         self.assertIn("assinaturas", corpo)
+
+    def test_timbre_sai_da_camada_de_texto(self):
+        camada = TimbreNaCamadaDeTexto.TIMBRE + TimbreNaCamadaDeTexto.LEI + "\n" + self.CORPO
+        for timbre in (True, False):
+            with patch.object(comum, "extrair_texto", return_value=(None, camada)), \
+                    patch.object(comum, "pdf_escaneado", return_value=False):
+                corpo, motivo = comum.documento_para_md(b"%PDF-1.4 com texto", "https://x/a.pdf", timbre=timbre)
+            self.assertIsNone(motivo)
+            self.assertIn("10.703", corpo)
+            self.assertEqual("Napoleão" in corpo, not timbre, timbre)
+
+    def test_texto_do_ocr_nao_passa_pela_camada_de_texto(self):
+        with patch.object(comum, "sem_timbre_na_camada_de_texto") as camada:
+            self.converter(self.CORPO, timbre=True)
+        camada.assert_not_called()
+
+    def test_numero_na_borda_fica_so_no_texto_recortado(self):
+        texto = "\f".join(NumeroNaBorda.PAGINAS)
+        with patch.object(comum, "extrair_texto", return_value=(None, "")), \
+                patch.object(comum, "ocr_pdf_detalhado", return_value=(texto, "pagina")), \
+                patch.object(comum, "ocr_pdf_recortado", return_value=(texto, None)):
+            recortado, _ = comum.documento_para_md(b"%PDF-1.4 sem texto", "https://x/a.pdf", timbre=True)
+            inteiro, _ = comum.documento_para_md(b"%PDF-1.4 sem texto", "https://x/a.pdf")
+        self.assertEqual((recortado.count("6.588.012,00"), inteiro.count("6.588.012,00")), (2, 0))
 
     def test_recusa_do_recorte_recusa_o_documento(self):
         with patch.object(comum, "extrair_texto", return_value=(None, "")), \

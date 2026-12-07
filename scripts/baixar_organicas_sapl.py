@@ -92,6 +92,8 @@ HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br", "sapl.joaopessoa.pb.leg.br"}
 # SAPLs cujo PDF sem camada de texto traz em cada página um timbre fechado por um fio horizontal: em João Pessoa, o
 # brasão com o lema "INTREPIDA AB ORIGINE", que o OCR lê cada vez de um jeito ("INTREPIDA & ORIGIND") e por isso não
 # sai como cabeçalho repetido, e as linhas "PREFEITURA DE JOÃO PESSOA" e "Gabinete do Prefeito" (comum.ocr_pdf_recortado).
+# Também tira o timbre sem fio que vem antes da epígrafe, inclusive da camada de texto do PDF: nas leis até os anos
+# 2000, o da Câmara, "ESTADO DA PARAÍBA / Câmara Municipal de João Pessoa / Casa de Napoleão Laureano".
 HOSTS_TIMBRE_COM_FIO = {"sapl.joaopessoa.pb.leg.br"}
 # SAPLs em que o anexo tem de abrir com a epígrafe da própria norma: em Jarinu, as fichas importadas do acervo
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
@@ -185,7 +187,8 @@ def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=Fals
 
     `colunas`: OCR por coluna das páginas em duas colunas (livros de leis digitalizados em dupla).
     `carimbo_1doc`: tira o carimbo de assinatura da plataforma 1Doc (HOSTS_CARIMBO_1DOC).
-    `timbre`: no PDF sem camada de texto, lê cada página abaixo do fio do timbre (HOSTS_TIMBRE_COM_FIO)."""
+    `timbre`: no PDF sem camada de texto, lê cada página abaixo do fio do timbre (HOSTS_TIMBRE_COM_FIO); com ou sem
+    camada de texto, tira o timbre sem fio que vem antes da epígrafe."""
     cabeca = bruto.lstrip()[:15].lower()
     if url.lower().endswith((".html", ".htm")) or cabeca.startswith(b"<html") or cabeca.startswith(b"<!doctype"):
         html = html_sem_imagens(decodificar(bruto, content_type))

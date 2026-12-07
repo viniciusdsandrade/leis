@@ -358,28 +358,39 @@ EPIGRAFE_LINHA = re.compile(
 )
 
 
-def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None):
+# a linha só de número, com ou sem "R$": no OCR, cada célula de tabela sai numa linha, e o valor que cai na borda de
+# mais da metade das páginas ("6.588.012,00" no fim da página 1 e no total do anexo da Lei 15.416/2024 de João Pessoa)
+# sairia como rodapé repetido
+NUMERO_SO = re.compile(r"(?:R\$ ?)?\d[\d.,]*")
+
+
+def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=False):
     """Reconstrói parágrafos de texto extraído de PDF e marca artigos/títulos.
 
     Linha de borda que se repete em mais da metade das páginas é cabeçalho ou rodapé e sai. A epígrafe e as linhas que
     casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:", "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco
-    Central, por exemplo) ficam na primeira vez em que aparecem."""
+    Central, por exemplo) ficam na primeira vez em que aparecem. O número de até 3 algarismos sozinho na linha sai como
+    número de página. Com `manter_numeros`, a linha só de número (NUMERO_SO, o valor ou o código de uma célula de
+    tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai na primeira ou na última linha da página: no meio
+    dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603 / 28 / DE Dezembro DE 1990")."""
     # cabeçalhos/rodapés: linhas nas bordas que se repetem em mais da metade das páginas
     paginas = [p.split("\n") for p in texto.split("\f")]
     cheias = [p for p in paginas if any(x.strip() for x in p)]
-    bordas = []
+    bordas, pontas = [], []
     for p in paginas:
         idx = [i for i, x in enumerate(p) if x.strip()]
         bordas.append(set(idx[:topo] + idx[-pe:]))
+        pontas.append({idx[0], idx[-1]} if idx else set())
     repetidas = set()
     if len(cheias) >= 2:
         freq = collections.Counter(
             ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln
         )
-        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)}
+        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)
+                     and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
     # fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
     linhas, vistas = [], set()
-    for p, b in zip(paginas, bordas):
+    for p, b, pt in zip(paginas, bordas, pontas):
         for i, ln in enumerate(p):
             ln = re.sub(r"_{5,}|[-–—=]{8,}", " ", ln).strip()
             n = re.sub(r"\s+", " ", ln)
@@ -388,7 +399,7 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None):
                     vistas.add(n)
                 else:
                     ln = ""
-            elif re.fullmatch(r"\d{1,3}", ln):
+            elif re.fullmatch(r"\d{1,3}", ln) and (i in pt or not manter_numeros):
                 ln = ""
             linhas.append(ln)
     paras, atual = [], []
@@ -762,6 +773,8 @@ CARIMBO_1DOC_OCR = re.compile(CARIMBO_1DOC.pattern + r"|(?i:validade das assinat
                               r"1\s?doc\.com|assinado por \d+ pessoas?\b)")
 # o que fica acima do fio do timbre só sai quando o OCR dele é o de um timbre, sem nada de dispositivo
 TIMBRE_OCR = re.compile(r"(?i)prefeitura|c[âa]mara|gabinete|estado d[ae]|munic[íi]pio|secretaria")
+# o nome da Casa no timbre, sozinho na linha: "- Casa de Napoleão Laureano -", o da Câmara de João Pessoa
+NOME_DA_CASA = re.compile(r"(?i)^\W*casa (?:d[aeo]s? )?\w+(?: \w+){0,3}\W*$")
 DISPOSITIVO_OCR = re.compile(r"(?i)\bart\b|§|\banexo\b|\blei\b|\bdecreto\b|\btabela\b|\bquadro\b|\bresolu")
 RODAPE_PAGINA = re.compile(r"(?i)^\s*p[áa]gina\s*\d+\s*(?:de|/)\s*\d+\s*$")
 # tinta: pixel cinza abaixo de 160, marcado "1"; papel, "0"
@@ -825,38 +838,72 @@ def _chave_do_timbre(ln):
     return normalizar_chave(ln).replace(" ", "")
 
 
+# entre as chaves do timbre, a marca do timbre que tem ruído depois de uma linha de nome: o logotipo de 2021 põe
+# "cidade que cuida" entre "PREFEITURA" e "GABINETE DO PREFEITO", e o de 2015, "JOAO / PESSOA" depois de "PREFEITURA DE"
+RUIDO_ENTRE_NOMES = "*"
+
+
+# a epígrafe em que o OCR colou o "LEI" ao "N.°" ("LEIN.° 8.748 _ DE 30 DE DEZEMBRO DE 1998", de João Pessoa), que o
+# EPIGRAFE_LINHA não reconhece por falta do espaço
+EPIGRAFE_COLADA = re.compile(r"(?i)^LEIN[.°º]")
+
+
+def _linha_de_timbre(ln):
+    """Linha com o nome da prefeitura ou da câmara (TIMBRE_OCR) ou com o nome da Casa (NOME_DA_CASA), sem nada de
+    dispositivo."""
+    return bool(TIMBRE_OCR.search(ln) or NOME_DA_CASA.match(ln)) and not DISPOSITIVO_OCR.search(ln)
+
+
 def sem_timbre_antes_da_epigrafe(texto):
-    """Tira, da primeira página lida pelo OCR, o timbre sem fio que vem antes da epígrafe: as linhas com o nome da
-    prefeitura ou da câmara (TIMBRE_OCR) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
-    está nas 8 primeiras linhas com texto e tudo antes dela é timbre, sem nada de dispositivo; senão o texto fica como
-    está. Devolve o texto e as chaves das linhas de nome tiradas, que sem_timbre_repetido tira das outras páginas."""
+    """Tira, da primeira página, o timbre sem fio que vem antes da epígrafe: as linhas com o nome da prefeitura, da
+    câmara ou da Casa (_linha_de_timbre) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
+    (EPIGRAFE_LINHA, ou a EPIGRAFE_COLADA pelo OCR) está nas 8 primeiras linhas com texto e tudo antes dela é
+    timbre, sem nada de dispositivo; senão o texto fica como está. Devolve o texto e as chaves das linhas de nome
+    tiradas, que sem_timbre_repetido tira das outras páginas, com RUIDO_ENTRE_NOMES quando há ruído depois do
+    primeiro nome."""
     linhas = texto.split("\n")
     cheias = [i for i, ln in enumerate(linhas) if ln.strip()]
     for k, i in enumerate(cheias[:8]):
-        if EPIGRAFE_LINHA.match(linhas[i].strip()):
+        if EPIGRAFE_LINHA.match(linhas[i].strip()) or EPIGRAFE_COLADA.match(linhas[i].strip()):
             antes = [linhas[j].strip() for j in cheias[:k]]
-            if antes and all((TIMBRE_OCR.search(ln) and not DISPOSITIVO_OCR.search(ln)) or _ruido_do_brasao(ln) for ln in antes):
-                return "\n".join(linhas[i:]), {_chave_do_timbre(ln) for ln in antes if TIMBRE_OCR.search(ln)}
+            if antes and all(_linha_de_timbre(ln) or _ruido_do_brasao(ln) for ln in antes):
+                nomes = [j for j, ln in enumerate(antes) if _linha_de_timbre(ln)]
+                chaves = {_chave_do_timbre(antes[j]) for j in nomes}
+                if nomes and len(nomes) < len(antes) - nomes[0]:
+                    chaves.add(RUIDO_ENTRE_NOMES)
+                return "\n".join(linhas[i:]), chaves
             break
     return texto, set()
 
 
 def sem_timbre_repetido(texto, chaves):
     """Tira do topo de uma página seguinte o timbre que sem_timbre_antes_da_epigrafe achou na primeira: nas 6 primeiras
-    linhas com texto, o ruído do brasão e, depois dele, as linhas cujas chaves estão em `chaves`, cada uma uma vez. A
+    linhas com texto, o ruído do brasão e, depois dele, as linhas cujas chaves estão em `chaves`, cada uma uma vez. O
+    ruído depois de um nome só é aceito quando o timbre da primeira página também o tinha (RUIDO_ENTRE_NOMES). A
     primeira outra linha fecha o timbre: a tabela de órgãos de um anexo que repete "Gabinete do Prefeito" logo abaixo
     dele fica. Sem isso, o timbre da página 2 ficaria no texto: o texto_pdf_para_md só tira a linha de borda que se
     repete em mais da metade das páginas, e a da primeira já saiu."""
     linhas = texto.split("\n")
-    restantes, ultima = set(chaves), None
+    restantes, ultima = set(chaves) - {RUIDO_ENTRE_NOMES}, None
+    entre_nomes = RUIDO_ENTRE_NOMES in chaves
     for i in [i for i, ln in enumerate(linhas) if ln.strip()][:6]:
         ln = linhas[i].strip()
         if _chave_do_timbre(ln) in restantes:
             restantes.discard(_chave_do_timbre(ln))
             ultima = i
-        elif not (ultima is None and _ruido_do_brasao(ln)):
+        elif not ((ultima is None or entre_nomes) and _ruido_do_brasao(ln)):
             break
     return texto if ultima is None else "\n".join(linhas[ultima + 1:])
+
+
+def sem_timbre_na_camada_de_texto(texto):
+    """O mesmo timbre sem fio na camada de texto do PDF (páginas separadas por \\f): sai da primeira página o que vem
+    antes da epígrafe (sem_timbre_antes_da_epigrafe) e, das outras, as mesmas linhas no topo (sem_timbre_repetido)."""
+    primeira, *outras = texto.split("\f")
+    primeira, chaves = sem_timbre_antes_da_epigrafe(primeira)
+    if chaves:
+        outras = [sem_timbre_repetido(pagina, chaves) for pagina in outras]
+    return "\f".join([primeira, *outras])
 
 
 def sem_rodape_de_pagina(texto):
@@ -866,10 +913,19 @@ def sem_rodape_de_pagina(texto):
     return "\n".join(ln for i, ln in enumerate(linhas) if not (i in finais and RODAPE_PAGINA.match(ln)))
 
 
-def _ocr_de_png(png):
-    """Texto do OCR de uma imagem PNG: o Vision (scripts/bin/ocr) ou, sem ele, o Tesseract em português."""
+def _ocr_de_png(png, linhas=False):
+    """Texto do OCR de uma imagem PNG: o Vision (scripts/bin/ocr) ou, sem ele, o Tesseract em português.
+
+    `linhas` pede ao Vision a leitura por linha (ocr.swift --linhas): os pedaços que ele devolve separados na mesma
+    altura saem da esquerda para a direita, e não pela altura de cada um. O binário anterior à opção não a conhece e
+    recusa a imagem: em vez de devolver a página vazia, o erro pede para recompilá-lo."""
     if os.path.exists(OCR_BIN):
-        return subprocess.run([OCR_BIN, png], capture_output=True, timeout=600).stdout.decode("utf-8", "replace")
+        r = subprocess.run([OCR_BIN, *(["--linhas"] if linhas else []), png], capture_output=True, timeout=600)
+        if linhas and r.returncode != 0:
+            raise RuntimeError(f"o OCR por linha falhou (saída {r.returncode}: "
+                               f"{r.stderr.decode('utf-8', 'replace').strip()[:200]}); se o binário for anterior ao "
+                               f"--linhas, recompile-o: swiftc -O scripts/ocr.swift -o scripts/bin/ocr")
+        return r.stdout.decode("utf-8", "replace")
     tesseract = shutil.which("tesseract")
     if not tesseract:
         return ""
@@ -887,7 +943,8 @@ def _pagina_em_imagem(pdf, n, tmp, nome, *args):
 
 
 def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
-    """OCR do PDF sem camada de texto página a página, a 300 dpi, cada página recortada pelo que se vê nela a 100 dpi:
+    """OCR do PDF sem camada de texto página a página, a 300 dpi e por linha (_ocr_de_png com `linhas`, que põe na
+    ordem os pedaços do formulário preenchido), cada página recortada pelo que se vê nela a 100 dpi:
     com `carimbo_1doc`, à esquerda da faixa vertical do carimbo 1Doc (faixa_do_carimbo_1doc); com `timbre`, abaixo do
     fio que fecha o timbre no topo (fio_do_timbre), quando o OCR do que fica acima dele é o de um timbre; e sem o timbre
     sem fio que vem antes da epígrafe na primeira página (sem_timbre_antes_da_epigrafe) e no topo das outras
@@ -916,7 +973,7 @@ def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
             def ler(nome, y, h):
                 png = _pagina_em_imagem(pdf, n, tmp, nome, "-png", "-r", "300", "-x", "0", "-y", str(y * 3),
                                         "-W", str(corte * 3), "-H", str(h * 3))
-                return _ocr_de_png(png) if png else ""
+                return _ocr_de_png(png, linhas=True) if png else ""
             topo = 0
             if fio is not None:
                 cabeca = ler(f"t{n}", 0, fio + 1)
@@ -942,7 +999,9 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     `carimbo_1doc` lê o PDF que traz o carimbo de assinatura da plataforma 1Doc recortado à esquerda dele
     (texto_pdf_sem_carimbo_1doc; no PDF sem camada de texto, ocr_pdf_recortado) e recusa o documento em que o recorte
     não é seguro. `timbre`, no PDF sem camada de texto, lê cada página abaixo do fio que fecha o timbre
-    (ocr_pdf_recortado)."""
+    (ocr_pdf_recortado); no PDF com camada de texto, tira o timbre sem fio (sem_timbre_na_camada_de_texto). No texto do
+    ocr_pdf_recortado, que já tira o timbre e o rodapé, a linha só de número só sai como número de página, na ponta da
+    página (texto_pdf_para_md com `manter_numeros`)."""
     if b"\0" in bruto[:4096] and not (imagem_bruta(bruto) or bruto.startswith(
             (b"%PDF", b"\xd0\xcf\x11\xe0", b"PK", b"\xff\xfe", b"\xfe\xff"))):
         return None, "formato binário não reconhecido; arquivo oficial possivelmente corrompido"
@@ -953,6 +1012,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     else:
         html, texto = extrair_texto(bruto, url, content_type)
     if texto is not None:
+        recortado = False
         aviso = AVISO_OCR_IMAGEM.replace("imagem;", f"imagem ({motor_imagem});") if motor_imagem else ""
         if not imagem_bruta(bruto) and pdf_escaneado(texto):
             texto_ocr, modo = ocr_pdf_detalhado(bruto, colunas)
@@ -964,6 +1024,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                     texto, motivo = ocr_pdf_recortado(bruto, carimbo_1doc=recortar_carimbo, timbre=timbre)
                     if motivo:
                         return None, motivo
+                    recortado = True
         if carimbo_1doc and bruto[:4] == b"%PDF" and CARIMBO_1DOC.search(texto):
             with tempfile.TemporaryDirectory() as tmp:
                 pdf = os.path.join(tmp, "a.pdf")
@@ -971,7 +1032,9 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                 texto, motivo = texto_pdf_sem_carimbo_1doc(pdf)
             if motivo:
                 return None, motivo
-        corpo = texto_pdf_para_md(texto)
+        if timbre and bruto[:4] == b"%PDF" and not aviso:
+            texto = sem_timbre_na_camada_de_texto(texto)
+        corpo = texto_pdf_para_md(texto, manter_numeros=recortado)
         if len(re.sub(r"\W", "", corpo)) < 80:
             return None, "imagem sem texto legível por OCR" if imagem_bruta(bruto) else "PDF sem texto legível (nem por OCR)"
         if len(corpo) < 1500 and re.search(r"não consta do acervo|não foi encontrada nos acervos", corpo, re.I):
