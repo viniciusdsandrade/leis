@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11455.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11455/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686a744400186cb2f508c008c"
 sha256_fonte: "ef7aaa7c006c0a9301961fd590733f60937c367c62e4857397b4f52e114b81c6"
-sha256_texto: "4407bfac802bf91308c0ac13df468fb6d3a3f6f0ee59eb96f5e075f9364216e4"
+sha256_texto: "560183171b2d38095dc692926b7c5c3509a3aa61820d383bbbc21d2a68773b3d"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -41,7 +41,7 @@ Prefeito de Belo Horizonte
 
 <table>   <tbody>     <tr>       <td>         <p>Atualização da Classificação Viária, conforme art. 83</p>       </td>     </tr>   </tbody> </table>
 
-**LogradouroRegionalBairroTrechoPU1ReuniãoCV2**Rua das Ostras
+**Logradouro** | **Regional** | **Bairro** | **Trecho** | **PU1** | **Reunião** | **CV2** | | Rua das Ostras
 
 Oeste
 

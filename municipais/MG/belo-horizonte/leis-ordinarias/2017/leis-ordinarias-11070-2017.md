@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11070.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11070/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e9f6484015ec853abbe00ab"
 sha256_fonte: "ae6e794f776271a0841f2415be0020d7ab44e96ea2e9a1187a50371e89822407"
-sha256_texto: "b0bdec08b1342114b6e9f44b5411563c4ca152a077ee66de90219acf69efc65a"
+sha256_texto: "b6867eb90bfb9a26d4f660537b83ae041cbc73faafbbe429dbcede34109cdc3c"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -811,7 +811,7 @@ Tabela SEQ Tabela \\\* ARABIC 2 – Participantes Ativos por Tipo de Entidade
 
 <table>   <tbody>     <tr>       <td>         <p> Entidade</p>       </td>       <td>         <p>Masculino</p>       </td>       <td>         <p>Feminino</p>       </td>     </tr>   </tbody> </table>
 
-QtdeRemuneração Média (R$)Idade MédiaQtdeRemuneração Média (R$)Idade MédiaPBH – 0001
+Qtde | Remuneração Média (R$) | Idade Média | Qtde | Remuneração Média (R$) | Idade Média | | PBH – 0001
 
 6.082
 
@@ -965,7 +965,7 @@ Tabela SEQ Tabela \\\* ARABIC 5 – Aposentados por Tipo de Entidade
 
 <table> <tbody> <tr> <td>   <p> </p> </td> <td>   <p>Masculino</p> </td> <td>   <p>Feminino</p> </td> </tr> </tbody> </table>
 
-QtdeBenefício Médio (R$)Idade MédiaQtdeBenefício Médio (R$)Idade MédiaPBH – 0001
+Qtde | Benefício Médio (R$) | Idade Média | Qtde | Benefício Médio (R$) | Idade Média | | PBH – 0001
 
 2.789
 
@@ -1265,7 +1265,7 @@ Tabela 8 - Participantes Ativos por Tipo de Entidade
 
 <table> <tbody> <tr> <td> <p> </p> </td> <td> <p>Masculino</p> </td> <td> <p>Feminino</p> </td> </tr> </tbody> </table>
 
-QtdeRemuneração MédiaIdade MédiaQtdeRemuneração MédiaIdade MédiaCMBH – 0002
+Qtde | Remuneração Média | Idade Média | Qtde | Remuneração Média | Idade Média | | CMBH – 0002
 
 25
 

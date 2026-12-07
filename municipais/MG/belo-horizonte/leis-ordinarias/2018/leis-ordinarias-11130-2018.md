@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11130.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11130/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7665c8aa1d0165d7dbafda001d"
 sha256_fonte: "6c0e1669a5de91354c36a074eabe8e645880d8acd6ff536737d1e89d90f67af9"
-sha256_texto: "607a47573619020ef29f3c413ed845faad820ecb333dff9642c0e38d576fef31"
+sha256_texto: "2472139f8cdef1539a9e8f2a10dd86f93a9e758c3ec347894f92410c5be18079"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -1335,7 +1335,7 @@ Alíquota de custeio por contribuinte
 
 Alíquota de custeio por tipo de benefício
 
-Benefícios CobertosNormal %Aposentadoria Programada24,29%Aposentadoria por Invalidez0,97%Pensão por Morte de Ativo1,20%Reversão em Pensão de Aposentadoria Programada6,28%Reversão em Pensão de Aposentadoria por Invalidez0,26%Auxílio Doença0,00%Salário Maternidade0,00%Auxílio Reclusão0,00%Salário Família0,00%Administração0,00%Total33,00%
+Benefícios Cobertos | Normal % | Aposentadoria Programada | 24,29% | Aposentadoria por Invalidez | 0,97% | Pensão por Morte de Ativo | 1,20% | Reversão em Pensão de Aposentadoria Programada | 6,28% | Reversão em Pensão de Aposentadoria por Invalidez | 0,26% | Auxílio Doença | 0,00% | Salário Maternidade | 0,00% | Auxílio Reclusão | 0,00% | Salário Família | 0,00% | Administração | 0,00% | Total | 33,00%
 
 Os percentuais apresentados na primeira tabela refletem o plano de custeio vigente para o Plano Financeiro, sendo 11,00% como alíquota contributiva para o Servidor e 22,00% para o ente.
 

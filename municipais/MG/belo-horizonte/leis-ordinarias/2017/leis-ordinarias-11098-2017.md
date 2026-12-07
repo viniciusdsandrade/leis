@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11098.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11098/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766350c4dc01636dbcbef70046"
 sha256_fonte: "2ab8cb8fb03098d49bc4e18ad3d63428e139ed6ec47707f8cb3e515da10a11b5"
-sha256_texto: "235412741aab9c62a0025027b11c72edf5b110dd5ecb14d55f16514ccb63b714"
+sha256_texto: "99b1e29c30ff925b98201cc5a62f23ef8eca1e3e962534d2d8129346e19690aa"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -67,7 +67,7 @@ Ação: 2900 - Serviços Administrativos e Financeiros
 
 Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
 
-2018201920202021R$500.000,005.000.000,005.000.000,005.000.000,00
+2018 | 2019 | 2020 | 2021 | | R$ | 500.000,00 | 5.000.000,00 | 5.000.000,00 | 5.000.000,00
 
 Área de resultado: 10 - Atendimento ao Cidadão e Melhoria da Gestão Pública
 
@@ -87,7 +87,7 @@ Ação: 2900 - Serviços Administrativos e Financeiros
 
 Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
 
-2018201920202021R$500.000,003.000.000,003.000.000,003.000.000,00
+2018 | 2019 | 2020 | 2021 | | R$ | 500.000,00 | 3.000.000,00 | 3.000.000,00 | 3.000.000,00
 
 2) ACRÉSCIMO:
 
@@ -97,7 +97,7 @@ Programa: 146 - Gestão da Política Municipal de Cultura
 
 Ação: 2906 - Requalificação das Unidades e Espaços Culturais
 
-2018201920202021R$300.000,000,000,000,00
+2018 | 2019 | 2020 | 2021 | | R$ | 300.000,00 | 0,00 | 0,00 | 0,00
 
 Subação: 1 - Qualificação das Unidades e Espaços Culturais
 

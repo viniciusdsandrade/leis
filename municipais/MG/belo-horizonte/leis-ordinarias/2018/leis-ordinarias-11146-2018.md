@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11146.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11146/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7667c5d0dc0167ef5a4bcc00d9"
 sha256_fonte: "cb55c3e113cbaa23775a21ed8e5937a6bb0b13ac6eb222d1faff786fd6b36054"
-sha256_texto: "eaeaea8ddcf48d6cdfc8d9f294e203d9d1189549b448b8a7cf6474adc958fa73"
+sha256_texto: "0a5b3ed125614b00734e394caf5df2ef9b866275b35c947627c2f4a3d8df5012"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -3155,9 +3155,9 @@ Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA
 
 <table>   <tbody>     <tr>       <td>         <p>Descrição</p>       </td>       <td>         <p>Tipo Índice</p>       </td>       <td>         <p>Índice Ref.</p>       </td>       <td>         <p>Data Apuração Índice</p>       </td>       <td>         <p>Índice Esperado</p>       </td>       <td>         <p>Fonte</p>         <p>Dados</p>       </td>     </tr>   </tbody> </table>
 
-2018201920202021Percentual de famílias em situação de vulnerabilidade inscritas no CADÚNICO%47%Julho/ 2018-60%70%80%UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e Cidadania;
+2018 | 2019 | 2020 | 2021 | | | Percentual de famílias em situação de vulnerabilidade inscritas no CADÚNICO | % | 47% | Julho/ 2018 | - | 60% | 70% | 80% | UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e Cidadania;
 
-Secretaria Nacional de Assistência Social - SNASForma de cálculo: Número de famílias em situação de vulnerabilidade inscritas no CADÚNICO / número de famílias em situação de vulnerabilidade. (Meta não cumulativa)
+Secretaria Nacional de Assistência Social - SNAS | | Forma de cálculo: Número de famílias em situação de vulnerabilidade inscritas no CADÚNICO / número de famílias em situação de vulnerabilidade. (Meta não cumulativa)
 
 Observação:
 
@@ -3165,7 +3165,7 @@ Observação:
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Gestão Descentralizada para o município (IGD-M)Índice0,83Junho/ 2018-0,860,890,92Secretaria Nacional de Assistência Social - SNASForma de cálculo: o Índice de Gestão Descentralizada (IGD) para os Municípios (IGD-M) mede mensalmente as taxas de atualização cadastral e de acompanhamento das condicionalidades de educação e saúde das famílias beneficiárias do Programa Bolsa Família.
+2018 | 2019 | 2020 | 2021 | | | Índice de Gestão Descentralizada para o município (IGD-M) | Índice | 0,83 | Junho/ 2018 | - | 0,86 | 0,89 | 0,92 | Secretaria Nacional de Assistência Social - SNAS | | Forma de cálculo: o Índice de Gestão Descentralizada (IGD) para os Municípios (IGD-M) mede mensalmente as taxas de atualização cadastral e de acompanhamento das condicionalidades de educação e saúde das famílias beneficiárias do Programa Bolsa Família.
 
 Observação:
 
@@ -3173,7 +3173,7 @@ Observação:
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Desenvolvimento dos CRAS (IDCRAS) do Ministério do Desenvolvimento SocialÍndice3,062017-3,53,84Secretaria Nacional de Assistência Social - SNASForma de cálculo: Avaliação do grau de adequação dos Centros de Referência de Assistência Social - CRAS aos padrões estabelecidos pelo Conselho Nacional de Assistência Social - CNAS, nas dimensões Estrutura Física, Recursos Humanos e Serviços & Benefícios. (Meta não cumulativa)
+2018 | 2019 | 2020 | 2021 | | | Índice de Desenvolvimento dos CRAS (IDCRAS) do Ministério do Desenvolvimento Social | Índice | 3,06 | 2017 | - | 3,5 | 3,8 | 4 | Secretaria Nacional de Assistência Social - SNAS | | Forma de cálculo: Avaliação do grau de adequação dos Centros de Referência de Assistência Social - CRAS aos padrões estabelecidos pelo Conselho Nacional de Assistência Social - CNAS, nas dimensões Estrutura Física, Recursos Humanos e Serviços & Benefícios. (Meta não cumulativa)
 
 Observação:
 
@@ -3181,7 +3181,7 @@ Observação:
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Desenvolvimento dos CREAS (IDCREAS) do Ministério do Desenvolvimento SocialÍndice3,262016-3,63,94,1Secretaria Nacional de Assistência Social - SNASForma de cálculo: Avaliação do grau de adequação dos Centros de Referência Especializados de Assistência Social - CREAS aos padrões estabelecidos pelo Conselho Nacional de Assistência Social - CNAS, nas dimensões Estrutura Física, Recursos Humanos e Serviços & Benefícios. (Meta não cumulativa)
+2018 | 2019 | 2020 | 2021 | | | Índice de Desenvolvimento dos CREAS (IDCREAS) do Ministério do Desenvolvimento Social | Índice | 3,26 | 2016 | - | 3,6 | 3,9 | 4,1 | Secretaria Nacional de Assistência Social - SNAS | | Forma de cálculo: Avaliação do grau de adequação dos Centros de Referência Especializados de Assistência Social - CREAS aos padrões estabelecidos pelo Conselho Nacional de Assistência Social - CNAS, nas dimensões Estrutura Física, Recursos Humanos e Serviços & Benefícios. (Meta não cumulativa)
 
 Observação:
 
@@ -3189,7 +3189,7 @@ Observação:
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Percentual de CRAS e CREAS com SIGPS implantado%69%Outubro/ 2018-85%95%100%UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e CidadaniaForma de cálculo: Número de Centros de Referências de Assistência Social - CRAS - e de Centros de Referências Especializados de Assistência Social - CREAS - com Sistema de Informações Gerenciais das Políticas Sociais - SIGPS implantado / Número total de CRAS e CREAS. (Meta não cumulativa)
+2018 | 2019 | 2020 | 2021 | | | Percentual de CRAS e CREAS com SIGPS implantado | % | 69% | Outubro/ 2018 | - | 85% | 95% | 100% | UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e Cidadania | | Forma de cálculo: Número de Centros de Referências de Assistência Social - CRAS - e de Centros de Referências Especializados de Assistência Social - CREAS - com Sistema de Informações Gerenciais das Políticas Sociais - SIGPS implantado / Número total de CRAS e CREAS. (Meta não cumulativa)
 
 Observação:
 
@@ -3197,7 +3197,7 @@ Observação:
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Vulnerabilidade Juvenil à Violência (IVJ-V)Índice0,3002017-0,2800,2600,240Secretaria Nacional de Juventude (SNJ) e Fórum Brasileiro de Segurança PúblicaForma de cálculo: Índice composto por uma série de variáveis associadas aos níveis de exposição de jovens à violência, permanência na escola, forma de inserção no mercado de trabalho e o contexto socioeconômico do Município.
+2018 | 2019 | 2020 | 2021 | | | Índice de Vulnerabilidade Juvenil à Violência (IVJ-V) | Índice | 0,300 | 2017 | - | 0,280 | 0,260 | 0,240 | Secretaria Nacional de Juventude (SNJ) e Fórum Brasileiro de Segurança Pública | | Forma de cálculo: Índice composto por uma série de variáveis associadas aos níveis de exposição de jovens à violência, permanência na escola, forma de inserção no mercado de trabalho e o contexto socioeconômico do Município.
 
 Observação: Os Municípios são classificados em cinco faixas, conforme o grau de vulnerabilidade juvenil à violência: baixa (até 0,300), média-baixa (entre 0,300 e 0,370), média (entre 0,370 e 0,450), alta (entre 0,450 e 0,500) e muito alta (mais de 0,500).
 
@@ -3205,7 +3205,7 @@ Observação: Os Municípios são classificados em cinco faixas, conforme o grau
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Satisfação dos Usuários dos Centros de Referência de Assistência Social - CRAS%---70%-70%UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e CidadaniaForma de cálculo: Percentual de usuários que avaliam os serviços dos CRAS como bons ou ótimos. (Meta não cumulativa)
+2018 | 2019 | 2020 | 2021 | | | Índice de Satisfação dos Usuários dos Centros de Referência de Assistência Social - CRAS | % | - | - | - | 70% | - | 70% | UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e Cidadania | | Forma de cálculo: Percentual de usuários que avaliam os serviços dos CRAS como bons ou ótimos. (Meta não cumulativa)
 
 Observação: A avaliação tem por base o previsto no art. 107 da Norma Operacional Básica do Sistema Único de Assistência Social - NOB-SUAS - Resolução CNAS nº 33/2012.
 
@@ -3213,7 +3213,7 @@ Observação: A avaliação tem por base o previsto no art. 107 da Norma Operaci
 
 <table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>Tipo Índice</p> </td> <td> <p>Índice Ref.</p> </td> <td> <p>Data Apuração Índice</p> </td> <td> <p>Índice Esperado</p> </td> <td> <p>Fonte</p> <p>Dados</p> </td> </tr> </tbody> </table>
 
-2018201920202021Índice de Satisfação dos Usuários dos Centros de Referência Especializados de Assistência Social - CREAS%---70%-70%UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e CidadaniaForma de cálculo: Percentual de usuários que avaliam os serviços dos CREAS como bons ou ótimos. (Meta não cumulativa)
+2018 | 2019 | 2020 | 2021 | | | Índice de Satisfação dos Usuários dos Centros de Referência Especializados de Assistência Social - CREAS | % | - | - | - | 70% | - | 70% | UO: 1000 - Secretaria Municipal de Assistência Social, Segurança Alimentar e Cidadania | | Forma de cálculo: Percentual de usuários que avaliam os serviços dos CREAS como bons ou ótimos. (Meta não cumulativa)
 
 Observação: A avaliação tem por base o previsto no art. 107 da Norma Operacional Básica do Sistema Único de Assistência Social - NOB-SUAS - Resolução CNAS nº 33/2012.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11205-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11205/2019"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3c100ea40150"
 sha256_fonte: "05821045f4821e62697c2518a5bf9f8830d338c929041a9d2d405ec4aa95f293"
-sha256_texto: "1bbd8a8fe14649dea3da087ae19ebca15259002e14f6ca7b7bdac43c34e80894"
+sha256_texto: "997cc463fae43d3081f9d89830395f68c957f572c70d936cee8a8be8e95b618b"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -359,7 +359,7 @@ Tabela de vencimentos e salários-base do cargo público de Advogado Público Au
 
 <table>   <tbody>     <tr>       <td>         <p>JORNADA DE 30 HORAS SEMANAIS – Valores em R$</p>       </td>     </tr>   </tbody> </table>
 
-NÍVEIS123456789101112131415INICIAL6.301,296.616,356.947,177.294,537.659,268.042,228.444,338.866,559.309,889.775,3710.264,1410.777,3411.316,2111.882,0212.476,12
+NÍVEIS | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | INICIAL | 6.301,29 | 6.616,35 | 6.947,17 | 7.294,53 | 7.659,26 | 8.042,22 | 8.444,33 | 8.866,55 | 9.309,88 | 9.775,37 | 10.264,14 | 10.777,34 | 11.316,21 | 11.882,02 | 12.476,12
 
 ## ANEXO I
 
@@ -369,7 +369,7 @@ Tabela de vencimentos e salários-base do cargo público de Advogado Público Au
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGOS</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS E SALÁRIOS-BASE - 30 HORAS SEMANAIS (Valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-12345678910111213141516ADVOGADO PÚBLICO AUTÁRQUICO9.937,7410.434,6210.956,3511.504,1712.079,3812.683,3513.317,5213.983,3914.682,5615.416,6916.187,5316.996,9017.846,7518.739,0819.676,0420.659,84***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 68 com vigência no art. 124)***
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | ADVOGADO PÚBLICO AUTÁRQUICO | 9.937,74 | 10.434,62 | 10.956,35 | 11.504,17 | 12.079,38 | 12.683,35 | 13.317,52 | 13.983,39 | 14.682,56 | 15.416,69 | 16.187,53 | 16.996,90 | 17.846,75 | 18.739,08 | 19.676,04 | 20.659,84 | | ***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 68 com vigência no art. 124)***
 
 ## ANEXO II
 
