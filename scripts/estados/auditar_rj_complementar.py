@@ -11,6 +11,9 @@ O snapshot também retém todo campo com tachado, e o CommonMark dele lê o ~~ d
 tachado: as letras que o Markdown traz tachadas são as que a página mostra tachadas, a página não esconde texto, e o
 Markdown lido com o tachado, como no GitHub, tem o texto visível e a assinatura numérica da página. Com a prova, saem os
 três problemas que o tachado causa no snapshot; a prova fica no recibo.
+
+Os decretos do governador, da base decest.nsf, passam pelo snapshot de 6/12/2026 que os conhece (_002, igual ao _001 nas
+leis e emendas); a seta da seção do texto deles ("Texto do Decreto Estadual") entra entre os ícones de interface.
 """
 import argparse
 import gzip
@@ -21,7 +24,7 @@ import re
 import sys
 
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1])]
-from snapshots.auditar_rj_cache_20261206_001 import one as original, parser
+from snapshots.auditar_rj_cache_20261206_002 import one as original, parser
 from markdown_it import MarkdownIt
 from pe_fidelidade_visivel import texto_visivel_html, assinatura_numerica, _heading_comprovado
 from tabelas_estrutura import _Tabelas
@@ -30,8 +33,8 @@ from tachado import marcado_na_fonte, tachado_do_markdown
 
 BASE_ICONE = 'http://alerjln1.alerj.rj.gov.br/icons/'
 ESPACADORES = [dict(width=str(w), height='1', src=BASE_ICONE+'ecblank.gif', border='0', alt='') for w in (1, 76, 113, 150, 151, 170, 178)]
-SECOES = [dict(width='16', height='16', src=BASE_ICONE+'collapse.gif', border='0', alt=f'Hide details for Texto da {tipo}   [ {situacao} ]')
-          for tipo in ('Lei', 'Lei Complementar', 'Emenda Constitucional')
+SECOES = [dict(width='16', height='16', src=BASE_ICONE+'collapse.gif', border='0', alt=f'Hide details for {secao}   [ {situacao} ]')
+          for secao in ('Texto da Lei', 'Texto da Lei Complementar', 'Texto da Emenda Constitucional', 'Texto do Decreto Estadual')
           for situacao in ('Em Vigor', 'Em Vigor com alterações', 'Revogado', 'Declarado Inconstitucional',
                            'Declarado Parcialmente Inconstitucional', 'Suspenso', '')]
 IMAGENS_INTERFACE = ESPACADORES + SECOES

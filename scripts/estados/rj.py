@@ -33,7 +33,12 @@ FORMS = {
     "LeiOrdInt": (53, "leis-ordinarias", "Lei Ordinária", "lei"),
     "LeiCompInt": (52, "leis-complementares", "Lei Complementar", "lc"),
     "EmendaInt": (51, "emendas-constitucionais", "Emenda Constitucional", "ec"),
+    # Os decretos do governador, de 1975 a 2009, ficam noutra base do mesmo servidor, sem item no menu do site. O wrapper
+    # só mostra o documento com o código de um item do menu; vai o das leis ordinárias, que só muda o título da página.
+    "decretoestadual": (53, "decretos", "Decreto", "dec"),
 }
+# O índice das leis e emendas é um formulário da contlei.nsf; o dos decretos, uma visão da decest.nsf.
+INDICES = {"decretoestadual": "/decest.nsf/decretoestadual?OpenView"}
 CACHE = Path(RAIZ_ESTADUAIS) / UF / "_indice" / "paginas-wrapper"
 # O índice vem em páginas de 200 linhas, e não nas 15 do formulário: 13 vezes menos pedidos.
 POR_PAGINA = 200
@@ -41,6 +46,13 @@ POR_PAGINA = 200
 # ordinárias, sem número nem ano; outro nas emendas, ao lado da Emenda nº 1, que é de 1991. A coleta os pula. Outra linha
 # fora do formato a interrompe.
 REGISTROS_DE_TESTE = {("0", "0", "lll"), ("1", "95", "teste")}
+# Linhas do índice com o ano errado, como (forma, número, ano), vistas em 6/12/2026: o Decreto nº 41.677, de 2009, aparece
+# com o ano 5. A coleta as pula, para não pôr no acervo um ano que a base não dá; o decreto fica de fora.
+ANO_ERRADO_NO_INDICE = {("decretoestadual", "41677", "5")}
+# Colunas do índice: nas leis e emendas, número, ano, autor, situação e ementa; nos decretos, número, ano, órgão e ementa.
+# A situação do decreto fica na página dele.
+COLUNAS_DAS_LEIS = {"ano": 1, "situacao": 3, "ementa": 4}
+COLUNAS = {"decretoestadual": {"ano": 1, "orgao": 2, "ementa": 3}}
 rede = Rede(rps=3)
 bloqueado = threading.Event()
 
@@ -111,6 +123,10 @@ def url_publica(form, route):
     return f"{BASE}?id={codigo}&url=" + urllib.parse.quote(base64.b64encode(route.encode()).decode(), safe="")
 
 
+def rota_indice(form):
+    return f"{INDICES.get(form, f'/contlei.nsf/{form}?OpenForm')}&Start=1&Count={POR_PAGINA}"
+
+
 def obter(form, route):
     cache = CACHE / form / (hashlib.sha256(route.encode()).hexdigest() + ".html.gz")
     if cache.exists():
@@ -133,7 +149,7 @@ ICONES_NOTES = "http://alerjln1.alerj.rj.gov.br/icons/"
 LARGURAS_DO_ESPACADOR = {"1", "76", "113", "150", "151", "170", "178"}
 # O alt da seta que abre a seção do texto repete o título da seção, com a situação da norma. Fica de fora a situação
 # "Trabalhando o texto", de texto ainda em edição na base.
-SECAO_DO_TEXTO = re.compile(r"Hide details for Texto da (?:Lei|Lei Complementar|Emenda Constitucional)   \[ "
+SECAO_DO_TEXTO = re.compile(r"Hide details for Texto (?:da (?:Lei|Lei Complementar|Emenda Constitucional)|do Decreto Estadual)   \[ "
                             r"(?:Em Vigor|Em Vigor com alterações|Revogado|Declarado Inconstitucional"
                             r"|Declarado Parcialmente Inconstitucional|Suspenso|) \]")
 
@@ -192,19 +208,23 @@ def pagina_indice(form, route):
     pagina = decodificar(raw, "text/html; charset=utf-8")
     itens, ignorados = {}, 0
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", pagina, re.S | re.I):
-        m = re.search(r'data-role="(/contlei\.nsf/[0-9a-f]+/[0-9a-f]+\?OpenDocument)"[^>]*>(.*?)</a>', tr, re.S | re.I)
+        m = re.search(r'data-role="(/(?:contlei|decest)\.nsf/[0-9a-f]+/[0-9a-f]+\?OpenDocument)"[^>]*>(.*?)</a>', tr, re.S | re.I)
         if not m:
             continue
         cols = [limpar(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S | re.I)]
+        colunas = COLUNAS.get(form, COLUNAS_DAS_LEIS)
         if len(cols) >= 5 and (cols[0], cols[1], cols[4]) in REGISTROS_DE_TESTE:
             print(f"[RJ] {form}: registro de teste da base ignorado: {cols[0]}/{cols[1]} \"{cols[4]}\"", flush=True)
             ignorados += 1
             continue
-        if len(cols) < 5 or not re.fullmatch(r"\d{4}", cols[1]):
+        if len(cols) >= 2 and (form, cols[0], cols[1]) in ANO_ERRADO_NO_INDICE:
+            print(f"[RJ] {form}: linha com o ano errado no índice ignorada: {cols[0]}/{cols[1]}", flush=True)
+            ignorados += 1
+            continue
+        if len(cols) <= max(colunas.values()) or not re.fullmatch(r"\d{4}", cols[1]):
             raise RuntimeError(f"linha de índice desconhecida: {form} {route}")
         href = htmllib.unescape(m[1])
-        itens[href] = {"form": form, "href": href, "numero": limpar(m[2]),
-                       "ano": cols[1], "situacao": cols[3], "ementa": cols[4]}
+        itens[href] = {"form": form, "href": href, "numero": limpar(m[2]), **{k: cols[i] for k, i in colunas.items()}}
     links = [htmllib.unescape(x) for x in re.findall(r'data-role="([^"]+)"[^>]*shape=', pagina)]
     atuais = re.search(r"[?&]Start=(\d+)", route)
     inicio = int(atuais[1]) if atuais else 1
@@ -230,12 +250,16 @@ def processar(it):
     pagina = decodificar(raw, "text/html; charset=utf-8")
     corpo = corpo_normativo(pagina)
     plano = re.sub(r"[*\\#]", "", limpar(corpo))
+    # Os decretos mais novos da base, quase todos desde 2005, só têm a ficha: entre o título da seção do texto e a tabela
+    # do fim do campo, nada.
+    if it["form"] == "decretoestadual" and re.search(r"Texto do Decreto Estadual \[[^\]]*\] Área:", plano):
+        return "sem_texto", {"url": url_publica(it["form"], it["href"]), "motivo": "a base traz só a ficha do decreto, sem o texto"}
     num_rx = r"\b" + r"\.?".join(numero) + r"\b"
     if (len(re.sub(r"\W", "", corpo)) < 80
             or not re.search(num_rx, plano[:1000])
             or not re.search(r"\bArt(?:\.|igo)\s*\d", plano, re.I)):
         return "sem_texto", {"url": url_publica(it["form"], it["href"]), "motivo": "texto normativo não reconhecido"}
-    m = re.search(r"Data da (?:Lei|Emenda(?: Constitucional)?)\s*(\d{2})/(\d{2})/(\d{4})", plano)
+    m = re.search(r"Data d(?:a (?:Lei|Emenda(?: Constitucional)?)|o Decreto:)\s*(\d{2})/(\d{2})/(\d{4})", plano)
     data = ""
     raw_data = ""
     if not m:
@@ -250,13 +274,26 @@ def processar(it):
             data = d.isoformat() if d <= dt.date.today() else ""
         except ValueError:
             pass
+    situacao, publicacao = it.get("situacao"), None
+    if it["form"] == "decretoestadual":
+        # O índice dos decretos não traz a situação: ela vem no título da seção do texto, como nas leis ("Texto do Decreto
+        # Estadual [ Em Vigor ]"). A data de publicação vem na tabela do fim do campo.
+        s = re.search(r"Texto do Decreto Estadual \[ ([^\]]*?) ?\]", plano)
+        situacao = s[1] if s else ""
+        p = re.search(r"Data de publicação:\s*(\d{2})/(\d{2})/(\d{4})", plano)
+        try:
+            publicacao = dt.date(int(p[3]), int(p[2]), int(p[1])) if p else None
+        except ValueError:
+            publicacao = None
     titulo = f"{nome} nº {it['numero']}/{it['ano']}"
-    meta = [("titulo", titulo), ("uf", UF), ("tipo", nome), ("numero", it["numero"]),
-            ("data", data), ("ementa", it["ementa"]), ("situacao", it["situacao"]),
-            ("revogada", {"revogada": True, "revogado": True, "vigente": False, "em vigor": False}.get(it["situacao"].strip().lower())),
-            ("versao_texto", "texto da base de legislação da ALERJ"),
-            ("fonte", url_publica(it["form"], it["href"])),
-            ("fonte_original", "http://alerjln1.alerj.rj.gov.br" + it["href"])]
+    meta = [("titulo", titulo), ("uf", UF), ("tipo", nome), ("numero", it["numero"]), ("data", data)]
+    if publicacao and publicacao <= dt.date.today():
+        meta.append(("data_publicacao", publicacao.isoformat()))
+    meta += [("ementa", it["ementa"]), ("situacao", situacao),
+             ("revogada", {"revogada": True, "revogado": True, "vigente": False, "em vigor": False}.get(situacao.strip().lower())),
+             ("versao_texto", "texto da base de legislação da ALERJ"),
+             ("fonte", url_publica(it["form"], it["href"])),
+             ("fonte_original", "http://alerjln1.alerj.rj.gov.br" + it["href"])]
     if raw_data and not data:
         meta.append(("data_na_fonte", raw_data))
     gravar(md, fonte, raw, meta, f"# {titulo}\n\n{corpo}")
@@ -264,9 +301,14 @@ def processar(it):
 
 
 def main():
-    limite = int(sys.argv[1]) if len(sys.argv) > 1 else None
-    for form in FORMS:
-        route = f"/contlei.nsf/{form}?OpenForm&Start=1&Count={POR_PAGINA}"
+    # Uso: rj.py [limite] [forma ...]. Sem forma, coleta todas, na ordem de FORMS.
+    args = sys.argv[1:]
+    desconhecidos = [a for a in args if not a.isdigit() and a not in FORMS]
+    if desconhecidos:
+        raise SystemExit(f"argumento desconhecido: {' '.join(desconhecidos)}; uso: rj.py [limite] [{'|'.join(FORMS)} ...]")
+    limite = next((int(a) for a in args if a.isdigit()), None)
+    for form in [a for a in args if a in FORMS] or list(FORMS):
+        route = rota_indice(form)
         vistos, documentos = set(), set()
         while route and route not in vistos:
             vistos.add(route)
