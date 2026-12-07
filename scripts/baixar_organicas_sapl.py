@@ -651,19 +651,30 @@ PALAVRA = re.compile(r"[a-záàâãéêíóôõúüç]{3,}")
 AVISO_OCR_INICIO = "> Texto obtido por OCR"
 
 
+LEXICO_BASE = Path(__file__).resolve().parent / "dados/lexico-municipal-sem-ocr.json"
+MINIMO_DE_ATOS_DO_LEXICO_PROPRIO = 300
+
+
 def lexico_do_municipio(pasta_municipio, cache):
-    """Palavras dos textos já publicados do município sem OCR, presentes em três ou mais atos; guardado no cache."""
+    """Palavras dos textos já publicados do município sem OCR, presentes em três ou mais atos; guardado no cache.
+
+    Com menos de 300 atos sem OCR, junta o léxico-base, de atos municipais sem OCR do acervo inteiro (gerado pelo
+    gerar_lexico_municipal.py): só com os do município, João Pessoa (2 atos) reteria todo texto que viesse de OCR."""
     destino = cache / "lexico-municipio.json"
     if destino.exists():
         return set(json.loads(destino.read_text()))
-    docs = {}
+    docs, atos = {}, 0
     for p in pasta_municipio.glob("**/*.md"):
         corpo = p.read_text().split("\n---\n", 1)[-1]
         if AVISO_OCR_INICIO in corpo:
             continue
+        atos += 1
         for w in set(PALAVRA.findall(corpo.lower())):
             docs[w] = docs.get(w, 0) + 1
-    lexico = sorted(w for w, n in docs.items() if n >= 3)
+    lexico = {w for w, n in docs.items() if n >= 3}
+    if atos < MINIMO_DE_ATOS_DO_LEXICO_PROPRIO:
+        lexico |= set(json.loads(LEXICO_BASE.read_text(encoding="utf-8")))
+    lexico = sorted(lexico)
     escrever(destino, json.dumps(lexico, ensure_ascii=False).encode())
     return set(lexico)
 
