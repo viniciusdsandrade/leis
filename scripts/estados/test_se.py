@@ -279,7 +279,24 @@ class CorpoTests(unittest.TestCase):
         self.assertTrue(corpo.startswith(se.AVISO))
         self.assertTrue(corpo.startswith("> Texto obtido por OCR"))  # a marca que o acervo e o servidor MCP procuram
         self.assertIn("**Art. 1º** - Fica aberto", corpo)  # corrigir_ocr: "Art. 19", "Art. 29" -> 1º, 2º
+        self.assertIn("**Art. 2º** - Este Decreto", corpo)
         self.assertNotIn("Extraído do Portal", corpo)
+
+    def test_escaneado_corrige_o_ordinal_lido_como_algarismo_nos_titulos(self):
+        lido = OCR.replace("Art. 19", "Art. 12").replace("Art. 29", "Art. 20")
+        corpo, motivo = se.corpo_do_texto(lido, [1], "7208", "1985-09-05", EMENTA_OCR, ocr=lambda: VISION)
+        self.assertIsNone(motivo)
+        self.assertIn("**Art. 1º** - Fica aberto", corpo)
+        self.assertIn("**Art. 2º** - Este Decreto", corpo)
+        fora = OCR.replace("Art. 19", "Art. 12").replace("Art. 29", "Art. 33")  # 33 não é o 2º: nada muda
+        corpo, _ = se.corpo_do_texto(fora, [1], "7208", "1985-09-05", EMENTA_OCR, ocr=lambda: VISION)
+        self.assertIn("**Art. 12** - Fica aberto", corpo)
+
+    def test_nascido_do_word_nao_passa_pela_correcao(self):
+        doze = DIGITAL.replace("Art. 1º", "Art. 12").replace("Art. 2º", "Art. 22")
+        corpo, motivo = se.corpo_do_texto(doze, [], "1478", "2025-06-09", "", ocr=self.nao_chama)
+        self.assertIsNone(motivo)
+        self.assertIn("**Art. 12** Fica alterado", corpo)
 
     def test_escaneado_sem_sinal_na_camada_pede_o_vision(self):
         pedidos = []

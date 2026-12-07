@@ -22,8 +22,10 @@ aqui não se usa: ele pode trazer a redação revogada riscada. O `versao_texto`
   Portal de Legislação..."). Entra se, no começo, o número do decreto vem depois de "DECRETO", se a data do ato aparece
   por extenso no começo ou no fim, se não há a epígrafe de outro decreto e se nada está riscado no PDF.
 - PDF escaneado (página coberta por imagem, quase tudo até ~2013): o texto é a camada de OCR que a fonte pôs no PDF,
-  com o aviso de OCR e a correção de ordinais do corrigir_ocr.py ("Art. 19" -> "Art. 1º"). Na amostra, a camada trazia
-  a página inteira, e o OCR do Vision ora lia melhor, ora pulava linhas. O OCR erra justamente o número e a data, que no
+  com o aviso de OCR. Na amostra, a camada trazia a página inteira, e o OCR do Vision ora lia melhor, ora pulava linhas.
+  A camada lê o "º" dos títulos de artigo como 0, 2 ou 9 ("Art. 12", "Art. 20", "Art. 39"): o corrigir_ocr.py devolve
+  o 1º, o 2º e o 3º quando os títulos, do primeiro ao último, formam a sequência 1, 2, 3... (corrigir_titulos), e senão
+  só a corrida 19, 29, 39... (corrigir). O OCR erra justamente o número e a data, que no
   original vêm muitas vezes carimbados ou à mão: na amostra, a camada não trouxe o número de nenhum escaneado. O que
   confere a identidade é o OCR do Vision da primeira página, que lê a epígrafe e não entra no texto: o escaneado entra
   se o número do decreto aparece depois de "DECRETO", na camada ou no Vision, ou se aparecem a data do ato e a ementa
@@ -58,7 +60,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import OCR_BIN, RAIZ_ESTADUAIS, caminhos, executar, gravar, ocr_pdf, texto_pdf_para_md  # noqa: E402
-from corrigir_ocr import corrigir, numeros, quantos_converter  # noqa: E402
+from corrigir_ocr import corrigir, corrigir_titulos, numeros, quantos_converter  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 UF = "SE"
@@ -431,11 +433,15 @@ def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: ""):
             return None, f"o texto traz a epígrafe de outro decreto: {', '.join(outros[:3])}"
     if not ARTIGO.search(normalizar(texto)):
         return None, "nenhuma linha do texto começa com artigo"
+    titulos = 0
+    if escaneadas:  # o "º" dos títulos lido como 0, 2 ou 9, conferido no documento inteiro, antes de virar Markdown
+        texto, titulos = corrigir_titulos(texto)
     corpo = texto_pdf_para_md(texto)
     if escaneadas:
-        nums = numeros(corpo)
-        if limite := (quantos_converter(nums) if nums else 0):
-            corpo = corrigir(corpo, limite)
+        if not titulos:  # senão, a corrida 19, 29, 39..., que o corrigir_ocr confere também fora dos títulos
+            nums = numeros(corpo)
+            if limite := (quantos_converter(nums) if nums else 0):
+                corpo = corrigir(corpo, limite)
         corpo = AVISO + corpo
     return corpo, None
 
