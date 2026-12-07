@@ -6,6 +6,9 @@ Orçamentárias", Lei 15.415/2024) e o lema do brasão ("INTREPIDA & ORIGIND") n
 
 Nas leis dos anos 1990, o timbre é o da Câmara ("Casa de Napoleão Laureano"). O PDF com camada de texto traz o mesmo
 timbre.
+
+O texto recortado já vem sem o timbre e sem o rodapé, e nele o valor de uma célula de tabela que cai na borda de mais da
+metade das páginas não sai como rodapé repetido, nem o dia datilografado na lacuna da epígrafe como número de página.
 """
 import os
 import sys
@@ -252,6 +255,38 @@ class OcrPdfRecortado(unittest.TestCase):
         self.assertIn("sobrou parte do carimbo", motivo)
 
 
+class NumeroNaBorda(unittest.TestCase):
+    """O valor de 6.588.012,00 da Lei 15.416/2024 de João Pessoa, no fim da página 1 e no total do anexo: duas das três
+    páginas, como o rodapé repetido. O timbre que se repete em todas sai do mesmo jeito."""
+
+    PAGINAS = [
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nLEI Nº 15.416, DE 26 DE DEZEMBRO DE 2024.\n"
+        "Art. 1º Fica aberto crédito especial no valor de\nR$\n6.588.012,00",
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nArt. 2º Esta Lei entra em vigor na data de sua publicação.",
+        "PREFEITURA MUNICIPAL DE JOÃO PESSOA\nANEXO I\nSUBTOTAL\n6.588.012,00",
+    ]
+
+    def test_so_com_manter_numeros(self):
+        texto = "\f".join(self.PAGINAS)
+        for manter, vezes in ((False, 0), (True, 2)):
+            md = comum.texto_pdf_para_md(texto, manter_numeros=manter)
+            self.assertEqual((md.count("6.588.012,00"), "PREFEITURA" in md), (vezes, False), manter)
+        for numero in ("R$ 1.967.578,00", "04.122.5001.112587", "100,00"):
+            self.assertTrue(comum.NUMERO_SO.fullmatch(numero), numero)
+        self.assertFalse(comum.NUMERO_SO.fullmatch("Lei 15.416"))
+
+    def test_dia_sozinho_na_linha(self):
+        # 1990: o dia datilografado na lacuna sai sozinho na linha; o número de página fica na ponta da página
+        texto = ("LEI N° 6.603\n28\nDE Dezembro DE 1990.\nDenomina de rua ROSILDA GONDIM DA SILVA.\f"
+                 "2\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n3")
+        for manter in (False, True):
+            md = comum.texto_pdf_para_md(texto, manter_numeros=manter)
+            palavras = md.split()
+            self.assertEqual(("28" in palavras, "2" in palavras, "3" in palavras), (manter, False, False), manter)
+            # sem o dia, a linha vazia que fica no lugar dele parte a epígrafe em dois parágrafos
+            self.assertEqual("LEI N° 6.603 28 DE Dezembro DE 1990." in md, manter, manter)
+
+
 class DocumentoParaMd(unittest.TestCase):
     """O recorte só entra no PDF lido por OCR; o do carimbo, só quando o OCR da página inteira leu o carimbo."""
 
@@ -299,6 +334,15 @@ class DocumentoParaMd(unittest.TestCase):
         with patch.object(comum, "sem_timbre_na_camada_de_texto") as camada:
             self.converter(self.CORPO, timbre=True)
         camada.assert_not_called()
+
+    def test_numero_na_borda_fica_so_no_texto_recortado(self):
+        texto = "\f".join(NumeroNaBorda.PAGINAS)
+        with patch.object(comum, "extrair_texto", return_value=(None, "")), \
+                patch.object(comum, "ocr_pdf_detalhado", return_value=(texto, "pagina")), \
+                patch.object(comum, "ocr_pdf_recortado", return_value=(texto, None)):
+            recortado, _ = comum.documento_para_md(b"%PDF-1.4 sem texto", "https://x/a.pdf", timbre=True)
+            inteiro, _ = comum.documento_para_md(b"%PDF-1.4 sem texto", "https://x/a.pdf")
+        self.assertEqual((recortado.count("6.588.012,00"), inteiro.count("6.588.012,00")), (2, 0))
 
     def test_recusa_do_recorte_recusa_o_documento(self):
         with patch.object(comum, "extrair_texto", return_value=(None, "")), \

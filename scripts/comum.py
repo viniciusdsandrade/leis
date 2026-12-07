@@ -358,28 +358,39 @@ EPIGRAFE_LINHA = re.compile(
 )
 
 
-def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None):
+# a linha só de número, com ou sem "R$": no OCR, cada célula de tabela sai numa linha, e o valor que cai na borda de
+# mais da metade das páginas ("6.588.012,00" no fim da página 1 e no total do anexo da Lei 15.416/2024 de João Pessoa)
+# sairia como rodapé repetido
+NUMERO_SO = re.compile(r"(?:R\$ ?)?\d[\d.,]*")
+
+
+def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=False):
     """Reconstrói parágrafos de texto extraído de PDF e marca artigos/títulos.
 
     Linha de borda que se repete em mais da metade das páginas é cabeçalho ou rodapé e sai. A epígrafe e as linhas que
     casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:", "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco
-    Central, por exemplo) ficam na primeira vez em que aparecem."""
+    Central, por exemplo) ficam na primeira vez em que aparecem. O número de até 3 algarismos sozinho na linha sai como
+    número de página. Com `manter_numeros`, a linha só de número (NUMERO_SO, o valor ou o código de uma célula de
+    tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai na primeira ou na última linha da página: no meio
+    dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603 / 28 / DE Dezembro DE 1990")."""
     # cabeçalhos/rodapés: linhas nas bordas que se repetem em mais da metade das páginas
     paginas = [p.split("\n") for p in texto.split("\f")]
     cheias = [p for p in paginas if any(x.strip() for x in p)]
-    bordas = []
+    bordas, pontas = [], []
     for p in paginas:
         idx = [i for i, x in enumerate(p) if x.strip()]
         bordas.append(set(idx[:topo] + idx[-pe:]))
+        pontas.append({idx[0], idx[-1]} if idx else set())
     repetidas = set()
     if len(cheias) >= 2:
         freq = collections.Counter(
             ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln
         )
-        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)}
+        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)
+                     and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
     # fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
     linhas, vistas = [], set()
-    for p, b in zip(paginas, bordas):
+    for p, b, pt in zip(paginas, bordas, pontas):
         for i, ln in enumerate(p):
             ln = re.sub(r"_{5,}|[-–—=]{8,}", " ", ln).strip()
             n = re.sub(r"\s+", " ", ln)
@@ -388,7 +399,7 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None):
                     vistas.add(n)
                 else:
                     ln = ""
-            elif re.fullmatch(r"\d{1,3}", ln):
+            elif re.fullmatch(r"\d{1,3}", ln) and (i in pt or not manter_numeros):
                 ln = ""
             linhas.append(ln)
     paras, atual = [], []
@@ -966,7 +977,9 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     `carimbo_1doc` lê o PDF que traz o carimbo de assinatura da plataforma 1Doc recortado à esquerda dele
     (texto_pdf_sem_carimbo_1doc; no PDF sem camada de texto, ocr_pdf_recortado) e recusa o documento em que o recorte
     não é seguro. `timbre`, no PDF sem camada de texto, lê cada página abaixo do fio que fecha o timbre
-    (ocr_pdf_recortado); no PDF com camada de texto, tira o timbre sem fio (sem_timbre_na_camada_de_texto)."""
+    (ocr_pdf_recortado); no PDF com camada de texto, tira o timbre sem fio (sem_timbre_na_camada_de_texto). No texto do
+    ocr_pdf_recortado, que já tira o timbre e o rodapé, a linha só de número só sai como número de página, na ponta da
+    página (texto_pdf_para_md com `manter_numeros`)."""
     if b"\0" in bruto[:4096] and not (imagem_bruta(bruto) or bruto.startswith(
             (b"%PDF", b"\xd0\xcf\x11\xe0", b"PK", b"\xff\xfe", b"\xfe\xff"))):
         return None, "formato binário não reconhecido; arquivo oficial possivelmente corrompido"
@@ -977,6 +990,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     else:
         html, texto = extrair_texto(bruto, url, content_type)
     if texto is not None:
+        recortado = False
         aviso = AVISO_OCR_IMAGEM.replace("imagem;", f"imagem ({motor_imagem});") if motor_imagem else ""
         if not imagem_bruta(bruto) and pdf_escaneado(texto):
             texto_ocr, modo = ocr_pdf_detalhado(bruto, colunas)
@@ -988,6 +1002,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                     texto, motivo = ocr_pdf_recortado(bruto, carimbo_1doc=recortar_carimbo, timbre=timbre)
                     if motivo:
                         return None, motivo
+                    recortado = True
         if carimbo_1doc and bruto[:4] == b"%PDF" and CARIMBO_1DOC.search(texto):
             with tempfile.TemporaryDirectory() as tmp:
                 pdf = os.path.join(tmp, "a.pdf")
@@ -997,7 +1012,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                 return None, motivo
         if timbre and bruto[:4] == b"%PDF" and not aviso:
             texto = sem_timbre_na_camada_de_texto(texto)
-        corpo = texto_pdf_para_md(texto)
+        corpo = texto_pdf_para_md(texto, manter_numeros=recortado)
         if len(re.sub(r"\W", "", corpo)) < 80:
             return None, "imagem sem texto legível por OCR" if imagem_bruta(bruto) else "PDF sem texto legível (nem por OCR)"
         if len(corpo) < 1500 and re.search(r"não consta do acervo|não foi encontrada nos acervos", corpo, re.I):
