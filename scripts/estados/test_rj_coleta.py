@@ -91,5 +91,14 @@ class InterfaceTests(unittest.TestCase):
         self.assertFalse(rj.imagem_de_interface(dict(link, width="300")))
 
 
+class TachadoTests(unittest.TestCase):
+    def test_redacao_revogada_fica_tachada_e_aparece_no_leitor(self):
+        pagina = ('<a name="TOPO"></a><p>LEI Nº 1, DE 1º DE JULHO DE 2022.</p><p>Art. 1º <s>O prazo é de 10 dias.</s> '
+                  'O prazo é de 30 dias.</p><p>Inciso d<s>) Auditoria</s> interna.</p><a name="_Section2"></a>')
+        corpo = rj.corpo_normativo(pagina)
+        self.assertIn("~~O prazo é de 10 dias.~~", corpo)
+        self.assertIn("d<del>) Auditoria</del> interna", corpo)
+
+
 if __name__ == "__main__":
     unittest.main()

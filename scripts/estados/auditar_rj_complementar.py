@@ -6,6 +6,11 @@ A mera presença de tabela não prova a presença de anexo/objeto aprovado.
 O snapshot de 21/10/2026 só dispensa, entre os ícones do Lotus Notes, o espaçador e a seta da seção das leis em vigor.
 Este gate dispensa também a seta das outras situações e das leis complementares e emendas, e o ícone de link para
 outro documento da base, sempre sozinho dentro do seu <a>. Cada imagem dispensada além do snapshot fica no recibo.
+
+O snapshot também retém todo campo com tachado, e o CommonMark dele lê o ~~ do Markdown como texto. Este gate prova o
+tachado: as letras que o Markdown traz tachadas são as que a página mostra tachadas, a página não esconde texto, e o
+Markdown lido com o tachado, como no GitHub, tem o texto visível e a assinatura numérica da página. Com a prova, saem os
+três problemas que o tachado causa no snapshot; a prova fica no recibo.
 """
 import argparse
 import gzip
@@ -17,9 +22,11 @@ import sys
 
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1])]
 from snapshots.auditar_rj_cache_20261206_001 import one as original, parser
-from pe_fidelidade_visivel import texto_visivel_html
+from markdown_it import MarkdownIt
+from pe_fidelidade_visivel import texto_visivel_html, assinatura_numerica, _heading_comprovado
 from tabelas_estrutura import _Tabelas
 from auditar_pe_cache import APP
+from tachado import marcado_na_fonte, tachado_do_markdown
 
 BASE_ICONE = 'http://alerjln1.alerj.rj.gov.br/icons/'
 ESPACADORES = [dict(width=str(w), height='1', src=BASE_ICONE+'ecblank.gif', border='0', alt='') for w in (1, 76, 113, 150, 151, 170, 178)]
@@ -31,6 +38,10 @@ IMAGENS_INTERFACE = ESPACADORES + SECOES
 PROBLEMA_IMAGEM_SNAPSHOT = 'imagem no campo sem representação normativa ou identidade de interface comprovada'
 ICONE_LINK = re.compile(r'<img\b[^>]*/icons/doclink\.gif[^>]*>', re.I)
 LINK_SO_COM_ICONE = re.compile(r'<a\b[^>]*>\s*<img\b[^>]*/icons/doclink\.gif[^>]*>\s*</a>', re.I)
+PROBLEMA_TACHADO_SNAPSHOT = 'tachado no campo requer separar redação histórica/compilada'
+DISPENSADOS_PELO_TACHADO = (PROBLEMA_TACHADO_SNAPSHOT, 'texto visível CommonMark diverge da fonte',
+                            'assinatura numérica/sinais/moeda/percentuais diverge')
+COM_TACHADO = MarkdownIt('commonmark', {'html': True}).enable(['table', 'strikethrough'])
 
 
 def interface(imagem):
@@ -83,6 +94,30 @@ def dispensar_interface(r):
     return nao_comprovadas
 
 
+def conferir_tachado(field, body):
+    """A prova do tachado: as letras tachadas do Markdown (~~ ou <del>) são as que a página mostra tachadas, a página não
+    esconde texto, e o Markdown lido com o tachado tem o texto visível e a assinatura numérica da página."""
+    source = texto_visivel_html(field)
+    tachado, oculto = marcado_na_fonte(field)
+    visivel, _ = _heading_comprovado(texto_visivel_html(COM_TACHADO.render(body)), body, source)
+    prova = dict(letras_tachadas=len(tachado), letras_ocultas=len(oculto), tachado_confere=tachado_do_markdown(body) == tachado,
+                 visivel_confere=visivel == source, assinatura_confere=assinatura_numerica(visivel) == assinatura_numerica(source))
+    prova['valida'] = bool(tachado) and not oculto and prova['tachado_confere'] and prova['visivel_confere'] and prova['assinatura_confere']
+    return prova
+
+
+def dispensar_tachado(r, field, body):
+    """Tira do resultado do snapshot os problemas que o tachado causa por si (a retenção de todo campo com tachado e as
+    divergências do texto visível e da assinatura numérica, com o ~~ lido como texto) quando a prova do tachado vale.
+    Devolve a prova, para o recibo, ou None se o snapshot não acusou tachado."""
+    if PROBLEMA_TACHADO_SNAPSHOT not in r['problemas']:
+        return None
+    prova = conferir_tachado(field, body)
+    if prova['valida']:
+        r['problemas'] = [p for p in r['problemas'] if p not in DISPENSADOS_PELO_TACHADO]
+    return prova
+
+
 def one(path):
     r = original(path)
     if not r.get('cache'):
@@ -94,6 +129,7 @@ def one(path):
         body = re.sub(r'^# [^\n]*\n', '', body, count=1).strip()
         issues, proof = complementar(field, pagina, body, r['evidencias'].get('imagens', []))
         proof['interface_dispensada_alem_do_snapshot'] = dispensar_interface(r)
+        proof['tachado'] = dispensar_tachado(r, field, body)
         r['problemas'].extend(issues); r['QA_complementar'] = proof
     except Exception as e:
         r['problemas'].append(type(e).__name__+': '+str(e))
