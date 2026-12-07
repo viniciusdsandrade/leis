@@ -88,7 +88,11 @@ def html_sem_imagens(html):
 # SAPLs cujos anexos trazem o carimbo de assinatura da plataforma 1Doc na margem (comum.sem_carimbo_1doc). Ligado
 # por casa, depois de conferido nos anexos dela: nos acervos já publicados de outras casas o carimbo ficou dentro de
 # blocos pré-formatados e a regeneração deles mudaria o texto.
-HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br"}
+HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br", "sapl.joaopessoa.pb.leg.br"}
+# SAPLs cujo PDF sem camada de texto traz em cada página um timbre fechado por um fio horizontal: em João Pessoa, o
+# brasão com o lema "INTREPIDA AB ORIGINE", que o OCR lê cada vez de um jeito ("INTREPIDA & ORIGIND") e por isso não
+# sai como cabeçalho repetido, e as linhas "PREFEITURA DE JOÃO PESSOA" e "Gabinete do Prefeito" (comum.ocr_pdf_recortado).
+HOSTS_TIMBRE_COM_FIO = {"sapl.joaopessoa.pb.leg.br"}
 # SAPLs em que o anexo tem de abrir com a epígrafe da própria norma: em Jarinu, as fichas importadas do acervo
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
 # nº 17/2026; outros, a pauta ou a ata da sessão), e o número igual no começo do texto não basta para notar a troca.
@@ -176,16 +180,17 @@ def ficha_importada_com_data_provisoria(norma):
     return importada and (norma.get("data") or "")[5:] == "01-01"
 
 
-def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False):
+def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False, timbre=False):
     """Converte o anexo oficial; logotipos em HTML do SIREL não são texto da norma.
 
     `colunas`: OCR por coluna das páginas em duas colunas (livros de leis digitalizados em dupla).
-    `carimbo_1doc`: tira o carimbo de assinatura da plataforma 1Doc (HOSTS_CARIMBO_1DOC)."""
+    `carimbo_1doc`: tira o carimbo de assinatura da plataforma 1Doc (HOSTS_CARIMBO_1DOC).
+    `timbre`: no PDF sem camada de texto, lê cada página abaixo do fio do timbre (HOSTS_TIMBRE_COM_FIO)."""
     cabeca = bruto.lstrip()[:15].lower()
     if url.lower().endswith((".html", ".htm")) or cabeca.startswith(b"<html") or cabeca.startswith(b"<!doctype"):
         html = html_sem_imagens(decodificar(bruto, content_type))
         return documento_para_md(html.encode("utf-8"), url, "text/html; charset=utf-8")
-    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc)
+    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre)
 
 
 def categoria_norma(tipo, norma=None):
@@ -843,7 +848,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             b_texto, nota_recorte = b, None
                             if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
                                 b_texto, nota_recorte = recortar_transcricao(b)
-                            corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC)
+                            corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
+                                                           timbre=host in HOSTS_TIMBRE_COM_FIO)
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []

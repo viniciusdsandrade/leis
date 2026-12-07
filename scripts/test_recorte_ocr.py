@@ -253,5 +253,31 @@ class DocumentoParaMd(unittest.TestCase):
                              (None, "o corpo encosta na faixa"))
 
 
+class SaplJoaoPessoa(unittest.TestCase):
+    """O coletor do SAPL liga os dois recortes para João Pessoa e os passa até o documento_para_md."""
+
+    def test_joao_pessoa_tem_carimbo_e_timbre(self):
+        import baixar_organicas_sapl as b
+        self.assertIn("sapl.joaopessoa.pb.leg.br", b.HOSTS_CARIMBO_1DOC & b.HOSTS_TIMBRE_COM_FIO)
+
+    def test_corpo_de_fonte_passa_o_timbre(self):
+        import baixar_organicas_sapl as b
+        with patch.object(b, "documento_para_md", return_value=("corpo", None)) as conversao:
+            b.corpo_de_fonte(b"%PDF-1.4", "https://x/a.pdf", carimbo_1doc=True, timbre=True)
+        self.assertEqual(conversao.call_args.kwargs, {"colunas": False, "carimbo_1doc": True, "timbre": True})
+
+    def test_executar_liga_o_timbre_pelo_host(self):
+        import ast
+        import baixar_organicas_sapl as b
+        with open(b.__file__, encoding="utf-8") as f:
+            arvore = ast.parse(f.read())
+        executar = next(n for n in arvore.body if isinstance(n, ast.FunctionDef) and n.name == "executar")
+        chamadas = [n for n in ast.walk(executar) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "corpo_de_fonte"]
+        self.assertEqual(len(chamadas), 1)
+        opcoes = {k.arg: ast.unparse(k.value) for k in chamadas[0].keywords}
+        self.assertEqual(opcoes.get("timbre"), "host in HOSTS_TIMBRE_COM_FIO")
+        self.assertEqual(opcoes.get("carimbo_1doc"), "host in HOSTS_CARIMBO_1DOC")
+
+
 if __name__ == "__main__":
     unittest.main()
