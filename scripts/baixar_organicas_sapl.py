@@ -110,6 +110,10 @@ FECHO_TRANSCRICAO = re.compile(r"(?i)\bEster? texto não substitui o publicado\b
 # o anexo que a Câmara transcreve depois da nota: "ANEXO ÚNICO", "ANEXO I"; na Lei 3.665/2026, o "GRUPO I" e o
 # título da tabela vêm antes do "ANEXO II"
 TITULO_DE_ANEXO = re.compile(r"ANEXOS?\b")
+# a primeira linha da página do Diário Oficial depois da transcrição: a data da edição do DOM ("Manaus, segunda-feira,
+# 19 de outubro de 2026. Ano XXVII, Edição 6419 - R$ 1,00", às vezes sem a edição) ou o título do Diário Oficial
+# Eletrônico do Legislativo Municipal
+ABERTURA_DO_DIARIO = re.compile(r"Manaus, [\w-]+, \d{1,2} de \w+ de \d{4}\b|Diário Oficial Eletrônico\b")
 
 
 def _so_numero(linha):
@@ -122,10 +126,12 @@ def paginas_da_transcricao(paginas):
     `paginas`: o texto de cada página (pdftotext -layout). A transcrição são as páginas do começo que abrem com o
     cabeçalho da Diretoria Legislativa ou da Câmara Municipal de Manaus. A nota de fecho vem no fim do corpo do ato,
     e o anexo, quando há, vem depois dela, na mesma página ou nas seguintes, ainda com o cabeçalho; o texto depois da
-    nota precisa de um título de anexo. Sem a nota, o PDF inteiro é a transcrição se todas as páginas abrirem com o
-    cabeçalho. Fora disso, RuntimeError: não há como saber onde termina o ato. A página da transcrição que só tem o
-    cabeçalho e o número também é RuntimeError: o resto dela é imagem, que o texto perderia (os anexos da LDO de 2027,
-    Lei 3.685/2026, digitalizados em 10 páginas)."""
+    nota precisa de um título de anexo. Depois da transcrição vem o Diário Oficial: a página abre com a data da edição
+    ou com o título do Diário Oficial Eletrônico, ou é digitalização sem camada de texto (o D.O.E. de 1998, no PDF da
+    Lei 459/1998). Sem a nota, o PDF inteiro é a transcrição se todas as páginas abrirem com o cabeçalho. Fora disso,
+    RuntimeError: não há como saber onde termina o ato. A página da transcrição que só tem o cabeçalho e o número
+    também é RuntimeError: o resto dela é imagem, que o texto perderia (os anexos da LDO de 2027, Lei 3.685/2026,
+    digitalizados em 10 páginas)."""
     linhas = [[" ".join(linha.split()) for linha in texto.splitlines() if linha.strip()] for texto in paginas]
     k = 0
     while k < len(paginas) and linhas[k] and CABECALHO_TRANSCRICAO.fullmatch(linhas[k][0]):
@@ -150,6 +156,9 @@ def paginas_da_transcricao(paginas):
     if depois and not any(TITULO_DE_ANEXO.match(linha) for linha in depois):
         raise RuntimeError(f"texto depois da nota que fecha a transcrição, na página {fecho + 1}, sem título de "
                            "anexo; conferir o recorte")
+    if k < len(paginas) and linhas[k] and not ABERTURA_DO_DIARIO.match(linhas[k][0]):
+        raise RuntimeError(f"página {k + 1} do PDF, depois da transcrição, não abre com o cabeçalho da Câmara nem com "
+                           "a data do Diário Oficial; conferir onde termina o ato")
     return k
 
 

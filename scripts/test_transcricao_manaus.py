@@ -165,6 +165,22 @@ class PaginasDaTranscricao(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "página 3 da transcrição só com o cabeçalho e o número"):
             sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(so_imagem), texto(DIARIO)])
 
+    def test_pagina_depois_da_transcricao_fora_do_diario_retem(self):
+        # uma página do anexo cujo cabeçalho o pdftotext não pusesse na primeira linha sairia como Diário Oficial
+        tabela = ["QUADRO DE VAGAS", "CARGO QUANTIDADE", "Professor de Educação Infantil 10", "3"]
+        with self.assertRaisesRegex(RuntimeError, "página 3 do PDF, depois da transcrição, não abre com o cabeçalho"):
+            sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(ANEXO_NA_PAGINA_DA_NOTA), texto(tabela)])
+
+    def test_data_do_diario_sem_a_edicao(self):
+        diario = ["Manaus, quinta-feira, 23 de abril de 2026"] + DIARIO[1:]
+        self.assertEqual(sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(diario)]), 2)
+
+    def test_diario_oficial_eletronico_do_legislativo(self):
+        diario = ["Diário Oficial Eletrônico", "Legislativo Municipal",
+                  "Manaus, sexta-feira, 25 de setembro de 2026 Ano XIV, Edição 2439 - R$ 1,00",
+                  "RESOLUÇÃO N. 100, DE 25 DE SETEMBRO DE 2026"]
+        self.assertEqual(sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(diario)]), 2)
+
 
 class RecorteDoPdf(unittest.TestCase):
     def test_tira_as_paginas_do_diario(self):
