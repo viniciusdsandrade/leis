@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 07/12/2026 03:19:50 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 07/12/2026 03:26:10 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.557.638 documentos · 1.402.811 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
+**1.557.690 documentos · 1.402.863 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 48.968 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 48.916 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-892.341 documentos · 756.445 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
+892.393 documentos · 756.497 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-461.064 documentos · 455.803 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
+461.116 documentos · 455.855 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -301,7 +301,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Paraíba (PB) | 2 | 49.220 | `estaduais/PB/decretos` | DonaVera (desde 2023) e Diário Oficial |
 | 🟦 | Pernambuco (PE) | 34.356 | 61.462 | `estaduais/PE/decretos` | Alepe Legis |
 | 🟦 | Piauí (PI) | 140 | 24.870 | `estaduais/PI/decretos` | Diário Oficial |
-| 🟦 | Paraná (PR) | 81.216 | 94.925 | `estaduais/PR/decretos` | Sistema Estadual de Legislação, da Casa Civil |
+| 🟦 | Paraná (PR) | 81.268 | 94.925 | `estaduais/PR/decretos` | Sistema Estadual de Legislação, da Casa Civil |
 | 🟦 | Rio de Janeiro (RJ) | 10.566 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
 | ⬜️ | Rio Grande do Norte (RN) | 0 | 36.087 | `estaduais/RN/decretos` | Diário Oficial |
 | ⬜️ | Rondônia (RO) | 0 | 32.330 | `estaduais/RO/decretos` | Consulegis, da Casa Civil |

@@ -571,7 +571,7 @@ class Recusa(unittest.TestCase):
         sha = [hashlib.sha256(b).hexdigest() for b in (b"%PDF-1.4 um", b"%PDF-1.4 dois")]
         manifesto = os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")
 
-        def visuais(bruto):  # o segundo arquivo é página escaneada
+        def visuais(bruto, *interface):  # o segundo arquivo é página escaneada
             if bruto.endswith(b"dois"):
                 raise ValueError("PDF contém imagem que exige conferência visual: 1 0 image 2432 3403 gray")
             return ""
@@ -605,6 +605,70 @@ class Recusa(unittest.TestCase):
             "anexos": [{"codArquivoAnexado": "72084", "nome": "anexo333138_72084.pdf", "sha256": sha[1],
                         "motivo": "anexo em PDF sem transcrição fiel: PDF contém imagem que exige conferência visual",
                         "detalhe": "PDF contém imagem que exige conferência visual: 1 0 image 2432 3403 gray"}]})
+
+    def test_anuncio_do_pdf_complete_so_passa_com_as_dimensoes_e_o_hash(self):
+        import hashlib
+        import json
+        import re
+        from pathlib import Path
+        from types import SimpleNamespace
+        self.assertTrue(pr.HASHES_DE_INTERFACE and all(re.fullmatch("[0-9a-f]{64}", h) for h in pr.HASHES_DE_INTERFACE))
+        # O teste não tem o PNG do anúncio: registra, no lugar do SHA-256 dele, o dos bytes que o pdfimages simulado extrai.
+        # As dimensões são as do coletor.
+        anuncio = b"PNG do anuncio do PDF Complete"
+        imagens = []  # (largura, altura, PNG) que o pdfimages simulado acha no segundo arquivo; o primeiro não tem imagem
+
+        def pdfimages(argumentos, **kwargs):
+            achadas = imagens if Path(argumentos[2]).read_bytes().endswith(b"dois") else []
+            if argumentos[1] == "-png":
+                for n, (_, _, png) in enumerate(achadas):
+                    Path(f"{argumentos[3]}-{n:03}.png").write_bytes(png)
+                return SimpleNamespace(returncode=0, stdout=b"", stderr=b"")
+            linhas = "".join(f"{n + 1} {n} image {largura} {altura} rgb 3 8 jpeg no {n + 4} 0 300 300 117K 11%\n"
+                             for n, (largura, altura, _) in enumerate(achadas))
+            return SimpleNamespace(returncode=0, stdout=("page num type width height\n---\n" + linhas).encode(), stderr=b"")
+
+        def transcricao(bruto):
+            return "```text\nANEXO " + bruto.decode().split()[-1] + "\n```\n", ""
+
+        gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um"), ("72084", b"%PDF-1.4 dois")])
+        manifesto = os.path.join(self.tmp.name, "PR", "_anexos_pendentes.jsonl")
+        sha = [hashlib.sha256(b).hexdigest() for b in (b"%PDF-1.4 um", b"%PDF-1.4 dois")]
+        casos = {  # imagens do segundo arquivo -> o que o deixa de fora, ou None quando ele entra transcrito
+            "o anúncio, um em cada página": ([(1000, 350, anuncio), (1000, 350, anuncio)], None),
+            "outra imagem com as dimensões do anúncio": ([(1000, 350, b"PNG de um quadro")],
+                                                         "PDF contém imagem sem hash visual comprovado"),
+            "o PNG do anúncio com outras dimensões": ([(1000, 351, anuncio)], "PDF contém imagem que exige conferência visual"),
+            "o anúncio e um brasão": ([(1000, 350, anuncio), (86, 101, b"PNG do brasao")],
+                                      "PDF contém imagem que exige conferência visual"),
+        }
+        for caso, (achadas, de_fora) in casos.items():
+            imagens[:] = achadas
+            for arquivo in (gravado, manifesto):
+                if os.path.exists(arquivo):
+                    os.remove(arquivo)
+            with self.subTest(caso), patch.object(pr.rede, "get", side_effect=AssertionError("não deveria ir à rede")), \
+                    patch.object(pr, "HASHES_DE_INTERFACE", {hashlib.sha256(anuncio).hexdigest()}), \
+                    patch.object(pr, "ANEXO_PENDENTE", True), \
+                    patch("pdf_texto_fiel.subprocess.run", side_effect=pdfimages), \
+                    patch.object(pr, "completar_mapa", side_effect=lambda bruto: (bruto, [])), \
+                    patch.object(pr, "extrair_camada_textual", side_effect=transcricao):
+                self.assertEqual(pr.processar(self.ATO_COM_ANEXOS), ("ok", None))
+                with open(gravado, encoding="utf-8") as f:
+                    texto = f.read()
+                if de_fora is None:
+                    self.assertIn(f'anexos_transcritos: "2 arquivos em PDF, pela camada textual: anexo333138_72083.pdf (sha256 '
+                                  f'{sha[0]}); anexo333138_72084.pdf (sha256 {sha[1]})"\n', texto)
+                    self.assertNotIn("anexos_nao_transcritos", texto)
+                    self.assertTrue(texto.endswith("```text\nANEXO dois\n```\n"))
+                    self.assertFalse(os.path.exists(manifesto))
+                else:
+                    self.assertIn(f'anexos_nao_transcritos: "1 arquivo anexo sem transcrição neste arquivo: anexo333138_72084.pdf '
+                                  f'(sha256 {sha[1]}; {de_fora})"\n', texto)
+                    self.assertNotIn("ANEXO dois", texto)
+                    with open(manifesto, encoding="utf-8") as f:
+                        (linha,) = [json.loads(l) for l in f.read().splitlines()]
+                    self.assertEqual([a["motivo"] for a in linha["anexos"]], [pr.SEM_TRANSCRICAO_FIEL + de_fora])
 
     def test_com_anexo_pendente_o_arquivo_que_a_fonte_nao_entrega_segue_retendo(self):
         gravado = self.pagina_com_anexos([("72083", b"%PDF-1.4 um")])  # o 72084 não está em cache: vai à fonte
