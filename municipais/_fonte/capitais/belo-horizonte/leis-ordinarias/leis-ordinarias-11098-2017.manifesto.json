@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11098",
+  "data": "2017-12-29",
+  "data_publicacao": "2017-12-30",
+  "titulo": "Lei nº 11.098, de 29 de dezembro de 2017",
+  "slug": "leis-ordinarias-11098-2017",
+  "arquivo_sil": "lei11098.doc",
+  "ementa_sil": "Dispõe sobre o Plano Plurianual de Ação Governamental - PPAG - para o quadriênio 2018-2021.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11098/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766350c4dc01636dbcbef70046",
+  "sil_id_doc_da_norma": "2c907f766350c4dc01636dbcbef70046",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2017/leis-ordinarias-11098-2017.md",
+  "sha256": "2794b12890c802d45ce67a20a09941d7972c2dd45541307cd052a222e8df4735",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11098-2017.doc",
+  "sha256_fonte": "2ab8cb8fb03098d49bc4e18ad3d63428e139ed6ec47707f8cb3e515da10a11b5",
+  "sha256_corpo": "235412741aab9c62a0025027b11c72edf5b110dd5ecb14d55f16514ccb63b714",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:29:08.934194",
+  "anexos": [
+    {
+      "nome": "PPAG 2018-2021 completo.pdf",
+      "sil_id_doc_da_norma": "2c907f7661d780a90162207dcf6000af",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7661d780a90162207dcf6000af",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/ppag-2018-2021-completo.pdf",
+      "sha256_fonte": "e56299a62245144681b03800eb9d48aead4ce75a4dc0a1f7b38a4c9a051ddf3e",
+      "bytes": 12445312
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

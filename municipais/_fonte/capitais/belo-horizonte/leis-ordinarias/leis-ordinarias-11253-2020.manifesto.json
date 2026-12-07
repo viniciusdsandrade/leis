@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11253",
+  "data": "2020-09-09",
+  "data_publicacao": "2020-09-10",
+  "titulo": "Lei nº 11.253, de 9 de setembro de 2020",
+  "slug": "leis-ordinarias-11253-2020",
+  "arquivo_sil": "lei11253.doc",
+  "ementa_sil": "Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual de 2021 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11253/2020",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76747765e201747804557e0010",
+  "sil_id_doc_da_norma": "2c907f76747765e201747804557e0010",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2020/leis-ordinarias-11253-2020.md",
+  "sha256": "fa0031eb690c31f83fe0146a33db6e17b840de22d1e1f149d3674d050cd8536e",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11253-2020.doc",
+  "sha256_fonte": "8cc747181b7ad758b7e648caf03443eb645c3e5f9ac75ddb9ab29f805be8981d",
+  "sha256_corpo": "3259c63cb7797baaca1d9c60ff6d99da1a9e02ec8b42f0babee2afacb5837cdc",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:02:47.781484",
+  "anexos": [
+    {
+      "nome": "lei11253-anexos.doc",
+      "sil_id_doc_da_norma": "2c907f76747765e2017478048d280012",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76747765e2017478048d280012",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11253-anexos.doc",
+      "sha256_fonte": "bc5dd706f04016b75d99f7cf7da61bc296cc888bea202db6944f0d39edb453b5",
+      "bytes": 2545664
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

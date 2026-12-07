@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11443",
+  "data": "2022-12-29",
+  "data_publicacao": "2022-12-30",
+  "titulo": "Lei nº 11.443, de 29 de dezembro de 2022",
+  "slug": "leis-ordinarias-11443-2022",
+  "arquivo_sil": "lei11443.doc",
+  "ementa_sil": "Dispõe sobre a revisão do Plano Plurianual de Ação Governamental - PPAG - 2022-2025, para o período de 2023-2025.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11443/2022",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76855d3af601856322af210045",
+  "sil_id_doc_da_norma": "2c907f76855d3af601856322af210045",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2022/leis-ordinarias-11443-2022.md",
+  "sha256": "399ccd96b52ccd8e884337936a357e6695e6743b03ca407e86d3e74d53bf6118",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11443-2022.doc",
+  "sha256_fonte": "3935ab9ae5e959a02b39c9f611b74644f900619cb8b5dcd6d85bfed55f022161",
+  "sha256_corpo": "7bac5c61b3d5f2082eb1172ce64bbea5dcc0807c40455cf1723335ea34c6d65e",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T04:30:50.552294",
+  "anexos": [
+    {
+      "nome": "lei11443-anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f7685b0cb98018604d3c71a00b2",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7685b0cb98018604d3c71a00b2",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11443-anexo.pdf",
+      "sha256_fonte": "be1a8723f131a74bb2952d971f8cec1f37fdf746fdf0fc8ab344aee4a50a8f4f",
+      "bytes": 18667476
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

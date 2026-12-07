@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11097",
+  "data": "2017-12-29",
+  "data_publicacao": "2017-12-30",
+  "titulo": "Lei nº 11.097, de 29 de dezembro de 2017",
+  "slug": "leis-ordinarias-11097-2017",
+  "arquivo_sil": "lei11097.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2018.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11097/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76606e02ed0160b6d1da880193",
+  "sil_id_doc_da_norma": "2c907f76606e02ed0160b6d1da880193",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2017/leis-ordinarias-11097-2017.md",
+  "sha256": "0d7a7144201ee4a9b622154e7b6cdac87d0572ffd51ba164ff120990bf75f9e2",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11097-2017.doc",
+  "sha256_fonte": "dbe209e8c2cae2d6e4ef52fe50de5eec9801c86e6792147c570fcd2dc02215d2",
+  "sha256_corpo": "f155f710866bb8fa149fe19f6caf1fc2fa662ca2e2aba0510bc9b402bd95449e",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:29:17.278835",
+  "anexos": [
+    {
+      "nome": "Livro Orcamento 2018 volume unico.pdf",
+      "sil_id_doc_da_norma": "2c907f7661d780a90162207f74a700b1",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7661d780a90162207f74a700b1",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/livro-orcamento-2018-volume-unico.pdf",
+      "sha256_fonte": "567362e7967050da647d600a750ca6cce5c1a2e74ba45099606ec81fed751224",
+      "bytes": 3847516
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
