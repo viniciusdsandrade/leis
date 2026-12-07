@@ -22,7 +22,8 @@ import tempfile
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import Rede, html_para_md, normalizar_chave, sem_campo_pagina_word, texto_pdf_para_md, yaml_str
+from comum import (Rede, html_do_doc_word, html_para_md, normalizar_chave, sem_campo_pagina_word, texto_pdf_para_md,
+                   yaml_str)
 from baixar_dioly import juntar_hifen, texto_raw, url_segura
 from baixar_organicas_sapl import corpo_de_fonte
 from cmbh_sil import ANEXOS_PLANO_DIRETOR, cache_anexo, url_download, url_ficha
@@ -480,15 +481,19 @@ def baixar_binario(rede, url, destino, timeout=300):
 
 
 def ole_doc_para_md(bruto):
-    """Converte o .doc OLE oficial (ex.: LOMBH-atual.doc) sem inventar PDF derivado."""
+    """Converte o .doc OLE oficial (ex.: LOMBH-atual.doc) sem inventar PDF derivado.
+
+    No textutil, as células de tabela que o HTML cola saem separadas por " | " (html_do_doc_word); o documento em que
+    não dá para separá-las fica retido."""
     with tempfile.TemporaryDirectory() as tmp:
         src = os.path.join(tmp, "a.doc")
         with open(src, "wb") as f:
             f.write(bruto)
         if shutil.which("textutil"):
-            r = subprocess.run(["textutil", "-convert", "html", "-stdout", src],
-                               capture_output=True, timeout=300)
-            corpo = sem_campo_pagina_word(html_para_md(r.stdout.decode("utf-8", "replace")))
+            html, motivo = html_do_doc_word(src)
+            if motivo:
+                return None, motivo
+            corpo = sem_campo_pagina_word(html_para_md(html))
         elif shutil.which("antiword"):
             r = subprocess.run(["antiword", "-w", "0", src], capture_output=True, timeout=300)
             if r.returncode != 0 or not r.stdout.strip():

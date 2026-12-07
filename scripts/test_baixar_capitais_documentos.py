@@ -3,11 +3,12 @@ import tempfile
 import unittest
 from pathlib import Path
 import sys
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baixar_capitais_documentos import (
     CATALOGO, PULAR, gravar_markdown, limpar_chrome_dom, limpar_chrome_md,
-    numero_epigrafe, recortar_lei_dom, sem_campo_pagina_word,
+    numero_epigrafe, ole_doc_para_md, recortar_lei_dom, sem_campo_pagina_word,
 )
 from auditar import validar
 
@@ -143,6 +144,25 @@ class CapitaisSalvadorTest(unittest.TestCase):
         # variantes do Acre: campo sem número e com o formato \*ARABIC escapado no Markdown
         self.assertEqual(sem_campo_pagina_word("**Governador**\n\nPAGE\n\nPAGE 2\n\nPAGE \\\\\\*ARABIC 2"), "**Governador**")
         self.assertEqual(sem_campo_pagina_word("Art. 9º Consulte a\n\nHOME PAGE"), "Art. 9º Consulte a\n\nHOME PAGE")
+
+    def test_doc_do_word_com_celulas_coladas(self):
+        # o HTML do textutil cola as células da linha de tabela irregular; a saída em texto guarda a marca do Word
+        artigo = "Art. 1º Fica aprovada a tabela de vencimentos-base dos cargos do quadro de pessoal da educação."
+        html = f"<p>{artigo}</p><p>8910PROFESSOR</p>"
+
+        def converter(txt):
+            def run(args, **_):
+                return mock.Mock(returncode=0, stdout=(html if args[2] == "html" else txt).encode("utf-8"))
+            with mock.patch("baixar_capitais_documentos.shutil.which", return_value="/usr/bin/textutil"), \
+                    mock.patch("comum.subprocess.run", side_effect=run):
+                return ole_doc_para_md(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1")
+
+        corpo, motivo = converter(f"{artigo}\n\x078\x079\x0710\x07\x07PROFESSOR\x07\x07\n")
+        self.assertIsNone(motivo)
+        self.assertTrue(corpo.endswith(" da educação.\n\n8 | 9 | 10 | | PROFESSOR\n"), corpo)
+        corpo, motivo = converter(f"{artigo}\n\x078\x079\x0711\x07\x07PROFESSOR\x07\x07\n")
+        self.assertIsNone(corpo)
+        self.assertIn("células de tabela", motivo)
 
     def test_gravar_passa_auditoria(self):
         item = next(x for x in CATALOGO if x["slug"] == "plano-diretor-9069-2016")

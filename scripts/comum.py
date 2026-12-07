@@ -1,4 +1,5 @@
 """Utilitários compartilhados pelos baixadores estaduais: rede com limite de taxa, gravação de Markdown e execução."""
+import bisect
 import collections
 import datetime as dt
 import functools
@@ -325,8 +326,163 @@ def texto_office_sem_textutil(bruto, src, ext):
     return ""
 
 
+# a marca de fim de célula, e de fim de linha, das tabelas do .doc do Word. A saída em texto do textutil a guarda nas
+# linhas de tabela que ele não reconhece como tabela, e o HTML dele a descarta, colando o texto das células: "8910" no
+# lugar de "8 | 9 | 10"
+MARCA_CELULA_WORD = "\x07"
+# um pedaço de HTML: uma tag, uma entidade ou um caractere
+PEDACO_HTML = re.compile(r"<[^>]*>|&(?:#\d+|#[xX][0-9a-fA-F]+|[A-Za-z]\w*);|[^<&]|[<&]")
+
+
+class CelulasWordColadas(ValueError):
+    """Células de tabela do .doc do Word que o HTML do textutil cola e que separar_celulas_word não separa com
+    segurança."""
+
+
+def _letras_do_pedaco(pedaco):
+    if len(pedaco) > 1 and pedaco[0] == "<":
+        return ""
+    return "".join(c for c in _html.unescape(pedaco) if not c.isspace())
+
+
+def _texto_corrido(txt):
+    """As letras do texto, sem espaços nem marcas de célula; quantas marcas há em cada posição entre as letras; e as
+    posições das quebras de linha, em ordem."""
+    letras, marcas, quebras = [], {}, []
+    for c in txt:
+        if c == MARCA_CELULA_WORD:
+            marcas[len(letras)] = marcas.get(len(letras), 0) + 1
+        elif c == "\n":
+            if not quebras or quebras[-1] != len(letras):
+                quebras.append(len(letras))
+        elif not c.isspace():
+            letras.append(c)
+    return "".join(letras), marcas, quebras
+
+
+def _letras_e_quebras(trecho):
+    """As letras do trecho de HTML, sem espaços, e as posições entre elas em que um parágrafo acaba e outro começa."""
+    letras, total, quebras = [], 0, set()
+    for pedaco in PEDACO_HTML.findall(trecho):
+        if re.match(r"</p\b", pedaco, re.I):
+            quebras.add(total)
+        letras.append(_letras_do_pedaco(pedaco))
+        total += len(letras[-1])
+    return "".join(letras), {q for q in quebras if 0 < q < total}
+
+
+def _paragrafos_e_celulas(html):
+    """(início, fim) do conteúdo de cada <p> fora de tabela e de cada <td> sem tabela dentro, na ordem do HTML.
+
+    A célula de tabela com outra célula ou tabela dentro não conta (contam as de dentro), nem o parágrafo dentro de
+    célula, de tabela ou de outro parágrafo: os trechos não se sobrepõem."""
+    trechos, abertos = [], []
+    for m in re.finditer(r"<(/?)(p|td|table)\b[^>]*>", html, re.I):
+        nome = m.group(2).lower()
+        if not m.group(1):
+            for aberto in abertos:
+                if nome in ("td", "table") or aberto[0] == "p":
+                    aberto[2] = True  # não conta: tem outro trecho dentro
+            abertos.append([nome, m.end(), False])
+            continue
+        if not any(aberto[0] == nome for aberto in abertos):
+            continue
+        while abertos[-1][0] != nome:
+            abertos.pop()
+        _, inicio, com_dentro = abertos.pop()
+        if com_dentro or nome == "table" or nome == "p" and abertos:
+            continue
+        trechos.append((inicio, m.start()))
+    return sorted(trechos)
+
+
+def _com_separadores(trecho, inicio, marcas):
+    """O trecho de HTML com " | " em cada marca de célula que cai entre as letras dele, tantas vezes quantas as marcas
+    ali: depois dos espaços e das tags que fecham o texto da célula anterior, antes das que abrem o da seguinte, sem
+    tirar a formatação."""
+    saida, posicao, depois_da_letra = [], inicio, 0
+    for pedaco in PEDACO_HTML.findall(trecho):
+        letras = _letras_do_pedaco(pedaco)
+        if letras and posicao != inicio and posicao in marcas:
+            k = depois_da_letra
+            while k < len(saida) and (saida[k].startswith("</") or not _letras_do_pedaco(saida[k])
+                                      and not saida[k].startswith("<")):
+                k += 1
+            saida.insert(k, " | " * marcas[posicao])
+        saida.append(pedaco)
+        if letras:
+            posicao += len(letras)
+            depois_da_letra = len(saida)
+    return "".join(saida)
+
+
+def separar_celulas_word(html, txt):
+    """Separa com " | " o texto das células de tabela que o HTML do textutil cola. Retorna (html, None) ou
+    (None, motivo).
+
+    O textutil não reconhece como tabela as linhas irregulares das tabelas do .doc do Word (com células mescladas ou de
+    tamanhos diferentes). A saída em texto (`txt`) guarda a marca de fim de célula do Word (MARCA_CELULA_WORD), e o
+    HTML a descarta, colando as células num parágrafo só ("8910...28PROFESSOR" na Lei 11.679/2024 de Belo Horizonte).
+
+    Cada parágrafo fora de tabela e cada célula de tabela do HTML é procurado no texto, os dois sem espaços, nas
+    ocorrências com as mesmas quebras de parágrafo dele. O que tem ocorrência sem marca entre as letras é texto inteiro
+    e fica como está. O que só aparece com marcas recebe " | " em cada uma, na primeira ocorrência depois da do último
+    trecho separado, porque o HTML e o texto seguem a ordem do documento. Duas marcas seguidas dão " |  | ": célula
+    vazia ou fim de linha, que o texto não distingue.
+
+    Retém quando sobra marca entre letras do mesmo parágrafo, porque o texto colado ficaria. Sem marca, ou com o NUL da
+    saída de um OLE que não é .doc do Word (planilha, apresentação), devolve o HTML como veio."""
+    if "\x00" in txt:
+        return html, None
+    letras, marcas, quebras = _texto_corrido(txt)
+    if not marcas:
+        return html, None
+    posicoes = sorted(marcas)
+
+    def entre(lista, inicio, fim):
+        return lista[bisect.bisect_right(lista, inicio):bisect.bisect_left(lista, fim)]
+
+    trocas, separadas, cursor = [], set(), 0
+    for inicio, fim in _paragrafos_e_celulas(html):
+        alvo, suas_quebras = _letras_e_quebras(html[inicio:fim])
+        if len(alvo) < 2:
+            continue
+        coladas, inteiro, achado = [], False, letras.find(alvo)
+        while achado >= 0 and not inteiro:
+            if {q - achado for q in entre(quebras, achado, achado + len(alvo))} == suas_quebras:
+                if entre(posicoes, achado, achado + len(alvo)):
+                    coladas.append(achado)
+                else:
+                    inteiro = True
+            achado = letras.find(alvo, achado + 1)
+        coladas = [c for c in coladas if c >= cursor]
+        if inteiro or not coladas:
+            continue
+        cursor = coladas[0] + len(alvo)
+        separadas.update(posicoes[bisect.bisect_left(posicoes, coladas[0]):bisect.bisect_right(posicoes, cursor)])
+        trocas.append((inicio, fim, _com_separadores(html[inicio:fim], coladas[0], marcas)))
+    # a marca numa quebra de parágrafo, antes da primeira letra ou depois da última, não cola nada
+    if set(marcas) - separadas - set(quebras) - {0, len(letras)}:
+        return None, ("células de tabela do .doc coladas no HTML do textutil, sem parágrafo correspondente na saída em "
+                      "texto; conferir a tabela")
+    for inicio, fim, novo in reversed(trocas):
+        html = html[:inicio] + novo + html[fim:]
+    return html, None
+
+
+def html_do_doc_word(src):
+    """(html, motivo) do .doc do Word em `src` pelo textutil, com as células de tabela coladas separadas
+    (separar_celulas_word)."""
+    html, txt = (subprocess.run(["textutil", "-convert", formato, "-stdout", src], capture_output=True, timeout=300)
+                 .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
+    return separar_celulas_word(html, txt)
+
+
 def extrair_texto(bruto, url="", content_type=""):
-    """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto."""
+    """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
+
+    O .doc do Word passa por html_do_doc_word, que separa as células de tabela que o HTML do textutil cola; quando não
+    as separa com segurança, levanta CelulasWordColadas."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]
@@ -343,6 +499,11 @@ def extrair_texto(bruto, url="", content_type=""):
             with open(src, "wb") as f:
                 f.write(bruto)
             if shutil.which("textutil"):
+                if bruto.startswith(b"\xd0\xcf\x11\xe0"):
+                    html, motivo = html_do_doc_word(src)
+                    if motivo:
+                        raise CelulasWordColadas(motivo)
+                    return html, None
                 r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
                 return r.stdout.decode("utf-8", "replace"), None
             return None, texto_office_sem_textutil(bruto, src, ext)
@@ -1010,7 +1171,10 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
         texto, motor_imagem = ocr_imagem(bruto)
         html = None
     else:
-        html, texto = extrair_texto(bruto, url, content_type)
+        try:
+            html, texto = extrair_texto(bruto, url, content_type)
+        except CelulasWordColadas as e:
+            return None, str(e)
     if texto is not None:
         recortado = False
         aviso = AVISO_OCR_IMAGEM.replace("imagem;", f"imagem ({motor_imagem});") if motor_imagem else ""
