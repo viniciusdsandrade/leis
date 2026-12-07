@@ -1,0 +1,418 @@
+{
+  "data": "2026-12-07",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/SE/decretos/1985/dec-7208-1985-id34613.md",
+      "sha256_md": "7b5df104054e97536d823b77767f06c71e18afc755f620debcc86fb9b7cf9922",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/7208",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/34613/DN-7208-1985.pdf",
+        "sha256_arquivo": "69e231ceff3cfa1c33a57c33abdea51b71cbb6ea5392291c77420c9dd2f93a6b",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.11,
+            "palavras_conhecidas": 0.854,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1986/dec-7678-a-1986-id33932.md",
+      "sha256_md": "6b2c30fcb8224a906ea6e4c5b30545622b3ecd26636102c01925c83ba74f9f05",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/7678-A",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/33932/DN-7678A-1986.pdf",
+        "sha256_arquivo": "fe824adc5726f74ec04a7caff0d3a1868238edc3791d29318e6108afef753bfe",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.168,
+            "palavras_conhecidas": 0.888,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1989/dec-10731-1989-id29659.md",
+      "sha256_md": "1d0eb2467909c9e9d0195bb3f509c0f1b4884f3748a20a2a752c7216d8f6b24a",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/10731",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/29659/DN-10731-1989_ocred.pdf",
+        "sha256_arquivo": "ba8231f66ba2e9f71e685ebe1c95a0d98b78e0af2aa44152c2d76fea9e2ffe28",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.108,
+            "palavras_conhecidas": 0.88,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1993/dec-13630-1993-id351.md",
+      "sha256_md": "a5ff21b089c5b6491f3f7e82ace4f177208a65ab7059f3cc9a3c6db5f8f745e0",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/13630",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/351/MDQvMDUvMTk5M18xMy42MzA%3D.pdf",
+        "sha256_arquivo": "56c63eaa23648b6f17a8c0316e883e1a728434ae36a27ec7ac944cd48d922765",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.275,
+            "palavras_conhecidas": 0.939,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1995/dec-15438-1995-id16790.md",
+      "sha256_md": "08a19d0a3b58f02a1b83693fbbcf10546b62dcf4e67deee47429d39f1d956bf4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/15438",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16790/MDIvMDgvMTk5NV8xNS40Mzg%3D.pdf",
+        "sha256_arquivo": "bb07e43c09452d3c38bdf8d2681ea7b4aeabfac084ea55db01e2a81928fed57c",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.143,
+            "palavras_conhecidas": 0.948,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1997/dec-16666-1997-id23429.md",
+      "sha256_md": "ab9369fa521b5f5a3ebb7d7c5c000871a8fd287f7c1453bbd53f79e7a2bdafa3",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/16666",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/23429/MjEvMDgvMTk5N18xNi42NjY%3D.pdf",
+        "sha256_arquivo": "cdf0b06f7e88012b6b534ba3191913c340b0f228b913b257b3da385107dfc3ae",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.115,
+            "palavras_conhecidas": 0.929,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2001/dec-19921-2001-id16656.md",
+      "sha256_md": "8a6780b1d7215edd6adbdad9d3e77b520985e65d3e950f428a80a30e460c0e83",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/19921",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16656/MTMvMDgvMjAwMV8xOS45MjE%3D.pdf",
+        "sha256_arquivo": "c711db6057c268918f5ad877d0bc21e8cc0d06435baf1992938987999ebb2a4c",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.217,
+            "palavras_conhecidas": 0.934,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2003/dec-22122-2003-id7109.md",
+      "sha256_md": "aa768d0129a967b25bad8a1020887d182473cda8dc4255238baf032cd2bd7f88",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/22122",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/7109/MjUvMDgvMjAwM18yMi4xMjI%3D.pdf",
+        "sha256_arquivo": "17b8853fd3971a125847d38b0e4da0169c7bf5b5e302664ce0272353f82d6fa0",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.142,
+            "palavras_conhecidas": 0.933,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2004/dec-22868-2004-id16536.md",
+      "sha256_md": "dd06e0aef868bee430b5e786127c907426751e0d668a854d80d11fd4b4b54865",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/22868",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16536/MjcvMDcvMjAwNF8yMi44Njg%3D.pdf",
+        "sha256_arquivo": "d34ed729a544cb068a91e467398b7dacf96aff22646c17d0a5d8a077b9399b36",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.13,
+            "palavras_conhecidas": 0.884,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2006/dec-23901-2006-id21501.md",
+      "sha256_md": "911626dae02577ed95a1b41d16e7113b5674724e0291ad87316dfdd1dbdb80a4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/23901",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/21501/MjEvMDcvMjAwNl8yMy45MDE%3D.pdf",
+        "sha256_arquivo": "bac7777d06b4930f1536992a519dcdd2e71cfe52b0e69b183b24ba9193bc24c1",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.179,
+            "palavras_conhecidas": 0.94,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2008/dec-25411-2008-id18684.md",
+      "sha256_md": "92cfc662a92c9edd087ab6291d25a12e82b9ad737d5d198a5b0a438c24e08b9f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/25411",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/18684/MTAvMDcvMjAwOF8yNS40MTE%3D.pdf",
+        "sha256_arquivo": "5739a6cca2ed8ecb4364eb5f86aa5fbc0dbb3057f19696775188279d56a65e8a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.132,
+            "palavras_conhecidas": 0.924,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2009/dec-26007-a-2009-id6049.md",
+      "sha256_md": "0adbd24677675d9d42d96b645be3cc8d61b5b2c53f4b918f4c40bf710dda54b4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/26007%2FA",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6049/MjAvMDMvMjAwOV8yNi4wMDcvQQ%3D%3D.pdf",
+        "sha256_arquivo": "3b3fb7411c73168ee489eb4a80606bfd9b754e3d4b776658d7b88121f9c790c6",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.233,
+            "palavras_conhecidas": 0.872,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2011/dec-27960-2011-id6439.md",
+      "sha256_md": "9eea7d9f0b5cb02d7cd632dba1d0a664a32559f8fbb5bb8c2b68971a09fbd2c4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/27960",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6439/MjIvMDcvMjAxMV8yNy45NjA%3D.pdf",
+        "sha256_arquivo": "619946b7204787dba44b168e05a262a600da91396069872ae7d9b3194cb1857f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.135,
+            "palavras_conhecidas": 0.949,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/2013/dec-29343-2013-id4575.md",
+      "sha256_md": "5b2ed2218b584efdb4a42e0a64cc04d44557cd68bebc0f4443fa2f7657db7397",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "76c9008192db682a209a54f0802b423148f272b76018c90cecd716383dd80576",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/29343",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/4575/MTYvMDcvMjAxM18yOS4zNDM%3D.pdf",
+        "sha256_arquivo": "b4f443e3b52eb0640d32b0e1402e29bd489de881c3ef41d7e3662d496c3afe66",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.169,
+            "palavras_conhecidas": 0.937,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -5,6 +5,11 @@ quando a hipótese se sustenta no documento inteiro: substituindo todo "Art. d9"
 a sequência de artigos tem de ficar não decrescente e começar em 1. Assim um "Art. 19" legítimo
 (num texto que já tem os artigos 1 a 18) nunca é alterado.
 
+corrigir_titulos() leva a mesma conferência aos títulos de artigo do texto do PDF, antes da conversão
+para Markdown, com as outras leituras do "º" (0 e 2, além do 9): os títulos, do primeiro ao último,
+têm de formar 1, 2, 3... seguidos. Quem a usa é o conversor de cada fonte; o main abaixo segue só
+com a corrida de 19.
+
 Mexe apenas em arquivos marcados como OCR. Uso:
 
     python3 -I scripts/corrigir_ocr.py            # simulação: só relata
@@ -66,6 +71,51 @@ def corrigir(texto, limite):
         return m.group(0)
 
     return ARTIGO.sub(troca, texto)
+
+
+# título de artigo no começo de uma linha do texto do PDF: "Art. 12 -", "Art.10 -", "Art. lé -", "ARTIGO 2º"
+TITULO = re.compile(r"(?im)^([ \t\f]*art(?:igo)?(?![a-z])\.?[ \t]*)([^\s\-–—.,:;)]+)")
+ORDINAL = re.compile(r"(\d{1,3})([º°oª]?)")
+UM_ILEGIVEL = re.compile(r"[1lIi|!]\S{0,2}")  # "lé", "I", "1é": o 1º que o OCR não leu
+
+
+def corrigir_titulos(texto):
+    """Corrige, no texto do PDF, com as linhas do original, os títulos de artigo em que o OCR leu o "º" como algarismo:
+    "Art. 12", "Art. 20" e "Art. 39" no lugar de "Art. 1º", "Art. 2º" e "Art. 3º". Devolve o texto e quantos títulos
+    mudaram.
+
+    Como em corrigir(), a hipótese vale no documento inteiro ou não se aplica: os títulos de artigo no começo de linha,
+    na ordem, têm de ser 1, 2, 3... seguidos.
+    - Do 1 ao 9, o título é o número com o "º" (ou "°", "o", "ª"), sem ele, ou com um algarismo no lugar dele, 0, 2 ou 9
+      ("12" é o 1º, "20" é o 2º, "39" é o 3º). Só esse último caso muda.
+    - Do 10 em diante, o título é o próprio número, que não leva o "º" que o OCR troca.
+    - Só o primeiro título pode estar ilegível ("Art. lé", "Art. I"): os seguintes dizem que ele é o 1º.
+    Com menos de dois títulos, ou com um só fora da sequência, o texto fica como está: a citação que caiu no começo da
+    linha e o regulamento anexo, que recomeça no 1º, desfazem a hipótese. No documento sem erro, como o de arts. 1º a
+    30, nada muda.
+    """
+    titulos = list(TITULO.finditer(texto))
+    if len(titulos) < 2:
+        return texto, 0
+    trocas = []
+    for k, m in enumerate(titulos, 1):
+        token = m.group(2)
+        lido = ORDINAL.fullmatch(token)
+        if not lido:
+            if k == 1 and UM_ILEGIVEL.fullmatch(token):
+                trocas.append((m.start(2), m.end(2), "1º"))
+                continue
+            return texto, 0
+        numero, marca = lido.groups()
+        if numero == str(k):
+            continue
+        if k <= 9 and not marca and numero[:-1] == str(k) and numero[-1] in "029":
+            trocas.append((m.start(2), m.end(2), f"{k}º"))
+            continue
+        return texto, 0
+    for inicio, fim, novo in reversed(trocas):
+        texto = texto[:inicio] + novo + texto[fim:]
+    return texto, len(trocas)
 
 
 def main(aplicar):
