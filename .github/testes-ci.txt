@@ -30,6 +30,7 @@ test_colunas_sapl.py
 test_comum_decodificar.py
 test_comum_executar.py
 test_comum_datas_conferidas.py
+test_comum_celulas_word.py
 test_contexto_completo_ta.py
 test_continuacao_indice_ta_coerente_20261027.py
 test_corrigir_ocr.py
