@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12104.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12104/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe2341019ff59a192c0109"
 sha256_fonte: "a3e11116f62a1bade444021b0702dfea05a817d1239d3c3e674d39f86f41be52"
-sha256_texto: "72cab465d5e7a17125d74ed95a900aa26a8bfaf7b6a2e44d8fb94839a8fb7afc"
+sha256_texto: "302fc066c6f6dc421b03cca992474141a59192bcf20c82f9cc8fd3d5c2caac83"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.104, de 11 de agosto de 2026
 
-LEI Nº 12.104, DE 11 DE AGOSTO DE 2026
+**LEI Nº 12.104, DE 11 DE AGOSTO DE 2026**
 
-Dá o nome de Ana Ferreira Gomes ao Beco Primeiro de Novembro, no Bairro Vila Mantiqueira.
+**Dá o nome de Ana Ferreira Gomes ao Beco Primeiro de Novembro, no Bairro Vila Mantiqueira.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 11 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 749/26, de autoria do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 749/26, de autoria do vereador Wagner Ferreira)*
 

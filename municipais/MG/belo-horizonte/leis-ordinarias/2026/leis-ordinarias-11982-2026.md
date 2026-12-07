@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11982.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11982/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d2a0b6436008b"
 sha256_fonte: "f9a60c21726405e0fc7ee1fcb0c714710375540e98ca3a62a82ac395b9560fd2"
-sha256_texto: "cd3355d42b77c44327da34ce0487e2388299ecf9bc239ed97c248ad97210031f"
+sha256_texto: "d1e90447ee005c35f135cf29c3bac105316cf706bd07218b25bd3b0df9aa40f6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.982, de 25 de março de 2026
 
-LEI Nº 11.982, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.982, DE 25 DE MARÇO DE 2026**
 
-Promove o reajuste da remuneração dos servidores da CMBH.
+**Promove o reajuste da remuneração dos servidores da CMBH.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 685/26, de autoria da Mesa)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 685/26, de autoria da Mesa)*
 

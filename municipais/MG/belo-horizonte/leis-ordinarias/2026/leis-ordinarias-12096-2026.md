@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12096.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12096/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fae2143019fb374924c005e"
 sha256_fonte: "00aabcab2585abdc4d65429fc72a595b4ede3e1490aab24eb4040c34db42f91f"
-sha256_texto: "69f3e3ceb346d88a3ae4f0cb24616d29178298c3c0e3080395c8d6ae1913d0f0"
+sha256_texto: "5c217579ccbe1e7684a51a41db712cdae9c63150a188ecc3225b74146f7210dc"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.096, de 29 de julho de 2026
 
-LEI Nº 12.096, DE 29 DE JULHO DE 2026
+**LEI Nº 12.096, DE 29 DE JULHO DE 2026**
 
-Institui a Política Municipal de Atenção à Pessoa com Transtorno de Acumulação.
+**Institui a Política Municipal de Atenção à Pessoa com Transtorno de Acumulação.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -69,7 +69,9 @@ V - parcerias com instituições de ensino, conselhos profissionais e organizaç
 
 Belo Horizonte, 29 de julho de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 605/25, de autoria do vereador Maninho Félix)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 605/25, de autoria do vereador Maninho Félix)*
 

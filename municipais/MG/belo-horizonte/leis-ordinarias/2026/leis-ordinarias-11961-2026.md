@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11961.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11961/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019bc17f14d50024"
 sha256_fonte: "7b29961b73cae2c37ecc14c228b31690296cd68a8260a15d79b6dd6fd333ba87"
-sha256_texto: "28574446511454dc4ff87d87ec3134ed044dfe8fa15ac016a9eaddea68f5025b"
+sha256_texto: "bff8ca2fd2daa1ca4696ae2f247ece6c6fbab683a9fd6e7d82cabbc0d36d4250"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.961, de 14 de janeiro de 2026
 
-LEI Nº 11.961, DE 14 DE JANEIRO DE 2026
+**LEI Nº 11.961, DE 14 DE JANEIRO DE 2026**
 
-Declara de relevante interesse cultural, social e econômico para o Município de Belo Horizonte o concurso Comida di Buteco.
+**Declara de relevante interesse cultural, social e econômico para o Município de Belo Horizonte o concurso Comida di Buteco.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 14 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 270/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 270/25, de autoria do vereador Sargento Jalyson)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12156.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12156/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a15985b6480156"
 sha256_fonte: "18bde34b7d1ec4a98773d87c32ef162c6668c07251b0123908a23344e82ab344"
-sha256_texto: "ff875aa487eb429a3cfb5c7ef383ab40e49a7c1b511f90d763c2901c94ccd73e"
+sha256_texto: "781d419fa647ba6fdb84d1dc22baacfef514e48dc65c8a2e2f05f90a41898bc5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.156, de 19 de outubro de 2026
 
-LEI Nº 12.156, DE 19 DE OUTUBRO DE 2026
+**LEI Nº 12.156, DE 19 DE OUTUBRO DE 2026**
 
-Dá o nome de Maria das Graças Silva à Praça do Confisco, no Bairro Confisco.
+**Dá o nome de Maria das Graças Silva à Praça do Confisco, no Bairro Confisco.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 19 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 845/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 845/26, de autoria do vereador Bruno Miranda)*
 

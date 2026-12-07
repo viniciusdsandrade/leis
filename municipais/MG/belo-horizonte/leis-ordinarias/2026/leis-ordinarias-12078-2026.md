@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12078.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12078/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f89cd56610061"
 sha256_fonte: "7d27a0fd9a12c4955f94a5c7979a98885227dcec3aa4ba320fb641b6ad4d89b5"
-sha256_texto: "9f8a4c9f0933e70314d69358e6764c280f05750c7e79249cd0d2a7139cb48192"
+sha256_texto: "f8bb4d4242a4812d97fa4312209cb0f58496af1f14ebe44a54aa3ae680a5b513"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.078, de 21 de julho de 2026
 
-LEI Nº 12.078, DE 21 DE JULHO DE 2026
+**LEI Nº 12.078, DE 21 DE JULHO DE 2026**
 
-Institui o Programa Municipal de Proteção ao Denunciante de Corrupção.
+**Institui o Programa Municipal de Proteção ao Denunciante de Corrupção.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -67,7 +67,9 @@ VI - implementação de mecanismos de acompanhamento e orientação ao denuncian
 
 Belo Horizonte, 21 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 610/25, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 610/25, de autoria do vereador Helton Junior)*
 

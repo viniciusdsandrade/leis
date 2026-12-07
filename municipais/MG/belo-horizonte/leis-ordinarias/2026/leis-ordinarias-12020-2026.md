@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12020.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12020/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e5eb6306b0003"
 sha256_fonte: "48a0b9c3bfb506ee109bda74646feab7441d5479f0af419d814f0fe17fde23c9"
-sha256_texto: "28cf173a5c7de1b456216ce8b91d4e1199d68bebf552ae85edc4b3d8a218f235"
+sha256_texto: "38614236fce247b376b882907be5537aaab93dc1cd37b1a33d2d188ca6f03068"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.020, de 22 de maio de 2026
 
-LEI Nº 12.020, DE 22 DE MAIO DE 2026
+**LEI Nº 12.020, DE 22 DE MAIO DE 2026**
 
-Dá o nome de Cleiton Serafim Gonçalves à Rua 11, no Bairro Novo Aarão Reis.
+**Dá o nome de Cleiton Serafim Gonçalves à Rua 11, no Bairro Novo Aarão Reis.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 22 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 634/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 634/25, de autoria do vereador Neném da Farmácia)*
 

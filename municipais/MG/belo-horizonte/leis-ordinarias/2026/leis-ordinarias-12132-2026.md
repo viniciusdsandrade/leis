@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12132.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12132/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a090b0370900ba"
 sha256_fonte: "891b7fa88fbeb99873bc824be211cd3c7b46f703bc445760cf802a07f5342f5d"
-sha256_texto: "ad31d519feeed4c284bc29f0042f85ca491ba23c1095a92bc75e0d2852f3f4d9"
+sha256_texto: "a3b7f0d2f960e09a645194c3b0d664d8b21c9d4d2758e1f99b5bb633fef62590"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.132, de 10 de setembro de 2026
 
-LEI Nº 12.132, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.132, DE 10 DE SETEMBRO DE 2026**
 
-Dá o nome de Eveline Prado Trevisan à Ecozona ou Zona 30, quarteirão fechado, popularmente denominada Praça Joaquim Ferreira da Luz, no Bairro Santa Tereza.
+**Dá o nome de Eveline Prado Trevisan à Ecozona ou Zona 30, quarteirão fechado, popularmente denominada Praça Joaquim Ferreira da Luz, no Bairro Santa Tereza.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 781/26, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 781/26, de autoria do vereador Helton Junior)*
 

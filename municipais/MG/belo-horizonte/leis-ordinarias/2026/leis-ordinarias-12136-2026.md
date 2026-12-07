@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12136.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12136/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0aeb5fb01a0af018fbb001e"
 sha256_fonte: "41bcf6bb43920166d7ce1eb729bf8dda7b34172692124f28e58a4d4d5d7d1391"
-sha256_texto: "7feefa397da8fc13b9e8e7f683738404c20de83d23678f6409abd4a9f5551513"
+sha256_texto: "46165956d42c849e6be7463d9a330badb7289dba7055c9349d2044aab4f90df6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.136, de 16 de setembro de 2026
 
-LEI Nº 12.136, DE 16 DE SETEMBRO DE 2026
+**LEI Nº 12.136, DE 16 DE SETEMBRO DE 2026**
 
-Dispõe sobre o ressarcimento ao Município das despesas públicas decorrentes de atendimento a animal vítima de maus-tratos.
+**Dispõe sobre o ressarcimento ao Município das despesas públicas decorrentes de atendimento a animal vítima de maus-tratos.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -39,7 +39,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 16 de setembro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 497/25, de autoria do vereador Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 497/25, de autoria do vereador Wanderley Porto)*
 

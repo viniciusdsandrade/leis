@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12086.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12086/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019fad617fb60144"
 sha256_fonte: "a4e99e8606d2ca0768650101f719eea30828d3f4beef25604159868b3b5f5ec7"
-sha256_texto: "a3a497f1d1de0767678eb6b98e432bbd866d7972526ea8e6ace33914671a782f"
+sha256_texto: "39fcc906db9876e05ec06ca5c8a0b941de00832de79c7e2615b86fac9aa1fe30"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.086, de 28 de julho de 2026
 
-LEI Nº 12.086, DE 28 DE JULHO DE 2026
+**LEI Nº 12.086, DE 28 DE JULHO DE 2026**
 
-Institui a Política Municipal do Convívio Saudável Geracional.
+**Institui a Política Municipal do Convívio Saudável Geracional.**
 
 O povo do Município de Belo Horizonte por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -95,7 +95,9 @@ VI - a criação de um selo de qualidade ou certificação para empresas e insti
 
 Belo Horizonte, 28 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 498/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 498/25, de autoria do vereador Arruda)*
 

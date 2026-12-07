@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12093.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12093/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019fad775dec017a"
 sha256_fonte: "7a06f780ed8e25d19933b405a18f22c2d34a0f30d08f3d756ce565c8983ac898"
-sha256_texto: "9aa285278a72768793d53b6cd82f3f6af365e65fcf2dd5fac9a5f690234bc33c"
+sha256_texto: "823d84314418ae4d90ac49aff690b593f8df642a08fde8be4c7d99b8a7c21c12"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.093, de 28 de julho de 2026
 
-LEI Nº 12.093, DE 28 DE JULHO DE 2026
+**LEI Nº 12.093, DE 28 DE JULHO DE 2026**
 
-Dá o nome de Eliane de Grammont à Rua 2, no Bairro Vista do Sol.
+**Dá o nome de Eliane de Grammont à Rua 2, no Bairro Vista do Sol.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 28 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 770/26, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 770/26, de autoria do vereador Neném da Farmácia)*
 

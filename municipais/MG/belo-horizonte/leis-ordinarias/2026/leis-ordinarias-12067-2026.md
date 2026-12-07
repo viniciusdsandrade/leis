@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12067.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12067/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f609f2ae401b2"
 sha256_fonte: "4237c99e7f9eb074e5e0b47958bebd84801b4248f14bc2970ac968e78c009f36"
-sha256_texto: "752e5f297364c91bd8f632f97322220b1cec40526fefc0c1b4b670fc3379f758"
+sha256_texto: "2ef40423046fa6d0dcf2e56f96b1ce412b9921d579072fce5c5c7e81b221a7b2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.067, de 13 de julho de 2026
 
-LEI Nº 12.067, DE 13 DE JULHO DE 2026
+**LEI Nº 12.067, DE 13 DE JULHO DE 2026**
 
-Reconhece como evento oficial artístico-cultural popular e democrático do Município o Arraial de Belô.
+**Reconhece como evento oficial artístico-cultural popular e democrático do Município o Arraial de Belô.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -53,9 +53,9 @@ IX - a preservação da gastronomia.
 
 **Art. 3º** - O Arraial de Belô é composto por programação cultural, artística, gastronômica e musical relacionada às tradições juninas, tendo como eixo estruturante o Concurso Municipal de Quadrilhas Juninas de Belo Horizonte.
 
-**§ 1º** - O concurso a que se refere o caput deste artigo constitui manifestação tradicional e competitiva de relevante interesse cultural e social para o Município.
+**§ 1º** - O concurso a que se refere o *caput* deste artigo constitui manifestação tradicional e competitiva de relevante interesse cultural e social para o Município.
 
-**§ 2º** - As quadrilhas juninas participantes do concurso a que se refere o caput deste artigo são reconhecidas como importantes agentes de preservação das tradições populares e da cultura junina belo-horizontina.
+**§ 2º** - As quadrilhas juninas participantes do concurso a que se refere o *caput* deste artigo são reconhecidas como importantes agentes de preservação das tradições populares e da cultura junina belo-horizontina.
 
 **§ 3º** - O reconhecimento de manifestações juninas espontâneas realizadas nos territórios da cidade não implica obrigação de financiamento, de estruturação operacional ou de apoio direto por parte do poder público.
 
@@ -73,7 +73,7 @@ IV - outras fontes legalmente instituídas.
 
 **Art. 6º** - O Executivo poderá instituir grupo de trabalho com o objetivo de planejar, coordenar e monitorar a realização anual do Arraial de Belô.
 
-**Parágrafo único** - O grupo de trabalho a que se refere o caput deste artigo poderá ser composto por representantes dos órgãos públicos envolvidos na realização do evento e por representantes dos segmentos da sociedade civil que compõem o Arraial de Belô.
+**Parágrafo único** - O grupo de trabalho a que se refere o *caput* deste artigo poderá ser composto por representantes dos órgãos públicos envolvidos na realização do evento e por representantes dos segmentos da sociedade civil que compõem o Arraial de Belô.
 
 **Art. 7º** - O Executivo regulamentará esta lei, no que couber.
 
@@ -81,7 +81,9 @@ IV - outras fontes legalmente instituídas.
 
 Belo Horizonte, 13 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 366/25, de autoria dos vereadores Professor Juliano Lopes e Cláudio do Mundo Novo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 366/25, de autoria dos vereadores Professor Juliano Lopes e Cláudio do Mundo Novo)*
 

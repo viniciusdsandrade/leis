@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12038.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12038/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019eb6cadac6030c"
 sha256_fonte: "48d7a256d8fd39f514525d170a7376bfbfb64284875ded63b01f9cb14d19d5a6"
-sha256_texto: "ca0fa5ecd6047b926292d602bca19eba0873779dfc734ce530797b2c88a84c09"
+sha256_texto: "f91c0d4a7dcb06fe79b22e83b6857241fc9f20fb89490a62f5f0e478760819b6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.038, de 10 de junho de 2026
 
-LEI Nº 12.038, DE 10 DE JUNHO DE 2026
+**LEI Nº 12.038, DE 10 DE JUNHO DE 2026**
 
-Dá o nome de Lô Borges ao espaço multiuso localizado no Parque Municipal Américo Renné Giannetti, no Bairro Centro.
+**Dá o nome de Lô Borges ao espaço multiuso localizado no Parque Municipal Américo Renné Giannetti, no Bairro Centro.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 636/26, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 636/26, de autoria do Executivo)*
 

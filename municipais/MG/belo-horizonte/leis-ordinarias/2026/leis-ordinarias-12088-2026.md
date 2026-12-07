@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12088.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12088/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019fad6bed780157"
 sha256_fonte: "970a57c48478fdfd04f27a1400897914b223abaac3c5300495020dec95534e5e"
-sha256_texto: "64f27694c3201d230a01524a63b14fe6dd3c1228cdf826e4b7a606eacae71ba5"
+sha256_texto: "0fa6cf05fdf6882b637484f73356403220dae06918ffcd96e28e461b20a87f32"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.088, de 28 de julho de 2026
 
-LEI Nº 12.088, DE 28 DE JULHO DE 2026
+**LEI Nº 12.088, DE 28 DE JULHO DE 2026**
 
-Dá o nome de Iracema Prado da Silva à Rua A, no Bairro Novo Tupi.
+**Dá o nome de Iracema Prado da Silva à Rua A, no Bairro Novo Tupi.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 28 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 744/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 744/26, de autoria do vereador Bruno Miranda)*
 

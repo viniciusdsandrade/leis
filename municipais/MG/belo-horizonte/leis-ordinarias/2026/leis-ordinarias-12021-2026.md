@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12021.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12021/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e6946f7460175"
 sha256_fonte: "32bfdec45acd63bc461b67a39434de94810b4a48db5d25412ae5a6162f585dab"
-sha256_texto: "48bd630f5f4d2e58156afd54e60989608dae57a0d01fdbbb28edd6711a6e9fe0"
+sha256_texto: "1f9998d7d5a82170f9c92546c0f567dc244d4576a64fe7f3242475a81e4e0d7a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.021, de 26 de maio de 2026
 
-LEI Nº 12.021, DE 26 DE MAIO DE 2026
+**LEI Nº 12.021, DE 26 DE MAIO DE 2026**
 
-Autoriza o Poder Executivo a instituir o CPPIBH.
+**Autoriza o Poder Executivo a instituir o CPPIBH.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -63,7 +63,9 @@ IV - encaminhamento da pessoa idosa para processos seletivos e oportunidades de 
 
 Belo Horizonte, 26 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 351/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 351/25, de autoria do vereador Arruda)*
 

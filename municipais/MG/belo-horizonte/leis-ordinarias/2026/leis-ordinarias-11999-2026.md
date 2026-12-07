@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11999.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11999/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019dcea4a011001c"
 sha256_fonte: "ee21862f679e563476991d7187960700f3a86071659eba7ff2c35ddb9c6144e1"
-sha256_texto: "cccc0e00f02643914e84715ebbb341e39c79005dc8bd74f6fe395449fc556689"
+sha256_texto: "4d6fedbea84fe235cd1e70185ad453c97608689f91903d2900aae66508ef842e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.999, de 24 de abril de 2026
 
-LEI Nº 11.999, DE 24 DE ABRIL DE 2026
+**LEI Nº 11.999, DE 24 DE ABRIL DE 2026**
 
-Dá o nome de Flávia Elian Moreira à Rua Quatro, no Bairro Parque São José.
+**Dá o nome de Flávia Elian Moreira à Rua Quatro, no Bairro Parque São José.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 24 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 563/25, de autoria do vereador Maninho Félix)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 563/25, de autoria do vereador Maninho Félix)*
 

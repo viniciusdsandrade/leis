@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12022.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12022/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e694da7ca017c"
 sha256_fonte: "7c926cfd77eab7840715b0917b7a0ee9292c6ba43378796c3bd9263c4e9dfa10"
-sha256_texto: "9cf48354b5ea00a7c5985d74c87f2b550ff882eacaaecd4facab0d479d8f9b90"
+sha256_texto: "fbb7479b8eecea76bf224f5414287d2718480137dc61b48e51eeb11958bf56b0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.022, de 26 de maio de 2026
 
-LEI Nº 12.022, DE 26 DE MAIO DE 2026
+**LEI Nº 12.022, DE 26 DE MAIO DE 2026**
 
-Institui o Programa Municipal de Inclusão Sensorial nas Escolas da Rede Pública de Belo Horizonte.
+**Institui o Programa Municipal de Inclusão Sensorial nas Escolas da Rede Pública de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -53,7 +53,9 @@ IV - fomentar parcerias com instituições de ensino superior, associações e o
 
 Belo Horizonte, 26 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 316/25, de autoria do vereador Leonardo Ângelo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 316/25, de autoria do vereador Leonardo Ângelo)*
 

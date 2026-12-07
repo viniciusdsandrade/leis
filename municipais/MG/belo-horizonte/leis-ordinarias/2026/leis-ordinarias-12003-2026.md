@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12003.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12003/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019df82599bb0161"
 sha256_fonte: "1ef97831456ab3ce82b4bc46d5817eee3f89170023be54688401bdc362edd7ec"
-sha256_texto: "df10dab19ff41db98b99439b2fae6ecf601e3ca96e585560ecc261878c690663"
+sha256_texto: "44a9dd8b92278ae2cf1cdd69858ddf22194ff95e466137ec0bf42b4b7f88fd8e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.003, de 4 de maio de 2026
 
-LEI Nº 12.003, DE 4 DE MAIO DE 2026
+**LEI Nº 12.003, DE 4 DE MAIO DE 2026**
 
-Dispõe sobre os procedimentos para o tratamento do usuário ou dependente de drogas em uma rede de atenção à saúde no Município e sobre a internação voluntária e involuntária de dependente de drogas, nos termos da Lei Federal nº 11.343/06.
+**Dispõe sobre os procedimentos para o tratamento do usuário ou dependente de drogas em uma rede de atenção à saúde no Município e sobre a internação voluntária e involuntária de dependente de drogas, nos termos da Lei Federal nº 11.343/06.**
 
 O presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
@@ -71,7 +71,9 @@ IV - poderá ter sua interrupção requerida pela família ou pelo representante
 
 Belo Horizonte, 4 de maio de 2026
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 174/25, de autoria do vereador Braulio Lara)
+Presidente
+
+*(Originária do Projeto de Lei nº 174/25, de autoria do vereador Braulio Lara)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12054.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12054/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03b10fcd0165"
 sha256_fonte: "483d6c253445eaeb011f51aedaf91f8287df928c4d4857368ef853e394322dcd"
-sha256_texto: "f5217f2cfec14cce7c8032f25375b7c7c3067bf307c90869aeb7127523f7a85f"
+sha256_texto: "29b7bb5665dffaff7b0b2bbff4ee594f29de1dcd58682476c8da48bf7e47b174"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.054, de 25 de junho de 2026
 
-LEI Nº 12.054, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.054, DE 25 DE JUNHO DE 2026**
 
-Extingue as cláusulas de inalienabilidade, impenhorabilidade e reversão ao domínio do Município da doação de terreno correspondente à Casa dos Padres Seculares - Organização São Pedro.
+**Extingue as cláusulas de inalienabilidade, impenhorabilidade e reversão ao domínio do Município da doação de terreno correspondente à Casa dos Padres Seculares - Organização São Pedro.**
 
 O povo do município de Belo Horizonte por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -33,7 +33,9 @@ O povo do município de Belo Horizonte por seus representantes, decreta e eu san
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 540/25, de autoria do vereador Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 540/25, de autoria do vereador Wanderley Porto)*
 

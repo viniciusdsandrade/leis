@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12108.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12108/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe2341019ffff5ef9c01e8"
 sha256_fonte: "cf3c651b63cbfdb183dc3f3251c50d327d0df4309a1be35f6ed03cda7cae4850"
-sha256_texto: "9eb3fc2a1a69d7c958ccf860fced09c11eb5ba0fb868ce5234133e8cc155617b"
+sha256_texto: "b67bc781998e384a7aff9d98f0430b9538c8847f4cfa5c0c54ca0d19029cc252"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.108, de 13 de agosto de 2026
 
-LEI Nº 12.108, DE 13 DE AGOSTO DE 2026
+**LEI Nº 12.108, DE 13 DE AGOSTO DE 2026**
 
-Dispõe sobre o reaproveitamento de material didático nas instituições de educação infantil criadas e mantidas pela iniciativa privada.
+**Dispõe sobre o reaproveitamento de material didático nas instituições de educação infantil criadas e mantidas pela iniciativa privada.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -65,7 +65,9 @@ III - combater práticas abusivas que geram monopólios no fornecimento de mater
 
 Belo Horizonte, 13 de agosto de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 824/26, de autoria do vereador Irlan Melo, das vereadoras Dra. Michelly Siqueira, Iza Lourença, Janaina Cardoso, Juhlia Santos, Luiza Dulci, Professora Marli e Professora Nara, e dos vereadores Arruda, Cláudio do Mundo Novo, Diego Sanches, Dr. Bruno Pedralva, Helinho da Farmácia, Helton Junior, José Ferreira, Lucas Ganem, Maninho Félix, Neném da Farmácia, Pedro Patrus, Professor Juliano Lopes e Tileléo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 824/26, de autoria do vereador Irlan Melo, das vereadoras Dra. Michelly Siqueira, Iza Lourença, Janaina Cardoso, Juhlia Santos, Luiza Dulci, Professora Marli e Professora Nara, e dos vereadores Arruda, Cláudio do Mundo Novo, Diego Sanches, Dr. Bruno Pedralva, Helinho da Farmácia, Helton Junior, José Ferreira, Lucas Ganem, Maninho Félix, Neném da Farmácia, Pedro Patrus, Professor Juliano Lopes e Tileléo)*
 

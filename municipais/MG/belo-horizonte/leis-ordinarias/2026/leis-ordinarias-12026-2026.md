@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12026.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12026/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e88138350020d"
 sha256_fonte: "bf5375c207b2ebc1c351e03f9d72676b5791e4e35db6f8393a837292e4664d6b"
-sha256_texto: "7554c27cec196b7227d80eb65876109e66373d090a7572934b9822f91119746a"
+sha256_texto: "4f6051ed7e462044e4bd66e7a0eeca203e8a7a69fe28de7ed8fa35aaa521a25b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.026, de 1 de junho de 2026
 
-LEI Nº 12.026, DE 1º DE JUNHO DE 2026
+**LEI Nº 12.026, DE 1º DE JUNHO DE 2026**
 
-Dá o nome de Sílvio Santos à Rua Nove, no Bairro Novo Aarão Reis.
+**Dá o nome de Sílvio Santos à Rua Nove, no Bairro Novo Aarão Reis.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 1º de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 644/26, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 644/26, de autoria do vereador Neném da Farmácia)*
 

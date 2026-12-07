@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12097.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12097/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fae2143019fb372e14c0058"
 sha256_fonte: "02ecd9c881f06944f07512dc1834764eb51c7a52d18b03d10d6f26d7eda66099"
-sha256_texto: "823eeef17380a3a8b45478198f4e3fcec32d0833cb1e3ea4ce79a5ac1198a367"
+sha256_texto: "b7d9cca40a3316bb0c375abf1bf172da8cf54533fad18a9b661823d088992110"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.097, de 29 de julho de 2026
 
-LEI Nº 12.097, DE 29 DE JULHO DE 2026
+**LEI Nº 12.097, DE 29 DE JULHO DE 2026**
 
-Estabelece diretrizes gerais relacionadas à constituição, à alteração, à suspensão, à inscrição em dívida ativa e à cobrança de créditos tributários e não tributários no Município.
+**Estabelece diretrizes gerais relacionadas à constituição, à alteração, à suspensão, à inscrição em dívida ativa e à cobrança de créditos tributários e não tributários no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,9 @@ V - celebrado o acordo previsto no inciso IV do caput deste artigo, o Município
 
 Belo Horizonte, 29 de julho de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 315/25, de autoria do vereador Leonardo Ângelo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 315/25, de autoria do vereador Leonardo Ângelo)*
 

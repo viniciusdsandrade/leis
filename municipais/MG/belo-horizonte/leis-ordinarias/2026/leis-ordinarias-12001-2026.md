@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12001.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12001/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019dd8e2ccf70051"
 sha256_fonte: "dcd11fa05f5993664ad2e959148784b931bbe2cfe6511bee67ebbb959b24bc86"
-sha256_texto: "545a19e32ca584ca54aaa548204dafd0635e17662ada7bfa3f5ee2b4ef02a8ce"
+sha256_texto: "2ab777cc71ebf1514fe0d8965c8b77fe38c204ea5c06384857f814bebe3ea37c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.001, de 28 de abril de 2026
 
-LEI Nº 12.001, DE 28 DE ABRIL DE 2026
+**LEI Nº 12.001, DE 28 DE ABRIL DE 2026**
 
-Acrescenta o inciso IX ao § 3º do art. 33 da Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Acrescenta o inciso IX ao § 3º do art. 33 da Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao § 3º do art. 33 da Lei nº 11.416, de 3 de outubro de 2022, o seguinte inciso IX:
+**Art. 1º** - Fica acrescentado ao **§ 3º do art. 33 da Lei nº 11.416, de 3 de outubro de 2022**, o seguinte **inciso IX**:
 
 “Art. 33 - [...]
 
@@ -39,7 +39,9 @@ IX - promover suporte e assistência ao familiar ou responsável por criança ou
 
 Belo Horizonte, 28 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1/25, de autoria da vereadora Professora Nara e do vereador Maninho Félix)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 1/25, de autoria da vereadora Professora Nara e do vereador Maninho Félix)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12154.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12154/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1596dcc9f0141"
 sha256_fonte: "9ba6bf197de2376d69be39879b23190984a00e8147e98c969b0dd3155f2495f8"
-sha256_texto: "3d9ae57856d4eb1a781265b3f451946824ad6b54ced11eb65375f459ebc852f6"
+sha256_texto: "831c934e9e3d251fa14f565670d2ca504956348342a421987645b5c54c0f7c57"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.154, de 19 de outubro de 2026
 
-LEI Nº 12.154, DE 19 DE OUTUBRO DE 2026
+**LEI Nº 12.154, DE 19 DE OUTUBRO DE 2026**
 
-Institui a Política Municipal de Manejo Integrado do Fogo e dá outras providências.
+**Institui a Política Municipal de Manejo Integrado do Fogo e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -93,7 +93,9 @@ X - colaborar para a proteção dos recursos naturais e para a preservação e m
 
 Belo Horizonte, 19 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 480/25, de autoria da vereadora Luiza Dulci)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 480/25, de autoria da vereadora Luiza Dulci)*
 

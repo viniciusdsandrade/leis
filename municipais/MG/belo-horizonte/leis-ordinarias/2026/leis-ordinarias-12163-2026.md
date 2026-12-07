@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12163.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12163/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a18295e79602b1"
 sha256_fonte: "273a3b1f83fb23073db5efb7cdff1ef3e1f1d5501a24a02d5e4e3fc38398d1c6"
-sha256_texto: "38a5d80f170d2f5251a8ca48a5d4702c110d25c89b09beb5203785bd531dabdb"
+sha256_texto: "ab2feae8a46211b9286f50538f072ed2ea8ae4960b05ca011f1f512195a94bb9"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.163, de 27 de outubro de 2026
 
-LEI Nº 12.163, DE 27 DE OUTUBRO DE 2026
+**LEI Nº 12.163, DE 27 DE OUTUBRO DE 2026**
 
-Institui o Regulariza BH.
+**Institui o Regulariza BH.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-#### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** - Fica instituído o Programa Municipal de Incentivo à Regularização Fiscal - Regulariza BH, com o objetivo de promover a busca por uma solução consensual, eficiente e justa para a resolução de conflitos entre o Fisco e os contribuintes por meio da fixação dos requisitos e das condições para que o Executivo e os devedores ou as partes adversas realizem transação resolutiva de litígio relativo à cobrança de créditos da Fazenda Pública Municipal de natureza tributária ou não tributária.
 
@@ -133,7 +133,7 @@ III - envolva devedor contumaz, conforme definido em lei específica.
 
 **Art. 8º** - Os atos que dispuserem sobre a transação poderão, quando for o caso, condicionar sua concessão à observância das normas orçamentárias e financeiras.
 
-#### CAPÍTULO II DA TRANSAÇÃO NA COBRANÇA DE CRÉDITOS DO MUNICÍPIO
+#### CAPÍTULO II — DA TRANSAÇÃO NA COBRANÇA DE CRÉDITOS DO MUNICÍPIO
 
 **Art. 9º** - A transação na cobrança de créditos não judicializados, em contencioso administrativo tributário ou inscritos em dívida ativa do Município, com inscrição e cobrança de competência da Secretaria Municipal de Fazenda, nos termos da Lei Municipal nº 11.065/17, poderá ser proposta pela Secretaria Municipal de Fazenda, de forma individual ou por adesão, ou por iniciativa do devedor.
 
@@ -197,7 +197,7 @@ IV - o formato e os requisitos da proposta de transação e os documentos que de
 
 **Parágrafo único** - Caberá ao Secretário Municipal de Fazenda, quanto aos créditos de que trata o art. 9º desta lei, e ao Procurador-Geral do Município, quanto aos créditos de que trata o art. 10 desta lei, disciplinar os critérios para aferição do grau de recuperabilidade das dívidas, os parâmetros para aceitação da transação individual e a concessão de descontos, entre eles o insucesso dos meios ordinários e convencionais de cobrança e a vinculação dos benefícios a critérios preferencialmente objetivos que incluam ainda a sua temporalidade, a capacidade contributiva do devedor e os custos da cobrança.
 
-#### CAPÍTULO III DA TRANSAÇÃO POR ADESÃO NO CONTENCIOSO TRIBUTÁRIO DE RELEVANTE E DISSEMINADA CONTROVÉRSIA JURÍDICA
+#### CAPÍTULO III — DA TRANSAÇÃO POR ADESÃO NO CONTENCIOSO TRIBUTÁRIO DE RELEVANTE E DISSEMINADA CONTROVÉRSIA JURÍDICA
 
 **Art. 15** - O Secretário Municipal de Fazenda e o Procurador-Geral do Município poderão, por meio de ato conjunto, propor aos sujeitos passivos transação resolutiva de litígios tributários decorrentes de relevante e disseminada controvérsia jurídica.
 
@@ -265,7 +265,7 @@ II - a proposta de transação com efeito prospectivo que resulte, direta ou ind
 
 **§ 3º** - A transação por adesão será realizada exclusivamente por meio eletrônico.
 
-#### CAPÍTULO IV DISPOSIÇÕES FINAIS
+#### CAPÍTULO IV — DISPOSIÇÕES FINAIS
 
 **Art. 22** - Aplica-se aos agentes públicos que participarem do processo de composição do conflito, judicial ou extrajudicialmente, com o objetivo de celebrar transação nos termos desta lei, o disposto no art. 29 da Lei Federal nº 13.988, de 14 de abril de 2020.
 
@@ -273,7 +273,9 @@ II - a proposta de transação com efeito prospectivo que resulte, direta ou ind
 
 Belo Horizonte, 27 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 517/25, de autoria do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 517/25, de autoria do vereador Wagner Ferreira)*
 

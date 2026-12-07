@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12135.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12135/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a0a4c05cbc0150"
 sha256_fonte: "f75a1b74b743450cc544bde0c39e64af29d4860ac7079728e81d7e67c6f4033b"
-sha256_texto: "c051d6ca0cc303e4cc7dab39a7704a002654133ff7610aca3f0d39ca1597e56a"
+sha256_texto: "5c9d8bd23aac2d306c4a6c6fe2d0ed3a4e2ac0ca20d93c3c7f22d7c040515a76"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.135, de 14 de setembro de 2026
 
-LEI Nº 12.135, DE 14 DE SETEMBRO DE 2026
+**LEI Nº 12.135, DE 14 DE SETEMBRO DE 2026**
 
-Altera a classificação quanto à permissividade de usos dos locais que menciona e dá outras providências.
+**Altera a classificação quanto à permissividade de usos dos locais que menciona e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -51,7 +51,9 @@ IX - Avenida Presidente Eurico Dutra, em toda sua extensão, localizada no Bairr
 
 Belo Horizonte, 14 de setembro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 648/26, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 648/26, de autoria do Executivo)*
 

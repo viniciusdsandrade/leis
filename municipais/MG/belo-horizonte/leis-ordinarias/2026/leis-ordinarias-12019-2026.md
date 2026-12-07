@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12019.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12019/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e4fa9e35301f8"
 sha256_fonte: "78b3edf8111e8e3aeaa1d9cd695202e79231c45622ffa70916f6ed0778134a40"
-sha256_texto: "e423e5963afe34cea8fa23c08750b75d23d8d7ff24a2808d9fc070a51fe4d7cb"
+sha256_texto: "41f625d3d513dd8ba29c9281fe5f3f99abd12168d28e968296c8b34294c15d1a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.019, de 21 de maio de 2026
 
-LEI Nº 12.019, DE 21 DE MAIO DE 2026
+**LEI Nº 12.019, DE 21 DE MAIO DE 2026**
 
-Institui o Programa Municipal de Incentivo à Doação de Cabelos para pessoas em tratamento de câncer e vítimas de escalpelamento.
+**Institui o Programa Municipal de Incentivo à Doação de Cabelos para pessoas em tratamento de câncer e vítimas de escalpelamento.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -45,7 +45,9 @@ IV - divulgar informações sobre os procedimentos para doação de cabelos e os
 
 Belo Horizonte, 21 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 287/25, de autoria do vereador Rudson Paixão)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 287/25, de autoria do vereador Rudson Paixão)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11977.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11977/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d29e7e1700067"
 sha256_fonte: "5d746ab0c8b2959a47e2a9b4c764519ab35a004d23bc9123b63cc3297c53fcca"
-sha256_texto: "ead1a0dced222b4ddb53f06379a6df60d809040cb310f5c99653cde2c80efc8d"
+sha256_texto: "f15bc024328144cdd0e35ee3dcf331164823afd095bc260b59974eedf2e3ec87"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.977, de 25 de março de 2026
 
-LEI Nº 11.977, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.977, DE 25 DE MARÇO DE 2026**
 
-Institui o Programa de Apadrinhamento Afetivo de Idosos no Município.
+**Institui o Programa de Apadrinhamento Afetivo de Idosos no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +45,9 @@ III - possibilitar à pessoa idosa a convivência fora da instituição, proporc
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 137/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 137/25, de autoria do vereador Arruda)*
 

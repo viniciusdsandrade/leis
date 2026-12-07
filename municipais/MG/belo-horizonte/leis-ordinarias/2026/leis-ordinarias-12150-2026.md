@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12150.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12150/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a11b3693440036"
 sha256_fonte: "54668c6b4960705ea89bde3f53dafc29eed517901c54fd53fab1555f9bd893ed"
-sha256_texto: "166992c729a2072306fa9d49e112c1e78d7792536834abba1abb7e33b6b94636"
+sha256_texto: "f4440fb047a7ff5ba393105e384f87a33e547b5745efb29bad22ce916ace86e4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.150, de 7 de outubro de 2026
 
-LEI Nº 12.150, DE 7 DE OUTUBRO DE 2026
+**LEI Nº 12.150, DE 7 DE OUTUBRO DE 2026**
 
-Institui o Programa de Proteção e Valorização dos Profissionais de Limpeza Urbana - Progari - no Município de Belo Horizonte.
+**Institui o Programa de Proteção e Valorização dos Profissionais de Limpeza Urbana - Progari - no Município de Belo Horizonte.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -57,7 +57,9 @@ VI - promover ações de conscientização sobre a importância da reciclagem e 
 
 Belo Horizonte, 7 de outubro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 479/25, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 479/25, de autoria do vereador Dr. Bruno Pedralva)*
 

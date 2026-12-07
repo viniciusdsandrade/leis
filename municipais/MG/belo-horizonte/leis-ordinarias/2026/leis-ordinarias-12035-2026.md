@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12035.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12035/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019eb132a3cc02b0"
 sha256_fonte: "d94e33e1fb25330000b16d2e6aa9687c17828305e9b6b9286563a305bd5fb365"
-sha256_texto: "cb3daefaf85c8950515558be06f74990fcb4c6c4b5c6b558cf102b4e483a17b9"
+sha256_texto: "eaa809df5e665db7cd10c54e2551bb51e3d56f0bf65caf2a0e4b7375287a9c49"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.035, de 9 de junho de 2026
 
-LEI Nº 12.035, DE 9 DE JUNHO DE 2026
+**LEI Nº 12.035, DE 9 DE JUNHO DE 2026**
 
-Dá o nome de Júlio Firmino da Rocha ao Viaduto 344, nos bairros Santa Maria e Califórnia.
+**Dá o nome de Júlio Firmino da Rocha ao Viaduto 344, nos bairros Santa Maria e Califórnia.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 9 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 659/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 659/26, de autoria do vereador Bruno Miranda)*
 

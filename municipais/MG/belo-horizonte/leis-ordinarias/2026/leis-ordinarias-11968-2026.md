@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11968.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11968/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769c51412a019cbe3b46050126"
 sha256_fonte: "3ea63582967d20858685f13e248687adb9f8af55750a5167ca5fdcf687573f5b"
-sha256_texto: "560f14bc3c53edf15068657bdebe11d612a23e0e34cbd1a77b472d58c7a1ec18"
+sha256_texto: "e94d0053db2f9503ca136c32acb26ccf9823c572bfa87027109fd6f1679ed5d8"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.968, de 4 de março de 2026
 
-LEI Nº 11.968, DE 4 DE MARÇO DE 2026
+**LEI Nº 11.968, DE 4 DE MARÇO DE 2026**
 
-Dispõe sobre a instituição do Programa Municipal de Incentivo à Telessaúde no Município.
+**Dispõe sobre a instituição do Programa Municipal de Incentivo à Telessaúde no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,7 @@ V - promover a integração entre as unidades de saúde municipais e as platafor
 
 VI - fomentar a tele-educação para capacitação dos profissionais de saúde;
 
-VII - promover a equidade digital, garantindo acesso a equipamentos, internet e instrução para usuários com baixo conhecimento digital.
+VII - promover a equidade digital, garantindo acesso a equipamentos, *internet* e instrução para usuários com baixo conhecimento digital.
 
 **Art. 4º** - O Executivo poderá, no âmbito da implementação do PMIT:
 
@@ -61,7 +61,7 @@ V - garantir a triagem com avaliação a distância dos sintomas para definiçã
 
 **Art. 6º** - As consultas realizadas no âmbito do PMIT deverão assegurar a confidencialidade e a proteção de dados dos pacientes, em conformidade com a Lei Federal n° 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais - LGPD.
 
-**Art. 7°** - A prestação dos serviços de telessaúde deve prever a interoperabilidade de sistemas com a Rede Nacional de Dados em Saúde - RNDS, atendendo ao Decreto n° 12.560, de 23 de julho de 2025, que dispõe sobre a Rede Nacional de Dados em Saúde e sobre as Plataformas SUS Digital e regulamenta o art. 47 e o art. 47-A, caput, § 1° e § 2°, da Lei Federal n° 8.080, de 19 de setembro de 1990.
+**Art. 7°** - A prestação dos serviços de telessaúde deve prever a interoperabilidade de sistemas com a Rede Nacional de Dados em Saúde - RNDS, atendendo ao Decreto n° 12.560, de 23 de julho de 2025, que dispõe sobre a Rede Nacional de Dados em Saúde e sobre as Plataformas SUS Digital e regulamenta o art. 47 e o art. 47-A, *caput*, § 1° e § 2°, da Lei Federal n° 8.080, de 19 de setembro de 1990.
 
 **Art. 8º** - O acesso à telessaúde no âmbito do PMIT será gratuito para os munícipes inscritos no Sistema Único de Saúde - SUS - em Belo Horizonte.
 
@@ -69,7 +69,9 @@ V - garantir a triagem com avaliação a distância dos sintomas para definiçã
 
 Belo Horizonte, 4 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 296/25, de autoria das vereadoras Fernanda Pereira Altoé, Dra. Michelly Siqueira, Flávia Borja, Loíde Gonçalves, Marilda Portela, Professora Marli e Trópia, e dos vereadores Braulio Lara, Cleiton Xavier, Dr. Bruno Pedralva, Irlan Melo, José Ferreira, Lucas Ganem, Maninho Félix, Osvaldo Lopes, Sargento Jalyson, Uner Augusto, Vile Santos e Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 296/25, de autoria das vereadoras Fernanda Pereira Altoé, Dra. Michelly Siqueira, Flávia Borja, Loíde Gonçalves, Marilda Portela, Professora Marli e Trópia, e dos vereadores Braulio Lara, Cleiton Xavier, Dr. Bruno Pedralva, Irlan Melo, José Ferreira, Lucas Ganem, Maninho Félix, Osvaldo Lopes, Sargento Jalyson, Uner Augusto, Vile Santos e Wanderley Porto)*
 

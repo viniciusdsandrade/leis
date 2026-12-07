@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12044.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12044/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019eef0a63ba00ca"
 sha256_fonte: "14b132a1b9d9bc2c490a0439d672dbdfc57babeabf3f8ef7851c243638ef513e"
-sha256_texto: "3dbe173ea89ccc1785319407cce63e9720c5b60c57bfadceefc5709f9c9b1a84"
+sha256_texto: "8d09abfdb890342fae589cc3ce2abdaa3501a8466c9465d6a2f024d7dc4f940a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.044, de 19 de junho de 2026
 
-LEI Nº 12.044, DE 19 DE JUNHO DE 2026
+**LEI Nº 12.044, DE 19 DE JUNHO DE 2026**
 
-Dispõe sobre a desobstrução de vias públicas e passeios no Município nas hipóteses que menciona e dá outras providências.
+**Dispõe sobre a desobstrução de vias públicas e passeios no Município nas hipóteses que menciona e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -35,7 +35,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 19 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
+
+Prefeito de Belo Horizonte
 
 (Originária do Projeto de Lei nº 173/25, de autoria do vereador Braulio Lara)
 

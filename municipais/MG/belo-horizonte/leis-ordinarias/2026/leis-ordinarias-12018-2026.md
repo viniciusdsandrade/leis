@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12018.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12018/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e4fa2419f01f1"
 sha256_fonte: "72bf00205a9cef1e3542627d1718cab8c4c0e6e7ad9b2a7458c76090561e9249"
-sha256_texto: "c46ddf65713ca35563568a6fd290a69cfde143a7dc8d6fa7557c0e7c28950bd9"
+sha256_texto: "b9684cbb990f96e994c97a03e06b6cb47f8bfb2bac153965d65a131521fceb70"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.018, de 21 de maio de 2026
 
-LEI Nº 12.018, DE 21 DE MAIO DE 2026
+**LEI Nº 12.018, DE 21 DE MAIO DE 2026**
 
-Institui a Política Municipal de Climatização Sustentável das Escolas Públicas da Rede Municipal de Ensino.
+**Institui a Política Municipal de Climatização Sustentável das Escolas Públicas da Rede Municipal de Ensino.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -77,7 +77,9 @@ IX - assegurar a participação dos alunos, dos professores e da comunidade esco
 
 Belo Horizonte, 21 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 235/25, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 235/25, de autoria do vereador Helton Junior)*
 

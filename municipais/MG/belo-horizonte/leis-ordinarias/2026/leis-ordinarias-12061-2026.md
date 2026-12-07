@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12061.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12061/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f12d5a5019f131f34600011"
 sha256_fonte: "0d2d3993b5a06ff7771b8bc1c9aed5f63590b498723f9ed99d08f1efb270c1d2"
-sha256_texto: "5e0fee53e0561a5c956b00b9d842ad5cfd7ef435f2ae52593377bc92c2e4bf5a"
+sha256_texto: "611b54a29df10094ab41497351f85dde42736e3faa19916fa70d5d0c90b2d814"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.061, de 26 de junho de 2026
 
-LEI Nº 12.061, DE 26 DE JUNHO DE 2026
+**LEI Nº 12.061, DE 26 DE JUNHO DE 2026**
 
-Dispõe sobre Área de Revitalização Compartilhada e institui incentivo fiscal para projeto de revitalização aprovado pela administração municipal.
+**Dispõe sobre Área de Revitalização Compartilhada e institui incentivo fiscal para projeto de revitalização aprovado pela administração municipal.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -191,7 +191,9 @@ IX - capacidade de gerar receitas próprias.
 
 Belo Horizonte, 26 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 196/25, de autoria das vereadoras Trópia, Fernanda Pereira Altoé, Janaina Cardoso, Loíde Gonçalves e Marilda Portela, e dos vereadores Arruda, Braulio Lara, Cleiton Xavier, Diego Sanches e Lucas Ganem)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 196/25, de autoria das vereadoras Trópia, Fernanda Pereira Altoé, Janaina Cardoso, Loíde Gonçalves e Marilda Portela, e dos vereadores Arruda, Braulio Lara, Cleiton Xavier, Diego Sanches e Lucas Ganem)*
 

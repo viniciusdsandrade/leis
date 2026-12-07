@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12110.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12110/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a019fc1aab0226"
 sha256_fonte: "14a95713eb5b67b02f012628b108882555a68eff1b6318525be1cb2d39b9dcc1"
-sha256_texto: "d8ac83722901cc319a40b803a7b085a410e21cba48d6e974810c18083ad1bfe4"
+sha256_texto: "2aed4aa93c4079a2554c166a265fdff781d593268e9616531529209ba4017dd3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.110, de 18 de agosto de 2026
 
-LEI Nº 12.110, DE 18 DE AGOSTO DE 2026
+**LEI Nº 12.110, DE 18 DE AGOSTO DE 2026**
 
-Institui o Programa de Coleta Domiciliar de Sangue para Pessoa com TEA, no Município.
+**Institui o Programa de Coleta Domiciliar de Sangue para Pessoa com TEA, no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -59,7 +59,9 @@ V - passar por avaliação técnica da equipe de saúde quanto à necessidade do
 
 Belo Horizonte, 18 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 275/25, de autoria do vereador Diego Sanches)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 275/25, de autoria do vereador Diego Sanches)*
 

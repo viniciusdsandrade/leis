@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12008.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12008/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019e073999de01b8"
 sha256_fonte: "a0bd9f6ace03e270eefd2d5bdfa192d37f29dc6a7cdb30284b3a86d055e6110d"
-sha256_texto: "9de68aed9bab19684a7654f97b88a2083eb02468421cc1596c629ca99e4a6d80"
+sha256_texto: "33d2955e21e5af2a877e01f9dbc575b57418117dbf37e9b86e1fe7d94b7fbec3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.008, de 7 de maio de 2026
 
-LEI Nº 12.008, DE 7 DE MAIO DE 2026
+**LEI Nº 12.008, DE 7 DE MAIO DE 2026**
 
-Altera a classificação viária da Rua Valdiano Martins Inácio, no trecho compreendido entre a Rua Antenor Prata e a Avenida José Gonçalves Vidal, no Bairro Ouro Preto.
+**Altera a classificação viária da Rua Valdiano Martins Inácio, no trecho compreendido entre a Rua Antenor Prata e a Avenida José Gonçalves Vidal, no Bairro Ouro Preto.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 7 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 621/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 621/25, de autoria do Executivo)*
 

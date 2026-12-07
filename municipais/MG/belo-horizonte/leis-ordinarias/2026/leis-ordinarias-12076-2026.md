@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12076.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12076/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f89b7030f0053"
 sha256_fonte: "64fe1d7bc0b224a4581597c1c5a60c37d6c01b362c30da760bfb55fd0e1257f0"
-sha256_texto: "bab122f62902f88ddb76e02dfce7dd8f32674c27ca51e7a1c03342488c5861ff"
+sha256_texto: "ef53126c93db9f46a74b4189df20718ad05166ed5d040f85eebd673da00c3917"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.076, de 21 de julho de 2026
 
-LEI Nº 12.076, DE 21 DE JULHO DE 2026
+**LEI Nº 12.076, DE 21 DE JULHO DE 2026**
 
-Institui a Política Municipal de Prevenção e de Enfrentamento à Violência Digital contra Crianças e Adolescentes no Município.
+**Institui a Política Municipal de Prevenção e de Enfrentamento à Violência Digital contra Crianças e Adolescentes no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,9 +29,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - Para os fins do disposto nesta lei, consideram-se:
 
-I - deepnudes: imagens, vídeos ou quaisquer representações audiovisuais geradas, editadas ou manipuladas com o uso de inteligência artificial que exponham nudez, simulem situações de conotação sexual ou fabriquem conteúdo íntimo falso envolvendo pessoas reais sem o seu consentimento;
+I - *deepnudes*: imagens, vídeos ou quaisquer representações audiovisuais geradas, editadas ou manipuladas com o uso de inteligência artificial que exponham nudez, simulem situações de conotação sexual ou fabriquem conteúdo íntimo falso envolvendo pessoas reais sem o seu consentimento;
 
-II - aplicativos e programas de inteligência artificial - IA: quaisquer softwares, sistemas computacionais, plataformas digitais ou ferramentas automatizadas utilizados para gerar, editar, manipular ou criar conteúdos audiovisuais por meio de algoritmos, com base em dados ou em imagens pré-existentes, com aparência de verossimilhança;
+II - aplicativos e programas de inteligência artificial - IA: quaisquer *softwares*, sistemas computacionais, plataformas digitais ou ferramentas automatizadas utilizados para gerar, editar, manipular ou criar conteúdos audiovisuais por meio de algoritmos, com base em dados ou em imagens pré-existentes, com aparência de verossimilhança;
 
 III - desafios perigosos: conteúdos, vídeos ou mensagens divulgadas por meio de redes sociais, aplicativos ou plataformas digitais que incentivem a realização de ações autolesivas, violentas, humilhantes ou que coloquem em risco a integridade física e psíquica de crianças e de adolescentes;
 
@@ -65,7 +65,9 @@ X - a valorização do protagonismo infantojuvenil e da participação de estuda
 
 Belo Horizonte, 21 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 464/25, de autoria do vereador Pedro Rousseff)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 464/25, de autoria do vereador Pedro Rousseff)*
 

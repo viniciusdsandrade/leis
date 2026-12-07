@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11949.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11949/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769b99de68019ba252c9830018"
 sha256_fonte: "8b24707e9f28d14cc54a4a37fd0b3ffc1ed481f26c3fe79edda0fb3d3e86f80c"
-sha256_texto: "520dd51acffda8ef18aa9fd7a4870f58c373335a45d245fd6f58f5454da307f7"
+sha256_texto: "417f266589b8dbcce8ae3a4281074b3d3934bead0413656f5956d77c260e37ba"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.949, de 8 de janeiro de 2026
 
-LEI Nº 11.949, DE 8 DE JANEIRO DE 2026
+**LEI Nº 11.949, DE 8 DE JANEIRO DE 2026**
 
-Dá o nome de Larissa Rodrigues de Assis à Rua 2417, no Bairro Etelvina Carneiro.
+**Dá o nome de Larissa Rodrigues de Assis à Rua 2417, no Bairro Etelvina Carneiro.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 8 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 429/25, de autoria do vereador Rudson Paixão)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 429/25, de autoria do vereador Rudson Paixão)*
 

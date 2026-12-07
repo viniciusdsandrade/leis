@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12057.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12057/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f039c09a60143"
 sha256_fonte: "5114804264efd2841b90c0b44f9d1a90b33c6d5bef490cac51ed2a35748f344f"
-sha256_texto: "9e68afc0af1a608c5fc49e5a91009eac25d93e6d60c9a70fda97803f7ab0a1a5"
+sha256_texto: "3ca4c52986fef282c92a2df04a3296e4c24b9df7933abe2d8589416ce82e8257"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.057, de 25 de junho de 2026
 
-LEI Nº 12.057, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.057, DE 25 DE JUNHO DE 2026**
 
-Dá o nome de Adão Nogueira à Rua 1939, no Bairro Tupi A.
+**Dá o nome de Adão Nogueira à Rua 1939, no Bairro Tupi A.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 706/26, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 706/26, de autoria da vereadora Loíde Gonçalves)*
 

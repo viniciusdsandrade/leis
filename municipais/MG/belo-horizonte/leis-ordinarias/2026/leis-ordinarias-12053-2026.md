@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12053.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12053/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03b5615c016c"
 sha256_fonte: "43048396799006fc7e6f0bebb1f04299253578191b5b9968e37972ea81e44b4d"
-sha256_texto: "da2f28b3b1c9264742166716a042f4955b81a95131644d592da466ae6abd14a0"
+sha256_texto: "9b3c80cb887a0a87d215e1be9d27b6439ba53233620ba3c10999772af1e39181"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.053, de 25 de junho de 2026
 
-LEI Nº 12.053, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.053, DE 25 DE JUNHO DE 2026**
 
-Institui o Programa de Atenção Psicossocial da GCMBH.
+**Institui o Programa de Atenção Psicossocial da GCMBH.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -45,7 +45,9 @@ V - garantir a servidor da GCMBH acolhimento e suporte institucional adequados, 
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 437/25, de autoria do vereador Cleiton Xavier)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 437/25, de autoria do vereador Cleiton Xavier)*
 

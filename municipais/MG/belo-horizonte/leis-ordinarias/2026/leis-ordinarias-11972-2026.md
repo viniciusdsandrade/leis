@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11972.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11972/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ce168e2019d05c0e509005e"
 sha256_fonte: "e30e327d7ef7b84eb2650dc65581967c92fda379aeeb954fffedafbd322c392c"
-sha256_texto: "8f319ae686279b9a54e2ea618541ed4866848e5f96939dc0c4816f25258f93d1"
+sha256_texto: "e3ff8f756b9a5823e85b65b81e9325ac46f085fac3f44054ab677bd68e4e76e3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.972, de 18 de março de 2026
 
-LEI Nº 11.972, DE 18 DE MARÇO DE 2026
+**LEI Nº 11.972, DE 18 DE MARÇO DE 2026**
 
-Altera a Lei nº 11.609/23, que dispõe sobre a promoção da dignidade da gestante, da parturiente e da puérpera e sobre o enfrentamento da violência obstétrica no Município.
+**Altera a Lei nº 11.609/23, que dispõe sobre a promoção da dignidade da gestante, da parturiente e da puérpera e sobre o enfrentamento da violência obstétrica no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ficam acrescentados ao parágrafo único do art. 2º da Lei nº 11.609, de 14 de novembro de 2023, os seguintes incisos V e VI:
+**Art. 1º** - Ficam acrescentados ao **parágrafo único do art. 2º da Lei nº 11.609, de 14 de novembro de 2023**, os seguintes **incisos V e VI**:
 
 “Art. 2º - [...]
 
@@ -35,7 +35,7 @@ V - promover e proteger a saúde da mulher com deficiência na condição de ges
 
 VI - contribuir para a autonomia, a qualidade de vida e a inclusão social da mulher com deficiência na condição de gestante, de parturiente e de puérpera.”.
 
-**Art. 2º** - Ficam acrescentados ao parágrafo único do art. 3º da Lei nº 11.609/23 os seguintes incisos XXII, XXIII e XXIV:
+**Art. 2º** - Ficam acrescentados ao **parágrafo único do art. 3º da Lei nº 11.609/23** os seguintes incisos **XXII, XXIII e XXIV**:
 
 “Art. 3º - [...]
 
@@ -47,7 +47,7 @@ XXIII - promover medidas que assegurem a acessibilidade, a qualidade e a humaniz
 
 XXIV - respeitar a autonomia e as necessidades específicas da mulher com deficiência na condição de gestante, de parturiente e de puérpera.”.
 
-**Art. 3º** - Fica acrescentado ao art. 4º da Lei nº 11.609/23 o seguinte inciso IV:
+**Art. 3º** - Fica acrescentado ao **art. 4º da Lei nº 11.609/23** o seguinte **inciso IV**:
 
 “Art. 4º - [...]
 
@@ -57,7 +57,9 @@ IV - promoção da inclusão social.”.
 
 Belo Horizonte, 18 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 405/25, de autoria do vereador Arruda, das vereadoras Dra. Michelly Siqueira, Juhlia Santos e Professora Marli, e do vereador Diego Sanches)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 405/25, de autoria do vereador Arruda, das vereadoras Dra. Michelly Siqueira, Juhlia Santos e Professora Marli, e do vereador Diego Sanches)*
 

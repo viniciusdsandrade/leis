@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12073.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12073/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f84a7e0e20033"
 sha256_fonte: "e1d0dc62b3762b6818ecf921e3c7a4252e7aa38610e091ba7612cd6a84d4da6e"
-sha256_texto: "318f19f7a496c75c402289b63c490e93a783922233b94fbaa421ce8e67b28120"
+sha256_texto: "1f6bcbdf56b54034cec1ff62118b9fee06aaeb010e7ec4fb2816324026f69c72"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.073, de 20 de julho de 2026
 
-LEI Nº 12.073, DE 20 DE JULHO DE 2026
+**LEI Nº 12.073, DE 20 DE JULHO DE 2026**
 
-Institui o Programa Mulher Empreendedora.
+**Institui o Programa Mulher Empreendedora.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - Constituem objetivos do programa instituído por esta lei:
 
-I - incentivar a capacitação em gestão empresarial, inovação, marketing e finanças;
+I - incentivar a capacitação em gestão empresarial, inovação, marketing e finanças;
 
 II - fomentar o acesso a microcrédito e a orientações financeiras para mulheres que desejam iniciar ou expandir seu negócio no Município;
 
@@ -45,7 +45,7 @@ II - articulação com instituições financeiras para facilitar o acesso a linh
 
 III - promoção de ações integradas entre os órgãos municipais para fortalecer o ecossistema empreendedor feminino.
 
-**Parágrafo único** - Os cursos de que trata o inciso I poderão contemplar, entre outros, temas como gestão financeira, planejamento estratégico, marketing, inovação e liderança.
+**Parágrafo único** - Os cursos de que trata o inciso I poderão contemplar, entre outros, temas como gestão financeira, planejamento estratégico, marketing, inovação e liderança.
 
 **Art. 4º** - O Executivo regulamentará esta lei no que couber.
 
@@ -53,7 +53,9 @@ III - promoção de ações integradas entre os órgãos municipais para fortale
 
 Belo Horizonte, 20 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 288/25, de autoria das vereadoras Trópia, Cida Falabella, Iza Lourença, Janaina Cardoso, Juhlia Santos, Loíde Gonçalves e Luiza Dulci)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 288/25, de autoria das vereadoras Trópia, Cida Falabella, Iza Lourença, Janaina Cardoso, Juhlia Santos, Loíde Gonçalves e Luiza Dulci)*
 

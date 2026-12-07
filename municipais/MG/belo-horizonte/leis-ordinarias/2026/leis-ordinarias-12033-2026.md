@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12033.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12033/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019eb12e623402a2"
 sha256_fonte: "e3daf2bcf83760e34d9fafb7f4fe749d0957bcc5ab4af20368c0c2476a4541b9"
-sha256_texto: "5ad546bfa77f56d4f84f7e6ecf29310aef76a1dd45f2d26c4248b0df2b7efbb9"
+sha256_texto: "545617f77c5c67d21221e9d741eb04cd03a1f286672c274bd708561217bf265d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.033, de 9 de junho de 2026
 
-LEI Nº 12.033, DE 9 DE JUNHO DE 2026
+**LEI Nº 12.033, DE 9 DE JUNHO DE 2026**
 
-Dá o nome de Heber Carvalho da Fonseca à Rua 12, no Bairro Novo Aarão Reis.
+**Dá o nome de Heber Carvalho da Fonseca à Rua 12, no Bairro Novo Aarão Reis.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 9 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 635/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 635/25, de autoria do vereador Neném da Farmácia)*
 

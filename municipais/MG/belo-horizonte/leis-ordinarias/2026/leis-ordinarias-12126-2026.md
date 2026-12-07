@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12126.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12126/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a090424d8a0081"
 sha256_fonte: "48df04bdca6260bd3b0af9f6567b40408c6224d63599657feb65ff8f458cdce7"
-sha256_texto: "f928ece1bff0cc0782de6ee7195adc2b17f8148fe84ed8dccd5f41111a3a5d9e"
+sha256_texto: "830e5cbcbc70295b7bcae7e0a9567b2debb5aefe048b44bb33a7c2b2ff5e558e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.126, de 10 de setembro de 2026
 
-LEI Nº 12.126, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.126, DE 10 DE SETEMBRO DE 2026**
 
-Institui, no contraturno escolar, o ensino de Educação Ambiental e Resíduos Sólidos nas escolas municipais de Belo Horizonte.
+**Institui, no contraturno escolar, o ensino de Educação Ambiental e Resíduos Sólidos nas escolas municipais de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -61,7 +61,9 @@ VI - outras ferramentas ou recursos, a critério da unidade escolar.
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 335/25, de autoria do vereador Edmar Branco)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 335/25, de autoria do vereador Edmar Branco)*
 

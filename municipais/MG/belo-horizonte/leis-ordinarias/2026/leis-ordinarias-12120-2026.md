@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12120.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12120/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a066c070fa0003"
 sha256_fonte: "0a5464bc2e2ea6c366ae867fd1eed62bd1845707806d9f427b7e1089302f960b"
-sha256_texto: "d8454ae0501e2f1866ee7705441cc47900a46f79ebe6d3bc1f94869300f501fc"
+sha256_texto: "9dd5019c4d21b8d0c2d53d16a1ffbbbb1a73d2f0bf14531814caed2e74b4bb2a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.120, de 2 de setembro de 2026
 
-LEI Nº 12.120, DE 2 DE SETEMBRO DE 2026
+**LEI Nº 12.120, DE 2 DE SETEMBRO DE 2026**
 
-Institui o Programa de Implantação da Cidade Esponja para a redução dos impactos ambientais causados pelas enchentes e dá outras providências.
+**Institui o Programa de Implantação da Cidade Esponja para a redução dos impactos ambientais causados pelas enchentes e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -57,7 +57,9 @@ V - bueiros ecológicos: sistemas de captação, como ralos e bocas de lobo, com
 
 Belo Horizonte, 2 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 195/25, de autoria da vereadora Juhlia Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 195/25, de autoria da vereadora Juhlia Santos)*
 

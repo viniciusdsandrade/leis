@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12072.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12072/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f664610019f6aa7433c001f"
 sha256_fonte: "38b8641592fe1c100cff37be6a1f79898a0b5418b104b4a275aed07cf5090596"
-sha256_texto: "377c3e97c3cf4d283beefd6b8fb98d250ca122ad340b152f488f5ace803c518c"
+sha256_texto: "f5231f91dce5fe4e103bd1a0872e28649a0a4d2a11af00645778baea04550594"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.072, de 15 de julho de 2026
 
-LEI Nº 12.072, DE 15 DE JULHO DE 2026
+**LEI Nº 12.072, DE 15 DE JULHO DE 2026**
 
-Dá o nome de Ivo de Oliveira Lopes à Rua 8, no Bairro Novo Tupi.
+**Dá o nome de Ivo de Oliveira Lopes à Rua 8, no Bairro Novo Tupi.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 15 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 737/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 737/26, de autoria do vereador Bruno Miranda)*
 

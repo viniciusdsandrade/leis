@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12043.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12043/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019eef0650dd00c3"
 sha256_fonte: "9052bdb9cc1ecc8ef6b917f529f39a4af75faf3a996f3f1651dded028bcaf76c"
-sha256_texto: "4f6cc3d0571644a55f05498982bfaf360aee036076826c1104cd58e2a1d62e19"
+sha256_texto: "7983823477a2381d5cd984c4be07b08375153060241a39a1e59b72b20eb5ffd3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.043, de 19 de junho de 2026
 
-LEI Nº 12.043, DE 19 DE JUNHO DE 2026
+**LEI Nº 12.043, DE 19 DE JUNHO DE 2026**
 
-Cria o programa para instalação de bebedouros públicos em praças, parques, calçadões e demais espaços públicos do Município.
+**Cria o programa para instalação de bebedouros públicos em praças, parques, calçadões e demais espaços públicos do Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -49,7 +49,9 @@ V - condições adequadas para dessedentação animal.
 
 Belo Horizonte, 19 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 90/25, de autoria da vereadora Luiza Dulci)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 90/25, de autoria da vereadora Luiza Dulci)*
 

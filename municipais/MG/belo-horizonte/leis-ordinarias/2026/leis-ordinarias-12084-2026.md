@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12084.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12084/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f8f36605200f8"
 sha256_fonte: "b455b193ae142879527762f872f419cea9bd0d646d1c6d95e1afe7a54b44dcb0"
-sha256_texto: "c15e71877163f0ef3d0eb4d763caa9688dc14877f57b7545115b6e73e5673687"
+sha256_texto: "3870d7c6b5294af295155ca3eece37e9c2570e89275198b9f8ffa7d8bd18b5a7"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.084, de 22 de julho de 2026
 
-LEI Nº 12.084, DE 22 DE JULHO DE 2026
+**LEI Nº 12.084, DE 22 DE JULHO DE 2026**
 
-Dispõe sobre o recebimento de doação de bens móveis e serviços pela administração pública direta, autárquica e fundacional do Executivo.
+**Dispõe sobre o recebimento de doação de bens móveis e serviços pela administração pública direta, autárquica e fundacional do Executivo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 **Art. 1º** - Esta lei dispõe sobre o recebimento de doação de bens móveis e serviços pela administração pública direta, autárquica e fundacional do Executivo.
 
@@ -63,7 +63,7 @@ IV - doação que corresponder a valor inferior a R$50.000,00 (cinquenta mil rea
 
 V - doação que for objeto de contrapartida ou condicionante de política de benefício tributário da Secretaria Municipal de Fazenda - SMFA.
 
-#### CAPÍTULO II DOS PROCEDIMENTOS PARA DOAÇÃO
+#### CAPÍTULO II — DOS PROCEDIMENTOS PARA DOAÇÃO
 
 **Art. 5º** - A doação de que trata esta lei será realizada por meio das seguintes modalidades:
 
@@ -71,11 +71,11 @@ I - manifestação de interesse, quando a iniciativa for de pessoa natural nacio
 
 II - chamamento público, quando a iniciativa for da administração pública direta, autárquica e fundacional do Executivo.
 
-##### Seção I Da manifestação de interesse
+##### Seção I — Da manifestação de interesse
 
 **Art. 6º** - O interessado em doar bem móvel ou serviço poderá, a qualquer tempo, encaminhar manifestação de interesse à administração pública.
 
-**§ 1º** - O interessado a que se refere o caput deste artigo poderá indicar o órgão ou a entidade beneficiária da administração pública municipal, o programa e o projeto ou a ação a que se destina a manifestação de interesse de que trata este artigo.
+**§ 1º** - O interessado a que se refere o *caput* deste artigo poderá indicar o órgão ou a entidade beneficiária da administração pública municipal, o programa e o projeto ou a ação a que se destina a manifestação de interesse de que trata este artigo.
 
 **§ 2º** - A manifestação de interesse de que trata este artigo deverá ser remetida à administração pública para avaliação quando for encaminhada diretamente ao órgão ou à entidade beneficiária.
 
@@ -133,11 +133,11 @@ b) declaração de qualificação técnica para prestação do serviço ofertado
 
 **Art. 10** - O órgão ou a entidade beneficiária analisará a documentação apresentada pelo interessado a que se refere o art. 6° desta lei e, cumpridos os requisitos, publicará comunicado em seu sítio eletrônico e no Diário Oficial do Município de Belo Horizonte - DOM/BH - a fim de receber, no prazo de 5 (cinco) dias úteis, contados da publicação, eventuais manifestações de outros interessados em doar bens e serviços similares.
 
-**§ 1º** - A publicação do comunicado de que trata o caput deste artigo será precedida de análise técnica e jurídica do órgão ou da entidade beneficiária.
+**§ 1º** - A publicação do comunicado de que trata o *caput* deste artigo será precedida de análise técnica e jurídica do órgão ou da entidade beneficiária.
 
-**§ 2º** - Na hipótese de interesse no recebimento de doação com ônus ou encargo, a publicação do comunicado de que trata o caput deste artigo será precedida, ainda, de análise, pelo órgão ou pela entidade beneficiária, da razoabilidade da obrigação imposta, de forma a resguardar a vantagem da doação a que se refere esta lei para a administração pública.
+**§ 2º** - Na hipótese de interesse no recebimento de doação com ônus ou encargo, a publicação do comunicado de que trata o *caput* deste artigo será precedida, ainda, de análise, pelo órgão ou pela entidade beneficiária, da razoabilidade da obrigação imposta, de forma a resguardar a vantagem da doação a que se refere esta lei para a administração pública.
 
-**§ 3º** - As respostas às manifestações de outros interessados a que se refere o caput deste artigo deverão ser divulgadas no sítio eletrônico do órgão ou da entidade em que se encontrem informações do respectivo procedimento de doação.
+**§ 3º** - As respostas às manifestações de outros interessados a que se refere o *caput* deste artigo deverão ser divulgadas no sítio eletrônico do órgão ou da entidade em que se encontrem informações do respectivo procedimento de doação.
 
 **Art. 11** - Na hipótese de haver mais de uma proposta de manifestação de interesse, a escolha pela melhor proposta será decidida por, nesta ordem:
 
@@ -153,11 +153,11 @@ III - sorteio a ser realizado em sessão pública.
 
 **Parágrafo único** - Havendo interesse, a administração pública poderá receber todos os bens ou serviços ofertados em doação.
 
-##### Seção II Do chamamento público
+##### Seção II — Do chamamento público
 
 **Art. 13** - O órgão ou entidade beneficiária poderá requerer à administração pública a realização de chamamento público geral ou específico com o objetivo de incentivar doação de bens móveis e de serviços.
 
-**§ 1º** - A administração pública analisará o requerimento a que se refere o caput deste artigo e, em caso de concordância, procederá aos trâmites necessários à abertura do chamamento público.
+**§ 1º** - A administração pública analisará o requerimento a que se refere o *caput* deste artigo e, em caso de concordância, procederá aos trâmites necessários à abertura do chamamento público.
 
 **§ 2º** - O chamamento público geral poderá ser realizado quando o objeto da doação for de interesse de mais de um órgão ou entidade, e o chamamento público específico será realizado quando o interesse for de apenas um órgão ou entidade.
 
@@ -185,7 +185,7 @@ II - divisão entre as propostas, com quantitativos, condições e característi
 
 III - mediante sorteio realizado em sessão pública.
 
-**§ 1º** - A sessão pública a que se refere o inciso III do caput deste artigo será comunicada por meio de aviso no DOM/BH, com antecedência mínima de 3 (três) dias úteis, podendo ser realizada de forma presencial, remota ou híbrida.
+**§ 1º** - A sessão pública a que se refere o inciso III do *caput* deste artigo será comunicada por meio de aviso no DOM/BH, com antecedência mínima de 3 (três) dias úteis, podendo ser realizada de forma presencial, remota ou híbrida.
 
 **§ 2º** - Na hipótese de proposta de doação com previsão de ônus ou encargo, a administração pública deverá analisar, com apoio do órgão ou da entidade proponente, a razoabilidade da obrigação, de forma a resguardar a vantagem na seleção da proposta.
 
@@ -215,7 +215,7 @@ IX - relação dos bens móveis e dos serviços, com a indicação dos órgãos 
 
 **§ 1º** - Não serão conhecidas as impugnações sem fundamentos de fato e de direito que obstem o recebimento da doação.
 
-**§ 2º** - Recebida a impugnação de que trata o caput deste artigo, a administração pública, com apoio do órgão ou da entidade proponente, terá 3 (três) dias úteis para decidir e dar publicidade ao resultado da impugnação, conforme disposto no art. 23 desta lei.
+**§ 2º** - Recebida a impugnação de que trata o *caput* deste artigo, a administração pública, com apoio do órgão ou da entidade proponente, terá 3 (três) dias úteis para decidir e dar publicidade ao resultado da impugnação, conforme disposto no art. 23 desta lei.
 
 **Art. 19** - Poderá ser selecionada mais de uma proposta de doação, desde que seja oportuno ao atendimento da demanda prevista no edital de chamamento público de que trata o art. 16 desta lei.
 
@@ -223,23 +223,23 @@ IX - relação dos bens móveis e dos serviços, com a indicação dos órgãos 
 
 **Art. 21** - Do resultado do chamamento público, caberá recurso à administração pública no prazo de 3 (três) dias úteis, contados da data de publicação no DOM/BH.
 
-**Parágrafo único** - Recebido o recurso de que trata o caput deste artigo, a administração pública, com apoio do órgão ou da entidade proponente, terá até 5 (cinco) dias úteis para decidir e dar publicidade ao resultado da análise recursal, conforme disposto no art. 23 desta lei.
+**Parágrafo único** - Recebido o recurso de que trata o *caput* deste artigo, a administração pública, com apoio do órgão ou da entidade proponente, terá até 5 (cinco) dias úteis para decidir e dar publicidade ao resultado da análise recursal, conforme disposto no art. 23 desta lei.
 
 **Art. 22** - A administração pública comunicará o resultado do chamamento público ao interessado em doar bem móvel ou serviço.
 
 **Art. 23** - O edital, as decisões acerca das manifestações, as impugnações e os recursos durante o procedimento deverão ser divulgados nos sítios eletrônicos da administração pública e do órgão ou da entidade proponente.
 
-#### CAPÍTULO III DA FORMALIZAÇÃO DA DOAÇÃO
+#### CAPÍTULO III — DA FORMALIZAÇÃO DA DOAÇÃO
 
 **Art. 24** - A doação será formalizada pelo órgão ou pela entidade beneficiária por meio de contrato de doação.
 
-**§ 1º** - O extrato do contrato de doação a que se refere o caput deste artigo será publicado pelo órgão ou pela entidade beneficiária no DOM/BH.
+**§ 1º** - O extrato do contrato de doação a que se refere o *caput* deste artigo será publicado pelo órgão ou pela entidade beneficiária no DOM/BH.
 
-**§ 2º** - Após a publicação do extrato do contrato a que se refere o caput deste artigo, o órgão ou a entidade beneficiária deverá disponibilizar em seu sítio eletrônico o contrato na íntegra, incluindo seus eventuais anexos.
+**§ 2º** - Após a publicação do extrato do contrato a que se refere o *caput* deste artigo, o órgão ou a entidade beneficiária deverá disponibilizar em seu sítio eletrônico o contrato na íntegra, incluindo seus eventuais anexos.
 
-**§ 3º** - Nos contratos de doação a que se refere o caput deste artigo sem ônus ou encargo, deverá constar que os custos decorrentes da entrega do bem móvel ou da prestação do serviço serão do doador.
+**§ 3º** - Nos contratos de doação a que se refere o *caput* deste artigo sem ônus ou encargo, deverá constar que os custos decorrentes da entrega do bem móvel ou da prestação do serviço serão do doador.
 
-#### CAPÍTULO IV DA TRANSPARÊNCIA E DO CONTROLE
+#### CAPÍTULO IV — DA TRANSPARÊNCIA E DO CONTROLE
 
 **Art. 25** - O órgão ou a entidade beneficiária deverá manter acessíveis ao público em geral e atualizados em seus sítios eletrônicos os registros das doações, contendo, no mínimo:
 
@@ -259,7 +259,7 @@ V - valor estimado do bem móvel ou do serviço doado.
 
 **Art. 26** - VETADO
 
-#### CAPÍTULO V DOS BENEFÍCIOS CONFERIDOS AO DOADOR
+#### CAPÍTULO V — DOS BENEFÍCIOS CONFERIDOS AO DOADOR
 
 **Art. 27** - Poderão ser conferidos benefícios ao doador, a título de incentivo e reconhecimento pelas contribuições, para a execução de programas, projetos ou ações de interesse público, conforme regulamentação, tais como:
 
@@ -271,7 +271,7 @@ III - menção informativa da doação pelo donatário nos processos de comunica
 
 IV - certificado eletrônico ao doador, para exibição em espaço físico ou virtual, com a finalidade de incentivar e renovar o interesse da sociedade em colaborar com a administração pública.
 
-#### CAPÍTULO VI DISPOSIÇÕES FINAIS
+#### CAPÍTULO VI — DISPOSIÇÕES FINAIS
 
 **Art. 28** - Ficam impedidos de oferecer bem móvel ou serviço em doação:
 
@@ -301,7 +301,7 @@ III - o ônus ou o encargo exigido for desproporcional em relação ao bem móve
 
 **§ 1º** - No caso de doação de serviço que exija ou somente possa ser aproveitado mediante o desenvolvimento de sistema eletrônico, esse sistema deverá estar incluído na doação.
 
-**§ 2º** - No caso de doação de software, esse software deverá estar incluído na doação com seu respectivo código-fonte.
+**§ 2º** - No caso de doação de *software*, esse *software* deverá estar incluído na doação com seu respectivo código-fonte.
 
 **§ 3º** - No caso de o objeto da doação se relacionar com as tecnologias de informação e comunicação, caberá avaliação das unidades técnicas de tecnologia da informação do órgão ou da entidade beneficiária ou da Empresa de Informática e Informação do Município de Belo Horizonte - Prodabel, quando for o caso, considerando as premissas de segurança da informação e de proteção de dados pessoais, nos termos da Lei Federal nº 13.709, de 14 de agosto de 2018.
 
@@ -309,7 +309,7 @@ III - o ônus ou o encargo exigido for desproporcional em relação ao bem móve
 
 **Art. 31** - A administração pública, o órgão ou a entidade beneficiária da doação e o doador poderão expedir recomendações mútuas na hipótese de verificação de irregularidades ou de descumprimento do contrato de doação.
 
-**Parágrafo único** - Na hipótese de que trata o caput deste artigo, será estabelecido prazo para adoção de providências, assegurado o direito de esclarecimento pela parte notificada.
+**Parágrafo único** - Na hipótese de que trata o *caput* deste artigo, será estabelecido prazo para adoção de providências, assegurado o direito de esclarecimento pela parte notificada.
 
 **Art. 32** - A administração pública poderá expedir normas complementares para disponibilizar materiais de apoio e instituir modelos padronizados de documentos necessários ao fiel cumprimento do disposto nesta lei.
 
@@ -319,7 +319,9 @@ III - o ônus ou o encargo exigido for desproporcional em relação ao bem móve
 
 Belo Horizonte, 22 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 668/23, de autoria da vereadora Fernanda Pereira Altoé)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 668/23, de autoria da vereadora Fernanda Pereira Altoé)*
 

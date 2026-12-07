@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11964.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11964/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019be039821f00a9"
 sha256_fonte: "b56e8986988e7b149bbe4def91e7f55c1ed826550ad45a27f7ffe0ab69586591"
-sha256_texto: "b882f19160d19997dd0d6e64367ac5e5938ed51963ef7a37430aba8c155480f9"
+sha256_texto: "3dc215659f5321c3401e3b74b441b636334e9d2250d2eea12e3d7f929e8175f3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.964, de 20 de janeiro de 2026
 
-LEI Nº 11.964, DE 20 DE JANEIRO DE 2026
+**LEI Nº 11.964, DE 20 DE JANEIRO DE 2026**
 
-Institui a Política Municipal de Atenção à Saúde Mental de Pessoas com Transtornos Associados à Dependência de Jogos de Azar.
+**Institui a Política Municipal de Atenção à Saúde Mental de Pessoas com Transtornos Associados à Dependência de Jogos de Azar.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,9 @@ V - a promoção da equidade no acesso aos serviços públicos.
 
 Belo Horizonte, 20 de janeiro de 2026
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 332/25, de autoria do vereador Pedro Rousseff)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 332/25, de autoria do vereador Pedro Rousseff)*
 

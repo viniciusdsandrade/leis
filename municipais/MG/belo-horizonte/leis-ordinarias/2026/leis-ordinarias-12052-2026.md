@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12052.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12052/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f0417cdd901ad"
 sha256_fonte: "3424314b51fd6b588783d19426f7f4ff9e800f11d55b8f2b988cba2863ac46d2"
-sha256_texto: "ba5dccf4ca9bf7ac6e3e09b7dc88892da405138aaf7092f09a273c20e9b50062"
+sha256_texto: "ec4c9cdaf27e900b83e01651a8c7fe2c20b03f0679cf3468e15d8a6be45651d4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.052, de 25 de junho de 2026
 
-LEI Nº 12.052, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.052, DE 25 DE JUNHO DE 2026**
 
-Institui o benefício eventual para proporcionar apoio às pessoas em situação de vulnerabilidade social que desejam retornar à sua cidade de origem.
+**Institui o benefício eventual para proporcionar apoio às pessoas em situação de vulnerabilidade social que desejam retornar à sua cidade de origem.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -49,7 +49,9 @@ II - concessão de bilhete de passagem ferroviária intermunicipal ou interestad
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 227/25, de autoria do vereador Vile Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 227/25, de autoria do vereador Vile Santos)*
 

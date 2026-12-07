@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12141.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12141/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0d2ca8c01a0d35cf74b002c"
 sha256_fonte: "6caaf70775c2e51c5da5d83d93889d5fe39cc66ef4c0f7892d0fea471ae7964a"
-sha256_texto: "8b54d9fc7450e4d5ed74d080295ff1784d7b7afb22c7e8ecae19fd33662a507e"
+sha256_texto: "aeac58795895e20d796398647d334b6d8fdd578a22477e7cf3dce7cfd56db53d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.141, de 23 de setembro de 2026
 
-LEI Nº 12.141, DE 23 DE SETEMBRO DE 2026
+**LEI Nº 12.141, DE 23 DE SETEMBRO DE 2026**
 
-Autoriza o Executivo a instituir o Portal de Transparência da Matrícula Escolar Municipal.
+**Autoriza o Executivo a instituir o Portal de Transparência da Matrícula Escolar Municipal.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica o Executivo autorizado a instituir o Portal de Transparência da Matrícula Escolar Municipal, a ser disponibilizado em site oficial da Prefeitura de Belo Horizonte - PBH, com a finalidade de ampliar o acesso público e simplificado às informações relativas à oferta de vagas e ao processo de matrícula na Rede Municipal de Educação - RME.
+**Art. 1º** - Fica o Executivo autorizado a instituir o Portal de Transparência da Matrícula Escolar Municipal, a ser disponibilizado em *site* oficial da Prefeitura de Belo Horizonte - PBH, com a finalidade de ampliar o acesso público e simplificado às informações relativas à oferta de vagas e ao processo de matrícula na Rede Municipal de Educação - RME.
 
 **§ 1º** - O Executivo poderá definir a forma de criação, regulamentação e gestão do portal de que trata esta lei.
 
@@ -61,7 +61,9 @@ VI - seção de Perguntas Frequentes - FAQ - sobre o processo de matrícula.
 
 Belo Horizonte, 23 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 481/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 481/25, de autoria do vereador Neném da Farmácia)*
 

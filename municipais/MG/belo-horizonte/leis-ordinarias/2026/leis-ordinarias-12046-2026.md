@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12046.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12046/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f287f593900a8"
 sha256_fonte: "7137a63244991b104241733a837c46309e4ab0bf0c118a8faf70e38f052460c9"
-sha256_texto: "2a7a3fbdc78e3eff5fac25604da56cdd8f30c53da954e70b98f53defd275459c"
+sha256_texto: "485f1982431db1f95a723bb3b07c56d975fa5e4960b0629db0bc8728f3d9f724"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.046, de 25 de junho de 2026
 
-LEI Nº 12.046, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.046, DE 25 DE JUNHO DE 2026**
 
-Institui a Política Municipal de Atendimento Integral aos Estudantes com Transtornos de Aprendizagem.
+**Institui a Política Municipal de Atendimento Integral aos Estudantes com Transtornos de Aprendizagem.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -79,7 +79,9 @@ IV - desenvolver mecanismos de avaliação periódica sobre os impactos da polí
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 200/25, de autoria da vereadora Dra. Michelly Siqueira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 200/25, de autoria da vereadora Dra. Michelly Siqueira)*
 
