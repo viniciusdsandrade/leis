@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11136-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11136/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b8e97195403fd"
 sha256_fonte: "d77cb94b458a7a44a401df7fb4ed28f47d213276405d254a00fe5e5d61803f41"
-sha256_texto: "dd8b7f576d126470dc4f601d0c8ef233b4202609408b0efbd5c5a1a44a5eb835"
+sha256_texto: "220477527b852bc6b45853ad4ef4972324abd5a8e0dacd090faebe827940c429"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -219,7 +219,7 @@ II - afastar-se das funções específicas de seu emprego, excetuados os casos p
 
 I - 1 (um) nível nas tabelas de salários-base por conclusão de cursos de aperfeiçoamento profissional, qualificação e requalificação, cujo somatório seja igual ou superior a 360 (trezentas e sessenta) horas, relacionados diretamente à área de saúde, com aplicabilidade nas áreas de atenção primária em saúde ou vigilância em saúde e que sejam de interesse da administração pública municipal, assim como que tenham sido concluídos após a publicação da Lei nº 9.490/08, observado o intervalo máximo de 5 (cinco) anos entre a conclusão do primeiro e a do último curso que compõem o somatório de 360 (trezentas e sessenta) horas;
 
-I - 1 (um) nível nas tabelas de salários-base por conclusão de cursos de aperfeiçoamento profissional, de qualificação e de requalificação, cujo somatório seja igual ou superior a 360 (trezentas e sessenta) horas, relacionados diretamente à área de Saúde, com aplicabilidade nas áreas de Atenção Primária em Saúde ou Vigilância em Saúde e que sejam de interesse da administração pública municipal, assim como cursos concluídos após a publicação da Lei nº HYPERLINK "https://leismunicipais.com.br/a/mg/b/belo-horizonte/lei-ordinaria/2008/949/9490/lei-ordinaria-n-9490-2008-cria-os-empregos-publicos-efetivos-de-agente-comunitario-de-saude-e-de-agente-de-combate-a-endemias-i-e-ii-e-da-outras-providencias" \\t "\_blank" 9.490, de 14 de janeiro de 2008, observado o intervalo máximo de 5 (cinco) anos entre a conclusão do primeiro e do último curso que compõem o somatório de 360 (trezentas e sessenta) horas, sendo este o limite por curso dessa natureza;
+I - 1 (um) nível nas tabelas de salários-base por conclusão de cursos de aperfeiçoamento profissional, de qualificação e de requalificação, cujo somatório seja igual ou superior a 360 (trezentas e sessenta) horas, relacionados diretamente à área de Saúde, com aplicabilidade nas áreas de Atenção Primária em Saúde ou Vigilância em Saúde e que sejam de interesse da administração pública municipal, assim como cursos concluídos após a publicação da Lei nº 9.490, de 14 de janeiro de 2008, observado o intervalo máximo de 5 (cinco) anos entre a conclusão do primeiro e do último curso que compõem o somatório de 360 (trezentas e sessenta) horas, sendo este o limite por curso dessa natureza;
 
 ***Inciso I com redação dada pela Lei nº 11.222, de 19/3/20 (Art. 18)***
 
