@@ -483,8 +483,8 @@ def baixar_binario(rede, url, destino, timeout=300):
 def ole_doc_para_md(bruto):
     """Converte o .doc OLE oficial (ex.: LOMBH-atual.doc) sem inventar PDF derivado.
 
-    No textutil, as células de tabela que o HTML cola saem separadas por " | " (html_do_doc_word); o documento em que
-    não dá para separá-las fica retido."""
+    No textutil, as instruções de campo do Word saem do texto e as células de tabela que o HTML cola saem separadas
+    por " | " (html_do_doc_word); o documento em que isso não se faz com segurança fica retido."""
     with tempfile.TemporaryDirectory() as tmp:
         src = os.path.join(tmp, "a.doc")
         with open(src, "wb") as f:

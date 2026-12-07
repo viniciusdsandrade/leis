@@ -11,6 +11,7 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import tempfile
 import threading
@@ -334,9 +335,8 @@ MARCA_CELULA_WORD = "\x07"
 PEDACO_HTML = re.compile(r"<[^>]*>|&(?:#\d+|#[xX][0-9a-fA-F]+|[A-Za-z]\w*);|[^<&]|[<&]")
 
 
-class CelulasWordColadas(ValueError):
-    """Células de tabela do .doc do Word que o HTML do textutil cola e que separar_celulas_word não separa com
-    segurança."""
+class DocWordRetido(ValueError):
+    """O .doc do Word que html_do_doc_word não converte com segurança; a mensagem diz o motivo."""
 
 
 def _letras_do_pedaco(pedaco):
@@ -470,19 +470,294 @@ def separar_celulas_word(html, txt):
     return html, None
 
 
+# o .doc do Word 97 em diante: um arquivo OLE (Compound File Binary) com o fluxo WordDocument, que começa pelo FIB, e o
+# fluxo de tabela (0Table ou 1Table), com a tabela de peças do texto (CLX)
+_OLE_FIM_DE_CADEIA, _OLE_SEM_SETOR = 0xFFFFFFFE, 0xFFFFFFFF
+# o texto comprimido do Word tem um byte por caractere, no cp1252; o byte que o cp1252 não define vale o próprio código
+_ANSI_WORD = "".join(chr(b) if b in (0x81, 0x8D, 0x8F, 0x90, 0x9D) else bytes([b]).decode("cp1252") for b in range(256))
+# as marcas de campo no texto do Word: início, separador (a instrução vem antes dele, o resultado depois) e fim
+INICIO_CAMPO_WORD, SEPARADOR_CAMPO_WORD, FIM_CAMPO_WORD = "\x13", "\x14", "\x15"
+# a instrução de campo é procurada na saída do textutil com estas letras de contexto de cada lado, até esta distância
+# (em letras) do lugar que a ordem do documento dá a ela
+_CONTEXTO_CAMPO, _FOLGA_CAMPO = 12, 300
+
+
+def _fluxos_do_word(bruto):
+    """{nome: bytes} dos fluxos WordDocument, 0Table e 1Table na raiz do arquivo OLE; None quando não há WordDocument
+    ou a estrutura não fecha (cabeçalho, DIFAT, FAT, diretório e mini fluxo do MS-CFB)."""
+    try:
+        if bruto[:8] != b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+            return None
+        bits, bits_mini = struct.unpack_from("<HH", bruto, 0x1E)
+        if bits not in (9, 12) or bits_mini != 6:
+            return None
+        tam = 1 << bits
+        n_fat, inicio_dir, _, corte, inicio_minifat, n_minifat, inicio_difat, n_difat = struct.unpack_from(
+            "<8I", bruto, 0x2C)
+
+        def setor(i):
+            return bruto[(i + 1) * tam:(i + 2) * tam]
+
+        def numeros(i):
+            return struct.unpack_from(f"<{tam // 4}I", setor(i))
+
+        def cadeia(inicio, tabela):
+            setores, s = [], inicio
+            while s not in (_OLE_FIM_DE_CADEIA, _OLE_SEM_SETOR):
+                if s >= len(tabela) or len(setores) > len(tabela):
+                    raise ValueError("cadeia de setores quebrada")
+                setores.append(s)
+                s = tabela[s]
+            return setores
+
+        difat, s = list(struct.unpack_from("<109I", bruto, 0x4C)), inicio_difat
+        for _ in range(n_difat):
+            if s in (_OLE_FIM_DE_CADEIA, _OLE_SEM_SETOR):
+                break
+            *mais, s = numeros(s)
+            difat.extend(mais)
+        fat = [n for s in difat[:n_fat] for n in numeros(s)]
+        diretorio = b"".join(setor(s) for s in cadeia(inicio_dir, fat))
+        entradas = []
+        for i in range(0, len(diretorio) - 127, 128):
+            e = diretorio[i:i + 128]
+            tam_nome = min(struct.unpack_from("<H", e, 64)[0], 64)
+            inicio, tamanho = struct.unpack_from("<IQ", e, 116)
+            entradas.append((e[:max(0, tam_nome - 2)].decode("utf-16-le", "replace"), e[66],
+                             *struct.unpack_from("<3I", e, 68), inicio, tamanho & 0xFFFFFFFF if bits == 9 else tamanho))
+        # os fluxos da raiz: a árvore de irmãos (esquerda e direita) que começa no filho dela
+        raiz, da_raiz, pendentes, vistas = entradas[0], {}, [entradas[0][4]], set()
+        while pendentes:
+            i = pendentes.pop()
+            if i >= len(entradas) or i in vistas:
+                continue
+            vistas.add(i)
+            pendentes += entradas[i][2:4]
+            if entradas[i][1] == 2:
+                da_raiz.setdefault(entradas[i][0], entradas[i])
+        if "WordDocument" not in da_raiz:
+            return None
+        fluxos, mini, minifat = {}, None, None
+        for nome in ("WordDocument", "0Table", "1Table"):
+            if nome not in da_raiz:
+                continue
+            inicio, tamanho = da_raiz[nome][5:7]
+            if tamanho < corte:
+                if mini is None:
+                    mini = b"".join(setor(s) for s in cadeia(raiz[5], fat))
+                    minifat = [n for s in (cadeia(inicio_minifat, fat) if n_minifat else []) for n in numeros(s)]
+                dados = b"".join(mini[s * 64:(s + 1) * 64] for s in cadeia(inicio, minifat))
+            else:
+                dados = b"".join(setor(s) for s in cadeia(inicio, fat))
+            if len(dados) < tamanho:
+                return None
+            fluxos[nome] = dados[:tamanho]
+        return fluxos
+    except (struct.error, ValueError, IndexError):
+        return None
+
+
+def texto_do_word(bruto):
+    """(texto, None) do documento principal do .doc do Word 97 em diante, lido do binário (FIB e tabela de peças do
+    MS-DOC), com os caracteres de controle do Word, entre eles as marcas de campo; (None, motivo) quando não dá para
+    lê-lo: OLE que não é do Word, Word 6 ou 95, documento criptografado ou estrutura que não fecha."""
+    fluxos = _fluxos_do_word(bruto)
+    if fluxos is None:
+        return None, "OLE sem o fluxo WordDocument legível"
+    wd = fluxos["WordDocument"]
+    try:
+        assinatura, nfib = struct.unpack_from("<HH", wd, 0)
+        opcoes, csw = struct.unpack_from("<H", wd, 0x0A)[0], struct.unpack_from("<H", wd, 0x20)[0]
+        if assinatura != 0xA5EC or nfib < 0xC1 or csw != 14:
+            return None, "FIB que não é do Word 97 em diante"
+        if opcoes & 0x0100:
+            return None, "documento do Word criptografado"
+        tabela = fluxos.get("1Table" if opcoes & 0x0200 else "0Table")
+        if tabela is None:
+            return None, "sem o fluxo de tabela do Word"
+        cslw, ccp_text = struct.unpack_from("<H", wd, 0x3E)[0], struct.unpack_from("<I", wd, 0x4C)[0]
+        rg = 0x40 + cslw * 4
+        if struct.unpack_from("<H", wd, rg)[0] < 34:
+            return None, "FIB sem a posição da tabela de peças"
+        fc_clx, lcb_clx = struct.unpack_from("<II", wd, rg + 2 + 33 * 8)
+        clx, i = tabela[fc_clx:fc_clx + lcb_clx], 0
+        while i < len(clx) and clx[i] == 1:  # Prc: propriedades, antes da tabela de peças
+            i += 3 + struct.unpack_from("<h", clx, i + 1)[0]
+        if i >= len(clx) or clx[i] != 2:
+            return None, "CLX sem a tabela de peças"
+        lcb = struct.unpack_from("<I", clx, i + 1)[0]
+        pecas, n = clx[i + 5:i + 5 + lcb], (lcb - 4) // 12
+        cps = struct.unpack_from(f"<{n + 1}I", pecas)
+        partes = []
+        for k in range(n):
+            if cps[k] >= ccp_text:
+                break
+            qtd = min(cps[k + 1], ccp_text) - cps[k]
+            fc = struct.unpack_from("<I", pecas, 4 * (n + 1) + 8 * k + 2)[0]
+            if fc & 0x40000000:  # comprimido: um byte por caractere
+                inicio = (fc & 0x3FFFFFFF) // 2
+                partes.append("".join(_ANSI_WORD[b] for b in wd[inicio:inicio + qtd]))
+            else:
+                inicio = fc & 0x3FFFFFFF
+                partes.append(wd[inicio:inicio + 2 * qtd].decode("utf-16-le", "surrogatepass"))
+        texto = "".join(partes)
+    except (struct.error, IndexError, UnicodeDecodeError):
+        return None, "FIB ou tabela de peças do Word ilegível"
+    # ccpText conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
+    if len(texto.encode("utf-16-le", "surrogatepass")) // 2 != ccp_text:
+        return None, "tabela de peças do Word sem o texto inteiro"
+    return texto, None
+
+
+def faixas_de_instrucao(texto):
+    """[(início, fim)] das instruções de campo no texto do Word: do INICIO_CAMPO_WORD ao separador ou, no campo sem
+    resultado, ao FIM_CAMPO_WORD; em ordem, e unidas quando um campo está dentro da instrução de outro. O Word mostra
+    o resultado do campo e esconde a instrução (HYPERLINK "https://...", PAGEREF _Toc8742465 \\h, EMBED Equation.3)."""
+    abertos, faixas = [], []
+    for m in re.finditer("[\x13\x14\x15]", texto):
+        marca, i = m.group(), m.start()
+        if marca == INICIO_CAMPO_WORD:
+            abertos.append([i, None])
+        elif marca == SEPARADOR_CAMPO_WORD and abertos and abertos[-1][1] is None:
+            abertos[-1][1] = i
+        elif marca == FIM_CAMPO_WORD and abertos:
+            inicio, separador = abertos.pop()
+            faixas.append((inicio, i if separador is None else separador))
+    unidas = []
+    for inicio, fim in sorted(faixas):
+        if unidas and inicio <= unidas[-1][1]:
+            unidas[-1][1] = max(unidas[-1][1], fim)
+        else:
+            unidas.append([inicio, fim])
+    return [tuple(faixa) for faixa in unidas]
+
+
+def _conta_como_letra(c):
+    return c == "\x1e" or c >= " " and not c.isspace()
+
+
+def _letra_comparavel(c):
+    """A letra como o textutil a mostra: o hífen inseparável do Word (0x1E) sai como o caractere U+2011, e a caixa
+    alta da formatação do Word ele aplica ao texto."""
+    if c in "\x1e\u2011":
+        return "-"
+    maiuscula = c.upper()
+    return maiuscula if len(maiuscula) == 1 else c
+
+
+def _letras_da_saida(pedacos, e_html):
+    """(letras comparáveis, pedaço de cada letra) da saída do textutil em pedaços; no HTML, só as do <body>."""
+    letras, donos = [], []
+    no_corpo = not e_html or not any(p[:5].lower() == "<body" for p in pedacos)
+    for k, pedaco in enumerate(pedacos):
+        if e_html and len(pedaco) > 1 and pedaco[0] == "<":
+            no_corpo = no_corpo or pedaco[:5].lower() == "<body"
+            continue
+        if no_corpo:
+            for c in _html.unescape(pedaco) if e_html and len(pedaco) > 1 else pedaco:
+                if _conta_como_letra(c):
+                    letras.append(_letra_comparavel(c))
+                    donos.append(k)
+    return "".join(letras), donos
+
+
+def _instrucoes_na_saida(letras, blocos, saida):
+    """([(início, fim)], None) das letras de cada instrução (blocos de `letras`, as do texto do Word) em `saida`, as da
+    saída do textutil; (None, k) quando o bloco k não tem lugar nela."""
+    achadas, cursor, fim_anterior = [], 0, 0
+    for k, (inicio, fim) in enumerate(blocos):
+        esperado = cursor + inicio - fim_anterior
+        de, ate = max(cursor, esperado - _FOLGA_CAMPO), esperado + _FOLGA_CAMPO
+        antes, instrucao = letras[max(0, inicio - _CONTEXTO_CAMPO):inicio], letras[inicio:fim]
+        depois = letras[fim:fim + _CONTEXTO_CAMPO]
+        lugar = None
+        for a, d in ((antes, depois), ("", depois), (antes, ""), ("", "")):
+            if a or d or len(instrucao) >= 8:
+                p = saida.find(a + instrucao + d, max(0, de - len(a)), ate + len(instrucao) + len(d))
+                if p >= 0:
+                    lugar = p + len(a)
+                    break
+        if lugar is not None:
+            achadas.append((lugar, lugar + len(instrucao)))
+            cursor = lugar + len(instrucao)
+        else:
+            # a saída sem a instrução: o contexto de um lado encosta no do outro
+            p = saida.find(antes + depois, max(0, de - len(antes)), ate + len(depois)) if antes or depois else -1
+            if p < 0:
+                return None, k
+            cursor = p + len(antes)
+        fim_anterior = fim
+    return achadas, None
+
+
+def _sem_letras(pedacos, donos, faixas):
+    """Os pedaços sem o texto de cada faixa de letras e sem os espaços entre elas; as tags ficam."""
+    tirar = set()
+    for inicio, fim in faixas:
+        tirar.update(k for k in range(donos[inicio], donos[fim - 1] + 1)
+                     if not (len(pedacos[k]) > 1 and pedacos[k][0] == "<"))
+    return "".join(p for k, p in enumerate(pedacos) if k not in tirar)
+
+
+def sem_instrucoes_de_campo(html, txt, texto):
+    """(html, txt, None): a saída do textutil (-convert html e -convert txt) sem as instruções de campo do documento
+    principal do .doc do Word, que o texto lido do binário (texto_do_word) marca; (None, None, motivo) quando alguma
+    instrução não tem lugar na saída.
+
+    O textutil tira as marcas de campo e deixa a instrução, que o Word esconde, colada ao resultado: "Lei nº HYPERLINK
+    "https://leismunicipais.com.br/..." 6.939" (Lei 11.134/2018 de Belo Horizonte), "Tabela SEQ Tabela \\* ARABIC 1"
+    (Lei 11.070/2017). Pela forma, a instrução nem sempre se distingue do texto ("REF "D"" é uma referência salarial
+    numa lei de Bofete), então vem do binário. As letras de cada uma, com as de antes e as de depois, são procuradas
+    nas letras da saída, sem espaços e sem caixa (o textutil aplica a caixa alta da formatação), perto do lugar que a
+    ordem do documento dá a ela; sem o contexto de um lado, ou dos dois, quando ele não bate (o símbolo do Word sai
+    como o caractere dele). A instrução que a saída não traz, com o contexto de um lado encostado no do outro, fica de
+    fora. Sai só o texto da instrução: as tags ficam, e o resultado também, que é o que o Word mostra (a imagem de
+    EMBED e de INCLUDEPICTURE o textutil não traz). Os campos de cabeçalho e rodapé, que o textutil põe depois do
+    texto, ficam como estão (sem_campo_pagina_word)."""
+    faixas = faixas_de_instrucao(texto)
+    if not faixas:
+        return html, txt, None
+    letras, posicoes = "", []
+    for i, c in enumerate(texto):
+        if _conta_como_letra(c):
+            letras += _letra_comparavel(c)
+            posicoes.append(i)
+    blocos = [(bisect.bisect_right(posicoes, inicio), bisect.bisect_left(posicoes, fim), inicio, fim)
+              for inicio, fim in faixas]
+    blocos = [b for b in blocos if b[1] > b[0]]
+    saidas = []
+    for saida, e_html in ((html, True), (txt, False)):
+        pedacos = PEDACO_HTML.findall(saida) if e_html else list(saida)
+        letras_saida, donos = _letras_da_saida(pedacos, e_html)
+        achadas, k = _instrucoes_na_saida(letras, [b[:2] for b in blocos], letras_saida)
+        if achadas is None:
+            instrucao = re.sub(r"[\x00-\x1f]", " ", texto[blocos[k][2]:blocos[k][3]]).split()
+            return None, None, (f"instrução de campo do Word ({instrucao[0] if instrucao else '?'}) sem lugar na saída "
+                                "do textutil; conferir o documento")
+        saidas.append(_sem_letras(pedacos, donos, achadas))
+    return saidas[0], saidas[1], None
+
+
 def html_do_doc_word(src):
-    """(html, motivo) do .doc do Word em `src` pelo textutil, com as células de tabela coladas separadas
-    (separar_celulas_word)."""
+    """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo) e
+    com as células de tabela coladas separadas (separar_celulas_word). O .doc que não se lê do binário (Word 6 ou 95,
+    criptografado) e o OLE que não é do Word passam sem a retirada das instruções."""
     html, txt = (subprocess.run(["textutil", "-convert", formato, "-stdout", src], capture_output=True, timeout=300)
                  .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
+    with open(src, "rb") as f:
+        texto, _ = texto_do_word(f.read())
+    if texto is not None:
+        html, txt, motivo = sem_instrucoes_de_campo(html, txt, texto)
+        if motivo:
+            return None, motivo
     return separar_celulas_word(html, txt)
 
 
 def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
-    O .doc do Word passa por html_do_doc_word, que separa as células de tabela que o HTML do textutil cola; quando não
-    as separa com segurança, levanta CelulasWordColadas."""
+    O .doc do Word passa por html_do_doc_word, que tira as instruções de campo e separa as células de tabela que o
+    HTML do textutil cola; quando não faz isso com segurança, levanta DocWordRetido."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]
@@ -502,7 +777,7 @@ def extrair_texto(bruto, url="", content_type=""):
                 if bruto.startswith(b"\xd0\xcf\x11\xe0"):
                     html, motivo = html_do_doc_word(src)
                     if motivo:
-                        raise CelulasWordColadas(motivo)
+                        raise DocWordRetido(motivo)
                     return html, None
                 r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
                 return r.stdout.decode("utf-8", "replace"), None
@@ -1173,7 +1448,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     else:
         try:
             html, texto = extrair_texto(bruto, url, content_type)
-        except CelulasWordColadas as e:
+        except DocWordRetido as e:
             return None, str(e)
     if texto is not None:
         recortado = False
