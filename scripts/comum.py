@@ -901,10 +901,19 @@ def sem_rodape_de_pagina(texto):
     return "\n".join(ln for i, ln in enumerate(linhas) if not (i in finais and RODAPE_PAGINA.match(ln)))
 
 
-def _ocr_de_png(png):
-    """Texto do OCR de uma imagem PNG: o Vision (scripts/bin/ocr) ou, sem ele, o Tesseract em português."""
+def _ocr_de_png(png, linhas=False):
+    """Texto do OCR de uma imagem PNG: o Vision (scripts/bin/ocr) ou, sem ele, o Tesseract em português.
+
+    `linhas` pede ao Vision a leitura por linha (ocr.swift --linhas): os pedaços que ele devolve separados na mesma
+    altura saem da esquerda para a direita, e não pela altura de cada um. O binário anterior à opção não a conhece e
+    recusa a imagem: em vez de devolver a página vazia, o erro pede para recompilá-lo."""
     if os.path.exists(OCR_BIN):
-        return subprocess.run([OCR_BIN, png], capture_output=True, timeout=600).stdout.decode("utf-8", "replace")
+        r = subprocess.run([OCR_BIN, *(["--linhas"] if linhas else []), png], capture_output=True, timeout=600)
+        if linhas and r.returncode != 0:
+            raise RuntimeError(f"o OCR por linha falhou (saída {r.returncode}: "
+                               f"{r.stderr.decode('utf-8', 'replace').strip()[:200]}); se o binário for anterior ao "
+                               f"--linhas, recompile-o: swiftc -O scripts/ocr.swift -o scripts/bin/ocr")
+        return r.stdout.decode("utf-8", "replace")
     tesseract = shutil.which("tesseract")
     if not tesseract:
         return ""
@@ -922,7 +931,8 @@ def _pagina_em_imagem(pdf, n, tmp, nome, *args):
 
 
 def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
-    """OCR do PDF sem camada de texto página a página, a 300 dpi, cada página recortada pelo que se vê nela a 100 dpi:
+    """OCR do PDF sem camada de texto página a página, a 300 dpi e por linha (_ocr_de_png com `linhas`, que põe na
+    ordem os pedaços do formulário preenchido), cada página recortada pelo que se vê nela a 100 dpi:
     com `carimbo_1doc`, à esquerda da faixa vertical do carimbo 1Doc (faixa_do_carimbo_1doc); com `timbre`, abaixo do
     fio que fecha o timbre no topo (fio_do_timbre), quando o OCR do que fica acima dele é o de um timbre; e sem o timbre
     sem fio que vem antes da epígrafe na primeira página (sem_timbre_antes_da_epigrafe) e no topo das outras
@@ -951,7 +961,7 @@ def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
             def ler(nome, y, h):
                 png = _pagina_em_imagem(pdf, n, tmp, nome, "-png", "-r", "300", "-x", "0", "-y", str(y * 3),
                                         "-W", str(corte * 3), "-H", str(h * 3))
-                return _ocr_de_png(png) if png else ""
+                return _ocr_de_png(png, linhas=True) if png else ""
             topo = 0
             if fio is not None:
                 cabeca = ler(f"t{n}", 0, fio + 1)

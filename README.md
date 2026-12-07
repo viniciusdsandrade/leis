@@ -361,7 +361,8 @@ clone raso (`--depth 1`); a linha do tempo norma a norma exige o clone completo.
 ## Reproduzir e atualizar
 
 **Requisitos:** Python 3 e `pdftotext` (poppler). O OCR usa o framework Vision do macOS,
-compilado com `swiftc -O scripts/ocr.swift -o scripts/bin/ocr`. A reconstrução geométrica dos
+compilado com `swiftc -O scripts/ocr.swift -o scripts/bin/ocr`; recompile-o quando o `ocr.swift` mudar: o OCR
+recortado de João Pessoa pede a opção `--linhas`, que o binário anterior não conhece. A reconstrução geométrica dos
 diários municipais requer `pypdf`. Para JPEG, TIFF e PNG, o conversor pode usar Tesseract 5 com o
 modelo português
 [`tessdata_best/por.traineddata`](https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/por.traineddata)

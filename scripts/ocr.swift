@@ -1,5 +1,5 @@
 // OCR de PDF e imagens com o framework Vision do macOS (sem dependências externas).
-// Uso: ocr arquivo.pdf ou imagem -> texto em UTF-8 no stdout, páginas separadas por \f
+// Uso: ocr [--linhas] arquivo.pdf ou imagem -> texto em UTF-8 no stdout, páginas separadas por \f
 //
 // Ordem de leitura: o Vision devolve as linhas soltas, com a caixa de cada uma. Ordenar tudo de
 // cima para baixo funciona em página de uma coluna e destrói uma de duas: as linhas das duas
@@ -17,10 +17,20 @@ import ImageIO
 
 // --diagnostico: em vez do texto, relata por página se uma calha foi encontrada e onde. Serve
 // para medir quantas páginas do acervo são de duas colunas antes de reprocessar qualquer coisa.
-let argumentos = CommandLine.arguments.filter { $0 != "--diagnostico" }
+//
+// --linhas: os pedaços que o Vision devolve separados na mesma altura saem um depois do outro, da
+// esquerda para a direita, cada um na sua linha. Num formulário ("LEI N.º ___ DE ___ DE 1998", com
+// o número e o dia datilografados nas lacunas), cada pedaço vem numa observação, e a ordem só pela
+// altura os embaralha: "DEZEMBRO / LEI N.° / _DE / DE 1998. / 8.747_, DE 30". Os pedaços não são
+// emendados numa linha só: a linha de tabela emendada se repetiria igual na borda das páginas, e o
+// texto_pdf_para_md a tiraria como cabeçalho. É opção porque só foi conferida nos PDFs de João
+// Pessoa; sem ela, a ordem é a de sempre.
+let opcoes: Set<String> = ["--diagnostico", "--linhas"]
+let argumentos = CommandLine.arguments.filter { !opcoes.contains($0) }
 let diagnostico = CommandLine.arguments.contains("--diagnostico")
+let porLinha = CommandLine.arguments.contains("--linhas")
 guard argumentos.count > 1 else {
-    FileHandle.standardError.write("uso: ocr [--diagnostico] arquivo.pdf ou imagem\n".data(using: .utf8)!)
+    FileHandle.standardError.write("uso: ocr [--diagnostico] [--linhas] arquivo.pdf ou imagem\n".data(using: .utf8)!)
     exit(2)
 }
 let entrada = URL(fileURLWithPath: argumentos[1])
@@ -71,6 +81,23 @@ func calha(_ caixas: [CGRect]) -> CGFloat? {
     return melhor?.x
 }
 
+/// Duas observações estão na mesma linha quando se sobrepõem na vertical em pelo menos metade da
+/// altura da menor e têm altura parecida (a maior com até o dobro da menor). A altura deixa de fora
+/// o texto vertical da margem, como o carimbo de assinatura, cuja caixa é muito mais alta que a de
+/// uma linha.
+func alinhadas(_ a: CGRect, _ b: CGRect) -> Bool {
+    let menor = min(a.height, b.height), maior = max(a.height, b.height)
+    guard menor > 0, maior <= menor * 2 else { return false }
+    return min(a.maxY, b.maxY) - max(a.minY, b.minY) >= menor * 0.5
+}
+
+/// Duas observações colidem quando se sobrepõem na horizontal em mais de um quarto da largura da
+/// menor: não podem estar na mesma linha. A folga aceita o traço da lacuna que encosta no número
+/// ("PESSOA, EM _" e "30").
+func colidem(_ a: CGRect, _ b: CGRect) -> Bool {
+    min(a.maxX, b.maxX) - max(a.minX, b.minX) > min(a.width, b.width) * 0.25
+}
+
 let escala: CGFloat = 2.5  // ~180 dpi: bom equilíbrio entre precisão e tempo
 var saida = ""
 
@@ -109,8 +136,23 @@ for i in 0..<paginas {
     let observacoes = pedido.results ?? []
     // o Vision usa origem no canto inferior esquerdo: maior maxY é mais alto na página
     func deCimaParaBaixo(_ obs: [VNRecognizedTextObservation]) -> [String] {
-        obs.sorted { $0.boundingBox.maxY > $1.boundingBox.maxY }
-           .compactMap { $0.topCandidates(1).first?.string }
+        let ordenadas = obs.sorted { $0.boundingBox.maxY > $1.boundingBox.maxY }
+        guard porLinha else { return ordenadas.compactMap { $0.topCandidates(1).first?.string } }
+        // --linhas: a observação entra na mais recente das três últimas linhas com que se alinha
+        // sem colidir com nenhuma caixa dela; senão, abre uma linha nova
+        var linhas: [[VNRecognizedTextObservation]] = []
+        for o in ordenadas {
+            let b = o.boundingBox
+            let destino = linhas.indices.suffix(3).reversed().first { k in
+                linhas[k].allSatisfy { !colidem($0.boundingBox, b) } &&
+                    linhas[k].contains { alinhadas($0.boundingBox, b) }
+            }
+            if let k = destino { linhas[k].append(o) } else { linhas.append([o]) }
+        }
+        return linhas.flatMap { linha in
+            linha.sorted { $0.boundingBox.minX < $1.boundingBox.minX }
+                 .compactMap { $0.topCandidates(1).first?.string }
+        }
     }
 
     if diagnostico {

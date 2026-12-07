@@ -4,13 +4,15 @@ Em João Pessoa, o PDF impresso pelo "Microsoft: Print To PDF" desenha o texto c
 punha as linhas verticais do carimbo no meio dos parágrafos ("Realocação de CÍCERO DE LUCENA FILHO Dotações
 Orçamentárias", Lei 15.415/2024) e o lema do brasão ("INTREPIDA & ORIGIND") no começo de cada página.
 
-Nas leis dos anos 1990, o timbre é o da Câmara ("Casa de Napoleão Laureano"). O PDF com camada de texto traz o mesmo
-timbre.
+Nas leis dos anos 1990, o timbre é o da Câmara ("Casa de Napoleão Laureano"), e a epígrafe é um formulário com o número
+e a data datilografados nas lacunas, que o OCR só lê na ordem quando lê a página por linha, da esquerda para a direita
+(ocr.swift --linhas). O PDF com camada de texto traz o mesmo timbre.
 
 O texto recortado já vem sem o timbre e sem o rodapé, e nele o valor de uma célula de tabela que cai na borda de mais da
 metade das páginas não sai como rodapé repetido, nem o dia datilografado na lacuna da epígrafe como número de página.
 """
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -141,7 +143,7 @@ class TimbreSemFio(unittest.TestCase):
         self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + self.LEI, set()), self.TIMBRE + self.LEI)
 
     def test_nome_da_casa_e_timbre(self):
-        # o timbre da Câmara numa lei de 1998
+        # o timbre da Câmara numa lei de 1998, com a epígrafe do formulário lida por linha
         timbre = ("TREPIDA AS ORIGINE\nESTADO DA PARAÍBA\nCÂMARA MUNICIPAL DE JOÃO PESSOA\n"
                   "- Casa de Napoleão Laureano -\n")
         lei = "LEI N.° 8.747_, DE 30 _DE DEZEMBRO DE 1998.\nAUTOR: VEREADOR RICARDO VIEIRA COUTINHO"
@@ -190,12 +192,32 @@ class CarimboNoOCR(unittest.TestCase):
             self.assertFalse(comum.CARIMBO_1DOC_OCR.search(texto), texto)
 
 
+class OcrPorLinha(unittest.TestCase):
+    """O _ocr_de_png pede ao Vision a leitura por linha e não aceita calado o binário que não a conhece."""
+
+    def ler(self, linhas, returncode=0, stdout="LEI N.° 8.747, DE 30 DE DEZEMBRO DE 1998.\n".encode(), stderr=b""):
+        resposta = subprocess.CompletedProcess([], returncode, stdout, stderr)
+        with tempfile.NamedTemporaryFile() as binario, patch.object(comum, "OCR_BIN", binario.name), \
+                patch.object(comum.subprocess, "run", return_value=resposta) as run:
+            return comum._ocr_de_png("p1.png", linhas=linhas), run.call_args.args[0][1:]
+
+    def test_pede_a_leitura_por_linha(self):
+        self.assertEqual(self.ler(True), ("LEI N.° 8.747, DE 30 DE DEZEMBRO DE 1998.\n", ["--linhas", "p1.png"]))
+        self.assertEqual(self.ler(False)[1], ["p1.png"])
+
+    def test_binario_sem_a_opcao_recusa(self):
+        with self.assertRaisesRegex(RuntimeError, "documento não reconhecido.*recompile"):
+            self.ler(True, returncode=2, stdout=b"", stderr="documento não reconhecido\n".encode())
+        # sem a opção, o erro do OCR segue como antes: página vazia
+        self.assertEqual(self.ler(False, returncode=2, stdout=b"")[0], "")
+
+
 class OcrPdfRecortado(unittest.TestCase):
     """A ordem do recorte, com o pdftoppm e o OCR trocados por imagens sintéticas e textos prontos."""
 
     def rodar(self, pgm, ocr, carimbo_1doc=True, timbre=True, paginas=1):
         """`ocr`: o texto de cada recorte, pelo nome ("p2") ou pela primeira letra ("t", timbre; "p", página)."""
-        pedidos = []
+        pedidos, self.linhas = [], []
         with tempfile.TemporaryDirectory() as tmp:
             arquivo = os.path.join(tmp, "g.pgm")
             with open(arquivo, "wb") as f:
@@ -205,9 +227,13 @@ class OcrPdfRecortado(unittest.TestCase):
                 pedidos.append((nome, args))
                 return arquivo if nome.startswith("g") else nome
 
+            def ler(png, linhas=False):
+                self.linhas.append(linhas)
+                return ocr[png] if png in ocr else ocr[png[0]]
+
             with patch.object(comum, "numero_de_paginas", return_value=paginas), \
                     patch.object(comum, "_pagina_em_imagem", side_effect=imagem), \
-                    patch.object(comum, "_ocr_de_png", side_effect=lambda png: ocr[png] if png in ocr else ocr[png[0]]):
+                    patch.object(comum, "_ocr_de_png", side_effect=ler):
                 return comum.ocr_pdf_recortado(b"%PDF-1.4", carimbo_1doc=carimbo_1doc, timbre=timbre), pedidos
 
     @staticmethod
@@ -223,6 +249,8 @@ class OcrPdfRecortado(unittest.TestCase):
         self.assertEqual((texto, motivo), ("Art. 1º Fica autorizado.", None))
         self.assertEqual(self.recorte(pedidos, "p1"), {"-x": 0, "-y": 63 * 3, "-W": 361 * 3, "-H": (600 - 63) * 3})
         self.assertEqual(self.recorte(pedidos, "t1"), {"-x": 0, "-y": 0, "-W": 361 * 3, "-H": 62 * 3})
+        # o timbre e a página são lidos por linha
+        self.assertEqual(self.linhas, [True, True])
 
     def test_acima_do_fio_com_dispositivo_nao_e_timbre(self):
         # o fio de cima de uma tabela, com o título do anexo acima dele, não é timbre: a página é lida inteira
