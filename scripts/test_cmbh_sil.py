@@ -237,5 +237,106 @@ class ConversaoERetomada(unittest.TestCase):
         self.assertEqual((ritmo["gravados"], ritmo["pulados"]), (0, 1))
 
 
+class Decretos(unittest.TestCase):
+    """A ficha de decreto do SIL não traz data: a do decreto sai da epígrafe, conferida com a ficha."""
+
+    DECRETO = cmbh_sil.ESPECIES["decreto"]
+    CORPO = ("**DECRETO Nº 19.679, DE 31 DE JULHO DE 2026**\n\n**Altera o Decreto nº 19.371, de 17 de novembro de "
+             "2025, que “Dispõe sobre a organização da Secretaria Municipal de Fazenda.”.**\n\nO prefeito de Belo "
+             "Horizonte, no exercício da atribuição que lhe confere o inciso VII do art. 108 da Lei Orgânica, "
+             "decreta:\n\n**Art. 1º** – O inciso IV do art. 5º do Decreto nº 19.371, de 17 de novembro de 2025, "
+             "passa a vigorar acrescido da alínea “d”.\n\n**Art. 2º** – Este decreto entra em vigor na data de sua "
+             "publicação.\n")
+
+    def test_data_da_epigrafe(self):
+        self.assertEqual(cmbh_sil.data_da_epigrafe(self.CORPO, self.DECRETO, 19679, 2026), "2026-07-31")
+        primeiro = self.CORPO.replace("31 DE JULHO", "1º DE MARÇO")
+        self.assertEqual(cmbh_sil.data_da_epigrafe(primeiro, self.DECRETO, 19679, 2026), "2026-03-01")
+        # a nota de revogação antes da epígrafe cita outro decreto, com data
+        nota = "***REVOGADO PELO DECRETO Nº 19.700, DE 2 DE AGOSTO DE 2026***\n\n" + self.CORPO
+        self.assertEqual(cmbh_sil.data_da_epigrafe(nota, self.DECRETO, 19679, 2026), "2026-07-31")
+
+    def test_epigrafe_que_nao_confere_com_a_ficha_retem(self):
+        with self.assertRaisesRegex(ValueError, "não confere com a ficha 19680/2026"):
+            cmbh_sil.data_da_epigrafe(self.CORPO, self.DECRETO, 19680, 2026)
+        # sem a epígrafe, o decreto citado na ementa não serve de data
+        sem_epigrafe = self.CORPO.split("\n\n", 1)[1]
+        with self.assertRaisesRegex(ValueError, "não confere com a ficha 19679/2026"):
+            cmbh_sil.data_da_epigrafe(sem_epigrafe, self.DECRETO, 19679, 2026)
+        with self.assertRaisesRegex(ValueError, "não encontrada"):
+            cmbh_sil.data_da_epigrafe("**Art. 1º** – Fica revogado.", self.DECRETO, 19679, 2026)
+
+    def test_identidade_nao_confunde_decreto_lei_nem_lei(self):
+        decreto = {"titulo": "Decreto - 19679/2026"}
+        self.assertTrue(cmbh_sil.identidade(decreto, self.DECRETO, 19679, 2026))
+        self.assertFalse(cmbh_sil.identidade({"titulo": "Decreto-Lei - 19679/2026"}, self.DECRETO, 19679, 2026))
+        self.assertFalse(cmbh_sil.identidade_lei(decreto, 19679, 2026))
+
+    def test_decreto_sem_data_na_ficha_vira_md_com_a_data_da_epigrafe(self):
+        import json
+        import tempfile
+        from types import SimpleNamespace
+        ficha = {"titulo": "Decreto - 19679/2026", "ementa": "Altera o Decreto nº 19.371.", "datas": [],
+                 "promulgacao": None, "publicacao": None, "fonte": cmbh_sil.url_ficha("decreto", 19679, 2026),
+                 "docs": [{"nome": "dec19679.doc", "url": cmbh_sil.url_download("abc"), "id": "abc"}]}
+
+        def pesquisar_numerada(rede, especie, numero, anos):
+            self.assertIs(especie, self.DECRETO)
+            return (2026, ficha) if numero == 19679 and 2026 in anos else (None, None)
+
+        def baixar(rede, url, destino, timeout=180):
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            destino.write_bytes(cmbh_sil.OLE + b"doc")
+            return cmbh_sil.OLE + b"doc"
+
+        rede = SimpleNamespace(limite=SimpleNamespace(intervalo=10))
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            ibge = raiz / "ibge.json"
+            ibge.write_text("[]")
+            with patch.object(cmbh_sil, "RAIZ", raiz), \
+                    patch.object(cmbh_sil, "pesquisar_numerada", pesquisar_numerada), \
+                    patch.object(cmbh_sil, "ibge_bh", return_value=(ibge, "Belo Horizonte", "MG", "belo-horizonte")), \
+                    patch.object(cmbh_sil, "baixar", baixar), \
+                    patch.object(cmbh_sil, "converter_oficial", return_value=(self.CORPO, None)), \
+                    patch("builtins.print"):
+                ritmo = cmbh_sil.materializar_numeradas(self.DECRETO, ano_min=2026, ano_max=2026, teto=1,
+                                                        teto_duro=1, rede=rede, inicio=19679, ano_inicio=2026)
+            md = (raiz / "municipais/MG/belo-horizonte/decretos/2026/decretos-19679-2026.md").read_text()
+            manifesto = json.loads((raiz / "municipais/_fonte/capitais/belo-horizonte/decretos/"
+                                           "decretos-19679-2026.manifesto.json").read_text())
+        self.assertEqual(ritmo["gravados"], 1)
+        self.assertIn('titulo: "Decreto nº 19.679, de 31 de julho de 2026"', md)
+        self.assertIn('tipo: "Decreto"', md)
+        self.assertIn('data: "2026-07-31"', md)
+        self.assertNotIn("data_publicacao", md)
+        self.assertIn("data 2026-07-31, da epígrafe do texto (a ficha do SIL não traz data)", md)
+        self.assertEqual(manifesto["sil_tipo_id"], cmbh_sil.TIPO_DECRETO)
+        self.assertEqual(manifesto["categoria"], "decretos")
+
+    def test_decreto_curto_de_artigo_unico_e_reconhecivel(self):
+        curto = ("**DECRETO Nº 10.001, DE 2 DE JANEIRO DE 2000**\n\nTorna sem efeito o Decreto nº 9.999, de 30 de "
+                 "dezembro de 1999.\n\nO prefeito de Belo Horizonte decreta:\n\n**Artigo único** – Fica sem efeito o "
+                 "Decreto nº 9.999, de 30 de dezembro de 1999.\n")
+        # o coletor chama o reconhecedor da espécie
+        self.assertTrue(self.DECRETO["reconhecivel"](curto))
+        self.assertFalse(cmbh_sil.ESPECIES["lei"]["reconhecivel"](curto))
+        self.assertFalse(self.DECRETO["reconhecivel"]("Documento indisponível."))
+
+    def test_modo_decretos_na_linha_de_comando(self):
+        chamadas = []
+
+        def materializar_numeradas(especie, **kw):
+            chamadas.append((especie, kw["ancora"], kw["ano_ancora"]))
+            return {}
+
+        with patch.object(cmbh_sil, "materializar_numeradas", materializar_numeradas), patch("builtins.print"):
+            cmbh_sil.main(["decretos", "--anos", "1900-2026", "--teto", "10", "--teto-duro", "10"])
+            cmbh_sil.main(["leis-ordinarias", "--teto", "10", "--teto-duro", "10"])
+            cmbh_sil.main(["decretos", "--ancora", "19000/2025", "--teto", "10", "--teto-duro", "10"])
+        self.assertEqual(chamadas, [(self.DECRETO, 19679, 2026), (cmbh_sil.ESPECIES["lei"], 12000, 2026),
+                                    (self.DECRETO, 19000, 2025)])
+
+
 if __name__ == "__main__":
     unittest.main()
