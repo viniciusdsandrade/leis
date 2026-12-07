@@ -170,14 +170,15 @@ class DecretoTests(unittest.TestCase):
     IT = {"form": "decretoestadual", "numero": "35398", "ano": "2004", "orgao": "SEFAZ", "ementa": "ABRE CRÉDITO",
           "href": "/decest.nsf/a912a1deb5407d36832569d0006f99d9/8b01109781d6acd983256f230071d7d4?OpenDocument"}
 
-    def processar(self, pagina):
-        gravado = {}
+    def processar(self, pagina, it=None):
+        gravado, self.nomes = {}, []
         with tempfile.TemporaryDirectory() as tmp, \
                 mock.patch.object(rj, "obter", return_value=pagina.encode("utf-8")), \
-                mock.patch.object(rj, "caminhos", return_value=(f"{tmp}/d.md", f"{tmp}/d.html.gz")), \
+                mock.patch.object(rj, "caminhos", side_effect=lambda *a: self.nomes.append(a[-1]) or (
+                    f"{tmp}/d.md", f"{tmp}/d.html.gz")), \
                 mock.patch.object(rj, "gravar", side_effect=lambda md, fonte, raw, meta, corpo: gravado.update(
                     meta=dict(meta), corpo=corpo)):
-            return rj.processar(self.IT), gravado
+            return rj.processar(it or self.IT), gravado
 
     def test_decreto_com_texto(self):
         texto = ("DECRETO Nº 35398, DE 10 DE MAIO DE 2004.<br>CONSIDERANDO<br>- o Decreto nº 30.347;<br>DECRETA:<br>"
@@ -195,6 +196,22 @@ class DecretoTests(unittest.TestCase):
         (status, extra), gravado = self.processar(pagina_de_decreto(""))
         self.assertEqual((status, extra["motivo"]), ("sem_texto", "a base traz só a ficha do decreto, sem o texto"))
         self.assertEqual(gravado, {})
+
+    def test_numero_com_sufixo_confere_pelo_comeco(self):
+        it = dict(self.IT, numero="23996-X1", ano="1997")
+        texto = ("DECRETO Nº 23996-X1, DE 31 DE DEZEMBRO DE 1997.<br>REVOGA O DECRETO QUE MENCIONA.<br>DECRETA:<br>"
+                 "Art. 1° - Fica revogado o Decreto nº 23.996-U1.<br>")
+        (status, _), gravado = self.processar(pagina_de_decreto(texto), it)
+        self.assertEqual((status, gravado["meta"]["numero"]), ("ok", "23996-X1"))
+        self.assertTrue(self.nomes[0].startswith("dec-23996-1997-"), self.nomes)
+
+    def test_artigo_unico_e_texto_normativo(self):
+        texto = ("DECRETO Nº 35398, DE 10 DE MAIO DE 2004.<br>DECRETA LUTO OFICIAL.<br>DECRETA:<br>"
+                 "Artigo Único - Fica decretado luto oficial por três dias.<br>")
+        (status, _), _ = self.processar(pagina_de_decreto(texto))
+        self.assertEqual(status, "ok")
+        (status, extra), _ = self.processar(pagina_de_decreto(texto.replace("Artigo Único - ", "")))
+        self.assertEqual((status, extra["motivo"]), ("sem_texto", "texto normativo não reconhecido"))
 
     def test_seta_da_secao_do_decreto_e_interface(self):
         secao = {"width": "16", "height": "16", "border": "0", "src": ICONES + "collapse.gif",

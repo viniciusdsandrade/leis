@@ -239,7 +239,9 @@ def pagina_indice(form, route):
 
 def processar(it):
     _, pasta, nome, prefixo = FORMS[it["form"]]
-    numero = re.sub(r"\D", "", it["numero"])
+    # O número do arquivo e da conferência é o do começo, sem o sufixo: o Decreto nº 23996-X1 é o 23996, e não o 239961.
+    base = re.match(r"[\d.]+", it["numero"])
+    numero = base[0].replace(".", "") if base else re.sub(r"\D", "", it["numero"])
     uid = it["href"].split("/")[-1].split("?")[0]
     md, fonte = caminhos(UF, pasta, it["ano"], f"{prefixo}-{numero}-{it['ano']}-{uid[:10]}")
     if os.path.exists(md):
@@ -257,7 +259,7 @@ def processar(it):
     num_rx = r"\b" + r"\.?".join(numero) + r"\b"
     if (len(re.sub(r"\W", "", corpo)) < 80
             or not re.search(num_rx, plano[:1000])
-            or not re.search(r"\bArt(?:\.|igo)\s*\d", plano, re.I)):
+            or not re.search(r"\bArt(?:\.|igo)\s*(?:\d|[úu]nico)", plano, re.I)):
         return "sem_texto", {"url": url_publica(it["form"], it["href"]), "motivo": "texto normativo não reconhecido"}
     m = re.search(r"Data d(?:a (?:Lei|Emenda(?: Constitucional)?)|o Decreto:)\s*(\d{2})/(\d{2})/(\d{4})", plano)
     data = ""
