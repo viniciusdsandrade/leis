@@ -3,6 +3,7 @@ import unittest
 try:
     from auditar_rj_complementar import (complementar, conferir_tachado, dispensar_interface, dispensar_tachado,
                                          IMAGENS_INTERFACE, BASE_ICONE)
+    from snapshots.auditar_rj_cache_20261206_002 import EP, EP_DECRETO, PROXIMA_SECAO
 except ModuleNotFoundError as e:
     if e.name != 'markdown_it':
         raise
@@ -99,6 +100,20 @@ class RJComplementarTests(unittest.TestCase):
         r = dict(problemas=[self.VISIVEL])
         self.assertIsNone(dispensar_tachado(r, '<p>Texto</p>', 'Texto'))
         self.assertEqual(r['problemas'], [self.VISIVEL])
+
+    def test_seta_da_secao_do_decreto_e_interface(self):
+        secao = dict(self.SECAO, alt='Hide details for Texto do Decreto Estadual   [ Em Vigor ]')
+        self.assertFalse(complementar('<p>Texto</p>', '', 'Texto', [secao])[0])
+        errada = dict(secao, alt='Hide details for Texto do Decreto Estadual   [ Trabalhando o texto ]')
+        self.assertIn('imagem sem identidade exata de interface comprovada', complementar('<p>Texto</p>', '', 'Texto', [errada])[0])
+
+    def test_epigrafe_do_decreto_so_nos_decretos(self):
+        pl = ('Decretos Estaduais Decreto nº: 35398 / 2004 Data do Decreto: 10/05/2004 Texto do Decreto Estadual [ Em Vigor ] '
+              'DECRETO Nº 35398, DE 10 DE MAIO DE 2004.')
+        ep = EP_DECRETO.search(pl)
+        self.assertEqual(ep.groups(), ('DECRETO', '35398', '10', 'MAIO', '2004'))
+        self.assertIsNone(EP.search(pl))
+        self.assertEqual(PROXIMA_SECAO['Decreto'], PROXIMA_SECAO['Lei Complementar'])
 
 
 if __name__ == '__main__':
