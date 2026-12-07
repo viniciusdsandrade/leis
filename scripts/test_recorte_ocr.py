@@ -163,6 +163,31 @@ class TimbreSemFio(unittest.TestCase):
         texto = timbre + "LEINE DA SILVA, MORADORA DO BAIRRO DOS ESTADOS\nArt. 1º Fica reconhecida."
         self.assertEqual(comum.sem_timbre_antes_da_epigrafe(texto), (texto, set()))
 
+    def test_ruido_entre_os_nomes_so_quando_a_primeira_pagina_tem(self):
+        # 2021: o logotipo põe "cidade que cuida" entre as linhas de nome, e o OCR lê cada página de um jeito
+        timbre = "JOÃO\nPESSOA\nPREFEITURA\ncidade que cuida\nGABINETE DO PREFEITO\n"
+        lei = "LEI COMPLEMENTAR N° 143, DE 07 DE DEZEMBRO DE 2021.\nPROMOVE ADEQUAÇÕES"
+        texto, chaves = comum.sem_timbre_antes_da_epigrafe(timbre + lei)
+        self.assertEqual((texto, chaves), (lei, {"prefeitura", "gabinetedoprefeito", comum.RUIDO_ENTRE_NOMES}))
+        resto = "VI - atuar nos processos perante o Tribunal de Contas"
+        self.assertEqual(comum.sem_timbre_repetido(timbre.replace("cidade", "cidado") + resto, chaves), resto)
+        # o ruído depois do último nome fica: o corte é no último nome
+        self.assertEqual(comum.sem_timbre_repetido(timbre + "CAPÍTULO VI\nArt. 10.", chaves), "CAPÍTULO VI\nArt. 10.")
+        # sem ruído entre os nomes na primeira página, o "ÓRGÃO" da tabela fecha o timbre, como antes
+        self.assertNotIn(comum.RUIDO_ENTRE_NOMES, self.CHAVES)
+        tabela = "ÓRGÃO\nGabinete do Prefeito\nSecretaria da Fazenda"
+        self.assertEqual(comum.sem_timbre_repetido("Estado da Paraíba\nPrefeitura Municipal de João Pessoa\n" + tabela,
+                                                   self.CHAVES), tabela)
+
+    def test_lema_e_slogan_de_2015(self):
+        # o lema do brasão e o slogan, na mesma altura, saem do OCR por linha como dois ruídos curtos
+        timbre = "PREFEITURA DE\nJOAO\nPESSOA\nTREPIDA A ORIGINE\nPRA VIVER MELHOR\nGABINETE DO PREFEITO\n"
+        lei = "LEI ORDINÁRIA N° 13.155, DE 30 DE DEZEMBRO DE 2015.\nINCLUI O CULTO ESPECIAL DE NATAL"
+        texto, chaves = comum.sem_timbre_antes_da_epigrafe(timbre + lei)
+        self.assertEqual((texto, chaves), (lei, {"prefeiturade", "gabinetedoprefeito", comum.RUIDO_ENTRE_NOMES}))
+        pagina = timbre.replace("TREPIDA A", "B") + "Art. 2º Esta Lei entra em vigor."
+        self.assertEqual(comum.sem_timbre_repetido(pagina, chaves), "Art. 2º Esta Lei entra em vigor.")
+
 
 class TimbreNaCamadaDeTexto(unittest.TestCase):
     """O timbre da Câmara na camada de texto do PDF (Lei 10.703/2005) e o da Lei Orgânica, que não tem epígrafe."""

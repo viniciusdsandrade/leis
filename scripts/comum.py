@@ -838,6 +838,11 @@ def _chave_do_timbre(ln):
     return normalizar_chave(ln).replace(" ", "")
 
 
+# entre as chaves do timbre, a marca do timbre que tem ruído depois de uma linha de nome: o logotipo de 2021 põe
+# "cidade que cuida" entre "PREFEITURA" e "GABINETE DO PREFEITO", e o de 2015, "JOAO / PESSOA" depois de "PREFEITURA DE"
+RUIDO_ENTRE_NOMES = "*"
+
+
 # a epígrafe em que o OCR colou o "LEI" ao "N.°" ("LEIN.° 8.748 _ DE 30 DE DEZEMBRO DE 1998", de João Pessoa), que o
 # EPIGRAFE_LINHA não reconhece por falta do espaço
 EPIGRAFE_COLADA = re.compile(r"(?i)^LEIN[.°º]")
@@ -854,32 +859,39 @@ def sem_timbre_antes_da_epigrafe(texto):
     câmara ou da Casa (_linha_de_timbre) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
     (EPIGRAFE_LINHA, ou a EPIGRAFE_COLADA pelo OCR) está nas 8 primeiras linhas com texto e tudo antes dela é
     timbre, sem nada de dispositivo; senão o texto fica como está. Devolve o texto e as chaves das linhas de nome
-    tiradas, que sem_timbre_repetido tira das outras páginas."""
+    tiradas, que sem_timbre_repetido tira das outras páginas, com RUIDO_ENTRE_NOMES quando há ruído depois do
+    primeiro nome."""
     linhas = texto.split("\n")
     cheias = [i for i, ln in enumerate(linhas) if ln.strip()]
     for k, i in enumerate(cheias[:8]):
         if EPIGRAFE_LINHA.match(linhas[i].strip()) or EPIGRAFE_COLADA.match(linhas[i].strip()):
             antes = [linhas[j].strip() for j in cheias[:k]]
             if antes and all(_linha_de_timbre(ln) or _ruido_do_brasao(ln) for ln in antes):
-                return "\n".join(linhas[i:]), {_chave_do_timbre(ln) for ln in antes if _linha_de_timbre(ln)}
+                nomes = [j for j, ln in enumerate(antes) if _linha_de_timbre(ln)]
+                chaves = {_chave_do_timbre(antes[j]) for j in nomes}
+                if nomes and len(nomes) < len(antes) - nomes[0]:
+                    chaves.add(RUIDO_ENTRE_NOMES)
+                return "\n".join(linhas[i:]), chaves
             break
     return texto, set()
 
 
 def sem_timbre_repetido(texto, chaves):
     """Tira do topo de uma página seguinte o timbre que sem_timbre_antes_da_epigrafe achou na primeira: nas 6 primeiras
-    linhas com texto, o ruído do brasão e, depois dele, as linhas cujas chaves estão em `chaves`, cada uma uma vez. A
+    linhas com texto, o ruído do brasão e, depois dele, as linhas cujas chaves estão em `chaves`, cada uma uma vez. O
+    ruído depois de um nome só é aceito quando o timbre da primeira página também o tinha (RUIDO_ENTRE_NOMES). A
     primeira outra linha fecha o timbre: a tabela de órgãos de um anexo que repete "Gabinete do Prefeito" logo abaixo
     dele fica. Sem isso, o timbre da página 2 ficaria no texto: o texto_pdf_para_md só tira a linha de borda que se
     repete em mais da metade das páginas, e a da primeira já saiu."""
     linhas = texto.split("\n")
-    restantes, ultima = set(chaves), None
+    restantes, ultima = set(chaves) - {RUIDO_ENTRE_NOMES}, None
+    entre_nomes = RUIDO_ENTRE_NOMES in chaves
     for i in [i for i, ln in enumerate(linhas) if ln.strip()][:6]:
         ln = linhas[i].strip()
         if _chave_do_timbre(ln) in restantes:
             restantes.discard(_chave_do_timbre(ln))
             ultima = i
-        elif not (ultima is None and _ruido_do_brasao(ln)):
+        elif not ((ultima is None or entre_nomes) and _ruido_do_brasao(ln)):
             break
     return texto if ultima is None else "\n".join(linhas[ultima + 1:])
 
