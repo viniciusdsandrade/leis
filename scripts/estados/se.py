@@ -23,25 +23,32 @@ aqui não se usa: ele pode trazer a redação revogada riscada. O `versao_texto`
   por extenso no começo ou no fim, se não há a epígrafe de outro decreto e se nada está riscado no PDF.
 - PDF escaneado (página coberta por imagem, quase tudo até ~2013): o texto é a camada de OCR que a fonte pôs no PDF,
   com o aviso de OCR. Na amostra, a camada trazia a página inteira, e o OCR do Vision ora lia melhor, ora pulava linhas.
-  A camada lê o "º" dos títulos de artigo como 0, 2 ou 9 ("Art. 12", "Art. 20", "Art. 39"): o corrigir_ocr.py devolve
-  o 1º, o 2º e o 3º quando os títulos, do primeiro ao último, formam a sequência 1, 2, 3... (corrigir_titulos), e senão
-  só a corrida 19, 29, 39... (corrigir). O OCR erra justamente o número e a data, que no
-  original vêm muitas vezes carimbados ou à mão: na amostra, a camada não trouxe o número de nenhum escaneado. O que
-  confere a identidade é o OCR do Vision da primeira página, que lê a epígrafe e não entra no texto: o escaneado entra
-  se o número do decreto aparece depois de "DECRETO", na camada ou no Vision, ou se aparecem a data do ato e a ementa
-  do índice (semelhança de 0,8 com o começo do texto); a data sozinha não distingue os decretos do mesmo dia. Fica
-  retido o PDF com página escaneada sem camada de OCR e o de camada com as letras separadas ("S e c r e t a r i a").
+  - Legibilidade: ao menos 85% das palavras de quatro letras ou mais da camada, sem acento, têm de estar no léxico de
+    3.000 decretos estaduais de outras UFs sem OCR (LEXICO, da etapa lexico). Na amostra, os escaneados que se leem
+    ficaram de 85,4% a 94,9%, e os nascidos do Word, de 89,6% a 98,0%.
+  - Identidade: o OCR erra justamente o número e a data, que no original vêm muitas vezes carimbados ou à mão; na
+    amostra, a camada não trouxe o número de nenhum escaneado. O que confere a identidade é o OCR do Vision da primeira
+    página, que lê a epígrafe e não entra no texto. O escaneado entra se o número do decreto aparece depois de
+    "DECRETO", na camada ou no Vision, ou se aparecem a data do ato e a ementa do índice (semelhança de 0,8 com o
+    começo do texto). A data sozinha não distingue os decretos do mesmo dia.
+  - Fica retido também o PDF com página escaneada sem camada de OCR e o de camada com as letras separadas
+    ("S e c r e t a r i a").
+  - A camada lê o "º" dos títulos de artigo como 0, 2 ou 9 ("Art. 12", "Art. 20", "Art. 39"). O corrigir_ocr.py devolve
+    o 1º, o 2º e o 3º quando os títulos, do primeiro ao último, formam a sequência 1, 2, 3... (corrigir_titulos); senão,
+    corrige só a corrida 19, 29, 39... (corrigir).
 Em todos, alguma linha do texto tem de começar com artigo. O que não passa fica retido, com o motivo, em
 estaduais/SE/_falhas.jsonl, e o PDF fica no cache.
 
 Etapas, retomáveis pelo cache (estaduais/SE/_fonte/legison/):
     python3 -I scripts/estados/se.py indice                 # o CSV, para estaduais/SE/_indice/
+    python3 -I scripts/estados/se.py lexico                 # o léxico da trava de legibilidade, do acervo no Git
     python3 -I scripts/estados/se.py baixar [filtros]       # o detalhe e o PDF de cada decreto, para o cache
     python3 -I scripts/estados/se.py converter [filtros]    # do cache para o Markdown, sem rede
     python3 -I scripts/estados/se.py coletar [filtros]      # baixar e converter, decreto a decreto
 Filtros: --anos 1990-1999, --numeros 1622,13630 e --limite N. O decreto que já tem Markdown fica como está.
 """
 import argparse
+import collections
 import csv
 import datetime as dt
 import difflib
@@ -49,6 +56,7 @@ import glob
 import io
 import json
 import os
+import random
 import re
 import shutil
 import subprocess
@@ -61,6 +69,7 @@ from urllib.parse import quote
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import OCR_BIN, RAIZ_ESTADUAIS, caminhos, executar, gravar, ocr_pdf, texto_pdf_para_md  # noqa: E402
 from corrigir_ocr import corrigir, corrigir_titulos, numeros, quantos_converter  # noqa: E402
+import pendencias_integralidade  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 UF = "SE"
@@ -88,6 +97,12 @@ ARTIGO = re.compile(r"(?m)^\s*(?:art(?:igo)?\b\s*\.?\s*\d|artigo\s+unico\b)")
 COBERTURA_ESCANEADA = 0.3  # imagem que cobre 30% da página ou mais: página escaneada (o brasão fica em ~1%)
 SEMELHANCA_EMENTA = 0.8
 LETRAS_SOLTAS = 0.4  # na amostra, de 9% a 29% nas camadas que se leem; 62% na que separa as letras
+LEXICO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dados",
+                      "lexico-decretos-estaduais-20261207.txt")
+LEXICO_ATOS, LEXICO_SEMENTE, LEXICO_MINIMO_DE_ATOS = 3000, 7, 3
+DECRETO_DE_OUTRA_UF = re.compile(rf"estaduais/(?!{UF}/)[A-Z]{{2}}/decretos/.+\.md")
+LEGIBILIDADE_MINIMA = 0.85
+PALAVRA_LONGA = re.compile(r"[a-z]{4,}")
 
 
 class Recusa(RuntimeError):
@@ -95,6 +110,7 @@ class Recusa(RuntimeError):
 
 
 _rede = None
+_lexico = None
 _trava_rede = threading.Lock()
 _travas = {}
 PARAR = threading.Event()
@@ -389,6 +405,98 @@ def ocr_da_primeira_pagina(pdf):
             return ocr_pdf(f.read())
 
 
+def palavras_longas(texto):
+    """As palavras de quatro letras ou mais, em minúsculas e sem acento: "Justiça" e "Justica" dão "justica"."""
+    sem_acento = "".join(c for c in unicodedata.normalize("NFD", texto.lower()) if not unicodedata.combining(c))
+    return PALAVRA_LONGA.findall(sem_acento)
+
+
+def legibilidade(texto, lexico_):
+    """A fração das palavras de quatro letras ou mais do texto que estão no léxico, sem acento dos dois lados (a camada
+    de 1989 perdeu os acentos, "Justica", "dotacao", e se lê bem); None com menos de 20 delas."""
+    palavras_ = palavras_longas(texto)
+    if len(palavras_) < 20:
+        return None
+    return sum(1 for p in palavras_ if p in lexico_) / len(palavras_)
+
+
+def lexico_de(textos, minimo=LEXICO_MINIMO_DE_ATOS):
+    """As palavras longas presentes em `minimo` textos ou mais, em ordem."""
+    em = collections.Counter()
+    for texto in textos:
+        em.update(set(palavras_longas(texto)))
+    return sorted(p for p, n in em.items() if n >= minimo)
+
+
+def ler_do_git(raiz, commit, nomes):
+    """(nome, bytes) de cada arquivo de `nomes` no `commit`, por um git cat-file só."""
+    saida = subprocess.run(["git", "cat-file", "--batch"], cwd=raiz, capture_output=True, check=True,
+                           input="".join(f"{commit}:{n}\n" for n in nomes).encode()).stdout
+    pos = 0
+    for nome in nomes:
+        fim = saida.index(b"\n", pos)
+        cabecalho = saida[pos:fim].split()  # "<objeto> blob <tamanho>"
+        if cabecalho[1:2] != [b"blob"]:
+            raise RuntimeError(f"o Git não tem {nome} no commit {commit}")
+        tamanho = int(cabecalho[2])
+        yield nome, saida[fim + 1:fim + 1 + tamanho]
+        pos = fim + 1 + tamanho + 1
+
+
+def montar_lexico(commit="HEAD"):
+    """Grava o LEXICO: as palavras de 3.000 decretos estaduais de outras UFs, sem OCR, do `commit`."""
+    raiz = os.path.dirname(RAIZ_ESTADUAIS)
+    commit = subprocess.run(["git", "rev-parse", "--verify", f"{commit}^{{commit}}"], cwd=raiz, capture_output=True,
+                            check=True, text=True).stdout.strip()
+    def listar(pasta):
+        return subprocess.run(["git", "ls-tree", "-r", "-z", "--name-only", commit, "--", pasta], cwd=raiz,
+                              capture_output=True, check=True).stdout.decode().split("\0")
+
+    registrados = set()  # o registro de pendências do mesmo commit
+    for _, bruto in ler_do_git(raiz, commit, [n for n in listar(pendencias_integralidade.PASTA + "/") if n.endswith(".json")]):
+        registrados.update(item["path"] for item in json.loads(bruto)["pendentes"])
+    candidatos = sorted(n for n in listar("estaduais/") if DECRETO_DE_OUTRA_UF.fullmatch(n) and n not in registrados)
+    random.Random(LEXICO_SEMENTE).shuffle(candidatos)
+    textos = []
+    for i in range(0, len(candidatos), 2000):
+        for _, bruto in ler_do_git(raiz, commit, candidatos[i:i + 2000]):
+            corpo = bruto.decode("utf-8", "replace").split("\n---\n", 1)[-1]
+            if "Texto obtido por OCR" not in corpo:
+                textos.append(corpo)
+            if len(textos) == LEXICO_ATOS:
+                break
+        if len(textos) == LEXICO_ATOS:
+            break
+    palavras_ = lexico_de(textos)
+
+    def mil(n):
+        return f"{n:,}".replace(",", ".")
+
+    cabecalho = [
+        "# Léxico da trava de legibilidade do OCR dos decretos de Sergipe (scripts/estados/se.py): as palavras de quatro",
+        f"# letras ou mais, em minúsculas e sem acento, presentes em {LEXICO_MINIMO_DE_ATOS} ou mais de {mil(len(textos))} "
+        "decretos estaduais de outras UFs, sem OCR.",
+        f"# Gerado por `python3 -I scripts/estados/se.py lexico` no commit {commit}:",
+        f"# dos {mil(len(candidatos))} decretos de estaduais/<UF>/decretos/ fora do registro de pendências, os primeiros "
+        f"sem o aviso de OCR na ordem do sorteio com a semente {LEXICO_SEMENTE}.",
+        f"# {mil(len(palavras_))} palavras.",
+    ]
+    gravar_bytes(LEXICO, ("\n".join(cabecalho + palavras_) + "\n").encode("utf-8"))
+    return commit, len(candidatos), len(textos), len(palavras_)
+
+
+def lexico():
+    """O léxico do LEXICO, lido uma vez."""
+    global _lexico
+    with _trava_rede:
+        if _lexico is None:
+            if not os.path.exists(LEXICO):
+                raise SystemExit(f"falta o léxico {LEXICO}: rode a etapa lexico")
+            with open(LEXICO, encoding="utf-8") as f:
+                _lexico = frozenset(linha.strip() for linha in f if linha.strip() and not linha.startswith("#"))
+        return _lexico
+
+
 def sem_carimbo(texto):
     """O texto sem o carimbo que o LegisOn põe em cada página do PDF."""
     return CARIMBO.sub("", texto)
@@ -416,6 +524,10 @@ def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: ""):
             return None, f"página escaneada sem camada de OCR: {', '.join(map(str, vazias))}"
         if (soltas := letras_soltas(texto)) > LETRAS_SOLTAS:
             return None, f"camada de OCR com as letras separadas: {soltas:.0%} das palavras têm uma letra só"
+        if (conhecidas := legibilidade(texto, lexico())) is not None and conhecidas < LEGIBILIDADE_MINIMA:
+            fracao = f"{int(conhecidas * 1000) / 10:.1f}".replace(".", ",")
+            return None, (f"camada de OCR pouco legível: {fracao}% das palavras de quatro letras ou mais estão no léxico "
+                          f"dos decretos estaduais, abaixo de {LEGIBILIDADE_MINIMA:.0%}")
         achados = set(sinais(texto, numero, data, ementa))
         if "número" not in achados:
             achados |= set(sinais(ocr(), numero, data, ementa))
@@ -554,7 +666,7 @@ def coletar(it):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("etapa", choices=("indice", "baixar", "converter", "coletar"))
+    ap.add_argument("etapa", choices=("indice", "lexico", "baixar", "converter", "coletar"))
     ap.add_argument("--anos", help="AAAA-AAAA: só os decretos com a data do ato nesses anos")
     ap.add_argument("--numeros", help="números separados por vírgula, como estão no índice")
     ap.add_argument("--limite", type=int, default=0, help="no máximo N decretos")
@@ -563,6 +675,10 @@ def main(argv=None):
     if a.etapa == "indice":
         itens = ler_indice(baixar_indice())
         print(f"[{UF}] {len(itens)} decretos no índice", flush=True)
+        return 0
+    if a.etapa == "lexico":
+        commit, candidatos, atos, palavras_ = montar_lexico()
+        print(f"[{UF}] léxico do commit {commit}: {palavras_} palavras de {atos} dos {candidatos} decretos", flush=True)
         return 0
     anos = None
     if a.anos:
@@ -576,6 +692,7 @@ def main(argv=None):
             faltam.append(f"{OCR_BIN} ou tesseract")
         if faltam:
             raise SystemExit(f"faltam programas para converter: {', '.join(faltam)}")
+        lexico()  # antes das linhas de execução: sem o léxico, a conversão nem começa
     numeros_ = {n.strip() for n in (a.numeros or "").split(",") if n.strip()}
     itens = selecionar(indice(), anos, numeros_, a.limite)
     print(f"[{UF}] {len(itens)} decretos selecionados", flush=True)

@@ -3,6 +3,7 @@ o do decreto, a camada de OCR da fonte e o Markdown."""
 import gzip
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -250,7 +251,72 @@ class SinaisTests(unittest.TestCase):
             se.cobertura_de_imagens("outra coisa", INFO)
 
 
+class LegibilidadeTests(unittest.TestCase):
+    def test_palavras_longas_sem_acento(self):
+        self.assertEqual(se.palavras_longas("Justiça e dotação; D E C R E T A; Art. 12 do crédito"),
+                         ["justica", "dotacao", "credito"])
+
+    def test_legibilidade_sem_acento_dos_dois_lados(self):
+        lexico_ = frozenset(se.palavras_longas("Tribunal de Justiça, crédito suplementar, dotação orçamentária"))
+        texto = "Tribunal de Justica, credito suplementar, dotacao orcamentaria. " * 5  # a camada de 1989, sem acento
+        self.assertEqual(se.legibilidade(texto, lexico_), 1.0)
+        self.assertEqual(se.legibilidade(texto + "xxxx yyyy " * 10, lexico_), 30 / 50)
+        self.assertIsNone(se.legibilidade("Tribunal de Justiça", lexico_))  # menos de 20 palavras: não se mede
+
+    def test_lexico_de(self):
+        textos = ["Decreto aprova o regulamento", "Decreto altera o regulamento", "Decreto revoga o regulamento", "Portaria"]
+        self.assertEqual(se.lexico_de(textos), ["decreto", "regulamento"])  # em 3 textos ou mais
+
+    def test_lexico_le_o_arquivo_sem_o_cabecalho(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            arq = os.path.join(tmp, "lexico.txt")
+            with open(arq, "w", encoding="utf-8") as f:
+                f.write("# cabeçalho\n# 2 palavras.\ndecreto\nregulamento\n")
+            with mock.patch.object(se, "LEXICO", arq), mock.patch.object(se, "_lexico", None):
+                self.assertEqual(se.lexico(), frozenset({"decreto", "regulamento"}))
+            with mock.patch.object(se, "LEXICO", os.path.join(tmp, "falta.txt")), mock.patch.object(se, "_lexico", None):
+                with self.assertRaises(SystemExit):
+                    se.lexico()
+
+    def test_monta_o_lexico_com_os_decretos_de_outras_ufs_sem_ocr(self):
+        with tempfile.TemporaryDirectory() as raiz:
+            def md(caminho, corpo):
+                destino = os.path.join(raiz, caminho)
+                os.makedirs(os.path.dirname(destino), exist_ok=True)
+                with open(destino, "w", encoding="utf-8") as f:
+                    f.write(f'---\ntitulo: "X"\n---\n# X\n\n{corpo}\n')
+
+            for i in range(3):
+                md(f"estaduais/PR/decretos/2020/dec-{i}.md", "Fica aprovado o regulamento estadual.")
+                md(f"estaduais/SE/decretos/2020/dec-{i}.md", "Sergipano sergipano.")  # a própria UF fica de fora
+                md(f"estaduais/PR/leis-ordinarias/2020/lei-{i}.md", "Legislativo legislativo.")  # e o que não é decreto
+            md("estaduais/BA/decretos/2020/dec-ocr.md", "> Texto obtido por OCR a partir de PDF escaneado.\n\nFica borrado.")
+            md("estaduais/PR/decretos/2020/dec-pendente.md", "Fica aprovado o anexo que falta.")
+            registro = os.path.join(raiz, "scripts", "dados", "pendencias-integralidade-publicadas", "estaduais", "PR.json")
+            os.makedirs(os.path.dirname(registro))
+            with open(registro, "w", encoding="utf-8") as f:
+                json.dump({"pendentes": [{"path": "estaduais/PR/decretos/2020/dec-pendente.md"}]}, f)
+            git = ["git", "-c", "user.name=teste", "-c", "user.email=teste@exemplo.invalid", "-c", "commit.gpgsign=false",
+                   "-c", "core.hooksPath=/dev/null"]
+            for args in (["init", "-q"], ["add", "-A"], ["commit", "-q", "-m", "acervo"]):
+                subprocess.run(git + args, cwd=raiz, check=True, capture_output=True)
+            with mock.patch.object(se, "RAIZ_ESTADUAIS", os.path.join(raiz, "estaduais")), \
+                    mock.patch.object(se, "LEXICO", os.path.join(raiz, "lexico.txt")), \
+                    mock.patch.object(se, "LEXICO_ATOS", 10):
+                _, candidatos, atos, palavras_ = se.montar_lexico()
+            self.assertEqual((candidatos, atos, palavras_), (4, 3, 4))  # nem o do registro de pendências, nem o com OCR
+            with open(os.path.join(raiz, "lexico.txt"), encoding="utf-8") as f:
+                linhas = f.read().splitlines()
+            self.assertTrue(linhas[0].startswith("# Léxico"))
+            self.assertEqual([x for x in linhas if not x.startswith("#")], ["aprovado", "estadual", "fica", "regulamento"])
+
+
 class CorpoTests(unittest.TestCase):
+    def setUp(self):
+        p = mock.patch.object(se, "_lexico", frozenset(se.palavras_longas(OCR + DIGITAL + VISION + EMENTA_OCR)))
+        p.start()
+        self.addCleanup(p.stop)
+
     def nao_chama(self):
         raise AssertionError("o OCR do Vision não devia ser pedido")
 
@@ -330,6 +396,14 @@ class CorpoTests(unittest.TestCase):
         separado = separado.replace("crédito suplementar", "c r é d i t o s u p l e m e n t a r " * 3)
         _, motivo = se.corpo_do_texto(separado, [1], "7208", "1985-09-05", EMENTA_OCR, ocr=self.nao_chama)
         self.assertTrue(motivo.startswith("camada de OCR com as letras separadas"))
+
+    def test_escaneado_pouco_legivel_fica_retido(self):
+        with mock.patch.object(se, "_lexico", frozenset(se.palavras_longas(EMENTA_OCR))):
+            _, motivo = se.corpo_do_texto(OCR, [1], "7208", "1985-09-05", EMENTA_OCR, ocr=self.nao_chama)
+            self.assertRegex(motivo, r"^camada de OCR pouco legível: \d+,\d% das palavras de quatro letras ou mais estão "
+                                     r"no léxico dos decretos estaduais, abaixo de 85%$")
+            corpo, motivo = se.corpo_do_texto(DIGITAL, [], "1478", "2025-06-09", "")
+            self.assertIsNone(motivo)  # o nascido do Word não passa pela trava
 
     def test_pagina_escaneada_sem_camada(self):
         _, motivo = se.corpo_do_texto(OCR + "   \n" + CARIMBO + "\f", [1, 2], "7208", "1985-09-05", EMENTA_OCR)
