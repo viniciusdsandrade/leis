@@ -3,6 +3,9 @@
 Em João Pessoa, o PDF impresso pelo "Microsoft: Print To PDF" desenha o texto como contorno, e o OCR da página inteira
 punha as linhas verticais do carimbo no meio dos parágrafos ("Realocação de CÍCERO DE LUCENA FILHO Dotações
 Orçamentárias", Lei 15.415/2024) e o lema do brasão ("INTREPIDA & ORIGIND") no começo de cada página.
+
+Nas leis dos anos 1990, o timbre é o da Câmara ("Casa de Napoleão Laureano"). O PDF com camada de texto traz o mesmo
+timbre.
 """
 import os
 import sys
@@ -134,6 +137,43 @@ class TimbreSemFio(unittest.TestCase):
             self.assertEqual(comum.sem_timbre_repetido(texto, self.CHAVES), texto)
         self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + self.LEI, set()), self.TIMBRE + self.LEI)
 
+    def test_nome_da_casa_e_timbre(self):
+        # o timbre da Câmara numa lei de 1998
+        timbre = ("TREPIDA AS ORIGINE\nESTADO DA PARAÍBA\nCÂMARA MUNICIPAL DE JOÃO PESSOA\n"
+                  "- Casa de Napoleão Laureano -\n")
+        lei = "LEI N.° 8.747_, DE 30 _DE DEZEMBRO DE 1998.\nAUTOR: VEREADOR RICARDO VIEIRA COUTINHO"
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(timbre + lei),
+                         (lei, {"estadodaparaiba", "camaramunicipaldejoaopessoa", "casadenapoleaolaureano"}))
+        self.assertTrue(comum._linha_de_timbre("Casa Napoleão Laureano"))
+        # "Casa" com dispositivo ou numa frase longa não é o nome da Casa
+        for ln in ("Casa da Lei Municipal", "Casa de apoio às famílias atingidas pelas chuvas de março"):
+            self.assertFalse(comum._linha_de_timbre(ln), ln)
+
+    def test_epigrafe_colada_pelo_ocr(self):
+        # 1998: o OCR cola o "LEI" ao "N.°", e a epígrafe ainda fecha o timbre da Câmara
+        timbre = "ESTADO DA PARAÍBA\nCÂMARA MUNICIPAL DE JOÃO PESSOA\n•\n- Casa de Napoleão Laureano -\n"
+        lei = "LEIN.° 8.748 _ DE 30 DE DEZEMBRO DE 1998.\nAUTOR: VEREADOR HUMBERTO TROCOLLI JÚNIOR"
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(timbre + lei)[0], lei)
+        # outra palavra começada por "LEIN" não é epígrafe: sem epígrafe, o texto fica
+        texto = timbre + "LEINE DA SILVA, MORADORA DO BAIRRO DOS ESTADOS\nArt. 1º Fica reconhecida."
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(texto), (texto, set()))
+
+
+class TimbreNaCamadaDeTexto(unittest.TestCase):
+    """O timbre da Câmara na camada de texto do PDF (Lei 10.703/2005) e o da Lei Orgânica, que não tem epígrafe."""
+
+    TIMBRE = "ESTADO DA PARAÍBA\nCâmara Municipal de João Pessoa\nCasa de Napoleão Laureano\n"
+    LEI = "LEI Nº 10.703, DE 30 DE DEZEMBRO DE 2005.\nDISPÕE SOBRE O PLANO PLURIANUAL DO MUNICÍPIO"
+
+    def test_sai_da_primeira_pagina_e_do_topo_das_outras(self):
+        texto = self.TIMBRE + self.LEI + "\f" + self.TIMBRE + "Art. 5º Esta Lei entra em vigor.\f"
+        self.assertEqual(comum.sem_timbre_na_camada_de_texto(texto),
+                         self.LEI + "\fArt. 5º Esta Lei entra em vigor.\f")
+
+    def test_sem_epigrafe_nada_muda(self):
+        texto = self.TIMBRE.replace("Casa de", "Casa") + "LEI ORGÂNICA\nDO MUNICÍPIO DE JOÃO PESSOA\f" + self.TIMBRE
+        self.assertEqual(comum.sem_timbre_na_camada_de_texto(texto), texto)
+
 
 class CarimboNoOCR(unittest.TestCase):
     def test_pedacos_do_carimbo_lidos_pelo_ocr(self):
@@ -244,6 +284,21 @@ class DocumentoParaMd(unittest.TestCase):
         corpo, motivo, chamadas = self.converter(self.CORPO + "a validade das assinaturas")
         self.assertEqual((chamadas, motivo), ([], None))
         self.assertIn("assinaturas", corpo)
+
+    def test_timbre_sai_da_camada_de_texto(self):
+        camada = TimbreNaCamadaDeTexto.TIMBRE + TimbreNaCamadaDeTexto.LEI + "\n" + self.CORPO
+        for timbre in (True, False):
+            with patch.object(comum, "extrair_texto", return_value=(None, camada)), \
+                    patch.object(comum, "pdf_escaneado", return_value=False):
+                corpo, motivo = comum.documento_para_md(b"%PDF-1.4 com texto", "https://x/a.pdf", timbre=timbre)
+            self.assertIsNone(motivo)
+            self.assertIn("10.703", corpo)
+            self.assertEqual("Napoleão" in corpo, not timbre, timbre)
+
+    def test_texto_do_ocr_nao_passa_pela_camada_de_texto(self):
+        with patch.object(comum, "sem_timbre_na_camada_de_texto") as camada:
+            self.converter(self.CORPO, timbre=True)
+        camada.assert_not_called()
 
     def test_recusa_do_recorte_recusa_o_documento(self):
         with patch.object(comum, "extrair_texto", return_value=(None, "")), \

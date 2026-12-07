@@ -762,6 +762,8 @@ CARIMBO_1DOC_OCR = re.compile(CARIMBO_1DOC.pattern + r"|(?i:validade das assinat
                               r"1\s?doc\.com|assinado por \d+ pessoas?\b)")
 # o que fica acima do fio do timbre só sai quando o OCR dele é o de um timbre, sem nada de dispositivo
 TIMBRE_OCR = re.compile(r"(?i)prefeitura|c[âa]mara|gabinete|estado d[ae]|munic[íi]pio|secretaria")
+# o nome da Casa no timbre, sozinho na linha: "- Casa de Napoleão Laureano -", o da Câmara de João Pessoa
+NOME_DA_CASA = re.compile(r"(?i)^\W*casa (?:d[aeo]s? )?\w+(?: \w+){0,3}\W*$")
 DISPOSITIVO_OCR = re.compile(r"(?i)\bart\b|§|\banexo\b|\blei\b|\bdecreto\b|\btabela\b|\bquadro\b|\bresolu")
 RODAPE_PAGINA = re.compile(r"(?i)^\s*p[áa]gina\s*\d+\s*(?:de|/)\s*\d+\s*$")
 # tinta: pixel cinza abaixo de 160, marcado "1"; papel, "0"
@@ -825,18 +827,30 @@ def _chave_do_timbre(ln):
     return normalizar_chave(ln).replace(" ", "")
 
 
+# a epígrafe em que o OCR colou o "LEI" ao "N.°" ("LEIN.° 8.748 _ DE 30 DE DEZEMBRO DE 1998", de João Pessoa), que o
+# EPIGRAFE_LINHA não reconhece por falta do espaço
+EPIGRAFE_COLADA = re.compile(r"(?i)^LEIN[.°º]")
+
+
+def _linha_de_timbre(ln):
+    """Linha com o nome da prefeitura ou da câmara (TIMBRE_OCR) ou com o nome da Casa (NOME_DA_CASA), sem nada de
+    dispositivo."""
+    return bool(TIMBRE_OCR.search(ln) or NOME_DA_CASA.match(ln)) and not DISPOSITIVO_OCR.search(ln)
+
+
 def sem_timbre_antes_da_epigrafe(texto):
-    """Tira, da primeira página lida pelo OCR, o timbre sem fio que vem antes da epígrafe: as linhas com o nome da
-    prefeitura ou da câmara (TIMBRE_OCR) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
-    está nas 8 primeiras linhas com texto e tudo antes dela é timbre, sem nada de dispositivo; senão o texto fica como
-    está. Devolve o texto e as chaves das linhas de nome tiradas, que sem_timbre_repetido tira das outras páginas."""
+    """Tira, da primeira página, o timbre sem fio que vem antes da epígrafe: as linhas com o nome da prefeitura, da
+    câmara ou da Casa (_linha_de_timbre) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
+    (EPIGRAFE_LINHA, ou a EPIGRAFE_COLADA pelo OCR) está nas 8 primeiras linhas com texto e tudo antes dela é
+    timbre, sem nada de dispositivo; senão o texto fica como está. Devolve o texto e as chaves das linhas de nome
+    tiradas, que sem_timbre_repetido tira das outras páginas."""
     linhas = texto.split("\n")
     cheias = [i for i, ln in enumerate(linhas) if ln.strip()]
     for k, i in enumerate(cheias[:8]):
-        if EPIGRAFE_LINHA.match(linhas[i].strip()):
+        if EPIGRAFE_LINHA.match(linhas[i].strip()) or EPIGRAFE_COLADA.match(linhas[i].strip()):
             antes = [linhas[j].strip() for j in cheias[:k]]
-            if antes and all((TIMBRE_OCR.search(ln) and not DISPOSITIVO_OCR.search(ln)) or _ruido_do_brasao(ln) for ln in antes):
-                return "\n".join(linhas[i:]), {_chave_do_timbre(ln) for ln in antes if TIMBRE_OCR.search(ln)}
+            if antes and all(_linha_de_timbre(ln) or _ruido_do_brasao(ln) for ln in antes):
+                return "\n".join(linhas[i:]), {_chave_do_timbre(ln) for ln in antes if _linha_de_timbre(ln)}
             break
     return texto, set()
 
@@ -857,6 +871,16 @@ def sem_timbre_repetido(texto, chaves):
         elif not (ultima is None and _ruido_do_brasao(ln)):
             break
     return texto if ultima is None else "\n".join(linhas[ultima + 1:])
+
+
+def sem_timbre_na_camada_de_texto(texto):
+    """O mesmo timbre sem fio na camada de texto do PDF (páginas separadas por \\f): sai da primeira página o que vem
+    antes da epígrafe (sem_timbre_antes_da_epigrafe) e, das outras, as mesmas linhas no topo (sem_timbre_repetido)."""
+    primeira, *outras = texto.split("\f")
+    primeira, chaves = sem_timbre_antes_da_epigrafe(primeira)
+    if chaves:
+        outras = [sem_timbre_repetido(pagina, chaves) for pagina in outras]
+    return "\f".join([primeira, *outras])
 
 
 def sem_rodape_de_pagina(texto):
@@ -942,7 +966,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     `carimbo_1doc` lê o PDF que traz o carimbo de assinatura da plataforma 1Doc recortado à esquerda dele
     (texto_pdf_sem_carimbo_1doc; no PDF sem camada de texto, ocr_pdf_recortado) e recusa o documento em que o recorte
     não é seguro. `timbre`, no PDF sem camada de texto, lê cada página abaixo do fio que fecha o timbre
-    (ocr_pdf_recortado)."""
+    (ocr_pdf_recortado); no PDF com camada de texto, tira o timbre sem fio (sem_timbre_na_camada_de_texto)."""
     if b"\0" in bruto[:4096] and not (imagem_bruta(bruto) or bruto.startswith(
             (b"%PDF", b"\xd0\xcf\x11\xe0", b"PK", b"\xff\xfe", b"\xfe\xff"))):
         return None, "formato binário não reconhecido; arquivo oficial possivelmente corrompido"
@@ -971,6 +995,8 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                 texto, motivo = texto_pdf_sem_carimbo_1doc(pdf)
             if motivo:
                 return None, motivo
+        if timbre and bruto[:4] == b"%PDF" and not aviso:
+            texto = sem_timbre_na_camada_de_texto(texto)
         corpo = texto_pdf_para_md(texto)
         if len(re.sub(r"\W", "", corpo)) < 80:
             return None, "imagem sem texto legível por OCR" if imagem_bruta(bruto) else "PDF sem texto legível (nem por OCR)"
