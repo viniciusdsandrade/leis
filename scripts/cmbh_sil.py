@@ -872,26 +872,31 @@ def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
 
 def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
                                  ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
-                                 inicio=None):
-    """Janela recente de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia)."""
+                                 inicio=None, ano_inicio=None):
+    """Janela de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia).
+
+    `inicio` retoma a descida nesse número; `ano_inicio` é o ano em que ele é procurado primeiro (sem ele, o
+    `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
+    o `_ritmo.json`, sem a janela no nome, é o da primeira coleta, de 2024 a 2026."""
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
     pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / "leis-ordinarias"
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
-    ritmo_path = pasta_fonte / "_ritmo.json"
+    ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
     rede = rede or rede_padrao()
 
     if inicio is not None:
         ultimo_n = int(inicio)
-        candidatos = anos_candidatos(ano_min, ano_min, ano_max)
+        ano_base = int(ano_inicio) if ano_inicio else ano_min
+        candidatos = anos_candidatos(ano_base, ano_min, ano_max)
         a0, f0 = pesquisar_lei(rede, ultimo_n, candidatos)
         if f0:
             ultimo_ano = ano_sil(f0, ultimo_n, a0)
             print("retoma", ultimo_n, ultimo_ano, f0.get("promulgacao"), f0["titulo"], flush=True)
         else:
-            ultimo_ano = ano_min
+            ultimo_ano = ano_base
             a0, f0 = ultimo_ano, {"promulgacao": None, "titulo": None}
             print("retoma sem ficha em", ultimo_n, "ano_corrente", ultimo_ano, flush=True)
     else:
@@ -1190,6 +1195,8 @@ def main(argv=None):
     ap.add_argument("--teto-duro", type=int, default=1000)
     ap.add_argument("--ancora", default="12000/2026")
     ap.add_argument("--inicio", type=int, help="retoma a descida neste número (inclusive)")
+    ap.add_argument("--ano-inicio", type=int,
+                    help="ano da lei do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
     ap.add_argument("--so-mapear", action="store_true")
     a = ap.parse_args(argv)
     if a.modo == "emendas":
@@ -1199,10 +1206,12 @@ def main(argv=None):
     num, ano = a.ancora.split("/", 1)
     if not 1 <= a.teto <= a.teto_duro:
         ap.error("--teto deve ficar entre 1 e --teto-duro")
+    if a.ano_inicio is not None and (a.inicio is None or not ano_min <= a.ano_inicio <= ano_max):
+        ap.error("--ano-inicio pede --inicio e um ano dentro de --anos")
     ritmo = materializar_leis_ordinarias(
         ano_min=ano_min, ano_max=ano_max, teto=a.teto, teto_duro=a.teto_duro,
         ancora=int(num), ano_ancora=int(ano), so_mapear=a.so_mapear,
-        inicio=a.inicio)
+        inicio=a.inicio, ano_inicio=a.ano_inicio)
     print(json.dumps(ritmo, ensure_ascii=False), flush=True)
 
 

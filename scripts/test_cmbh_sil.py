@@ -160,8 +160,8 @@ class RedeDoSil(unittest.TestCase):
         dormir.assert_not_called()
 
 
-class Conversao(unittest.TestCase):
-    """O conversor de cada formato do SIL."""
+class ConversaoERetomada(unittest.TestCase):
+    """O conversor de cada formato do SIL e a retomada da descida em outra janela de anos."""
 
     def test_doc_ole_vai_para_o_conversor_de_doc_das_capitais(self):
         import baixar_capitais_documentos
@@ -173,6 +173,41 @@ class Conversao(unittest.TestCase):
         with patch.object(cmbh_sil, "documento_para_md", return_value=("corpo", None)) as conv:
             self.assertEqual(cmbh_sil.converter_oficial(b"%PDF-1.4 resto", "u"), ("corpo", None))
         conv.assert_called_once_with(b"%PDF-1.4 resto", "u")
+
+    def test_retomada_procura_o_numero_no_ano_pedido_e_grava_o_ritmo_da_janela(self):
+        import tempfile
+        from types import SimpleNamespace
+        chamadas = []
+
+        def pesquisar_lei(rede, numero, anos):
+            chamadas.append((numero, list(anos)))
+            if numero == 11646 and 2023 in anos:
+                return 2023, {"titulo": "Lei - 11646/2023", "promulgacao": "2023-12-29", "docs": []}
+            return None, None
+
+        rede = SimpleNamespace(limite=SimpleNamespace(intervalo=10))
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_lei", pesquisar_lei), \
+                    patch.object(cmbh_sil, "ibge_bh", return_value=(raiz / "ibge.json", "Belo Horizonte", "MG",
+                                                                    "belo-horizonte")), \
+                    patch("builtins.print"):
+                ritmo = cmbh_sil.materializar_leis_ordinarias(
+                    ano_min=1948, ano_max=2023, teto=1, teto_duro=1, so_mapear=True, rede=rede,
+                    inicio=11646, ano_inicio=2023)
+            pasta = raiz / "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias"
+            self.assertTrue((pasta / "_ritmo-1948-2023.json").exists())
+            self.assertFalse((pasta / "_ritmo.json").exists())
+        self.assertEqual(chamadas[0], (11646, [2023, 2022, 2024, 2021]))
+        self.assertEqual(ritmo["ultimo_ano"], 2023)
+        # o vizinho de baixo é procurado a partir do ano da lei achada, e não de 1948
+        self.assertEqual(next(c for c in chamadas if c[0] == 11645)[1][0], 2023)
+
+    def test_ano_inicio_pede_inicio_e_um_ano_da_janela(self):
+        for args in (["leis-ordinarias", "--anos", "1948-2023", "--ano-inicio", "2023"],
+                     ["leis-ordinarias", "--anos", "1948-2023", "--inicio", "11646", "--ano-inicio", "2024"]):
+            with self.assertRaises(SystemExit), patch("sys.stderr"):
+                cmbh_sil.main(args)
 
 
 if __name__ == "__main__":
