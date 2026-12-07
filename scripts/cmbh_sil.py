@@ -30,7 +30,7 @@ import urllib.parse
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import normalizar_chave, slugify, yaml_str
+from comum import documento_para_md, normalizar_chave, slugify, yaml_str
 from robots_txt import RedeConformeRobots
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -781,10 +781,16 @@ def baixar(rede, url, destino, timeout=180):
 
 
 def converter_oficial(bruto, url):
+    """DOCX pelo docx_para_md, DOC (OLE) pelo conversor de DOC das capitais e o resto (PDF) pelo do acervo.
+
+    O `documento_oficial_para_md`, que fazia essa escolha, saiu do baixar_capitais_documentos em 28/10/2026; desde
+    então todo DOC caía em ImportError, registrado como falha de materialização."""
     if bruto.startswith(b"PK"):
         return docx_para_md(bruto)
-    from baixar_capitais_documentos import documento_oficial_para_md
-    return documento_oficial_para_md(bruto, url)
+    if bruto.startswith(OLE):
+        from baixar_capitais_documentos import ole_doc_para_md
+        return ole_doc_para_md(bruto)
+    return documento_para_md(bruto, url)
 
 
 def corpo_emenda_reconhecivel(corpo):
@@ -812,6 +818,18 @@ def ibge_bh():
         raise ValueError("identidade IBGE diverge do município de Belo Horizonte")
     slug = normalizar_chave(municipio["nome"]).replace(" ", "-")
     return ibge_path, municipio, uf, slug
+
+
+def fontes_publicadas(pasta_municipio):
+    """A `fonte` de cada .md já publicado do município, em qualquer categoria: o Plano Diretor (Lei 11.181/2019), o
+    Código Tributário (Lei 1.310/1966) e o Código de Posturas (Lei 8.616/2003) são leis, mas estão fora de
+    leis-ordinarias/."""
+    fontes = set()
+    for p in pasta_municipio.glob("**/*.md"):
+        m = re.search(r'^fonte: (".*")$', p.read_text(encoding="utf-8"), re.M)
+        if m:
+            fontes.add(json.loads(m[1]))
+    return fontes
 
 
 def registrar_falha(path, registro):
@@ -866,26 +884,32 @@ def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
 
 def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
                                  ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
-                                 inicio=None):
-    """Janela recente de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia)."""
+                                 inicio=None, ano_inicio=None):
+    """Janela de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia).
+
+    `inicio` retoma a descida nesse número; `ano_inicio` é o ano em que ele é procurado primeiro (sem ele, o
+    `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
+    o `_ritmo.json`, sem a janela no nome, é o da primeira coleta, de 2024 a 2026."""
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
     pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / "leis-ordinarias"
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
-    ritmo_path = pasta_fonte / "_ritmo.json"
+    ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
     rede = rede or rede_padrao()
+    publicadas = fontes_publicadas(RAIZ / "municipais" / uf / slug)
 
     if inicio is not None:
         ultimo_n = int(inicio)
-        candidatos = anos_candidatos(ano_min, ano_min, ano_max)
+        ano_base = int(ano_inicio) if ano_inicio else ano_min
+        candidatos = anos_candidatos(ano_base, ano_min, ano_max)
         a0, f0 = pesquisar_lei(rede, ultimo_n, candidatos)
         if f0:
             ultimo_ano = ano_sil(f0, ultimo_n, a0)
             print("retoma", ultimo_n, ultimo_ano, f0.get("promulgacao"), f0["titulo"], flush=True)
         else:
-            ultimo_ano = ano_min
+            ultimo_ano = ano_base
             a0, f0 = ultimo_ano, {"promulgacao": None, "titulo": None}
             print("retoma sem ficha em", ultimo_n, "ano_corrente", ultimo_ano, flush=True)
     else:
@@ -961,6 +985,11 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                    / (slug_md + ".md"))
         if destino.exists():
             print("já existente", destino, flush=True)
+            pulados += 1
+            n -= 1
+            continue
+        if {ficha.get("fonte"), url_ficha("lei", n, ano)} & publicadas:
+            print("já publicada em outra categoria", n, ano, flush=True)
             pulados += 1
             n -= 1
             continue
@@ -1184,6 +1213,8 @@ def main(argv=None):
     ap.add_argument("--teto-duro", type=int, default=1000)
     ap.add_argument("--ancora", default="12000/2026")
     ap.add_argument("--inicio", type=int, help="retoma a descida neste número (inclusive)")
+    ap.add_argument("--ano-inicio", type=int,
+                    help="ano da lei do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
     ap.add_argument("--so-mapear", action="store_true")
     a = ap.parse_args(argv)
     if a.modo == "emendas":
@@ -1193,10 +1224,12 @@ def main(argv=None):
     num, ano = a.ancora.split("/", 1)
     if not 1 <= a.teto <= a.teto_duro:
         ap.error("--teto deve ficar entre 1 e --teto-duro")
+    if a.ano_inicio is not None and (a.inicio is None or not ano_min <= a.ano_inicio <= ano_max):
+        ap.error("--ano-inicio pede --inicio e um ano dentro de --anos")
     ritmo = materializar_leis_ordinarias(
         ano_min=ano_min, ano_max=ano_max, teto=a.teto, teto_duro=a.teto_duro,
         ancora=int(num), ano_ancora=int(ano), so_mapear=a.so_mapear,
-        inicio=a.inicio)
+        inicio=a.inicio, ano_inicio=a.ano_inicio)
     print(json.dumps(ritmo, ensure_ascii=False), flush=True)
 
 
