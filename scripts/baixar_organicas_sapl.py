@@ -865,12 +865,12 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                     raise RuntimeError("epígrafe da norma no meio de uma frase: página do Diário Oficial em duas colunas entrelaçadas; revisar")
                                 if "1948" in tipo["descricao"] and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                     raise RuntimeError("página do livro de leis não abre com a epígrafe da própria norma; recortar o ato antes de publicar")
-                                if corpo.startswith(AVISO_OCR_INICIO):
-                                    if lexico is None:
-                                        lexico = lexico_do_municipio(pasta_municipio, cache)
-                                    leg = legibilidade(corpo, lexico)
-                                    if leg is not None and leg < LEGIBILIDADE_MINIMA:
-                                        raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
+                            if corpo.startswith(AVISO_OCR_INICIO):
+                                if lexico is None:
+                                    lexico = lexico_do_municipio(pasta_municipio, cache)
+                                leg = legibilidade(corpo, lexico)
+                                if leg is not None and leg < LEGIBILIDADE_MINIMA:
+                                    raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
                             if host in HOSTS_EPIGRAFE_PROPRIA and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                 raise RuntimeError("o anexo não abre com a epígrafe da própria norma; conferir a identidade do documento")
                             if troca:

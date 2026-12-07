@@ -1,5 +1,6 @@
 """Trava de legibilidade do OCR no baixar_organicas_sapl.py: o léxico-base para o município com poucos atos sem OCR
-(João Pessoa tinha 2)."""
+(João Pessoa tinha 2) e a trava em todo host, não só em Campinas."""
+import ast
 import json
 import sys
 import tempfile
@@ -87,6 +88,28 @@ class LexicoBase(unittest.TestCase):
         lexico = set(self.lexico)
         self.assertGreaterEqual(b.legibilidade(LIMPO, lexico), 0.9)
         self.assertLess(b.legibilidade(RUIM, lexico), b.LEGIBILIDADE_MINIMA)
+
+
+class TravaEmTodoHost(unittest.TestCase):
+    def test_a_trava_so_depende_de_o_texto_vir_de_ocr(self):
+        """Até 7/12/2026 a trava ficava no bloco de Campinas, e o OCR dos outros hosts saía sem ela."""
+        arvore = ast.parse(Path(b.__file__).read_text(encoding="utf-8"))
+        executar = next(n for n in ast.walk(arvore) if isinstance(n, ast.FunctionDef) and n.name == "executar")
+        chamadas = [n for n in ast.walk(executar)
+                    if isinstance(n, ast.Call) and getattr(n.func, "id", None) == "legibilidade"]
+        self.assertEqual(len(chamadas), 1)
+
+        def caminho(no, alvo, pilha=()):
+            if no is alvo:
+                return list(pilha)
+            for filho in ast.iter_child_nodes(no):
+                achado = caminho(filho, alvo, (*pilha, no))
+                if achado is not None:
+                    return achado
+            return None
+
+        condicoes = [ast.unparse(n.test) for n in caminho(executar, chamadas[0]) if isinstance(n, ast.If)]
+        self.assertEqual(condicoes, ["corpo.startswith(AVISO_OCR_INICIO)"])
 
 
 if __name__ == "__main__":
