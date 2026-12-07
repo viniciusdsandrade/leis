@@ -75,6 +75,7 @@ class LexicoDoMunicipio(unittest.TestCase):
         self.assertIn("orçamento", lexico)
 
 
+@unittest.skipUnless(b.LEXICO_BASE.exists(), "o checkout esparso do CI só traz os .py de scripts/")
 class LexicoBase(unittest.TestCase):
     def setUp(self):
         self.lexico = json.loads(b.LEXICO_BASE.read_text(encoding="utf-8"))
