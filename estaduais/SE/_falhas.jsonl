@@ -8,3 +8,6 @@
 {"numero": "5", "data": "1955-03-11", "id": 25549, "motivo": "a rota de detalhe devolve outro decreto com o mesmo número: o de 2022-01-21, id 25549", "status": "sem_texto"}
 {"numero": "5", "data": "1951-03-01", "id": 25549, "motivo": "a rota de detalhe devolve outro decreto com o mesmo número: o de 2022-01-21, id 25549", "status": "sem_texto"}
 {"numero": "7011", "data": "11/06/0195", "motivo": "data do ato inválida no índice: 11/06/0195", "status": "sem_texto"}
+{"numero": "12380", "data": "1991-08-19", "id": 20274, "motivo": "camada de OCR pouco legível: 83,9% das palavras de quatro letras ou mais estão no léxico dos decretos estaduais, abaixo de 85%", "status": "sem_texto"}
+{"numero": "4426", "data": "1979-08-27", "id": 43022, "motivo": "camada de OCR pouco legível: 76,6% das palavras de quatro letras ou mais estão no léxico dos decretos estaduais, abaixo de 85%", "status": "sem_texto"}
+{"numero": "4166", "data": "1978-10-31", "id": 43318, "motivo": "camada de OCR pouco legível: 58,6% das palavras de quatro letras ou mais estão no léxico dos decretos estaduais, abaixo de 85%", "status": "sem_texto"}
