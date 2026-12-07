@@ -30,7 +30,7 @@ import urllib.parse
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import normalizar_chave, slugify, yaml_str
+from comum import documento_para_md, normalizar_chave, slugify, yaml_str
 from robots_txt import RedeConformeRobots
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -781,10 +781,16 @@ def baixar(rede, url, destino, timeout=180):
 
 
 def converter_oficial(bruto, url):
+    """DOCX pelo docx_para_md, DOC (OLE) pelo conversor de DOC das capitais e o resto (PDF) pelo do acervo.
+
+    O `documento_oficial_para_md`, que fazia essa escolha, saiu do baixar_capitais_documentos em 28/10/2026; desde
+    então todo DOC caía em ImportError, registrado como falha de materialização."""
     if bruto.startswith(b"PK"):
         return docx_para_md(bruto)
-    from baixar_capitais_documentos import documento_oficial_para_md
-    return documento_oficial_para_md(bruto, url)
+    if bruto.startswith(OLE):
+        from baixar_capitais_documentos import ole_doc_para_md
+        return ole_doc_para_md(bruto)
+    return documento_para_md(bruto, url)
 
 
 def corpo_emenda_reconhecivel(corpo):

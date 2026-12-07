@@ -160,5 +160,20 @@ class RedeDoSil(unittest.TestCase):
         dormir.assert_not_called()
 
 
+class Conversao(unittest.TestCase):
+    """O conversor de cada formato do SIL."""
+
+    def test_doc_ole_vai_para_o_conversor_de_doc_das_capitais(self):
+        import baixar_capitais_documentos
+        with patch.object(baixar_capitais_documentos, "ole_doc_para_md", return_value=("corpo", None)) as conv:
+            self.assertEqual(cmbh_sil.converter_oficial(cmbh_sil.OLE + b"resto", "u"), ("corpo", None))
+        conv.assert_called_once_with(cmbh_sil.OLE + b"resto")
+
+    def test_pdf_vai_para_o_conversor_do_acervo(self):
+        with patch.object(cmbh_sil, "documento_para_md", return_value=("corpo", None)) as conv:
+            self.assertEqual(cmbh_sil.converter_oficial(b"%PDF-1.4 resto", "u"), ("corpo", None))
+        conv.assert_called_once_with(b"%PDF-1.4 resto", "u")
+
+
 if __name__ == "__main__":
     unittest.main()
