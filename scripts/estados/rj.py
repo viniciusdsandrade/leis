@@ -154,6 +154,17 @@ def imagem_de_interface(attrs):
     return False
 
 
+# Na página, o hífen ou o número que abre uma linha depois de um <br> ("CONSIDERANDO<br>- o Decreto nº 30.347") é texto; no
+# Markdown, abriria uma lista, ou faria da linha anterior um título, e sumiria do texto lido. Escapado, continua visível.
+# Um bloco que começa por uma tag é HTML, e lá o Markdown não é lido: fica como está.
+LISTA_ACIDENTAL = re.compile(r"(?m)^( {0,3})(?:([-+])(?=[ \t]|$|-*[ \t]*$)|(\d{1,9})([.)])(?=[ \t]|$))")
+
+
+def sem_lista_acidental(md):
+    escapar = lambda m: m[1] + ("\\" + m[2] if m[2] else m[3] + "\\" + m[4])  # noqa: E731
+    return "\n\n".join(b if b.lstrip().startswith("<") else LISTA_ACIDENTAL.sub(escapar, b) for b in md.split("\n\n"))
+
+
 def corpo_normativo(pagina):
     # O HTML legado contém divs desbalanceadas; os marcadores Notes delimitam o texto.
     inicio = re.search(r'<a\s+name\s*=\s*["\']TOPO["\']', pagina, re.I)
@@ -173,7 +184,7 @@ def corpo_normativo(pagina):
     trecho = re.sub(r"<img\b[^>]*>", remover_interface, trecho, flags=re.I)
     # O que a base mostra tachado, a redação revogada, fica tachado (~~). O par de ~~ que o leitor de Markdown não
     # reconheceria ("d~~) Auditoria~~") vira <del>.
-    return tachado_que_aparece(html_para_md(trecho))
+    return sem_lista_acidental(tachado_que_aparece(html_para_md(trecho)))
 
 
 def pagina_indice(form, route):

@@ -100,5 +100,18 @@ class TachadoTests(unittest.TestCase):
         self.assertIn("d<del>) Auditoria</del> interna", corpo)
 
 
+class ListaAcidentalTests(unittest.TestCase):
+    def test_hifen_ou_numero_no_comeco_da_linha_continua_texto(self):
+        self.assertEqual(rj.sem_lista_acidental("CONSIDERANDO  \n- o Decreto nº 30.347;  \n- o processo"),
+                         "CONSIDERANDO  \n\\- o Decreto nº 30.347;  \n\\- o processo")
+        self.assertEqual(rj.sem_lista_acidental("1. Fica criado\n2) outro\n+ mais"), "1\\. Fica criado\n2\\) outro\n\\+ mais")
+        self.assertEqual(rj.sem_lista_acidental("Título\n---"), "Título\n\\---")
+
+    def test_o_resto_fica_como_esta(self):
+        for md in ("Art. 1º - Fica criado", "-- duplo", "1.000 reais", "<table> <tr><td>- a</td></tr> </table>",
+                   "<table>\n- b</table>"):
+            self.assertEqual(rj.sem_lista_acidental(md), md)
+
+
 if __name__ == "__main__":
     unittest.main()
