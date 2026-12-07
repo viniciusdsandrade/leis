@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11222.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11222/2020"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7670e47b6c0171141bea4e0035"
 sha256_fonte: "b9b93cba1b5dfce63e651dfe30ced43b7e52e01456abebdb32a62c538fd76d72"
-sha256_texto: "dbcf489c90dd4b628ea39017da3e262452eb06d4475bf7fcc8e01a6efb51c0cd"
+sha256_texto: "5226d15bb684acd8a595ca6228a38f1691c8c147672425032bf7794c487dbeb1"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -161,7 +161,7 @@ XII - afastamento preventivo determinado pela Subcontroladoria de Correição.�
 
 “Art. 13 - [...]
 
-I - 1 (um) nível nas tabelas de salários-base por conclusão de cursos de aperfeiçoamento profissional, de qualificação e de requalificação, cujo somatório seja igual ou superior a 360 (trezentas e sessenta) horas, relacionados diretamente à área de Saúde, com aplicabilidade nas áreas de Atenção Primária em Saúde ou Vigilância em Saúde e que sejam de interesse da administração pública municipal, assim como cursos concluídos após a publicação da Lei nº HYPERLINK "https://leismunicipais.com.br/a/mg/b/belo-horizonte/lei-ordinaria/2008/949/9490/lei-ordinaria-n-9490-2008-cria-os-empregos-publicos-efetivos-de-agente-comunitario-de-saude-e-de-agente-de-combate-a-endemias-i-e-ii-e-da-outras-providencias" \\t "\_blank" 9.490, de 14 de janeiro de 2008, observado o intervalo máximo de 5 (cinco) anos entre a conclusão do primeiro e do último curso que compõem o somatório de 360 (trezentas e sessenta) horas, sendo este o limite por curso dessa natureza;
+I - 1 (um) nível nas tabelas de salários-base por conclusão de cursos de aperfeiçoamento profissional, de qualificação e de requalificação, cujo somatório seja igual ou superior a 360 (trezentas e sessenta) horas, relacionados diretamente à área de Saúde, com aplicabilidade nas áreas de Atenção Primária em Saúde ou Vigilância em Saúde e que sejam de interesse da administração pública municipal, assim como cursos concluídos após a publicação da Lei nº 9.490, de 14 de janeiro de 2008, observado o intervalo máximo de 5 (cinco) anos entre a conclusão do primeiro e do último curso que compõem o somatório de 360 (trezentas e sessenta) horas, sendo este o limite por curso dessa natureza;
 
 [...]
 

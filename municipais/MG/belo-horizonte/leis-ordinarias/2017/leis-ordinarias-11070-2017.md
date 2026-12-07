@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11070.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11070/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e9f6484015ec853abbe00ab"
 sha256_fonte: "ae6e794f776271a0841f2415be0020d7ab44e96ea2e9a1187a50371e89822407"
-sha256_texto: "b6867eb90bfb9a26d4f660537b83ae041cbc73faafbbe429dbcede34109cdc3c"
+sha256_texto: "d54dc4ca6a6496a33f50144ea79984f4fabc46dd6e2542e4c4428eb12fddcf66"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -787,7 +787,7 @@ Ainda com base na Portaria acima citada, foi solicitado ao RPPS de Belo Horizont
 
 Conforme informações disponibilizadas na base de dados, o conjunto populacional do Fufin apresenta o seguinte perfil:
 
-Tabela SEQ Tabela \\\* ARABIC 1 – Conjunto Populacional do Fufin
+Tabela 1 – Conjunto Populacional do Fufin
 
 <table>   <tbody>     <tr>       <td>         <p>Ano</p>       </td>       <td>         <p>Ativos</p>       </td>       <td>         <p>Aposentados</p>       </td>       <td>         <p>Pensionistas</p>       </td>       <td>         <p>Total</p>       </td>     </tr>     <tr>       <td>         <p>2014</p>       </td>       <td>         <p>26.871</p>       </td>       <td>         <p>11.790</p>       </td>       <td>         <p>2.972</p>       </td>       <td>         <p>41.633</p>       </td>     </tr>     <tr>       <td>         <p>2015</p>       </td>       <td>         <p>25.613</p>       </td>       <td>         <p>12.317</p>       </td>       <td>         <p>3.011</p>       </td>       <td>         <p>40.941</p>       </td>     </tr>     <tr>       <td>         <p>2016</p>       </td>       <td>         <p>24.496</p>       </td>       <td>         <p>12.948</p>       </td>       <td>         <p>3.015</p>       </td>       <td>         <p>40.459</p>       </td>     </tr>   </tbody> </table>
 
@@ -795,7 +795,7 @@ Fonte: Base de dados de agosto de 2014, agosto de 2015 e agosto de 2016.
 
 Há uma redução no número de segurados ativos quando se compara o ano de 20016 aos exercícios de 2014 e 2015. Por outro lado, há uma tendência de crescimento da quantidade de aposentados e pensionistas, conforme características do plano.
 
-Gráfico SEQ Gráfico \\\* ARABIC 1 – Quantidade de Segurados em 2016
+Gráfico 1 – Quantidade de Segurados em 2016
 
 Fonte: Base de dados de agosto de 2016
 
@@ -807,7 +807,7 @@ O perfil estatístico da população é um fator que influencia diretamente na a
 
 O perfil estatístico do grupo de ativos do Fufin é apresentado como segue:
 
-Tabela SEQ Tabela \\\* ARABIC 2 – Participantes Ativos por Tipo de Entidade
+Tabela 2 – Participantes Ativos por Tipo de Entidade
 
 <table>   <tbody>     <tr>       <td>         <p> Entidade</p>       </td>       <td>         <p>Masculino</p>       </td>       <td>         <p>Feminino</p>       </td>     </tr>   </tbody> </table>
 
@@ -911,17 +911,17 @@ TOTAL
 
 Fonte: Base de dados de agosto de 2016
 
-Gráfico SEQ Gráfico \\\* ARABIC 2 – Ativos por Sexo e Carreira
+Gráfico 2 – Ativos por Sexo e Carreira
 
 Fonte: Base de dados de agosto de 2016
 
-Gráfico SEQ Gráfico \\\* ARABIC 3 – Ativos por Faixa Etária
+Gráfico 3 – Ativos por Faixa Etária
 
 Fonte: Base de dados de agosto de 2016
 
 Verifica-se que a maioria dos ativos se encontra na faixa etária entre 46 e 55 anos. O gráfico reflete a característica de um plano maduro. Com a interrupção de ingressos, a trajetória nos próximos exercícios é a eliminação da faixa etária de 18 a 25 anos.
 
-Gráfico SEQ Gráfico \\\* ARABIC 4 – Ativos por Tempo de Serviço PBH
+Gráfico 4 – Ativos por Tempo de Serviço PBH
 
 Fonte: Base de dados de agosto de 2016
 
@@ -929,7 +929,7 @@ Mais de 40% dos ativos têm tempo de serviço público inferior a 10 anos, o que
 
 O gráfico a seguir discrimina as estatísticas relacionadas à remuneração dos servidores.
 
-Gráfico SEQ Gráfico \\\* ARABIC 5 – Ativos por Faixa de Remuneração
+Gráfico 5 – Ativos por Faixa de Remuneração
 
 Fonte: Base de dados de agosto de 2016
 
@@ -937,13 +937,13 @@ Pela análise do gráfico, mais de 60% dos servidores têm remuneração inferio
 
 O perfil estatístico consolidado dos ativos é visualizado na tabela a seguir:
 
-Tabela SEQ Tabela \\\* ARABIC 3 – Ativos
+Tabela 3 – Ativos
 
 <table> <tbody> <tr> <td rowspan="2">   <p>Discriminação</p> </td> <td>   <p>Sexo</p> </td> <td>   <p>Total</p> </td> </tr> <tr> <td>   <p>Feminino</p> </td> <td>   <p>Masculino</p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>População</p> </td> <td>   <p>17.940</p> </td> <td>   <p>6.556</p> </td> <td>   <p>24.496</p> </td> </tr> <tr> <td>   <p>Idade média atual</p> </td> <td>   <p>48</p> </td> <td>   <p>45</p> </td> <td>   <p>47</p> </td> </tr> <tr> <td>   <p>Idade média de admissão no serviço público</p> </td> <td>   <p>32</p> </td> <td>   <p>30</p> </td> <td>   <p>31</p> </td> </tr> <tr> <td>   <p>Salário médio </p> </td> <td>   <p>R$ 4.044,55</p> </td> <td>   <p>R$ 4.403,31</p> </td> <td>   <p>R$ 4.140,57</p> </td> </tr> <tr> <td>   <p>Folha Mensal</p> </td> <td>   <p>R$ 72.559.251,04</p> </td> <td>   <p>R$ 28.868.095,88</p> </td> <td>   <p>R$ 101.427.346,92</p> </td> </tr> </tbody> </table>
 
 Fonte: Base de dados de agosto de 2016
 
-Gráfico SEQ Gráfico \\\* ARABIC 6 – Ativos por Ano de Aposentadoria
+Gráfico 6 – Ativos por Ano de Aposentadoria
 
 Fonte: Base de dados de agosto de 2016
 
@@ -953,7 +953,7 @@ Dos Aposentados
 
 O grupo de aposentados está distribuído da seguinte forma:
 
-Tabela SEQ Tabela \\\* ARABIC 4 – Aposentados
+Tabela 4 – Aposentados
 
 <table> <tbody> <tr> <td rowspan="2">   <p>Discriminação</p> </td> <td>   <p>Sexo</p> </td> <td>   <p>Total</p> </td> </tr> <tr> <td>   <p>Feminino</p> </td> <td>   <p>Masculino</p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>População</p> </td> <td>   <p>10.131</p> </td> <td>   <p>2.817</p> </td> <td>   <p>12.948</p> </td> </tr> <tr> <td>   <p>Idade média atual</p> </td> <td>   <p>65</p> </td> <td>   <p>72</p> </td> <td>   <p>67</p> </td> </tr> <tr> <td>   <p>Benefício médio</p> </td> <td>   <p> R$ 4.121,01 </p> </td> <td>   <p> R$ 4.487,17 </p> </td> <td>   <p>R$ 4.200,67</p> </td> </tr> <tr> <td>   <p>Folha Mensal</p> </td> <td>   <p>R$ 41.749.918,84</p> </td> <td>   <p>R$ 12.640.347,76</p> </td> <td>   <p>R$ 54.390.266,60</p> </td> </tr> </tbody> </table>
 
@@ -961,7 +961,7 @@ Fonte: Base de dados de agosto de 2016
 
 Os dados apontam para um número maior de segurados do sexo feminino, representando 78,24% do total de aposentados.
 
-Tabela SEQ Tabela \\\* ARABIC 5 – Aposentados por Tipo de Entidade
+Tabela 5 – Aposentados por Tipo de Entidade
 
 <table> <tbody> <tr> <td>   <p> </p> </td> <td>   <p>Masculino</p> </td> <td>   <p>Feminino</p> </td> </tr> </tbody> </table>
 
@@ -1009,7 +1009,7 @@ TOTAL
 
 Fonte: Base de dados de agosto de 2016
 
-Gráfico SEQ Gráfico \\\* ARABIC 7 – Aposentados por Faixa de Benefício
+Gráfico 7 – Aposentados por Faixa de Benefício
 
 Fonte: Base de dados de agosto de 2016
 
@@ -1019,7 +1019,7 @@ Dos Pensionistas
 
 O grupo de pensionistas está distribuído da seguinte maneira:
 
-Tabela SEQ Tabela \\\* ARABIC 6 – Pensionistas
+Tabela 6 – Pensionistas
 
 <table> <tbody> <tr> <td rowspan="2"> <p>Discriminação</p> </td> <td> <p>Sexo</p> </td> <td> <p>Total</p> </td> </tr> <tr> <td> <p>Feminino</p> </td> <td> <p>Masculino</p> </td> <td> <p><br></p> </td> </tr> <tr> <td> <p>População</p> </td> <td> <p>2.379</p> </td> <td> <p>636</p> </td> <td> <p>3.015</p> </td> </tr> <tr> <td> <p>Idade média atual</p> </td> <td> <p>70</p> </td> <td> <p>53</p> </td> <td> <p>67</p> </td> </tr> <tr> <td> <p>Benefício médio</p> </td> <td> <p> R$ 2.608,93 </p> </td> <td> <p> R$ 2.134,17 </p> </td> <td> <p> R$ 2.508,78 </p> </td> </tr> <tr> <td> <p>Folha Mensal</p> </td> <td> <p>R$ 6.206.647,97</p> </td> <td> <p>R$ 1.357.333,75</p> </td> <td> <p>R$ 7.563.981,72</p> </td> </tr> </tbody> </table>
 
@@ -1027,7 +1027,7 @@ Fonte: Base de dados de agosto de 2016
 
 As mulheres representam quase 80% do total de pensionistas.
 
-Gráfico SEQ Gráfico \\\* ARABIC 8 – Pensionistas por Faixa de Benefício
+Gráfico 8 – Pensionistas por Faixa de Benefício
 
 Fonte: Base de dados de agosto de 2016
 

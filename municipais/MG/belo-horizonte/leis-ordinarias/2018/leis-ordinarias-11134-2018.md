@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11134.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11134/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76668178770166878433eb0075"
 sha256_fonte: "8f6732907b9d0a160a5341586d3fb6b85894815026f83dedc3eff11a68b448e7"
-sha256_texto: "fc0e2de02db06c56e6c41aee401b2b804dba73207ab9cd212e0ee3a7c76fb16b"
+sha256_texto: "01717697f913c72b93fc33de3338ed30658a4983870ea49ffeb83576d6846fc6"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -49,7 +49,7 @@ c) ocupantes do emprego público de provimento efetivo de Fiscal de Limpeza Urba
 
 I - Gratificação de Incentivo Técnico Superior - Gits, instituída pelo art. 1º da Lei n º 7.717, de 4 de maio de 1999;
 
-II - Retribuição Variável de Desempenho Individual Fiscal - Revadef, instituída pela Lei nº HYPERLINK "https://leismunicipais.com.br/a/mg/b/belo-horizonte/lei-ordinaria/1995/693/6939/lei-ordinaria-n-6939-1995-cria-os-cargos-de-fiscal-sanitario-municipal-de-nivel-superior-i-ii-e-iii-e-da-outras-providencias"6.939, de 16 de agosto de 1995.
+II - Retribuição Variável de Desempenho Individual Fiscal - Revadef, instituída pela Lei nº 6.939, de 16 de agosto de 1995.
 
 **Art. 4º** - Serão reajustadas em 2,43% (dois vírgula quarenta e três por cento):
 

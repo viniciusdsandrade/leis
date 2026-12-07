@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11175-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11175/2019"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019427013a9d0193"
 sha256_fonte: "b76970a6d1fc86b8712b27db97507a05cf189b681c8f572f35b58a36b002ceb3"
-sha256_texto: "5e303b456cdb8469c52d830747d014064962c98f4deb5f41badce293ac67d804"
+sha256_texto: "9c19dbbfcef848d3b44fc1a391684615f0fe44bf27ec523610106527a3be736f"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -21,11 +21,11 @@ revogada: null
 
 **LEI Nº 11.175, DE 25 DE JUNHO DE 2019**
 
-**Dispõe sobre a contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público, nos termos do inciso IX do HYPERLINK "http://www.almg.gov.br/consulte/legislacao/index.html?aba=js\_tabConstituicaoFederal&tipoPesquisa=constituicaoFederal&cfArtigo=37" \\t "\_blank" art. 37 da Constituição da República de 1988.**
+**Dispõe sobre a contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público, nos termos do inciso IX do art. 37 da Constituição da República de 1988.**
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Para atender a necessidade temporária de excepcional interesse público, os órgãos da administração direta do Poder Executivo, suas autarquias e fundações poderão efetuar contratação de pessoal por tempo determinado, nos termos do inciso IX do HYPERLINK "http://www.almg.gov.br/consulte/legislacao/index.html?aba=js\_tabConstituicaoFederal&tipoPesquisa=constituicaoFederal&cfArtigo=37" \\t "\_blank" art. 37 da Constituição da República de 1988, nas condições e nos prazos previstos nesta lei.
+**Art. 1º** - Para atender a necessidade temporária de excepcional interesse público, os órgãos da administração direta do Poder Executivo, suas autarquias e fundações poderão efetuar contratação de pessoal por tempo determinado, nos termos do inciso IX do art. 37 da Constituição da República de 1988, nas condições e nos prazos previstos nesta lei.
 
 **Parágrafo único** - Para fins da contratação por tempo determinado a que se refere o *caput* deste artigo, entende-se como de excepcional interesse público a situação transitória que demande urgência na realização ou na manutenção de serviço público essencial ou aquela em que a transitoriedade e a excepcionalidade do evento não justifiquem a criação de cargo efetivo.
 
@@ -177,7 +177,7 @@ III - ser novamente contratado, com fundamento nesta lei, antes de decorridos 24
 
 **§ 2º** - A inobservância do disposto neste artigo importará na rescisão do contrato, sem prejuízo da responsabilização administrativa das autoridades envolvidas.
 
-**Art. 10** - O pessoal contratado nos termos desta lei fará jus aos direitos estabelecidos nos dispositivos previstos no § 3º do HYPERLINK "http://www.almg.gov.br/consulte/legislacao/index.html?aba=js\_tabConstituicaoFederal&tipoPesquisa=constituicaoFederal&cfArtigo=39" \\t "\_blank" art. 39 da Constituição da República de 1988.
+**Art. 10** - O pessoal contratado nos termos desta lei fará jus aos direitos estabelecidos nos dispositivos previstos no § 3º do art. 39 da Constituição da República de 1988.
 
 **§ 1º** - Para fins de concessão da licença-maternidade, aplica-se a prorrogação estipulada pelo art. 2º da Lei nº 10.103, de 18 de janeiro de 2011.
 
