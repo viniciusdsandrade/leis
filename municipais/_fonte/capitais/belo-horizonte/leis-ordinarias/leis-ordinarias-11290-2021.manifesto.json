@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11290",
+  "data": "2021-04-27",
+  "data_publicacao": "2021-04-28",
+  "titulo": "Lei nº 11.290, de 27 de abril de 2021",
+  "slug": "leis-ordinarias-11290-2021",
+  "arquivo_sil": "lei11290.doc",
+  "ementa_sil": "Ratifica o protocolo de intenções, firmado entre Municípios brasileiros, com a finalidade de adquirir vacinas para combate à pandemia do coronavírus, além de medicamentos, insumos e equipamentos na área da Saúde.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11290/2021",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767917ebf901791d0ee51c002f",
+  "sil_id_doc_da_norma": "2c907f767917ebf901791d0ee51c002f",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2021/leis-ordinarias-11290-2021.md",
+  "sha256": "37e57dc040c341a638be17b9ba9232b0d6eaaa0ae0c7eb927a5270616bb9715e",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11290-2021.doc",
+  "sha256_fonte": "eb15a21e5c92284685f391382639dd8e7c95ca5463c2d341893886ec278ea599",
+  "sha256_corpo": "e0c9f44b2eb1ce047d1048f1894c5202d02a0dad3606a806f14975737b4541e3",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T04:56:26.197156",
+  "anexos": [
+    {
+      "nome": "lei11290-anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f767917ebf901791d0f04c70031",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767917ebf901791d0f04c70031",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11290-anexo.pdf",
+      "sha256_fonte": "241c095591e473d9d159ae87112b57bceb9cbe45ad238cb8087ee979c0761c0b",
+      "bytes": 127495
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
