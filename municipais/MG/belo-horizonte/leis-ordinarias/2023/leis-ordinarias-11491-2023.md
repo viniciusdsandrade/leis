@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11491-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11491/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76880a374d01880f893c520085"
 sha256_fonte: "78a93c280df2bf3790aa0bc314949c8eafda7aec1ffebd7d62f7cef7a3d3983c"
-sha256_texto: "c49d48d34b655339f29b3ee3b3503fb2e8ece4c0f173329f3bfa91c273a9fd08"
+sha256_texto: "d5ae1e07a9c0ebcc6079751132d363dd678c94395b1e882ef183880e9c6cc1c0"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -379,13 +379,13 @@ TABELAS DE VENCIMENTOS-BASE DOS CARGOS DE PROVIMENTO EFETIVO DA ÁREA DE ATIVIDA
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGO</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE - 40 HORAS SEMANAIS (Valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-123456789101112131415AUDITOR DE CONTROLE INTERNO8.388,058.807,469.247,839.710,2210.195,7310.705,5211.240,7911.802,8312.392,9813.012,6213.663,2614.346,4215.063,7415.816,9316.607,77EDUCADOR SOCIAL3.151,113.308,673.474,103.647,803.830,204.021,704.222,794.433,934.655,634.888,415.132,835.389,475.658,945.941,896.238,98 CARGO
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | AUDITOR DE CONTROLE INTERNO | 8.388,05 | 8.807,46 | 9.247,83 | 9.710,22 | 10.195,73 | 10.705,52 | 11.240,79 | 11.802,83 | 12.392,98 | 13.012,62 | 13.663,26 | 14.346,42 | 15.063,74 | 15.816,93 | 16.607,77 | | EDUCADOR SOCIAL | 3.151,11 | 3.308,67 | 3.474,10 | 3.647,80 | 3.830,20 | 4.021,70 | 4.222,79 | 4.433,93 | 4.655,63 | 4.888,41 | 5.132,83 | 5.389,47 | 5.658,94 | 5.941,89 | 6.238,98 | | | | | | | | | | | | | | | | | | | CARGO
 
 TABELA DE VENCIMENTOS-BASE - 30 HORAS SEMANAIS (Valores em R$)
 
 NÍVEL
 
-123456789101112131415AUDITOR DE CONTROLE INTERNO6.291,026.605,586.935,857.282,657.646,788.029,128.430,578.852,109.294,719.759,4410.247,4210.759,7911.297,7811.862,6612.455,80EDUCADOR SOCIAL2.363,332.481,502.605,572.735,852.872,653.016,283.167,093.325,453.491,723.666,313.849,624.042,104.244,214.456,424.679,24
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | AUDITOR DE CONTROLE INTERNO | 6.291,02 | 6.605,58 | 6.935,85 | 7.282,65 | 7.646,78 | 8.029,12 | 8.430,57 | 8.852,10 | 9.294,71 | 9.759,44 | 10.247,42 | 10.759,79 | 11.297,78 | 11.862,66 | 12.455,80 | | EDUCADOR SOCIAL | 2.363,33 | 2.481,50 | 2.605,57 | 2.735,85 | 2.872,65 | 3.016,28 | 3.167,09 | 3.325,45 | 3.491,72 | 3.666,31 | 3.849,62 | 4.042,10 | 4.244,21 | 4.456,42 | 4.679,24
 
 ”ANEXO VIII
 
@@ -415,5 +415,5 @@ Tabela de vencimentos e salários-base do cargo de Advogado Público Autárquico
 
 <table> <tbody> <tr> <td rowspan="2">   <p>CARGO</p> </td> <td>   <p>TABELA DE VENCIMENTOS-BASE - 30 HORAS SEMANAIS (Valores em R$)</p> </td> </tr> <tr> <td>   <p>NÍVEL</p> </td> </tr> </tbody> </table>
 
-123456789101112131415ADVOGADO PÚBLICO AUTÁRQUICO7.093,057.447,707.820,088.211,098.621,649.052,739.505,369.980,6310.479,6611.003,6411.553,8312.131,5212.738,0913.375,0014.043,75
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | ADVOGADO PÚBLICO AUTÁRQUICO | 7.093,05 | 7.447,70 | 7.820,08 | 8.211,09 | 8.621,64 | 9.052,73 | 9.505,36 | 9.980,63 | 10.479,66 | 11.003,64 | 11.553,83 | 12.131,52 | 12.738,09 | 13.375,00 | 14.043,75
 

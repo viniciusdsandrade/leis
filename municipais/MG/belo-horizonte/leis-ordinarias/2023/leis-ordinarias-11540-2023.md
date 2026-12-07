@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11540-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11540/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0ee650c01a0f486ade100d5"
 sha256_fonte: "20c781f5d0dca4a5f2d7ec3a9fc5c51173081a5aa5245b6f11cbade47a8c78cb"
-sha256_texto: "feeb28d3ecb6e1057ea9be8a6930ab606c573f4985b168d156ffdcf7099cb17d"
+sha256_texto: "d6e6c8e6d3de03267118eb0d4d9b7fb3e481955ae6b41743d7903148edd0242f"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -347,7 +347,7 @@ Tabela de vencimento-base dos servidores públicos efetivos integrantes do quadr
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGOS</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-123456789101112131415TÉCNICO DE NÍVEL MÉDIO2.355,592.473,372.597,032.726,892.863,233.006,393.156,713.314,553.480,273.654,293.837,004.028,854.230,304.441,814.663,90TÉCNICO CULTURAL DE NÍVEL MÉDIO2.715,082.850,842.993,383.143,053.300,203.465,213.638,473.820,394.011,414.211,984.422,584.643,714.875,905.119,695.375,68
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | TÉCNICO DE NÍVEL MÉDIO | 2.355,59 | 2.473,37 | 2.597,03 | 2.726,89 | 2.863,23 | 3.006,39 | 3.156,71 | 3.314,55 | 3.480,27 | 3.654,29 | 3.837,00 | 4.028,85 | 4.230,30 | 4.441,81 | 4.663,90 | | TÉCNICO CULTURAL DE NÍVEL MÉDIO | 2.715,08 | 2.850,84 | 2.993,38 | 3.143,05 | 3.300,20 | 3.465,21 | 3.638,47 | 3.820,39 | 4.011,41 | 4.211,98 | 4.422,58 | 4.643,71 | 4.875,90 | 5.119,69 | 5.375,68
 
 ## ANEXO III
 
@@ -359,9 +359,9 @@ Tabela de vencimentos-base dos servidores públicos efetivos integrantes do quad
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGOS</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE (Valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-123456789101112131415161718TÉCNICO DE NÍVEL MÉDIO2.900,003.045,003.197,253.357,113.524,973.701,223.886,284.080,594.284,624.498,854.723,794.959,985.207,985.468,385.741,806.028,896.330,346.646,85
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | | TÉCNICO DE NÍVEL MÉDIO | 2.900,00 | 3.045,00 | 3.197,25 | 3.357,11 | 3.524,97 | 3.701,22 | 3.886,28 | 4.080,59 | 4.284,62 | 4.498,85 | 4.723,79 | 4.959,98 | 5.207,98 | 5.468,38 | 5.741,80 | 6.028,89 | 6.330,34 | 6.646,85
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CLASSES</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE TÉCNICO CULTURAL (Valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-12345678910111213141516A4.000,004.200,004.410,004.630,504.862,035.105,135.360,385.628,405.909,826.205,316.515,586.841,367.183,437.542,607.919,738.315,71T3.006,463.156,793.314,623.480,363.654,373.837,094.028,954.230,394.441,914.664,014.897,215.142,075.399,175.669,135.952,596.250,22***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 106 com redação no art. 124)***
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | A | 4.000,00 | 4.200,00 | 4.410,00 | 4.630,50 | 4.862,03 | 5.105,13 | 5.360,38 | 5.628,40 | 5.909,82 | 6.205,31 | 6.515,58 | 6.841,36 | 7.183,43 | 7.542,60 | 7.919,73 | 8.315,71 | | T | 3.006,46 | 3.156,79 | 3.314,62 | 3.480,36 | 3.654,37 | 3.837,09 | 4.028,95 | 4.230,39 | 4.441,91 | 4.664,01 | 4.897,21 | 5.142,07 | 5.399,17 | 5.669,13 | 5.952,59 | 6.250,22 | | ***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 106 com redação no art. 124)***
 

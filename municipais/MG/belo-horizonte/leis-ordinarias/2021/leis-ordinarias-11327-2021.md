@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11327-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11327/2021"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e5c7cd8400f6"
 sha256_fonte: "e9cc1f062ee1dfe28eecf01af74ca8a1d711882d826ad28ae9e7a4991937b0cc"
-sha256_texto: "0e3a9725ba20cdc2dd1c8331b9c92c5a406c8b654f3aeb9c96e5a6f9dda56d09"
+sha256_texto: "d407515dda0ec5a9c479fc58f317e0457b10a6467feddabd1635a79399034345"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -169,7 +169,7 @@ TABELA DE SALÁRIO-BASE DOS EMPREGOS PÚBLICOS DE AGENTE COMUNITÁRIO DE SAÚDE 
 
 <table>   <tbody>     <tr>       <td>         <p>TABELA SALÁRIO-BASE - 40 HORAS SEMANAIS</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-123456789101112131415AGENTE COMUNITÁRIO DE SAÚDE1.550,001.627,501.708,881.794,321.884,031.978,242.077,152.181,012.290,062.404,562.524,792.651,032.783.582.922,763.068,89AGENTE DE COMBATE A ENDEMIAS1.550,001.627,501.708,881.794,321.884,031.978,242.077,152.181,012.290,062.404,562.524,792.651,032.783,582.922,763.068,89AGENTE DE COMBATE A ENDEMIAS II1.792,841.882,481.976,812.075,442.179,212.288,172.402,582.522,712.648,842.781,282.920,353.066,363.219,683.380,673.549,70”.
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | AGENTE COMUNITÁRIO DE SAÚDE | 1.550,00 | 1.627,50 | 1.708,88 | 1.794,32 | 1.884,03 | 1.978,24 | 2.077,15 | 2.181,01 | 2.290,06 | 2.404,56 | 2.524,79 | 2.651,03 | 2.783.58 | 2.922,76 | 3.068,89 | | AGENTE DE COMBATE A ENDEMIAS | 1.550,00 | 1.627,50 | 1.708,88 | 1.794,32 | 1.884,03 | 1.978,24 | 2.077,15 | 2.181,01 | 2.290,06 | 2.404,56 | 2.524,79 | 2.651,03 | 2.783,58 | 2.922,76 | 3.068,89 | | AGENTE DE COMBATE A ENDEMIAS II | 1.792,84 | 1.882,48 | 1.976,81 | 2.075,44 | 2.179,21 | 2.288,17 | 2.402,58 | 2.522,71 | 2.648,84 | 2.781,28 | 2.920,35 | 3.066,36 | 3.219,68 | 3.380,67 | 3.549,70 | | ”.
 
 ***Anexo único promulgado em 8/2/2022 e publicado em 9/2/2022***
 

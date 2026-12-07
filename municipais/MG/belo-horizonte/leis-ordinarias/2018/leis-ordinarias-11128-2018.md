@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11128.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11128/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7664c73e4c0165c388bc5a025e"
 sha256_fonte: "abe6979daf5fc7ff6e78aad20777a87e40fbf07c4fd5f3e954883c052e71732b"
-sha256_texto: "89551e92e9f433cc2e3401fa68ef5591cdbf2096a2ba5da0a9b1ba49d1af9e64"
+sha256_texto: "11b0ffca0940ad95195b56384440d96205db293a9737a1b9b88350de29cd7898"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -27,13 +27,13 @@ O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 1º** - A linha referente ao código CNAE 2.0 de número 111350200, constante do Anexo XII da Lei nº 9.959, de 20 de julho de 2010, passa a ter a seguinte redação:
 
-Código CNAE 2.0Descrição das atividades principaisMEIReper-cussão Negati-vaMedi-da Miti-gado-raAtividadesGru-po IGru-po II
+Código CNAE 2.0 | Descrição das atividades principais | MEI | Reper-cussão Negati-va | Medi-da Miti-gado-ra | Atividades | Gru-po I | Gru-po II
 
 Gru-po III
 
-Gru-po IVRe-per-cus-são Nega-tivaMe-didas Miti-gado-rasAL-TO RIS-CO111350200Fabricação de malte, cervejas e chopes
+Gru-po IV | Re-per-cus-são Nega-tiva | Me-didas Miti-gado-ras | AL-TO RIS-CO | | 111350200 | Fabricação de malte, cervejas e chopes
 
-Bebi-dasárea&lt;=720•5,6f,gárea>720•2,5,6b,f,g
+Bebi-das | área&lt;=720 | | • | | | 5,6 | f,g | | | | | | | | | área>720 | | | • | | 2,5,6 | b,f,g
 
 Belo Horizonte, 6 de setembro de 2018.
 

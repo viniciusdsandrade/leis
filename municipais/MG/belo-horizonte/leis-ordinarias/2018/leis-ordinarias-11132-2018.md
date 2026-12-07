@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11132-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11132/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a4a415a5201d6"
 sha256_fonte: "f29c2fd7af1534458ec1711d85881c26d9b2a52fc93156e864ae800b1d71a513"
-sha256_texto: "1d92bb6c4a03ad0e80200ba06656969aa6c9edacf07b7b80ee58784f911091fa"
+sha256_texto: "bec7dfade4e39e7e0bc0b2f9ba4235d0e5fa028845e993f37d1b6fe3101a850b"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -389,7 +389,7 @@ Tabela de Vencimentos do Cargo de Bibliotecário Escolar
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGO</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE (valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-12345678910111213141516BIBLIOTECÁRIO ESCOLARClasse Pleno30 horas3.440,393.612,413.793,033.982,684.181,824.390,914.610,454.840,985.083,035.337,185.604,045.884,246.178,456.487,376.811,747.152,3340 horas4.587,194.816,555.057,385.310,255.575,765.854,556.147,276.454,646.777,377.116,247.472,057.845,658.237,938.649,839.082,329.536,44Classe Sênior30 horas4.568,724.797,155.037,015.288,865.553,305.830,976.122,526.428,646.750,087.087,587.441,967.814,068.204,768.615,009.045,759.498,0440 horas6.091,636.396,216.716,027.051,827.404,417.774,638.163,368.571,539.000,119.450,119.922,6210.418,7510.939,6911.486,6712.061,0012.664,05 ***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 57 com vigência no art. 124)***
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | BIBLIOTECÁRIO ESCOLAR | Classe Pleno | 30 horas | 3.440,39 | 3.612,41 | 3.793,03 | 3.982,68 | 4.181,82 | 4.390,91 | 4.610,45 | 4.840,98 | 5.083,03 | 5.337,18 | 5.604,04 | 5.884,24 | 6.178,45 | 6.487,37 | 6.811,74 | 7.152,33 | | | | 40 horas | 4.587,19 | 4.816,55 | 5.057,38 | 5.310,25 | 5.575,76 | 5.854,55 | 6.147,27 | 6.454,64 | 6.777,37 | 7.116,24 | 7.472,05 | 7.845,65 | 8.237,93 | 8.649,83 | 9.082,32 | 9.536,44 | | | Classe Sênior | 30 horas | 4.568,72 | 4.797,15 | 5.037,01 | 5.288,86 | 5.553,30 | 5.830,97 | 6.122,52 | 6.428,64 | 6.750,08 | 7.087,58 | 7.441,96 | 7.814,06 | 8.204,76 | 8.615,00 | 9.045,75 | 9.498,04 | | | | 40 horas | 6.091,63 | 6.396,21 | 6.716,02 | 7.051,82 | 7.404,41 | 7.774,63 | 8.163,36 | 8.571,53 | 9.000,11 | 9.450,11 | 9.922,62 | 10.418,75 | 10.939,69 | 11.486,67 | 12.061,00 | 12.664,05 | | ***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 57 com vigência no art. 124)***
 
 ## ANEXO II
 
@@ -399,7 +399,7 @@ Tabela de Vencimentos do Cargo de Assistente Administrativo Educacional
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGOS</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS-BASE (valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
 
-12345678910111213141516ASSISTENTE ADMINISTRATIVO EDUCACIONAL 30h2.054,102.156,812.264,652.377,882.496,782.621,622.752,702.890,333.034,853.186,593.345,923.513,223.688,883.873,324.066,994.270,34ASSISTENTE ADMINISTRATIVO EDUCACIONAL 40h2.738,812.875,753.019,543.170,513.329,043.495,493.670,273.853,784.046,474.248,794.461,234.684,294.918,515.164,435.422,665.693,79***Anexo II com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 57 com vigência no art. 124)***
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | ASSISTENTE ADMINISTRATIVO EDUCACIONAL 30h | 2.054,10 | 2.156,81 | 2.264,65 | 2.377,88 | 2.496,78 | 2.621,62 | 2.752,70 | 2.890,33 | 3.034,85 | 3.186,59 | 3.345,92 | 3.513,22 | 3.688,88 | 3.873,32 | 4.066,99 | 4.270,34 | | ASSISTENTE ADMINISTRATIVO EDUCACIONAL 40h | 2.738,81 | 2.875,75 | 3.019,54 | 3.170,51 | 3.329,04 | 3.495,49 | 3.670,27 | 3.853,78 | 4.046,47 | 4.248,79 | 4.461,23 | 4.684,29 | 4.918,51 | 5.164,43 | 5.422,66 | 5.693,79 | | ***Anexo II com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 57 com vigência no art. 124)***
 
 ## ANEXO III
 
