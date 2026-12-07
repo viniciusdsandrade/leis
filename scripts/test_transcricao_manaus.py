@@ -1,8 +1,9 @@
 """Testes do recorte da transcrição nos PDFs do SAPL de Manaus (baixar_organicas_sapl.paginas_da_transcricao).
 
 O PDF anexado traz a transcrição do ato pela Diretoria Legislativa, fechada pela nota "Este texto não substitui o
-publicado no DOM...", e depois as páginas do Diário Oficial, com os atos vizinhos. Os PDFs são montados aqui mesmo;
-os testes de PDF precisam do poppler-utils (pdftotext, pdfseparate e pdfunite).
+publicado no DOM...", e depois as páginas do Diário Oficial, com os atos vizinhos. O anexo do ato, quando há, vem
+depois da nota, ainda nas páginas da transcrição. Os PDFs são montados aqui mesmo; os testes de PDF precisam do
+poppler-utils (pdftotext, pdfseparate e pdfunite).
 """
 import sys
 import unittest
@@ -44,6 +45,22 @@ DIARIO = [
     "Art. 1.º Fica instituída a campanha permanente de valorização dos servidores públicos municipais.",
     "Art. 2.º Esta Lei entra em vigor na data de sua publicação.",
     "DOM | Edição 6437 | Página 2",
+]
+# o anexo que começa na página da nota (Lei 3.716/2026) e o que vem na página seguinte (Lei 3.605/2025)
+ANEXO_NA_PAGINA_DA_NOTA = TRANSCRICAO_2[:-1] + [
+    "ANEXO ÚNICO",
+    "QUADRO DE CARGOS EM COMISSÃO",
+    "CARGO SIMBOLOGIA QUANTIDADE",
+    "Secretário Municipal de Segurança Viária - 1",
+    "2",
+]
+ANEXO_NA_PAGINA_SEGUINTE = [
+    "DIRETORIA LEGISLATIVA",
+    "ANEXO I",
+    "QUADRO DE CARGO DE PROVIMENTO EM COMISSÃO",
+    "CARGO SIMBOLOGIA QUANTIDADE",
+    "Diretor-Presidente - 1",
+    "3",
 ]
 
 
@@ -122,6 +139,32 @@ class PaginasDaTranscricao(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "página 1 do PDF não abre com o cabeçalho"):
             sapl.paginas_da_transcricao([texto(pagina)])
 
+    def test_anexo_depois_da_nota_na_mesma_pagina(self):
+        paginas = [texto(TRANSCRICAO_1), texto(ANEXO_NA_PAGINA_DA_NOTA), texto(DIARIO)]
+        self.assertEqual(sapl.paginas_da_transcricao(paginas), 2)
+
+    def test_anexo_nas_paginas_seguintes_da_transcricao(self):
+        paginas = [texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(ANEXO_NA_PAGINA_SEGUINTE), texto(DIARIO)]
+        self.assertEqual(sapl.paginas_da_transcricao(paginas), 3)
+
+    def test_titulo_de_anexo_depois_de_outro_titulo(self):
+        # Lei 3.665/2026: o "GRUPO I" e o título da tabela vêm antes do "ANEXO II"
+        pagina = TRANSCRICAO_2[:-1] + ["GRUPO I", "SUBSÍDIO DOS SERVIDORES DA SAÚDE", "ANEXO II", "TABELA FINANCEIRA",
+                                       "PADRÃO A B C", "1 2.673,34 2.836,13 3.327,63", "2"]
+        self.assertEqual(sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(pagina), texto(DIARIO)]), 2)
+
+    def test_texto_sem_titulo_de_anexo_nas_paginas_seguintes_retem(self):
+        outra = ["DIRETORIA LEGISLATIVA", "LEI N. 3.729, DE 16 DE NOVEMBRO DE 2026",
+                 "Art. 1.º Fica instituída a Semana Municipal do Ciclista.", "3"]
+        with self.assertRaisesRegex(RuntimeError, "texto depois da nota .*na página 2, sem título de anexo"):
+            sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(outra), texto(DIARIO)])
+
+    def test_pagina_da_transcricao_so_com_imagem_retem(self):
+        # LDO de 2027 (Lei 3.685/2026): os anexos digitalizados, com o cabeçalho e o número na camada de texto
+        so_imagem = ["DIRETORIA LEGISLATIVA", "3", "3"]
+        with self.assertRaisesRegex(RuntimeError, "página 3 da transcrição só com o cabeçalho e o número"):
+            sapl.paginas_da_transcricao([texto(TRANSCRICAO_1), texto(TRANSCRICAO_2), texto(so_imagem), texto(DIARIO)])
+
 
 class RecorteDoPdf(unittest.TestCase):
     def test_tira_as_paginas_do_diario(self):
@@ -140,6 +183,19 @@ class RecorteDoPdf(unittest.TestCase):
         self.assertEqual(len(sapl.textos_das_paginas(recorte)), 1)
         self.assertTrue(nota.startswith("transcrição da Câmara na primeira página do PDF anexado no SAPL; as 2 "
                                         "páginas seguintes, do Diário Oficial em que o ato saiu, ficaram fora"))
+
+    def test_recorte_leva_o_anexo_das_paginas_seguintes(self):
+        bruto = pdf([TRANSCRICAO_1, TRANSCRICAO_2, ANEXO_NA_PAGINA_SEGUINTE, DIARIO])
+        recorte, nota = sapl.recortar_transcricao(bruto)
+        paginas = sapl.textos_das_paginas(recorte)
+        self.assertEqual(len(paginas), 3)
+        self.assertIn("Diretor-Presidente", paginas[2])
+        self.assertTrue(nota.startswith("transcrição da Câmara nas 3 primeiras páginas do PDF anexado no SAPL; a "
+                                        "página seguinte, do Diário Oficial"))
+        corpo, motivo = sapl.corpo_de_fonte(recorte, "https://sapl.cmm.am.gov.br/media/lei.pdf")
+        self.assertIsNone(motivo)
+        self.assertIn("QUADRO DE CARGO DE PROVIMENTO EM COMISSÃO", corpo)
+        self.assertNotIn("3.727", corpo)
 
     def test_pdf_so_com_a_transcricao_passa_igual(self):
         bruto = pdf([TRANSCRICAO_1, TRANSCRICAO_2])
