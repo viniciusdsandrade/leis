@@ -5,7 +5,10 @@ import difflib
 import hashlib
 import fcntl
 import json
+import os
 import re
+import subprocess
+import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
 import sys
@@ -90,6 +93,78 @@ HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br"}
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
 # nº 17/2026; outros, a pauta ou a ata da sessão), e o número igual no começo do texto não basta para notar a troca.
 HOSTS_EPIGRAFE_PROPRIA = {"sapl.jarinu.sp.leg.br"}
+# SAPLs cujo PDF traz primeiro a transcrição do ato feita pela Câmara, fechada pela nota "Este texto não substitui o
+# publicado no DOM...", e depois as páginas do Diário Oficial em que o ato saiu, com os atos vizinhos nas colunas
+# (Manaus: o PDF da Lei 3.728/2026 traz, nas páginas do Diário, também a Lei 3.727). Só a transcrição vira texto.
+HOSTS_TRANSCRICAO_E_DIARIO = {"sapl.cmm.am.gov.br"}
+CABECALHO_TRANSCRICAO = re.compile(r"(?i)(?:câmara municipal de manaus|diretoria legislativa)"
+                                   r"(?:\s+(?:câmara municipal de manaus|diretoria legislativa))?")
+# "Ester texto não substitui..." aparece assim em decretos de 2026
+FECHO_TRANSCRICAO = re.compile(r"(?i)\bEster? texto não substitui o publicado\b")
+
+
+def paginas_da_transcricao(paginas):
+    """Quantas páginas, a partir da primeira, são a transcrição do ato: até a que traz a nota de fecho.
+
+    `paginas`: o texto de cada página (pdftotext -layout). Toda página da transcrição abre com o cabeçalho da
+    Diretoria Legislativa ou da Câmara Municipal de Manaus, e depois da nota só cabe o número da página. Sem a nota,
+    o PDF inteiro é a transcrição se todas as páginas abrirem com o cabeçalho. Fora disso, RuntimeError: não há como
+    saber onde termina o ato."""
+    for i, texto in enumerate(paginas, 1):
+        linhas = [" ".join(linha.split()) for linha in texto.splitlines() if linha.strip()]
+        if not linhas:
+            raise RuntimeError(f"página {i} do PDF sem camada de texto antes da nota que fecha a transcrição; "
+                               "conferir onde termina o ato")
+        if not CABECALHO_TRANSCRICAO.fullmatch(linhas[0]):
+            raise RuntimeError(f"página {i} do PDF não abre com o cabeçalho da transcrição da Câmara antes da nota "
+                               "que a fecha; conferir onde termina o ato")
+        fecho = FECHO_TRANSCRICAO.search(texto)
+        if fecho:
+            depois = texto[fecho.end():].split("\n", 1)[1:]
+            if depois and re.sub(r"[\s\d]", "", depois[0]):
+                raise RuntimeError(f"texto depois da nota que fecha a transcrição, na página {i}; conferir o recorte")
+            return i
+    return len(paginas)
+
+
+def textos_das_paginas(bruto):
+    """Texto de cada página do PDF, pelo pdftotext -layout, o mesmo modo do conversor do acervo."""
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, "a.pdf")
+        Path(pdf).write_bytes(bruto)
+        r = subprocess.run(["pdftotext", "-q", "-layout", "-enc", "UTF-8", pdf, "-"], capture_output=True, timeout=300)
+    if r.returncode:
+        raise RuntimeError("o pdftotext não leu o PDF página a página")
+    return r.stdout.decode("utf-8", "replace").split("\f")[:-1]
+
+
+def primeiras_paginas_do_pdf(bruto, n):
+    """O PDF só com as n primeiras páginas, pelo pdfseparate e pelo pdfunite do poppler."""
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, "a.pdf")
+        Path(pdf).write_bytes(bruto)
+        subprocess.run(["pdfseparate", "-f", "1", "-l", str(n), pdf, os.path.join(tmp, "p%d.pdf")],
+                       check=True, capture_output=True, timeout=300)
+        partes = [os.path.join(tmp, f"p{i}.pdf") for i in range(1, n + 1)]
+        if n == 1:
+            return Path(partes[0]).read_bytes()
+        saida = os.path.join(tmp, "recorte.pdf")
+        subprocess.run(["pdfunite", *partes, saida], check=True, capture_output=True, timeout=300)
+        return Path(saida).read_bytes()
+
+
+def recortar_transcricao(bruto):
+    """(PDF, nota): o PDF reduzido às páginas da transcrição e a nota para o versao_texto; sem recorte, (bruto, None)."""
+    paginas = textos_das_paginas(bruto)
+    k = paginas_da_transcricao(paginas)
+    resto = len(paginas) - k
+    if resto <= 0:
+        return bruto, None
+    nota = ("transcrição da Câmara " + ("na primeira página" if k == 1 else f"nas {k} primeiras páginas")
+            + " do PDF anexado no SAPL; " + ("a página seguinte" if resto == 1 else f"as {resto} páginas seguintes")
+            + ", do Diário Oficial em que o ato saiu, " + ("ficou" if resto == 1 else "ficaram")
+            + " fora do texto; o PDF inteiro está em fonte_texto")
+    return primeiras_paginas_do_pdf(bruto, k), nota
 
 
 def ficha_importada_com_data_provisoria(norma):
@@ -754,10 +829,13 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             if retencao:
                                 raise RuntimeError("fonte retida para revisão de integralidade: " + retencao)
                             livro_de_leis = host == "sapl.campinas.sp.leg.br" and 0 < ano_norma <= 1948
-                            corpo, motivo = corpo_de_fonte(b, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC)
+                            b_texto, nota_recorte = b, None
+                            if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
+                                b_texto, nota_recorte = recortar_transcricao(b)
+                            corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC)
                             if motivo:
                                 raise RuntimeError(motivo)
-                            notas_texto = []
+                            notas_texto = [nota_recorte] if nota_recorte else []
                             if host == "sapl.campinas.sp.leg.br":
                                 corpo, notas_texto = limpar_carimbo_campinas(corpo)
                                 if pagina_do_diario_oficial_campinas(corpo):

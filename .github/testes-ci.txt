@@ -132,4 +132,5 @@ estados/test_vigencia_coletores.py
 estados/test_visuais_fonte.py
 estados/test_word_fiel.py
 test_carimbo_1doc.py
+test_transcricao_manaus.py
 test_indice_promulgacoes.py
