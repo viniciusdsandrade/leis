@@ -82,11 +82,12 @@ def ler_robots(host, esquema="https"):
 class RedeConformeRobots:
     """Pedidos HTTP que seguem o robots.txt de cada host, lido antes do primeiro pedido a ele. O caminho vedado não é
     pedido, e o Crawl-delay, quando é mais lento que `rps`, vira o ritmo do host. O coletor que monta o próprio pedido
-    usa `limite` e `headers`, que são do `host`, e chama `conferir(url)` antes de cada pedido."""
+    usa `limite` e `headers`, que são do `host`, e chama `conferir(url)` antes de cada pedido. Os `headers` dados aqui,
+    como o Referer que uma fonte exige, vão em todo pedido aos hosts, somados aos da Rede; o do robots.txt vai sem eles."""
 
-    def __init__(self, rps, host=None, agente=PRODUTO):
-        self.rps, self.host, self.agente = rps, host, agente
-        self.headers = Rede(rps=rps).headers
+    def __init__(self, rps, host=None, agente=PRODUTO, headers=None):
+        self.rps, self.host, self.agente, self._extras = rps, host, agente, headers
+        self.headers = Rede(rps=rps, headers=headers).headers
         self._hosts, self._trava = {}, threading.Lock()
 
     def _do_host(self, host, esquema="https"):
@@ -98,7 +99,7 @@ class RedeConformeRobots:
                     self._hosts[host] = RuntimeError(f"robots.txt de {host} ilegível; nada se pede ao host: {e}")
                 else:
                     ritmo = min(self.rps, 1 / atraso) if atraso else self.rps
-                    rede = Rede(rps=ritmo)
+                    rede = Rede(rps=ritmo, headers=self._extras)
                     rede.limite.esperar()  # o pedido do robots.txt conta no ritmo do host
                     if ritmo < self.rps:
                         print(f"[{host}] o robots.txt pede {atraso:g} s entre pedidos: {ritmo:.3g} req/s", flush=True)

@@ -1,10 +1,13 @@
-"""Parse da ficha SIL (proxy Drupal) e catálogo explícito de BH — sem rede."""
+"""Parse da ficha SIL (proxy Drupal), catálogo explícito de BH e a rede conforme ao robots.txt — sem rede."""
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gzip
+import cmbh_sil
+from robots_txt import RedeConformeRobots
 from cmbh_sil import (ANEXOS_PLANO_DIRETOR, EMENDAS, anos_candidatos, binario_oficial,
                       cache_anexo, data_iso_br, data_por_extenso, decodificar_resposta,
                       doc_principal, docx_para_md, identidade_lei, numero_br, parse_pesquisa,
@@ -85,6 +88,76 @@ class CmbhSil(unittest.TestCase):
         self.assertIsNone(motivo)
         self.assertIn("Art. 1º", corpo)
         self.assertIn("11.886", corpo)
+
+
+class RedeDoSil(unittest.TestCase):
+    """A rede segue o robots.txt da Câmara, e a consulta confere o pesquisar.php antes de pedir."""
+
+    # Trecho do robots.txt de www.cmbh.mg.gov.br conferido em 6/12/2026.
+    ROBOTS = "User-agent: *\nCrawl-delay: 10\nDisallow: /includes/\nDisallow: /modules/\nDisallow: /search/\n"
+    VAZIO = b"<h1>Resultados da pesquisa:</h1>Nenhum resultado encontrado."
+
+    def test_rede_padrao_segue_o_robots_com_o_referer(self):
+        rede = cmbh_sil.rede_padrao()
+        self.assertIsInstance(rede, RedeConformeRobots)
+        self.assertEqual(rede.host, "www.cmbh.mg.gov.br")
+        self.assertEqual(rede.headers["Referer"], cmbh_sil.CATALOGO_PAGINA)
+
+    def test_crawl_delay_da_camara_vira_o_ritmo_da_consulta(self):
+        with patch("robots_txt.ler_robots", return_value=self.ROBOTS), patch("builtins.print"):
+            rede = cmbh_sil.rede_padrao()
+            rede.conferir(cmbh_sil.PESQUISAR)  # /modules/ só é vedado na raiz
+            self.assertAlmostEqual(rede.limite.intervalo, 10)
+            with self.assertRaisesRegex(RuntimeError, "veda /modules/"):
+                rede.conferir("https://www.cmbh.mg.gov.br/modules/x")
+
+    def test_consulta_confere_o_robots_e_espera_o_ritmo_antes_do_pedido(self):
+        eventos = []
+
+        class Rede:
+            headers = {"User-Agent": "teste", "Referer": cmbh_sil.CATALOGO_PAGINA}
+            limite = property(lambda self: self)
+
+            def conferir(self, url):
+                eventos.append(("conferir", url))
+
+            def esperar(self):
+                eventos.append(("esperar",))
+
+        class Resposta:
+            headers = {}
+
+            def read(self):
+                return RedeDoSil.VAZIO
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+        def abrir(req, timeout):
+            eventos.append(("pedido", req.full_url, req.get_header("Referer")))
+            return Resposta()
+
+        with patch.object(cmbh_sil, "urlopen", abrir):
+            self.assertIsNone(cmbh_sil.pesquisar(Rede(), cmbh_sil.TIPO_LEI, 12195, 2026))
+        self.assertEqual(eventos, [("conferir", cmbh_sil.PESQUISAR), ("esperar",),
+                                   ("pedido", cmbh_sil.PESQUISAR, cmbh_sil.CATALOGO_PAGINA)])
+
+    def test_consulta_vedada_nao_e_pedida_nem_repetida(self):
+        class Vedada:
+            headers = {}
+
+            def conferir(self, url):
+                raise RuntimeError("o robots.txt de www.cmbh.mg.gov.br veda " + url)
+
+        pedidos = []
+        with patch.object(cmbh_sil, "urlopen", lambda *a, **k: pedidos.append(a)), \
+                patch.object(cmbh_sil.time, "sleep") as dormir, self.assertRaisesRegex(RuntimeError, "veda"):
+            cmbh_sil.pesquisar(Vedada(), cmbh_sil.TIPO_LEI, 12185, 2026)
+        self.assertEqual(pedidos, [])
+        dormir.assert_not_called()
 
 
 if __name__ == "__main__":

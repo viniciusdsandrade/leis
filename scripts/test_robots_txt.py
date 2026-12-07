@@ -63,7 +63,7 @@ class RedeFalsa:
 
     def __init__(self, rps=3, headers=None):
         self.rps = rps
-        self.headers = {"User-Agent": "teste"}
+        self.headers = {"User-Agent": "teste", **(headers or {})}
         self.limite = self
         self.esperas = 0
         RedeFalsa.criadas.append(self)
@@ -128,6 +128,15 @@ class RedeConformeRobots(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             rede.conferir("https://sapl.al.am.leg.br/materia/docacessorio/zip/9")
         self.assertEqual(rede.headers, {"User-Agent": "teste"})
+
+    def test_headers_vao_nos_pedidos_ao_host(self):
+        rede = robots_txt.RedeConformeRobots(rps=1, host="sapl.al.am.leg.br", headers={"Referer": "https://exemplo/"})
+        self.assertEqual(rede.headers, {"User-Agent": "teste", "Referer": "https://exemplo/"})
+        with patch("builtins.print"):
+            do_host = rede.conferir("https://sapl.al.am.leg.br/api/x")
+        self.assertEqual(do_host.headers["Referer"], "https://exemplo/")
+        self.assertAlmostEqual(do_host.rps, 1 / 60)
+        self.assertEqual(rede.get("https://sapl.al.am.leg.br/api/x"), (200, b"{}", "application/json"))
 
 
 if __name__ == "__main__":

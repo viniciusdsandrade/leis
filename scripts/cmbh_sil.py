@@ -8,6 +8,12 @@ cmbhsildownload, o mesmo caminho da Lei Orgânica no PR #23.
 Catálogo explícito: números, datas e `idDocDaNorma` vieram da ficha SIL, não
 de URL inventada. Anexos do Plano Diretor são binários da mesma norma — não
 contam como leis novas. Belo Horizonte não publica tipo Lei Complementar.
+
+O robots.txt de www.cmbh.mg.gov.br pede `Crawl-delay: 10` a todo robô e veda
+`/modules/` só na raiz, o que não alcança o `pesquisar.php` (conferido em
+6/12/2026); o cmbhsildownload não tem robots.txt. Os pedidos passam pelo
+`RedeConformeRobots`: a consulta vai a 1 pedido a cada 10 s, e o download, a até
+3 por segundo. Até então a consulta ia a 3 pedidos por segundo.
 """
 import argparse
 import datetime as dt
@@ -24,7 +30,8 @@ import urllib.parse
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import Rede, normalizar_chave, slugify, yaml_str
+from comum import normalizar_chave, slugify, yaml_str
+from robots_txt import RedeConformeRobots
 
 RAIZ = Path(__file__).resolve().parent.parent
 PESQUISAR = "https://www.cmbh.mg.gov.br/sites/all/modules/consulta_normas/pesquisar.php"
@@ -582,6 +589,13 @@ ANEXOS_PLANO_DIRETOR = [
 ]
 
 
+def rede_padrao():
+    """A rede do SIL: segue o robots.txt de cada host e leva em todo pedido o Referer da página de pesquisa, que o SIL
+    exige. O `limite` e os `headers` são os do host da consulta."""
+    return RedeConformeRobots(rps=3, host=urllib.parse.urlsplit(PESQUISAR).hostname,
+                              headers={"Referer": CATALOGO_PAGINA})
+
+
 def url_download(id_doc):
     return DOWNLOAD + "?idDocDaNorma=" + id_doc
 
@@ -663,6 +677,7 @@ def decodificar_resposta(bruto, content_encoding=""):
 
 
 def pesquisar(rede, tipo, numero, ano):
+    rede.conferir(PESQUISAR)  # robots.txt que veda a consulta, ou que não pode ser lido, levanta aqui, antes do pedido
     body = urllib.parse.urlencode(campos_pesquisa(tipo, numero, ano)).encode()
     req_headers = {**rede.headers, "Content-Type": "application/x-www-form-urlencoded",
                    "Referer": CATALOGO_PAGINA}
@@ -860,7 +875,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
     ritmo_path = pasta_fonte / "_ritmo.json"
-    rede = rede or Rede(rps=3, headers={"Referer": CATALOGO_PAGINA})
+    rede = rede or rede_padrao()
 
     if inicio is not None:
         ultimo_n = int(inicio)
@@ -1053,7 +1068,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
     ritmo = {
         "metodo": ("nº a nº via pesquisar.php (buscaViaUrl=1, gzip descomprimido); "
                    "consulta só por ano/assunto do SIL devolve lista vazia"),
-        "rps": 3,
+        "rps": round(1 / rede.limite.intervalo, 3),  # o da consulta, com o Crawl-delay do robots.txt
         "janela": [ano_min, ano_max],
         "ancora": {"numero": ancora, "ano": a0, "promulgacao": f0.get("promulgacao")},
         "ultimo_numero": ultimo_n,
@@ -1097,7 +1112,7 @@ def materializar_emendas(rede=None):
     slug = normalizar_chave(municipio["nome"]).replace(" ", "-")
     pasta = RAIZ / "municipais/_fonte/capitais" / slug / "emendas-lei-organica"
     pasta.mkdir(parents=True, exist_ok=True)
-    rede = rede or Rede(rps=3, headers={"Referer": CATALOGO_PAGINA})
+    rede = rede or rede_padrao()
     gravados = pulados = 0
     for numero, ano, data, publicacao, id_doc, arquivo, ementa in EMENDAS:
         slug_md = f"emendas-lei-organica-{numero}-{ano}"
