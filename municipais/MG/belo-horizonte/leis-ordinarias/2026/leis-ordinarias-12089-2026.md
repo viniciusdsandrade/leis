@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12089.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12089/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019fad6e44d3015e"
 sha256_fonte: "87847a4a02568336d1f8a37b34de8bdf721ea60ad4de6cceec6e2798e52614f7"
-sha256_texto: "a48f97c8e805feaaf27b4cfc7945261400b6c0240f58cf8b01160eead05f593e"
+sha256_texto: "e50287751ca9e666874cce5159c0f4ecf9361284116591e197ee0fdfa6d31c72"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.089, de 28 de julho de 2026
 
-LEI Nº 12.089, DE 28 DE JULHO DE 2026
+**LEI Nº 12.089, DE 28 DE JULHO DE 2026**
 
-Dá o nome de Priscila Mundim à Rua 2469, no Bairro Jardim Vitória.
+**Dá o nome de Priscila Mundim à Rua 2469, no Bairro Jardim Vitória.**
 
 O povo do município de Belo Horizonte por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte por seus representantes, decreta e eu san
 
 Belo Horizonte, 28 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 746/26, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 746/26, de autoria do vereador Neném da Farmácia)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11986.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11986/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d2a25345000b5"
 sha256_fonte: "ea8e68eb1758faf3ad8c30ba5e91ddf1b2bac1b7e7c357f1fcd159665caf2300"
-sha256_texto: "5747f3e0b4991d6e935942564ee35b78311d05fb3a46171dac42cd58a79d88aa"
+sha256_texto: "d400d96f0a3b5a404c0a0a00b46fa72f27f2db506d2d26bc026c4e7db46e3ef9"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.986, de 25 de março de 2026
 
-LEI Nº 11.986, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.986, DE 25 DE MARÇO DE 2026**
 
-Regulamenta o serviço de transporte remunerado privado individual de passageiros em motocicleta intermediado por empresa operadora de aplicativo.
+**Regulamenta o serviço de transporte remunerado privado individual de passageiros em motocicleta intermediado por empresa operadora de aplicativo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -77,7 +77,11 @@ f) esteja coberto por seguro contra Acidentes Pessoais a Passageiros - APP - e p
 
 g) mantenha a motocicleta com a revisão em dia;
 
-h) utilize Equipamentos de Proteção Individual - EPIs - adequados, que, nos termos da regulamentação do Conselho Nacional de Trânsito - Contran, devem incluir: 1 - capacete de segurança; 2 - colete de segurança dotado de dispositivos retrorrefletivos;
+h) utilize Equipamentos de Proteção Individual - EPIs - adequados, que, nos termos da regulamentação do Conselho Nacional de Trânsito - Contran, devem incluir:
+
+1 - capacete de segurança;
+
+2 - colete de segurança dotado de dispositivos retrorrefletivos;
 
 i) utilize dispositivos de segurança obrigatórios, como aparador de linha fixado no guidão do veículo;
 
@@ -99,7 +103,19 @@ c) ofereça curso de pilotagem segura;
 
 d) disponibilize ao usuário, antes da primeira corrida, instruções de segurança;
 
-e) implemente pontos de apoio para motociclista em áreas estratégicas, dotados de infraestrutura mínima, incluindo: 1 - área de estacionamento seguro; 2 - banheiro público; 3 - área de descanso; 4 - iluminação adequada; 5 - câmeras de vigilância; 6 - serviços básicos, como água potável e wi-fi;
+e) implemente pontos de apoio para motociclista em áreas estratégicas, dotados de infraestrutura mínima, incluindo:
+
+1 - área de estacionamento seguro;
+
+2 - banheiro público;
+
+3 - área de descanso;
+
+4 - iluminação adequada;
+
+5 - câmeras de vigilância;
+
+6 - serviços básicos, como água potável e *wi-fi*;
 
 f) - pague os custos referentes ao seguro contra APP do motorista cadastrado na plataforma e do usuário.
 
@@ -167,7 +183,9 @@ V - cassação da autorização da empresa.
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 19/25, de autoria do vereador Pablo Almeida)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 19/25, de autoria do vereador Pablo Almeida)*
 

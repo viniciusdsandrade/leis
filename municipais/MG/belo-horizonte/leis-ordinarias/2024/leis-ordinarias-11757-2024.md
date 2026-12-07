@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11757.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11757/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769234fd170192521806b30083"
 sha256_fonte: "a03de23e570890196221805e0c762cfdbe29ca2ef193e6106b23deda5fab466a"
-sha256_texto: "7d5b4d36fd378ae5d68d24134dfb4af56ac91fad9f05e3902a8e0356483f6813"
+sha256_texto: "d9c8cbb0943ce44cad485212e69e9a4302fd2cb0602aa19d909d147a30d3984b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.757, de 2 de outubro de 2024
 
-LEI Nº 11.757, DE 2 DE OUTUBRO DE 2024
+**LEI Nº 11.757, DE 2 DE OUTUBRO DE 2024**
 
-Torna obrigatória a instalação de detectores de monóxido de carbono em imóvel comercial que seja destinado à locação e à hospedagem de pessoas e que utilize aparelhos aquecedores de água e calefatores a gás e lareiras.
+**Torna obrigatória a instalação de detectores de monóxido de carbono em imóvel comercial que seja destinado à locação e à hospedagem de pessoas e que utilize aparelhos aquecedores de água e calefatores a gás e lareiras.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É obrigatória a instalação de detectores de monóxido de carbono nos ambientes que apresentem o risco de inalação do gás em imóvel comercial que seja destinado à locação e à hospedagem de pessoas, tais como hotel, pousada, hostel e estalagens em geral, e que utilize aparelhos aquecedores de água e calefatores a gás e lareiras.
+**Art. 1º** - É obrigatória a instalação de detectores de monóxido de carbono nos ambientes que apresentem o risco de inalação do gás em imóvel comercial que seja destinado à locação e à hospedagem de pessoas, tais como hotel, pousada, *hostel* e estalagens em geral, e que utilize aparelhos aquecedores de água e calefatores a gás e lareiras.
 
-**Parágrafo único** - Para os fins desta lei, considera-se imóvel comercial aquele que tenha por objetivo a locação e a hospedagem de pessoas, tais como hotel, pousada, hostel, ou seja, estalagens em geral.
+**Parágrafo único** - Para os fins desta lei, considera-se imóvel comercial aquele que tenha por objetivo a locação e a hospedagem de pessoas, tais como hotel, pousada, *hostel*, ou seja, estalagens em geral.
 
 **Art. 2º** - A emissão ou renovação de alvará de funcionamento para os estabelecimentos de que trata o art. 1º desta lei está condicionada ao cumprimento do disposto nesta lei.
 
@@ -39,7 +39,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 2 de outubro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 664/23, de autoria do vereador Sérgio Fernando Pinho Tavares)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 664/23, de autoria do vereador Sérgio Fernando Pinho Tavares)*
 

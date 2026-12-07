@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11828.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11828/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769543c08e01957fb32ef4003d"
 sha256_fonte: "b82c2a49a70fd71d08189366b336215b876bd2430683cd1d54a5dafbf5a008ff"
-sha256_texto: "3bc2e0d42d351251bbc8d12e74f6d67985b35080abb12c50da90405751d6c2d1"
+sha256_texto: "0090c6394ffe887cada10258219383b5a76e3ff663da4e3ea7413ba0f7b639ab"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.828, de 7 de março de 2025
 
-LEI Nº 11.828, DE 7 DE MARÇO DE 2025
+**LEI Nº 11.828, DE 7 DE MARÇO DE 2025**
 
-Acrescenta os artigos 186-A, 186-B e 186-C à Lei nº 8.616/03, que “Contém o Código de Posturas do Município de Belo Horizonte”, e dá outras providências.
+**Acrescenta os artigos 186-A, 186-B e 186-C à Lei n**º **8.616/03, que “Contém o Código de Posturas do Município de Belo Horizonte”, e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ficam acrescentados à Lei nº 8.616, de 14 de julho de 2003, os seguintes arts. 186-A, 186-B e 186-C:
+**Art. 1º** - Ficam acrescentados à **Lei nº 8.616, de 14 de julho de 2003**, os seguintes **arts. 186-A, 186-B e 186-C**:
 
 “Art. 186-A - Ficam instituídas as Áreas de Promoção da Cidade, que contarão com regras especiais de ordenamento da paisagem urbana, aprovadas por lei específica, com os seguintes objetivos:
 
@@ -73,7 +73,7 @@ IV - ampliar a dinâmica de apropriação e uso dos espaços públicos no perío
 
 V - promover a modernização da paisagem da Praça Sete de Setembro, de modo harmônico com o processo histórico de ocupação da região, marcado pela presença de edificações de todas as épocas do desenvolvimento urbano do Município.
 
-**Art. 3º** - Fica autorizada na Área de Promoção da Cidade - Praça Sete de Setembro a instalação de engenhos de publicidade luminosos com tecnologia Light Emitting Diode - LED - de qualquer tipo previsto no art. 265 da Lei nº 8.616/03, inclusive animados, nas edificações existentes nas seguintes esquinas:
+**Art. 3º** - Fica autorizada na Área de Promoção da Cidade - Praça Sete de Setembro a instalação de engenhos de publicidade luminosos com tecnologia *Light Emitting Diode* - LED - de qualquer tipo previsto no art. 265 da Lei nº 8.616/03, inclusive animados, nas edificações existentes nas seguintes esquinas:
 
 I - Avenida Amazonas com Rua Rio de Janeiro, em ambos os lados da Avenida Afonso Pena;
 
@@ -101,7 +101,9 @@ IV - veicularão, sem ônus, no mínimo 1h (uma hora) diária de conteúdo a ser
 
 Belo Horizonte, 7 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 911/24, de autoria do vereador Wanderley Porto)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 911/24, de autoria do vereador Wanderley Porto)*
 

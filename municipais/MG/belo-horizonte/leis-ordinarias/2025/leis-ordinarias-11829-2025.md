@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11829.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11829/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769543c08e0195852cce12008c"
 sha256_fonte: "7f3ff8d655a9f0e11240b480e2d264861ea9f0cc3f244ee7acc95963669e3604"
-sha256_texto: "33888dfb8013837bd2b981c2fc90e73e8ba7f9bb288e9fe86a4f06490e0eb128"
+sha256_texto: "839e9aa38dd19c1400a2e6efe416db1b57b9e9398dcb523af6f45fb8dd463795"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.829, de 10 de março de 2025
 
-LEI Nº 11.829, DE 10 DE MARÇO DE 2025
+**LEI Nº 11.829, DE 10 DE MARÇO DE 2025**
 
-Institui os Conselhos Municipais do Cuidado e da Defesa da Pessoa Idosa e dá outras providências.
+**Institui os Conselhos Municipais do Cuidado e da Defesa da Pessoa Idosa e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DOS CONSELHOS MUNICIPAIS DO CUIDADO E DA DEFESA DA PESSOA IDOSA
+#### CAPÍTULO I — DOS CONSELHOS MUNICIPAIS DO CUIDADO E DA DEFESA DA PESSOA IDOSA
 
 **Art. 1º** - Ficam instituídos os Conselhos Municipais do Cuidado e da Defesa da Pessoa Idosa, órgãos permanentes e não jurisdicionais encarregados de zelar pelo cumprimento dos direitos e coibir a violência contra a pessoa idosa.
 
@@ -41,13 +41,13 @@ III - promover ações de divulgação, de formação e de capacitação sobre a
 
 IV - adotar ações direcionadas à identificação de situações de violência, em articulação com a rede de proteção social da pessoa idosa;
 
-V - encaminhar denúncias recebidas à autoridade policial ou ao Ministério Público, de acordo com suas respectivas competências, e atender a vítima idosa e seus familiares, provendo orientação acerca de seus direitos;
+V - encaminhar denúncias recebidas à autoridade policial ou ao Ministério Público, de acordo com suas respectivas competências, e atender a vítima idosa e seus familiares, provendo orientação acerca de seus direitos;
 
 VI - articular a discussão dos casos que envolvam situação de desproteção social da pessoa idosa e de seus cuidadores de forma intersetorial nas regiões administrativas.
 
 **Art. 3º** - Será instalada 1 (uma) unidade dos conselhos a que se refere esta lei por região administrativa do Município, que funcionará ininterruptamente, inclusive nos finais de semana e feriados.
 
-**Parágrafo único** - O Executivo disponibilizará estrutura física, suporte administrativo e logístico e assessoria técnica e jurídica a cada unidade a que se refere o caput deste artigo.
+**Parágrafo único** - O Executivo disponibilizará estrutura física, suporte administrativo e logístico e assessoria técnica e jurídica a cada unidade a que se refere o caput deste artigo.
 
 **Art. 4º** - Os conselhos de que trata esta lei serão compostos por 5 (cinco) membros pelo prazo determinado de 2 (dois) anos.
 
@@ -59,11 +59,11 @@ VI - articular a discussão dos casos que envolvam situação de desproteção s
 
 **§ 4º** - Os conselhos deliberam por maioria de votos, exigido quórum mínimo de 3 (três) conselheiros.
 
-#### CAPÍTULO II DO CARGO DE CONSELHEIRO DO CUIDADO E DA DEFESA DA PESSOA IDOSA
+#### CAPÍTULO II — DO CARGO DE CONSELHEIRO DO CUIDADO E DA DEFESA DA PESSOA IDOSA
 
 **Art. 5º** - Fica criado cargo público de recrutamento amplo de Conselheiro do Cuidado e da Defesa da Pessoa Idosa, de livre nomeação e exoneração, com 45 (quarenta e cinco) vagas a serem providas por processo seletivo.
 
-##### Seção I Do Processo Seletivo
+##### Seção I — Do Processo Seletivo
 
 **Art. 6º** - Poderá concorrer ao cargo de Conselheiro do Cuidado e da Defesa da Pessoa Idosa a pessoa que, até o encerramento do prazo de inscrição, atender aos seguintes requisitos:
 
@@ -83,7 +83,7 @@ b) Carteira de Trabalho e Previdência Social ou atestado de entidade constituí
 
 **Art. 7º** - O cidadão que desejar concorrer ao cargo a que se refere o art. 5º desta lei deverá fazer sua inscrição nos termos do edital do processo seletivo e dos atos normativos complementares.
 
-**§ 1º** - A candidatura a que se refere o caput deste artigo é individual e sem vinculação a partido político e a grupo religioso ou econômico.
+**§ 1º** - A candidatura a que se refere o caput deste artigo é individual e sem vinculação a partido político e a grupo religioso ou econômico.
 
 **§ 2º** - Caberá recurso do indeferimento da inscrição para a banca examinadora instituída pelo Executivo, nos termos do edital.
 
@@ -111,9 +111,9 @@ f) noções básicas de informática.
 
 **Art. 9º** - Os Conselheiros do Cuidado e da Defesa da Pessoa Idosa serão nomeados pelo Prefeito, escolhidos entre os indicados em lista ratificada pelo CMI e distribuídos por região administrativa.
 
-**Parágrafo único** - A lista a que se refere o caput deste artigo será composta pela relação de nomes de, no mínimo, 3 (três) vezes o número de vagas ofertadas, segundo a ordem de classificação no teste escrito, acrescentando-se aqueles empatados na última posição de classificação.
+**Parágrafo único** - A lista a que se refere o caput deste artigo será composta pela relação de nomes de, no mínimo, 3 (três) vezes o número de vagas ofertadas, segundo a ordem de classificação no teste escrito, acrescentando-se aqueles empatados na última posição de classificação.
 
-##### Seção II Do Exercício
+##### Seção II — Do Exercício
 
 **Art. 10** - A investidura no cargo de Conselheiro do Cuidado e da Defesa da Pessoa Idosa ocorrerá com a posse.
 
@@ -149,7 +149,7 @@ VIII - alteração do domicílio para fora da circunscrição municipal.
 
 **§ 2º** - Por ocasião da exoneração, o conselheiro apresentará declaração atualizada dos bens e dos valores que constituem seu patrimônio.
 
-##### Seção III Da Vacância
+##### Seção III — Da Vacância
 
 **Art. 13** - A vacância do cargo de Conselheiro do Cuidado e da Defesa da Pessoa Idosa decorrerá de:
 
@@ -161,7 +161,7 @@ III - falecimento;
 
 IV - exoneração.
 
-##### Seção IV Dos Direitos, Deveres e Proibições
+##### Seção IV — Dos Direitos, Deveres e Proibições
 
 **Art. 14** - Para fins de valor e sistemática de remuneração, direitos e vantagens, o cargo de Conselheiro do Cuidado e da Defesa da Pessoa Idosa equipara-se ao cargo do Grupo de Direção e Assessoramento Municipal nível 4 - DAM-4.
 
@@ -211,7 +211,7 @@ IX - exceder-se no exercício do cargo, abusando de suas atribuições específi
 
 X - fazer propaganda político-partidária no exercício do cargo.
 
-#### CAPÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+#### CAPÍTULO III — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 17** - Aplicam-se aos Conselheiros do Cuidado e da Defesa da Pessoa Idosa, naquilo que não forem contrárias ao disposto nesta lei ou incompatíveis com a natureza do cargo, a Lei nº 7.169, de 30 de agosto de 1996, e demais normas referentes ao direito de petição e ao processo administrativo disciplinar.
 
@@ -223,7 +223,9 @@ X - fazer propaganda político-partidária no exercício do cargo.
 
 Belo Horizonte, 10 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 891/24, de autoria do Executivo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 891/24, de autoria do Executivo)*
 

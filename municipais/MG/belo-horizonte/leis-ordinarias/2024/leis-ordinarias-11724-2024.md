@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11724.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11724/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690bff5a20190e45bf2cc0094"
 sha256_fonte: "bddcb0c66db9c9d9b926d4cab32b3b23d3bebdb194a2748016e3bab5eaa2a325"
-sha256_texto: "308c1f704086befdcb0dde5345fabfef2153e970aeff7d91256c1f6ab61ce2bf"
+sha256_texto: "e58a737bb31a43b1a2a4f2a171eeca7c06d2a93e123446b879830c95742211c2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.724, de 23 de julho de 2024
 
-LEI Nº 11.724, DE 23 DE JULHO DE 2024
+**LEI Nº 11.724, DE 23 DE JULHO DE 2024**
 
-Reconhece como Marco Zero de Belo Horizonte o ponto geográfico onde se encontra edificada a Igreja Nossa Senhora da Boa Viagem.
+**Reconhece como Marco Zero de Belo Horizonte o ponto geográfico onde se encontra edificada a Igreja Nossa Senhora da Boa Viagem.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 23 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 710/23, de autoria do vereador Sérgio Fernando Pinho Tavares)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 710/23, de autoria do vereador Sérgio Fernando Pinho Tavares)*
 

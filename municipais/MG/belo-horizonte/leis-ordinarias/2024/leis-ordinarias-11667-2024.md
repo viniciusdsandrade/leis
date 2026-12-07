@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11667.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11667/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e32581632014a"
 sha256_fonte: "7e7740dd63e46ecf99a2d2a2a27c4875690e18b7394c642ab49748c4718d340c"
-sha256_texto: "8d181dc2d557405209286c83aa33d0151d30b2189b4bf1128e7d0610d9e8b45e"
+sha256_texto: "ffb9e6a8616dadcd8c41c06b3c191456aeb89dde8e53af6e64c63a0490c2c932"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.667, de 11 de março de 2024
 
-LEI Nº 11.667, DE 11 DE MARÇO DE 2024
+**LEI Nº 11.667, DE 11 DE MARÇO DE 2024**
 
-Dá o nome de Raul Glória Silva à Rua I, no Bairro Conjunto Minascaixa.
+**Dá o nome de Raul Glória Silva à Rua I, no Bairro Conjunto Minascaixa.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 11 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 744/23, de autoria da vereadora Iza Lourença)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 744/23, de autoria da vereadora Iza Lourença)*
 

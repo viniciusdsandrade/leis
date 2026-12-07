@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11976.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11976/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d29dabd3d005b"
 sha256_fonte: "27a3b03a3e502e209ed91d4881a913e1ecf54d0e35f7ccdb0a2d43a1409fa9d2"
-sha256_texto: "c675af8100378d6a6933b1565ce94946603a935778d742397f096f12522f66c8"
+sha256_texto: "2fa29a09d44b109fb7320c97ec1907b3c0d407a1b5b044985437fc8dda3b4500"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.976, de 25 de março de 2026
 
-LEI Nº 11.976, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.976, DE 25 DE MARÇO DE 2026**
 
-Institui a Campanha Permanente de Orientação à Pessoa Idosa contra Fraudes Financeiras e Outros Crimes e dá outras providências.
+**Institui a Campanha Permanente de Orientação à Pessoa Idosa contra Fraudes Financeiras e Outros Crimes e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica instituída a Campanha Permanente de Orientação à Pessoa Idosa contra Fraudes Financeiras e Outros Crimes, especialmente os praticados por meio de comércio eletrônico, de aplicativo, de ligação telefônica, de mensagem de texto SMS e por meio da rede mundial de computadores - internet - em geral.
+**Art. 1º** - Fica instituída a Campanha Permanente de Orientação à Pessoa Idosa contra Fraudes Financeiras e Outros Crimes, especialmente os praticados por meio de comércio eletrônico, de aplicativo, de ligação telefônica, de mensagem de texto SMS e por meio da rede mundial de computadores - *internet* - em geral.
 
-**§ 1º** - A campanha de que trata o caput deste artigo terá caráter educativo e preventivo, visando conscientizar a pessoa idosa sobre os riscos de fraude financeira e outros crimes e sobre as formas de preveni-los.
+**§ 1º** - A campanha de que trata o *caput* deste artigo terá caráter educativo e preventivo, visando conscientizar a pessoa idosa sobre os riscos de fraude financeira e outros crimes e sobre as formas de preveni-los.
 
 **§ 2º** - A orientação à pessoa idosa incluirá, entre outras ações:
 
@@ -35,7 +35,7 @@ I - alerta sobre os tipos mais comuns de fraude financeira e outros crimes;
 
 II - instrução para identificar tentativa de fraude financeira e outros crimes;
 
-III - recomendação de segurança ao usar internet e comércio eletrônico;
+III - recomendação de segurança ao usar *internet* e comércio eletrônico;
 
 IV - orientação para evitar fornecer dados pessoais e bancários por telefone, por mensagem SMS e por outros meios inseguros;
 
@@ -51,7 +51,7 @@ VIII - orientação sobre acesso a canal de atendimento que ofereça proteção 
 
 I - distribuição de material informativo;
 
-II - divulgação em veículos de comunicação e na internet;
+II - divulgação em veículos de comunicação e na *internet*;
 
 III - realização de palestras e seminários, entre outros meios, visando atingir o máximo possível de pessoas idosas e seus familiares.
 
@@ -69,11 +69,11 @@ III - realização de palestras e seminários, entre outros meios, visando ating
 
 **Art. 4º** - As despesas necessárias à implementação desta lei deverão ser previstas nas propostas de lei orçamentária dos exercícios financeiros posteriores à entrada em vigor desta lei.
 
-**Art. 5º** - A ementa da Lei nº 11.536, de 30 de junho de 2023, passa a vigorar com a seguinte redação:
+**Art. 5º** - A **ementa da Lei nº 11.536, de 30 de junho de 2023**, passa a vigorar com a seguinte redação:
 
 “Dispõe sobre a proteção da pessoa idosa nos procedimentos de contratação de empréstimo, de cartão de crédito e de serviço cujo desconto incida sobre a folha de pagamento.”.
 
-**Art. 6º** - O art. 1º da Lei nº 11.536/23 passa a vigorar com a seguinte redação:
+**Art. 6º** - O **art. 1º da Lei nº 11.536/23** passa a vigorar com a seguinte redação:
 
 “Art. 1º - Esta lei dispõe sobre a proteção da pessoa idosa residente no Município contra procedimentos irregulares e abusivos na contratação de:
 
@@ -83,31 +83,31 @@ II - cartão de crédito;
 
 III - outros serviços financeiros.
 
-**§ 1º** - Os produtos e serviços de que tratam os incisos I a III do caput deste artigo se referem tanto àqueles realizados na modalidade consignada, cujo desconto incide sobre a folha de pagamento, quanto aos que utilizam outras modalidades de pagamento.
+**§ 1º** - Os produtos e serviços de que tratam os incisos I a III do *caput* deste artigo se referem tanto àqueles realizados na modalidade consignada, cujo desconto incide sobre a folha de pagamento, quanto aos que utilizam outras modalidades de pagamento.
 
-**§ 2º** - Esta lei se aplica aos produtos e serviços de que tratam os incisos I a III do caput deste artigo ofertados por empresas ou instituições financeiras com sede neste ou noutro Município, desde que a contratante seja pessoa idosa residente ou domiciliada no Município de Belo Horizonte.”.
+**§ 2º** - Esta lei se aplica aos produtos e serviços de que tratam os incisos I a III do *caput* deste artigo ofertados por empresas ou instituições financeiras com sede neste ou noutro Município, desde que a contratante seja pessoa idosa residente ou domiciliada no Município de Belo Horizonte.”.
 
-**Art. 7º** - O art. 3º da Lei nº 11.536/23 passa a vigorar com a seguinte redação:
+**Art. 7º** - O **art. 3º da Lei nº 11.536/23** passa a vigorar com a seguinte redação:
 
 “Art. 3º - A contratação dos produtos ou serviços de que trata o art. 1º desta lei deve ser realizada mediante assinatura de contrato por meios admitidos em lei ou em normas correlatas, com apresentação de documento de identidade idôneo ou com validação de identidade, garantidos os direitos do consumidor idoso.
 
 **Parágrafo único** - A contratação dos produtos e serviços de que trata o art. 1º desta lei, se iniciada pela pessoa idosa por meio de aplicativo de celular, terminal de autoatendimento ou outro meio eletrônico ou digital com a utilização de procedimentos de segurança, poderá ser formalizada por outros meios, admitidos por lei, equivalentes à assinatura.”.
 
-**Art. 8º** - O art. 4º da Lei nº 11.536/23 passa a vigorar com a seguinte redação:
+**Art. 8º** - O **art. 4º da Lei nº 11.536/23** passa a vigorar com a seguinte redação:
 
 “Art. 4º - Fica vedada a contratação por pessoa idosa de produto ou serviço de crédito consignado por meio de ligação telefônica, exceto quando se tratar de contratação de demais produtos e serviços mediante solicitação expressa do consumidor idoso.”.
 
-**Art. 9º** - O art. 6º da Lei nº 11.536/23 passa a vigorar acrescido do seguinte parágrafo único:
+**Art. 9º** - O **art. 6º da Lei nº 11.536/23** passa a vigorar acrescido do seguinte **parágrafo único**:
 
 “Art. 6º - [...]
 
-**Parágrafo único** - O disposto no caput deste artigo veda também a oferta de produto e serviço de que trata o art. 1º desta lei a pessoa idosa presencialmente, em espaço público ou privado, exceto no interior de agência ou unidade da empresa ou de instituição financeira ou de entidade parceira.”.
+**Parágrafo único** - O disposto no *caput* deste artigo veda também a oferta de produto e serviço de que trata o art. 1º desta lei a pessoa idosa presencialmente, em espaço público ou privado, exceto no interior de agência ou unidade da empresa ou de instituição financeira ou de entidade parceira.”.
 
-**Art. 10** - O art. 7º da Lei nº 11.536/23 passa a vigorar com a seguinte redação:
+**Art. 10** - O **art. 7º da Lei nº 11.536/23** passa a vigorar com a seguinte redação:
 
 “Art. 7º - As instituições financeiras e as empresas a que se refere o art. 1º desta lei poderão disponibilizar canal telefônico gratuito para que a pessoa idosa busque receber informações e esclarecer dúvidas sobre a contratação dos produtos e serviços de que trata esta lei, ocasião em que a pessoa idosa deverá ser orientada sobre os procedimentos de contratação previstos nesta lei.”.
 
-**Art. 11** - Acrescente-se à Lei nº 11.536/23 o seguinte art. 8º-A:
+**Art. 11** - Acrescente-se à **Lei nº 11.536/23** o seguinte **art. 8º-A**:
 
 “Art. 8º-A - Será designado pelo Município de Belo Horizonte um órgão competente para receber denúncias do descumprimento desta lei e realizar os encaminhamentos cabíveis, nos termos do Código de Defesa do Consumidor.”.
 
@@ -115,7 +115,9 @@ III - outros serviços financeiros.
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 170/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 170/25, de autoria do vereador Arruda)*
 

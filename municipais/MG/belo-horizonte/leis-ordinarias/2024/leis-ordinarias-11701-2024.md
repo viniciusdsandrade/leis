@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11701.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11701/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76901b8e6a01902b1855810011"
 sha256_fonte: "2b064f2036bfa0be08d3cedaa00710cde16429db7c11a0da324756f2cdcbb68b"
-sha256_texto: "b9e8241d722548596bd4da83ad8e8f4f21ca455089c8b2c3db862829be3df91e"
+sha256_texto: "f7cd9e31083f573280c09d8d2a5d224eba41479220939a7fdf555e24522cb2c7"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.701, de 17 de junho de 2024
 
-LEI Nº 11.701, DE 17 DE JUNHO DE 2024
+**LEI Nº 11.701, DE 17 DE JUNHO DE 2024**
 
-Veda a nomeação, em cargo público municipal, de pessoa condenada por crime resultante de preconceito de raça ou de cor.
+**Veda a nomeação, em cargo público municipal, de pessoa condenada por crime resultante de preconceito de raça ou de cor.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -37,7 +37,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 795/23, de autoria do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 795/23, de autoria do vereador Wagner Ferreira)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11848.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11848/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc52550196675c8b7c0168"
 sha256_fonte: "5b928826a6b8328b722bb5d6d1b53cf0017255514be3f56b165d0f29eff0af0d"
-sha256_texto: "d4d4ee49add0b9e6b117718c0925cb8f589ab0ccdd9dd41aa01ef7f013907d6f"
+sha256_texto: "b77cdfff11096e919e5031c8a87f7af349c7e384e065692db5b61c02dea09c98"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.848, de 23 de abril de 2025
 
-LEI Nº 11.848, DE 23 DE ABRIL DE 2025
+**LEI Nº 11.848, DE 23 DE ABRIL DE 2025**
 
-Garante direitos à criança com TEA, com Altas Habilidades/Superdotação, com TDAH ou com outras atipicidades.
+**Garante direitos à criança com TEA, com Altas Habilidades/Superdotação, com TDAH ou com outras atipicidades.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,9 @@ III - ser acolhida por políticas públicas que fortaleçam as estratégias de s
 
 Belo Horizonte, 23 de abril de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 906/24, de autoria do vereador Cleiton Xavier)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 906/24, de autoria do vereador Cleiton Xavier)*
 

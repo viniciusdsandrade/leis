@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12138.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12138/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0aeb5fb01a0af1d83f4002c"
 sha256_fonte: "f6d3cedeb4205ff73b47082420560587e6a41b0144b14c4cc5c914786b70eb0e"
-sha256_texto: "68ace70bfebb38a1fbde2f12c373083377aeb729564a25b75728363ae17c21f6"
+sha256_texto: "fe818a31e0e4ba2ce7c749ab050fbe743ad5f54eb60bb9383d84b6c292bee41a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.138, de 16 de setembro de 2026
 
-LEI Nº 12.138, DE 16 DE SETEMBRO DE 2026
+**LEI Nº 12.138, DE 16 DE SETEMBRO DE 2026**
 
-Dá o nome de Célio Balona à Praça Silva Guimarães, no Bairro Savassi.
+**Dá o nome de Célio Balona à Praça Silva Guimarães, no Bairro Savassi.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 16 de setembro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 797/26, de autoria do vereador Braulio Lara)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 797/26, de autoria do vereador Braulio Lara)*
 

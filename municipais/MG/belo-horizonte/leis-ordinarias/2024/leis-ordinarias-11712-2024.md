@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11712.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11712/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a690d0450059"
 sha256_fonte: "5ba2022f18290dcd64c79bc801a298af3635e4794d26db42bd1bab08fe92d638"
-sha256_texto: "84bd6ae75178d759312ed625924d8e0f24179e22a8191c7b14babde67030bcb1"
+sha256_texto: "54de2196248f105c8389abe42ab6d2ffec1a0cc18819afde88f743282fa1cc8a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.712, de 11 de julho de 2024
 
-LEI Nº 11.712, DE 11 DE JULHO DE 2024
+**LEI Nº 11.712, DE 11 DE JULHO DE 2024**
 
-Declara o valor ecológico, paisagístico e cultural da área conhecida como Mata do Jardim América.
+**Declara o valor ecológico, paisagístico e cultural da área conhecida como Mata do Jardim América.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 11 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 684/23, de autoria das vereadoras Iza Lourença e Cida Falabella, e dos vereadores Dr. Bruno Pedralva, Pedro Patrus e Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 684/23, de autoria das vereadoras Iza Lourença e Cida Falabella, e dos vereadores Dr. Bruno Pedralva, Pedro Patrus e Wagner Ferreira)*
 

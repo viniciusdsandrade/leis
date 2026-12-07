@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12063.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12063/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f226dac5c007f"
 sha256_fonte: "9b27f81d5ea38cde7cd40067b8f48c91881b7ee40130bea0a0901acef562a875"
-sha256_texto: "ea30ee25e9b702323b76167beb2c9f355a67222a6cd7e45bdcc41f452c295afd"
+sha256_texto: "b2eb2f4d5c6f143eaca039ffd2b1cc87fcf6522c758cee8150968dd6d9902a46"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.063, de 1 de julho de 2026
 
-LEI Nº 12.063, DE 1º DE JULHO DE 2026
+**LEI Nº 12.063, DE 1º DE JULHO DE 2026**
 
-Dá o nome de Jair Borracheiro à Rua dos Operários, no Bairro Cachoeirinha.
+**Dá o nome de Jair Borracheiro à Rua dos Operários, no Bairro Cachoeirinha.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 1º de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 607/25, de autoria do vereador Edmar Branco)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 607/25, de autoria do vereador Edmar Branco)*
 

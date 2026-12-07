@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12082.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12082/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f89fc05260087"
 sha256_fonte: "d9f3271cee9a8263a737a7c018cd611988822bd9a91b8dd9660b2088b411e0a9"
-sha256_texto: "9d9585b84c0d53b7c4cc1dff993d6c630bbfdb9e3052f643840fd7aa8e5b75c6"
+sha256_texto: "7ab820ac0327f2fd979646167bae60d9b080b1cee645b28a2c302b6384ac3be6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.082, de 21 de julho de 2026
 
-LEI Nº 12.082, DE 21 DE JULHO DE 2026
+**LEI Nº 12.082, DE 21 DE JULHO DE 2026**
 
-Altera a classificação viária de trecho da Rua Adriano Chaves e Matos, localizada no Bairro Olhos D’Água.
+**Altera a classificação viária de trecho da Rua Adriano Chaves e Matos, localizada no Bairro Olhos D’Água.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 694/26, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 694/26, de autoria do Executivo)*
 

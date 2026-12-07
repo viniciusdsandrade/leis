@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11996.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11996/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d91c139019d9b75088b00e1"
 sha256_fonte: "a9a6e259445cfffe18836bb59f97de81b34016e3ae1cbdf66f309fda758a01f5"
-sha256_texto: "056b23bc671efd1adf1e37251d2126b2ae5f67562d2cdb7543144c022d75fa2f"
+sha256_texto: "7ff9fe586f7b2448a67a2a84f7c91f404866f4b5d0e18773323fc5ada60e59ae"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.996, de 16 de abril de 2026
 
-LEI Nº 11.996, DE 16 DE ABRIL DE 2026
+**LEI Nº 11.996, DE 16 DE ABRIL DE 2026**
 
-Institui o Programa Municipal de Proteção e Escolta a Parlamentares Ameaçados.
+**Institui o Programa Municipal de Proteção e Escolta a Parlamentares Ameaçados.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -67,7 +67,9 @@ III - vigilância preventiva em deslocamento e local de atuação parlamentar.
 
 Belo Horizonte, 16 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 492/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 492/25, de autoria do vereador Sargento Jalyson)*
 

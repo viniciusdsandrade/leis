@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11789.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11789/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693724f640193ab75f06700e0"
 sha256_fonte: "41235c85f83eb368bb4f4f3ab3cebd9b1c50f3aa05823f88cc48e741090e2317"
-sha256_texto: "a4d4dd8c9183210a9e2a226a35aebf984638e3141b61095811ad4dfc334ec59f"
+sha256_texto: "60b4bc61cfcf852b863bc669993695a8b6b322e95ba48530603506dab5ed6160"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.789, de 6 de dezembro de 2024
 
-LEI Nº 11.789, DE 6 DE DEZEMBRO DE 2024
+**LEI Nº 11.789, DE 6 DE DEZEMBRO DE 2024**
 
-Dá o nome de Professora Elza Melo à Praça 5237, no Bairro Conjunto Taquaril.
+**Dá o nome de Professora Elza Melo à Praça 5237, no Bairro Conjunto Taquaril.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 972/24, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 972/24, de autoria do vereador Dr. Bruno Pedralva)*
 

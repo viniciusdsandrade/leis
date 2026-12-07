@@ -12,24 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12130.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12130/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a090a0e49e00aa"
 sha256_fonte: "feeaf7d65745952da2f3385753ab0222302e83d9d22a607ac75c7add644eb278"
-sha256_texto: "7d3d027c850ce922cb63abe04223141e2e64e1bea7277b97b51fae7065c52ed0"
+sha256_texto: "0c9d668c75aa072843eaada2f57bc453a6ae005cb5f68d542a45ab0bf7c63589"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.130, de 10 de setembro de 2026
 
-LEI Nº 12.130, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.130, DE 10 DE SETEMBRO DE 2026**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo Il - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-CJ:
+**Art. 1º** - Fica acrescentado ao **Capítulo Il - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-CJ**:
 
 “Art. 65-CJ - Fica instituído o Dia Municipal de Combate à Violência contra a Mulher, a ser comemorado anualmente no dia 25 de novembro.
 
-**Parágrafo único** - A data a que se refere o caput deste artigo tem como objetivos:
+**Parágrafo único** - A data a que se refere o *caput* deste artigo tem como objetivos:
 
 I - promover a conscientização da sociedade sobre a violência contra a mulher e suas diversas formas de manifestação;
 
@@ -41,11 +41,15 @@ IV - estimular o debate público e a mobilização social em defesa dos direitos
 
 V - fortalecer a articulação entre o poder público, as instituições e a sociedade civil no desenvolvimento de políticas e ações voltadas ao combate à violência contra a mulher.”.
 
-**Art. 2º** - A letra K do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - **A letra K do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
 
-K - Dias comemorativos de novembro: |NOVEMBRO |COMEMORAÇÃO | |25/11 |Dia Municipal de Combate à Violência contra a Mulher |
+DIA COMEMORATIVO
+
+K - Dias comemorativos de novembro:
+
+<table>   <tbody>     <tr>       <td>         <p>NOVEMBRO</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>25/11</p>       </td>       <td>         <p>Dia Municipal de Combate à Violência contra a Mulher</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -53,7 +57,9 @@ K - Dias comemorativos de novembro: |NOVEMBRO |COMEMORAÇÃO | |25/11 |Dia Munic
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 748/26, de autoria do vereador Edmar Branco)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 748/26, de autoria do vereador Edmar Branco)*
 

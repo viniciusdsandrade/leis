@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11716.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11716/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a69cbcea006e"
 sha256_fonte: "10195869d62a73b215ca874b4a9b797e9a6f5ca8f99c3dabd053f305a9666df6"
-sha256_texto: "ab2a8de3800547b1577459291f2a096db54e7427daebf60ac3a21904b5e2b852"
+sha256_texto: "8df7f6cdb0ba9582d1daf3e787d218b7ec4a85c3afef0fce501b45fd28d084ce"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.716, de 11 de julho de 2024
 
-LEI Nº 11.716, DE 11 DE JULHO DE 2024
+**LEI Nº 11.716, DE 11 DE JULHO DE 2024**
 
-Institui a Campanha Permanente sobre a prevenção, o diagnóstico e o tratamento da depressão e dos transtornos de ansiedade e de pânico no Município.
+**Institui a Campanha Permanente sobre a prevenção, o diagnóstico e o tratamento da depressão e dos transtornos de ansiedade e de pânico no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -41,7 +41,9 @@ IV - informar os meios de tratamento disponíveis na Rede Municipal de Saúde do
 
 Belo Horizonte, 11 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 707/23, de autoria do vereador Rubão)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 707/23, de autoria do vereador Rubão)*
 

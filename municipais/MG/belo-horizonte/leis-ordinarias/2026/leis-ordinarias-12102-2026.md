@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12102.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12102/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe2341019ff595fac400fb"
 sha256_fonte: "d7c6ab34c349e4791baffda36c10b65337bb219f314032994f14c1dd5ee9b3a1"
-sha256_texto: "5709cf4189a32bb4e561925110a17a7d05b5ff186aee6add8a21425f41324a70"
+sha256_texto: "9c4c0caee82dfc54696d47ac667c75db08c300154b45b8133c9f12fb3bd84a55"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.102, de 11 de agosto de 2026
 
-LEI Nº 12.102, DE 11 DE AGOSTO DE 2026
+**LEI Nº 12.102, DE 11 DE AGOSTO DE 2026**
 
-Institui multa por porte ou consumo de drogas ilícitas em ambiente público no Município de Belo Horizonte e dá outras providências.
+**Institui multa por porte ou consumo de drogas ilícitas em ambiente público no Município de Belo Horizonte e dá outras providências.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 6º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, tendo sido rejeitado o Veto Total oposto pelo Excelentíssimo Senhor Prefeito à Proposição de Lei nº 80/26, promulga a seguinte lei:
 
@@ -75,7 +75,9 @@ XIII - as repartições públicas e adjacências.
 
 Belo Horizonte, 11 de agosto de 2026
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 155/25, de autoria do vereador Sargento Jalyson)
+Presidente
+
+*(Originária do Projeto de Lei nº 155/25, de autoria do vereador Sargento Jalyson)*
 

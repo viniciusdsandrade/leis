@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11874.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11874/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697e672140197f92f07880095"
 sha256_fonte: "35f26c661ead3f98e04f98fab5db1493f1500d6bb3256c34c86da8529c722fba"
-sha256_texto: "5f014dabacbc4ec17db21d06a5a88e5d85f629ea4aa6b51f3548823f3427cecb"
+sha256_texto: "7f7991d12f891a75a65d7baef15df60c55ba066657c98ce7610c5b6c4e9d94ce"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.874, de 10 de julho de 2025
 
-LEI Nº 11.874, DE 10 DE JULHO DE 2025
+**LEI Nº 11.874, DE 10 DE JULHO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BG:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte art. **65-BG**:
 
 “Art. 65-BG - O Dia da Cultura Gospel, constante no Anexo I desta lei, será comemorado anualmente, no primeiro sábado do mês de novembro.
 
@@ -47,13 +47,15 @@ VI - estimular a participação da comunidade cristã e do público em geral em 
 
 VII - incentivar o reconhecimento da arte gospel como expressão cultural e religiosa, reforçando sua importância na sociedade.”.
 
-**Art. 2º** - A letra K do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra K do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
+
+DIA COMEMORATIVO
 
 K - Dias comemorativos de novembro
 
-|DATA |COMEMORAÇÃO | |primeiro sábado de novembro |Dia da Cultura Gospel |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>primeiro sábado de novembro</p>       </td>       <td>         <p>Dia da Cultura Gospel</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -61,7 +63,9 @@ K - Dias comemorativos de novembro
 
 Belo Horizonte, 10 de julho de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 201/25, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 201/25, de autoria do vereador Irlan Melo)*
 

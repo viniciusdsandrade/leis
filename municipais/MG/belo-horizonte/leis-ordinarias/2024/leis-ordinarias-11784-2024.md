@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11784.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11784/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693724f640193ab5c70ee00c7"
 sha256_fonte: "593b7e03bf3f1e3147f6f38f404dfadce7603a781de4160f8e58ca66cccf80e2"
-sha256_texto: "0fd3d06687bbf458d58f27a9e8f14fd3e6334000f2b3c8659f1ab3c7ada3134b"
+sha256_texto: "acc22db69f69e62c1a14fcf955bd0348b2f51382930d9bc3110e6ba2ae29ffbd"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.784, de 6 de dezembro de 2024
 
-LEI Nº 11.784, DE 6 DE DEZEMBRO DE 2024
+**LEI Nº 11.784, DE 6 DE DEZEMBRO DE 2024**
 
-Disciplina a celebração, com a iniciativa privada, de contratos de cessão onerosa de direito à nomeação de eventos e equipamentos públicos municipais.
+**Disciplina a celebração, com a iniciativa privada, de contratos de cessão onerosa de direito à nomeação de eventos e equipamentos públicos municipais.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,7 +49,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 782/23, de autoria das vereadoras Fernanda Pereira Altoé e Marcela Trópia, e dos vereadores Braulio Lara e Ciro Pereira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 782/23, de autoria das vereadoras Fernanda Pereira Altoé e Marcela Trópia, e dos vereadores Braulio Lara e Ciro Pereira)*
 

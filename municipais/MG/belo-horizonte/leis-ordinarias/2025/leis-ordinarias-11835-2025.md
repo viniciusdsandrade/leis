@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11835.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11835/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695a58bed0195a8ed5b140014"
 sha256_fonte: "237755021868bf704efbd197eae18da3824e4dd4d144772c69bb16809eac8328"
-sha256_texto: "bfde517651857880b7a2982693f51e9b928cc0f998054c2fc17ab0f4899b830f"
+sha256_texto: "f159722b061f027887f129c1ccd4e6b3b490d1508f40e14c9c53f1c36caecd73"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.835, de 17 de março de 2025
 
-LEI Nº 11.835, DE 17 DE MARÇO DE 2025
+**LEI Nº 11.835, DE 17 DE MARÇO DE 2025**
 
-Dá nova redação ao § 2º do art. 14 da Lei nº 9.725/09, que “Institui o Código de Edificações do Município de Belo Horizonte e dá outras providências”.
+**Dá nova redação ao § 2º do art. 14 da Lei nº 9.725/09, que “Institui o Código de Edificações do Município de Belo Horizonte e dá outras providências”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O § 2º do art. 14 da Lei nº 9.725, de 15 de julho de 2009, passa a vigorar com a seguinte redação:
+**Art. 1º** - O **§ 2º do art. 14 da Lei nº 9.725, de 15 de julho de 2009**, passa a vigorar com a seguinte redação:
 
 “Art. 14 - [...]
 
@@ -35,7 +35,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 955/24, de autoria da Comissão Especial de Estudo - Modernização do Código de Edificações)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 955/24, de autoria da Comissão Especial de Estudo - Modernização do Código de Edificações)*
 

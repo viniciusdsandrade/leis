@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12048.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12048/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03db4eac0185"
 sha256_fonte: "a88b8ff50e5fe27326dd167b7d3209b58ad1b205233968afe5c37e15814a7b39"
-sha256_texto: "4b6cd1dc541e724b049281ef4a8965380485817dcdec0ac0f86ce54ca4342d3f"
+sha256_texto: "aff82b2c4ad216e0ac28932115ee2a57de7408c7e8789e5cac0180d129f05d60"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.048, de 25 de junho de 2026
 
-LEI Nº 12.048, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.048, DE 25 DE JUNHO DE 2026**
 
-Institui a política pública de combate à alienação parental no Município.
+**Institui a política pública de combate à alienação parental no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - A política pública de que trata o art. 1º desta lei tem por objetivo promover a realização de encontros, debates, seminários, palestras e demais eventos que propiciem a conscientização sobre a Síndrome de Alienação Parental - SAP.
 
-**Parágrafo único** - As ações a que se refere o caput deste artigo poderão ter a participação dos órgãos competentes do Executivo, do Ministério Público, do Conselho Tutelar e de entidades governamentais e não governamentais ligadas à defesa dos direitos da criança e do adolescente.
+**Parágrafo único** - As ações a que se refere o caput deste artigo poderão ter a participação dos órgãos competentes do Executivo, do Ministério Público, do Conselho Tutelar e de entidades governamentais e não governamentais ligadas à defesa dos direitos da criança e do adolescente.
 
 **Art. 3º** - O Executivo regulamentará esta lei, no que couber.
 
@@ -41,7 +41,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 119/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 119/25, de autoria do vereador Arruda)*
 

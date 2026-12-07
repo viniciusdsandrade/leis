@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12062.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12062/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f1db66f620077"
 sha256_fonte: "7e7c8f693adb7c9361c8d4e5cd9470beb541e94ee3b202f529a76d8a497eb722"
-sha256_texto: "003cba96b833682e798f7277540022bd5c4849e8ce54df96f01cf1f3281b64e9"
+sha256_texto: "5901daf5ea470c75af8f69631d53c1c91b03eac10b08402dc62d6a5a75d888cc"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.062, de 30 de junho de 2026
 
-LEI Nº 12.062, DE 30 DE JUNHO DE 2026
+**LEI Nº 12.062, DE 30 DE JUNHO DE 2026**
 
-Consolida a legislação que institui selos e certificações públicas no Município.
+**Consolida a legislação que institui selos e certificações públicas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -47,7 +47,7 @@ I - apresentar o balanço social, conforme o modelo constante do Anexo II desta 
 
 II - demonstrar que houve investimento, no ano, de, no mínimo, 2% (dois por cento) do valor do imposto de renda, mediante apresentação de documentos comprobatórios;
 
-III - encaminhar o balanço social e a documentação a que se refere o inciso II do caput deste artigo ao órgão competente do Executivo, nos termos do decreto que regulamentar esta lei.
+III - encaminhar o balanço social e a documentação a que se refere o inciso II do *caput* deste artigo ao órgão competente do Executivo, nos termos do decreto que regulamentar esta lei.
 
 **Art. 8º** - O balanço social é um instrumento que afere os resultados sociais realizados pelas empresas de pequeno, médio e grande porte quanto aos benefícios proporcionados aos empregados e à comunidade a que estão vinculadas.
 
@@ -135,7 +135,7 @@ d) outros gastos que visem à conservação do meio ambiente.
 
 **Art. 10** - A empresa privada ou pública ou a sociedade de economia mista a que se refere o art. 4º desta lei divulgarão os resultados do balanço social.
 
-**§ 1º** - A divulgação de que trata o caput deste artigo será feita, preferencialmente, mediante afixação de cartaz ou painel informativo nas principais entradas da empresa, nos 6 (seis) primeiros meses de sua execução e ao final de cada exercício, facultada a publicação na imprensa local.
+**§ 1º** - A divulgação de que trata o *caput* deste artigo será feita, preferencialmente, mediante afixação de cartaz ou painel informativo nas principais entradas da empresa, nos 6 (seis) primeiros meses de sua execução e ao final de cada exercício, facultada a publicação na imprensa local.
 
 **§ 2º** - Fica garantido o acesso e a divulgação do balanço social a empregados das empresas e sociedades de economia mista a que se refere o art. 4º desta lei, aos órgãos governamentais, ao Legislativo, a sindicatos, a universidades e demais instituições públicas ou privadas ligadas ao estudo e à pesquisa das relações de trabalho ou da promoção da cidadania.
 
@@ -151,11 +151,11 @@ a) palestras educativas;
 
 b) divulgação e distribuição de cartazes e folhetos informativos sobre a preservação do meio ambiente;
 
-II - requerer o referido selo no órgão competente do Executivo, apresentando, anexos, documentos comprobatórios das ações previstas no inciso I do caput deste artigo.
+II - requerer o referido selo no órgão competente do Executivo, apresentando, anexos, documentos comprobatórios das ações previstas no inciso I do *caput* deste artigo.
 
 **Art. 13** - O Selo Amigo do Meio Ambiente terá a validade de 1 (um) ano e estará condicionado à comprovação, pela empresa, de promoção de ações integradas para a preservação do meio ambiente.
 
-**Parágrafo único** - Será impressa no selo a que se refere o caput deste artigo uma certificação de que, por 1 (um) ano, a empresa faz jus ao título de “amigo do meio ambiente”, podendo ser renovada a cada ano, de acordo com o cumprimento do disposto nos arts. 11 e 12 desta lei.
+**Parágrafo único** - Será impressa no selo a que se refere o *caput* deste artigo uma certificação de que, por 1 (um) ano, a empresa faz jus ao título de “amigo do meio ambiente”, podendo ser renovada a cada ano, de acordo com o cumprimento do disposto nos arts. 11 e 12 desta lei.
 
 #### CAPÍTULO IV - DO SELO BH SUSTENTÁVEL
 
@@ -169,15 +169,15 @@ II - requerer o referido selo no órgão competente do Executivo, apresentando, 
 
 **Art. 17** - As empresas a que se refere o art. 15 desta lei deverão comprovar as contratações, apresentando informativo à PBH.
 
-#### CAPÍTULO VI - DO SELO PET FRIENDLY
+#### CAPÍTULO VI - DO SELO PET FRIENDLY
 
-**Art. 18** - Fica instituído o Selo Pet Friendly, com o objetivo de certificar oficialmente estabelecimentos comerciais que autorizam a entrada, a circulação e a permanência de animais de estimação acompanhados de seus tutores.
+**Art. 18** - Fica instituído o Selo *Pet Friendly*, com o objetivo de certificar oficialmente estabelecimentos comerciais que autorizam a entrada, a circulação e a permanência de animais de estimação acompanhados de seus tutores.
 
-**Art. 19** - O Selo Pet Friendly deverá ser utilizado pelos estabelecimentos que optarem por esse tipo de atendimento, anexado na entrada do estabelecimento, em local visível e sem obstáculo que impeça a sua visualização.
+**Art. 19** - O Selo *Pet Friendly* deverá ser utilizado pelos estabelecimentos que optarem por esse tipo de atendimento, anexado na entrada do estabelecimento, em local visível e sem obstáculo que impeça a sua visualização.
 
-**Art. 20** - O Selo Pet Friendly consistirá no desenho de um círculo no qual poderão ser lidas as informações “Pets são bem-vindos” na parte superior e “Local Pet Friendly” na parte inferior, constando o desenho de uma pata em seu centro.
+**Art. 20** - O Selo *Pet Friendly* consistirá no desenho de um círculo no qual poderão ser lidas as informações “*Pets* são bem-vindos” na parte superior e “Local *Pet Friendly*” na parte inferior, constando o desenho de uma pata em seu centro.
 
-**Parágrafo único** - Fica o Executivo autorizado a realizar as adaptações que entender necessárias no leiaute do selo descrito no caput deste artigo, para oferecer-lhe melhor aplicabilidade, aceitação pública e publicidade, observado o disposto neste capítulo.
+**Parágrafo único** - Fica o Executivo autorizado a realizar as adaptações que entender necessárias no leiaute do selo descrito no *caput* deste artigo, para oferecer-lhe melhor aplicabilidade, aceitação pública e publicidade, observado o disposto neste capítulo.
 
 #### CAPÍTULO VII - DO SELO ESTABELECIMENTO CONTRA O DESPERDÍCIO
 
@@ -189,13 +189,13 @@ II - requerer o referido selo no órgão competente do Executivo, apresentando, 
 
 **§ 1º** - Entende-se por instituição de ensino a escola pública municipal, a Escola Municipal de Educação Infantil - Emei, a escola privada, a creche, a faculdade e a universidade pública e privada localizadas no Município.
 
-**§ 2º** - Os danos estruturais e as demais emergências mencionadas no caput deste artigo referem-se a qualquer ocorrência que ponha em risco a vida ou a permanência dos usuários regulares e demais frequentadores das instituições de ensino e que demandem evacuação local imediata, incluindo ataques e atos de violência contra criança, adolescente ou funcionário.
+**§ 2º** - Os danos estruturais e as demais emergências mencionadas no *caput* deste artigo referem-se a qualquer ocorrência que ponha em risco a vida ou a permanência dos usuários regulares e demais frequentadores das instituições de ensino e que demandem evacuação local imediata, incluindo ataques e atos de violência contra criança, adolescente ou funcionário.
 
-**§ 3º** - A execução do treinamento e do plano de evacuação a que se refere o caput deste artigo será de responsabilidade dos representantes legais de cada instituição de ensino.
+**§ 3º** - A execução do treinamento e do plano de evacuação a que se refere o *caput* deste artigo será de responsabilidade dos representantes legais de cada instituição de ensino.
 
 **Art. 23** - A concessão do selo de que trata este capítulo fica condicionada ao cumprimento dos requisitos e critérios definidos em regulamento.
 
-**§ 1º** - As instituições de ensino que se habilitarem a receber o Selo Escolas Mais Seguras prestarão contas periodicamente do atendimento aos requisitos e critérios de que trata o caput deste artigo.
+**§ 1º** - As instituições de ensino que se habilitarem a receber o Selo Escolas Mais Seguras prestarão contas periodicamente do atendimento aos requisitos e critérios de que trata o *caput* deste artigo.
 
 **§ 2º** - O Selo Escolas Mais Seguras terá sua validade determinada por regulamento, podendo ser renovado mediante a comprovação da continuidade e da efetividade das medidas instituídas.
 
@@ -221,7 +221,7 @@ VI - que tenham deficiência ou doença rara.
 
 **Art. 27** - A concessão do selo de que trata este capítulo fica condicionada ao cumprimento de requisitos e critérios definidos em regulamento.
 
-**§ 1º** - A empresa que se habilitar ao selo de que trata este capítulo prestará contas periodicamente do atendimento aos requisitos e critérios de que trata o caput deste artigo.
+**§ 1º** - A empresa que se habilitar ao selo de que trata este capítulo prestará contas periodicamente do atendimento aos requisitos e critérios de que trata o *caput* deste artigo.
 
 **§ 2º** - O selo de que trata este capítulo terá sua validade determinada por regulamento, podendo ser renovado mediante a comprovação da continuidade e da efetividade das medidas instituídas.
 
@@ -231,7 +231,7 @@ VI - que tenham deficiência ou doença rara.
 
 **Art. 29** - Fica instituído o Selo Autista a Bordo.
 
-**Parágrafo único** - O selo de que trata o caput deste artigo identificará o automóvel que transporta pessoa com transtorno do espectro autista - TEA - no Município, com o objetivo de conscientizar a sociedade civil sobre a forma de agir em situações de possível risco envolvendo o referido automóvel.
+**Parágrafo único** - O selo de que trata o *caput* deste artigo identificará o automóvel que transporta pessoa com transtorno do espectro autista - TEA - no Município, com o objetivo de conscientizar a sociedade civil sobre a forma de agir em situações de possível risco envolvendo o referido automóvel.
 
 **Art. 30** - O selo de que trata este capítulo será concedido a pessoas com TEA e a seus responsáveis legais, desde que comprovada tal condição.
 
@@ -249,7 +249,7 @@ I - pessoa com TEA;
 
 II - pai, mãe, cônjuge ou responsável legal de pessoa com TEA.
 
-**Parágrafo único** - O selo de que trata o caput deste artigo terá sua composição inspirada na fita quebra-cabeça, símbolo mundial de conscientização sobre o TEA.
+**Parágrafo único** - O selo de que trata o *caput* deste artigo terá sua composição inspirada na fita quebra-cabeça, símbolo mundial de conscientização sobre o TEA.
 
 **Art. 35** - O selo de que trata este capítulo será conferido às sociedades empresárias que, concomitantemente:
 
@@ -265,7 +265,7 @@ IV - concedam horário especial de trabalho, mediante a redução de jornada, à
 
 **§ 2º** - O regulamento desta lei disporá sobre todos os aspectos necessários para concessão, renovação e perda do selo de que trata este capítulo, bem como a sua forma de utilização e de divulgação.
 
-**§ 3º** - Para os fins do inciso II do caput deste artigo, incluem-se na alta administração da sociedade empresária os cargos de administrador, diretor, gerente e membro do conselho de administração, do conselho fiscal ou do comitê de auditoria.
+**§ 3º** - Para os fins do inciso II do *caput* deste artigo, incluem-se na alta administração da sociedade empresária os cargos de administrador, diretor, gerente e membro do conselho de administração, do conselho fiscal ou do comitê de auditoria.
 
 **Art. 36** - A sociedade empresária detentora do selo de que trata este capítulo poderá utilizá-lo para divulgar sua marca, seus produtos e seus serviços, vedada a extensão do uso para grupo econômico ou em associação com outras empresas que não detenham o selo.
 
@@ -273,7 +273,7 @@ IV - concedam horário especial de trabalho, mediante a redução de jornada, à
 
 **Art. 37** - Fica instituído o Selo Estabelecimento Amigo do Celíaco, para certificar estabelecimentos que fabriquem ou comercializem alimentos que não contenham glúten em sua composição.
 
-**§ 1º** - O selo de que trata o caput deste artigo será concedido pelo poder público aos estabelecimentos que, observada a legislação sanitária, comprovem:
+**§ 1º** - O selo de que trata o *caput* deste artigo será concedido pelo poder público aos estabelecimentos que, observada a legislação sanitária, comprovem:
 
 I - a ausência de glúten nos alimentos fabricados ou comercializados;
 
@@ -317,31 +317,31 @@ III - o Selo de Responsabilidade Cultural - Decreto nº 16.514, de 23 de dezembr
 
 IV - o Selo de Responsabilidade Social - Programa Estamos Juntos - Decreto nº 17.136, de 11 de julho de 2019.
 
-**Parágrafo único** - O Poder Executivo poderá instituir outros selos e certificações públicas, além dos constantes dos incisos do caput deste artigo, por decreto.
+**Parágrafo único** - O Poder Executivo poderá instituir outros selos e certificações públicas, além dos constantes dos incisos do *caput* deste artigo, por decreto.
 
 #### CAPÍTULO XV - DISPOSIÇÕES FINAIS
 
 **Art. 46** - Ficam revogadas as seguintes leis, que passam a integrar esta consolidação:
 
-I - Lei nº 8.454, de 25 de novembro de 2002;
+I - **Lei nº 8.454, de 25 de novembro de 2002**;
 
-II - Lei nº 9.211, de 13 de junho de 2006;
+II - **Lei nº 9.211, de 13 de junho de 2006**;
 
-III - Lei nº 11.354, de 11 de abril de 2022;
+III - **Lei nº 11.354, de 11 de abril de 2022**;
 
-IV - Lei nº 11.449, de 18 de janeiro de 2023;
+IV - **Lei nº 11.449, de 18 de janeiro de 2023**;
 
-V - Lei nº 11.617, de 7 de dezembro de 2023;
+V - **Lei nº 11.617, de 7 de dezembro de 2023**;
 
-VI - Lei nº 11.633, de 15 de dezembro de 2023;
+VI - **Lei nº 11.633, de 15 de dezembro de 2023**;
 
-VII - Lei nº 11.746, de 17 de setembro de 2024;
+VII - **Lei nº 11.746, de 17 de setembro de 2024**;
 
-VIII - Lei nº 11.747, de 17 de setembro de 2024;
+VIII - **Lei nº 11.747, de 17 de setembro de 2024**;
 
-IX - Lei nº 11.811, de 7 de janeiro de 2025;
+IX - **Lei nº 11.811, de 7 de janeiro de 2025**;
 
-X - Lei nº 11.819, de 17 de janeiro de 2025.
+X - **Lei nº 11.819, de 17 de janeiro de 2025**.
 
 **Art. 47** - Fica o Poder Executivo autorizado a firmar parcerias e convênios com pessoas jurídicas de direito público ou privado para a implementação e a fiscalização dos selos e certificações públicas, observadas as normas aplicáveis.
 
@@ -353,19 +353,63 @@ X - Lei nº 11.819, de 17 de janeiro de 2025.
 
 Belo Horizonte, 30 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 584/25, de autoria da vereadora Fernanda Pereira Altoé e do vereador Braulio Lara)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 584/25, de autoria da vereadora Fernanda Pereira Altoé e do vereador Braulio Lara)*
 
 ANEXO I - SELOS INSTITUÍDOS NO MUNICÍPIO
 
-|Item |Selo instituído por lei ou decreto | |I |Selo Empresa-Cidadã | |II |Selo Amigo do Meio Ambiente | |III |Selo BH Sustentável | |IV |Selo Empresa Crescer BH | |V |Selo Pet Friendly | |VI |Selo Estabelecimento Contra o Desperdício | |VII |Selo Escolas Mais Seguras | |VIII |Selo BH Emprega + Mulher | |IX |Selo Autista a Bordo | |X |Selo Quebra-Cabeça | |XI |Selo Estabelecimento Amigo do Celíaco | |XII |Selo Contabilista Amigo da Criança, do Adolescente e do Idoso | |XIII |Selo de Promoção da Igualdade Racial | |XIV |Selo de Acessibilidade para o Comércio | |XV |Selo de Responsabilidade Cultural | |XVI |Selo de Responsabilidade Social - Programa Estamos Juntos |
+<table>   <tbody>     <tr>       <td>         <p>Item</p>       </td>       <td>         <p>Selo instituído por lei ou decreto</p>       </td>     </tr>     <tr>       <td>         <p>I</p>       </td>       <td>         <p>Selo Empresa-Cidadã</p>       </td>     </tr>     <tr>       <td>         <p>II</p>       </td>       <td>         <p>Selo Amigo do Meio Ambiente</p>       </td>     </tr>     <tr>       <td>         <p>III</p>       </td>       <td>         <p>Selo BH Sustentável</p>       </td>     </tr>     <tr>       <td>         <p>IV</p>       </td>       <td>         <p>Selo Empresa Crescer BH</p>       </td>     </tr>     <tr>       <td>         <p>V</p>       </td>       <td>         <p>Selo <em>Pet Friendly</em></p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>Selo Estabelecimento Contra o Desperdício</p>       </td>     </tr>     <tr>       <td>         <p>VII</p>       </td>       <td>         <p>Selo Escolas Mais Seguras</p>       </td>     </tr>     <tr>       <td>         <p>VIII</p>       </td>       <td>         <p>Selo BH Emprega + Mulher</p>       </td>     </tr>     <tr>       <td>         <p>IX</p>       </td>       <td>         <p>Selo Autista a Bordo</p>       </td>     </tr>     <tr>       <td>         <p>X</p>       </td>       <td>         <p>Selo Quebra-Cabeça</p>       </td>     </tr>     <tr>       <td>         <p>XI</p>       </td>       <td>         <p>Selo Estabelecimento Amigo do Celíaco</p>       </td>     </tr>     <tr>       <td>         <p>XII</p>       </td>       <td>         <p>Selo Contabilista Amigo da Criança, do Adolescente e do Idoso</p>       </td>     </tr>     <tr>       <td>         <p>XIII</p>       </td>       <td>         <p>Selo de Promoção da Igualdade Racial</p>       </td>     </tr>     <tr>       <td>         <p>XIV</p>       </td>       <td>         <p>Selo de Acessibilidade para o Comércio</p>       </td>     </tr>     <tr>       <td>         <p>XV</p>       </td>       <td>         <p>Selo de Responsabilidade Cultural</p>       </td>     </tr>     <tr>       <td>         <p>XVI</p>       </td>       <td>         <p>Selo de Responsabilidade Social - Programa Estamos Juntos</p>       </td>     </tr>   </tbody> </table>
 
 ANEXO II - MODELO DE BALANÇO SOCIAL DO SELO EMPRESA-CIDADÃ
 
-|Base de Cálculo | | |2001 |2000 | | |Valor (Mil Reais) |Valor (Mil Reais) | |Receita Líquida (RL) | | | |Resultado Operacional (RO) | | | |Folha de Pagamento Bruta (FPB) | | |
+<table>   <tbody>     <tr>       <td>         <p>Base de Cálculo</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>Valor (Mil Reais)</p>       </td>       <td>         <p>Valor (Mil Reais)</p>       </td>     </tr>     <tr>       <td>         <p>Receita Líquida (RL)</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Resultado Operacional (RO)</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Folha de Pagamento Bruta (FPB)</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-|Indicadores Sociais Internos | | |2001 |2000 | | | | |2001 |2000 | | | | |2001 |2000 | | | | |2001 |2000 | |Nº de empregados ao final do período | | | |Nº de admissões durante o período | | | |Nº de empregados terceirizados | | | |Nº de empregados acima de 45 anos | | | |Nº de mulheres que trabalham na empresa | | | |Percentual de cargos de chefia | | | |ocupados por mulheres | | | |Nº de negros de trabalham na empresa | | | |Percentual de cargos de chefia ocupados por negros | | | |Nº de empregados com deficiência | | |
+<table>   <tbody>     <tr>       <td>         <p>Indicadores Sociais Internos</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>   </tbody> </table>
 
-|Informações Relevantes quanto ao Exercício da Cidadania Empresarial | | |2001 |2000 | |Relação entre a maior e a menor | | | |remuneração na empresa | | | |Número total de acidentes de trabalho | | | |Os projetos sociais e ambientais desenvolvidos pela empresa foram definidos: | | |
+Valor R$ | % sobre FPB | % sobre RL | Valor R$ | % sobre FPB | % sobre RL | | Alimentação | | | | | | | | Encargos sociais compulsórios | | | | | | | | Previdência privada | | | | | | | | Saúde | | | | | | | | Segurança e medicina do trabalho | | | | | | | | Educação | | | | | | | | Cultura | | | | | | | | Capacitação e desenvolvimento profissional | | | | | | | | Creches ou auxílio-creche | | | | | | | | Participação nos lucros ou resultados | | | | | | | | Outros | | | | | | | | Total - Indicadores Sociais Internos
+
+<table>   <tbody>     <tr>       <td>         <p>Indicadores Sociais Externos</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>   </tbody> </table>
+
+Valor R$ | % sobre FPB | % sobre RL | Valor R$ | % sobre FPB | % sobre RL | | Educação | | | | | | | | Cultura | | | | | | | | Saúde e saneamento | | | | | | | | Habitação | | | | | | | | Esporte | | | | | | | | Lazer e diversão | | | | | | | | Creches | | | | | | | | Alimentação | | | | | | | | Outros | | | | | | | | Total das Contribuições para a Sociedade | | | | | | | | Tributos (excluídos encargos sociais) | | | | | | | | Total - Indicadores Sociais Externos
+
+<table>   <tbody>     <tr>       <td>         <p>Indicadores Ambientais</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>   </tbody> </table>
+
+Valor R$ | % sobre FPB | % sobre RL | Valor R$ | % sobre FPB | % sobre RL | | Relacionados com a operação da empresa | | | | | | | | Em programas e/ou projetos externos | | | | | | | | Total dos Investimentos em Meio Ambiente
+
+<table>   <tbody>     <tr>       <td>         <p>Indicadores do Corpo Funcional</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>     <tr>       <td>         <p>Nº de empregados ao final do período</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de admissões durante o período</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de empregados terceirizados</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de empregados acima de 45 anos</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de mulheres que trabalham na empresa</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Percentual de cargos de chefia </p>         <p>ocupados por mulheres</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de negros de trabalham na empresa</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Percentual de cargos de chefia ocupados por negros</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Nº de empregados com deficiência</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
+
+<table>   <tbody>     <tr>       <td>         <p>Informações Relevantes quanto ao Exercício da Cidadania Empresarial</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2000</p>       </td>     </tr>     <tr>       <td>         <p>Relação entre a maior e a menor remuneração na empresa</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Número total de acidentes de trabalho</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
+
+Os projetos sociais e ambientais desenvolvidos pela empresa foram definidos: | ( ) pela direção | ( ) pela direção
+
+e gerências | ( ) por todos os empregados | ( ) pela direção | ( ) pela direção
+
+e gerências | ( ) por todos os empregados | | Os padrões de segurança e salubridade no ambiente de trabalho foram definidos: | ( ) pela direção | ( ) pela direção
+
+e gerências | ( ) por todos os empregados | ( ) pela direção | ( ) pela direção
+
+e gerências | ( ) por todos os empregados | | A previdência privada contempla: | ( ) a direção | ( ) a direção e as gerências | ( ) todos os
+
+empregados | ( ) a direção | ( ) a direção e as gerências | ( ) todos os
+
+empregados
+
+A participação nos lucros ou resultados contempla: | ( ) a direção | ( ) a direção e as gerências | ( ) todos os
+
+empregados | ( ) a direção | ( ) a direção e as gerências | ( ) todos os
+
+empregados | | Na seleção dos fornecedores, os mesmos padrões éticos e de responsabilidade social e ambiental adotados pela empresa: | ( ) não são
+
+considerados | ( ) são
+
+sugeridos | ( ) são exigidos | ( ) não são
+
+considerados | ( ) são
+
+sugeridos | ( ) são exigidos | | Quanto à participação dos empregados em programas de trabalho voluntário, a empresa: | ( ) não se envolve | ( ) apoia | ( ) organiza e incentiva | ( ) não se envolve | ( ) apoia | ( ) organiza e incentiva
+
+<table>   <tbody>     <tr>       <td>         <p>Outras informações</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 

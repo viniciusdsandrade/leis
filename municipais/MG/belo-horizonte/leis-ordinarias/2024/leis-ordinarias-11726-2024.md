@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11726.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11726/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690bff5a20190e9c4381a00a0"
 sha256_fonte: "edadbd67808b30baf3e26eea5fd0ffe1c94dc3d5515e1c8d7ee9a099da8223d7"
-sha256_texto: "a65f492a54ff532a20eee8474f6f262f5b5bea02a0774d971f99df44a3ca6ae0"
+sha256_texto: "e948165c2ecc276b59a82e82a55f216b606e1450ebf60e1fa5e1d9cc5c8365ff"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.726, de 24 de julho de 2024
 
-LEI Nº 11.726, DE 24 DE JULHO DE 2024
+**LEI Nº 11.726, DE 24 DE JULHO DE 2024**
 
-Regulamenta a comercialização de cães para fins de segurança patrimonial privada, de vigilância ou de atividade congênere no Município.
+**Regulamenta a comercialização de cães para fins de segurança patrimonial privada, de vigilância ou de atividade congênere no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -73,7 +73,7 @@ e) local para descanso adequado, acima do chão, com altura mínima de 10cm (dez
 
 f) local macio para descanso do cão, salvo recomendação veterinária contrária;
 
-IV - manter nos postos de trabalho cópias do contrato de prestação do serviço, dos cartões de vacinas, controles dos medicamentos contra verminoses e ectoparasitas e o certificado do microchip à disposição da fiscalização.
+IV - manter nos postos de trabalho cópias do contrato de prestação do serviço, dos cartões de vacinas, controles dos medicamentos contra verminoses e ectoparasitas e o certificado do *microchip* à disposição da fiscalização.
 
 **Art. 6º** - Fica proibido o uso de técnica de adestramento que cause sofrimento físico ou psicológico ao cão, como choque, enforcamento, agressão física, isolamento e jejum imposto para deixá-lo mais agressivo, entre outros.
 
@@ -97,7 +97,9 @@ IV - manter nos postos de trabalho cópias do contrato de prestação do serviç
 
 Belo Horizonte, 24 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 585/23, de autoria do vereador Miltinho CGE)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 585/23, de autoria do vereador Miltinho CGE)*
 

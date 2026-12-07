@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11653.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11653/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018df9f06208005f"
 sha256_fonte: "41bff5d10d1daac905b2fd02095bcb8de8e2bbaed6abef7f670e39dc3562e9ea"
-sha256_texto: "993618d4207e43e5986cf6e791f0a6705ab9708d89491df28d0d1d40def7bac6"
+sha256_texto: "8c6720b17dff624572ccfcf4349e9873ad9f3645d3aeb4df68ad3ce5f165d320"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.653, de 29 de fevereiro de 2024
 
-LEI Nº 11.653, DE 29 DE FEVEREIRO DE 2024
+**LEI Nº 11.653, DE 29 DE FEVEREIRO DE 2024**
 
-Institui o Processo de Transição de Governo - PTG.
+**Institui o Processo de Transição de Governo - PTG.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -55,11 +55,11 @@ IV - encerramento da ETG.
 
 **Art. 7º** - Ficam criados 38 (trinta e oito) pontos unitários de Direção e Assessoramento Municipal - DAM - para utilização temporária pela ETG.
 
-**§ 1º** - Os pontos unitários de DAM a que se refere o caput deste artigo serão identificados por decreto, conforme tabela constante do Anexo II da Lei nº 11.065, de 1º de agosto de 2017, e serão lotados no Gabinete do prefeito.
+**§ 1º** - Os pontos unitários de DAM a que se refere o caput deste artigo serão identificados por decreto, conforme tabela constante do Anexo II da Lei nº 11.065, de 1º de agosto de 2017, e serão lotados no Gabinete do prefeito.
 
-**§ 2º** - Os pontos unitários de DAM a que se refere o caput deste artigo serão reservados para a ETG e serão providos a partir do dia seguinte à proclamação do resultado das eleições pela Justiça Eleitoral, devendo estar vagos obrigatoriamente no prazo de até 10 (dez) dias, contados da posse do candidato eleito.
+**§ 2º** - Os pontos unitários de DAM a que se refere o *caput* deste artigo serão reservados para a ETG e serão providos a partir do dia seguinte à proclamação do resultado das eleições pela Justiça Eleitoral, devendo estar vagos obrigatoriamente no prazo de até 10 (dez) dias, contados da posse do candidato eleito.
 
-**§ 3º** - É vedada a acumulação remunerada dos cargos de que trata o caput deste artigo com outros cargos públicos, nos termos do inciso XVI do caput do art. 37 da Constituição Federal.
+**§ 3º** - É vedada a acumulação remunerada dos cargos de que trata o caput deste artigo com outros cargos públicos, nos termos do inciso XVI do *caput* do art. 37 da Constituição Federal.
 
 **Art. 8º** - A ETG se reunirá semanalmente de forma ordinária, com a possibilidade de convocação extraordinária pelo candidato eleito.
 
@@ -75,11 +75,13 @@ IV - encerramento da ETG.
 
 **Art. 12** - Os membros da ETG e os ocupantes dos cargos a que se refere o art. 7º desta lei deverão manter sigilo dos dados e informações confidenciais a que tiverem acesso, sob pena de responsabilização.
 
-**Art. 13** - O § 1º do art. 78 da Lei nº 11.065/17 passa a vigorar com a seguinte redação, e fica ainda o referido o artigo acrescido do § 3º, nos seguintes termos:
+**Art. 13** - O **§ 1º do art. 78 da Lei nº 11.065/17** passa a vigorar com a seguinte redação, e fica ainda o referido o artigo acrescido do **§ 3º**, nos seguintes termos:
 
 “Art. 78 - […]
 
-**§ 1º** - O total de pontos unitários de DAM do Poder Executivo é de 6.377 (seis mil trezentos e setenta e sete) pontos. […]
+**§ 1º** - O total de pontos unitários de DAM do Poder Executivo é de 6.377 (seis mil trezentos e setenta e sete) pontos.
+
+[…]
 
 **§ 3º** - Do total de pontos unitários de que trata o § 1º deste artigo, 38 (trinta e oito) pontos são para utilização temporária pela Equipe de Transição de Governo.”.
 
@@ -87,7 +89,9 @@ IV - encerramento da ETG.
 
 Belo Horizonte, 29 de fevereiro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 652/23, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 652/23, de autoria do Executivo)*
 

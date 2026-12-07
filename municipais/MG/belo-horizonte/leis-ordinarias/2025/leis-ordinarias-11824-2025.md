@@ -12,26 +12,28 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11824.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11824/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76946cc67201948390673f0065"
 sha256_fonte: "6e8f52514371beb67855843c373117d61bc9315c46015b01807542839f65db89"
-sha256_texto: "0398507b5cf4d878809f0d94fa2ce0114f908fe9a547b13087bd38f8069bb9af"
+sha256_texto: "a33e65b76820edf0b2298b758b68b30b98729cdaa198625608c125f55710b440"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.824, de 17 de janeiro de 2025
 
-LEI Nº 11.824, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.824, DE 17 DE JANEIRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A letra F do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar com o seguinte acréscimo:
+**Art. 1º** - **A letra F do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
+
+DIA COMEMORATIVO
 
 F – Dias comemorativos de junho:
 
-|DATA |COMEMORAÇÃO | |18/6 |Dia dos Profissionais da Beleza |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>18/6</p>       </td>       <td>         <p>Dia dos Profissionais da Beleza</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -39,7 +41,9 @@ F – Dias comemorativos de junho:
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.008/24, de autoria do vereador José Ferreira)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 1.008/24, de autoria do vereador José Ferreira)*
 

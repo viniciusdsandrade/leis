@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11812.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11812/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019445cc2d440230"
 sha256_fonte: "3eb982d454b52480cbccc33ccf60b521e812bff926d9382712720901e336c997"
-sha256_texto: "6145c082cf71f72d67e728f97f403d446607267c96f455a12ad2b9cf2dd45e2e"
+sha256_texto: "0d2e950a245ac79fd21d6aa522faedfc78687629164a2c7504aa3c5ae723649e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.812, de 7 de janeiro de 2025
 
-LEI Nº 11.812, DE 7 DE JANEIRO DE 2025
+**LEI Nº 11.812, DE 7 DE JANEIRO DE 2025**
 
-Proíbe qualquer forma de discriminação, exclusão, restrição ou preferência conhecida como etarismo.
+**Proíbe qualquer forma de discriminação, exclusão, restrição ou preferência conhecida como etarismo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -41,7 +41,9 @@ Art. 1º- Fica proibida qualquer forma de discriminação, exclusão, restriçã
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 826/24, de autoria do vereador Wilsinho da Tabu)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 826/24, de autoria do vereador Wilsinho da Tabu)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11948.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11948/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769b99de68019ba24ee1ad0012"
 sha256_fonte: "0fb63444cc27ea04fedee7be20570c179f698bb513d9d6f2751631e072aa4ea8"
-sha256_texto: "fe869b9b207b85c1102232a829b95b2a27237da29e3cc37e0df0b8e42d70606e"
+sha256_texto: "39b2a212f1c22a92378a57e263e2d79c1af96f7d2b0bd93572d0efd117ab7fb2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.948, de 8 de janeiro de 2026
 
-LEI Nº 11.948, DE 8 DE JANEIRO DE 2026
+**LEI Nº 11.948, DE 8 DE JANEIRO DE 2026**
 
-Institui a Política Municipal de Enfrentamento da Violência contra a Pessoa Idosa.
+**Institui a Política Municipal de Enfrentamento da Violência contra a Pessoa Idosa.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -87,7 +87,9 @@ III - primar pela melhoria contínua da eficiência e da acessibilidade dos cana
 
 Belo Horizonte, 8 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 114/25, de autoria do vereador Leonardo Ângelo))
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 114/25, de autoria do vereador Leonardo Ângelo))*
 

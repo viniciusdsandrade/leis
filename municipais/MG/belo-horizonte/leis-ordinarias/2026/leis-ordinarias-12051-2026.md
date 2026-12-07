@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12051.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12051/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f04077a0501a5"
 sha256_fonte: "d91be533f35f037fd3c9a2afb79c013c5b137898858a3038da5d6c872fe0e4ed"
-sha256_texto: "5d24ce1af308d305f160489db8e75b433fdd0840856d316668349464188ba42a"
+sha256_texto: "838b4bb36d3ede4506ebc30c5eab29e8b78d9d7e964fa9df913e07c13ff33211"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.051, de 25 de junho de 2026
 
-LEI Nº 12.051, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.051, DE 25 DE JUNHO DE 2026**
 
-Exige que todas as agências bancárias situadas no Município disponham de cadeiras acessíveis para uso exclusivo de idoso, de pessoa com deficiência, de gestante e de pessoa com bebê de colo, durante o horário de atendimento ao público.
+**Exige que todas as agências bancárias situadas no Município disponham de cadeiras acessíveis para uso exclusivo de idoso, de pessoa com deficiência, de gestante e de pessoa com bebê de colo, durante o horário de atendimento ao público.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -35,7 +35,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 468/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 468/25, de autoria do vereador Neném da Farmácia)*
 

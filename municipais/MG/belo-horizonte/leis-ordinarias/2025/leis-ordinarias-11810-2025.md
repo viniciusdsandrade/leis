@@ -12,22 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11810.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11810/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019445c7db310225"
 sha256_fonte: "141312351354917c475244090fac8e612cd249f5d834075e762c50f69f158127"
-sha256_texto: "95ba5a9b41277be67c559578b17622f75d11a133f3d0e53ef11f9db8a0772446"
+sha256_texto: "dfcb88db43f63e557e8576fe3ad8d4df0eec31c170674b06c4a147f019435ae6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.810, de 7 de janeiro de 2025
 
-LEI Nº 11.810, DE 7 DE JANEIRO DE 2025
+**LEI Nº 11.810, DE 7 DE JANEIRO DE 2025**
 
-Altera a Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Altera a Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentada ao Capítulo II do Título X da Lei nº 11.416, de 3 de outubro de 2022, a seguinte Seção V-A:
+**Art. 1º** - Fica acrescentada ao **Capítulo II do Título X da Lei nº 11.416, de 3 de outubro de 2022**, a seguinte **Seção V-A**:
 
-“Seção V-A Dos trocadores acessíveis para crianças e adultos
+“Seção V-A
+
+Dos trocadores acessíveis para crianças e adultos
 
 **Art. 61-A** - Os estabelecimentos públicos e privados de grande circulação devem disponibilizar trocadores em local acessível e reservado para a troca de fraldas de:
 
@@ -53,7 +55,9 @@ II - pessoa idosa.
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 905/24, de autoria da vereadora Marcela Trópia e do vereador Irlan Melo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 905/24, de autoria da vereadora Marcela Trópia e do vereador Irlan Melo)*
 

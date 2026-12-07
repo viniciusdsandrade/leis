@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12002.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12002/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019df81f1313015a"
 sha256_fonte: "7239eabe1438abc51c0619778b4f36dfd138d57b78a4c087291036be49ad086c"
-sha256_texto: "227f86090bb44be9c2c6b2028cb6ee0832eeced2b5d32158c9f589a7fe6f1a59"
+sha256_texto: "60e81c66bc0fdb27c724b238cce520aaee477926d264f25c00260f2d1ea27fe5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.002, de 4 de maio de 2026
 
-LEI Nº 12.002, DE 4 DE MAIO DE 2026
+**LEI Nº 12.002, DE 4 DE MAIO DE 2026**
 
-Proíbe a empresa que abandone ou paralise obras ou serviços em execução de participar de licitações e de celebrar novos contratos com o Município.
+**Proíbe a empresa que abandone ou paralise obras ou serviços em execução de participar de licitações e de celebrar novos contratos com o Município.**
 
 O presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
@@ -35,7 +35,9 @@ O presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 4 de maio de 2026
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 134/25, de autoria do vereador Leonardo Ângelo)
+Presidente
+
+*(Originária do Projeto de Lei nº 134/25, de autoria do vereador Leonardo Ângelo)*
 

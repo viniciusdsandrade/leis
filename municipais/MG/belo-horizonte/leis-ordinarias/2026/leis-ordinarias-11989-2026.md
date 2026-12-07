@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11989.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11989/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d67888fc601bd"
 sha256_fonte: "53ac5fb16eb94501f24b4181eab36a6c1fa6dad4da35f325f998f0c38ad7b926"
-sha256_texto: "5b8959d8149eb8f60c418a0e8057336b0eda4e7000e53413635acd6291a1f3f4"
+sha256_texto: "92111054a7bfc589a7817f6d2b4920b33055167375d78c08a8749630b309cdfe"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.989, de 6 de abril de 2026
 
-LEI Nº 11.989, DE 6 DE ABRIL DE 2026
+**LEI Nº 11.989, DE 6 DE ABRIL DE 2026**
 
-Proíbe o constrangimento a vigilante que se encontre no exercício da profissão, no Município.
+**Proíbe o constrangimento a vigilante que se encontre no exercício da profissão, no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +45,9 @@ IV - ameaça: manifestação verbal, escrita, gestual ou simbólica que tenha po
 
 Belo Horizonte, 6 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 290/25, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 290/25, de autoria do vereador Irlan Melo)*
 

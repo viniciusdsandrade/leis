@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12164.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12164/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a182a5334302b9"
 sha256_fonte: "e340e49bd738de8c15657dc355d3cc88e2dd196aac6c1d65acbfa38be2ba061a"
-sha256_texto: "e5c9765bba18421cb91eb0521a3b3526d7c6f0d69329b7f521d1dd91a6a6ec14"
+sha256_texto: "d5ce62b1b8401dac264fd533c895a7be74f3ff51ab3f559e45f8a2186c66a48e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.164, de 27 de outubro de 2026
 
-LEI Nº 12.164, DE 27 DE OUTUBRO DE 2026
+**LEI Nº 12.164, DE 27 DE OUTUBRO DE 2026**
 
-Dispõe sobre o controle da poluição sonora e da poluição atmosférica causadas por veículo automotor de duas rodas.
+**Dispõe sobre o controle da poluição sonora e da poluição atmosférica causadas por veículo automotor de duas rodas.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -67,7 +67,9 @@ II - promover campanhas educativas sobre poluição sonora e atmosférica veicul
 
 Belo Horizonte, 27 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 558/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 558/25, de autoria do vereador Sargento Jalyson)*
 

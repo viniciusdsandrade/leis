@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12070.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12070/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f60a91cb301c7"
 sha256_fonte: "cd4369ba57057c1692d25fc5071d7d7c31a59d7577570c9f33360bdd90888915"
-sha256_texto: "4a2f638896b357ec88db281571527eeeda2f449b728046a3d0b0e63735f420c8"
+sha256_texto: "483061466e5f3de66b81813c95acbfc49421b2dfc80901129e71bb67dfc55d82"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.070, de 13 de julho de 2026
 
-LEI Nº 12.070, DE 13 DE JULHO DE 2026
+**LEI Nº 12.070, DE 13 DE JULHO DE 2026**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município, para incluir a Semana Municipal de Atualização do Cadastro Único.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município, para incluir a Semana Municipal de Atualização do Cadastro Único.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - O Capítulo III - Das Semanas Comemorativas - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar acrescido do seguinte art. 96-AC:
+**Art. 1º** - O **Capítulo III - Das Semanas Comemorativas - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar acrescido do seguinte **art. 96-AC**:
 
 “Art. 96-AC - A Semana Municipal de Atualização do Cadastro Único - CadÚnico, constante do Anexo II desta lei, tem por finalidade promover ações de atualização cadastral e orientação às famílias beneficiárias de programas sociais, observados os seguintes objetivos:
 
@@ -51,13 +51,15 @@ III - sedes das diretorias regionais de assistência social - DRAS;
 
 IV - centros comunitários e associações de moradores.”.
 
-**Art. 2º** - A letra I - Semanas comemorativas de setembro - do Anexo II da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra I - Semanas comemorativas de setembro - do Anexo II da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO II SEMANA COMEMORATIVA
+“ANEXO II
+
+SEMANA COMEMORATIVA
 
 I - Semanas comemorativas de setembro:
 
-|DATA |COMEMORAÇÃO | |Primeira semana de setembro |Semana Municipal de Atualização do Cadastro Único |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>Primeira semana de setembro</p>       </td>       <td>         <p>Semana Municipal de Atualização do Cadastro Único</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -73,7 +75,9 @@ I - Semanas comemorativas de setembro:
 
 Belo Horizonte, 13 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 649/26, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 649/26, de autoria da vereadora Loíde Gonçalves)*
 

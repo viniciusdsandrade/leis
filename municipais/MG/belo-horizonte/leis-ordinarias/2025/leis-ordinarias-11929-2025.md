@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11929.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11929/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aba5ff2019abb23cb670045"
 sha256_fonte: "df320f2f5c742f8eda752a659bc5f4dae5b2d4d67e3ac7034aeba44e170c501c"
-sha256_texto: "e058489a2430f7164e1613374b8efb1a46ac916097f85c6fd5e2b3fcabb08200"
+sha256_texto: "d54201f211d40e92a624b7cc1b5b82d95bc4148d2b29a8b73731056e22000595"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.929, de 24 de novembro de 2025
 
-LEI Nº 11.929, DE 24 DE NOVEMBRO DE 2025
+**LEI Nº 11.929, DE 24 DE NOVEMBRO DE 2025**
 
-Torna obrigatória a destinação de espaço para ponto de táxi em estabelecimento que realize eventos no Município.
+**Torna obrigatória a destinação de espaço para ponto de táxi em estabelecimento que realize eventos no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,7 +49,9 @@ IV - promover a segurança que garanta a integridade dos usuários e dos veícul
 
 Belo Horizonte, 24 de novembro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.002/24, de autoria do vereador Professor Juliano Lopes)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 1.002/24, de autoria do vereador Professor Juliano Lopes)*
 

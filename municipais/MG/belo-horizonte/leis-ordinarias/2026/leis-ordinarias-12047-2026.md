@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12047.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12047/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03c8d8c4017e"
 sha256_fonte: "3d783c2e8c234913454a0c43722c39210df0164af592296d1dee23319216bbfc"
-sha256_texto: "de03bf70883fff9426f7ab3944f885fb9905ef55943acb6d49d78f2f5c126336"
+sha256_texto: "9a98dbc22dfa2e4ea12946cf2af21b51dab1194dbc418128f5409375ac46a433"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.047, de 25 de junho de 2026
 
-LEI Nº 12.047, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.047, DE 25 DE JUNHO DE 2026**
 
-Institui a música erudita ou clássica como tema a ser abordado no contraturno das escolas municipais de educação integral.
+**Institui a música erudita ou clássica como tema a ser abordado no contraturno das escolas municipais de educação integral.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -41,7 +41,9 @@ III - introduzir os alunos no conhecimento de partituras e na leitura de música
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 198/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 198/25, de autoria do vereador Neném da Farmácia)*
 

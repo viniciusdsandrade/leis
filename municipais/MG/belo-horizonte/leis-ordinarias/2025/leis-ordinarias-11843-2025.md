@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11843.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11843/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc5255019614ddae04004d"
 sha256_fonte: "6d80523fccb1bca00284ba08b5b4fa67cfeee746c75a55df4330e8ce31473c64"
-sha256_texto: "e59a27b537382d40544ce67d3f382d7641aba01e25212bbab3c7315e2758f2c4"
+sha256_texto: "8bed64b3d93f5f7fd10201da893e5a5afb9b7195789f3ed20ae64f2e363b0ac6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.843, de 7 de abril de 2025
 
-LEI Nº 11.843, DE 7 DE ABRIL DE 2025
+**LEI Nº 11.843, DE 7 DE ABRIL DE 2025**
 
-Reconhece o Carnaval de Belo Horizonte como manifestação artístico-cultural popular e democrática e dá outras providências.
+**Reconhece o Carnaval de Belo Horizonte como manifestação artístico-cultural popular e democrática e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica reconhecido o Carnaval de Belo Horizonte como manifestação artístico-cultural popular e democrática, cabendo ao poder público prestar apoio à sua realização, fomentar e salvaguardar a cultura carnavalesca no decorrer do ano.
 
-**§ 1º** - Para cumprir o disposto no caput deste artigo, o poder público poderá planejar, organizar, gerir e promover a realização do Carnaval de Belo Horizonte, garantindo a participação social e articulando diversos órgãos e entidades públicas e privadas, podendo realizar parcerias e estimular o patrocínio privado, observado o disposto nesta lei.
+**§ 1º** - Para cumprir o disposto no *caput* deste artigo, o poder público poderá planejar, organizar, gerir e promover a realização do Carnaval de Belo Horizonte, garantindo a participação social e articulando diversos órgãos e entidades públicas e privadas, podendo realizar parcerias e estimular o patrocínio privado, observado o disposto nesta lei.
 
 **§ 2º** - O poder público indicará anualmente, em ato publicado no Diário Oficial do Município - DOM, o período oficial do Carnaval de Belo Horizonte, inclusive com as etapas pré e pós-carnavalescas.
 
@@ -95,7 +95,7 @@ III - realizar as demais ações e atividades culturais fundamentais à sua manu
 
 **§ 7º** - Os eventos particulares realizados em logradouros públicos ou propriedades privadas durante o período oficial do Carnaval de Belo Horizonte deverão cumprir as determinações constantes na legislação pertinente para seu devido licenciamento, podendo ser incluídos no conjunto de festividades que constituem a programação oficial do Carnaval.
 
-**§ 8º** - Fica o Executivo municipal autorizado a conceder auxílio financeiro às manifestações carnavalescas previstas nos incisos I, II, III, IV, V e VIII do caput deste artigo, com objetivo de garantir a realização dos cortejos no período oficial e fomentar a cultura do Carnaval ao longo do ano.
+**§ 8º** - Fica o Executivo municipal autorizado a conceder auxílio financeiro às manifestações carnavalescas previstas nos incisos I, II, III, IV, V e VIII do *caput* deste artigo, com objetivo de garantir a realização dos cortejos no período oficial e fomentar a cultura do Carnaval ao longo do ano.
 
 **Art. 4º** - Constituem meios de financiamento do Carnaval de Belo Horizonte, sem prejuízo de outros que vierem a ser formalizados:
 
@@ -111,7 +111,7 @@ II - recursos previstos no orçamento público municipal, a fim de custear a inf
 
 **§ 3º** - Poderá ser delimitado espaço, por meio de cordas ou seguranças, para garantir a participação e a segurança de pessoa com deficiência ou mobilidade reduzida, sem prejuízo da utilização dos demais espaços de fruição.
 
-**§ 4º** - O disposto no caput deste artigo não se estende a elementos que garantam a segurança e o itinerário do cortejo de bloco de rua, tais como gradis para a proteção do patrimônio cultural, público e das áreas verdes, assim como para a operação do trânsito.
+**§ 4º** - O disposto no *caput* deste artigo não se estende a elementos que garantam a segurança e o itinerário do cortejo de bloco de rua, tais como gradis para a proteção do patrimônio cultural, público e das áreas verdes, assim como para a operação do trânsito.
 
 **§ 5º** - No regramento das atividades e da dinâmica do Carnaval de Belo Horizonte, será resguardado o conjunto de características próprias dos blocos de rua, devendo ser observada a autonomia dos grupos populares para sua livre organização e manifestação.
 
@@ -135,7 +135,7 @@ II - recursos previstos no orçamento público municipal, a fim de custear a inf
 
 **Art. 11** - A PBH instituirá, em caráter permanente, em decreto específico, grupo de trabalho que terá como principais atribuições planejar, coordenar e monitorar a realização anual do Carnaval de Belo Horizonte.
 
-**Parágrafo único** - Comporão o grupo de trabalho a que se refere o caput deste artigo, além dos representantes do poder público dos órgãos envolvidos na realização do evento, representantes dos respectivos segmentos da sociedade civil que compõem o Carnaval de Belo Horizonte.
+**Parágrafo único** - Comporão o grupo de trabalho a que se refere o *caput* deste artigo, além dos representantes do poder público dos órgãos envolvidos na realização do evento, representantes dos respectivos segmentos da sociedade civil que compõem o Carnaval de Belo Horizonte.
 
 **Art. 12** - A PBH regulamentará esta lei no que couber.
 
@@ -143,7 +143,9 @@ II - recursos previstos no orçamento público municipal, a fim de custear a inf
 
 Belo Horizonte, 7 de abril de 2025.
 
-Juliano Lopes Prefeito de Belo Horizonte em exercício
+Juliano Lopes
 
-(Originária do Projeto de Lei nº 969/24, de autoria das vereadoras Professora Marli, Cida Falabella e Trópia e do vereador Pedro Patrus)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 969/24, de autoria das vereadoras Professora Marli, Cida Falabella e Trópia e do vereador Pedro Patrus)*
 

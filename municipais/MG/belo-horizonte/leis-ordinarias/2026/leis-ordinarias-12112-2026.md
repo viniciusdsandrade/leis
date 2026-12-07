@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12112.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12112/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a01f2b2f8c023d"
 sha256_fonte: "84d97093be2a7ac96c47c214899e2c276fe816cc0cb8ac311318c2f47c4fe5ca"
-sha256_texto: "bf26f846af4abfbeb3163082e61dfb056c816594b7f9a5358cbf4ad8785012a3"
+sha256_texto: "2718a159f0300cdb61fd7ec152aafe6f1845757638ca0533412153d7ec1df3c6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.112, de 19 de agosto de 2026
 
-LEI Nº 12.112, DE 19 DE AGOSTO DE 2026
+**LEI Nº 12.112, DE 19 DE AGOSTO DE 2026**
 
-Autoriza a oferta da disciplina de Inteligência Artificial no contraturno escolar para os estudantes do 6º ao 9º ano do ensino fundamental.
+**Autoriza a oferta da disciplina de Inteligência Artificial no contraturno escolar para os estudantes do 6º ao 9º ano do ensino fundamental.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -61,7 +61,9 @@ VI - impulsionar a formação continuada para profissionais da Educação sobre 
 
 Belo Horizonte, 19 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 380/25, de autoria do vereador Helton Junior, das vereadoras Dra. Michelly Siqueira e Trópia, e do vereador Pablo Almeida)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 380/25, de autoria do vereador Helton Junior, das vereadoras Dra. Michelly Siqueira e Trópia, e do vereador Pablo Almeida)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11877.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11877/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769817c18401983732bdbd00c7"
 sha256_fonte: "b996d1f21c98e2061f571dc08588d73435be450308a25dec64ca8989727510c5"
-sha256_texto: "612e777e71b7cdc33f4c47b5433a59e9a5e4004f3ffea84f492924f188e7b45a"
+sha256_texto: "156ac62e2440051578d5bd0c5d5354da6d94b6c6deb7ccdc09457cfd2a4d5764"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.877, de 22 de julho de 2025
 
-LEI Nº 11.877, DE 22 DE JULHO DE 2025
+**LEI Nº 11.877, DE 22 DE JULHO DE 2025**
 
-Dá o nome de Fuad Noman à Praça da Independência, no Bairro Centro.
+**Dá o nome de Fuad Noman à Praça da Independência, no Bairro Centro.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 22 de julho de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 197/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 197/25, de autoria do Executivo)*
 

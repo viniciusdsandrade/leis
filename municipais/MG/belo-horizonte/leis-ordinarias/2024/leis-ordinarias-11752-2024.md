@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11752.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11752/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769234fd17019242dbfa0a0038"
 sha256_fonte: "339983ba9b9600c91080cd04797cf2a2670af5dfd529d7e31fff0e2bda8df4c9"
-sha256_texto: "180177536d3dcd1eb5b3fab71756d2750c7dacc9f2b44fb0f1483c8d9f93be8c"
+sha256_texto: "6c8a6fb3e929525b7f4e1b1e9cf00efbda5325709d74fbf4c7826555c31fda8d"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.752, de 27 de setembro de 2024
 
-LEI Nº 11.752, DE 27 DE SETEMBRO DE 2024
+**LEI Nº 11.752, DE 27 DE SETEMBRO DE 2024**
 
-Acrescenta o art. 110-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Acrescenta o art. 110-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado à Lei nº 11.416, de 3 de outubro de 2022, o seguinte art. 110-A:
+**Art. 1º** - Fica acrescentado à **Lei nº 11.416, de 3 de outubro de 2022**, o seguinte **art. 110-A**:
 
 “Art. 110-A - As seguintes instituições poderão disponibilizar serviço de intérprete de Libras, de forma presencial ou remota, para atendimento a pessoas surdas ou com deficiência auditiva:
 
@@ -43,7 +43,7 @@ VI - agência bancária;
 
 VII - supermercado ou loja de departamento com área superior a 1.000m² (mil metros quadrados);
 
-VIII - shopping center ou centro comercial com área superior a 2.000m² (dois mil metros quadrados);
+VIII - *shopping center* ou centro comercial com área superior a 2.000m² (dois mil metros quadrados);
 
 IX - empresa prestadora de serviço público;
 
@@ -53,7 +53,7 @@ X - órgão da administração pública municipal.
 
 **§ 2º** - Quando feita de forma remota, a disponibilização de intérprete de Libras se dará por central de Libras ou atendimento virtual que permita a interação simultânea entre o intérprete e a pessoa surda ou com deficiência auditiva por meio de dispositivo com câmera, tela e acesso à internet, sendo de responsabilidade da instituição o fornecimento do dispositivo em plenas condições de funcionamento.
 
-**§ 3º** - O serviço de intérprete de Libras será disponibilizado durante todo o horário de funcionamento da empresa ou do equipamento público de que trata o caput deste artigo.
+**§ 3º** - O serviço de intérprete de Libras será disponibilizado durante todo o horário de funcionamento da empresa ou do equipamento público de que trata o *caput* deste artigo.
 
 **§ 4º** - O serviço de intérprete de Libras, presencial ou remoto, será disponibilizado em local devidamente sinalizado e de fácil acesso.
 
@@ -63,7 +63,9 @@ X - órgão da administração pública municipal.
 
 Belo Horizonte, 27 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 794/23, de autoria da vereadora Professora Marli)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 794/23, de autoria da vereadora Professora Marli)*
 

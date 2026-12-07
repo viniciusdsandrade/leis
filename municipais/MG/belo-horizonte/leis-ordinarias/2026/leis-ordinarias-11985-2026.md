@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11985.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11985/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d2a1e0eff00ae"
 sha256_fonte: "9b7ca6174a1c0d4aaeec1be0130f90183e0625b40056805e59c986af4c5be7c2"
-sha256_texto: "d36eba014fcbdc710e63dcb88af9c110e9b3e63a235935819ee46949d09e84f9"
+sha256_texto: "ed043b18d5b8779cccf9e43dbbaa9f2d3a918fc20a84edebaf9d0e60bcd47976"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.985, de 25 de março de 2026
 
-LEI Nº 11.985, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.985, DE 25 DE MARÇO DE 2026**
 
-Dá o nome de Getulio Barbosa à Rua C, no Bairro Santa Maria.
+**Dá o nome de Getulio Barbosa à Rua C, no Bairro Santa Maria.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 550/25, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 550/25, de autoria do vereador Bruno Miranda)*
 

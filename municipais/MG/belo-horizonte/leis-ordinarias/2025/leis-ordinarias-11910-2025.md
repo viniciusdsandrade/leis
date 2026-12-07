@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11910.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11910/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a03eef1019a2ac162a800b4"
 sha256_fonte: "05ca87e112b7239018dc85c8ff4f41e1c406481d734cfc853f641a151121f8f4"
-sha256_texto: "4580e98ac43c6a5ff6dde88fc68e0e9c8cb3b374d823f938408203a57565ec1e"
+sha256_texto: "7c106c9f73a1bbad4f4660a62c16b8b0fc706f67fa9bc13ddb3b19495475c7f9"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.910, de 24 de outubro de 2025
 
-LEI Nº 11.910, DE 24 DE OUTUBRO DE 2025
+**LEI Nº 11.910, DE 24 DE OUTUBRO DE 2025**
 
-Dispõe sobre a desafetação e autoriza a alienação das áreas que menciona à Fhemig, com a finalidade específica de instalação do novo Complexo de Saúde HoPE e do novo Lacen-MG.
+**Dispõe sobre a desafetação e autoriza a alienação das áreas que menciona à Fhemig, com a finalidade específica de instalação do novo Complexo de Saúde HoPE e do novo Lacen-MG.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,9 @@ IV - Rua Raimundo Rodrigues de Paula, entre os quarteirões 26 e 31.
 
 Belo Horizonte, 24 de outubro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 302/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 302/25, de autoria do Executivo)*
 

@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11749.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11749/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc50192051bce1100ca"
 sha256_fonte: "4b9764bc94f56a84e60bdc7b06407418410943350168a48d78118b91c4b2f07a"
-sha256_texto: "3f4409d817b0baf7066aab6aac85fe6e21afb9c2cbc6f39093c1637ab0c18655"
+sha256_texto: "df460ebda3c35930fbd7ecfbad0ba36c2553ae9fb00271d306498c0c89a7b86a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.749, de 17 de setembro de 2024
 
-LEI Nº 11.749, DE 17 DE SETEMBRO DE 2024
+**LEI Nº 11.749, DE 17 DE SETEMBRO DE 2024**
 
-Altera a Lei n. 9.725/09, que “Institui o Código de Edificações do Município de Belo Horizonte e dá outras providências”.
+**Altera a Lei n. 9.725/09, que “Institui o Código de Edificações do Município de Belo Horizonte e dá outras providências”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O § 3º-E do art. 19 da Lei n. 9.725, de 15 de julho de 2009, passa a vigorar com a seguinte redação:
+**Art. 1º** - O **§ 3º-E do art. 19 da Lei n. 9.725, de 15 de julho de 2009**, passa a vigorar com a seguinte redação:
 
 “Art. 19 - […]
 
@@ -33,7 +33,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - VETADO
 
-**Art. 3º** - Fica acrescentado ao art. 19 da Lei nº 9.725/09 o seguinte § 3º-H:
+**Art. 3º** - Fica acrescentado ao **art. 19 da Lei nº 9.725/09 o seguinte § 3º-H**:
 
 “Art. 19 - [...]
 
@@ -43,7 +43,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de setembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 828/24, de autoria do vereador Sérgio Fernando Pinho Tavares)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 828/24, de autoria do vereador Sérgio Fernando Pinho Tavares)*
 

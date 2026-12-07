@@ -12,22 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12016.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12016/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e4f8d792e01db"
 sha256_fonte: "983f0d619adb2e5e7f3ab1090337b46f8d6239d0a71b3ac51bc0820ac3b3b449"
-sha256_texto: "529a476b1543bc28facb40dde534465f51528980d8346ee79a916cedea2cbec1"
+sha256_texto: "c2286f43f73a840fe93c93811950d18e0d8c2e45ffd35807f46d926e0c6701ce"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.016, de 21 de maio de 2026
 
-LEI Nº 12.016, DE 21 DE MAIO DE 2026
+**LEI Nº 12.016, DE 21 DE MAIO DE 2026**
 
-Altera a Lei nº 11.520/23, que “Revoga a legislação que menciona”.
+**Altera a Lei nº 11.520/23, que “Revoga a legislação que menciona”.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Ficam acrescentados ao Anexo I da Lei nº 11.520, de 16 de junho de 2023, os seguintes itens:
+**Art. 1º** - Ficam acrescentados ao **Anexo I da Lei nº 11.520, de 16 de junho de 2023**, os seguintes itens:
 
-“ANEXO I LEIS COM DECLARAÇÃO DE INCONSTITUCIONALIDADE
+“ANEXO I
+
+LEIS COM DECLARAÇÃO DE INCONSTITUCIONALIDADE
 
 [...]
 
@@ -63,9 +65,11 @@ LXXI - Lei nº 10.544, de 10 de outubro de 2012;
 
 LXXII - Lei nº 10.957, de 11 de agosto de 2016.”.
 
-**Art. 2º** - Ficam acrescentados ao Anexo II da Lei nº 11.520/23 os seguintes itens:
+**Art. 2º** - Ficam acrescentados ao **Anexo II da Lei nº 11.520/23** os seguintes itens:
 
-“ANEXO II LEIS EM DESUSO OU SEM UTILIDADE
+“ANEXO II
+
+LEIS EM DESUSO OU SEM UTILIDADE
 
 [...]
 
@@ -77,9 +81,11 @@ LXXII - Lei nº 1.226, de 3 de janeiro de 1966;
 
 LXXIII - Lei nº 3.556, de 1º de março de 1983.”.
 
-**Art. 3º** - Ficam acrescentados ao Anexo IV da Lei nº 11.520/23 os seguintes itens:
+**Art. 3º** - Ficam acrescentados ao **Anexo IV da Lei nº 11.520/23** os seguintes itens:
 
-“ANEXO IV LEIS COM EFICÁCIA ESGOTADA EM FACE DE SEU OBJETO
+“ANEXO IV
+
+LEIS COM EFICÁCIA ESGOTADA EM FACE DE SEU OBJETO
 
 [...]
 
@@ -121,7 +127,9 @@ CCCXLIV - Lei nº 9.708, de 17 de junho de 2009.”.
 
 Belo Horizonte, 21 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 836/24, de autoria da vereadora Fernanda Pereira Altoé)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 836/24, de autoria da vereadora Fernanda Pereira Altoé)*
 

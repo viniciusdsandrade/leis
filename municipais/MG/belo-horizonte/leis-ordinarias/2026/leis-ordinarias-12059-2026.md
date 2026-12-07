@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12059.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12059/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f12d5a5019f131634c50003"
 sha256_fonte: "a33c3d99cc0af20e95ef9179cc66ad5919a5b9a8add2046d323ea14caa024426"
-sha256_texto: "b274d1e8efd0d535a7ac4348d7b398227ce362731a90b7e5f09d63243cbf3a07"
+sha256_texto: "7d55ac06a1d32a0a8b287836eba044f0dd3889a989078d28d4f05195ea352fbd"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.059, de 26 de junho de 2026
 
-LEI Nº 12.059, DE 26 DE JUNHO DE 2026
+**LEI Nº 12.059, DE 26 DE JUNHO DE 2026**
 
-Proíbe a outorga de título, honraria e outras formas de reconhecimento oficial a pessoa condenada, com decisão judicial transitada em julgado, por crime hediondo ou equiparado.
+**Proíbe a outorga de título, honraria e outras formas de reconhecimento oficial a pessoa condenada, com decisão judicial transitada em julgado, por crime hediondo ou equiparado.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -33,7 +33,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 26 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 242/25, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 242/25, de autoria do vereador Irlan Melo)*
 

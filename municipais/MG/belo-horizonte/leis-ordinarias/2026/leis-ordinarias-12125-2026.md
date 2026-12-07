@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12125.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12125/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a0903a169c007a"
 sha256_fonte: "da738d7a655d0a675c0e6a013aa8ca8a7d0702e52f9c7de4e9af391d211340c7"
-sha256_texto: "c4eb748df63c4233d04ffad90d2c307f2d994797bc6ded77559b25d2389a301a"
+sha256_texto: "e7f810bdd94f74194855c65b73f582791672670d0da788310d880cbcbfdf7d15"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.125, de 10 de setembro de 2026
 
-LEI Nº 12.125, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.125, DE 10 DE SETEMBRO DE 2026**
 
-Institui a Política de Estímulo à Prática de Atividades Náuticas na Lagoa da Pampulha.
+**Institui a Política de Estímulo à Prática de Atividades Náuticas na Lagoa da Pampulha.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -61,7 +61,9 @@ II - centros de treinamento e educação para esportes náuticos e para prática
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 499/25, de autoria do vereador José Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 499/25, de autoria do vereador José Ferreira)*
 

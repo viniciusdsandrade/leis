@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12117.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12117/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0350caa01a043648fce0076"
 sha256_fonte: "bf93013abce00cfbe59f169f89c5fe1d37da5355ce5409c24252fe94fc2db4ed"
-sha256_texto: "5da897e9a711205bae062c54ac3ecea40df4e501af2a8c2bde6475b50406ac4a"
+sha256_texto: "870d8213471b95c8cb7c4a4c971311aa8bece64e701a19c2fc6bc1c79b21e5d3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.117, de 26 de agosto de 2026
 
-LEI Nº 12.117, DE 26 DE AGOSTO DE 2026
+**LEI Nº 12.117, DE 26 DE AGOSTO DE 2026**
 
-Autoriza o Poder Executivo a fornecer pulseira ou cartão com QR code para identificar pessoa com deficiência, idosa e com a condição de saúde que menciona.
+**Autoriza o Poder Executivo a fornecer pulseira ou cartão com QR code para identificar pessoa com deficiência, idosa e com a condição de saúde que menciona.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -51,7 +51,9 @@ III - reduzir o tempo de resposta das equipes de socorro e atendimento médico, 
 
 Belo Horizonte, 26 de agosto de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 412/25, de autoria da vereadora Professora Marli)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 412/25, de autoria da vereadora Professora Marli)*
 

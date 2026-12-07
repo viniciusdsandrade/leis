@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11899-original.doc); pr
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11899/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7699571a9501995cd2ddca0042"
 sha256_fonte: "10e1b4c024060bcf9eddd85cdfb7b44a25a4978f898c6a925c5d438b3957f60e"
-sha256_texto: "c6c078257f6687b35c94552fa7ff2849a8c27841d737a285648ac9e84a602449"
+sha256_texto: "7604394d6bd39a2fa521d612f82926c9f9dc609c073d0a92dd15022427145c63"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.899, de 17 de setembro de 2025
 
-LEI Nº 11.899, DE 17 DE SETEMBRO DE 2025
+**LEI Nº 11.899, DE 17 DE SETEMBRO DE 2025**
 
-Dispõe sobre as diretrizes para a elaboração da LOA de 2026 e dá outras providências.
+**Dispõe sobre as diretrizes para a elaboração da LOA de 2026 e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÃO PRELIMINAR
+#### CAPÍTULO I — DISPOSIÇÃO PRELIMINAR
 
 **Art. 1º** - Ficam estabelecidas, em cumprimento ao disposto no art. 131 da Lei Orgânica do Município de Belo Horizonte - LOMBH, na Lei Federal nº 4.320, de 17 de março de 1964, e na Lei Complementar Federal nº 101, de 4 de maio de 2000, as diretrizes para a elaboração da Lei do Orçamento Anual - LOA - do Município para o exercício de 2026, compreendendo:
 
@@ -41,7 +41,7 @@ V - disposições sobre alterações da legislação tributária do Município;
 
 VI - disposições finais.
 
-#### CAPÍTULO II DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL
+#### CAPÍTULO II — DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL
 
 **Art. 2º** - As prioridades e as metas da administração pública municipal para o exercício de 2026, conforme o art. 127 da LOMBH, respeitadas as disposições constitucionais e legais, correspondem, para o Executivo, às metas relativas ao exercício de 2026 definidas e constantes no Plano Plurianual de Ação Governamental - PPAG - para o período de 2026-2029, cujo projeto será enviado ao Legislativo até 30 de setembro do corrente exercício, e serão adequadas às condições de implementação e de gerenciamento dos programas transformadores, que terão precedência na alocação de recursos na LOA de 2026, assim como na sua execução, não se constituindo, entretanto, em limite à programação de despesas, observando-se as seguintes diretrizes gerais, destacadas por Área de Resultado:
 
@@ -97,7 +97,27 @@ x) efetivação do acesso a prótese dentária, em conformidade com a necessidad
 
 y) promoção de ações de interação para pessoas em sofrimento mental, por meio da atividade física;
 
-z) fortalecimento dos Serviços Residenciais Terapêuticos - SRTs, garantindo a valorização da autonomia dos usuários e a sua reinserção social, com oferta de suporte comunitário e qualificação das equipes multiprofissionais envolvidas; aa) promoção de ações para a saúde, o bem-estar e o desenvolvimento dos pacientes por meio de práticas terapêuticas como a musicoterapia e demais Práticas Integrativas e Complementares em Saúde - Pics; ab) aperfeiçoamento da gestão da demanda por serviços especializados, com incentivo ao uso de tecnologias da informação voltadas à melhoria do acesso e à qualificação dos fluxos de regulação no SUS; ac) valorização da Atenção Primária à Saúde, com foco na atuação integrada de suas equipes e na atenção a grupos como o de mulheres e de pessoas em sofrimento mental; ad) promoção de mutirões especializados de saúde, com foco na redução de filas e na ampliação do acesso a exames, cirurgias e tratamentos voltados à atenção especializada, em articulação com unidades da Rede Municipal de Saúde e instituições parceiras; ae) ampliação do acesso a especialistas nos centros de saúde, especialmente naqueles localizados em áreas de maior vulnerabilidade social; af) fortalecimento das residências médicas e multiprofissionais nas unidades de saúde do SUS de Belo Horizonte para qualificar profissionais de diversas áreas e integradas na assistência à saúde da população; ag) promoção de políticas públicas de atenção à saúde da família por meio de iniciativas de prevenção ao uso de álcool e outras drogas, focadas no fortalecimento dos laços familiares e na promoção do bem-estar familiar; ah) promoção do tema transversal da proteção da criança e do adolescente nas políticas públicas da área da Saúde no âmbito do Município; ai) efetivação da Política Nacional de Saúde do Trabalhador e da Trabalhadora no Município, por meio da abordagem de aspectos como saúde e segurança no trabalho, riscos ocupacionais, prevenção de acidentes e agravos à saúde no ambiente de trabalho, ergonomia e saúde mental no trabalho; aj) promoção das adequações necessárias das unidades de saúde para recebimento de dependentes químicos encaminhados para a internação voluntária ou involuntária no Município;
+z) fortalecimento dos Serviços Residenciais Terapêuticos - SRTs, garantindo a valorização da autonomia dos usuários e a sua reinserção social, com oferta de suporte comunitário e qualificação das equipes multiprofissionais envolvidas;
+
+aa) promoção de ações para a saúde, o bem-estar e o desenvolvimento dos pacientes por meio de práticas terapêuticas como a musicoterapia e demais Práticas Integrativas e Complementares em Saúde - Pics;
+
+ab) aperfeiçoamento da gestão da demanda por serviços especializados, com incentivo ao uso de tecnologias da informação voltadas à melhoria do acesso e à qualificação dos fluxos de regulação no SUS;
+
+ac) valorização da Atenção Primária à Saúde, com foco na atuação integrada de suas equipes e na atenção a grupos como o de mulheres e de pessoas em sofrimento mental;
+
+ad) promoção de mutirões especializados de saúde, com foco na redução de filas e na ampliação do acesso a exames, cirurgias e tratamentos voltados à atenção especializada, em articulação com unidades da Rede Municipal de Saúde e instituições parceiras;
+
+ae) ampliação do acesso a especialistas nos centros de saúde, especialmente naqueles localizados em áreas de maior vulnerabilidade social;
+
+af) fortalecimento das residências médicas e multiprofissionais nas unidades de saúde do SUS de Belo Horizonte para qualificar profissionais de diversas áreas e integradas na assistência à saúde da população;
+
+ag) promoção de políticas públicas de atenção à saúde da família por meio de iniciativas de prevenção ao uso de álcool e outras drogas, focadas no fortalecimento dos laços familiares e na promoção do bem-estar familiar;
+
+ah) promoção do tema transversal da proteção da criança e do adolescente nas políticas públicas da área da Saúde no âmbito do Município;
+
+ai) efetivação da Política Nacional de Saúde do Trabalhador e da Trabalhadora no Município, por meio da abordagem de aspectos como saúde e segurança no trabalho, riscos ocupacionais, prevenção de acidentes e agravos à saúde no ambiente de trabalho, ergonomia e saúde mental no trabalho;
+
+aj) promoção das adequações necessárias das unidades de saúde para recebimento de dependentes químicos encaminhados para a internação voluntária ou involuntária no Município;
 
 II - Área de Resultado Educação:
 
@@ -111,7 +131,7 @@ d) melhoria e ampliação do atendimento à educação de jovens e adultos - EJA
 
 e) valorização e qualificação dos profissionais da RME-BH, com incentivo à formação continuada, ao uso de novas tecnologias e de plataformas educacionais baseadas em inteligência artificial, com foco na atualização pedagógica, na personalização e no acompanhamento da aprendizagem, na ampliação das estratégias de avaliação, no desenvolvimento integral dos estudantes e na integração das tecnologias digitais ao cotidiano escolar;
 
-f) ampliação do acesso, pelos alunos da RME-BH, à inclusão digital e à utilização de tecnologias educacionais inovadoras, como plataformas de ensino online, aplicativos educativos, ferramentas de aprendizado interativo e soluções baseadas em inteligência artificial, resguardada a observância dos limites ao uso de telas recomendados pela Organização Mundial da Saúde - OMS - e demais órgãos competentes;
+f) ampliação do acesso, pelos alunos da RME-BH, à inclusão digital e à utilização de tecnologias educacionais inovadoras, como plataformas de ensino *online*, aplicativos educativos, ferramentas de aprendizado interativo e soluções baseadas em inteligência artificial, resguardada a observância dos limites ao uso de telas recomendados pela Organização Mundial da Saúde - OMS - e demais órgãos competentes;
 
 g) incentivo à participação da comunidade e das famílias no processo educativo;
 
@@ -195,7 +215,7 @@ t) promoção de mecanismos de combate à comercialização e ao uso de drogas;
 
 u) promoção de mecanismos de combate ao crime organizado, com o fomento de parcerias com os órgãos e as entidades de segurança pública, inclusive de outras esferas governamentais, tais como a Polícia Militar do Estado de Minas Gerais - PMMG - e o Ministério Público do Estado de Minas Gerais- MPMG;
 
-v) investimento em softwares de reconhecimento facial e de leitura de placas veiculares como instrumentos de combate à criminalidade;
+v) investimento em *softwares* de reconhecimento facial e de leitura de placas veiculares como instrumentos de combate à criminalidade;
 
 IV - Área de Resultado Mobilidade Urbana:
 
@@ -305,7 +325,7 @@ d) ampliação e investimento nos cursos de qualificação profissional e de emp
 
 e) ampliação do apoio ao microcrédito produtivo e da concessão de incentivos para instalação de empresas comerciais, industriais e prestadoras de serviços;
 
-f) fortalecimento das políticas de estímulo à inovação e ao desenvolvimento de startups, com foco em tecnologias emergentes e em soluções inovadoras para problemas urbanos;
+f) fortalecimento das políticas de estímulo à inovação e ao desenvolvimento de *startups*, com foco em tecnologias emergentes e em soluções inovadoras para problemas urbanos;
 
 g) identificação e divulgação de oportunidades de investimentos e de fomento à permanência de empresas, associações e cooperativas, especialmente de base tecnológica, e de empreendimentos da economia popular solidária;
 
@@ -329,7 +349,7 @@ p) fortalecimento das políticas de estímulo ao empreendedorismo feminino, impl
 
 q) produção e consolidação de dados públicos e indicadores de monitoramento da atividade econômica segmentados por regionais, com a finalidade de compreender e valorizar as vocações econômicas locais;
 
-r) promoção de hackathons e desafios públicos voltados a startups e a empreendedores inovadores para o desenvolvimento de soluções tecnológicas para os desafios econômicos da cidade, com foco especial nos setores de comércio e serviços;
+r) promoção de *hackathons* e desafios públicos voltados a *startups* e a empreendedores inovadores para o desenvolvimento de soluções tecnológicas para os desafios econômicos da cidade, com foco especial nos setores de comércio e serviços;
 
 s) fortalecimento das políticas de estímulo ao empreendedorismo de pessoas com Transtorno do Espectro Autista - TEA, implementando políticas, programas e ações para estimular as pessoas com TEA a empreender;
 
@@ -345,7 +365,9 @@ x) revitalização das áreas urbanas degradadas, promovendo a organização do 
 
 y) fortalecimento das políticas públicas de incentivo à economia criativa, com estímulo à implantação e à valorização de feiras de artesanato e de alimentação no Município;
 
-z) fortalecimento de políticas públicas voltadas ao fomento de empresas familiares e da economia doméstica, com incentivo à geração de renda, à capacitação técnica, à promoção do empreendedorismo, ao acesso ao crédito e à desburocratização, especialmente voltadas às famílias de baixa renda, reconhecendo seu papel na sustentabilidade econômica local e no desenvolvimento territorial; aa) promoção de medidas de desoneração fiscal para famílias numerosas, com mais de 3 (três) filhos, como instrumento de justiça distributiva e alívio tributário, em razão dos maiores encargos econômicos enfrentados por esses núcleos familiares;
+z) fortalecimento de políticas públicas voltadas ao fomento de empresas familiares e da economia doméstica, com incentivo à geração de renda, à capacitação técnica, à promoção do empreendedorismo, ao acesso ao crédito e à desburocratização, especialmente voltadas às famílias de baixa renda, reconhecendo seu papel na sustentabilidade econômica local e no desenvolvimento territorial;
+
+aa) promoção de medidas de desoneração fiscal para famílias numerosas, com mais de 3 (três) filhos, como instrumento de justiça distributiva e alívio tributário, em razão dos maiores encargos econômicos enfrentados por esses núcleos familiares;
 
 VII - Área de Resultado Cultura:
 
@@ -431,7 +453,39 @@ x) investimento em estudos, projetos e obras de drenagem estruturantes que incor
 
 y) aprimoramento e instalação da infraestrutura dos parques municipais, garantindo seu pleno funcionamento e melhorando suas condições de acesso, uso e manutenção;
 
-z) proteção e estruturação dos espaços verdes e de uso coletivo localizados em vilas, favelas e ocupações, garantindo plenas condições de acesso, uso e manutenção; aa) garantia da realização de obras de infraestrutura destinadas à adaptação e à mitigação das mudanças climáticas sobre a infraestrutura urbana instalada; ab) fomento a modelos de cooperação com o setor privado e com organizações da sociedade civil para a qualificação da gestão, manutenção e infraestrutura dos parques e das áreas verdes da cidade; ac) ampliação e qualificação da coleta seletiva no território municipal, com incentivo à instalação de pontos de entrega acessíveis, à realização de campanhas educativas voltadas para a separação de resíduos e à organização adequada da triagem, em espaços estruturados e compatíveis com a política de limpeza urbana e com a dignidade do trabalho; ad) incentivo à organização produtiva da cadeia da coleta seletiva, com valorização de cooperativas e trabalhadores do setor, especialmente por meio da transição da triagem em vias públicas para espaços estruturados e adequados; ae) elaboração de Plano Municipal de Políticas pelos Direitos Animais, inserido na Agenda Municipal de Proteção, Defesa e Direitos Animais, por meio de rede intersetorial de programas, ações e projetos de políticas públicas; af) promoção das políticas de integração dos sistemas de Proteção Animal e Crimes contra a Fauna, com o fortalecimento da cultura de paz e respeito aos animais em consonância com Programa Nacional de Proteção e Manejo Populacional Ético de Cães e Gatos; ag) preservação e valorização do Zoológico, Aquário e Jardim Botânico como bens públicos, com espaços para a educação ambiental, a proteção e a preservação dos animais; ah) promoção de ações voltadas ao cumprimento das metas estabelecidas pelo Marco Legal do Saneamento Básico, com foco na universalização do acesso à água potável e à coleta e tratamento de esgoto, na redução de perdas, na eficiência dos serviços e na melhoria da qualidade ambiental, com prioridade para as regiões de maior vulnerabilidade social, visando resguardar a dignidade da pessoa humana; ai) acolhimento e proteção de equídeos impactados pela extinção da tração animal no Município; aj) ampliação da rede pública de atendimento veterinário regionalizado, com foco em população vulnerável; ak) aperfeiçoamento da política pública de esterilização de cães e gatos, com enfoque em bem-estar animal; al) ampliação da coleta seletiva de papel, plástico, metal e vidro e sua distribuição proporcional em todas as regionais, otimização da gestão de resíduos orgânicos e de construção civil - RCC - e implementação de legislação municipal específica para a logística reversa; am) elaboração de plano de manejo para animais abandonados em todo o território do Município, não se restringindo apenas às áreas dos parques municipais; an) fomento a políticas de manejo populacional ético e responsável de cães e gatos, voltadas à prevenção de zoonoses, ao controle reprodutivo e à mitigação do acúmulo indevido de animais; ao) fomento a políticas e ações educativas que alertem a população sobre a criminalidade do abandono e dos maus-tratos contra animais; ap) proteção da integridade física e psíquica, da saúde e da vida dos animais em qualquer situação;
+z) proteção e estruturação dos espaços verdes e de uso coletivo localizados em vilas, favelas e ocupações, garantindo plenas condições de acesso, uso e manutenção;
+
+aa) garantia da realização de obras de infraestrutura destinadas à adaptação e à mitigação das mudanças climáticas sobre a infraestrutura urbana instalada;
+
+ab) fomento a modelos de cooperação com o setor privado e com organizações da sociedade civil para a qualificação da gestão, manutenção e infraestrutura dos parques e das áreas verdes da cidade;
+
+ac) ampliação e qualificação da coleta seletiva no território municipal, com incentivo à instalação de pontos de entrega acessíveis, à realização de campanhas educativas voltadas para a separação de resíduos e à organização adequada da triagem, em espaços estruturados e compatíveis com a política de limpeza urbana e com a dignidade do trabalho;
+
+ad) incentivo à organização produtiva da cadeia da coleta seletiva, com valorização de cooperativas e trabalhadores do setor, especialmente por meio da transição da triagem em vias públicas para espaços estruturados e adequados;
+
+ae) elaboração de Plano Municipal de Políticas pelos Direitos Animais, inserido na Agenda Municipal de Proteção, Defesa e Direitos Animais, por meio de rede intersetorial de programas, ações e projetos de políticas públicas;
+
+af) promoção das políticas de integração dos sistemas de Proteção Animal e Crimes contra a Fauna, com o fortalecimento da cultura de paz e respeito aos animais em consonância com Programa Nacional de Proteção e Manejo Populacional Ético de Cães e Gatos;
+
+ag) preservação e valorização do Zoológico, Aquário e Jardim Botânico como bens públicos, com espaços para a educação ambiental, a proteção e a preservação dos animais;
+
+ah) promoção de ações voltadas ao cumprimento das metas estabelecidas pelo Marco Legal do Saneamento Básico, com foco na universalização do acesso à água potável e à coleta e tratamento de esgoto, na redução de perdas, na eficiência dos serviços e na melhoria da qualidade ambiental, com prioridade para as regiões de maior vulnerabilidade social, visando resguardar a dignidade da pessoa humana;
+
+ai) acolhimento e proteção de equídeos impactados pela extinção da tração animal no Município;
+
+aj) ampliação da rede pública de atendimento veterinário regionalizado, com foco em população vulnerável;
+
+ak) aperfeiçoamento da política pública de esterilização de cães e gatos, com enfoque em bem-estar animal;
+
+al) ampliação da coleta seletiva de papel, plástico, metal e vidro e sua distribuição proporcional em todas as regionais, otimização da gestão de resíduos orgânicos e de construção civil - RCC - e implementação de legislação municipal específica para a logística reversa;
+
+am) elaboração de plano de manejo para animais abandonados em todo o território do Município, não se restringindo apenas às áreas dos parques municipais;
+
+an) fomento a políticas de manejo populacional ético e responsável de cães e gatos, voltadas à prevenção de zoonoses, ao controle reprodutivo e à mitigação do acúmulo indevido de animais;
+
+ao) fomento a políticas e ações educativas que alertem a população sobre a criminalidade do abandono e dos maus-tratos contra animais;
+
+ap) proteção da integridade física e psíquica, da saúde e da vida dos animais em qualquer situação;
 
 IX - Área de Resultado Proteção Social, Segurança Alimentar e Esportes:
 
@@ -485,7 +539,29 @@ x) promoção de discussões, estudos e diagnósticos voltados à estruturação
 
 y) promoção de estudos, diagnósticos e discussões voltados à aprovação do Plano Municipal de Enfrentamento à Violência contra Crianças e Adolescentes;
 
-z) promoção de estudos, diagnósticos e discussões voltados à aprovação do Plano Municipal de Enfrentamento à Violência Sexual contra Crianças e Adolescentes; aa) promoção de políticas públicas voltadas à manutenção periódica e qualificada dos campos de futebol e das quadras poliesportivas do Município, assegurando infraestrutura segura e acessível à população, com prioridade para as áreas de maior vulnerabilidade social; ab) fortalecimento da implementação da Política Municipal de Cuidado e da organização e sistematização do Plano Municipal de Cuidados, priorizando a participação popular e os diálogos regionais nessas construções; ac) melhoria contínua da infraestrutura das unidades de assistência social, incluindo reforma, ampliação e aquisição de novos equipamentos, assim como por meio da adoção de medidas de modernização, com o uso de novas tecnologias digitais de comunicação e transmissão de informações, serviços de teleconsulta e sistemas de gestão eletrônica de documentos; ad) fortalecimento da cadeia produtiva de plantas medicinais na agricultura urbana e em comunidades tradicionais, com ênfase no cultivo de forma sustentável, na promoção da geração de renda e na educação ambiental; ae) fortalecimento e fomento de casas de acolhimento voltadas a gestantes e puérperas em situação de rua e de casas de bebês e unidades de acolhimento infantil como medidas de proteção à maternidade vulnerável, à primeira infância e à dignidade da pessoa humana, com oferta de suporte social, psicológico e estrutural; af) aprimoramento das políticas de acolhimento da população em situação de rua e de seus animais; ag) promoção de políticas públicas que assegurem proteção, acessibilidade e acolhimento adequado às pessoas surdas em situação de violência no Município; ah) implementação gradativa de melhorias e construção de pistas destinadas aos esportes urbanos, como patins e skate; ai) fortalecimento e fomento do instituto da Entrega Legal, em articulação com a Vara da Infância e Juventude, como alternativa para proteger a dignidade da pessoa humana desde a concepção e a integridade física e mental da gestante, assim como a promoção de políticas de incentivo às adoções tardias, com suporte psicossocial às famílias interessadas e às crianças e aos adolescentes em acolhimento institucional; aj) incentivo ao abrigamento das pessoas em situação de rua nos equipamentos públicos municipais; ak) fortalecimento da relação entre os equipamentos destinados à população em situação de rua e da Saúde, para encaminhamento e tratamento mais célere;
+z) promoção de estudos, diagnósticos e discussões voltados à aprovação do Plano Municipal de Enfrentamento à Violência Sexual contra Crianças e Adolescentes;
+
+aa) promoção de políticas públicas voltadas à manutenção periódica e qualificada dos campos de futebol e das quadras poliesportivas do Município, assegurando infraestrutura segura e acessível à população, com prioridade para as áreas de maior vulnerabilidade social;
+
+ab) fortalecimento da implementação da Política Municipal de Cuidado e da organização e sistematização do Plano Municipal de Cuidados, priorizando a participação popular e os diálogos regionais nessas construções;
+
+ac) melhoria contínua da infraestrutura das unidades de assistência social, incluindo reforma, ampliação e aquisição de novos equipamentos, assim como por meio da adoção de medidas de modernização, com o uso de novas tecnologias digitais de comunicação e transmissão de informações, serviços de teleconsulta e sistemas de gestão eletrônica de documentos;
+
+ad) fortalecimento da cadeia produtiva de plantas medicinais na agricultura urbana e em comunidades tradicionais, com ênfase no cultivo de forma sustentável, na promoção da geração de renda e na educação ambiental;
+
+ae) fortalecimento e fomento de casas de acolhimento voltadas a gestantes e puérperas em situação de rua e de casas de bebês e unidades de acolhimento infantil como medidas de proteção à maternidade vulnerável, à primeira infância e à dignidade da pessoa humana, com oferta de suporte social, psicológico e estrutural;
+
+af) aprimoramento das políticas de acolhimento da população em situação de rua e de seus animais;
+
+ag) promoção de políticas públicas que assegurem proteção, acessibilidade e acolhimento adequado às pessoas surdas em situação de violência no Município;
+
+ah) implementação gradativa de melhorias e construção de pistas destinadas aos esportes urbanos, como patins e *skate*;
+
+ai) fortalecimento e fomento do instituto da Entrega Legal, em articulação com a Vara da Infância e Juventude, como alternativa para proteger a dignidade da pessoa humana desde a concepção e a integridade física e mental da gestante, assim como a promoção de políticas de incentivo às adoções tardias, com suporte psicossocial às famílias interessadas e às crianças e aos adolescentes em acolhimento institucional;
+
+aj) incentivo ao abrigamento das pessoas em situação de rua nos equipamentos públicos municipais;
+
+ak) fortalecimento da relação entre os equipamentos destinados à população em situação de rua e da Saúde, para encaminhamento e tratamento mais célere;
 
 X - Área de Resultado Atendimento ao Cidadão e Melhoria da Gestão:
 
@@ -527,7 +603,7 @@ r) retomada e aprimoramento do processo do OP;
 
 s) fomento a políticas públicas de transparência na execução de obras públicas, com incentivo à divulgação acessível de informações relativas ao andamento, aos prazos, aos valores e às alterações contratuais, inclusive por meio de ferramentas digitais que possibilitem o acompanhamento pelo cidadão.
 
-#### CAPÍTULO III DA ORGANIZAÇÃO E DA ESTRUTURA DOS ORÇAMENTOS
+#### CAPÍTULO III — DA ORGANIZAÇÃO E DA ESTRUTURA DOS ORÇAMENTOS
 
 **Art. 3º** - Para os efeitos desta lei, entende-se por:
 
@@ -627,13 +703,13 @@ XV - demonstrativo das obras aprovadas no OP para a rodada 2024/2025, assim como
 
 XVI - discriminação da receita e da despesa de forma a evidenciar a política econômica e financeira e o programa de trabalho do governo, obedecidos os princípios de unidade, universalidade e anualidade.
 
-**§ 1º** - O demonstrativo de aplicação de recursos públicos na manutenção e no desenvolvimento do ensino de que trata o inciso X do caput deste artigo deverá apresentar a despesa discriminada por função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa e modalidade de aplicação.
+**§ 1º** - O demonstrativo de aplicação de recursos públicos na manutenção e no desenvolvimento do ensino de que trata o inciso X do *caput* deste artigo deverá apresentar a despesa discriminada por função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa e modalidade de aplicação.
 
 **§ 2º** - O PLOA, seus anexos e suas alterações serão disponibilizados em meio eletrônico, inclusive em banco de dados, quando for o caso.
 
-#### CAPÍTULO IV DAS DIRETRIZES PARA A ELABORAÇÃO E PARA A EXECUÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
+#### CAPÍTULO IV — DAS DIRETRIZES PARA A ELABORAÇÃO E PARA A EXECUÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
 
-##### Seção I Das Diretrizes Gerais
+##### Seção I — Das Diretrizes Gerais
 
 **Art. 8º** - A LOA para o exercício de 2026, que compreende o Orçamento Fiscal, o Orçamento da Seguridade Social e o Orçamento de Investimento das Empresas controladas pelo Município, será elaborada conforme as diretrizes, os objetivos e as metas estabelecidas no PPAG 2026-2029 e nesta lei, observadas as normas da Lei Federal nº 4.320/64 e da Lei Complementar Federal nº 101/00.
 
@@ -657,13 +733,13 @@ VI - Relatório de Execução do OP em suas diversas modalidades, contendo a rel
 
 VII - Relatório de Execução das Despesas por Regional, contendo despesas previstas e executadas, discriminadas conforme o parágrafo único deste artigo, além do valor total por regional;
 
-VIII - Relatório de Execução de Emendas Parlamentares, contendo, no mínimo, nome do vereador autor, número da emenda, objeto da emenda, órgão executor, valor da emenda em reais, com indicação clara e simplificada do status de execução da emenda, incluindo a previsão de data para o pagamento ou início efetivo da execução;
+VIII - Relatório de Execução de Emendas Parlamentares, contendo, no mínimo, nome do vereador autor, número da emenda, objeto da emenda, órgão executor, valor da emenda em reais, com indicação clara e simplificada do *status* de execução da emenda, incluindo a previsão de data para o pagamento ou início efetivo da execução;
 
 IX - Relatório de Operações de Crédito estimadas, contratadas e não contratadas.
 
-**§ 1º** - As despesas a que se referem os incisos I, III, IV, V, VI e VII do caput deste artigo serão discriminadas por órgão, unidade orçamentária, função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento, esfera orçamentária e fonte de recurso.
+**§ 1º** - As despesas a que se referem os incisos I, III, IV, V, VI e VII do *caput* deste artigo serão discriminadas por órgão, unidade orçamentária, função, subfunção, programa, ação, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento, esfera orçamentária e fonte de recurso.
 
-**§ 2º** - Nos 7 (sete) dias úteis anteriores às audiências públicas previstas no § 1º do art. 11 desta lei, o Executivo divulgará no sítio eletrônico da PBH e encaminhará à CMBH os relatórios técnicos previstos em lei e os dispostos no caput deste artigo, além de versão simplificada de sua prestação de contas quadrimestral.
+**§ 2º** - Nos 7 (sete) dias úteis anteriores às audiências públicas previstas no § 1º do art. 11 desta lei, o Executivo divulgará no sítio eletrônico da PBH e encaminhará à CMBH os relatórios técnicos previstos em lei e os dispostos no *caput* deste artigo, além de versão simplificada de sua prestação de contas quadrimestral.
 
 **Art. 11** - A CMBH, com base nos princípios de transparência e publicidade, publicará relatórios de execução orçamentária e de gestão fiscal de seu orçamento, conforme estabelece o art. 9º desta lei.
 
@@ -695,7 +771,7 @@ e) outras atividades realizadas no respectivo quadrimestre.
 
 **Art. 14** - Além de observar as demais diretrizes estabelecidas nesta lei, a alocação de recursos na LOA e em seus créditos adicionais será feita de forma a propiciar o controle dos custos de ações e a avaliação dos resultados de programas de governo.
 
-**Parágrafo único** - O controle de custos de que trata o caput deste artigo será orientado para o estabelecimento da relação entre a despesa pública e o resultado obtido, de forma a priorizar a análise da eficiência na alocação dos recursos, permitindo o acompanhamento das gestões orçamentária, financeira e patrimonial.
+**Parágrafo único** - O controle de custos de que trata o *caput* deste artigo será orientado para o estabelecimento da relação entre a despesa pública e o resultado obtido, de forma a priorizar a análise da eficiência na alocação dos recursos, permitindo o acompanhamento das gestões orçamentária, financeira e patrimonial.
 
 **Art. 15** - A avaliação dos programas municipais definidos na LOA será realizada periodicamente por meio do comparativo das metas físicas e financeiras planejadas e executadas, com base nos principais indicadores de políticas públicas.
 
@@ -705,9 +781,9 @@ I - elaboração de metodologia de acompanhamento e de avaliação dos benefíci
 
 II - designação dos órgãos responsáveis pela supervisão, pelo acompanhamento e pela avaliação dos resultados alcançados.
 
-**§ 2º** - O resultado da avaliação de que trata o caput deste artigo será disponibilizado em linguagem clara e compreensível ao cidadão em meio eletrônico, inclusive em banco de dados.
+**§ 2º** - O resultado da avaliação de que trata o *caput* deste artigo será disponibilizado em linguagem clara e compreensível ao cidadão em meio eletrônico, inclusive em banco de dados.
 
-**§ 3º** - O Executivo apresentará o resultado da avaliação de que trata o caput deste artigo, com um comparativo das metas físicas e financeiras planejadas e executadas, nas audiências públicas de prestação de contas realizadas quadrimestralmente pela Comissão de Orçamento e Finanças Públicas da CMBH.
+**§ 3º** - O Executivo apresentará o resultado da avaliação de que trata o *caput* deste artigo, com um comparativo das metas físicas e financeiras planejadas e executadas, nas audiências públicas de prestação de contas realizadas quadrimestralmente pela Comissão de Orçamento e Finanças Públicas da CMBH.
 
 **§ 4º** - O Executivo deverá disponibilizar, pelo menos 7 (sete) dias antes da audiência a que se refere o § 3º deste artigo, um Relatório de Execução, em linguagem clara e compreensível aos parlamentares e aos cidadãos, por área de resultado e por programa, contendo o comparativo das metas físicas e financeiras planejadas e executadas, de modo a possibilitar uma análise das políticas públicas e a aumentar a transparência das ações do Executivo.
 
@@ -741,7 +817,7 @@ IV - na hipótese de descumprimento do percentual mínimo de aplicação dos rec
 
 V - na hipótese de manutenção do descumprimento dos percentuais a que se refere o inciso IV deste parágrafo, todas as emendas individuais do parlamentar serão desconsideradas para fins de apuração do cumprimento das regras estabelecidas na LOMBH referentes à obrigatoriedade de execução das emendas individuais;
 
-VI - o valor das emendas individuais por autor corresponderá a 1/41 (um quarenta e um avos) do montante previsto no caput deste artigo e servirá como base para apuração do cumprimento dos percentuais a que se referem os incisos IV e V deste parágrafo;
+VI - o valor das emendas individuais por autor corresponderá a 1/41 (um quarenta e um avos) do montante previsto no *caput* deste artigo e servirá como base para apuração do cumprimento dos percentuais a que se referem os incisos IV e V deste parágrafo;
 
 VII - na hipótese de o remanejamento previsto no inciso I deste parágrafo ser de ordem orçamentária e não depender da aprovação do projeto de lei a que se refere o inciso III deste parágrafo, o Executivo publicará decreto de suplementação em atendimento à correção necessária para a viabilização daquelas programações;
 
@@ -799,7 +875,7 @@ XVI - as emendas com indicação de recursos para OSC, cujo beneficiário não e
 
 **§ 5º** - Os impedimentos de ordem técnica de que trata este artigo serão apurados pelos gestores responsáveis pela execução das respectivas programações orçamentárias, nos órgãos setoriais e nas unidades orçamentárias, e comporão relatório a ser formalmente comunicado pelo Executivo.
 
-**§ 6º** - A parcela da Reserva de Recursos a que se refere o caput deste artigo que não for utilizada pelos parlamentares para indicação de emendas individuais durante o processo de tramitação da LOA de 2026 poderá ser utilizada pelo Executivo como fonte de recursos para a abertura de créditos adicionais.
+**§ 6º** - A parcela da Reserva de Recursos a que se refere o *caput* deste artigo que não for utilizada pelos parlamentares para indicação de emendas individuais durante o processo de tramitação da LOA de 2026 poderá ser utilizada pelo Executivo como fonte de recursos para a abertura de créditos adicionais.
 
 **§ 7º** - As entidades privadas eventualmente indicadas como beneficiadas deverão, para fins de operacionalização das emendas individuais de execução obrigatória a elas destinadas, apresentar plano de trabalho, sujeito à avaliação técnica do Executivo, que deverá conter:
 
@@ -859,7 +935,7 @@ III - O Executivo consolidará as propostas e encaminhará o CatMep à CMBH, em 
 
 **Art. 25** - A CMBH encaminhará ao Executivo sua proposta orçamentária para 2026, para inserção no PLOA, até o último dia útil do mês de julho de 2025, observado o disposto nesta lei.
 
-##### Seção II Da Execução e das Alterações da Lei do Orçamento Anual
+##### Seção II — Da Execução e das Alterações da Lei do Orçamento Anual
 
 **Art. 26** - O Executivo poderá, mediante instrumento jurídico específico, fazer transferências, nos termos do disposto no art. 25 da Lei Complementar Federal nº 101/00, observado o interesse do Município.
 
@@ -869,13 +945,13 @@ III - O Executivo consolidará as propostas e encaminhará o CatMep à CMBH, em 
 
 **Art. 29** - No prazo previsto no art. 28 desta lei, o Executivo publicará as receitas previstas, desdobradas em metas bimestrais, com as medidas de combate à evasão e à sonegação, assim como as quantidades e os valores das ações ajuizadas para a cobrança da dívida ativa e o montante dos créditos tributários passíveis de cobrança administrativa, nos termos do art. 13 da Lei Complementar Federal nº 101/00.
 
-**Parágrafo único** - Os dados a que se refere o caput deste artigo devem ser atualizados a cada quadrimestre e publicados no Portal da Transparência da PBH.
+**Parágrafo único** - Os dados a que se refere o *caput* deste artigo devem ser atualizados a cada quadrimestre e publicados no Portal da Transparência da PBH.
 
 **Art. 30** - Os critérios e a forma de limitação de empenho de que trata a alínea “b” do inciso I do art. 4º da Lei Complementar Federal nº 101/00 serão processados mediante os seguintes procedimentos operacional e contábil:
 
 I - revisão física e financeira contratual, adequando-se aos limites definidos por órgãos responsáveis pela política econômica e financeira do Município, formalizadas pelo respectivo aditamento contratual;
 
-II - contingenciamento do saldo da Nota de Empenho a liquidar, ajustando-se à revisão contratual determinada no inciso I do caput deste artigo.
+II - contingenciamento do saldo da Nota de Empenho a liquidar, ajustando-se à revisão contratual determinada no inciso I do *caput* deste artigo.
 
 **Art. 31** - O critério para limitação dos valores financeiros da CMBH de que trata o § 3º do art. 9º da Lei Complementar Federal nº 101/00, levará em consideração as medidas contingenciadoras do Executivo constantes nesta lei.
 
@@ -907,7 +983,7 @@ VIII - despesas com o Programa de Formação do Patrimônio do Servidor Público
 
 **Art. 33** - O Executivo poderá, mediante decreto, transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadas na LOA de 2026 e em créditos adicionais, em decorrência da extinção, da transformação, da transferência, da incorporação, da criação ou do desmembramento de órgãos e entidades, assim como de alterações de suas competências ou atribuições, mantida a estrutura programática, conforme definida no art. 5º desta lei, assim como as diretrizes, os objetivos e as metas estabelecidas nesta lei.
 
-**Parágrafo único** - A transposição, o remanejamento e a transferência a que se refere o caput deste artigo não poderão resultar em alteração dos valores das programações aprovadas na LOA de 2026, podendo haver adequação das classificações institucional, funcional, programática e econômica ao novo órgão.
+**Parágrafo único** - A transposição, o remanejamento e a transferência a que se refere o *caput* deste artigo não poderão resultar em alteração dos valores das programações aprovadas na LOA de 2026, podendo haver adequação das classificações institucional, funcional, programática e econômica ao novo órgão.
 
 **Art. 34** - As alterações decorrentes da abertura e da reabertura de créditos adicionais integrarão os quadros de detalhamento de despesa.
 
@@ -929,7 +1005,7 @@ IV - orçamento final ajustado da dotação após as alterações decorrentes do
 
 I - cópia com inteiro teor do contrato;
 
-II - relatório contendo as seguintes informações dos contratos previstos no inciso I do caput deste artigo:
+II - relatório contendo as seguintes informações dos contratos previstos no inciso I do *caput* deste artigo:
 
 a) credor;
 
@@ -943,7 +1019,7 @@ e) cronograma de desembolso;
 
 f) lei autorizativa;
 
-III - relatórios contendo as seguintes informações da dívida prevista no caput deste artigo e por contrato previsto nos incisos I e II do caput deste artigo:
+III - relatórios contendo as seguintes informações da dívida prevista no *caput* deste artigo e por contrato previsto nos incisos I e II do *caput* deste artigo:
 
 a) saldo anterior;
 
@@ -957,7 +1033,7 @@ e) saldo final.
 
 **Art. 39** - Na hipótese de substituição do Sistema Orçamentário Financeiro - SOF- por outro sistema de acompanhamento da gestão orçamentária e financeira, quaisquer alterações na estrutura de discriminação da despesa deverão respeitar o disposto no art. 5º desta lei e as dotações orçamentárias aprovadas na LOA de 2026.
 
-##### Seção III Do Controle e da Transparência
+##### Seção III — Do Controle e da Transparência
 
 **Art. 40** - Para fins de transparência da gestão fiscal e em observância ao princípio da publicidade, o Executivo tornará disponíveis no Portal da Transparência da PBH, sem prejuízo das informações que lá constam, informações de interesse público relativas a:
 
@@ -1039,9 +1115,9 @@ c) resultados alcançados;
 
 d) dados gerais de acompanhamento de programas, ações, projetos e obras.
 
-**Parágrafo único** - As informações elencadas no caput deste artigo deverão ser atualizadas, pelo menos, a cada quadrimestre.
+**Parágrafo único** - As informações elencadas no *caput* deste artigo deverão ser atualizadas, pelo menos, a cada quadrimestre.
 
-#### CAPÍTULO V DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL E COM ENCARGOS SOCIAIS
+#### CAPÍTULO V — DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL E COM ENCARGOS SOCIAIS
 
 **Art. 41** - Para fins de atendimento ao disposto nos incisos I e II do § 1º do art. 169 da CF, ficam autorizados para o exercício de 2026, de acordo com os limites estabelecidos na Emenda Constitucional nº 58, de 23 de setembro de 2009, e na Lei Complementar Federal nº 101/00:
 
@@ -1057,9 +1133,9 @@ IV - a criação de abono para despesas extraordinárias de deslocamento por mot
 
 **Art. 42** - O disposto no § 1º do art. 18 da Lei Complementar Federal nº 101/00 aplica-se, exclusivamente, para fins de cálculo do limite da despesa total com pessoal, independentemente da legalidade ou da validade dos contratos.
 
-**Parágrafo único** - Considera-se como substituição de servidores e empregados públicos, para efeito do disposto no caput deste artigo, os contratos de terceirização relativos à execução de atividades que sejam inerentes a categorias funcionais existentes, abrangidas por planos de cargos do quadro de pessoal do órgão ou da entidade, salvo expressa disposição legal em contrário.
+**Parágrafo único** - Considera-se como substituição de servidores e empregados públicos, para efeito do disposto no *caput* deste artigo, os contratos de terceirização relativos à execução de atividades que sejam inerentes a categorias funcionais existentes, abrangidas por planos de cargos do quadro de pessoal do órgão ou da entidade, salvo expressa disposição legal em contrário.
 
-**Art. 43** - Os poderes Executivo e Legislativo disponibilizarão e manterão atualizada, nos respectivos sítios eletrônicos na internet, no Portal da Transparência ou equivalente, preferencialmente no link destinado à divulgação de informações sobre recursos humanos, em formato de dados abertos, tabela por órgão, autarquia, fundação e empresa estatal dependente, com os quantitativos, por níveis e o total geral, de:
+**Art. 43** - Os poderes Executivo e Legislativo disponibilizarão e manterão atualizada, nos respectivos sítios eletrônicos na internet, no Portal da Transparência ou equivalente, preferencialmente no *link* destinado à divulgação de informações sobre recursos humanos, em formato de dados abertos, tabela por órgão, autarquia, fundação e empresa estatal dependente, com os quantitativos, por níveis e o total geral, de:
 
 I - cargos efetivos vagos ou ocupados por servidores estáveis ou não estáveis, agrupados por nível e denominação;
 
@@ -1067,17 +1143,17 @@ II - cargos em comissão e funções de confiança vagos ou ocupados por servido
 
 III - pessoal contratado por tempo determinado.
 
-#### CAPÍTULO VI DAS TRANSFERÊNCIAS PARA AS ORGANIZAÇÕES DA SOCIEDADE CIVIL
+#### CAPÍTULO VI — DAS TRANSFERÊNCIAS PARA AS ORGANIZAÇÕES DA SOCIEDADE CIVIL
 
 **Art. 44** - A transferência de recursos a título de parcerias voluntárias para as OSCs atenderá às entidades privadas sem fins lucrativos que contemplem os requisitos legais de idoneidade e de regularidade documental, que desenvolvam, em regime de mútua cooperação, atividades ou projetos para a consecução de finalidades de interesse público, observadas as diretrizes e as legislações específicas de cada política pública setorial.
 
-**§ 1º** - Para a celebração das parcerias de que trata o caput deste artigo, deverão ser obedecidas as disposições legais vigentes à época da assinatura do instrumento jurídico.
+**§ 1º** - Para a celebração das parcerias de que trata o *caput* deste artigo, deverão ser obedecidas as disposições legais vigentes à época da assinatura do instrumento jurídico.
 
 **§ 2º** - Quando se tratar de termos de fomento e de colaboração, deverão ser observadas a Lei Federal nº 13.019, de 31 de julho de 2014, e as respectivas resoluções e demais legislações que regem a matéria.
 
 **§ 3º** - Quando se tratar de termos de parcerias a serem firmados com as Organizações da Sociedade Civil de Interesse Público - Oscips, deverão ser observados a Lei Federal nº 9.790, de 23 de março de 1999, e o Decreto Federal nº 3.100, de 30 de junho de 1999, observando-se, no que couber, as disposições das instruções normativas do TCEMG relativas à matéria.
 
-#### CAPÍTULO VII DAS DISPOSIÇÕES SOBRE ALTERAÇÕES DA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO
+#### CAPÍTULO VII — DAS DISPOSIÇÕES SOBRE ALTERAÇÕES DA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO
 
 **Art. 45** - Poderão ser apresentados à CMBH projetos de lei sobre matéria tributária pertinente, visando ao seu aperfeiçoamento, à adequação a normas constitucionais e ao ajustamento a leis complementares e a resoluções federais, tendo como diretrizes a capacidade econômica do contribuinte, a equidade e a justa distribuição de renda na perspectiva da justiça tributária, observando:
 
@@ -1105,7 +1181,7 @@ XI - a concessão, a revisão ou o cancelamento de benefícios fiscais, com base
 
 XII - a ampla defesa e o contraditório no âmbito dos processos tributários administrativos, assim como o julgamento equânime considerando o sistema de precedentes correlato ao tema sob exame.
 
-#### CAPÍTULO VIII DISPOSIÇÕES FINAIS
+#### CAPÍTULO VIII — DISPOSIÇÕES FINAIS
 
 **Art. 46** - Os projetos de lei de concessão de anistia, remissão, subsídio, crédito presumido, concessão de isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo que impliquem redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado, atenderão ao disposto no art. 14 da Lei Complementar Federal nº 101/00, devendo ser instruídos com:
 
@@ -1137,11 +1213,11 @@ IV - promover as medidas necessárias para ajustar os dispêndios ao efetivo com
 
 V - designar órgãos centrais para movimentar dotações comuns atribuídas às diversas unidades orçamentárias e unidades administrativas regionalizadas.
 
-**Parágrafo único** - A abertura de crédito suplementar a que se refere o inciso I do caput deste artigo deverá trazer limites específicos para as movimentações orçamentárias que envolvam o grupo de natureza de despesa Pessoal e Encargos Sociais, código 01, e o Fundo Municipal de Saúde.
+**Parágrafo único** - A abertura de crédito suplementar a que se refere o inciso I do *caput* deste artigo deverá trazer limites específicos para as movimentações orçamentárias que envolvam o grupo de natureza de despesa Pessoal e Encargos Sociais, código 01, e o Fundo Municipal de Saúde.
 
 **Art. 50** - A abertura de crédito suplementar proveniente do superávit financeiro apurado no balanço patrimonial do exercício de 2025 não será considerada para fins de limite de movimentações orçamentárias a que se refere o inciso I do art. 49 desta lei, tendo em vista que as receitas previstas na LOA seguem o regime de caixa e, portanto, não incluem eventuais recursos arrecadados em exercícios anteriores.
 
-**Parágrafo único** - Em atendimento aos incisos V e VII do caput do art. 167 da CF, a abertura de crédito suplementar a que se refere o caput deste artigo limitar-se-á aos valores apurados no balanço patrimonial do exercício de 2025.
+**Parágrafo único** - Em atendimento aos incisos V e VII do *caput* do art. 167 da CF, a abertura de crédito suplementar a que se refere o *caput* deste artigo limitar-se-á aos valores apurados no balanço patrimonial do exercício de 2025.
 
 **Art. 51** - Não poderão ser apresentadas emendas ao PLOA que alteram o valor de dotações orçamentárias com recursos provenientes de:
 
@@ -1205,7 +1281,9 @@ II - Anexo II - Dos Riscos Fiscais.
 
 Belo Horizonte, 17 de setembro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 324/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 324/25, de autoria do Executivo)*
 

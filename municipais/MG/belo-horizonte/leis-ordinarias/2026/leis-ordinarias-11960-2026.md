@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11960.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11960/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019bc231f477003a"
 sha256_fonte: "d53dbcc86578d729ad79b6a7570a501968a944dd77763febfb28f660a205f5a9"
-sha256_texto: "fec6f15ea80a873f4e10c2d5677f310eb6a9d48b76251cb56c8196ec895b421c"
+sha256_texto: "21fb5ebc7510c2987f5b8deeaaaa54ebfc3c6370ca79b48671a07bbd9aafe59a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.960, de 14 de janeiro de 2026
 
-LEI Nº 11.960, DE 14 DE JANEIRO DE 2026
+**LEI Nº 11.960, DE 14 DE JANEIRO DE 2026**
 
-Institui o Programa Municipal de Incentivo à Inclusão de Cursos e Instruções sobre Manobras de Desengasgo em Recém-nascidos e Bebês na rede pública de saúde do Município.
+**Institui o Programa Municipal de Incentivo à Inclusão de Cursos e Instruções sobre Manobras de Desengasgo em Recém-nascidos e Bebês na rede pública de saúde do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -37,7 +37,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 14 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária dos projetos de lei nº 126/25, de autoria do vereador Sargento Jalyson, e nº 181/25, de autoria da vereadora Flávia Borja, tendo ambos tramitado anexados)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária dos projetos de lei nº 126/25, de autoria do vereador Sargento Jalyson, e nº 181/25, de autoria da vereadora Flávia Borja, tendo ambos tramitado anexados)*
 

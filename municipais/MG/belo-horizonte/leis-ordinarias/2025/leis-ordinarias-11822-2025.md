@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11822.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11822/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76946cc6720194839c256d0083"
 sha256_fonte: "7350ec158c117ce2177f2c36bf980c63348d3e68cb8b00b760ea46fbb9b5312f"
-sha256_texto: "108cfb501d35d3bd71e638423e400ceb84e94f4811f023dca5cf136bffbe739d"
+sha256_texto: "19346ad58725f4bcdd9bb2b7145e1a84f56c76ceeb71597e871edc63628b2f55"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.822, de 17 de janeiro de 2025
 
-LEI Nº 11.822, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.822, DE 17 DE JANEIRO DE 2025**
 
-Reconhece como de relevante interesse cultural do Município o evento religioso Ore Comigo.
+**Reconhece como de relevante interesse cultural do Município o evento religioso Ore Comigo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 996/24, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 996/24, de autoria do vereador Irlan Melo)*
 

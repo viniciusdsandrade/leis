@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11800.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11800/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e490194224a4d5d0187"
 sha256_fonte: "43f13166755e759b5b8e040274e07246e14c823f938664019b64ebd54393d713"
-sha256_texto: "3f5ddd924b02b187558f055ff3a75852daf928e894d97fd69aad37a2e85caec5"
+sha256_texto: "800fce155629f1531d510575e6eada6c6e8a5c96994587d69cfc3ba379b70fe4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.800, de 30 de dezembro de 2024
 
-LEI Nº 11.800, DE 30 DE DEZEMBRO DE 2024
+**LEI Nº 11.800, DE 30 DE DEZEMBRO DE 2024**
 
-Dá o nome de Mário Lúcio da Cunha ao campo de futebol society, no Bairro Fernão Dias.
+**Dá o nome de Mário Lúcio da Cunha ao campo de futebol society, no Bairro Fernão Dias.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 30 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 973/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 973/24, de autoria do vereador Bruno Miranda)*
 

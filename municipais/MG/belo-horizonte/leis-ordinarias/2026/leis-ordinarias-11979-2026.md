@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11979.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11979/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d29ef4bdb0076"
 sha256_fonte: "e34e9b17cb667249ab33495904a73c84a49160937375c0d6d7177154352ea90e"
-sha256_texto: "e287768346f910fbf1dda8a8cc66878214e54cfde1928fdde76e030ec1c67102"
+sha256_texto: "d82132a7f2f26049b9dbdfe542c2df1a2acbf74853e081d78052d7a7cf5512c5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.979, de 25 de março de 2026
 
-LEI Nº 11.979, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.979, DE 25 DE MARÇO DE 2026**
 
-Estabelece diretrizes para orientar políticas públicas voltadas à instalação de usinas fotovoltaicas destinadas a alimentar estações de recarga de veículos elétricos em espaços públicos no Município.
+**Estabelece diretrizes para orientar políticas públicas voltadas à instalação de usinas fotovoltaicas destinadas a alimentar estações de recarga de veículos elétricos em espaços públicos no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +45,9 @@ V - educação e conscientização, por meio de ações informativas que estimul
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 203/25, de autoria do vereador Leonardo Ângelo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 203/25, de autoria do vereador Leonardo Ângelo)*
 

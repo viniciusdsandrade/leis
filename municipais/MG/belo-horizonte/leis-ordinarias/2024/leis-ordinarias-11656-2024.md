@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11656.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11656/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768dec5bbe018e1910679d00be"
 sha256_fonte: "6774bdfc1901052290786513744cd6d279dd33a76d68654cd20786954913680f"
-sha256_texto: "379fb8ade64ce439566daa566c0108b890e90a406cab5e0cdd7066c5c9edcbe2"
+sha256_texto: "b648080cda490240cd1959ee65b6f3f9d0dc8fd6ba420fee97e0d14769e7f7f1"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.656, de 6 de março de 2024
 
-LEI Nº 11.656, DE 6 DE MARÇO DE 2024
+**LEI Nº 11.656, DE 6 DE MARÇO DE 2024**
 
-Dá o nome de José Emílio Moreira à Rua 4384, no Bairro Novo Santa Cecília.
+**Dá o nome de José Emílio Moreira à Rua 4384, no Bairro Novo Santa Cecília.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 697/23, de autoria do vereador Professor Juliano Lopes)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 697/23, de autoria do vereador Professor Juliano Lopes)*
 

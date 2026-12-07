@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11825.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11825/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76946cc6720194838a653d005b"
 sha256_fonte: "636fd6dc94385dd2dcd101e83c7cf2dff58e153159957cb53d38ba76c14e71b8"
-sha256_texto: "d224bb1b12af3c346b4b0ea969397c73635de5a39dbaae0de5dddd5b4f6eabcc"
+sha256_texto: "fe841483c65b9df5a7463fca7e53c2ef2739d347ed105b591733b4394c9fa626"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.825, de 17 de janeiro de 2025
 
-LEI Nº 11.825, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.825, DE 17 DE JANEIRO DE 2025**
 
-Dá o nome de Chico Pereira à Praça da Comunidade, no Bairro Dom Cabral.
+**Dá o nome de Chico Pereira à Praça da Comunidade, no Bairro Dom Cabral.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.003/24, de autoria da vereadora Janaina Cardoso)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 1.003/24, de autoria da vereadora Janaina Cardoso)*
 

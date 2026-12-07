@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11862.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11862/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76971124ca01971c1d987d00d1"
 sha256_fonte: "054889db272aae1ff68afee17f5a2fd49fe00041481fdafa24a39f8e895a7d19"
-sha256_texto: "c8b429385baf6e12007befce2954d41de95b41f57a10d36fa1dfd0e4a964e17c"
+sha256_texto: "d752d96c4ada72a3c14196525159310664a27d366fa6c3b0d72bf207dfe253c5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.862, de 28 de maio de 2025
 
-LEI Nº 11.862, DE 28 DE MAIO DE 2025
+**LEI Nº 11.862, DE 28 DE MAIO DE 2025**
 
-Dispõe sobre a leitura bíblica como recurso paradidático nas escolas públicas e particulares do Município.
+**Dispõe sobre a leitura bíblica como recurso paradidático nas escolas públicas e particulares do Município.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
@@ -39,7 +39,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 28 de maio de 2025
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 825/24, de autoria da vereadora Flávia Borja)
+Presidente
+
+*(Originária do Projeto de Lei nº 825/24, de autoria da vereadora Flávia Borja)*
 

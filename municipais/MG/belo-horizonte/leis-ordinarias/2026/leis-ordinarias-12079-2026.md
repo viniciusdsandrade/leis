@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12079.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12079/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f89d033730068"
 sha256_fonte: "dc29d1548f85e00ad3f394c1b2aa7085d66dbf397ef39a0b2f4332b77d1e97b7"
-sha256_texto: "96c00fb8b78b3cbc21fed251ccda960e5b937f0a6cc18d2106e123a0ec23e35b"
+sha256_texto: "182b5f34179467742d548cad364597e5b9b764c26be55817bc089f04c27ad285"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.079, de 21 de julho de 2026
 
-LEI Nº 12.079, DE 21 DE JULHO DE 2026
+**LEI Nº 12.079, DE 21 DE JULHO DE 2026**
 
-Dispõe sobre a proteção às mudas de árvores durante a execução de serviços de roçada, capina, limpeza urbana e correlatos.
+**Dispõe sobre a proteção às mudas de árvores durante a execução de serviços de roçada, capina, limpeza urbana e correlatos.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a adotar medidas de proteção às mudas de árvores existentes em áreas públicas durante a execução de serviços de roçada, capina, limpeza urbana e correlatos.
 
-**Parágrafo único** - A autorização prevista no caput deste artigo estende-se aos prestadores de serviços contratados e subcontratados para a execução dos serviços a que se refere o caput deste artigo, podendo constar em editais de licitação, termos de referência, contratos administrativos e ordens de serviços firmados após a entrada em vigor desta lei.
+**Parágrafo único** - A autorização prevista no *caput* deste artigo estende-se aos prestadores de serviços contratados e subcontratados para a execução dos serviços a que se refere o *caput* deste artigo, podendo constar em editais de licitação, termos de referência, contratos administrativos e ordens de serviços firmados após a entrada em vigor desta lei.
 
 **Art. 2º** - Para os fins desta lei, considera-se:
 
@@ -39,7 +39,7 @@ II - proteção: qualquer medida preventiva que evite corte, arrancamento, tomba
 
 I - identificar previamente a existência de mudas nas áreas a serem roçadas ou capinadas;
 
-II - posicionar tubos de PVC, os quais devem ter um comprimento mínimo de 25cm (vinte e cinco centímetros) e ser cortados longitudinalmente, em torno da base das mudas antes de iniciar os serviços a que se refere o caput deste artigo;
+II - posicionar tubos de PVC, os quais devem ter um comprimento mínimo de 25cm (vinte e cinco centímetros) e ser cortados longitudinalmente, em torno da base das mudas antes de iniciar os serviços a que se refere o *caput* deste artigo;
 
 III - utilizar materiais visuais ou físicos de sinalização e proteção, tais como estacas, balizas, cercas de arame ou fitas de isolamento, com distância mínima de 30cm (trinta centímetros) do caule da muda.
 
@@ -49,7 +49,9 @@ III - utilizar materiais visuais ou físicos de sinalização e proteção, tais
 
 Belo Horizonte, 21 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 210/25, de autoria do vereador Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 210/25, de autoria do vereador Wagner Ferreira)*
 

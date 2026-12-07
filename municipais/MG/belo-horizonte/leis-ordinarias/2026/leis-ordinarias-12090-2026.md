@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12090.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12090/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019fad7049900165"
 sha256_fonte: "5b0cf38d918219e1776ae75dff85e5ccb8732afce0ddd5b0d5c6be34d1d238a4"
-sha256_texto: "f955381bd931b5dc70f5673175dfb46ad06e1245cc0870aea8a6c32101d02bd2"
+sha256_texto: "054023694cfe2c470a4d050d248dcd0cc1081dfbe8d2eca453cd067710d096f6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.090, de 28 de julho de 2026
 
-LEI Nº 12.090, DE 28 DE JULHO DE 2026
+**LEI Nº 12.090, DE 28 DE JULHO DE 2026**
 
-Dá o nome de Geraldo Senra Delgado à Rua Trinta e Nove, no Bairro Novo Aarão Reis.
+**Dá o nome de Geraldo Senra Delgado à Rua Trinta e Nove, no Bairro Novo Aarão Reis.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 28 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 762/26, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 762/26, de autoria do vereador Neném da Farmácia)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11919.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11919/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a6e6ae2019a7d054bb6008f"
 sha256_fonte: "2fd5c77cac59b2132a3f1564a936a727024155e505abb03c9beefafe8d7bdcf5"
-sha256_texto: "25e836c4bf5da74a392486d7114d07fbe0d8928593185b852a020bc71c09300c"
+sha256_texto: "bcaf202800328b94b6690dea8b2f44bcc6a210c061b48e1487658173d9a7ae3e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.919, de 12 de novembro de 2025
 
-LEI Nº 11.919, DE 12 DE NOVEMBRO DE 2025
+**LEI Nº 11.919, DE 12 DE NOVEMBRO DE 2025**
 
-Dá o nome de Bianca de Paula à Praça 5257, no Bairro Vila Aeroporto.
+**Dá o nome de Bianca de Paula à Praça 5257, no Bairro Vila Aeroporto.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 12 de novembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 381/25, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 381/25, de autoria do vereador Bruno Miranda)*
 

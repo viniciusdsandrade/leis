@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11980.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11980/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d29faf302007d"
 sha256_fonte: "c45561f0b11eba6398f5dd78df2e24ae76b75285bc1a22023274c2c5c5c018fe"
-sha256_texto: "cd8e09f92e8ffb244d1f81697afbc217062a546ca1952e2f76fc42003a264034"
+sha256_texto: "22dc5550df226c175813aa5f1a3de21ad50cad80974876b11e9265855bfca282"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.980, de 25 de março de 2026
 
-LEI Nº 11.980, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.980, DE 25 DE MARÇO DE 2026**
 
-Estabelece regras e procedimentos para o regime jurídico das parcerias celebradas entre a Smed e as OSCs para oferta de educação infantil.
+**Estabelece regras e procedimentos para o regime jurídico das parcerias celebradas entre a Smed e as OSCs para oferta de educação infantil.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,7 @@ VI - outros demonstrados pela Smed como de interesse público ou motivo de forç
 
 **Art. 3º** - No caso de alteração do plano de trabalho aprovada ou solicitada pela Smed durante a execução da parceria, o acréscimo orçamentário deverá ser depositado pela Smed até, no máximo, a última parcela trimestral de cada ano, por meio de aditivo, de acordo com o art. 57 da Lei Federal nº 13.019, de 31 de julho de 2014, o qual determina que o plano de trabalho da parceria poderá ser revisto para alteração de valores ou de metas, mediante termo aditivo ou por apostila ao plano de trabalho original.
 
-**§ 1º** - Para cumprimento do disposto no caput deste artigo, a OSC deverá apresentar, juntamente com a solicitação de adequação ao plano de trabalho:
+**§ 1º** - Para cumprimento do disposto no *caput* deste artigo, a OSC deverá apresentar, juntamente com a solicitação de adequação ao plano de trabalho:
 
 I - descrição dos fatos que justificaram o desequilíbrio no plano de trabalho original;
 
@@ -55,7 +55,7 @@ II - notas fiscais, extratos bancários e outros comprovantes que demonstrem a r
 
 III - orçamentos ou outros meios que comprovem que houve, à época da realização da despesa, a busca pelo melhor preço.
 
-**§ 2º** - O acréscimo orçamentário de que trata o caput deste artigo cujo pedido for apresentado em data posterior a 1º de outubro poderá ser pago na primeira parcela do ano subsequente.
+**§ 2º** - O acréscimo orçamentário de que trata o *caput* deste artigo cujo pedido for apresentado em data posterior a 1º de outubro poderá ser pago na primeira parcela do ano subsequente.
 
 **Art. 4º** - A Smed poderá contestar o pedido de pagamento do acréscimo orçamentário a que se refere o art. 3º desta lei no prazo de 15 (quinze) dias corridos, contados do seu protocolo, notificando a OSC por meios oficiais.
 
@@ -71,7 +71,7 @@ III - advertência por escrito, no caso das despesas compatíveis com o mercado 
 
 **§ 1º** - A Smed regulamentará as consequências da eventual reincidência em advertências.
 
-**§ 2º** - As restituições e a advertência de que tratam os incisos do caput deste artigo serão objeto de apuração em processo administrativo próprio apensado ao da parceria, cabendo sempre o direito ao contraditório, à ampla defesa e ao duplo grau de avaliação por instância administrativamente superior à gerência responsável pela análise anual das contas.
+**§ 2º** - As restituições e a advertência de que tratam os incisos do *caput* deste artigo serão objeto de apuração em processo administrativo próprio apensado ao da parceria, cabendo sempre o direito ao contraditório, à ampla defesa e ao duplo grau de avaliação por instância administrativamente superior à gerência responsável pela análise anual das contas.
 
 **§ 3º** - Além do descumprimento de metas anuais, resultado da avaliação da prestação de contas, podem gerar o processo administrativo de que trata o § 2º deste artigo:
 
@@ -97,7 +97,7 @@ II - processo de auditoria motivada e instaurada pela Smed.
 
 **Art. 13** - Comprovada a necessidade, em virtude da proteção dos alunos, a Smed poderá dispor de 180 (cento e oitenta) dias, contados a partir da apresentação de orçamentos, para efetuar o depósito dos valores necessários à obtenção de Auto de Vistoria do Corpo de Bombeiros - AVCB, os quais deverão ser orçados pelas OSCs, em até 30 dias, e estar em conformidade com os valores praticados no mercado.
 
-**§ 1º** - Em caso de atraso no depósito previsto no caput deste artigo e comprovada a necessidade de renovação da licença, poderá ser aberto processo administrativo para apuração de eventuais responsabilidades.
+**§ 1º** - Em caso de atraso no depósito previsto no *caput* deste artigo e comprovada a necessidade de renovação da licença, poderá ser aberto processo administrativo para apuração de eventuais responsabilidades.
 
 **§ 2º** - Após o recebimento dos recursos, a OSC terá o prazo de 120 (cento e vinte) dias, prorrogáveis por igual período, mediante justificativa, para a apresentação do AVCB.
 
@@ -115,7 +115,9 @@ II - processo de auditoria motivada e instaurada pela Smed.
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 448/25, de autoria dos vereadores Tileléo, Professor Juliano Lopes e Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 448/25, de autoria dos vereadores Tileléo, Professor Juliano Lopes e Wanderley Porto)*
 

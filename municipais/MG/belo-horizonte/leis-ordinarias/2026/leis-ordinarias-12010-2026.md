@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12010.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12010/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e20f32ddf0089"
 sha256_fonte: "d4de5783681d8b047026191ca17a3d7c83e38484587202a3a35b474f540a70ce"
-sha256_texto: "b01912874206200cbbf5ea7335a9cfe80b299a8852c91c20ecdbf5b1e64257f7"
+sha256_texto: "734b1c495f9fbdfbd32d1d8d6e8c611e13a225c466900b8b7ed32f8bc12483a7"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.010, de 12 de maio de 2026
 
-LEI Nº 12.010, DE 12 DE MAIO DE 2026
+**LEI Nº 12.010, DE 12 DE MAIO DE 2026**
 
-Dá o nome de Maria da Conceição Barbosa ao Centro de Saúde Vila Pinho, no Bairro Vila Pinho.
+**Dá o nome de Maria da Conceição Barbosa ao Centro de Saúde Vila Pinho, no Bairro Vila Pinho.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 12 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 598/25, de autoria do vereador Professor Juliano Lopes)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 598/25, de autoria do vereador Professor Juliano Lopes)*
 

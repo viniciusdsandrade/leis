@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12109.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12109/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a019f649bb021e"
 sha256_fonte: "cdc7d1dfec08c45d3af14eeb4b5037d1d863694e8d035855ee5469972679db42"
-sha256_texto: "75af06ede42e885070376b9ae4e94c7e2813996d9423576fbf7a4a61d73a06d5"
+sha256_texto: "fb28f5e6393d7f608472841e90c8bab7ec8909b95e6683bf933bc85a1f1d6141"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.109, de 18 de agosto de 2026
 
-LEI Nº 12.109, DE 18 DE AGOSTO DE 2026
+**LEI Nº 12.109, DE 18 DE AGOSTO DE 2026**
 
-Institui o Programa Sentinela para divulgação de alertas em caso de desaparecimento de criança, adolescente e pessoa idosa no Município.
+**Institui o Programa Sentinela para divulgação de alertas em caso de desaparecimento de criança, adolescente e pessoa idosa no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,9 @@ IV - outras informações relevantes para identificação e localização da pes
 
 Belo Horizonte, 18 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 249/25, de autoria do vereador Vile Santos e das vereadoras Flávia Borja, Dra. Michelly Siqueira, Marilda Portela e Professora Marli)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 249/25, de autoria do vereador Vile Santos e das vereadoras Flávia Borja, Dra. Michelly Siqueira, Marilda Portela e Professora Marli)*
 

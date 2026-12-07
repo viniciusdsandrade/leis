@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11953.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11953/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769b99de68019bb715592b0072"
 sha256_fonte: "0aee4c124cf227310273d87276b6118bd0e327da719dafb5c1a418020722c328"
-sha256_texto: "9b5226c4f58f881a5ca64363eac9608bd0064d1055aa454568e095ec6d10ba78"
+sha256_texto: "b81931aa0869815a4fd9ebc25a0727da098b598b3d8dbe0cee4d0b27d8ae66cf"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.953, de 12 de janeiro de 2026
 
-LEI Nº 11.953, DE 12 DE JANEIRO DE 2026
+**LEI Nº 11.953, DE 12 DE JANEIRO DE 2026**
 
-Dá o nome de Walewska Moreira de Oliveira à Praça 3452, no Bairro Dona Clara.
+**Dá o nome de Walewska Moreira de Oliveira à Praça 3452, no Bairro Dona Clara.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 12 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 482/25, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 482/25, de autoria do vereador Helton Junior)*
 

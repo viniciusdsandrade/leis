@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11978.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11978/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d29eb9a4a006e"
 sha256_fonte: "ccc5c15418ba8583472373063cd5f3445adf686f89b0eb3b81a9f2f06d718459"
-sha256_texto: "ab107f466500cc95ae3c8016c2302e63df45daf405123b928cf884bedc698930"
+sha256_texto: "6041bf83d2e8e657db991e07606dca1d892b06622c0969a645f72873e1ea8d66"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.978, de 25 de março de 2026
 
-LEI Nº 11.978, DE 25 DE MARÇO DE 2026
+**LEI Nº 11.978, DE 25 DE MARÇO DE 2026**
 
-Institui, no Município, o selo Estabelecimento Amigo do Autista.
+**Institui, no Município, o selo Estabelecimento Amigo do Autista.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica instituído, no Município, o selo Estabelecimento Amigo do Autista, destinado a reconhecer e a incentivar os estabelecimentos que adotam medidas de conforto e acessibilidade específicas para pessoa autista, em conformidade com a legislação federal.
 
-**Parágrafo único** - A participação dos estabelecimentos de que trata o caput deste artigo é facultativa.
+**Parágrafo único** - A participação dos estabelecimentos de que trata o *caput* deste artigo é facultativa.
 
 **Art. 2º** - Para os fins desta lei, consideram-se as seguintes definições:
 
@@ -65,7 +65,9 @@ III - sinalização e comunicação: instalação de sinalização visual que in
 
 Belo Horizonte, 25 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 169/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 169/25, de autoria do vereador Arruda)*
 

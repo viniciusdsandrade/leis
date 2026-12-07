@@ -12,24 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11801.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11801/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019440af1f5501fb"
 sha256_fonte: "e6782ef61468c508f8659f8daaec9c84d78a5f9fc205a05f5a83faa5c160e1f2"
-sha256_texto: "6d36113645ed81d4d4fb2d6b1f560a4aa13e2f3e670bfd557d8ddedf0be4cdbd"
+sha256_texto: "f659cd30b3fc10cb55350423d9bd8c5bb3498efcddba628a9f4500810b04115e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.801, de 2 de janeiro de 2025
 
-LEI Nº 11.801, DE 2 DE JANEIRO DE 2025
+**LEI Nº 11.801, DE 2 DE JANEIRO DE 2025**
 
-Altera a Lei nº 11.065/17, que estabelece a estrutura orgânica da administração pública do Poder Executivo, e dá outras providências.
+**Altera a Lei nº 11.065/17, que estabelece a estrutura orgânica da administração pública do Poder Executivo, e dá outras providências.**
 
 O povo do Município De Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O caput do art. 4º da Lei nº 11.065, de 1º de agosto de 2017, passa a vigorar com a seguinte redação:
+**Art. 1º** - O ***caput* do art. 4º da Lei nº 11.065, de 1º de agosto de 2017**, passa a vigorar com a seguinte redação:
 
 “Art. 4º - As secretarias municipais de Fazenda, de Governo, de Planejamento, Orçamento e Gestão, de Administração Logística e Patrimonial, a Procuradoria-Geral do Município e a Controladoria-Geral do Município atuarão como órgãos centrais, no âmbito de suas respectivas competências.”.
 
-**Art. 2º** - O art. 5º da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 2º** - O **art. 5º da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 5º - Os órgãos, as autarquias e as fundações do Poder Executivo, observada a conveniência administrativa, poderão, nos termos de decreto, compartilhar a execução das seguintes atividades:
 
@@ -39,15 +39,17 @@ II - de apoio e suporte administrativo;
 
 III - de planejamento, gestão e finanças.”.
 
-**Art. 3º** - O § 1º do art. 8º da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 3º** - O **§ 1º do art. 8º da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 8º - [...]
 
 **§ 1º** - A secretaria executiva da Ciar será exercida pela Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, que prestará o apoio técnico, logístico e operacional para seu funcionamento.”.
 
-**Art. 4º** - A Seção III do Capítulo II da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 4º** - A **Seção III do Capítulo II da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
-“Seção III Das Administrações Regionais e Das Coordenadorias Especiais
+“Seção III
+
+Das Administrações Regionais e Das Coordenadorias Especiais
 
 **Art. 16** - Para fins de coordenação e implementação dos planos e programas relativos às políticas públicas a cargo do Município, funcionarão:
 
@@ -59,7 +61,7 @@ III - a Coordenadoria Especial de Mudanças Climáticas, com apoio logístico-op
 
 **Art. 17** - As coordenadorias especiais a que se referem os incisos II e III do art. 16 desta lei serão subordinadas diretamente ao Gabinete do Prefeito - GP.”.
 
-**Art. 5º** - O art. 38 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 5º** - O **art. 38 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 38 - O GP tem como competência coordenar e desenvolver as atividades de:
 
@@ -79,7 +81,7 @@ VII - ajudância de ordens e segurança pessoal do prefeito.
 
 **Parágrafo único** - Fica criado o Conselho Municipal de Desenvolvimento Econômico e Social - CMDES, órgão consultivo e deliberativo integrante da área de competência do GP, com o objetivo de articular a sociedade civil na consecução de políticas públicas voltadas à redução das desigualdades sociais no Município, nos termos do regulamento.”.
 
-**Art. 6º** - O § 1º do art. 41 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 6º** - O **§ 1º do art. 41 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 41 - [...]
 
@@ -121,7 +123,7 @@ XVII - a Secretaria Municipal de Segurança e Prevenção - SMSP;
 
 XVIII - a Secretaria-Geral - SGE.”.
 
-**Art. 7º** - O caput, o inciso IV do caput, o § 1º e o caput do § 2º do art. 42 da Lei nº 11.065/17 passam a vigorar com a seguinte redação:
+**Art. 7º** - O ***caput *, o inciso IV do *caput *, o § 1º e o *caput* do § 2º do art. 42 da Lei nº 11.065/17** passam a vigorar com a seguinte redação:
 
 “Art. 42 - A SMASDH tem como competência planejar, coordenar e executar:
 
@@ -151,17 +153,17 @@ X - os Conselhos Tutelares e o Plantão do Conselho Tutelar.
 
 **§ 2º** - Cabe à SMASDH gerir:”.
 
-**Art. 8º** - O caput do art. 43 da Lei nº 11.065/17 passa a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte inciso IX:
+**Art. 8º** - O ***caput* do art. 43 da Lei nº 11.065/17** passa a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte **inciso IX**:
 
 “Art. 43 - A SMRI tem como competência coordenar e desenvolver as atividades de:
 
 IX - orientação e supervisão das instâncias de participação popular e colegiados.”.
 
-**Art. 9º** - O caput do art. 45 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 9º** - O ***caput* do art. 45 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 45 - A SMDE tem como competência planejar, organizar, dirigir, coordenar, executar e avaliar as ações setoriais a cargo do Município relativas:”.
 
-**Art. 10** - O parágrafo único do art. 46 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 10** - O **parágrafo único do art. 46 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 46 - [...]
 
@@ -173,7 +175,7 @@ II - o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manute
 
 III - o Fórum Municipal Permanente de Educação de Belo Horizonte.”.
 
-**Art. 11** - O §§ 1º e 2º do art. 48 da Lei nº 11.065/17 passam a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte § 3º:
+**Art. 11** - O **§§ 1º e 2º do art. 48 da Lei nº 11.065/17** passam a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte **§ 3º**:
 
 “Art. 48 - [...]
 
@@ -187,7 +189,7 @@ II - por vinculação, a Empresa PBH Ativos S.A.
 
 **§ 3º** - Cabe à SMFA gerir o Fundo de Modernização e Aprimoramento da Administração Tributária do Município - FMAATM.”.
 
-**Art. 12** - O inciso I do § 1º do art. 53 da Lei nº 11.065/17 passa a vigorar acrescido da seguinte alínea “d” e o referido artigo acrescido dos seguintes §§ 3º, 4º e 5º:
+**Art. 12** - O **inciso I do § 1º do art. 53 da Lei nº 11.065/17** passa a vigorar acrescido da seguinte **alínea “d”** e o referido artigo acrescido dos seguintes **§§ 3º, 4º e 5º**:
 
 “Art. 53 - [...]
 
@@ -197,13 +199,13 @@ I - [...]
 
 d) a Comissão Técnica de Legislação Urbanística - CTLU, à qual compete a interpretação das normas urbanísticas e a verificação de sua aplicação no âmbito dos processos administrativos em tramitação na SMPU, inclusive em sede de recurso;
 
-**§ 3º** - A competência prevista no inciso IV do caput deste artigo poderá ser delegada à Smobi ou à Urbel quando se tratar de licenciamento e de regularização de obras relativas à habitação de interesse social e à Política Municipal de Habitação e Regularização Fundiária de Interesse Social - Reurb-S.
+**§ 3º** - A competência prevista no inciso IV do *caput* deste artigo poderá ser delegada à Smobi ou à Urbel quando se tratar de licenciamento e de regularização de obras relativas à habitação de interesse social e à Política Municipal de Habitação e Regularização Fundiária de Interesse Social - Reurb-S.
 
-**§ 4º** - A competência prevista no inciso IV do caput deste artigo poderá ser delegada para a Smobi quando se tratar de licenciamento e de regularização de obras públicas.
+**§ 4º** - A competência prevista no inciso IV do *caput* deste artigo poderá ser delegada para a Smobi quando se tratar de licenciamento e de regularização de obras públicas.
 
-**§ 5º** - As competências previstas nos incisos IV e V do caput deste artigo poderão ser delegadas para a SMDE quando se tratar de uso do solo e do logradouro público, exceto para o exercício de atividades permanentes reguladas pelo Alvará de Localização e Funcionamento - ALF.”.
+**§ 5º** - As competências previstas nos incisos IV e V do *caput* deste artigo poderão ser delegadas para a SMDE quando se tratar de uso do solo e do logradouro público, exceto para o exercício de atividades permanentes reguladas pelo Alvará de Localização e Funcionamento - ALF.”.
 
-**Art. 13** - A Subseção II da Seção II do Capítulo III da Lei nº 11.065/17 passa a vigorar acrescida dos seguintes arts. 57-A, 57-B, 57-C e 57-D:
+**Art. 13** - A **Subseção II da Seção II do Capítulo III da Lei nº 11.065/17** passa a vigorar acrescida dos seguintes **arts. 57-A, 57-B, 57-C e 57-D**:
 
 “Art. 57-A - A Smalog tem como competência:
 
@@ -315,43 +317,43 @@ IV - editar e gerir as publicações no Diário Oficial do Município - DOM;
 
 V - monitorar e adotar as medidas necessárias à execução de prioridades definidas pelo prefeito para proporcionar a atuação articulada dos órgãos e das entidades.”.
 
-**Art. 14** - O inciso II do art. 65 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 14** - O **inciso II do art. 65 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 65 - [...]
 
 II - Direção Superior: Superintendência;”.
 
-**Art. 15** - O inciso II do art. 66 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 15** - O **inciso II do art. 66 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 66 - [...]
 
 II - Direção Superior: Presidência;”.
 
-**Art. 16** - O art. 76 da Lei nº 11.065/17 passa a vigorar acrescido do seguinte § 5º:
+**Art. 16** - O **art. 76 da Lei nº 11.065/17** passa a vigorar acrescido do seguinte **§ 5º**:
 
 “Art. 76 - [...]
 
 **§ 5º** - Para fins de valor e sistemática de remuneração, direitos e vantagens, equiparam-se os cargos de Chefe de Gabinete do Prefeito e de Secretário-Geral ao de Secretário.”.
 
-**Art. 17** - O § 1º do art. 78 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 17** - O **§ 1º do art. 78 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 78 - [...]
 
 **§ 1º** - O total de pontos unitários de DAM do Poder Executivo é de 7.307 (sete mil trezentos e sete) pontos.”.
 
-**Art. 18** - O § 2º do art. 83 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 18** - O **§ 2º do art. 83 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 83 - [...]
 
 **§ 2º** - O total de pontos unitários de FCA do Poder Executivo é de 850 (oitocentos e cinquenta) pontos.”.
 
-**Art. 19** - O art. 105 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 19** - O **art. 105 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 105 - A cada Administração Regional corresponde um cargo de Administrador Regional.
 
-**Parágrafo único** - O cargo de Administrador Regional de que trata o caput deste artigo tem como atribuição a administração da unidade regional sob sua responsabilidade e a articulação com os órgãos e entidades do Poder Executivo para o atendimento das demandas em sua circunscrição.”.
+**Parágrafo único** - O cargo de Administrador Regional de que trata o *caput* deste artigo tem como atribuição a administração da unidade regional sob sua responsabilidade e a articulação com os órgãos e entidades do Poder Executivo para o atendimento das demandas em sua circunscrição.”.
 
-**Art. 20** - A Lei nº 11.065/17 passa a vigorar acrescida dos seguintes arts. 126-A, 126-B, 126-C e 126-D:
+**Art. 20** - A **Lei nº 11.065/17** passa a vigorar acrescida dos seguintes **arts. 126-A, 126-B, 126-C e 126-D**:
 
 “Art. 126-A - A Smalog, no âmbito de suas competências, sucederá a SMFA nos contratos e convênios celebrados e nos demais direitos e obrigações, ficando responsável pelos respectivos arquivos, cargas patrimoniais, acordos e outras modalidades de ajustes celebrados.
 
@@ -361,7 +363,7 @@ II - Direção Superior: Presidência;”.
 
 **Art. 126-D** - A SMRI e o GP, no âmbito de suas competências, sucederão a Smaics nos contratos e convênios celebrados e nos demais direitos e obrigações, ficando responsáveis pelos respectivos arquivos, cargas patrimoniais, acordos e outras modalidades de ajustes celebrados.”.
 
-**Art. 21** - O art. 128 da Lei nº 11.065/17 passa a vigorar acrescido do seguinte § 2º, passando o parágrafo único do referido artigo a vigorar como § 1º:
+**Art. 21** - O **art. 128 da Lei nº 11.065/17** passa a vigorar acrescido do seguinte **§ 2º**, passando o **parágrafo único do referido artigo a vigorar como § 1º**:
 
 “Art. 128 - [...]
 
@@ -399,83 +401,83 @@ XIII - 930 (novecentos e trinta) pontos unitários no Grupo de Direção e Asses
 
 XIV - 100 (cem) pontos unitários nas Funções Gratificadas de Coordenação e Assessoramento - FCAs, a que se refere o art. 83 da Lei nº 11.065/17.
 
-**Art. 24** - O Anexo I da Lei nº 11.065/17 passa a vigorar na forma do Anexo I desta lei.
+**Art. 24** - O **Anexo I da Lei nº 11.065/17** passa a vigorar na forma do Anexo I desta lei.
 
-**Art. 25** - O quantitativo de cargos de Coordenador de Projetos Especiais da Educação, constante no item A do Anexo III da Lei nº 11.065/17, passa a ser de 34 (trinta e quatro).
+**Art. 25** - O **quantitativo de cargos de Coordenador de Projetos Especiais da Educação**, constante no **item A do Anexo III da Lei nº 11.065/17**, passa a ser de **34 (trinta e quatro)**.
 
-**Art. 26** - O quantitativo de cargos de Supervisor de Alimentação, constante no item B do Anexo III da Lei nº 11.065/17, passa a ser de 71 (setenta e um).
+**Art. 26** - O **quantitativo de cargos de Supervisor de Alimentação**, constante no **item B do Anexo III da Lei nº 11.065/17**, passa a ser de **71 (setenta e um)**.
 
-**Art. 27** - O Anexo V da Lei nº 11.065/17 passa a vigorar na forma do Anexo II desta lei.
+**Art. 27** - O **Anexo V da Lei nº 11.065/17** passa a vigorar na forma do Anexo II desta lei.
 
-**Art. 28** - Os quantitativos de vagas das funções gratificadas de Coordenador de Centro de Referência de Assistência Social - Cras - e de Coordenador de Centro de Referência Especializado de Assistência Social - Creas, constantes no item D do Anexo IX da Lei nº 11.065/17, passam a ser, respectivamente, de 40 (quarenta) e 20 (vinte).
+**Art. 28** - Os **quantitativos de vagas das funções gratificadas de Coordenador de Centro de Referência de Assistência Social - Cras - e de Coordenador de Centro de Referência Especializado de Assistência Social - Creas**, constantes no **item D do Anexo IX da Lei nº 11.065/17**, passam a ser, respectivamente, de **40 (quarenta) e 20 (vinte)**.
 
-**Art. 29** - O quantitativo de vagas da função pública de Gestor Administrativo e Financeiro Escolar, constante no item G do Anexo IX da Lei nº 11.065/17, passa a ser de 380 (trezentos e oitenta).
+**Art. 29** - O **quantitativo de vagas da função pública de Gestor Administrativo e Financeiro Escolar**, constante no **item G do Anexo IX da Lei nº 11.065/17**, passa a ser de **380 (trezentos e oitenta)**.
 
 **Art. 30** - O Poder Executivo, nos termos do inciso VI do art. 167 da Constituição Federal, poderá transpor, remanejar, transferir ou utilizar, total ou parcialmente, programas, ações, metas e indicadores, assim como as dotações orçamentárias, a fim de viabilizar a compatibilização do planejamento e do orçamento com as alterações previstas nesta lei, observadas as normas estabelecidas na Lei de Diretrizes Orçamentárias.
 
 **Art. 31** - Fica o Poder Executivo autorizado a abrir créditos adicionais ao orçamento vigente no valor de R$2.049.027.226,93 (dois bilhões, quarenta e nove milhões, vinte e sete mil duzentos e vinte e seis reais e noventa e três centavos) para atender ao disposto nesta lei, podendo ser reaberto no exercício financeiro seguinte, no limite de seus saldos, nos termos dos arts. 40 a 46 da Lei Federal nº 4.320, de 17 de março de 1964.
 
-**Art. 32** - O art. 1º da Lei nº 6.948, de 14 de setembro de 1995, passa a vigorar com a seguinte redação:
+**Art. 32** - O **art. 1º da Lei nº 6.948, de 14 de setembro de 1995**, passa a vigorar com a seguinte redação:
 
 “Art. 1º - Fica criado, na Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, o Conselho Municipal dos Direitos da Mulher.”.
 
-**Art. 33** - O art. 1º da Lei nº 6.953, de 10 de outubro de 1995, passa a vigorar com a seguinte redação:
+**Art. 33** - O **art. 1º da Lei nº 6.953, de 10 de outubro de 1995**, passa a vigorar com a seguinte redação:
 
 “Art. 1º - Fica criado o Conselho Municipal dos Direitos da Pessoa com Deficiência - CMDPD, de caráter permanente e deliberativo, vinculado à Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH.”.
 
-**Art. 34** - O caput do art. 1º da Lei nº 7.260, de 14 de janeiro de 1997, passa a vigorar com a seguinte redação:
+**Art. 34** - O ***caput* do art. 1º da Lei nº 7.260, de 14 de janeiro de 1997**, passa a vigorar com a seguinte redação:
 
 “Art. 1º - Fica instituído o Fundo Municipal de Segurança Alimentar e Nutricional - Fumusan, com o objetivo de dar suporte financeiro aos programas e aos projetos que visem à produção, à aquisição e à distribuição de alimentos básicos à população de baixo poder aquisitivo, coordenados pela Secretaria Municipal de Segurança Alimentar e Nutricional - SMSAN.”.
 
-**Art. 35** - O § 1º do art. 2º da Lei nº 7.260/97 passa a vigorar com a seguinte redação:
+**Art. 35** - O **§ 1º do art. 2º da Lei nº 7.260/97** passa a vigorar com a seguinte redação:
 
 “Art. 2º - [...]
 
 **§ 1º** - O Fumusan terá duração indeterminada, gestão autônoma e será administrado pela SMSAN, com auxílio de um Conselho de Administração.”.
 
-**Art. 36** - O art. 6º da Lei nº 7.568, de 4 de setembro de 1998, passa a vigorar com a seguinte redação:
+**Art. 36** - O **art. 6º da Lei nº 7.568, de 4 de setembro de 1998**, passa a vigorar com a seguinte redação:
 
 “Art. 6º - O FMPDC, com autonomia administrativa e financeira, vinculado à Secretaria Municipal de Desenvolvimento Econômico, Trabalho e Relações Internacionais - SMDE, tem a finalidade de subsidiar e financiar projetos relacionados à política nacional de relações de consumo.”.
 
-**Art. 37** - O caput do art. 7º da Lei nº 7.568/98 passa a vigorar com a seguinte redação:
+**Art. 37** - O ***caput* do art. 7º da Lei nº 7.568/98** passa a vigorar com a seguinte redação:
 
 “Art. 7º - Compete à SMDE a execução orçamentária, financeira, contábil e patrimonial do FMPDC, a ser feita nos termos da Lei Federal nº 4.320, de 17 de março de 1964, e a sua gestão, especialmente:”.
 
-**Art. 38** - O art. 6º da Lei nº 7.638, de 19 de janeiro de 1999, passa a vigorar com a seguinte redação:
+**Art. 38** - O **art. 6º da Lei nº 7.638, de 19 de janeiro de 1999**, passa a vigorar com a seguinte redação:
 
 “Art. 6º - O Fumdebh terá autonomia administrativa, financeira, orçamentária e patrimonial, sendo gerido pela Secretaria Municipal de Desenvolvimento Econômico, Trabalho e Relações Internacionais - SMDE.”.
 
-**Art. 39** - O caput do art. 39 da Lei nº 8.288, de 28 de dezembro de 2001, passa a vigorar com a seguinte redação:
+**Art. 39** - O ***caput* do art. 39 da Lei nº 8.288, de 28 de dezembro de 2001**, passa a vigorar com a seguinte redação:
 
 “Art. 39 - Fica criado o Fundo Municipal do Idoso, vinculado à Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, cujos recursos serão destinados a projetos que visem a concretizar ações governamentais da Política Municipal do Idoso, nos termos da Lei nº 7.930, de 30 de dezembro de 1999.”.
 
-**Art. 40** - O caput do art. 12 da Lei nº 8.502, de 6 de março de 2003, passa a vigorar com a seguinte redação:
+**Art. 40** - O ***caput* do art. 12 da Lei nº 8.502, de 6 de março de 2003**, passa a vigorar com a seguinte redação:
 
 “Art. 12 - O Fundo Municipal dos Direitos da Criança e do Adolescente é gerido pela Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH - e constituído de:”.
 
-**Art. 41** - O art. 5º da Lei nº 8.719, de 11 de dezembro de 2003, passa a vigorar com a seguinte redação:
+**Art. 41** - O **art. 5º da Lei nº 8.719, de 11 de dezembro de 2003,** passa a vigorar com a seguinte redação:
 
 “Art. 5º - São atribuições da Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH - receber e apurar denúncia, realizar audiência, elaborar relatório, julgar fatos que infrinjam os direitos das minorias e aplicar multas e penalidades estabelecidas nesta lei.”.
 
-**Art. 42** - O caput do art. 6º da Lei nº 8.719/03 passa a vigorar com a seguinte redação:
+**Art. 42** - O ***caput* do art. 6º da Lei nº 8.719/03** passa a vigorar com a seguinte redação:
 
 “Art. 6º - Compete à SMASDH gerir o FMPDM, observando-se especialmente:”.
 
-**Art. 43** - O § 3º do art. 10 da Lei nº 9.934, de 21 de junho de 2010, passa a vigorar com a seguinte redação:
+**Art. 43** - O **§ 3º do art. 10 da Lei nº 9.934, de 21 de junho de 2010**, passa a vigorar com a seguinte redação:
 
 “Art. 10 - [...]
 
 **§ 3º** - O Compir vincula-se à Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, cabendo a esta prestar suporte técnico e administrativo ao funcionamento do conselho.”.
 
-**Art. 44** - O art. 2º da Lei nº 10.127, de 18 de março de 2011, passa a vigorar com a seguinte redação:
+**Art. 44** - O **art. 2º da Lei nº 10.127, de 18 de março de 2011**, passa a vigorar com a seguinte redação:
 
 “Art. 2º - A gestão financeira dos recursos do fundo de que trata o art. 1º desta lei será feita pelo Poder Executivo, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH.”.
 
-**Art. 45** - O art. 1º da Lei nº 10.364, de 29 de dezembro de 2011, passa a vigorar com a seguinte redação:
+**Art. 45** - O **art. 1º da Lei nº 10.364, de 29 de dezembro de 2011**, passa a vigorar com a seguinte redação:
 
 “Art. 1º - O Conselho Municipal do Idoso de Belo Horizonte - CMI-BH, órgão colegiado de caráter permanente, paritário e deliberativo, vinculado à Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, tem por finalidade elaborar as diretrizes para a formulação e a implementação da Política Municipal do Idoso, observadas as linhas de ação e as diretrizes estabelecidas nas legislações federal, estadual e municipal disciplinadoras da matéria, assim como acompanhar, avaliar e fiscalizar a sua execução.”.
 
-**Art. 46** - O inciso III do caput do art. 1º e os §§ 1º e 3º do referido artigo da Lei nº 10.523, de 24 de agosto de 2012, passam a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte § 6º:
+**Art. 46** - O **inciso III do *caput* do art. 1º e os §§ 1º e 3º do referido artigo da Lei nº 10.523, de 24 de agosto de 2012**, passam a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte **§ 6º**:
 
 “Art. 1º - [...]
 
@@ -491,45 +493,45 @@ II - 180 (cento e oitenta) para as escolas municipais de educação infantil - E
 
 **§ 6º** - O ato normativo de que trata o § 1º deste artigo especificará os cargos de provimento efetivo de nível médio que habilitarão o servidor para a participação no processo de certificação de competência e para o exercício da função pública de Gestor Administrativo e Financeiro Escolar.”.
 
-**Art. 47** - O caput do art. 2º da Lei nº 10.625, de 5 de julho de 2013, passa a vigorar com a seguinte redação:
+**Art. 47** - O ***caput* do art. 2º da Lei nº 10.625, de 5 de julho de 2013**, passa a vigorar com a seguinte redação:
 
 “Art. 2º - O FUMSD vincula-se à Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, à qual compete a gestão do fundo, e ainda:”.
 
-**Art. 48** - O inciso II do art. 7º da Lei nº 10.823, de 29 de junho de 2015, passa a vigorar com a seguinte redação:
+**Art. 48** - O **inciso II do art. 7º da Lei nº 10.823, de 29 de junho de 2015**, passa a vigorar com a seguinte redação:
 
 “Art. 7º - [...]
 
 II - Comtur-BH, órgão colegiado de assessoramento superior, vinculado à Secretaria Municipal de Desenvolvimento Econômico, Trabalho e Relações Internacionais - SMDE, de caráter consultivo, que tem por finalidade propor diretrizes, oferecer subsídios e contribuir para a formulação da Política Municipal de Turismo, assim como acompanhar sua implementação, com vistas ao desenvolvimento do turismo no Município, em todas as suas modalidades;”.
 
-**Art. 49** - O caput do art. 11 da Lei nº 10.823/15 passa a vigorar com a seguinte redação:
+**Art. 49** - O ***caput* do art. 11 da Lei nº 10.823/15** passa a vigorar com a seguinte redação:
 
 “Art. 11 - Fica instituído o Fundo Municipal de Turismo - Fumtur, de natureza contábil, com autonomia administrativa e financeira, vinculado à SMDE, instrumento de captação e aplicação de recursos, que tem por objetivo o financiamento, o apoio ou a participação financeira em planos, projetos, ações e empreendimentos reconhecidos pela entidade municipal como de interesse turístico.”.
 
-**Art. 50** - O § 2º do art. 13 da Lei nº 10.823/15 passa a vigorar com a seguinte redação:
+**Art. 50** - O **§ 2º do art. 13 da Lei nº 10.823/15** passa a vigorar com a seguinte redação:
 
 “Art. 13 - [...]
 
 **§ 2º** - Compete à SMDE a movimentação e aplicação dos recursos do Fumtur.”.
 
-**Art. 51** - O § 1º do art. 22 da Lei nº 10.836, de 29 de julho de 2015, passa a vigorar com a seguinte redação:
+**Art. 51** - O **§ 1º do art. 22 da Lei nº 10.836, de 29 de julho de 2015**, passa a vigorar com a seguinte redação:
 
 “Art. 22 - [...]
 
 **§ 1º** - O FMAS será gerido pela Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH, observadas as diretrizes e as deliberações do CMAS.”.
 
-**Art. 52** - O § 2º do art. 34 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 52** - O **§ 2º do art. 34 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 34 - [...]
 
 **§ 2º** - A estrutura dos órgãos, autarquias e fundações poderá conter unidades regionais descentralizadas nas Administrações Regionais, de acordo com a necessidade de desconcentração e descentralização dos serviços e das políticas públicas a cargo do Poder Executivo e nos termos definidos em decreto.”.
 
-**Art. 53** - O art. 50 da Lei nº 11.065/17 passa a vigorar acrescido do seguinte inciso XVII:
+**Art. 53** - O **art. 50 da Lei nº 11.065/17** passa a vigorar acrescido do seguinte **inciso XVII**:
 
 “Art. 50 - [...]
 
 XVII - prestar apoio logístico, técnico e operacional à Coordenadoria Especial de Mudanças Climáticas.”.
 
-**Art. 54** - O inciso IV do art. 54 da Lei nº 11.065/17 passa a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte inciso XII:
+**Art. 54** - O **inciso IV do art. 54 da Lei nº 11.065/17** passa a vigorar com a seguinte redação, acrescentando-se ao referido artigo o seguinte **inciso XII**:
 
 “Art. 54 - [...]
 
@@ -537,7 +539,7 @@ IV - coordenar as atividades dos distritos sanitários, em colaboração com as 
 
 XII - coordenar e executar as atividades da Diretoria Central de Saúde Bucal e das Coordenadorias Regionais de Saúde Bucal.”.
 
-**Art. 55** - O art. 1º da Lei nº 10.231, de 19 de julho de 2011, passa a vigorar acrescido dos seguintes inciso X e parágrafo único:
+**Art. 55** - O **art. 1º da Lei nº 10.231, de 19 de julho de 2011**, passa a vigorar acrescido dos seguintes **inciso X e parágrafo único**:
 
 “Art. 1º - [...]
 
@@ -545,69 +547,71 @@ X - Região Administrativa Hipercentro: com circunscrição determinada pelo Ane
 
 **Parágrafo único** - Deverá ser excluído da circunscrição da região administrativa de que trata o inciso II deste artigo o polígono de que trata o inciso X deste artigo.”.
 
-**Art. 56** - O art. 20 da Lei nº 8.502/03 passa a vigorar com a seguinte redação:
+**Art. 56** - O **art. 20 da Lei nº 8.502/03** passa a vigorar com a seguinte redação:
 
-“Art. 20 - O conselheiro tutelar faz jus a recebimento pecuniário mensal no valor de R$7.201,25 (sete mil duzentos e um reais e vinte e cinco centavos), reajustável nos termos aplicados ao cargo de gerência do quadro de pessoal da administração direta do Município.”.
+“Art. 20 - O conselheiro tutelar faz jus a recebimento pecuniário mensal no valor de R$7.201,25 (sete mil duzentos e um reais e vinte e cinco centavos), reajustável nos termos aplicados ao cargo de gerência do quadro de pessoal da administração direta do Município.”.
 
-**Art. 57** - O item A do Anexo IX da Lei nº 11.065/17 passa a vigorar na forma do Anexo III desta lei.
+**Art. 57** - O **item A do Anexo IX da Lei nº 11.065/17** passa a vigorar na forma do Anexo III desta lei.
 
 **Art. 58** - Ficam revogados:
 
-I - os seguintes dispositivos da Lei nº 11.065/17:
+I - os seguintes dispositivos da **Lei nº 11.065/17**:
 
-a) o art 40;
+a) o **art 40**;
 
-b) o inciso II do caput do art. 42 e os incisos II e VI do § 2º do referido artigo;
+b) o **inciso II do *caput* do art. 42 e os incisos II e VI do § 2º do referido artigo**;
 
-c) os incisos III, IV, V, VI, VII, VIII e o parágrafo único do art. 43;
+c) os **incisos III, IV, V, VI, VII, VIII e o parágrafo único do art. 43**;
 
-d) os incisos VIII e XI do art. 48;
+d) os **incisos VIII e XI do art. 48**;
 
-e) os incisos III, IV e VI do art. 49;
+e) os **incisos III, IV e VI do art. 49**;
 
-f) o inciso XIII do caput do art. 53, a alínea “b” do inciso I e o inciso II do § 1º e os incisos II e III do § 2º do referido artigo;
+f) o **inciso XIII do *caput* do art. 53, a alínea “b” do inciso I e o inciso II do § 1º e os incisos II e III do § 2º do referido artigo**;
 
-g) o inciso III do art. 67;
+g) o **inciso III do art. 67**;
 
-h) o item D do Anexo VII;
+h) o **item D do Anexo VII**;
 
-II - os incisos XIV, XXI, XXV, XXVI e XXX do art. 2º da Lei nº 11.319, de 22 de outubro de 2021.
+II - os **incisos XIV, XXI, XXV, XXVI e XXX do art. 2º da Lei nº 11.319, de 22 de outubro de 2021**.
 
 **Art. 59** - Esta lei entra em vigor no primeiro dia útil do mês subsequente ao de sua publicação.
 
 Belo Horizonte, 2 de janeiro de 2025.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 1.014/24, de autoria do Executivo)
+Prefeito de Belo Horizonte
 
-## ANEXO I
+*(Originária do Projeto de Lei nº 1.014/24, de autoria do Executivo)*
 
-“ANEXO I Cargos do Grupo de Direção Superior Municipal - DSM
+## ANEXO I — “ANEXO I
 
-|I.1 - ADMINISTRAÇÃO DIRETA | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS| |Chefe de Gabinete do Prefeito |1 | |Administrador Regional/Coordenador Especial |12 | |Administrador Regional Adjunto/Coordenador Especial Adjunto |12 | |Secretário/Procurador-Geral/Controlador-Geral/Secretário-Geral |20 | |Secretário Municipal Adjunto/Procurador-Geral Adjunto/ Controlador-Geral |20 | |Adjunto/Secretário-Geral Adjunto | | |Subsecretário/Subprocurador/Subcontrolador/ |32 | |Comandante da Guarda Civil Municipal | | |Consultor Técnico Especializado |20 | |Assessor-Chefe |3 | |Assessor Especial |20 | |Chefe de Gabinete do Vice-Prefeito |1 | |TOTAL GERAL |141 |
+Cargos do Grupo de Direção Superior Municipal - DSM
 
-|I.2 - FUNDAÇÕES E AUTARQUIAS | |I.2.1 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Presidente |1 | |Vice-Presidente |1 | |TOTAL GERAL |2 | |I.2.2 - FUNDAÇÃO MUNICIPAL DE CULTURA | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Presidente |1 | |Vice-Presidente |1 | |TOTAL GERAL |2 | |I.2.3 - SUPERINTENDÊNCIA DE LIMPEZA URBANA | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Superintendente |1 | |Superintendente Adjunto |1 | |Diretor |4 | |TOTAL GERAL |6 | |I.2.4 - SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA CAPITAL - SUDECAP | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Superintendente |1 | |Superintendente Adjunto |1 | |Diretor |6 | |TOTAL GERAL |8 | |I.2.5 - HOSPITAL METROPOLITANO ODILON BEHRENS - HOB | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Superintendente |1 | |Superintendente Adjunto |1 | |Diretor |3 | |TOTAL GERAL |5 | |I.2.6 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE - SUMOB | |Grupo de Direção Superior Municipal - DSM |QUANTIDADE DE VAGAS | |Superintendente |1 | |Superintendente Adjunto |1 | |Diretor |6 | |TOTAL GERAL |8 |
+<table>   <tbody>     <tr>       <td>         <p>I.1 - ADMINISTRAÇÃO DIRETA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Prefeito</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Administrador Regional/Coordenador Especial</p>       </td>       <td>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p>Administrador Regional Adjunto/Coordenador Especial Adjunto</p>       </td>       <td>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p>Secretário/Procurador-Geral/Controlador-Geral/Secretário-Geral</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Municipal Adjunto/Procurador-Geral Adjunto/ Controlador-Geral Adjunto/Secretário-Geral Adjunto</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>Subsecretário/Subprocurador/Subcontrolador/</p>         <p>Comandante da Guarda Civil Municipal </p>       </td>       <td>         <p>32</p>       </td>     </tr>     <tr>       <td>         <p>Consultor Técnico Especializado</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>Assessor-Chefe</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Especial</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Vice-Prefeito</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>141</p>       </td>     </tr>   </tbody> </table>
 
-.”
-
-## ANEXO II
-
-“ANEXO V Remuneração dos cargos do Grupo de Direção Superior Municipal - DSM
-
-|ADMINISTRAÇÃO DIRETA | |Grupo de Direção Superior Municipal - DSM |VALOR (EM R$) | |Chefe de Gabinete do Prefeito |19.032,23 | |Chefe de Gabinete do Vice-Prefeito |17.267,79 | |Administrador Regional/Coordenador Especial |17.267,79 | |Administrador Regional Adjunto/Coordenador Especial Adjunto |11.011,21 | |Subsecretário/Subprocurador /Subcontrolador |17.267,79 | |Consultor Técnico Especializado |19.032,23 | |Assessor-Chefe |17.267,79 | |Assessor Especial |16.177,40 | | | |FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA | |FUNDAÇÃO MUNICIPAL DE CULTURA | |Grupo de Direção Superior Municipal - DSM |VALOR (EM R$) | |Presidente |23.184,71 | |Vice-Presidente |19.032,23 |
-
-|SUPERINTENDÊNCIA DE LIMPEZA URBANA | |SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA CAPITAL - SUDECAP | |SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE - SUMOB | |HOSPITAL METROPOLITANO ODILON BEHRENS - HOB | |Grupo de Direção Superior Municipal - DSM |VALOR (EM R$) | |Superintendente |23.184,71 | |Superintendente Adjunto |19.032,23 | |Diretor |17.267,79 |
+<table>   <tbody>     <tr>       <td>         <p>I.2 - FUNDAÇÕES E AUTARQUIAS</p>       </td>     </tr>     <tr>       <td>         <p>I.2.1 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Presidente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Vice-Presidente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>I.2.2 - FUNDAÇÃO MUNICIPAL DE CULTURA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Presidente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Vice-Presidente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>I.2.3 - SUPERINTENDÊNCIA DE LIMPEZA URBANA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>4</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>I.2.4 - SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA CAPITAL - SUDECAP</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>I.2.5 - HOSPITAL METROPOLITANO ODILON BEHRENS - HOB</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>I.2.6 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE - SUMOB</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p>8</p>       </td>     </tr>   </tbody> </table>
 
 .”
 
-## ANEXO III
+## ANEXO II — “ANEXO V
 
-“ANEXO IX [...]
+Remuneração dos cargos do Grupo de Direção Superior Municipal - DSM
+
+<table>   <tbody>     <tr>       <td>         <p>ADMINISTRAÇÃO DIRETA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>VALOR (EM R$)</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Prefeito</p>       </td>       <td>         <p>19.032,23</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Vice-Prefeito</p>       </td>       <td>         <p>17.267,79</p>       </td>     </tr>     <tr>       <td>         <p>Administrador Regional/Coordenador Especial</p>       </td>       <td>         <p>17.267,79</p>       </td>     </tr>     <tr>       <td>         <p>Administrador Regional Adjunto/Coordenador Especial Adjunto</p>       </td>       <td>         <p>11.011,21</p>       </td>     </tr>     <tr>       <td>         <p>Subsecretário/Subprocurador /Subcontrolador</p>       </td>       <td>         <p>17.267,79</p>       </td>     </tr>     <tr>       <td>         <p>Consultor Técnico Especializado</p>       </td>       <td>         <p>19.032,23</p>       </td>     </tr>     <tr>       <td>         <p>Assessor-Chefe</p>       </td>       <td>         <p>17.267,79</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Especial</p>       </td>       <td>         <p>16.177,40</p>       </td>     </tr>     <tr>       <td>         <p> </p>       </td>     </tr>     <tr>       <td>         <p>FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA</p>         <p>FUNDAÇÃO MUNICIPAL DE CULTURA</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>VALOR (EM R$)</p>       </td>     </tr>     <tr>       <td>         <p>Presidente</p>       </td>       <td>         <p>23.184,71</p>       </td>     </tr>     <tr>       <td>         <p>Vice-Presidente</p>       </td>       <td>         <p>19.032,23</p>       </td>     </tr>   </tbody> </table>
+
+<table>   <tbody>     <tr>       <td>         <p>SUPERINTENDÊNCIA DE LIMPEZA URBANA</p>         <p>SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA CAPITAL - SUDECAP</p>         <p>SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE - SUMOB</p>         <p>HOSPITAL METROPOLITANO ODILON BEHRENS - HOB</p>       </td>     </tr>     <tr>       <td>         <p>Grupo de Direção Superior Municipal - DSM</p>       </td>       <td>         <p>VALOR (EM R$)</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>23.184,71</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente Adjunto</p>       </td>       <td>         <p>19.032,23</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>17.267,79</p>       </td>     </tr>   </tbody> </table>
+
+.”
+
+## ANEXO III — “ANEXO IX
+
+[...]
 
 A - Função pública de Conselheiro Tutelar
 
-|FUNÇÃO GRATIFICADA |QUANTIDADE DE VAGAS |GRATIFICAÇÃO | | | |(EM R$) | |Conselheiro Tutelar |45 |7.201,25 | |Total |45 | |
+<table>   <tbody>     <tr>       <td>         <p>FUNÇÃO GRATIFICADA</p>       </td>       <td>         <p>QUANTIDADE DE VAGAS</p>       </td>       <td>         <p>GRATIFICAÇÃO</p>         <p>(EM R$)</p>       </td>     </tr>     <tr>       <td>         <p>Conselheiro Tutelar</p>       </td>       <td>         <p>45</p>       </td>       <td>         <p>7.201,25 </p>       </td>     </tr>     <tr>       <td>         <p>Total</p>       </td>       <td>         <p>45</p>       </td>       <td>         <p> </p>       </td>     </tr>   </tbody> </table>
 
 .”
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12080.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12080/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f7504e9019f89d37d3b0070"
 sha256_fonte: "71e97741ba800bd3ff31c570c26bac19251b6f936667080027ebb1e6884b99cb"
-sha256_texto: "57a599318ea6d24cf0ea11a330720fb1644af7dfa8a1f7a8650c7cc272b543e8"
+sha256_texto: "d94375f3213dd220975cdc7c3588ad95718e5846fd3ab2118a9d803412409c31"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.080, de 21 de julho de 2026
 
-LEI Nº 12.080, DE 21 DE JULHO DE 2026
+**LEI Nº 12.080, DE 21 DE JULHO DE 2026**
 
-Autoriza o Poder Executivo a utilizar tecnologias de Inteligência Artificial com o objetivo de ampliar o desempenho na entrega dos serviços públicos municipais.
+**Autoriza o Poder Executivo a utilizar tecnologias de Inteligência Artificial com o objetivo de ampliar o desempenho na entrega dos serviços públicos municipais.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -63,7 +63,9 @@ VI - a proibição de delegação ou de execução de competências típicas de 
 
 Belo Horizonte, 21 de julho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 207/25, de autoria do vereador Vile Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 207/25, de autoria do vereador Vile Santos)*
 

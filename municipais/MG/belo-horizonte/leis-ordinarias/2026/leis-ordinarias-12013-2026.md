@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12013.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12013/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e3ac52fb30122"
 sha256_fonte: "ba3351935499e6bb4c8347e99b0468cefa55712654886f3166c9c3498ecf8166"
-sha256_texto: "242820619c3cdd1df7ff4ad834d7773d88eb3c3a3c46d55cd302ec31b86d339f"
+sha256_texto: "43c34bae07094719ebe58d63ef47762215de38da82a574e9be5a756cdd20ecb0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.013, de 15 de maio de 2026
 
-LEI Nº 12.013, DE 15 DE MAIO DE 2026
+**LEI Nº 12.013, DE 15 DE MAIO DE 2026**
 
-Institui o selo de identificação + Vida: Motorista com Diabetes, no Município.
+**Institui o selo de identificação + Vida: Motorista com Diabetes, no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,9 @@ III - incentivar a adoção de práticas de saúde e segurança no trânsito, va
 
 Belo Horizonte, 15 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 460/25, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 460/25, de autoria do vereador Helton Junior)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12041.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12041/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019edba539580047"
 sha256_fonte: "d3ed1bff92f95d9e82ea0adf2ba71ef5b7a286aed227e048786b86c9d9f45b18"
-sha256_texto: "39f5aba1d04e999afabf6b234f206efbd5caa4f4857f6dafb450733b761fe88b"
+sha256_texto: "48f1d42cc6690ff1c105e6228eb60b241d3083d645d58756783050780d000b5b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.041, de 17 de junho de 2026
 
-LEI Nº 12.041, DE 17 DE JUNHO DE 2026
+**LEI Nº 12.041, DE 17 DE JUNHO DE 2026**
 
-Institui o Programa Porteiro Amigo do Idoso nos condomínios de Belo Horizonte.
+**Institui o Programa Porteiro Amigo do Idoso nos condomínios de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -61,7 +61,7 @@ III - desenvolver uma rede de suporte contínuo, possibilitando o apoio e a troc
 
 **Art. 6º** - O poder público poderá estabelecer incentivo fiscal para os condomínios que participarem do programa de que trata esta lei.
 
-**Art. 7º** - O poder público poderá divulgar o Programa Porteiro Amigo do Idoso no site institucional do Município.
+**Art. 7º** - O poder público poderá divulgar o Programa Porteiro Amigo do Idoso no site institucional do Município.
 
 **Art. 8º** - As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.
 
@@ -69,7 +69,9 @@ III - desenvolver uma rede de suporte contínuo, possibilitando o apoio e a troc
 
 Belo Horizonte, 17 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 112/25, de autoria do vereador Arruda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 112/25, de autoria do vereador Arruda)*
 

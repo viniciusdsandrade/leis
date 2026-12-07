@@ -12,34 +12,34 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11959.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11959/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019bc18bbd170030"
 sha256_fonte: "5c78a0ac613a89466df0ce29da85a76f20d75a7b31dda8cd372836105f1fd569"
-sha256_texto: "6850b1dd3bb92d70c140afc5cc15d4c292401d4d562015a53462ac9fa204650c"
+sha256_texto: "fc3dd7b5a6cc2c5cf5a1f02897450dcd322793d0e6737441cd6c8f80e24c022f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.959, de 14 de janeiro de 2026
 
-LEI Nº 11.959, DE 14 DE JANEIRO DE 2026
+**LEI Nº 11.959, DE 14 DE JANEIRO DE 2026**
 
-Dá nova redação à Seção III do Capítulo IV do Título III da Lei nº 8.616/03, que “Contém o Código de Posturas do Município de Belo Horizonte”.
+**Dá nova redação à Seção III do Capítulo IV do Título III da Lei nº 8.616/03, que “Contém o Código de Posturas do Município de Belo Horizonte”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A Seção III - Da Atividade em Veículo de Tração Humana e Veículo Automotor - do Capítulo IV - Do Exercício de Atividades - do Título III - Do Uso do Logradouro Público - da Lei nº 8.616, de 14 de julho de 2003, passa a vigorar com a seguinte redação:
+**Art. 1º** - A **Seção III - Da Atividade em Veículo de Tração Humana e Veículo Automotor - do Capítulo IV - Do Exercício de Atividades - do Título III - Do Uso do Logradouro Público - da Lei nº 8.616, de 14 de julho de 2003**, passa a vigorar com a seguinte redação:
 
 “TÍTULO III - [...]
 
 #### CAPÍTULO IV - [...]
 
-##### Seção III Da Atividade em Veículo de Tração Humana e Veículo Automotor
+##### Seção III — Da Atividade em Veículo de Tração Humana e Veículo Automotor
 
 **Art. 139** - Poderão ser utilizados veículos de tração humana e veículos automotores para a comercialização de alimento em logradouro público, conforme disposto nesta lei, desde que devidamente licenciados.
 
-**Parágrafo único** - Para os fins do disposto nesta lei, conceitua-se como reboque, também conhecido como trailer, o veículo de carga sem tração, articulado por meio de veículo automotor, adaptado para exercer a comercialização dos produtos permitidos por essa lei.
+**Parágrafo único** - Para os fins do disposto nesta lei, conceitua-se como reboque, também conhecido como *trailer*, o veículo de carga sem tração, articulado por meio de veículo automotor, adaptado para exercer a comercialização dos produtos permitidos por essa lei.
 
 **Art. 139-A** - Poderão ser utilizados o veículo de tração humana e o automotor para a comercialização de flores e de plantas naturais ou artificiais.
 
-**Parágrafo único** - A comercialização dos produtos de que trata o caput deste artigo poderá ser feita também em áreas de baixios de viadutos, mas apenas por meio de veículos de tração humana.
+**Parágrafo único** - A comercialização dos produtos de que trata o *caput* deste artigo poderá ser feita também em áreas de baixios de viadutos, mas apenas por meio de veículos de tração humana.
 
 **Art. 140** - As atividades de que trata esta seção poderão ser exercidas em sistema de rodízio estabelecido pela entidade representativa de cada segmento, segundo critérios a serem definidos em regulamento.
 
@@ -93,7 +93,7 @@ V - produtos oriundos da agricultura urbana do Município.
 
 **Parágrafo único** - É vedado ao licenciado para o comércio de alimento em veículo de tração humana:
 
-I - o preparo de alimentos não elencados no caput deste artigo;
+I - o preparo de alimentos não elencados no *caput* deste artigo;
 
 II - o preparo de bebida, mistura de xarope, essência ou outro produto corante ou aromático;
 
@@ -145,17 +145,17 @@ IV - em afastamento frontal de edificação;
 
 V - em local onde a legislação de trânsito não permita a parada ou o estacionamento de veículos.
 
-**Parágrafo único** - A distância mencionada no inciso II do caput deste artigo deverá observar o avanço de 6m (seis metros) a que se refere o art. 83-C desta lei.
+**Parágrafo único** - A distância mencionada no inciso II do *caput* deste artigo deverá observar o avanço de 6m (seis metros) a que se refere o art. 83-C desta lei.
 
 **Art. 151** - Não será permitida a venda ambulante de alimento em cesto, baú, tabuleiro ou qualquer outro recipiente similar.
 
 **Art. 152** - Nas manifestações de caráter cívico, social, cultural, político, religioso, esportivo ou econômico que ocorram de modo espontâneo, será autorizado o uso dos respectivos logradouros para o exercício de atividade de comercialização de bebidas em veículo de tração humana.
 
-**§ 1º** - A pessoa que pretenda exercer as atividades de que trata o caput deste artigo será credenciada pelo Executivo em conformidade com o procedimento disposto em regulamento, ficando dispensada da obtenção da licença prevista no art. 116 desta lei.
+**§ 1º** - A pessoa que pretenda exercer as atividades de que trata o *caput* deste artigo será credenciada pelo Executivo em conformidade com o procedimento disposto em regulamento, ficando dispensada da obtenção da licença prevista no art. 116 desta lei.
 
 **§ 2º** - A pessoa credenciada para o exercício da atividade de que trata este artigo firmará Termo de Adesão com o Município, que conterá as condições referentes à autorização concedida.
 
-**§ 3º** - A autorização de que trata o caput deste artigo não se aplica ao período oficial do Carnaval, definido pelo Executivo em ato próprio.
+**§ 3º** - A autorização de que trata o *caput* deste artigo não se aplica ao período oficial do Carnaval, definido pelo Executivo em ato próprio.
 
 **§ 4º** - O acondicionamento das mercadorias deve se dar em recipiente ou caixa térmica que garanta sua adequada conservação, sendo vedada a comercialização de bebidas em vasilhames de vidro ou material quebrável.
 
@@ -173,7 +173,9 @@ III - poderá estabelecer restrições quanto à comercialização de alimentos 
 
 Belo Horizonte, 14 de janeiro de 2026.
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 432/25, de autoria do vereador Irlan Melo e da vereadora Trópia)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 432/25, de autoria do vereador Irlan Melo e da vereadora Trópia)*
 

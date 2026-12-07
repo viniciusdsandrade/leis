@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12114.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12114/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a01f378eb1024c"
 sha256_fonte: "0a2fba73ebacb204add29b27dda23a6a86ed46daeb5122f435a4d614cceb6cb1"
-sha256_texto: "33a23b8b3800a3dfe7d19aa5bbdf232b9899e08401b1e36f602ce52b384daca2"
+sha256_texto: "fd76b2295a8e1cf24ab350904a3e500b7664aae355d4b5abd4468b648e17d16f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.114, de 19 de agosto de 2026
 
-LEI Nº 12.114, DE 19 DE AGOSTO DE 2026
+**LEI Nº 12.114, DE 19 DE AGOSTO DE 2026**
 
-Institui a Política Municipal de Logística Reversa no âmbito do Município.
+**Institui a Política Municipal de Logística Reversa no âmbito do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -69,7 +69,9 @@ VII - garantir transparência das metas, dos resultados e dos sistemas de compro
 
 Belo Horizonte, 19 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 533/25, de autoria do vereador Helton Junior)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 533/25, de autoria do vereador Helton Junior)*
 

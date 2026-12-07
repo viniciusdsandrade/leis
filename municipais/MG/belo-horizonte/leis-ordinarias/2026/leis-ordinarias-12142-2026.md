@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12142.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12142/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0d2ca8c01a0d363adf90035"
 sha256_fonte: "cf91e7490a8feff193857f0aeb02c032f90435dfe597e33a2fadb71419a316b5"
-sha256_texto: "85417d7a8d28ce53e010731397653185ddadf5c22050e31d2209631945b7aa4c"
+sha256_texto: "0e33b1708d357fb7d3df1e9a6bc0a5d0674543f2032b3530c638738fba2c9f3e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.142, de 23 de setembro de 2026
 
-LEI Nº 12.142, DE 23 DE SETEMBRO DE 2026
+**LEI Nº 12.142, DE 23 DE SETEMBRO DE 2026**
 
-Institui o Programa Municipal de Assistência às Vítimas de Intolerância Religiosa.
+**Institui o Programa Municipal de Assistência às Vítimas de Intolerância Religiosa.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -53,7 +53,9 @@ III - promover, direta ou indiretamente, atos que atentem contra a liberdade de 
 
 Belo Horizonte, 23 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 347/25, de autoria das vereadoras Juhlia Santos, Cida Falabella, Iza Lourença e Luiza Dulci, e dos vereadores Dr. Bruno Pedralva, Helton Junior e Pedro Patrus)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 347/25, de autoria das vereadoras Juhlia Santos, Cida Falabella, Iza Lourença e Luiza Dulci, e dos vereadores Dr. Bruno Pedralva, Helton Junior e Pedro Patrus)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11845.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11845/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc525501961f8dc9180070"
 sha256_fonte: "da6e0e5685518640cc838423e9b37b009d8cae94bc1aa615052e815cbe623e5f"
-sha256_texto: "43ebe6bbd42adadb4b485fd4bd7b8ffb4587f5dc8b2b1d6c1f8ea9a258afef4c"
+sha256_texto: "56fda9509a53a2c57fc24ed9b16b781efb4685e2fae704f80cf85ad1bcf5b559"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.845, de 9 de abril de 2025
 
-LEI Nº 11.845, DE 9 DE ABRIL DE 2025
+**LEI Nº 11.845, DE 9 DE ABRIL DE 2025**
 
-Institui as diretrizes para implantar a Rede de Comunicação Social para a transmissão de informações, mensagens e conteúdos educativos nos estabelecimentos da Rede Municipal de Saúde.
+**Institui as diretrizes para implantar a Rede de Comunicação Social para a transmissão de informações, mensagens e conteúdos educativos nos estabelecimentos da Rede Municipal de Saúde.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -79,7 +79,9 @@ XIII - produzir conteúdo interativo, especialmente aquele voltado à universali
 
 Belo Horizonte, 9 de abril de 2025.
 
-Juliano Lopes Prefeito de Belo Horizonte em exercício
+Juliano Lopes
 
-(Originária do Projeto de Lei nº 931/24, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 931/24, de autoria do vereador Dr. Bruno Pedralva)*
 

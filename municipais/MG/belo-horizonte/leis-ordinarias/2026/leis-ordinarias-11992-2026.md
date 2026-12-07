@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11992.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11992/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d76eea045027c"
 sha256_fonte: "86c2d32791873bbea1273923267d805a6ffda60e4d3ee154ab0021cbb9d9ce94"
-sha256_texto: "dde959c5a0918c87a322f757d8119d1bd4a047aeabb54be06fd395bc57bcf159"
+sha256_texto: "a75c7f640a509f608e49fc6fe9c5f20f85321b15303feb1875ef4e27065f5fff"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.992, de 9 de abril de 2026
 
-LEI Nº 11.992, DE 9 DE ABRIL DE 2026
+**LEI Nº 11.992, DE 9 DE ABRIL DE 2026**
 
-Dá o nome de Álvaro Francisco à Praça 5034, no Bairro Jardim São José.
+**Dá o nome de Álvaro Francisco à Praça 5034, no Bairro Jardim São José.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 9 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 553/25, de autoria do vereador Rudson Paixão)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 553/25, de autoria do vereador Rudson Paixão)*
 

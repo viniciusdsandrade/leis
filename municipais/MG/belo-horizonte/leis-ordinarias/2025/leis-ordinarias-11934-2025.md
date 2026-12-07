@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11934.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11934/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b3643891b0194"
 sha256_fonte: "c85c71638f2f47f0c672bfb88b7e5ba2736e7800709fc98d41da7a11a754d216"
-sha256_texto: "772121a4af09a2ac6b576b0cc302a8ef169cfc510a2529649e499995017978c2"
+sha256_texto: "4695d1daa6a013156f94987cc53adb1529c62c2be404e7f783cba23f42334ff2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.934, de 18 de dezembro de 2025
 
-LEI Nº 11.934, DE 18 DE DEZEMBRO DE 2025
+**LEI Nº 11.934, DE 18 DE DEZEMBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo IV - Dos Meses Comemorativos - da Lei n° 11.397, de 30 de agosto de 2022, o seguinte art. 99-K:
+**Art. 1º** - Fica acrescentado ao **Capítulo IV - Dos Meses Comemorativos - da Lei n° 11.397, de 30 de agosto de 2022**, o seguinte **art. 99-K**:
 
 "Art. 99-K - O Agosto Marrom, constante no Anexo III desta lei, será dedicado a ações de combate, prevenção e conscientização sobre a intolerância religiosa.
 
@@ -35,11 +35,13 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 **§ 3°** - Na data de que trata este artigo, poderão ser realizadas ações educativas nas escolas com o propósito de combater a intolerância religiosa.".
 
-**Art. 2º** - O Anexo III - Mês Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - O **Anexo III - Mês Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |agosto |Agosto Marrom - Combate, Prevenção e Conscientização sobre a Intolerância | | |Religiosa |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>agosto</p>       </td>       <td>         <p>Agosto Marrom - Combate, Prevenção e Conscientização sobre a Intolerância Religiosa</p>       </td>     </tr>   </tbody> </table>
 
 .".
 
@@ -47,7 +49,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 18 de dezembro de 2025
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 346/25, de autoria das vereadoras Juhlia Santos, Cida Falabella, Iza Lourença e Luiza Dulci, e dos vereadores Dr. Bruno Pedralva, Helton Junior e Pedro Patrus)
+Presidente
+
+*(Originária do Projeto de Lei nº 346/25, de autoria das vereadoras Juhlia Santos, Cida Falabella, Iza Lourença e Luiza Dulci, e dos vereadores Dr. Bruno Pedralva, Helton Junior e Pedro Patrus)*
 

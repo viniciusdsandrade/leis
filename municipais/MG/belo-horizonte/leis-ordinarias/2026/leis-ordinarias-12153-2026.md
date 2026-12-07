@@ -12,22 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12153.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12153/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a13f5bccd900e4"
 sha256_fonte: "822ea170fb931730db4cb4404694e7dc2a7e8bbf45f7dfc9b5fc6397b33b9506"
-sha256_texto: "a7b0240db363e2b0497db1e1c5465cd5709ab6867b36d812ecb042e284f97f46"
+sha256_texto: "b3e5499d53bd8abc7800c76631eac6e75f23c461c933f8ae4a69aaf500a5d043"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.153, de 14 de outubro de 2026
 
-LEI Nº 12.153, DE 14 DE OUTUBRO DE 2026
+**LEI Nº 12.153, DE 14 DE OUTUBRO DE 2026**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica acrescentado à Lei nº 11.397, de 30 de agosto de 2022, o seguinte Capítulo IV-A - Dos Anos Comemorativos:
+**Art. 1º** - Fica acrescentado à **Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **Capítulo IV-A - Dos Anos Comemorativos**:
 
-“CAPÍTULO IV-A DOS ANOS COMEMORATIVOS
+“CAPÍTULO IV-A
+
+DOS ANOS COMEMORATIVOS
 
 **Art. 99-O** - O ano de 2027, constante no Anexo III-A desta lei, será o Ano Municipal de Conscientização sobre o Acesso ao Leite Materno, com o objetivo de sensibilizar a população sobre a importância do aleitamento materno, promover a doação de leite materno e garantir o acesso a esse alimento essencial para todos os recém-nascidos, especialmente os prematuros e em risco.
 
@@ -47,11 +49,13 @@ VI - apresentar relatórios sobre os resultados e os impactos das campanhas a qu
 
 **§ 2º** - As ações educativas e campanhas de conscientização sobre o acesso ao leite materno a que se refere o § 1º deste artigo poderão ser realizadas com a colaboração de entidades da sociedade civil, de organizações de saúde, de escolas, de universidades e demais agentes públicos e privados envolvidos.”.
 
-**Art. 2º** - Fica acrescentado à Lei nº 11.397/22 o seguinte o Anexo III-A - Ano Comemorativo:
+**Art. 2º** - Fica acrescentado **à Lei nº 11.397/22** o seguinte o **Anexo III-A - Ano Comemorativo**:
 
-“ANEXO III-A ANO COMEMORATIVO
+“ANEXO III-A
 
-|ANO |COMEMORAÇÃO | |2027 |Ano Municipal de Conscientização sobre o Acesso ao Leite Materno |
+ANO COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>ANO</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>2027</p>       </td>       <td>         <p>Ano Municipal de Conscientização sobre o Acesso ao Leite Materno</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -59,7 +63,9 @@ VI - apresentar relatórios sobre os resultados e os impactos das campanhas a qu
 
 Belo Horizonte, 14 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 167/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 167/25, de autoria do vereador Neném da Farmácia)*
 

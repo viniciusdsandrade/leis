@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11855.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11855/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76971124ca0197118ee26c000c"
 sha256_fonte: "8657d159d0851b77d5438744913e7ba39ce1c5eda3225930fc6144166b703890"
-sha256_texto: "160c8547ebd881e9930ca2f9ea950b565e3f7222dd67d3922b27bc5ebf12e67d"
+sha256_texto: "a6850d89c1e801dcfcadd3554893990bdfff0446da8891acbda7237e9ab8a78f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.855, de 26 de maio de 2025
 
-LEI Nº 11.855, DE 26 DE MAIO DE 2025
+**LEI Nº 11.855, DE 26 DE MAIO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescido ao Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 99-G:
+**Art. 1º** - Fica acrescido ao **Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 99-G**:
 
 “Art. 99-G - O Abril Azul, constante no Anexo III desta lei, será dedicado à conscientização sobre o autismo e tem como objetivos:
 
@@ -39,15 +39,19 @@ IV - conscientizar a população sobre o autismo;
 
 V - promover iluminação ou decoração de espaços públicos com a cor azul.”.
 
-**Art. 2º** - O Anexo III da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - O **Anexo III da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |abril |Abril Azul - Conscientização sobre o autismo |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>abril</p>       </td>       <td>         <p>Abril Azul - Conscientização sobre o autismo</p>       </td>     </tr>   </tbody> </table>
 
 Belo Horizonte, 26 de maio de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 81/25, de autoria do vereador Diego Sanches)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 81/25, de autoria do vereador Diego Sanches)*
 

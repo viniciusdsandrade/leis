@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12030.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12030/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e8d7b0f0a0249"
 sha256_fonte: "481af0a9ed1ef6b9d07c069ced11a37af358cd3cf7b4b335f1b83d1a9651c787"
-sha256_texto: "5e7063bd996aa127036e272d854753b7a0d24b5b89e7dadee973dc049513d978"
+sha256_texto: "bc5ad8f86b8a3348e3cbec1d9de8e9fc8572766d18c8e34baf233c125963d6c0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.030, de 2 de junho de 2026
 
-LEI Nº 12.030, DE 2 DE JUNHO DE 2026
+**LEI Nº 12.030, DE 2 DE JUNHO DE 2026**
 
-Dá o nome de Cabo André Neves à Rua 2506, no Bairro Paquetá.
+**Dá o nome de Cabo André Neves à Rua 2506, no Bairro Paquetá.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 2 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 631/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 631/25, de autoria do vereador Sargento Jalyson)*
 

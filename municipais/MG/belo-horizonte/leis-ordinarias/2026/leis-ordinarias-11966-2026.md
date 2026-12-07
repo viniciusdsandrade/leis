@@ -12,32 +12,36 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11966.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11966/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769bbccad7019be07472e800bf"
 sha256_fonte: "ec69fd89f4ce1df1e80b7d6b77b4157ea97a92f9c40bf7186ebffa1db0c411f7"
-sha256_texto: "e361db1d686176a338a22b1ef4463a81ed553f5e5b3f60628ab69e506f7c866e"
+sha256_texto: "bc4d3ffdbec9f17b4d7078847fc24f076014de507fdaa3d2954e55db3b2d9529"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.966, de 20 de janeiro de 2026
 
-LEI Nº 11.966, DE 20 DE JANEIRO DE 2026
+**LEI Nº 11.966, DE 20 DE JANEIRO DE 2026**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A linha referente ao Maio Verde, no Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar com a seguinte redação:
+**Art. 1º** - A **linha referente ao Maio Verde**, no **Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar com a seguinte redação:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |MAIO |Maio Verde | | |Conscientização sobre a Doença Celíaca | | |Mês de Prevenção ao Glaucoma |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>MAIO</p>       </td>       <td>         <p>Maio Verde</p>         <p>Conscientização sobre a Doença Celíaca</p>         <p>Mês de Prevenção ao Glaucoma</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
-**Art. 2º** - Ficam revogados o art. 99-C e a seguinte linha do Anexo III - Mês Comemorativo - da Lei nº 11.397/22:
+**Art. 2º** - Ficam revogados o **art. 99-C** e a seguinte **linha do Anexo III - Mês Comemorativo - da Lei nº 11.397/22**:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |AGOSTO |Mês de Prevenção do Glaucoma | | |Linha acrescentada pela Lei nº 11.537, de 30/6/2023 (Art. 10) |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>AGOSTO</p>       </td>       <td>         <p>Mês de Prevenção do Glaucoma</p>         <p><strong><em>Linha acrescentada pela Lei nº 11.537, de 30/6/2023 (Art. 10)</em></strong></p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -45,7 +49,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 20 de janeiro de 2026
 
-Professor Juliano Lopes Prefeito de Belo Horizonte em exercício
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 532/25, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 532/25, de autoria da vereadora Loíde Gonçalves)*
 

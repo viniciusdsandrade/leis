@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11785-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11785/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019426fb27290190"
 sha256_fonte: "ea9884983854de58f61b393a176b266e6593487ff7f70c98aaf0b898bcd0a41e"
-sha256_texto: "fb8957d1f220aec95dfcd9727a46eb742da1d2f1e85b087de17099d5452ccf2a"
+sha256_texto: "3872e4898b213b0a4237426bbd9832c0de663c661bb1d493e6df60e6fd518d71"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.785, de 27 de dezembro de 2024
 
-LEI Nº 11.785, DE 6 DE DEZEMBRO DE 2024
+**LEI Nº 11.785, DE 6 DE DEZEMBRO DE 2024**
 
-Disciplina a fixação de condicionantes nos processos de licenciamento de empreendimentos de impacto urbanístico e ambiental no Município.
+**Disciplina a fixação de condicionantes nos processos de licenciamento de empreendimentos de impacto urbanístico e ambiental no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -57,11 +57,11 @@ c) a finalidades estritamente arrecadatórias.
 
 **§ 1°** - O Poder Executivo, para evitar a ocorrência das hipóteses previstas nas alíneas “a” e “b” do inciso IV do caput deste artigo, poderá executar obras que concorram para a viabilização do empreendimento, desde que não absorva custos imputáveis exclusivamente ao empreendedor.
 
-**§1º** promulgado em 27/12/2024 e publicado em 28/12/2024
+***§1º promulgado em 27/12/2024 e publicado em 28/12/2024***
 
 **§ 2°** - Nas hipóteses de interesse social e de utilidade pública, declarados nos termos da legislação federal, os parâmetros de cálculo de que trata o inciso II do caput deste artigo deverão ser definidos de modo que o valor das condicionantes não ultrapasse 5% (cinco por cento) dos custos totais do empreendimento, excetuados os casos em que houver anuência do empreendedor.
 
-**§2º** promulgado em 27/12/2024 e publicado em 28/12/2024
+***§2º promulgado em 27/12/2024 e publicado em 28/12/2024***
 
 **§ 3°** - Não se aplica o limite percentual previsto no § 2° deste artigo às condicionantes necessárias à compensação relacionadas a atividades que promovam a degradação da qualidade ambiental e, em especial:
 
@@ -71,7 +71,7 @@ b) afetem as condições sanitárias do meio ambiente;
 
 c) lancem matérias ou energia em desacordo com os padrões ambientais.
 
-**§3º** promulgado em 27/12/2024 e publicado em 28/12/2024
+***§3º promulgado em 27/12/2024 e publicado em 28/12/2024***
 
 **Art. 3º** - As medidas compensatórias serão direcionadas, preferencialmente, para a área de influência do empreendimento, podendo ser aplicadas em outra região do Município, por decisão fundamentada do órgão responsável pelo licenciamento.
 
@@ -81,7 +81,9 @@ c) lancem matérias ou energia em desacordo com os padrões ambientais.
 
 Belo Horizonte, 6 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 701/23, de autoria das vereadoras Fernanda Pereira Altoé e Loíde Gonçalves, e dos vereadores Ciro Pereira, Cleiton Xavier, Gilson Guimarães, Helinho da Farmácia e Wesley Moreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 701/23, de autoria das vereadoras Fernanda Pereira Altoé e Loíde Gonçalves, e dos vereadores Ciro Pereira, Cleiton Xavier, Gilson Guimarães, Helinho da Farmácia e Wesley Moreira)*
 

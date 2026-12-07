@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11872.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11872/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e4d1416a00ee"
 sha256_fonte: "d98b5be99f54a96f7cf6737d285d86bff0d71a5967dcca078fbadd9c24aff471"
-sha256_texto: "1de3eeb687bc11dc5a86c6d86cec333fcfce0833cca8ddac8ae70b46379bb51b"
+sha256_texto: "000e2f0bc62a02efec297ac7a4342bbc792a3e3aee31524ec13283a2f8982079"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.872, de 4 de julho de 2025
 
-LEI Nº 11.872, DE 4 DE JULHO DE 2025
+**LEI Nº 11.872, DE 4 DE JULHO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BF:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-BF**:
 
 “Art. 65-BF - O Dia Municipal do Motociclista, constante do Anexo I desta lei, tem como objetivos:
 
@@ -39,15 +39,17 @@ IV - realizar ações de combate ao uso de cerol, linhas cortantes e outros mate
 
 V - fomentar a conscientização sobre a convivência harmoniosa entre motociclistas, pedestres, ciclistas e motoristas para promover um trânsito mais seguro e humanizado.”.
 
-**Art. 2º** - A letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397/22, passa a vigorar com o seguinte acréscimo e a consequente alteração da data comemorativa:
+**Art. 2º** - A **letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397/22**, passa a vigorar com o seguinte acréscimo e a consequente alteração da data comemorativa:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
+
+DIA COMEMORATIVO
 
 G - Dias comemorativos de julho:
 
-|DATA |COMEMORAÇÃO | |11/07 |Dia Municipal do Motociclista |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>11/07</p>       </td>       <td>         <p>Dia Municipal do Motociclista</p>       </td>     </tr>   </tbody> </table>
 
-**Art. 3º** - Fica acrescentado ao Capítulo III - Das Semanas Comemorativas - da Lei nº 11.397/22, o seguinte art. 96-AA:
+**Art. 3º** - Fica acrescentado ao **Capítulo III - Das Semanas Comemorativas - da Lei nº 11.397/22**, o seguinte **art. 96-AA**:
 
 “Art. 96-AA - A Semana Municipal da Conscientização sobre o Respeito às Leis de Trânsito e a Pilotagem Segura e a Convivência Harmônica no Trânsito, constante no Anexo II desta lei, servirá para que o Executivo, em parceria com moto clubes, entidades representativas dos motociclistas, organizações da sociedade civil e órgãos de trânsito, possa:
 
@@ -61,13 +63,15 @@ IV - implementar campanhas de fiscalização e conscientização quanto ao uso d
 
 **Parágrafo único** - Em todas as atividades desenvolvidas com o apoio do poder público, deverá ser divulgado painel com a conscientização sobre o respeito às leis de trânsito e a pilotagem consciente e segura.”.
 
-**Art. 4º** - A letra G do Anexo II - Semana Comemorativa - da Lei nº 11.397/22, passa a vigorar com o seguinte acréscimo:
+**Art. 4º** - A **letra G do Anexo II - Semana Comemorativa - da Lei nº 11.397/22**, passa a vigorar com o seguinte acréscimo:
 
-“ANEXO II SEMANA COMEMORATIVA
+“ANEXO II
+
+SEMANA COMEMORATIVA
 
 G - Semanas comemorativas de julho:
 
-|DATA |COMEMORAÇÃO | |semana que contenha o |Semana da Conscientização sobre o Respeito às Leis de Trânsito e a | |dia 11/07 |Pilotagem Segura e a Convivência Harmônica no Trânsito |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>semana que contenha o dia 11/07</p>       </td>       <td>         <p>Semana da Conscientização sobre o Respeito às Leis de Trânsito e a Pilotagem Segura e a Convivência Harmônica no Trânsito</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -79,7 +83,9 @@ G - Semanas comemorativas de julho:
 
 Belo Horizonte, 4 de julho de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 171/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 171/25, de autoria do vereador Sargento Jalyson)*
 

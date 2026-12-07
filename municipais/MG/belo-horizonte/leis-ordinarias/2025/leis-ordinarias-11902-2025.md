@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11902.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11902/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76998046e1019980cbdf600015"
 sha256_fonte: "da2d142978b25f35cc3cf9c735544893092aea3124aeafd2563f7b8b63a443d0"
-sha256_texto: "bfd4cbf1267e2adba0b16f984d5b5207380b57d8c5667ad1a3801b1238a8102a"
+sha256_texto: "498f010448bdcabe96322d226beeaeeffcb1858b9cf95f4cea2a8fbbb71427ed"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.902, de 24 de setembro de 2025
 
-LEI Nº 11.902, DE 24 DE SETEMBRO DE 2025
+**LEI Nº 11.902, DE 24 DE SETEMBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O Povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BS:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-BS**:
 
 "Art. 65-BS - O Dia Municipal de Comemoração do Aniversário do Barreiro, constante no Anexo I desta lei, tem por objetivos:
 
@@ -39,21 +39,31 @@ IV - fomentar agendas culturais, gastronômicas, religiosas e de esporte e lazer
 
 **Parágrafo único** - VETADO".
 
-**Art. 2º** - A letra H do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra H do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-"ANEXO I DIA COMEMORATIVO H - Dias comemorativos de agosto: |DATA |COMEMORAÇÃO | |3/8 |Dia Municipal de Comemoração do Aniversário do Barreiro |
+"ANEXO I
+
+DIA COMEMORATIVO
+
+H - Dias comemorativos de agosto:
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>3/8</p>       </td>       <td>         <p>Dia Municipal de Comemoração do Aniversário do Barreiro</p>       </td>     </tr>   </tbody> </table>
 
 .".
 
-**Art. 3º** - Fica acrescentado ao Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397/22 o seguinte art. 99-J:
+**Art. 3º** - Fica acrescentado ao **Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397/22** o seguinte **art. 99-J**:
 
 "Art. 99-J - O Mês Municipal de Comemoração do Aniversário do Barreiro, constante no Anexo III desta lei, tem por objetivo a promoção e o fomento de eventos conforme previsto no Dia Municipal de Comemoração do Aniversário do Barreiro.
 
 **Parágrafo único** - VETADO"
 
-**Art. 4º** - O Anexo III - Mês Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 4º** - O **Anexo III - Mês Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-"ANEXO III MÊS COMEMORATIVO |DATA |COMEMORAÇÃO | |agosto |Mês Municipal de Comemoração do Aniversário do Barreiro |
+"ANEXO III
+
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>agosto</p>       </td>       <td>         <p>Mês Municipal de Comemoração do Aniversário do Barreiro</p>       </td>     </tr>   </tbody> </table>
 
 .".
 
@@ -61,7 +71,9 @@ IV - fomentar agendas culturais, gastronômicas, religiosas e de esporte e lazer
 
 Belo Horizonte, 24 de setembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 327/25, de autoria da vereadora Iza Lourença e dos vereadores Helton Junior, Professor Juliano Lopes e Wanderley Porto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 327/25, de autoria da vereadora Iza Lourença e dos vereadores Helton Junior, Professor Juliano Lopes e Wanderley Porto)*
 

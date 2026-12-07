@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12115.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12115/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a01f39e98b0253"
 sha256_fonte: "34b983b922bd423651d3b80d9ff76391e150f5664530893e6e1eda9b180fa848"
-sha256_texto: "582aacc11d6b8c6193de81de1c6f25e3b01a7d44c8862d2ead1da43a96c3b06f"
+sha256_texto: "04f3b356a571b1bcef788ed9b698c46b378c1e7a7ed96e97a34b8c39adc2c341"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.115, de 19 de agosto de 2026
 
-LEI Nº 12.115, DE 19 DE AGOSTO DE 2026
+**LEI Nº 12.115, DE 19 DE AGOSTO DE 2026**
 
-Altera a Lei Municipal n° 11.416/22, que institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida.
+**Altera a Lei Municipal n° 11.416/22, que institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - O art. 13 da Lei Municipal n° 11.416, de 3 de outubro de 2022, passa a vigorar com a seguinte redação:
+**Art. 1º** - O **art. 13 da Lei Municipal n° 11.416, de 3 de outubro de 2022**, passa a vigorar com a seguinte redação:
 
 "Art. 13 - A educação constitui direito da pessoa com deficiência, assegurados sistema educacional inclusivo em todos os níveis e modalidades de ensino e aprendizado ao longo de toda a vida, garantindo-lhe o acesso, a permanência e uma educação de qualidade.
 
@@ -43,7 +43,9 @@ III - transporte escolar acessível e gratuito, assegurado ao estudante com defi
 
 Belo Horizonte, 19 de agosto de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 419/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 419/25, de autoria do vereador Sargento Jalyson)*
 

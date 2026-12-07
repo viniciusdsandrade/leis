@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12029.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12029/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e8d79ab5b0242"
 sha256_fonte: "06313807c3bcf96ac22e9671065c6e184e7d39a489cd758c865902be23b00035"
-sha256_texto: "70a36c0bca4c4fa9c5315b152ef89bc1a22a0b50de85fd10351afcc63b326419"
+sha256_texto: "dda2b4756e13247e81bc1d0543ca64fda3c3b2dd9e5ab5c0bf7057024e373a89"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.029, de 2 de junho de 2026
 
-LEI Nº 12.029, DE 2 DE JUNHO DE 2026
+**LEI Nº 12.029, DE 2 DE JUNHO DE 2026**
 
-Institui a Política Municipal de Atenção à Pessoa em Situação de Acumulação de Animais.
+**Institui a Política Municipal de Atenção à Pessoa em Situação de Acumulação de Animais.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -65,7 +65,9 @@ VII - promover o monitoramento e a avaliação permanente das ações desenvolvi
 
 Belo Horizonte, 2 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 336/25, de autoria do vereador Osvaldo Lopes)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 336/25, de autoria do vereador Osvaldo Lopes)*
 

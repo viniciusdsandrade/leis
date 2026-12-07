@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12036.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12036/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019eb6c4955c02fe"
 sha256_fonte: "0e52dbf275af3e59666815396d1fcf0d6c528c6f4366fe4dc112b7bb0121ef6c"
-sha256_texto: "0c7ab59480d2ec126543dc6f3474f34ea3abe83bc4b192e44cbd3bdcb27b20cc"
+sha256_texto: "11d2d3b92bec92eaee8209a50e46d639ab48051d0355b3167d58603a7809780b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.036, de 10 de junho de 2026
 
-LEI Nº 12.036, DE 10 DE JUNHO DE 2026
+**LEI Nº 12.036, DE 10 DE JUNHO DE 2026**
 
-Determina a afixação de identificação de atendimento preferencial à pessoa com mais de 80 anos nos locais que especifica e dá outras providências.
+**Determina a afixação de identificação de atendimento preferencial à pessoa com mais de 80 anos nos locais que especifica e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -39,7 +39,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 255/25, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 255/25, de autoria da vereadora Loíde Gonçalves)*
 

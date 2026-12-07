@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11684.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11684/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768e74f885018ecd40b4300168"
 sha256_fonte: "d75e13874790811a10dde7f47f28bb128e12767c6934ee2650d257190e36a700"
-sha256_texto: "4a891111bb1b7daee092bc84cf4a43a6b30803b849433beb4cbd10bfbd9d8abe"
+sha256_texto: "6c72a20f0c94dd8ea76615404a37b1189c2f0a1e77cf87b393f4a3307fa97c6e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.684, de 10 de abril de 2024
 
-LEI Nº 11.684, DE 10 DE ABRIL DE 2024
+**LEI Nº 11.684, DE 10 DE ABRIL DE 2024**
 
-Dá o nome de Estádio Osvaldo Faria a campo de futebol no Bairro Estrela do Oriente
+**Dá o nome de Estádio Osvaldo Faria a campo de futebol no Bairro Estrela do Oriente**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de abril de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 787/23, de autoria do vereador Álvaro Damião)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 787/23, de autoria do vereador Álvaro Damião)*
 

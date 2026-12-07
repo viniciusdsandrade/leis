@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12050.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12050/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03fb52440194"
 sha256_fonte: "cb0d17e4b52235463b756024725c30d25d7c3a28d1cd15171a17a0d6986b26a0"
-sha256_texto: "4d535b226dc7156156f7a70b09f51197b9e5958f796390454f0e2e89acb8dec9"
+sha256_texto: "0146b8942dab06c8c04796d605a601e5262e46bc8a53d664aeb70c5a8d9e53d5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.050, de 25 de junho de 2026
 
-LEI Nº 12.050, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.050, DE 25 DE JUNHO DE 2026**
 
-Dispõe sobre a prioridade de atendimento no Município a mães, pais ou responsáveis legais de pessoas com deficiência quando acompanhados por seus filhos ou dependentes.
+**Dispõe sobre a prioridade de atendimento no Município a mães, pais ou responsáveis legais de pessoas com deficiência quando acompanhados por seus filhos ou dependentes.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -39,7 +39,7 @@ IV - estabelecimentos comerciais e de serviços;
 
 V - locais que adotem sistema de atendimento com distribuição de senhas.
 
-**Parágrafo único** - A prioridade de atendimento nos locais a que se refere o inciso I do caput deste artigo deverá observar os protocolos e normas vigentes aplicáveis aos serviços de saúde.
+**Parágrafo único** - A prioridade de atendimento nos locais a que se refere o inciso I do caput deste artigo deverá observar os protocolos e normas vigentes aplicáveis aos serviços de saúde.
 
 **Art. 3º** - Para os fins desta lei, entende-se por cuidador familiar prioritário aquele que:
 
@@ -59,7 +59,9 @@ II - na Lei nº 11.751, de 24 de setembro de 2024, que institui a Política Muni
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 281/25, de autoria da vereadora Dra. Michelly Siqueira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 281/25, de autoria da vereadora Dra. Michelly Siqueira)*
 

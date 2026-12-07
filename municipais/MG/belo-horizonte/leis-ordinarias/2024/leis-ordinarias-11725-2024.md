@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11725.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11725/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690bff5a20190e9bca191009b"
 sha256_fonte: "ee443bf7c2b5ccfbc2061faf932427f01e909be7e899d7e88ec82590939ab90b"
-sha256_texto: "1e6865050c7362b15457ae0fb467d165bfdfdde5fc9b136e2583f6087582d8fb"
+sha256_texto: "29d8f9fbc166bbf047f59679407fba84b397d18ec376b9fe40f5a047f87dfc5c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.725, de 24 de julho de 2024
 
-LEI Nº 11.725, DE 24 DE JULHO DE 2024
+**LEI Nº 11.725, DE 24 DE JULHO DE 2024**
 
-Institui as diretrizes de conscientização sobre os malefícios do DEF ou cigarro eletrônico e de combate a esse dispositivo nas escolas das redes pública e privada do Município.
+**Institui as diretrizes de conscientização sobre os malefícios do DEF ou cigarro eletrônico e de combate a esse dispositivo nas escolas das redes pública e privada do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Ficam instituídas as diretrizes de conscientização sobre os malefícios do Dispositivo Eletrônico para Fumar - DEF - ou cigarro eletrônico e de combate a esse dispositivo nas escolas das redes pública e privada do Município.
 
-**Parágrafo único** - Para os efeitos desta lei, entende-se como DEF o e-cigarro, pen-drive, vaporizador, heet ou heatstick, produto híbrido ou acessório e refil destinado ao uso em qualquer dispositivo eletrônico utilizado para fumar.
+**Parágrafo único** - Para os efeitos desta lei, entende-se como DEF o e-cigarro, *pen-drive*, vaporizador, *heet* ou *heatstick*, produto híbrido ou acessório e refil destinado ao uso em qualquer dispositivo eletrônico utilizado para fumar.
 
 **Art. 2º** - São diretrizes de conscientização sobre os malefícios do DEF ou cigarro eletrônico e de combate a esse dispositivo nas escolas:
 
@@ -43,7 +43,9 @@ III - divulgar canais de acesso de serviços públicos e de organizações não 
 
 Belo Horizonte, 24 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 687/23, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 687/23, de autoria do vereador Fernando Luiz)*
 

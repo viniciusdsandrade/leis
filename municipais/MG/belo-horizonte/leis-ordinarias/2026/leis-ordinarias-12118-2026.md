@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12118.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12118/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0350caa01a043aa684800a9"
 sha256_fonte: "2d860d82c8c8257a5761c2efefb1458daca61d9d69ded33024bc7b9e61b77574"
-sha256_texto: "c599f3c8bbb62e3dcc8a8dfa1bd7b05e46714239219e23ae423710d3c7ec6efb"
+sha256_texto: "5cb77a43cac1564565df4b28a51d60c1b54ab92f4272f36e7a67dfa070671381"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.118, de 26 de agosto de 2026
 
-LEI Nº 12.118, DE 26 DE AGOSTO DE 2026
+**LEI Nº 12.118, DE 26 DE AGOSTO DE 2026**
 
-Acrescenta o art. 78-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Acrescenta o art. 78-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica acrescentado à Lei nº 11.416, de 3 de outubro de 2022, o seguinte art. 78-A:
+**Art. 1º** - Fica acrescentado à **Lei nº 11.416, de 3 de outubro de 2022, o seguinte art. 78-A**:
 
 “Art. 78-A - O supermercado, o hipermercado, o shopping center e o centro comercial que disponibilizar, de forma gratuita ou mediante empréstimo, fone ou abafador antirruído para pessoa com deficiência, incluída a pessoa autista, durante o tempo em que estiver no interior do estabelecimento, receberão o Selo Municipal de Apoio à Pessoa Portadora de Deficiência e Espectro Autista.
 
@@ -41,7 +41,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 26 de agosto de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 420/25, de autoria da vereadora Professora Marli)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 420/25, de autoria da vereadora Professora Marli)*
 

@@ -12,26 +12,26 @@ versao_texto: "texto integral oficial do SIL da CMBH (Lei12119.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12119/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0350caa01a04395e632008f"
 sha256_fonte: "c4da0d67a175f6285801cc0d96a4290e1e07ee9d9e2850b5c6fc363a93085097"
-sha256_texto: "5461ec3eef325a5d4b74cf389156da39c2a40dec1cc96499f75a0c838db8f93e"
+sha256_texto: "78458a677f7004aec8e928652aa3149c2b920565b8be94002649c69604b1f161"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.119, de 26 de agosto de 2026
 
-LEI Nº 12.119, DE 26 DE AGOSTO DE 2026
+**LEI Nº 12.119, DE 26 DE AGOSTO DE 2026**
 
-Consolida a legislação que estabelece a obrigatoriedade de concessão de meia-entrada no Município.
+**Consolida a legislação que estabelece a obrigatoriedade de concessão de meia-entrada no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-#### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** - Esta lei consolida a legislação que estabelece a obrigatoriedade de concessão de meia-entrada no Município.
 
 **Art. 2º** - Qualquer disciplinamento legal referente aos temas tratados nesta lei será feita por meio de lei que a altere expressamente.
 
-#### CAPÍTULO II DA MEIA-ENTRADA PARA ESTUDANTE EM ESPETÁCULO TEATRAL, MUSICAL E DE EXIBIÇÃO CINEMATOGRÁFICA
+#### CAPÍTULO II — DA MEIA-ENTRADA PARA ESTUDANTE EM ESPETÁCULO TEATRAL, MUSICAL E DE EXIBIÇÃO CINEMATOGRÁFICA
 
 **Art. 3º** - Fica assegurado ao estudante regularmente matriculado em estabelecimento de educação básica e superior localizado no Município o direito a pagamento de meia-entrada em casas de espetáculo teatral, musical e de exibição cinematográfica.
 
@@ -55,13 +55,13 @@ III - multa no valor de R$4.960,00 (quatro mil novecentos e sessenta reais), em 
 
 **§ 7º** - É obrigatória a afixação de cópia deste artigo, grafada com caracteres visíveis, na bilheteria dos estabelecimentos mencionados no caput, em local acessível ao consumidor.
 
-#### CAPÍTULO III DA CONCESSÃO DE MEIA-ENTRADA A JOVEM COM IDADE INFERIOR A 21 ANOS EM ESTABELECIMENTO CULTURAL E DE LAZER
+#### CAPÍTULO III — DA CONCESSÃO DE MEIA-ENTRADA A JOVEM COM IDADE INFERIOR A 21 ANOS EM ESTABELECIMENTO CULTURAL E DE LAZER
 
 **Art. 4º** - Fica assegurado o direito à meia-entrada em estabelecimento cultural e de lazer a jovem com idade inferior a 21 (vinte e um) anos que apresentar documento nacional de identificação no ato de compra do ingresso.
 
 **Parágrafo único** - O Executivo, por meio de seu órgão competente, fiscalizará o cumprimento do disposto neste artigo.
 
-#### CAPÍTULO IV DA CONCESSÃO DE MEIA-ENTRADA A PROFESSOR DE EDUCAÇÃO BÁSICA EM EVENTO CULTURAL E ESPORTIVO, ESPETÁCULO ARTÍSTICO-CULTURAL, SHOW, TEATRO, CINEMA E MUSEU
+#### CAPÍTULO IV — DA CONCESSÃO DE MEIA-ENTRADA A PROFESSOR DE EDUCAÇÃO BÁSICA EM EVENTO CULTURAL E ESPORTIVO, ESPETÁCULO ARTÍSTICO-CULTURAL, SHOW, TEATRO, CINEMA E MUSEU
 
 **Art. 5º** - Fica assegurado a professor de educação básica da rede pública e privada que esteja em efetivo exercício de magistério em instituição de ensino oficialmente reconhecida o pagamento de meia-entrada em evento cultural e esportivo, espetáculo artístico-cultural, show, teatro, cinema e museu no Município.
 
@@ -83,7 +83,7 @@ III - documento comprobatório atualizado de efetivo exercício de magistério e
 
 **§ 6º** - A concessão de meia-entrada é assegurada em 40% (quarenta por cento) do total de ingressos, convites ou documentos similares disponibilizados para cada evento, espetáculo, show, teatro, cinema e museu do Município, a que se refere o caput deste artigo.
 
-#### CAPÍTULO V DISPOSIÇÕES FINAIS
+#### CAPÍTULO V — DISPOSIÇÕES FINAIS
 
 **Art. 6º** - Ficam revogadas as seguintes leis, que passam a integrar esta consolidação:
 
@@ -103,7 +103,9 @@ IV - Lei nº 11.923, de 18 de novembro de 2025.
 
 Belo Horizonte, 26 de agosto de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 733/26, de autoria da vereadora Fernanda Pereira Altoé e do vereador Uner Augusto)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 733/26, de autoria da vereadora Fernanda Pereira Altoé e do vereador Uner Augusto)*
 

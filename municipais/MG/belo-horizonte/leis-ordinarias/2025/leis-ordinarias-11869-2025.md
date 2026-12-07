@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11869.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11869/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e4cc4a8100df"
 sha256_fonte: "d1dcbfa26800d1548893c6073aa0a053f39041d74a3fdaaefa0f455d0e0d3a58"
-sha256_texto: "4c9d9c6bef6464500f0a703cf7854776541f6514698be6d186cfff934f79e196"
+sha256_texto: "3d89440760806fb2c7f645eee433811e0566d48f2b2ece649489a691eac0237b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.869, de 4 de julho de 2025
 
-LEI Nº 11.869, DE 4 DE JULHO DE 2025
+**LEI Nº 11.869, DE 4 DE JULHO DE 2025**
 
-Dá o nome de Costureira Maria Ignez à Rua Três Mil e Duzentos e Oitenta, no Bairro Jardim Atlântico.
+**Dá o nome de Costureira Maria Ignez à Rua Três Mil e Duzentos e Oitenta, no Bairro Jardim Atlântico.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 4 de julho de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 94/25, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 94/25, de autoria do vereador Irlan Melo)*
 

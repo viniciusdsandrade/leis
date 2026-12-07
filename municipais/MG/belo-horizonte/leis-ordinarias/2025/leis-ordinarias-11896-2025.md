@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11896.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11896/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7698e0a9b801991456e3ab00ae"
 sha256_fonte: "e739d7079f4f98440f649f148915bbe156a789cb74949fb15f4f97efd4ca00b5"
-sha256_texto: "dd65cb11240aa4235b3dc2266fb2fa97d0f89d3077ccc0a1134af5692b316e2d"
+sha256_texto: "0c53ba681bed968b147f49e4db4fc34b5410c2518bc195694de3a255d40daa85"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.896, de 3 de setembro de 2025
 
-LEI Nº 11.896, DE 3 DE SETEMBRO DE 2025
+**LEI Nº 11.896, DE 3 DE SETEMBRO DE 2025**
 
-Dá o nome de Alberto Pinto Coelho a viaduto no cruzamento da Rua Waldomiro Lobo com a Avenida Cristiano Machado, na divisa dos bairros Guarani e Heliópolis.
+**Dá o nome de Alberto Pinto Coelho a viaduto no cruzamento da Rua Waldomiro Lobo com a Avenida Cristiano Machado, na divisa dos bairros Guarani e Heliópolis.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 3 de setembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 182/25, de autoria dos vereadores Maninho Félix e Helinho da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 182/25, de autoria dos vereadores Maninho Félix e Helinho da Farmácia)*
 

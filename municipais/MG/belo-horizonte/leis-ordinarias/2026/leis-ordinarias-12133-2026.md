@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12133.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12133/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a090b1ff3200c1"
 sha256_fonte: "e9abc41c78683ef48b9febf65e5e875ef00f38de546ec1028e5c810556d3cc9c"
-sha256_texto: "e91e3e8cc46b7da0b683628eaf83a6d8b2f4b7d09ae4f91defbb95d0f1813a01"
+sha256_texto: "31c1a1c8029deba9cb7f29ca37424c89079ce509114310fd1b5a802732757ba2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.133, de 10 de setembro de 2026
 
-LEI Nº 12.133, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.133, DE 10 DE SETEMBRO DE 2026**
 
-Dá o nome de Henrique Maderite ao Viaduto 4377, no Bairro Belvedere.
+**Dá o nome de Henrique Maderite ao Viaduto 4377, no Bairro Belvedere.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 822/26, de autoria do vereador Vile Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 822/26, de autoria do vereador Vile Santos)*
 

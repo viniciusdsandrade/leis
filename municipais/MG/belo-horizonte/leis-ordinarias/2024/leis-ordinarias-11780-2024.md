@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11780.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11780/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76933f12030193630bf7850049"
 sha256_fonte: "16ebf040c375d5f6c0bedc2186eafe6e562918a69ebad183aa0586e15a46c170"
-sha256_texto: "e2038d1729b8bac5427e046751484486f01ab8a1772301efe9c05c401d2adca1"
+sha256_texto: "b68c0fd042264acfa366f04ec2d4074edc5fdd28d5dc9c35c52b4a17eda0142f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.780, de 21 de novembro de 2024
 
-LEI Nº 11.780, DE 21 DE NOVEMBRO DE 2024
+**LEI Nº 11.780, DE 21 DE NOVEMBRO DE 2024**
 
-Dá o nome de Ana das Graças Rego à Avenida Acesso Bloco Três, no Bairro Conjunto Santa Maria.
+**Dá o nome de Ana das Graças Rego à Avenida Acesso Bloco Três, no Bairro Conjunto Santa Maria.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de novembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 943/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 943/24, de autoria do vereador Bruno Miranda)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12127.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12127/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a0904d800b0088"
 sha256_fonte: "aba18271116196e0d6eb54c2f5249d52acb08afb1a0a09268580bedc1f0a9336"
-sha256_texto: "127afbb35d3f3438083ee121b70c406c1eeec9d7c548eaab385d99eabae71703"
+sha256_texto: "e601ca5325a653c499eaadcd372dbd6095e631527b413905d270b97e9dcfdb80"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.127, de 10 de setembro de 2026
 
-LEI Nº 12.127, DE 10 DE SETEMBRO DE 2026
+**LEI Nº 12.127, DE 10 DE SETEMBRO DE 2026**
 
-Institui a Política Municipal de Robótica, Letramento Digital e Tecnologia Educacional na rede pública de ensino do Município.
+**Institui a Política Municipal de Robótica, Letramento Digital e Tecnologia Educacional na rede pública de ensino do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -45,7 +45,7 @@ VI - estimular parcerias com universidades, centros de pesquisa, instituições 
 
 I - a implantação de oficinas e projetos de robótica e tecnologia nas escolas;
 
-II - a disponibilização de kits de robótica e recursos tecnológicos adequados ao ensino fundamental, conforme critérios técnicos que considerem segurança, durabilidade, flexibilidade pedagógica e compatibilidade com plataformas digitais de programação visual e simulação;
+II - a disponibilização de *kits* de robótica e recursos tecnológicos adequados ao ensino fundamental, conforme critérios técnicos que considerem segurança, durabilidade, flexibilidade pedagógica e compatibilidade com plataformas digitais de programação visual e simulação;
 
 III - a instalação de espaços escolares destinados à experimentação e à aprendizagem prática com tecnologia, com foco em metodologias interdisciplinares e acessíveis;
 
@@ -59,7 +59,9 @@ V - o desenvolvimento de conteúdos e sequências didáticas alinhadas à Base N
 
 Belo Horizonte, 10 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 434/25, de autoria do vereador Helton Junior, da vereadora Trópia e dos vereadores Arruda, Cleiton Xavier, Helinho da Farmácia, Irlan Melo, Lucas Ganem, Maninho Félix e Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 434/25, de autoria do vereador Helton Junior, da vereadora Trópia e dos vereadores Arruda, Cleiton Xavier, Helinho da Farmácia, Irlan Melo, Lucas Ganem, Maninho Félix e Wagner Ferreira)*
 

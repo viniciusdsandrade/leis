@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11935.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11935/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b465444f30235"
 sha256_fonte: "3ea80e9463b976698d3fa349be257a3560a08527488fa9ebf70938f78c830a7a"
-sha256_texto: "f2366036e112b9c5696dfe3c7665f5d55bbd6713c0ab2b37e4ad8db81112262d"
+sha256_texto: "550a85f2322307015a54063dfe354276b71ea47e8875ce0b04554c41c4f4d9a4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.935, de 19 de dezembro de 2025
 
-LEI Nº 11.935, DE 19 DE DEZEMBRO DE 2025.
+**LEI Nº 11.935, DE 19 DE DEZEMBRO DE 2025.**
 
-Institui a Campanha Check-up Geral das Mulheres.
+**Institui a Campanha Check-up Geral das Mulheres.**
 
 O povo do município de belo horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -55,7 +55,9 @@ III - exame de colpocitologia oncótica - Papanicolau.
 
 Belo Horizonte, 19 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 244/25, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 244/25, de autoria da vereadora Loíde Gonçalves)*
 

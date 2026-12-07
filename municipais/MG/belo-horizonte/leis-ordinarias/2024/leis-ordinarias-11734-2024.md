@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11734.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11734/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76914b093101918ec99c91010e"
 sha256_fonte: "ab3319aa127fc9543305ca52a4a89ec8b9308a7eefe083359345ba5487ff9abf"
-sha256_texto: "d703067b9cc1087322d747a6c3baf3ca4967b63940bda581acca7ae8b61bae09"
+sha256_texto: "3481b104886975ae775a4553f83e610f891a8a0679405e9a8c8584cafb1781c6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.734, de 23 de agosto de 2024
 
-LEI Nº 11.734, DE 23 DE AGOSTO DE 2024
+**LEI Nº 11.734, DE 23 DE AGOSTO DE 2024**
 
-Autoriza o transporte de animal doméstico de pequeno porte em ônibus coletivo urbano no Município e dá outras providências.
+**Autoriza o transporte de animal doméstico de pequeno porte em ônibus coletivo urbano no Município e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -39,9 +39,9 @@ IV - o animal não poderá ser transportado junto com nenhum tipo de alimento, �
 
 V - o tutor deverá descer na próxima parada, caso o animal precise se alimentar ou haja a necessidade de limpeza da caixa de transporte durante o trajeto.
 
-**§ 1º** - O certificado especificado no inciso II do caput deste artigo deverá ser apresentado ao motorista do ônibus, no momento do embarque.
+**§ 1º** - O certificado especificado no inciso II do *caput* deste artigo deverá ser apresentado ao motorista do ônibus, no momento do embarque.
 
-**§ 2º** - As exigências contidas no inciso III do caput deste artigo não se aplicam a cão-guia.
+**§ 2º** - As exigências contidas no inciso III do *caput* deste artigo não se aplicam a cão-guia.
 
 **§ 3º** - VETADO
 
@@ -59,7 +59,9 @@ V - o tutor deverá descer na próxima parada, caso o animal precise se alimenta
 
 Belo Horizonte, 23 de agosto de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 673/23, de autoria do vereador Miltinho CGE)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 673/23, de autoria do vereador Miltinho CGE)*
 

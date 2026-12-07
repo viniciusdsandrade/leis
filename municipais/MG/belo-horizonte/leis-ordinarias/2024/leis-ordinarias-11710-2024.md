@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11710.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11710/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76907f136d019091ff6df9001d"
 sha256_fonte: "3f68369d38cef746d19e62b58d82f41374ac9429537d458e261e02eb74008c54"
-sha256_texto: "b2303c2ace941b4492312a76dad5896d1f51f64adbe11a4310c0c9f274b8def6"
+sha256_texto: "7e87ae992b2fb6b91566daa81a8718160db4d0e5466684096278fae33ad7ac39"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.710, de 5 de julho de 2024
 
-LEI Nº 11.710, DE 5 DE JULHO DE 2024
+**LEI Nº 11.710, DE 5 DE JULHO DE 2024**
 
-Autoriza o Poder Executivo a contratar operação de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social e da Caixa Econômica Federal e dá outras providências.
+**Autoriza o Poder Executivo a contratar operação de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social e da Caixa Econômica Federal e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 5 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 914/24, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 914/24, de autoria do Executivo)*
 

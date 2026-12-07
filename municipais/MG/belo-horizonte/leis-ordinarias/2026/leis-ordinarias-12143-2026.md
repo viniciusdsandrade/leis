@@ -12,88 +12,94 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12143.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12143/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0d2ca8c01a0d8b4104f0068"
 sha256_fonte: "736497271d53576bbe08dc8cc516e42d9abd6a564efd411848081acb64bdae84"
-sha256_texto: "ea75eb1ad788cbe4bc1bd49c519f5574e9f406a6d457c95d79b1a3f158c684da"
+sha256_texto: "1c8c9e7ca3eb0750fd27e842e9acdc34f0c7a0f205d0c9229d143a0e8506a6fd"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.143, de 24 de setembro de 2026
 
-LEI Nº 12.143, DE 24 DE SETEMBRO DE 2026
+**LEI Nº 12.143, DE 24 DE SETEMBRO DE 2026**
 
-Altera as leis nºs 4.253/85, 5.953/91, 9.491/08, 9.505/08, 11.065/17 e 11.319/21 e dá outras providências.
+**Altera as leis nºs 4.253/85, 5.953/91, 9.491/08, 9.505/08, 11.065/17 e 11.319/21 e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - O § 1º e o caput do art. 17 da Lei nº 4.253, de 4 de dezembro de 1985, passam a vigorar com a seguinte redação:
+**Art. 1º** - **O § 1º e o *caput* do art. 17 da Lei nº 4.253, de 4 de dezembro de 1985**, passam a vigorar com a seguinte redação:
 
 “Art. 17 - Fica instituído o Fundo Municipal de Defesa Ambiental e Bem-Estar Animal, a ser aplicado em projetos de melhoria da qualidade do meio ambiente no Munícipio, propostos pela comunidade ou pela Secretaria Municipal de Meio Ambiente.
 
-**§ 1º** - As linhas de aplicação e as normas de gestão e funcionamento do fundo de que trata o caput deste artigo serão estabelecidas mediante deliberação normativa do Conselho Municipal do Meio Ambiente.”.
+**§ 1º** - As linhas de aplicação e as normas de gestão e funcionamento do fundo de que trata o *caput* deste artigo serão estabelecidas mediante deliberação normativa do Conselho Municipal do Meio Ambiente.”.
 
-**Art. 2º** - O caput do art. 18 da Lei nº 4.253/85 passa a vigorar com a seguinte redação:
+**Art. 2º** - **O *caput* do art. 18 da Lei nº 4.253/85** passa a vigorar com a seguinte redação:
 
 “Art. 18 - Constituem recursos do Fundo Municipal de Defesa Ambiental e Bem-Estar Animal:”.
 
-**Art. 3º** - A ementa da Lei nº 5.953, de 31 de julho de 1991, passa a ter a seguinte redação:
+**Art. 3º** - **A ementa da Lei nº 5.953, de 31 de julho de 1991,** passa a ter a seguinte redação:
 
 “Autoriza o Executivo a constituir e organizar uma sociedade de economia mista sob a denominação de Empresa de Trânsito de Belo Horizonte S.A. - BHTrans - e dá outras providências.”.
 
-**Art. 4º** - O caput e o § 2º do art. 1º da Lei nº 5.953/91 passam a vigorar com a seguinte redação e fica acrescido ao referido artigo o seguinte § 4º:
+**Art. 4º** - **O *caput* e o § 2º do art. 1º da Lei nº 5.953/91** passam a vigorar com a seguinte redação e fica acrescido ao referido artigo o seguinte **§ 4º**:
 
-“Art. 1º - Fica o Executivo autorizado a constituir e organizar uma sociedade de economia mista, sob a forma de sociedade anônima, denominada Empresa de Trânsito de Belo Horizonte S.A. - BHTrans. [...]
+“Art. 1º - Fica o Executivo autorizado a constituir e organizar uma sociedade de economia mista, sob a forma de sociedade anônima, denominada Empresa de Trânsito de Belo Horizonte S.A. - BHTrans.
 
-**§ 2º** - A BHTrans se regerá por esta lei, pelo seu estatuto e, subsidiariamente, pelas demais normas de direito aplicáveis. [...]
+[...]
+
+**§ 2º** - A BHTrans se regerá por esta lei, pelo seu estatuto e, subsidiariamente, pelas demais normas de direito aplicáveis.
+
+[...]
 
 **§ 4º** - A Secretaria Municipal de Mobilidade Urbana - SMMUR - e a Superintendência de Mobilidade do Município de Belo Horizonte - Sumob - sucederão a BHTrans no âmbito de suas respectivas competências, conforme dispuser a regulamentação.”.
 
-**Art. 5º** - O art. 2º da Lei nº 5.953/91 passa a vigorar com a seguinte redação:
+**Art. 5º** - **O art. 2º da Lei nº 5.953/91** passa a vigorar com a seguinte redação:
 
 “Art. 2º - A BHTrans tem por finalidade planejar, organizar, coordenar, executar, delegar e controlar a prestação de serviços públicos relativos a tráfego, trânsito e sistema viário, respeitada a legislação federal e estadual pertinente e o planejamento urbano do Município.”.
 
-**Art. 6º** - O art. 3º da Lei nº 5.953/91 passa a vigorar acrescido do seguinte inciso IV:
+**Art. 6º** - **O art. 3º da Lei nº 5.953/91** passa a vigorar acrescido do seguinte **inciso IV**:
 
 “Art. 3º - [...]
 
 IV - regulamentar, no âmbito de sua competência, matérias referentes a trânsito, tráfego e sistema viário municipal.”.
 
-**Art. 7º** - O art. 7º da Lei nº 5.953/91 passa a vigorar com a seguinte redação:
+**Art. 7º** - **O art. 7º da Lei nº 5.953/91** passa a vigorar com a seguinte redação:
 
 “Art. 7º - Fica criado o Fundo Municipal de Mobilidade Urbana - FMU, de natureza contábil, sob gestão da Secretaria Municipal de Mobilidade Urbana - SMMUR, destinado a subsidiar, financiar e repassar recursos para despesas com bens, serviços, pessoal, obras, ações e atividades relativas à mobilidade urbana, ao trânsito e ao transporte público municipal.”.
 
-**Art. 8º** - O art. 9º da Lei nº 5.953/91 passa a vigorar com a seguinte redação:
+**Art. 8º** - **O art. 9º da Lei nº 5.953/91** passa a vigorar com a seguinte redação:
 
 “Art. 9º - As competências e a composição do Conselho de Administração serão estabelecidas no Estatuto Social.”.
 
-**Art. 9º** - O art. 11 da Lei nº 5.953/91 passa a vigorar com a seguinte redação:
+**Art. 9º** - **O art. 11 da Lei nº 5.953/91** passa a vigorar com a seguinte redação:
 
 “Art. 11 - A quantidade de membros, a estrutura e a composição do Conselho Fiscal serão definidas no Estatuto Social.”.
 
-**Art. 10** - O art. 13 da Lei nº 5.953/91 passa a vigorar com a seguinte redação:
+**Art. 10** - **O art. 13 da Lei nº 5.953/91** passa a vigorar com a seguinte redação:
 
 “Art. 13 - Os servidores da BHTrans poderão ser colocados à disposição de quaisquer órgãos ou entidades da administração pública, nos termos e condições estabelecidos em regulamentação específica.
 
 **Parágrafo único** - Ficam convalidados os atos de cessão de agentes públicos para a Câmara Municipal de Belo Horizonte praticados anteriormente.”.
 
-**Art. 11** - O art. 2º da Lei nº 9.491, de 18 de janeiro de 2008, passa a vigorar com a seguinte redação:
+**Art. 11** - **O art. 2º da Lei nº 9.491, de 18 de janeiro de 2008**, passa a vigorar com a seguinte redação:
 
 “Art. 2º - À Superintendência de Mobilidade do Município de Belo Horizonte - Sumob - competirão as atividades de regulação e fiscalização dos serviços concedidos na forma do art. 1º desta lei, nos termos da legislação própria e do regulamento.”.
 
-**Art. 12** - O art. 23 da Lei nº 9.505, de 23 de janeiro de 2008, passa a vigorar com a seguinte redação:
+**Art. 12** - **O art. 23 da Lei nº 9.505, de 23 de janeiro de 2008**, passa a vigorar com a seguinte redação:
 
 “Art. 23 - O produto de arrecadação de multas previstas nesta lei constitui recurso do Fundo Municipal de Defesa Ambiental e Bem-Estar Animal, instituído pela Lei nº 4.253/85.”.
 
-**Art. 13** - O título da Seção III do Capítulo II da Lei nº 11.065, de 1º de agosto de 2017, passa a vigorar com a seguinte redação:
+**Art. 13** - **O título da Seção III do Capítulo II da Lei nº 11.065, de 1º de agosto de 2017**, passa a vigorar com a seguinte redação:
 
-“Seção III Das Subprefeituras e das Coordenadorias Especiais”.
+“Seção III
 
-**Art. 14** - O inciso I do art. 16 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+Das Subprefeituras e das Coordenadorias Especiais”.
+
+**Art. 14** - **O inciso I do art. 16 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 16 - [...]
 
 I - 10 (dez) subprefeituras, subordinadas diretamente à Secretaria Municipal de Governo - SMGO, com competência, em suas respectivas circunscrições, de apoiar as secretarias municipais na implementação de políticas públicas;”.
 
-**Art. 15** - Os §§ 1º e 2º do art. 18 da Lei nº 11.065/17 passam a vigorar com a seguinte redação:
+**Art. 15** - **Os §§ 1º e 2º do art. 18 da Lei nº 11.065/17** passam a vigorar com a seguinte redação:
 
 “Art. 18 - [...]
 
@@ -101,21 +107,25 @@ I - 10 (dez) subprefeituras, subordinadas diretamente à Secretaria Municipal de
 
 **§ 2º** - Cada conselho será presidido pelo Administrador Regional da respectiva circunscrição, cabendo à respectiva subprefeitura a prestação do apoio técnico e operacional ao conselho.”.
 
-**Art. 16** - O § 2º do art. 34 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 16** - **O § 2º do art. 34 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 34 - [...]
 
 **§ 2º** - A estrutura dos órgãos, autarquias e fundações poderá conter unidades regionais descentralizadas nas subprefeituras, de acordo com a necessidade de desconcentração e descentralização dos serviços e das políticas públicas a cargo do Executivo e nos termos definidos em decreto.”.
 
-**Art. 17** - Os incisos II, IV, XII, XIII e XIV do § 1º do art. 41 da Lei nº 11.065/17 passam a vigorar com a seguinte redação:
+**Art. 17** - **Os incisos II, IV, XII, XIII e XIV do § 1º do art. 41 da Lei nº 11.065/17** passam a vigorar com a seguinte redação:
 
 “Art. 41 - [...]
 
 **§ 1º** - [...]
 
-II - a Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH; [...]
+II - a Secretaria Municipal de Assistência Social e Direitos Humanos - SMASDH;
 
-IV - a Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDE; [...]
+[...]
+
+IV - a Secretaria Municipal de Desenvolvimento Econômico e Trabalho - SMDE;
+
+[...]
 
 XII - a Secretaria Municipal de Planejamento, Orçamento e Gestão - SMPOG;
 
@@ -123,13 +133,15 @@ XIII - a Secretaria Municipal de Desenvolvimento Urbano - SMDU;
 
 XIV - a Secretaria Municipal de Negócios, Investimentos e Relações Internacionais - SMNIR;”.
 
-**Art. 18** - O inciso V e o caput do art. 42 da Lei nº 11.065/17 passam a vigorar com a seguinte redação:
+**Art. 18** - **O inciso V e o *caput* do art. 42 da Lei nº 11.065/17** passam a vigorar com a seguinte redação:
 
-“Art. 42 - A SMASDH tem como competência planejar, coordenar e executar: [...]
+“Art. 42 - A SMASDH tem como competência planejar, coordenar e executar:
+
+[...]
 
 V - a estruturação, o apoio administrativo e o assessoramento técnico aos conselhos tutelares, em parceria com as subprefeituras;”.
 
-**Art. 19** - O art. 43 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 19** - **O art. 43 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 43 - A SMNIR tem como competência coordenar e desenvolver as atividades de:
 
@@ -143,15 +155,19 @@ IV - assessoramento ao Chefe do Executivo no cumprimento de sua agenda internaci
 
 V - estabelecimento e fortalecimento de relações de cooperação com organismos internacionais, governos estrangeiros, missões diplomáticas e entidades multilaterais.”.
 
-**Art. 20** - Os incisos V e XIV e o caput do art. 45 da Lei nº 11.065/17 passam a vigorar com a seguinte redação:
+**Art. 20** - **Os incisos V e XIV e o *caput* do art. 45 da Lei nº 11.065/17** passam a vigorar com a seguinte redação:
 
-“Art. 45 - A SMDE tem como competência planejar, coordenar, executar e avaliar as ações setoriais a cargo do Município relativas: [...]
+“Art. 45 - A SMDE tem como competência planejar, coordenar, executar e avaliar as ações setoriais a cargo do Município relativas:
 
-V - à prospecção, à identificação e à criação de oportunidades locais e nacionais de negócios, promovendo atração de investimentos nacionais para o Município; [...]
+[...]
+
+V - à prospecção, à identificação e à criação de oportunidades locais e nacionais de negócios, promovendo atração de investimentos nacionais para o Município;
+
+[...]
 
 XIV - a programas estratégicos para o desenvolvimento urbano, em articulação com a SMDU.”.
 
-**Art. 21** - O art. 49 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 21** - **O art. 49 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 49 - A SMGO tem como competência planejar, coordenar e executar:
 
@@ -169,7 +185,7 @@ VI - o relacionamento institucional do Município com órgãos, entidades e inst
 
 VII - a orientação em questões relativas ao processo de gestão e controle de emendas parlamentares municipais, estaduais e federais.”.
 
-**Art. 22** - O inciso I do § 2º do art. 50 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 22** - **O inciso I do § 2º do art. 50 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 50 - [...]
 
@@ -177,7 +193,7 @@ VII - a orientação em questões relativas ao processo de gestão e controle de
 
 I - o Fundo Municipal de Defesa Ambiental e Bem-Estar Animal;”.
 
-**Art. 23** - O inciso VI do § 4º do art. 51 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 23** - **O inciso VI do § 4º do art. 51 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 51 - [...]
 
@@ -185,15 +201,17 @@ I - o Fundo Municipal de Defesa Ambiental e Bem-Estar Animal;”.
 
 VI - Fundo Municipal de Proteção e Defesa Civil - Fumpdec.”.
 
-**Art. 24** - O § 2º do art. 51 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 24** - **O § 2º do art. 51 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 51 - [...]
 
-**§ 2º** - A competência de que tratam os incisos III, IV e V do caput deste artigo poderá ser delegada às entidades da administração indireta do Executivo, no todo ou em parte, por meio de ato específico do titular da pasta.”.
+**§ 2º** - A competência de que tratam os incisos III, IV e V do *caput* deste artigo poderá ser delegada às entidades da administração indireta do Executivo, no todo ou em parte, por meio de ato específico do titular da pasta.”.
 
-**Art. 25** - O caput do art. 53 da Lei nº 11.065/17, o caput de seu § 1º, a alínea “d” do inciso I de seu § 1º e seu § 2º passam a vigorar com a seguinte redação, ficando acrescida ao inciso I do § 1º do mesmo artigo a seguinte alínea “e”:
+**Art. 25** - **O *caput* do art. 53 da Lei nº 11.065/17, o *caput* de seu § 1º, a alínea “d” do inciso I de seu § 1º e seu § 2º** passam a vigorar com a seguinte redação, ficando acrescida ao inciso I do § 1º do mesmo artigo a seguinte **alínea “e”:**
 
-“Art. 53 - A SMDU tem como competência: [...]
+“Art. 53 - A SMDU tem como competência:
+
+[...]
 
 **§ 1º** - Integram a área de competência da SMDU:
 
@@ -205,13 +223,13 @@ e) os Fóruns das Áreas de Diretrizes Especiais - Fades.
 
 **§ 2º** - Cabe à SMDU gerir o Fundo de Desenvolvimento Urbano das Centralidades - FC, dotado de autonomia administrativa e financeira.”.
 
-**Art. 26** - O inciso IV do art. 54 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 26** - **O inciso IV do art. 54 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 54 - [...]
 
 IV - coordenar as atividades das diretorias regionais de Saúde, em colaboração com as subprefeituras.”.
 
-**Art. 27** - O art. 57-B da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 27** - **O art. 57-B da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 57-B - A SMMUR tem como competências:
 
@@ -259,11 +277,11 @@ II - o Fundo Municipal de Melhoria da Qualidade e Subsídio ao Transporte Coleti
 
 **§ 3º** - A SMMUR, a Sumob e a BHTrans poderão, mediante acordos específicos, estabelecer mecanismos de cooperação administrativa visando à otimização do controle finalístico e à racionalização de recursos, observada a legislação vigente.”.
 
-**Art. 28** - O caput do art. 105 da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 28** - **O *caput* do art. 105 da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “Art. 105 - A cada subprefeitura corresponde um cargo de Administrador Regional.”.
 
-**Art. 29** - A Lei nº 11.065/17 passa a vigorar acrescida dos seguintes arts. 126-E, 126-F, 126-G e 126-H:
+**Art. 29** - **A Lei nº 11.065/17** passa a vigorar acrescida dos seguintes **arts. 126-E, 126-F, 126-G e 126-H**:
 
 “Art. 126-E - A SMGO, no âmbito de suas competências, sucederá a SMRI nos contratos e convênios celebrados e nos demais direitos e obrigações, ficando responsável pelos respectivos arquivos, cargas patrimoniais, acordos e outras modalidades de ajustes celebrados.
 
@@ -273,17 +291,19 @@ II - o Fundo Municipal de Melhoria da Qualidade e Subsídio ao Transporte Coleti
 
 **Art. 126-H** - A SMMUR e a SUMOB sucederão a BHTrans no âmbito de suas respectivas competências, conforme dispuser a regulamentação.”.
 
-**Art. 30** - O título do quadro B do Anexo III da Lei nº 11.065/17 passa a vigorar com a seguinte redação: “B - Secretaria Municipal de Segurança Alimentar e Nutricional”.
-
-**Art. 31** - O título do quadro B do Anexo VII da Lei nº 11.065/17 passa a vigorar com a seguinte redação:
+**Art. 30** - **O título do quadro B do Anexo III da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
 
 “B - Secretaria Municipal de Segurança Alimentar e Nutricional”.
 
-**Art. 32** - O art. 1º da Lei nº 11.319, de 22 de outubro de 2021, passa a vigorar com a seguinte redação:
+**Art. 31** - **O título do quadro B do Anexo VII da Lei nº 11.065/17** passa a vigorar com a seguinte redação:
+
+“B - Secretaria Municipal de Segurança Alimentar e Nutricional”.
+
+**Art. 32** - **O art. 1º da Lei nº 11.319, de 22 de outubro de 2021**, passa a vigorar com a seguinte redação:
 
 “Art. 1º - Fica criada a Superintendência de Mobilidade do Município de Belo Horizonte - Sumob, autarquia vinculada à Secretaria Municipal de Mobilidade Urbana - SMMUR, dotada de poder de polícia e autonomia orçamentária, financeira, técnica, funcional e administrativa, com sede e foro no Município.”.
 
-**Art. 33** - O art. 2º da Lei nº 11.319/21 passa a vigorar com a seguinte redação:
+**Art. 33** - **O art. 2º da Lei nº 11.319/21** passa a vigorar com a seguinte redação:
 
 “Art. 2º - A Sumob tem como competências:
 
@@ -333,11 +353,11 @@ III - realizar o controle de bilhetagem por empresa ou entidade diversa das que 
 
 **§ 2º** - A Sumob sucederá a BHTrans no âmbito de suas respectivas competências, conforme dispuser a regulamentação.”.
 
-**Art. 34** - O caput do art. 9º da Lei nº 11.319/21 passa a vigorar com a seguinte redação:
+**Art. 34** - **O *caput* do art. 9º da Lei nº 11.319/21** passa a vigorar com a seguinte redação:
 
 “Art. 9º - O Fundo de Transportes Urbanos - FTU, instituído pela Lei nº 5.953, de 31 de julho de 1991, passa a denominar-se Fundo Municipal de Mobilidade Urbana - FMU, de natureza contábil, sob gestão da SMMUR, destinado a subsidiar, financiar e repassar recursos para despesas com bens, serviços, pessoal, obras, ações e atividades relativas à mobilidade urbana, ao trânsito e ao transporte público municipal.”.
 
-**Art. 35** - O caput do art. 14 da Lei nº 11.319/21 passa a vigorar com a seguinte redação:
+**Art. 35** - **O *caput* do art. 14 da Lei nº 11.319/21** passa a vigorar com a seguinte redação:
 
 “Art. 14 - As atividades de gestão do PlanMob-BH, instituído pela Lei nº 11.181, de 8 de agosto de 2019, serão executadas pela SMMUR e seus órgãos vinculados, ouvidos, previamente, quando a lei assim o exigir, as Comissões Regionais de Transporte e Trânsito - CRTT, o Comurb e o ObsMob-BH.”.
 
@@ -369,21 +389,23 @@ III - execução de ações de cooperação em nível técnico e com a administr
 
 **Art. 39** - Ficam revogados os seguintes dispositivos:
 
-I - o art. 25 da Lei nº 2.273, de 10 de janeiro de 1974;
+I - **o art. 25 da Lei nº 2.273, de 10 de janeiro de 1974**;
 
-II - os incisos XII, XIII e XIV do art. 5º e o art. 14 da Lei nº 5.953/91;
+II - **os incisos XII, XIII e XIV do art. 5º e o art. 14 da Lei nº 5.953/91**;
 
-III - os incisos IV e XIII do art. 45 da Lei nº 11.065/17;
+III - **os incisos IV e XIII do art. 45 da Lei nº 11.065/17**;
 
-IV - o inciso VII do art. 4º, o art. 15, o § 1º do art. 16, o art. 18 e o parágrafo único do art. 24 da Lei nº 11.319/21;
+IV - **o inciso VII do art. 4º, o art. 15, o § 1º do art. 16, o art. 18 e o parágrafo único do art. 24 da Lei nº 11.319/21**;
 
-V - a partir de 31 de dezembro de 2026, o caput do art. 16 da Lei nº 11.319/21.
+V - a partir de 31 de dezembro de 2026, **o *caput* do art. 16 da Lei nº 11.319/21**.
 
 **Art. 40** - Esta lei entra em vigor no primeiro dia do mês subsequente ao da sua publicação.
 
 Belo Horizonte, 24 de setembro de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 616/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 616/25, de autoria do Executivo)*
 

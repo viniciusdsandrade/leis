@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11809.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11809/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019445c39483021d"
 sha256_fonte: "74e3ae1eb79d1c22ed9f06c25c0f61c2fb4e63acd487c78f8346b2fd5aced649"
-sha256_texto: "c58a50149f97d795390b1cbc2db66f0ac496d25a1fc6d484ce963cffae48d574"
+sha256_texto: "99aa2dc7ab08fd446108cd59bc48507f067bacf1b6be6bf27736b69c31c042ce"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.809, de 7 de janeiro de 2025
 
-LEI Nº 11.809, DE 7 DE JANEIRO DE 2025
+**LEI Nº 11.809, DE 7 DE JANEIRO DE 2025**
 
-Altera a Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Altera a Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O art. 2º da Lei nº 11.416, de 3 de outubro de 2022, passa a vigorar acrescido do seguinte § 2º-A:
+**Art. 1º** - O **art. 2º da Lei nº 11.416, de 3 de outubro de 2022**, passa a vigorar acrescido do seguinte **§ 2º-A**:
 
 “Art. 2º - [...]
 
@@ -35,7 +35,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 865/24, de autoria do vereador Ciro Pereira)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 865/24, de autoria do vereador Ciro Pereira)*
 

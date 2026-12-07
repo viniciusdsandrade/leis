@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11997.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11997/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d91c139019db4cdbc5100f9"
 sha256_fonte: "9d92ec56cb0a88013233f1458496154ac73925f97a1827b14d4ca8b25db1ff25"
-sha256_texto: "42fe19706e30f5fc652daa18449b794fcf82b368d2a37790a51e5dd258055b34"
+sha256_texto: "549b8a7339b351addb078848d380228cd57334ac75475d5b8c9c08e883b8b084"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.997, de 17 de abril de 2026
 
-LEI Nº 11.997, DE 17 DE ABRIL DE 2026
+**LEI Nº 11.997, DE 17 DE ABRIL DE 2026**
 
-Institui diretrizes para a regulamentação do uso compartilhado de equipamentos comunitários.
+**Institui diretrizes para a regulamentação do uso compartilhado de equipamentos comunitários.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,5 +49,9 @@ VII - vedação de utilização dos equipamentos públicos municipais para final
 
 Belo Horizonte, 17 de abril de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte (Originária do Projeto de Lei nº 206/25, de autoria do vereador Leonardo Ângelo)
+Álvaro Damião
+
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 206/25, de autoria do vereador Leonardo Ângelo)*
 

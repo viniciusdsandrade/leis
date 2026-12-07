@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11891-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11891/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0aeb5fb01a0af3fae530044"
 sha256_fonte: "daa279f0dec39fdbb269e63e4f78a9645b59bc8682650a1b775b62e32f5017c9"
-sha256_texto: "a619f0f06497b8424d931ff0cc754054b855da2e1d3443d2a93e25e04b8b4895"
+sha256_texto: "5f1de5f659c5fa5dc24863e81596eb09d2521b0f181603c4191b7964e341c318"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.891, de 28 de agosto de 2025
 
-LEI Nº 11.891, DE 28 DE AGOSTO DE 2025
+**LEI Nº 11.891, DE 28 DE AGOSTO DE 2025**
 
-Institui a Operação Urbana Simplificada para implantação do Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais e dá outras providências.
+**Institui a Operação Urbana Simplificada para implantação do Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - A OUS-IFMG tem como objetivos:
 
-I - viabilizar a implantação do campus do Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - IFMG - no Barreiro, ampliando a oferta pública e gratuita de educação profissional, técnica e tecnológica de qualidade no Município;
+I - viabilizar a implantação do *campus* do Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - IFMG - no Barreiro, ampliando a oferta pública e gratuita de educação profissional, técnica e tecnológica de qualidade no Município;
 
 II - assegurar a adequada inserção urbana do empreendimento, com mitigação dos impactos sobre a infraestrutura de mobilidade, drenagem, espaço público e demais sistemas urbanos locais;
 
@@ -43,15 +43,15 @@ IV - estabelecer as obrigações de manutenção e conservação dos espaços li
 
 **§ 1º** - No lote destinado à implantação do IFMG, poderão ser utilizados os parâmetros urbanísticos estabelecidos na Lei nº 11.181/19 para terrenos de propriedade privada.
 
-parágrafo único renumerado como § 1º pela Lei nº 12.140, de 16/9/2026 (Art. 1º)
+***parágrafo único renumerado como § 1º pela Lei nº 12.140, de 16/9/2026 (Art. 1º)***
 
 **§ 2º** - O disposto no § 1º deste artigo estende-se à implantação de equipamento de saúde no mesmo terreno identificado no art. 1º desta lei.
 
-**§ 2º** acrescentado pela Lei nº 12.140, de 16/9/2026 (Art. 1º)
+***§ 2º acrescentado pela Lei nº 12.140, de 16/9/2026 (Art. 1º)***
 
 **Art. 4º** - A aprovação do projeto do IFMG fica condicionada à garantia da manutenção, pela instituição, do espaço livre de uso público inserido no quarteirão identificado no art. 1º desta lei, enquanto perdurar o funcionamento do equipamento no local, a partir da data da finalização das obrigações de manutenção de outros entes privados incidentes sobre a área.
 
-**Parágrafo único** - A celebração de termo de conduta urbanística que considere a obrigação prevista no caput deste artigo é condição para a aprovação do projeto da edificação, bem como para a emissão do alvará de construção do empreendimento.
+**Parágrafo único** - A celebração de termo de conduta urbanística que considere a obrigação prevista no *caput* deste artigo é condição para a aprovação do projeto da edificação, bem como para a emissão do alvará de construção do empreendimento.
 
 **Art. 5º** - A OUS-IFMG tem validade de 10 (dez) anos, prazo em que deverão ser licenciados os projetos arquitetônicos que fizerem uso dos benefícios previstos nesta lei.
 
@@ -63,7 +63,7 @@ I - o lote tenha área igual ou inferior a 50.000m² (cinquenta mil metros quadr
 
 II - tenham transcorrido 20 (vinte) anos da entrada em vigor desta lei;
 
-III - no período descrito no inciso II do caput deste artigo, o IFMG tenha cumprido a obrigação prevista no art. 4º desta lei.
+III - no período descrito no inciso II do *caput* deste artigo, o IFMG tenha cumprido a obrigação prevista no art. 4º desta lei.
 
 **Art. 7º** - À OUS-IFMG, aplicam-se, subsidiariamente, as normas da legislação urbanística, edilícia e de posturas do Município.
 
@@ -71,7 +71,9 @@ III - no período descrito no inciso II do caput deste artigo, o IFMG tenha cu
 
 Belo Horizonte, 28 de agosto de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
+
+Prefeito de Belo Horizonte
 
 (Originária do Projeto de Lei nº 396/25, de autoria do Executivo)
 

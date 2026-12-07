@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11732.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11732/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690eb973c01910da1eba7006b"
 sha256_fonte: "2e3bab93892b0c755725bfa0198b72a5cf3e0a031f0ab8e66e7577ff62a5b636"
-sha256_texto: "c3c5c8e3fcc82875b0cf2f35607d9e6d536bd9fe267440f1022a79be1d5064a4"
+sha256_texto: "10b5b097b6aa0777630e1e72b59841a1add2b27dfe5358e019030071bfb95cc8"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.732, de 31 de julho de 2024
 
-LEI Nº 11.732, DE 31 DE JULHO DE 2024
+**LEI Nº 11.732, DE 31 DE JULHO DE 2024**
 
-Altera o art. 96-Q da Lei nº 11.397/22, que “Consolida legislação que institui datas comemorativas no Município”.
+**Altera o art. 96-Q da Lei nº 11.397/22, que “Consolida legislação que institui datas comemorativas no Município”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O art. 96-Q da Lei nº 11.397/22, de 30 de agosto de 2022, passa a vigorar com a seguinte redação:
+**Art. 1º** - **O art. 96-Q da Lei nº 11.397/22, de 30 de agosto de 2022**, passa a vigorar com a seguinte redação:
 
 “Art. 96-Q - A Semana Municipal de Conscientização contra a Violência aos Ciclistas, constante no Anexo II desta lei, terá os seguintes objetivos:
 
@@ -43,7 +43,9 @@ V - apoiar iniciativas da sociedade na área e os movimentos de cicloativismo.�
 
 Belo Horizonte, 31 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 898/24, de autoria do vereador Jorge Santos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 898/24, de autoria do vereador Jorge Santos)*
 

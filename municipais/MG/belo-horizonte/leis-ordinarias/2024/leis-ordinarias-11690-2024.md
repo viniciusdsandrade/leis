@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11690.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11690/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768f3a4572018f622ebc07004e"
 sha256_fonte: "fd0eead8840ccba8ff4f18fa9d078c0612c245c3b313ce2da372556c4f560002"
-sha256_texto: "5441850764bed5a0f6e0e28fbed478979b491ebea7b14b2c16afa647581ca500"
+sha256_texto: "14526663f461b1af4f72a05d4e552163ba599088d1a4f49e6e5c726f67ee133b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.690, de 9 de maio de 2024
 
-LEI Nº 11.690, DE 9 DE MAIO DE 2024
+**LEI Nº 11.690, DE 9 DE MAIO DE 2024**
 
-Dá o nome de Wilson de Morais Santos à Praça Salerno, no Bairro Aparecida.
+**Dá o nome de Wilson de Morais Santos à Praça Salerno, no Bairro Aparecida.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 9 de maio de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 813/23, de autoria do vereador Marcos Crispim)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 813/23, de autoria do vereador Marcos Crispim)*
 

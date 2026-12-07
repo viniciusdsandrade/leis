@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11777.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11777/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7692d03b3a01933edd55c4017a"
 sha256_fonte: "013f1ca149d2361e8ba2504cf946daa01ab5fb52d2c804107e79bf579e32becc"
-sha256_texto: "c42037fd55e7b287b721514b663c9321b91c4c083739387d594c355e19627a56"
+sha256_texto: "ebef25a6fde79bd336b665ca3b56da2cea1dbeeeec1fbb31db1de6a04eaf3b84"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.777, de 14 de novembro de 2024
 
-LEI Nº 11.777, DE 14 DE NOVEMBRO DE 2024
+**LEI Nº 11.777, DE 14 DE NOVEMBRO DE 2024**
 
-Dá o nome de Praça Nilza de Souza Campos ao espaço livre de uso público que menciona, no Bairro Vila Suzana I.
+**Dá o nome de Praça Nilza de Souza Campos ao espaço livre de uso público que menciona, no Bairro Vila Suzana I.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 14 de novembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 968/24, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 968/24, de autoria do vereador Dr. Bruno Pedralva)*
 

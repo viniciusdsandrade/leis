@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11821-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11821/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0d2ca8c01a0d876e20a0051"
 sha256_fonte: "4b037e7619e73b47c574d3dbe1d283826d1fc2eb80b0f4ddb832348a37229bae"
-sha256_texto: "b89582b7feb0586c8fd1575b29dd0838be353253160c15b79e190e220719e5e9"
+sha256_texto: "0eaa6c7ff6ff8e8ecbc6d59bd40107359e1240a123f4ae90e55ebf39a094dd02"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.821, de 17 de janeiro de 2025
 
-LEI Nº 11.821, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.821, DE 17 DE JANEIRO DE 2025**
 
-Obriga os estabelecimentos comerciais que menciona a garantir a segurança, a saúde e o bem-estar de animais.
+**Obriga os estabelecimentos comerciais que menciona a garantir a segurança, a saúde e o bem-estar de animais.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -55,19 +55,19 @@ c) dados básicos do adotante.
 
 **Parágrafo único** - As demais disposições desta lei não se aplicam às feiras de adoção, exceto quando expressamente previsto neste artigo.
 
-**Art. 1º-A** acrescentado pela Lei nº 11.946, de 30/12/2025 (Art. 1º)
+***Art. 1º-A acrescentado pela Lei nº 11.946, de 30/12/2025 (Art. 1º)***
 
-**Art. 1º-A** com vigência a partir de 30/1/2026, nos termos da Lei nº 11.946, de 30/12/2025 (Art. 3º)
+***Art. 1º-A com vigência a partir de 30/1/2026, nos termos da Lei nº 11.946, de 30/12/2025 (Art. 3º)***
 
 **Art. 1º-B** - A reprodução e a comercialização de animal doméstico no Município somente poderão ser realizadas por canil, gatil e criadouro devidamente cadastrado e licenciado pelo poder público municipal, nos termos de regulamento próprio.
 
 **§ 1º** - Considera-se animal doméstico, para os fins desta lei, cão, gato, coelho, roedor, psitacídeo, passeriforme, galiforme, anseriforme e demais espécies exóticas permitidas pelas normas federais e estaduais pertinentes, respeitadas as instruções normativas do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama.
 
-**§ 2º** - Os estabelecimentos mencionados no caput deste artigo deverão possuir Alvará de Localização e Funcionamento - ALF- expedido pela Prefeitura de Belo Horizonte - PBH - e contar com responsável técnico regularmente inscrito no conselho profissional competente.
+**§ 2º** - Os estabelecimentos mencionados no *caput* deste artigo deverão possuir Alvará de Localização e Funcionamento - ALF- expedido pela Prefeitura de Belo Horizonte - PBH - e contar com responsável técnico regularmente inscrito no conselho profissional competente.
 
-**Art. 1º-B** acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 1º)
+***Art. 1º-B acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 1º)***
 
-**Art. 1º-B** com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)
+***Art. 1º-B com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)***
 
 **Art. 2º** - As instalações e os locais de manutenção do animal nos estabelecimentos de que trata esta lei deverão:
 
@@ -115,7 +115,7 @@ X - realizar o descarte de resíduos, conforme o previsto na legislação espec�
 
 **Art. 4º** - Os estabelecimentos de que trata esta lei deverão realizar inspeção diária do bem-estar e da saúde do animal.
 
-**§ 1º** - A inspeção de que trata o caput deste artigo deverá ser realizada por profissional capacitado e considerar o padrão de comportamento esperado para o animal.
+**§ 1º** - A inspeção de que trata o *caput* deste artigo deverá ser realizada por profissional capacitado e considerar o padrão de comportamento esperado para o animal.
 
 **§ 2º** - O profissional deverá adotar as medidas cabíveis para garantir o bem-estar e a saúde do animal, caso verifique alterações durante a inspeção de que trata este artigo.
 
@@ -133,11 +133,23 @@ V - assegurar que o animal com alteração comportamental decorrente de estresse
 
 VI - possuir documentação emitida por médico veterinário que comprove o estado de saúde do animal admitido no estabelecimento;
 
-VII - garantir que o animal esteja identificado por microchip ou outro sistema reconhecido pela autoridade sanitária; Inciso VII acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º) Inciso VII com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)
+VII - garantir que o animal esteja identificado por *microchip* ou outro sistema reconhecido pela autoridade sanitária;
 
-VIII - garantir que o animal seja entregue vacinado e vermifugado, conforme protocolo definido por médico veterinário; Inciso VIII acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º) Inciso VIII com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)
+***Inciso VII acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º)***
 
-IX - entregar ao adquirente fôlder informativo oficial sobre adoção e guarda responsável, contendo orientações básicas referentes a alimentação, higiene, saúde e bem-estar animal. Inciso IX acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º) Inciso IX com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)
+***Inciso VII com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)***
+
+VIII - garantir que o animal seja entregue vacinado e vermifugado, conforme protocolo definido por médico veterinário;
+
+***Inciso VIII acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º)***
+
+***Inciso VIII com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)***
+
+IX - entregar ao adquirente fôlder informativo oficial sobre adoção e guarda responsável, contendo orientações básicas referentes a alimentação, higiene, saúde e bem-estar animal.
+
+***Inciso IX acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 2º)***
+
+***Inciso IX com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)***
 
 **Parágrafo único** - É proibida a venda ou a doação de fêmea gestante e de animal que tenha sido submetido a procedimentos proibidos pelo CFMV.
 
@@ -153,7 +165,7 @@ IV - informar, no momento da celebração do contrato de prestação de serviço
 
 V - manter o registro atualizado dos profissionais que realizam quaisquer procedimentos com o animal.
 
-**Art. 7º** - Os estabelecimentos que realizam serviços de hospedagem day care deverão cumprir os seguintes requisitos:
+**Art. 7º** - Os estabelecimentos que realizam serviços de hospedagem *day care* deverão cumprir os seguintes requisitos:
 
 I - possuir material liso e lavável nos locais impermeáveis destinados à circulação e à permanência do animal e propiciar o adequado escoamento dos dejetos;
 
@@ -181,7 +193,7 @@ XII - fornecer água limpa e fresca à vontade;
 
 XIII - fornecer alimentação em qualidade e quantidade adequadas.
 
-**Parágrafo único** - Para os fins deste artigo, entende-se por hospedagem day care o serviço de guarda, manejo, cuidado, divertimento, socialização e descanso diurno para animal doméstico, com finalidade comercial.
+**Parágrafo único** - Para os fins deste artigo, entende-se por hospedagem *day care* o serviço de guarda, manejo, cuidado, divertimento, socialização e descanso diurno para animal doméstico, com finalidade comercial.
 
 **Art. 8º** - Os estabelecimentos que realizam serviços de hospedagem com pernoite deverão cumprir o estabelecido pelo art. 6º desta lei e os seguintes requisitos:
 
@@ -213,9 +225,9 @@ V - documentação atualizada dos criadouros de origem, constando Cadastro de Pe
 
 **Parágrafo único** - É vedado o comércio de animal vivo em via pública, logradouro, espaço aberto, local de grande fluxo turístico ou espaço tradicionalmente destinado à exposição cultural e gastronômica.
 
-**Art. 9º-A** acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 3º)
+***Art. 9º-A acrescentado pela Lei nº 12.146, de 24/9/2026 (Art. 3º)***
 
-**Art. 9º-A** com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)
+***Art. 9º-A com vigência a partir de 23/1/2027, nos termos da Lei nº 12.146, de 24/9/2026 (Art. 4º)***
 
 **Art. 10** - O descumprimento do disposto nesta lei sujeita o infrator a multa, sem prejuízo da aplicação de outras penalidades civis, penais e administrativas que couberem.
 
@@ -223,7 +235,9 @@ V - documentação atualizada dos criadouros de origem, constando Cadastro de Pe
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 942/24, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 942/24, de autoria do vereador Dr. Bruno Pedralva)*
 

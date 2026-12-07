@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11708.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11708/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690351dd80190476ca039004e"
 sha256_fonte: "7c5318ce3cc25d307d172f8d7a0670c70f5d9dec8d713fd47d6c5711d9b39aff"
-sha256_texto: "5cb9a356de3d8ee50582da61acf3259ac465b40bbcc8d821ddd90486fe4a95a3"
+sha256_texto: "43a4e142d5d2fb5fc392075292de5b3d07538238e07940c7451944c91779d792"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.708, de 21 de junho de 2024
 
-LEI Nº 11.708, DE 21 DE JUNHO DE 2024
+**LEI Nº 11.708, DE 21 DE JUNHO DE 2024**
 
-Institui o Plano Municipal de Informações e Monitoramento de Catástrofes Climáticas.
+**Institui o Plano Municipal de Informações e Monitoramento de Catástrofes Climáticas.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,9 @@ III - instituir medidas de médio e longo prazo para minimizar os impactos causa
 
 Belo Horizonte, 21 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 654/23, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 654/23, de autoria do vereador Fernando Luiz)*
 

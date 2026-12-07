@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11971.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11971/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769c51412a019cd22bc9e0015a"
 sha256_fonte: "1e8bd637006e8eb62d2ff2f11c45bcf42a71d529a358053071865d39fe056a9c"
-sha256_texto: "3f0011f169164a2a3cfa63c42a07c52c829269f4607d76c8f56ef393601b460d"
+sha256_texto: "bb651aad3ddf7d064d91a79ad956dd0fb281b0c6c5c216e172bc43e81c163a6b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.971, de 6 de março de 2026
 
-LEI Nº 11.971, DE 6 DE MARÇO DE 2026
+**LEI Nº 11.971, DE 6 DE MARÇO DE 2026**
 
-Autoriza o ingresso do Município no Comgranbel, ratifica os termos do Protocolo de Intenções convertido em Contrato de Consórcio e do Estatuto do Comgranbel e autoriza a celebração de Termo de Adesão a esse protocolo.
+**Autoriza o ingresso do Município no Comgranbel, ratifica os termos do Protocolo de Intenções convertido em Contrato de Consórcio e do Estatuto do Comgranbel e autoriza a celebração de Termo de Adesão a esse protocolo.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **§ 1º** - Os atos relacionados aos objetivos do Comgranbel serão publicados no Diário Oficial do Município, incluindo os repasses financeiros.
 
-**§ 2º** - A autorização de que trata o caput deste artigo não exime o Município de demonstrar que, para a concretização de determinada medida, a solução consorciada é mais racional, eficiente ou viável do que a atuação isolada.
+**§ 2º** - A autorização de que trata o *caput* deste artigo não exime o Município de demonstrar que, para a concretização de determinada medida, a solução consorciada é mais racional, eficiente ou viável do que a atuação isolada.
 
 **Art. 2º** - Ficam ratificados os termos do Protocolo de Intenções convertido em Contrato de Consórcio e do Estatuto do Comgranbel, ambos integrantes dos anexos l e II desta lei.
 
@@ -43,7 +43,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 5º** - Fica autorizada a destinação de bens móveis e imóveis municipais ao Comgranbel, sob a forma de cessão de uso e desde que vinculados aos interesses e às atribuições do consórcio.
 
-**Parágrafo único** - A cessão de uso de que trata o caput deste artigo será onerosa, podendo ser deduzida no rateio que caberá ao Município de Belo Horizonte.
+**Parágrafo único** - A cessão de uso de que trata o *caput* deste artigo será onerosa, podendo ser deduzida no rateio que caberá ao Município de Belo Horizonte.
 
 **Art. 6º** - Fica autorizada a abertura de dotação orçamentária própria para fins de cumprimento do art. 8º da Lei Federal nº 11.107/05, que pode ser suplementada em caso de necessidade.
 
@@ -57,7 +57,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de março de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 303/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 303/25, de autoria do Executivo)*
 

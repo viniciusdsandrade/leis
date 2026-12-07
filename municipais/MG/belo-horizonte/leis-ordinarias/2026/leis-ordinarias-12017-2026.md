@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12017.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12017/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e4f97f91501e3"
 sha256_fonte: "d0674e6a4d954c395eb9edce6aeedfe998b371d25ccbb8919a8b7a29bf2ea4f0"
-sha256_texto: "abc6331fc4cbdb488bfc2b12d96d4f0d59da1be276bd11d0918ad2f99c6ed8c3"
+sha256_texto: "d1827f42aa287db5fbac3f22ca824f3a6ccc794392c8d914aa34628c8594f856"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.017, de 21 de maio de 2026
 
-LEI Nº 12.017, DE 21 DE MAIO DE 2026
+**LEI Nº 12.017, DE 21 DE MAIO DE 2026**
 
-Acrescenta o art. 16-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.
+**Acrescenta o art. 16-A à Lei nº 11.416/22, que “Institui a Lei Municipal de Inclusão da Pessoa com Deficiência e da Pessoa com Mobilidade Reduzida”.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -37,7 +37,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 211/25, de autoria da vereadora Dra. Michelly Siqueira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 211/25, de autoria da vereadora Dra. Michelly Siqueira)*
 

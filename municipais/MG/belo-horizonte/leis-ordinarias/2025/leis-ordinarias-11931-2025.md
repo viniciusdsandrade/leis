@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11931.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11931/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ad95ecc019ae3d391380056"
 sha256_fonte: "f67e91be67cd4a1227021f80533791b54ba321be9cad8f6d436742bb03c81c86"
-sha256_texto: "f388b6c4e6df0b67d61c33f56c14e47b6f39a1289a07ced0bd8fb11a87d36a04"
+sha256_texto: "e88c2a5b4294b95c80d719e4cf9389b77b724b44ab27cb151f556385afdd432c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.931, de 2 de dezembro de 2025
 
-LEI Nº 11.931, DE 2 DE DEZEMBRO DE 2025
+**LEI Nº 11.931, DE 2 DE DEZEMBRO DE 2025**
 
-Dá o nome de Vicente Mota ao Viaduto 3730, nos bairros Santa Maria e Califórnia.
+**Dá o nome de Vicente Mota ao Viaduto 3730, nos bairros Santa Maria e Califórnia.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 2 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 407/25, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 407/25, de autoria do vereador Bruno Miranda)*
 

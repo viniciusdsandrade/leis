@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11940-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11940/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0ee650c01a0f4958c8700e1"
 sha256_fonte: "631f418af3763538c50e590250ef8716a1fb77736e09576508ee455d0d5736b3"
-sha256_texto: "1068237800fd7168415f4fbfdbc4b2564ba9e29e561fca713239224223bfa620"
+sha256_texto: "45f4a472de05aeb2278637f507f46140fcdb2722c8960ae764ef8555e2fc0457"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.940, de 29 de dezembro de 2025
 
-LEI Nº 11.940, DE 29 DE DEZEMBRO DE 2025
+**LEI Nº 11.940, DE 29 DE DEZEMBRO DE 2025**
 
-Estabelece o plano de carreira para os empregos públicos de Agente Comunitário de Saúde e de Agente de Combate a Endemias e dá outras providências.
+**Estabelece o plano de carreira para os empregos públicos de Agente Comunitário de Saúde e de Agente de Combate a Endemias e dá outras providências.**
 
 O povo do município de Belo Horizonte por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** - Esta lei estabelece o plano de carreira do Agente Comunitário de Saúde - ACS - e do Agente de Combate a Endemias - ACE, empregos públicos criados pela Lei nº 9.490, de 14 de janeiro de 2008, em conformidade com os §§ 4º e 5º do art. 198 da Constituição Federal e com a Lei Federal nº 11.350, de 5 de outubro de 2006, integrantes do quadro de pessoal da administração direta do Poder Executivo.
 
@@ -61,7 +61,7 @@ II - o empregado público que, mediante comprovação, tenha sua vida ou integri
 
 **§ 2º** - A diferença entre cada nível da tabela será de 2,5% (dois vírgula cinco por cento).
 
-**§2º** com redação dada pela Lei nº 12.148, de 29/9/2026 (Art. 54)
+***§2º com redação dada pela Lei nº 12.148, de 29/9/2026 (Art. 54)***
 
 **Art. 8º** - Para os fins desta lei, considera-se:
 
@@ -73,7 +73,7 @@ III - progressão profissional: avanço horizontal do empregado para o nível im
 
 IV - promoção: avanço vertical do empregado para a classe subsequente.
 
-#### CAPÍTULO II DA EVOLUÇÃO NA CARREIRA
+#### CAPÍTULO II — DA EVOLUÇÃO NA CARREIRA
 
 **Art. 9º** - A evolução na carreira ocorrerá por:
 
@@ -81,7 +81,7 @@ I - progressão profissional, por merecimento ou escolaridade;
 
 Il - promoção, conforme critérios estabelecidos nesta lei.
 
-##### Seção I Da Progressão Profissional por Merecimento
+##### Seção I — Da Progressão Profissional por Merecimento
 
 **Art. 10** - Para fazer jus à progressão profissional por merecimento, o empregado público deverá atender aos seguintes requisitos:
 
@@ -93,7 +93,9 @@ Ill - encontrar-se no exercício das atribuições do seu emprego público na da
 
 1º - O ACS e o ACE terão computados, para fins da contagem de tempo a que se refere o inciso I do caput deste artigo, exclusivamente os períodos trabalhados em cumprimento de suas atribuições, admitidos nesse cômputo os tempos de afastamento previstos no art. 13 desta lei.
 
-2º - Será descontado da contagem de tempo a que se refere o inciso I do caput deste artigo o ano em que o empregado público houver faltado ao serviço, injustificadamente, por mais de 5 (cinco) dias, consecutivos ou não.
+2º - Será descontado da contagem de tempo a que se refere o inciso I do caput deste artigo o ano em
+
+que o empregado público houver faltado ao serviço, injustificadamente, por mais de 5 (cinco) dias, consecutivos ou não.
 
 3º - O ACS e o ACE somente poderão ascender 1 (um) nível na tabela de vencimentos-base por interstício temporal de 1.095 (mil e noventa e cinco) dias de efetivo exercício, em virtude de progressão profissional por merecimento.
 
@@ -135,7 +137,7 @@ XI - cessão para outros órgãos ou entidades da administração direta e indir
 
 XII - exercício, pelo empregado público, das atribuições de cargo público em comissão em órgão ou entidade da administração direta, autárquica e fundacional do Poder Executivo
 
-##### Seção II Da Progressão Profissional por Escolaridade
+##### Seção II — Da Progressão Profissional por Escolaridade
 
 **Art. 14** - O empregado público que comprovar grau de escolaridade superior ou complementar ao exigido para o ingresso no emprego público, cujo conteúdo esteja diretamente relacionado às suas atribuições legais, poderá ascender até 5 (cinco) níveis em sua tabela de salários-base, conforme os seguintes limites:
 
@@ -169,7 +171,7 @@ III - apresentar documentação comprobatória da conclusão de curso que config
 
 **Parágrafo único** - É vedada a reutilização de cursos anteriormente considerados para fins de progressão por escolaridade no âmbito do plano de carreira de que trata esta lei.
 
-##### Seção III Da Promoção
+##### Seção III — Da Promoção
 
 **Art. 16** - Para ser promovido, o empregado apresentará requerimento e comprovará os seguintes requisitos:
 
@@ -191,7 +193,7 @@ II - curso de graduação superior, mestrado ou doutorado: o empregado será pos
 
 **Art. 17** - Os títulos de escolaridade apresentados para fins de promoção serão deduzidos do limite de 5 (cinco) níveis previstos no art. 14 desta lei
 
-#### CAPÍTULO III DISPOSIÇÕES FINAIS
+#### CAPÍTULO III — DISPOSIÇÕES FINAIS
 
 **Art. 18** - Aplica-se o plano de carreira estabelecido por esta lei aos ocupantes do emprego público de Agente de Combate a Endemias Il - ACE II, nos mesmos moldes do emprego público de ACE.
 
@@ -211,27 +213,35 @@ II - curso de graduação superior, mestrado ou doutorado: o empregado será pos
 
 **Art. 22** - As despesas decorrentes da aplicação desta lei correrão à conta de dotações orçamentárias próprias do Município, consignadas para essa finalidade no orçamento do exercício de 2026.
 
-**Art. 23** - Ficam revogados os arts. 1º a 16, 21 e 22, e os anexos I, II, IV e V da Lei nº 11.136, de 18 de outubro de 2018.
+**Art. 23** - Ficam revogados **os arts. 1º a 16, 21 e 22, e os anexos I, II, IV e V da Lei nº 11.136, de 18 de outubro de 2018.**
 
 **Art. 24** - Esta lei entra em vigor no primeiro dia do mês subsequente à data de sua publicação.
 
 Belo Horizonte, 29 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 630/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
 
-## ANEXO I
+*(Originária do Projeto de Lei nº 630/25, de autoria do Executivo)*
 
-QUANTITATIVO DOS EMPREGOS PÚBLICOS DE AGENTE COMUNITÁRIO DE SAÚDE - ACS - E AGENTE DE COMBATE A ENDEMIAS – ACE
+## ANEXO I — QUANTITATIVO DOS EMPREGOS PÚBLICOS DE AGENTE COMUNITÁRIO DE SAÚDE - ACS - E AGENTE DE COMBATE A ENDEMIAS – ACE
 
-|EMPREGO PÚBLICO |QUANTITATIVO | |Agente Comunitário de Saúde |2.700 | |Agente de Combate a Endemias |1.574 | |Agente de Combate a Endemias II (em vacância) |129 |
+<table>   <tbody>     <tr>       <td>         <p>EMPREGO PÚBLICO</p>       </td>       <td>         <p>QUANTITATIVO</p>       </td>     </tr>     <tr>       <td>         <p>Agente Comunitário de Saúde</p>       </td>       <td>         <p>2.700</p>       </td>     </tr>     <tr>       <td>         <p>Agente de Combate a Endemias</p>       </td>       <td>         <p>1.574</p>       </td>     </tr>     <tr>       <td>         <p>Agente de Combate a Endemias II (em vacância)</p>       </td>       <td>         <p>129</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II
 
-I - Agente Comunitário de Saúde e Agente de Combate a Endemias HABILITAÇÃO: Ensino Médio completo. CARGA HORÁRIA: 8 (oito) horas diárias. ATRIBUIÇÃO GERAL: São atribuições dos empregos públicos de ACS e de ACE as ações de promoção e educação para a saúde individual e coletiva, atividades de vigilância em saúde de prevenção e controle de doenças, observado o disposto na Lei Federal nº 11.350, de 5 de outubro de 2006.
+I - Agente Comunitário de Saúde e Agente de Combate a Endemias
 
-II - Agente de Combate a Endemias II - ACE II ATRIBUIÇÃO DO ACE II: São atribuições do ACE II, além da atribuição geral de que trata o item I:
+HABILITAÇÃO: Ensino Médio completo.
+
+CARGA HORÁRIA: 8 (oito) horas diárias.
+
+ATRIBUIÇÃO GERAL: São atribuições dos empregos públicos de ACS e de ACE as ações de promoção e educação para a saúde individual e coletiva, atividades de vigilância em saúde de prevenção e controle de doenças, observado o disposto na Lei Federal nº 11.350, de 5 de outubro de 2006.
+
+II - Agente de Combate a Endemias II - ACE II
+
+ATRIBUIÇÃO DO ACE II: São atribuições do ACE II, além da atribuição geral de que trata o item I:
 
 I - apoiar as atividades de vigilância, prevenção e controle de doenças e de promoção da saúde, conforme diretrizes técnicas da SMSA;
 
@@ -243,7 +253,27 @@ IV - apoiar e participar das capacitações técnicas, dos eventos de mobilizaç
 
 V - apoiar as instâncias de supervisão, coordenação técnica e gerenciamento das ações de vigilância, prevenção e controle de zoonoses.
 
-ANEXO III TABELA DE SALÁRIO-BASE DOS EMPREGOS PÚBLICOS DE ACS, ACE E ACE II
+## ANEXO III — TABELA DE SALÁRIO-BASE DOS EMPREGOS PÚBLICOS DE ACS, ACE E ACE II
 
-|Agente Comunitário de Saúde (ACS) / Agente de Combate a Endemias (ACE) | |Escolaridade |Classe |Nível | | | |Escolaridade |Classe |Nível | | | |Escolaridade |Classe |Nível | | | |Escolaridade |Classe |Nível | | | | |1 |1 | |2 |2 | |3 |2 | |4 |2 | |5 |3 | |6 |4 | |7 |5 | |8 |6 | |9 |7 | |10 |8 | |11 |9 | |12 |10 | |13 |11 | |14 |12 | |15 |13 |
+<table>   <tbody>     <tr>       <td>         <p>Agente Comunitário de Saúde (ACS) / Agente de Combate a Endemias (ACE)</p>       </td>     </tr>     <tr>       <td>         <p>Escolaridade</p>       </td>       <td>         <p>Classe</p>       </td>       <td>         <p>Nível</p>       </td>     </tr>   </tbody> </table>
+
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | Graduação | B | 3.339,60 | 3.406,39 | 3.474,52 | 3.544,01 | 3.614,89 | 3.687,19 | 3.760,93 | 3.836,15 | 3.912,87 | 3.991,13 | 4.070,95 | 4.152,37 | 4.235,42 | 4.320,13 | 4.406,53 | | Ensino médio | A | 3.036,00 | 3.096,72 | 3.158,65 | 3.221,83 | 3.286,26 | 3.351,99 | 3.419,03 | 3.487,41 | 3.557,16 | 3.628,30 | 3.700,87 | 3.774,88 | 3.850,38 | 3.927,39 | 4.005,94
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>         <p>Agente de Combate a Endemias II (ACE II)</p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Escolaridade</p>       </td>       <td>         <p>Classe</p>       </td>       <td>         <p>Nível</p>       </td>     </tr>   </tbody> </table>
+
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | Graduação | B | 3.426,46 | 3.494,99 | 3.564,88 | 3.636,18 | 3.708,91 | 3.783,08 | 3.858,75 | 3.935,92 | 4.014,64 | 4.094,93 | 4.176,83 | 4.260,37 | 4.345,57 | 4.432,49 | 4.521,14 | | Ensino médio | A | 3.114,96 | 3.177,26 | 3.240,80 | 3.305,62 | 3.371,73 | 3.439,17 | 3.507,95 | 3.578,11 | 3.649,67 | 3.722,67 | 3.797,12 | 3.873,06 | 3.950,52 | 4.029,53 | 4.110,12
+
+TABELA DE SALÁRIOS-BASE DOS EMPREGOS PÚBLICOS DE AGENTE COMUNITÁRIO DE SAÚDE - ACS, AGENTE DE COMBATE A ENDEMIAS - ACE E AGENTE DE COMBATE A ENDEMIAS II - ACE II, COM VIGÊNCIA A PARTIR DE 1º DE DEZEMBRO DE 2026:
+
+<table>   <tbody>     <tr>       <td>         <p>Agente Comunitário de Saúde - ACS / Agente de Combate a Endemias - ACE</p>       </td>     </tr>     <tr>       <td>         <p>Escolaridade</p>       </td>       <td>         <p>Classe</p>       </td>       <td>         <p>Nível</p>       </td>     </tr>   </tbody> </table>
+
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | Graduação | B | 3.566,20 | 3.655,36 | 3.746,74 | 3.840,41 | 3.936,42 | 4.034,83 | 4.135,70 | 4.239,09 | 4.345,07 | 4.453,70 | 4.565,04 | 4.679,16 | 4.796,14 | 4.916,05 | 5.038,95 | | Ensino Médio | A | 3.242,00 | 3.323,05 | 3.406,13 | 3.491,28 | 3.578,56 | 3.668,03 | 3.759,73 | 3.853,72 | 3.950,06 | 4.048,81 | 4.150,03 | 4.253,78 | 4.360,13 | 4.469,13 | 4.580,86
+
+<table>   <tbody>     <tr>       <td>         <p>Agente de Combate a Endemias II - ACE II</p>       </td>     </tr>     <tr>       <td>         <p>Escolaridade</p>       </td>       <td>         <p>Classe</p>       </td>       <td>         <p>Nível</p>       </td>     </tr>   </tbody> </table>
+
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | Graduação | B | 3.658,95 | 3.750,42 | 3.844,18 | 3.940,29 | 4.038,80 | 4.139,77 | 4.243,26 | 4.349,34 | 4.458,07 | 4.569,53 | 4.683,76 | 4.800,86 | 4.920,88 | 5.043,90 | 5.170,00 | | Ensino Médio | A | 3.326,32 | 3.409,48 | 3.494,71 | 3.582,08 | 3.671,63 | 3.763,42 | 3.857,51 | 3.953,95 | 4.052,80 | 4.154,12 | 4.257,97 | 4.364,42 | 4.473,53 | 4.585,37 | 4.700,00 | | ***Tabelas de salários-base dos empregos públicos de Agente Comunitário de Saúde - ACS - e de Agente de Combate a Endemias I e II - ACE I e II com redação dada pela Lei nº 12.148, de 29/9/2026 (Art. 55)***
+
+## ANEXO IV
+
+<table>   <tbody>     <tr>       <td>         <p>Nível de salário-base em que se encontrarem na data de entrada em vigor desta lei</p>       </td>       <td>         <p>Nível reposicionamento (§ 2º do art. 19)</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>2</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>3</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>4</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>6</p>       </td>       <td>         <p>4</p>       </td>     </tr>     <tr>       <td>         <p>7</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>8</p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>9</p>       </td>       <td>         <p>7</p>       </td>     </tr>     <tr>       <td>         <p>10</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>11</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>12</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>13</p>       </td>       <td>         <p>11</p>       </td>     </tr>     <tr>       <td>         <p>14</p>       </td>       <td>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p>15</p>       </td>       <td>         <p>13</p>       </td>     </tr>   </tbody> </table>
 

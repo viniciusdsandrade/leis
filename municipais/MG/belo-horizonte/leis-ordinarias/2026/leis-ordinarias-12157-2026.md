@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12157.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12157/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1598b50c5015d"
 sha256_fonte: "3e5e3631ea359d6b0d9f8d4156540d1af44e41cd0d5ae0258f058f2f0bcf0145"
-sha256_texto: "9c24f5df4815be81ba9ff218aa5ce8f1259943dff6eda294a508907cadc7e7cc"
+sha256_texto: "ddc759a6a940d3b39d2a9372ea7858a04e22bb8a1a3a5f9087f306095f3d1259"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.157, de 19 de outubro de 2026
 
-LEI Nº 12.157, DE 19 DE OUTUBRO DE 2026
+**LEI Nº 12.157, DE 19 DE OUTUBRO DE 2026**
 
-Dá o nome de Prazidio Ferreira da Silva à Rua 4338, no Bairro Ribeiro de Abreu.
+**Dá o nome de Prazidio Ferreira da Silva à Rua 4338, no Bairro Ribeiro de Abreu.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 19 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 846/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 846/26, de autoria do vereador Bruno Miranda)*
 

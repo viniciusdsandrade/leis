@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11924.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11924/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a916734019a9be47e2d006e"
 sha256_fonte: "594bab01291275ec2b642a99a202cd8b580f062bee20f01c4777bb6745a986aa"
-sha256_texto: "2d4b21786a7f344acb84eff1468c398fd84b3d3398d4c8b6c14f563021b45f04"
+sha256_texto: "c4d7cb19566a09aa15b7128fab79f36a95a6e1dc355677d9be1284e770865b18"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.924, de 18 de novembro de 2025
 
-LEI Nº 11.924, DE 18 DE NOVEMBRO DE 2025
+**LEI Nº 11.924, DE 18 DE NOVEMBRO DE 2025**
 
-Institui a Carteira de Identificação da Pessoa Acometida pela Fibromialgia no Município.
+**Institui a Carteira de Identificação da Pessoa Acometida pela Fibromialgia no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 18 de novembro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 422/25, de autoria do vereador José Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 422/25, de autoria do vereador José Ferreira)*
 

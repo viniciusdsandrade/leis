@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12045.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12045/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ed6e247019f03fdb0f2019a"
 sha256_fonte: "db0493f64d15590222292ae84be2fc90de5fc283e20ae5f94683ac470cf2001d"
-sha256_texto: "a2b81a8559542772303cd1aa8e0cf57708fb2d5d4d99721b51607695df8a3344"
+sha256_texto: "4d7fb2279763f43c1e8ef9392061fb30f4ee2a31d77bf2e36f19dfd3afa3f684"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.045, de 25 de junho de 2026
 
-LEI Nº 12.045, DE 25 DE JUNHO DE 2026
+**LEI Nº 12.045, DE 25 DE JUNHO DE 2026**
 
-Reconhece as festas juninas e os grupos juninos belo-horizontinos como de relevante interesse cultural do Município e dá outras providências.
+**Reconhece as festas juninas e os grupos juninos belo-horizontinos como de relevante interesse cultural do Município e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -53,25 +53,29 @@ VI - garantia da segurança dos participantes e da organização dos eventos, em
 
 **Art. 5º** - O Executivo poderá autorizar o uso compartilhado de equipamentos comunitários, tais como escolas, centros culturais, ginásios e outros espaços públicos adequados, para a realização de ensaios e de outras atividades dos grupos de quadrilhas juninas locais.
 
-**Parágrafo único** - O Executivo regulamentará o disposto neste artigo, definindo os procedimentos para solicitação de uso dos equipamentos de que trata o caput deste artigo, bem como os critérios e as normas necessários à organização, à segurança e à igualdade de acesso entre os grupos juninos.
+**Parágrafo único** - O Executivo regulamentará o disposto neste artigo, definindo os procedimentos para solicitação de uso dos equipamentos de que trata o *caput* deste artigo, bem como os critérios e as normas necessários à organização, à segurança e à igualdade de acesso entre os grupos juninos.
 
-**Art. 6º** - Fica acrescentado ao Anexo Único da Lei nº 8.762, de 16 de janeiro de 2004, o seguinte inciso LXXXVII:
+**Art. 6º** - Fica acrescentado ao **Anexo Único da Lei nº 8.762, de 16 de janeiro de 2004**, o seguinte **inciso LXXXVII:**
 
-“ANEXO ÚNICO CALENDÁRIO OFICIAL DE FESTAS E EVENTOS DO MUNICÍPIO DE BELO HORIZONTE - COFEM-BH
+“ANEXO ÚNICO
+
+CALENDÁRIO OFICIAL DE FESTAS E EVENTOS DO MUNICÍPIO DE BELO HORIZONTE - COFEM-BH
 
 [...]
 
 LXXXVII - Mês das Quadrilhas Juninas.”.
 
-**Art. 7º** - Fica acrescentado ao Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 99-N:
+**Art. 7º** - Fica acrescentado ao **Capítulo IV - Dos Meses Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 99-N**:
 
 “Art. 99-N - O Mês das Quadrilhas Juninas, constante no Anexo III desta lei, será dedicado a celebração, promoção e valorização das festas juninas e dos grupos juninos, em suas diversas formas de expressão, incluindo suas manifestações artísticas, musicais, gastronômicas e sociais, como relevante interesse cultural do Município.”.
 
-**Art. 8º** - O Anexo III - Mês Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 8º** - O **Anexo III - Mês Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |Junho |Mês das Quadrilhas Juninas |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>Junho</p>       </td>       <td>         <p>Mês das Quadrilhas Juninas</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -83,7 +87,9 @@ LXXXVII - Mês das Quadrilhas Juninas.”.
 
 Belo Horizonte, 25 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 378/25, de autoria do vereador Leonardo Ângelo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 378/25, de autoria do vereador Leonardo Ângelo)*
 

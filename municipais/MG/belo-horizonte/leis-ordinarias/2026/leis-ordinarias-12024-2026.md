@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12024.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12024/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019e82c752bf01a8"
 sha256_fonte: "dbf4b9a1344a0d324ec5e6bde6195877a9699b857c359111c90ddf4127a31adc"
-sha256_texto: "9a5f03ecefada8e3dccc1b6ad03efe39b7bd26a3d03a628227ffd7a41897f82c"
+sha256_texto: "fb962b6737aa7b3e1c3571bb7b6ff1e9a70063006deddff46bebf0ecbb7601e9"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.024, de 29 de maio de 2026
 
-LEI Nº 12.024, DE 29 DE MAIO DE 2026
+**LEI Nº 12.024, DE 29 DE MAIO DE 2026**
 
-Altera as leis nºs 7.863/99, que “Institui o Estatuto dos Servidores da Câmara Municipal de Belo Horizonte e dá outras providências”; 10.412/12, que altera a Lei nº 7.863/99; e 11.565/23, que “Reestrutura o Sistema de Controle Interno da Câmara Municipal de Belo Horizonte e altera a Lei nº 7.863/99, que institui o Estatuto dos Servidores da Câmara Municipal de Belo Horizonte”.
+**Altera as leis nºs 7.863/99, que “Institui o Estatuto dos Servidores da Câmara Municipal de Belo Horizonte e dá outras providências”; 10.412/12, que altera a Lei nº 7.863/99; e 11.565/23, que “Reestrutura o Sistema de Controle Interno da Câmara Municipal de Belo Horizonte e altera a Lei nº 7.863/99, que institui o Estatuto dos Servidores da Câmara Municipal de Belo Horizonte”.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -69,7 +69,7 @@ VI - desempenhar atividades correlatas em apoio ao desenvolvimento dos trabalhos
 
 **Parágrafo único** - O cargo de assistente técnico fica desvinculado da área de Comunicação Institucional e seu provimento depende da conclusão de curso de graduação em nível superior em qualquer área.
 
-**Art. 3º** - Os §§ 1º e 2º do art. 2º da Lei nº 10.412, de 24 de janeiro de 2012, passam a vigorar com a seguinte redação:
+**Art. 3º** - Os **§§ 1º e 2º do art. 2º da Lei nº 10.412, de 24 de janeiro de 2012,** passam a vigorar com a seguinte redação:
 
 “Art. 2º - [...]
 
@@ -97,7 +97,7 @@ X - desempenhar atividades correlatas em apoio ao desenvolvimento dos trabalhos.
 
 **§ 2º** - O provimento do cargo de que trata o § 1º deste artigo depende da conclusão de curso de graduação em Administração, Gestão, Negócios, Ciências Atuariais, Ciências Sociais, Ciências Contábeis, Ciências do Estado, Ciência de Dados, Comunicação Social, Jornalismo, Publicidade, Economia, Estatística ou Direito.”.
 
-**Art. 4º** - O § 3º do art. 2º da Lei nº 10.412/12 passa a vigorar com a seguinte redação:
+**Art. 4º** - O **§ 3º do art. 2º da Lei nº 10.412/12** passa a vigorar com a seguinte redação:
 
 “Art. 2º - [...]
 
@@ -121,7 +121,7 @@ VIII - exercer outras atividades afins determinadas pela chefia imediata;
 
 IX - desempenhar atividades correlatas em apoio ao desenvolvimento dos trabalhos.”.
 
-**Art. 5º** - Fica acrescentado ao art. 2º da Lei nº 10.412/12 o seguinte § 4º:
+**Art. 5º** - Fica acrescentado ao **art. 2º da Lei nº 10.412/12** o seguinte **§ 4º**:
 
 “Art. 2º - [...]
 
@@ -141,25 +141,27 @@ I - Coordenador-Adjunto;
 
 II - Assessor Analista de Dados.
 
-**Art. 9º** - O caput do art. 3º da Lei nº 11.565, de 16 de agosto de 2023, passa a vigorar com a seguinte redação:
+**Art. 9º** - O **caput do art. 3º da Lei nº 11.565, de 16 de agosto de 2023**, passa a vigorar com a seguinte redação:
 
 “Art. 3º - Fica criado o cargo de Controlador-Geral, pertencente ao quadro de cargos de provimento em comissão por recrutamento amplo, com 1 (uma) vaga e com as seguintes atribuições:”.
 
-**Art. 10** - O Anexo I - Cargos Comissionados - da Lei nº 7.863, de 18 de novembro de 1999, passa a vigorar com a seguinte redação:
+**Art. 10** - O **Anexo I - Cargos Comissionados - da Lei nº 7.863, de 18 de novembro de 1999**, passa a vigorar com a seguinte redação:
 
-“ANEXO I CARGOS COMISSIONADOS
+“ANEXO I
+
+CARGOS COMISSIONADOS
 
 Cargos de Recrutamento Amplo
 
-|DENOMINAÇÃO |VAGAS |NÍVEL | |Diretor-Geral |1 |9 | |Procurador-Geral |1 |9 | |Controlador-Geral |1 |9 | |Superintendente de Comunicação Institucional |1 |9 | |Assessor Técnico Especializado |1 |9 | |Assessor Especialista em Segurança e Inteligência |2 |9 | |Superintendente de Segurança e Inteligência |1 |9 | |Chefe de Gabinete da Presidência |1 |8 | |Chefe do Cerimonial |1 |8 | |Assistente Técnico Especializado |9 |8 | |Coordenador |1 |8 | |Assistente Técnico |7 |7 | |Secretário Executivo |3 |7 | |Secretário da Presidência |1 |5 | |Assessor da Presidência |4 |4 | |Agente Legislativo Especial |4 |3 |
+<table>   <tbody>     <tr>       <td>         <p>DENOMINAÇÃO</p>       </td>       <td>         <p>VAGAS</p>       </td>       <td>         <p>NÍVEL</p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Procurador-Geral</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Controlador-Geral</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente de Comunicação Institucional</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico Especializado</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Especialista em Segurança e Inteligência</p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente de Segurança e Inteligência</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>9</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete da Presidência</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>Chefe do Cerimonial</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>Assistente Técnico Especializado</p>       </td>       <td>         <p>9</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>8</p>       </td>     </tr>     <tr>       <td>         <p>Assistente Técnico</p>       </td>       <td>         <p>7</p>       </td>       <td>         <p>7</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Executivo</p>       </td>       <td>         <p>3</p>       </td>       <td>         <p>7</p>       </td>     </tr>     <tr>       <td>         <p>Secretário da Presidência</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>Assessor da Presidência</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>     </tr>     <tr>       <td>         <p>Agente Legislativo Especial</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>3</p>       </td>     </tr>   </tbody> </table>
 
 Cargos de Recrutamento Limitado
 
-|DENOMINAÇÃO |VAGAS | |Diretor |3 | |Diretor-Adjunto |3 | |Diretor-Geral Adjunto |1 | |Procurador-Geral Adjunto |1 | |Auditor |1 | |Ouvidor Administrativo |1 | |Corregedor Administrativo |1 | |Gerente |3 | |Chefe de Divisão |15 | |Chefe de Seção |41 |
+<table>   <tbody>     <tr>       <td>         <p>DENOMINAÇÃO</p>       </td>       <td>         <p>VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Adjunto</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Procurador-Geral Adjunto</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Auditor</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Ouvidor Administrativo</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Corregedor Administrativo</p>       </td>       <td>         <p>1</p>       </td>     </tr>     <tr>       <td>         <p>Gerente</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção</p>       </td>       <td>         <p>41</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
-**Art. 11** - Fica revogada a referência constante do Anexo V da Lei nº 7.863/99 relativa ao cargo de Assessor Analista de Dados.
+**Art. 11** - Fica revogada a referência constante do **Anexo V da Lei nº 7.863/99** relativa ao cargo de Assessor Analista de Dados.
 
 **Art. 12** - Os cargos extintos por esta lei:
 
@@ -173,7 +175,9 @@ II - serão declarados vagos, com exoneração automática dos ocupantes a parti
 
 Belo Horizonte, 29 de maio de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 713/26, de autoria da Mesa)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 713/26, de autoria da Mesa)*
 

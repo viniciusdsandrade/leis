@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11729.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11729/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690bff5a20190e9def81900b5"
 sha256_fonte: "163fc39ad9b518b5a4dca3d3e345292555f0e2c215d1912189bf6b0e6d5d2b9b"
-sha256_texto: "67101584db88466a62b159bc0ffb43e0709d29cda1f0b26d0b27b5932097b719"
+sha256_texto: "494b9c93ae1b1e5d6bcafccd218b7f25e89a761aafedb6ea1b8112bb1c37387f"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.729, de 24 de julho de 2024
 
-LEI Nº 11.729, DE 24 DE JULHO DE 2024
+**LEI Nº 11.729, DE 24 DE JULHO DE 2024**
 
-Dá o nome de Ronaldo Erivelton Ribeiro à Praça 5161, no Bairro Vila Coqueiral.
+**Dá o nome de Ronaldo Erivelton Ribeiro à Praça 5161, no Bairro Vila Coqueiral.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 24 de julho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 875/24, de autoria do vereador Juninho Los Hermanos)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 875/24, de autoria do vereador Juninho Los Hermanos)*
 

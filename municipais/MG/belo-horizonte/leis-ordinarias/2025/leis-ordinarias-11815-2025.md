@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11815.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11815/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e4901945f7718740263"
 sha256_fonte: "bb3ee3d0ed24729e3c5b1b740fdd1cdd4529e25fe7e006431b21b0c72c67da04"
-sha256_texto: "fd29fca8004166318ddb74955234b22088e20a498061816a396c53b12c5f7f5f"
+sha256_texto: "93d54346c967a91c1dd1e95f078fea02d0a80054c98ae6d32637021d34459937"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.815, de 10 de janeiro de 2025
 
-LEI Nº 11.815, DE 10 DE JANEIRO DE 2025
+**LEI Nº 11.815, DE 10 DE JANEIRO DE 2025**
 
-Declara o valor histórico e cultural dos blocos caricatos e cria o Programa de Proteção, Incentivo e Valorização dos Blocos Caricatos no Município.
+**Declara o valor histórico e cultural dos blocos caricatos e cria o Programa de Proteção, Incentivo e Valorização dos Blocos Caricatos no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - Fica criado o Programa de Proteção, Incentivo e Valorização dos Blocos Caricatos no Município.
 
-**§ 1º** - O programa a que se refere o caput deste artigo tem como finalidades:
+**§ 1º** - O programa a que se refere o *caput* deste artigo tem como finalidades:
 
 I - garantir a realização dos desfiles dos blocos caricatos de Belo Horizonte no Carnaval oficial do Município;
 
@@ -69,7 +69,9 @@ V - a participação social das comunidades carnavalescas dos respectivos blocos
 
 Belo Horizonte, 10 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 970/24, de autoria das vereadoras Professora Marli, Cida Falabella e Marcela Trópia, e do vereador Pedro Patrus)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 970/24, de autoria das vereadoras Professora Marli, Cida Falabella e Marcela Trópia, e do vereador Pedro Patrus)*
 

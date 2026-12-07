@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12060.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12060/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f12d5a5019f131ad791000a"
 sha256_fonte: "1f7de235361f530a89870cfac03c6a1ff8782685d464a71510a312a2b318d54b"
-sha256_texto: "910c9769259c45b2de35a6e7928b85e4f424f81112e62e2351719692c2d850f9"
+sha256_texto: "e057a3c8e3b51cd544fedac52221d3d6835ab1092d42e60a1a840d6b82f8229e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 12.060, de 26 de junho de 2026
 
-LEI Nº 12.060, DE 26 DE JUNHO DE 2026
+**LEI Nº 12.060, DE 26 DE JUNHO DE 2026**
 
-Dá o nome de José Ribeiro "Sempre" ao Viaduto Trezentos e Quarenta e Seis, nos bairros Alto dos Pinheiros e Oeste.
+**Dá o nome de José Ribeiro "Sempre" ao Viaduto Trezentos e Quarenta e Seis, nos bairros Alto dos Pinheiros e Oeste.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 26 de junho de 2026.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 660/26, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 660/26, de autoria do vereador Bruno Miranda)*
 

@@ -12,32 +12,40 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11928.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11928/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aba5ff2019abb5fe2410052"
 sha256_fonte: "c1e279127e74f2cb70d9973c1b88394340d2fdae1d30cbb4b3526b33cf971774"
-sha256_texto: "69e4912d9f21615f88446e4e239d01e26fdd17399a29469e43982b571d922a98"
+sha256_texto: "4f172005adc425888d886fa869147ab1a068f2b9431e9507aa932edef269b49a"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.928, de 24 de novembro de 2025
 
-LEI Nº 11.928, DE 24 DE NOVEMBRO DE 2025
+**LEI Nº 11.928, DE 24 DE NOVEMBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica revogada a linha da letra L do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, que contém a seguinte redação:
+**Art. 1º** - Fica revogada a **linha da letra L do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, que contém a seguinte redação:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
 
-L - Dias comemorativos de dezembro: |DEZEMBRO |COMEMORAÇÃO | |5/12 |Dia Municipal do Profissional e do Dirigente de Creches Comunitárias, | | |Filantrópicas e Confessionais |
+DIA COMEMORATIVO
+
+L - Dias comemorativos de dezembro:
+
+<table>   <tbody>     <tr>       <td>         <p>DEZEMBRO</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>5/12</p>       </td>       <td>         <p>Dia Municipal do Profissional e do Dirigente de Creches Comunitárias, Filantrópicas e Confessionais</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
-**Art. 2º** - A letra J do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra J do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
 
-J - Dias comemorativos de outubro: |OUTUBRO |COMEMORAÇÃO | |20/10 |Dia Municipal do Profissional e do Dirigente de Creches Comunitárias, | | |Filantrópicas e | | |Confessionais |
+DIA COMEMORATIVO
+
+J - Dias comemorativos de outubro:
+
+<table>   <tbody>     <tr>       <td>         <p>OUTUBRO</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>20/10</p>       </td>       <td>         <p>Dia Municipal do Profissional e do Dirigente de Creches Comunitárias, Filantrópicas e</p>         <p>Confessionais</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -45,7 +53,9 @@ J - Dias comemorativos de outubro: |OUTUBRO |COMEMORAÇÃO | |20/10 |Dia Municip
 
 Belo Horizonte, 24 de novembro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 487/25, de autoria do vereador Tileléo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 487/25, de autoria do vereador Tileléo)*
 

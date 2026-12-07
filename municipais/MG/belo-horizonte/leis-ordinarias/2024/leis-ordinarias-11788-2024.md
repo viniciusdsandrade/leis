@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11788.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11788/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693724f640193ab746a0a00db"
 sha256_fonte: "197d985cabb294fcae2501ffba2d91399295f5796ab819a51ba527d922d65957"
-sha256_texto: "f4f8f7b5bb4f44adb980a6d5a345a30fc6c15e42f32bbb0ea112e73cbbf77955"
+sha256_texto: "d1e1a06824d7e7022c14b9663e46263c6f1890c08309024be1d1b6ca288a9846"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.788, de 6 de dezembro de 2024
 
-LEI Nº 11.788, DE 6 DE DEZEMBRO DE 2024
+**LEI Nº 11.788, DE 6 DE DEZEMBRO DE 2024**
 
-Dá o nome de Zazá Schettino à Rua 2508, no Bairro Olaria.
+**Dá o nome de Zazá Schettino à Rua 2508, no Bairro Olaria.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 986/24, de autoria do vereador Professor Juliano Lopes)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 986/24, de autoria do vereador Professor Juliano Lopes)*
 

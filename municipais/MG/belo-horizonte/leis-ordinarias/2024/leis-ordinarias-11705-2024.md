@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11705.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11705/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7690351dd8019047616ab20042"
 sha256_fonte: "234a4754fef129d6f12430b142b449eb19bd416b8a096985b66c724e17ee8674"
-sha256_texto: "4066e97a4f8228053d604bb52eeed646efce64d626fcdec64a090f3f31190d17"
+sha256_texto: "5e90cb6b62869f56104a62d7534f6aa237ff01efbca1087f90ae5402c3979fe1"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.705, de 21 de junho de 2024
 
-LEI Nº 11.705, DE 21 DE JUNHO DE 2024
+**LEI Nº 11.705, DE 21 DE JUNHO DE 2024**
 
-Proíbe a afixação de placas que desobriguem estabelecimentos comerciais no Município a se responsabilizar por danos ocorridos aos consumidores em seus estacionamentos.
+**Proíbe a afixação de placas que desobriguem estabelecimentos comerciais no Município a se responsabilizar por danos ocorridos aos consumidores em seus estacionamentos.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 21 de junho de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 655/23, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 655/23, de autoria do vereador Fernando Luiz)*
 
