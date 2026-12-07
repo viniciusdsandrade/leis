@@ -179,7 +179,7 @@ class ConversaoERetomada(unittest.TestCase):
         from types import SimpleNamespace
         chamadas = []
 
-        def pesquisar_lei(rede, numero, anos):
+        def pesquisar_numerada(rede, especie, numero, anos):
             chamadas.append((numero, list(anos)))
             if numero == 11646 and 2023 in anos:
                 return 2023, {"titulo": "Lei - 11646/2023", "promulgacao": "2023-12-29", "docs": []}
@@ -188,7 +188,7 @@ class ConversaoERetomada(unittest.TestCase):
         rede = SimpleNamespace(limite=SimpleNamespace(intervalo=10))
         with tempfile.TemporaryDirectory() as tmp:
             raiz = Path(tmp)
-            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_lei", pesquisar_lei), \
+            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_numerada", pesquisar_numerada), \
                     patch.object(cmbh_sil, "ibge_bh", return_value=(raiz / "ibge.json", "Belo Horizonte", "MG",
                                                                     "belo-horizonte")), \
                     patch("builtins.print"):
@@ -214,7 +214,7 @@ class ConversaoERetomada(unittest.TestCase):
         from types import SimpleNamespace
         fonte = cmbh_sil.url_ficha("lei", 11181, 2019)
 
-        def pesquisar_lei(rede, numero, anos):
+        def pesquisar_numerada(rede, especie, numero, anos):
             if numero == 11181:
                 return 2019, {"titulo": "Lei - 11181/2019", "promulgacao": "2019-08-08", "fonte": fonte,
                               "docs": [{"nome": "lei11181-atual.doc", "url": "u", "id": "x"}]}
@@ -226,7 +226,7 @@ class ConversaoERetomada(unittest.TestCase):
             plano = raiz / "municipais/MG/belo-horizonte/plano-diretor/2019/plano-diretor-11181-2019.md"
             plano.parent.mkdir(parents=True)
             plano.write_text(f'---\ntitulo: "Lei nº 11.181, de 8 de agosto de 2019"\nfonte: "{fonte}"\n---\n')
-            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_lei", pesquisar_lei), \
+            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_numerada", pesquisar_numerada), \
                     patch.object(cmbh_sil, "ibge_bh", return_value=(raiz / "ibge.json", "Belo Horizonte", "MG",
                                                                     "belo-horizonte")), \
                     patch.object(cmbh_sil, "baixar", side_effect=AssertionError("não baixa a lei já publicada")), \

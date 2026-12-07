@@ -721,12 +721,21 @@ def doc_principal(docs, numero):
     return max(visiveis, key=nota)
 
 
-def identidade_lei(ficha, numero, ano):
+def titulo_numerado(especie):
+    """A espécie, o número e o ano no título da ficha do SIL ("Lei - 11181/2019")."""
+    return re.compile(re.escape(especie["rotulo"]) + r"\s*[-–]\s*(\d+)\s*/\s*(\d{4})", re.I)
+
+
+def identidade(ficha, especie, numero, ano):
     titulo = (ficha or {}).get("titulo") or ""
-    m = re.search(r"Lei\s*[-–]\s*(\d+)\s*/\s*(\d{4})", titulo, re.I)
+    m = titulo_numerado(especie).search(titulo)
     if not m:
         return False
     return int(m.group(1)) == int(numero) and int(m.group(2)) == int(ano)
+
+
+def identidade_lei(ficha, numero, ano):
+    return identidade(ficha, ESPECIES["lei"], numero, ano)
 
 
 def binario_oficial(bruto):
@@ -847,31 +856,40 @@ def anos_candidatos(ano_corrente, ano_min, ano_max):
     return ordem
 
 
-def pesquisar_lei(rede, numero, anos):
+# Espécies que o coletor percorre nº a nº: o tipo no SIL, o rótulo do título da ficha, o trecho do endereço da ficha,
+# a pasta e o tipo no cabeçalho.
+ESPECIES = {
+    "lei": {"tipo_sil": TIPO_LEI, "rotulo": "Lei", "url": "lei", "categoria": "leis-ordinarias",
+            "tipo": "Lei Ordinária"},
+}
+
+
+def pesquisar_numerada(rede, especie, numero, anos):
     for ano in anos:
-        ficha = pesquisar(rede, TIPO_LEI, numero, ano)
-        if ficha and identidade_lei(ficha, numero, ano):
+        ficha = pesquisar(rede, especie["tipo_sil"], numero, ano)
+        if ficha and identidade(ficha, especie, numero, ano):
             return int(ano), ficha
     return None, None
 
 
-def ano_sil(ficha, numero, ano_consulta):
+def ano_sil(ficha, numero, ano_consulta, especie=None):
     titulo = (ficha or {}).get("titulo") or ""
-    m = re.search(r"Lei\s*[-–]\s*(\d+)\s*/\s*(\d{4})", titulo, re.I)
+    m = titulo_numerado(especie or ESPECIES["lei"]).search(titulo)
     if m and int(m.group(1)) == int(numero):
         return int(m.group(2))
     return int(ano_consulta)
 
 
-def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
+def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max, especie=None):
     """Sobe nº a nº a partir de uma âncora promulgada até N vazios consecutivos."""
+    especie = especie or ESPECIES["lei"]
     ultimo_n, ultimo_ano, ultima = ancora, ano_ancora, None
     ano = ano_ancora
     vazios = 0
     n = ancora
     while vazios < 20:
         n += 1
-        a, ficha = pesquisar_lei(rede, n, [ano, min(ano + 1, ano_max + 1)])
+        a, ficha = pesquisar_numerada(rede, especie, n, [ano, min(ano + 1, ano_max + 1)])
         if ficha:
             ultimo_n, ultimo_ano, ultima = n, a, ficha
             ano = a
@@ -885,7 +903,15 @@ def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
 def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
                                  ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
                                  inicio=None, ano_inicio=None):
-    """Janela de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia).
+    """Janela de leis ordinárias promulgadas, nº a nº: materializar_numeradas da espécie "lei"."""
+    return materializar_numeradas(ESPECIES["lei"], ano_min, ano_max, teto, teto_duro, ancora, ano_ancora, so_mapear,
+                                  rede, inicio, ano_inicio)
+
+
+def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
+                           ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
+                           inicio=None, ano_inicio=None):
+    """Janela de uma espécie do SIL, nº a nº (listagem anual do SIL é vazia).
 
     `inicio` retoma a descida nesse número; `ano_inicio` é o ano em que ele é procurado primeiro (sem ele, o
     `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
@@ -893,7 +919,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
-    pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / "leis-ordinarias"
+    pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / especie["categoria"]
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
     ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
@@ -904,20 +930,20 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
         ultimo_n = int(inicio)
         ano_base = int(ano_inicio) if ano_inicio else ano_min
         candidatos = anos_candidatos(ano_base, ano_min, ano_max)
-        a0, f0 = pesquisar_lei(rede, ultimo_n, candidatos)
+        a0, f0 = pesquisar_numerada(rede, especie, ultimo_n, candidatos)
         if f0:
-            ultimo_ano = ano_sil(f0, ultimo_n, a0)
+            ultimo_ano = ano_sil(f0, ultimo_n, a0, especie)
             print("retoma", ultimo_n, ultimo_ano, f0.get("promulgacao"), f0["titulo"], flush=True)
         else:
             ultimo_ano = ano_base
             a0, f0 = ultimo_ano, {"promulgacao": None, "titulo": None}
             print("retoma sem ficha em", ultimo_n, "ano_corrente", ultimo_ano, flush=True)
     else:
-        a0, f0 = pesquisar_lei(rede, ancora, [ano_ancora, ano_ancora - 1, ano_ancora + 1])
+        a0, f0 = pesquisar_numerada(rede, especie, ancora, [ano_ancora, ano_ancora - 1, ano_ancora + 1])
         if not f0:
-            raise RuntimeError(f"âncora Lei {ancora}/{ano_ancora} não encontrada no SIL")
+            raise RuntimeError(f"âncora {especie['rotulo']} {ancora}/{ano_ancora} não encontrada no SIL")
         print("ancora", ancora, a0, f0.get("promulgacao"), f0["titulo"], flush=True)
-        ultimo_n, ultimo_ano, _ = achar_teto_numeracao(rede, ancora, a0, ano_max)
+        ultimo_n, ultimo_ano, _ = achar_teto_numeracao(rede, ancora, a0, ano_max, especie)
         print("ultimo", ultimo_n, ultimo_ano, flush=True)
 
     por_ano = {str(y): {"primeiro": None, "ultimo": None, "hits": 0, "promulgadas": 0,
@@ -934,7 +960,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             break
         anos = anos_candidatos(ano_corrente, ano_min, ano_max)
         try:
-            a, ficha = pesquisar_lei(rede, n, anos)
+            a, ficha = pesquisar_numerada(rede, especie, n, anos)
         except Exception as e:
             registrar_falha(falhas_path, {"numero": n, "anos_tentados": anos, "status": "rede",
                                           "motivo": str(e), "quando": dt.datetime.now().isoformat()})
@@ -944,7 +970,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
         consultados += 1
         if not ficha:
             registrar_falha(falhas_path, {"numero": n, "anos_tentados": anos, "status": "ausente",
-                                          "motivo": "SIL não retornou ficha para tipo Lei",
+                                          "motivo": f"SIL não retornou ficha para tipo {especie['rotulo']}",
                                           "quando": dt.datetime.now().isoformat()})
             if str(ano_corrente) in por_ano:
                 por_ano[str(ano_corrente)]["ausentes"] += 1
@@ -955,14 +981,14 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             n -= 1
             continue
         consecutivos_vazios = 0
-        ano = ano_sil(ficha, n, a)
+        ano = ano_sil(ficha, n, a, especie)
         ano_corrente = ano
         if ano < ano_min:
             print("saida da janela", n, ano, ficha.get("promulgacao"), flush=True)
             break
         if ano > ano_max:
             registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "fora_da_janela",
-                                          "motivo": f"Lei {n}/{ano} posterior a {ano_max}",
+                                          "motivo": f"{especie['rotulo']} {n}/{ano} posterior a {ano_max}",
                                           "quando": dt.datetime.now().isoformat()})
             n -= 1
             continue
@@ -980,15 +1006,15 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             n -= 1
             continue
         stats["promulgadas"] += 1
-        slug_md = f"leis-ordinarias-{n}-{ano}"
-        destino = (RAIZ / "municipais" / uf / slug / "leis-ordinarias" / str(ano)
+        slug_md = f"{especie['categoria']}-{n}-{ano}"
+        destino = (RAIZ / "municipais" / uf / slug / especie["categoria"] / str(ano)
                    / (slug_md + ".md"))
         if destino.exists():
             print("já existente", destino, flush=True)
             pulados += 1
             n -= 1
             continue
-        if {ficha.get("fonte"), url_ficha("lei", n, ano)} & publicadas:
+        if {ficha.get("fonte"), url_ficha(especie["url"], n, ano)} & publicadas:
             print("já publicada em outra categoria", n, ano, flush=True)
             pulados += 1
             n -= 1
@@ -1020,13 +1046,13 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                 raise ValueError("corpo sem artigo inicial nem texto legislativo reconhecível")
             data = ficha["promulgacao"]
             publicacao = ficha.get("publicacao")
-            titulo = f"Lei nº {numero_br(n)}, de {data_por_extenso(data)}"
-            fonte = ficha.get("fonte") or url_ficha("lei", n, ano)
+            titulo = f"{especie['rotulo']} nº {numero_br(n)}, de {data_por_extenso(data)}"
+            fonte = ficha.get("fonte") or url_ficha(especie["url"], n, ano)
             fonte_texto = url_download(principal["id"])
             meta = {
                 "titulo": titulo,
-                "tipo": "Lei Ordinária",
-                "tipo_na_fonte": "Lei",
+                "tipo": especie["tipo"],
+                "tipo_na_fonte": especie["rotulo"],
                 "numero": str(n),
                 "data": data,
             }
@@ -1067,11 +1093,11 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                 anexos += 1
             comprovacao = {
                 "municipio": "Belo Horizonte", "uf": "MG", "codigo_ibge": IBGE_BH,
-                "tipo": "Lei Ordinária", "categoria": "leis-ordinarias",
+                "tipo": especie["tipo"], "categoria": especie["categoria"],
                 "numero": str(n), "data": data, "data_publicacao": publicacao,
                 "titulo": titulo, "slug": slug_md, "arquivo_sil": principal["nome"],
                 "ementa_sil": ficha.get("ementa"), "fonte": fonte, "fonte_texto": fonte_texto,
-                "sil_id_doc_da_norma": principal["id"], "sil_tipo_id": TIPO_LEI,
+                "sil_id_doc_da_norma": principal["id"], "sil_tipo_id": especie["tipo_sil"],
                 "arquivo": str(destino.relative_to(RAIZ)),
                 "sha256": hashlib.sha256(texto.encode()).hexdigest(),
                 "arquivo_fonte": str(cache.relative_to(RAIZ)),
