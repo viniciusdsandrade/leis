@@ -209,6 +209,33 @@ class ConversaoERetomada(unittest.TestCase):
             with self.assertRaises(SystemExit), patch("sys.stderr"):
                 cmbh_sil.main(args)
 
+    def test_lei_publicada_em_outra_categoria_e_pulada(self):
+        import tempfile
+        from types import SimpleNamespace
+        fonte = cmbh_sil.url_ficha("lei", 11181, 2019)
+
+        def pesquisar_lei(rede, numero, anos):
+            if numero == 11181:
+                return 2019, {"titulo": "Lei - 11181/2019", "promulgacao": "2019-08-08", "fonte": fonte,
+                              "docs": [{"nome": "lei11181-atual.doc", "url": "u", "id": "x"}]}
+            return None, None
+
+        rede = SimpleNamespace(limite=SimpleNamespace(intervalo=10))
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            plano = raiz / "municipais/MG/belo-horizonte/plano-diretor/2019/plano-diretor-11181-2019.md"
+            plano.parent.mkdir(parents=True)
+            plano.write_text(f'---\ntitulo: "Lei nº 11.181, de 8 de agosto de 2019"\nfonte: "{fonte}"\n---\n')
+            with patch.object(cmbh_sil, "RAIZ", raiz), patch.object(cmbh_sil, "pesquisar_lei", pesquisar_lei), \
+                    patch.object(cmbh_sil, "ibge_bh", return_value=(raiz / "ibge.json", "Belo Horizonte", "MG",
+                                                                    "belo-horizonte")), \
+                    patch.object(cmbh_sil, "baixar", side_effect=AssertionError("não baixa a lei já publicada")), \
+                    patch("builtins.print"):
+                ritmo = cmbh_sil.materializar_leis_ordinarias(
+                    ano_min=2019, ano_max=2019, teto=1, teto_duro=1, rede=rede, inicio=11181, ano_inicio=2019)
+            self.assertFalse((raiz / "municipais/MG/belo-horizonte/leis-ordinarias").exists())
+        self.assertEqual((ritmo["gravados"], ritmo["pulados"]), (0, 1))
+
 
 if __name__ == "__main__":
     unittest.main()

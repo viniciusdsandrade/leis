@@ -820,6 +820,18 @@ def ibge_bh():
     return ibge_path, municipio, uf, slug
 
 
+def fontes_publicadas(pasta_municipio):
+    """A `fonte` de cada .md já publicado do município, em qualquer categoria: o Plano Diretor (Lei 11.181/2019), o
+    Código Tributário (Lei 1.310/1966) e o Código de Posturas (Lei 8.616/2003) são leis, mas estão fora de
+    leis-ordinarias/."""
+    fontes = set()
+    for p in pasta_municipio.glob("**/*.md"):
+        m = re.search(r'^fonte: (".*")$', p.read_text(encoding="utf-8"), re.M)
+        if m:
+            fontes.add(json.loads(m[1]))
+    return fontes
+
+
 def registrar_falha(path, registro):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as f:
@@ -886,6 +898,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
     falhas_path = pasta_fonte / "_falhas.jsonl"
     ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
     rede = rede or rede_padrao()
+    publicadas = fontes_publicadas(RAIZ / "municipais" / uf / slug)
 
     if inicio is not None:
         ultimo_n = int(inicio)
@@ -972,6 +985,11 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                    / (slug_md + ".md"))
         if destino.exists():
             print("já existente", destino, flush=True)
+            pulados += 1
+            n -= 1
+            continue
+        if {ficha.get("fonte"), url_ficha("lei", n, ano)} & publicadas:
+            print("já publicada em outra categoria", n, ano, flush=True)
             pulados += 1
             n -= 1
             continue
