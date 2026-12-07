@@ -94,6 +94,7 @@ estados/test_cadastros_repetidos_pr.py
 estados/test_ce.py
 estados/test_go.py
 estados/test_go_cache_edicao.py
+estados/test_go_ocr.py
 estados/test_integridade_por_tipo.py
 estados/test_integridade_texto.py
 estados/test_ma.py
