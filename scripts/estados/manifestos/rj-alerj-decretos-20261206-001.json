@@ -1,0 +1,54 @@
+{
+  "auditado_em": "2026-12-06",
+  "base_commit": "d34169d56874505d314ae940dbd82abcdaa05408",
+  "total_auditado": 11542,
+  "total_publicavel": 10341,
+  "total_retido": 1201,
+  "por_decada": {
+    "1970": {
+      "auditado": 213,
+      "publicavel": 146
+    },
+    "1980": {
+      "auditado": 17,
+      "publicavel": 16
+    },
+    "1990": {
+      "auditado": 5338,
+      "publicavel": 4754
+    },
+    "2000": {
+      "auditado": 5974,
+      "publicavel": 5425
+    }
+  },
+  "indice": {
+    "linhas": 13090,
+    "fora_da_coleta": [
+      {
+        "numero": "41677",
+        "ano_no_indice": "5",
+        "motivo": "o índice dá o ano 5 a um decreto de 2009; a linha fica fora, com aviso na coleta"
+      }
+    ]
+  },
+  "falhas_da_coleta": {
+    "erro: elemento visual não extraído na tabela: img": 1,
+    "sem_texto: a base traz só a ficha do decreto, sem o texto": 1538,
+    "sem_texto: texto normativo não reconhecido": 8
+  },
+  "criterio": "Coleta da base de decretos estaduais da ALERJ (decest.nsf, de 1975 a 2009), auditada por auditar_rj_complementar.py sobre o snapshot datado de 6/12/2026, na cópia _002, que acrescenta a espécie Decreto (a epígrafe DECRETO Nº e a seção seguinte do decreto) e se comporta como a _001 nas leis e emendas: UID e índice oficiais, epígrafe própria, fim do campo provado pela seção seguinte, íntegra, CommonMark visível, tachados com a prova, tabelas, imagens com identidade exata e CSS local. O começo de linha que o Markdown leria como lista (\"- o Decreto\", \"1. \") vai escapado, para o texto não perder o sinal. Os decretos que a base traz só com a ficha, sem o texto (quase todos desde 2005), os que trazem só um fragmento ou só os anexos de um crédito suplementar e o que traz uma imagem numa tabela, que o conversor não extrai, ficam em _falhas.jsonl e fora da árvore. O número com sufixo (23996-X1) dá ao arquivo o número do começo; o artigo único conta como dispositivo. Número e ano repetidos no índice ficam os dois, cada um com o próprio UID, como nas leis. Hardbreaks normalizados para <br> só com DOM CommonMark idêntico, antes desta auditoria. Publica-se só o publicável; o retido fica fora da árvore.",
+  "codigo": {
+    "scripts/estados/rj.py": "ceaca86cab9f1c132e5c90cdb7bca1518955d0c42b1d98d80a45900ff1577f39",
+    "scripts/estados/auditar_rj_complementar.py": "c0a00d4b9b508ecab984d0b6b6a7563ec7057eb1a84e1695c0a7ced0caa81301",
+    "scripts/estados/tachado.py": "bb6536ea5500ae53b4fe5f4f49e2cd33562cbf8a3701001200ef39fb599d78c8",
+    "scripts/estados/snapshots/auditar_rj_cache_20261206_002.py": "d2d39305a59763a0c7dda3daf703cd52201971b2b2208e2b149083d6f9eeedaf",
+    "scripts/estados/normalizar_rj_apresentacao.py": "eef635064d2db94bbb271983f98ae1af86fc70252facf5212fb91503e370007d"
+  },
+  "recibo": {
+    "path": "estaduais/RJ/_fonte/auditorias/rj-alerj-decretos-20261206-001.jsonl.gz",
+    "sha256": "4360524c982999065ff9a31ec081845365329ca7a8d5d75e202b0c6c09d83faa",
+    "sha256_jsonl": "c6a39b27bfd79214d4a55b472981b38f15da758d581d35e7a48778531fb53c63",
+    "linhas": 11542
+  }
+}
