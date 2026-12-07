@@ -12,8 +12,9 @@ tachado: as letras que o Markdown traz tachadas são as que a página mostra tac
 Markdown lido com o tachado, como no GitHub, tem o texto visível e a assinatura numérica da página. Com a prova, saem os
 três problemas que o tachado causa no snapshot; a prova fica no recibo.
 
-Os decretos do governador, da base decest.nsf, passam pelo snapshot de 6/12/2026 que os conhece (_002, igual ao _001 nas
-leis e emendas); a seta da seção do texto deles ("Texto do Decreto Estadual") entra entre os ícones de interface.
+Os decretos do governador, da base decest.nsf, passam pelo snapshot de 6/12/2026 que os conhece (_003, igual ao _001 nas
+leis e emendas, e que lê a epígrafe do decreto também com os erros de grafia da base); a seta da seção do texto deles
+("Texto do Decreto Estadual") entra entre os ícones de interface.
 """
 import argparse
 import gzip
@@ -24,7 +25,7 @@ import re
 import sys
 
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1])]
-from snapshots.auditar_rj_cache_20261206_002 import one as original, parser
+from snapshots.auditar_rj_cache_20261206_003 import one as original, parser
 from markdown_it import MarkdownIt
 from pe_fidelidade_visivel import texto_visivel_html, assinatura_numerica, _heading_comprovado
 from tabelas_estrutura import _Tabelas
