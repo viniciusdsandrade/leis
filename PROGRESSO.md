@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 06/12/2026 23:02:08 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 06/12/2026 23:05:15 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.557.414 documentos · 1.402.587 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
+**1.557.639 documentos · 1.402.812 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-892.116 documentos · 756.220 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
+892.341 documentos · 756.445 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-460.839 documentos · 455.578 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
+461.064 documentos · 455.803 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -302,7 +302,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Pernambuco (PE) | 34.356 | 61.462 | `estaduais/PE/decretos` | Alepe Legis |
 | 🟦 | Piauí (PI) | 140 | 24.870 | `estaduais/PI/decretos` | Diário Oficial |
 | 🟦 | Paraná (PR) | 81.216 | 94.925 | `estaduais/PR/decretos` | Sistema Estadual de Legislação, da Casa Civil |
-| 🟦 | Rio de Janeiro (RJ) | 10.341 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
+| 🟦 | Rio de Janeiro (RJ) | 10.566 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
 | ⬜️ | Rio Grande do Norte (RN) | 0 | 36.087 | `estaduais/RN/decretos` | Diário Oficial |
 | ⬜️ | Rondônia (RO) | 0 | 32.330 | `estaduais/RO/decretos` | Consulegis, da Casa Civil |
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
