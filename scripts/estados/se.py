@@ -39,12 +39,18 @@ aqui não se usa: ele pode trazer a redação revogada riscada. O `versao_texto`
 Em todos, alguma linha do texto tem de começar com artigo. O que não passa fica retido, com o motivo, em
 estaduais/SE/_falhas.jsonl, e o PDF fica no cache.
 
+O escaneado que passa ganha o texto, com o aviso, mas entra no registro de pendências, no estado
+texto_por_ocr_sem_revisao, e fica fora do progresso até alguém conferir: é o que o go_ocr.py faz com os atos de Goiás
+por OCR (opção 3 do piloto de 6/12/2026). O manifesto estaduais/SE/_ocr_sem_revisao.jsonl traz, de cada um, o PDF, o
+hash dele e as medidas da trava, e a pendência aponta o manifesto pelo hash. O nascido do Word conta no progresso.
+
 Etapas, retomáveis pelo cache (estaduais/SE/_fonte/legison/):
     python3 -I scripts/estados/se.py indice                 # o CSV, para estaduais/SE/_indice/
     python3 -I scripts/estados/se.py lexico                 # o léxico da trava de legibilidade, do acervo no Git
     python3 -I scripts/estados/se.py baixar [filtros]       # o detalhe e o PDF de cada decreto, para o cache
     python3 -I scripts/estados/se.py converter [filtros]    # do cache para o Markdown, sem rede
     python3 -I scripts/estados/se.py coletar [filtros]      # baixar e converter, decreto a decreto
+    python3 -I scripts/estados/se.py pendencias             # refaz o manifesto e as pendências dos escaneados
 Filtros: --anos 1990-1999, --numeros 1622,13630 e --limite N. O decreto que já tem Markdown fica como está.
 """
 import argparse
@@ -53,6 +59,7 @@ import csv
 import datetime as dt
 import difflib
 import glob
+import hashlib
 import io
 import json
 import os
@@ -103,6 +110,11 @@ LEXICO_ATOS, LEXICO_SEMENTE, LEXICO_MINIMO_DE_ATOS = 3000, 7, 3
 DECRETO_DE_OUTRA_UF = re.compile(rf"estaduais/(?!{UF}/)[A-Z]{{2}}/decretos/.+\.md")
 LEGIBILIDADE_MINIMA = 0.85
 PALAVRA_LONGA = re.compile(r"[a-z]{4,}")
+ESTADO = "texto_por_ocr_sem_revisao"
+MOTIVO_PENDENCIA = ("O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro "
+                    "de reconhecimento, inclusive nos números.")
+REGRA = ("scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica "
+         "fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)")
 
 
 class Recusa(RuntimeError):
@@ -112,6 +124,7 @@ class Recusa(RuntimeError):
 _rede = None
 _lexico = None
 _trava_rede = threading.Lock()
+_trava_manifesto = threading.Lock()
 _travas = {}
 PARAR = threading.Event()
 
@@ -509,10 +522,11 @@ def letras_soltas(texto):
     return sum(1 for t in tokens if len(t) == 1) / len(tokens) if tokens else 0.0
 
 
-def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: ""):
+def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: "", medidas=None):
     """(corpo em Markdown, None) ou (None, motivo da retenção). `texto` é o do pdftotext, uma página por \\f;
     `escaneadas`, as páginas em imagem; `ocr`, o que dá o texto da primeira página pelo OCR do Vision, pedido quando a
-    camada da fonte não traz o número do decreto."""
+    camada da fonte não traz o número do decreto. No escaneado, `medidas` (um dict) recebe as medidas da trava."""
+    medidas = {} if medidas is None else medidas
     paginas = [sem_carimbo(p) for p in texto.split("\f")]
     texto = sem_carimbo(texto)
     if "extraido do portal de legislacao" in re.sub(r"\s+", " ", normalizar(texto)):
@@ -524,13 +538,17 @@ def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: ""):
             return None, f"página escaneada sem camada de OCR: {', '.join(map(str, vazias))}"
         if (soltas := letras_soltas(texto)) > LETRAS_SOLTAS:
             return None, f"camada de OCR com as letras separadas: {soltas:.0%} das palavras têm uma letra só"
-        if (conhecidas := legibilidade(texto, lexico())) is not None and conhecidas < LEGIBILIDADE_MINIMA:
+        conhecidas = legibilidade(texto, lexico())
+        medidas.update(letras_soltas=round(soltas, 3),
+                       palavras_conhecidas=None if conhecidas is None else round(conhecidas, 3))
+        if conhecidas is not None and conhecidas < LEGIBILIDADE_MINIMA:
             fracao = f"{int(conhecidas * 1000) / 10:.1f}".replace(".", ",")
             return None, (f"camada de OCR pouco legível: {fracao}% das palavras de quatro letras ou mais estão no léxico "
                           f"dos decretos estaduais, abaixo de {LEGIBILIDADE_MINIMA:.0%}")
-        achados = set(sinais(texto, numero, data, ementa))
-        if "número" not in achados:
-            achados |= set(sinais(ocr(), numero, data, ementa))
+        camada = sinais(texto, numero, data, ementa)
+        vision = None if "número" in camada else sinais(ocr(), numero, data, ementa)  # o Vision, só sem o número
+        medidas.update(sinais_da_camada=camada, sinais_do_vision=vision)
+        achados = set(camada) | set(vision or [])
         # a data sozinha não distingue os decretos do mesmo dia; com a ementa, sim
         if "número" not in achados and not {"data", "ementa"} <= achados:
             return None, ("OCR sem o número do decreto e sem a data com a ementa do índice, na camada da fonte e no OCR "
@@ -554,6 +572,8 @@ def corpo_do_texto(texto, escaneadas, numero, data, ementa, ocr=lambda: ""):
             nums = numeros(corpo)
             if limite := (quantos_converter(nums) if nums else 0):
                 corpo = corrigir(corpo, limite)
+                titulos = limite
+        medidas["titulos_corrigidos"] = titulos
         corpo = AVISO + corpo
     return corpo, None
 
@@ -605,6 +625,61 @@ def retencao(it, motivo, det=None):
                          **({"id": det.get("id")} if det else {}), "motivo": motivo}
 
 
+def caminho_manifesto():
+    return os.path.join(RAIZ_ESTADUAIS, UF, "_ocr_sem_revisao.jsonl")
+
+
+def anotar_no_manifesto(md, it, arquivo, pdf, medidas):
+    """Anota o escaneado que ganha o texto por OCR. Vem antes de gravar o Markdown: o Markdown sem a anotação contaria
+    no progresso, e a anotação sem o Markdown o registrar_pendencias() descarta."""
+    linha = {"path": os.path.relpath(md, os.path.dirname(RAIZ_ESTADUAIS)).replace(os.sep, "/"),
+             "fonte": PAGINA.format(numero=quote(it["numero"], safe="")), "arquivo": arquivo["caminho"].split("?")[0],
+             "sha256_arquivo": hashlib.sha256(pdf).hexdigest(), "medidas": medidas,
+             "aplicado_em": dt.date.today().isoformat()}
+    with _trava_manifesto:
+        os.makedirs(os.path.dirname(caminho_manifesto()), exist_ok=True)
+        with open(caminho_manifesto(), "a", encoding="utf-8") as f:
+            f.write(json.dumps(linha, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def sha256_de(caminho):
+    with open(caminho, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def registrar_pendencias(hoje=None):
+    """Arruma o manifesto, com uma linha por escaneado que tem o Markdown, em ordem, e põe cada um no registro de
+    pendências, no estado texto_por_ocr_sem_revisao: fora do progresso até ser conferido. Devolve quantos são."""
+    raiz = os.path.dirname(RAIZ_ESTADUAIS)
+    manifesto = {}
+    if os.path.exists(caminho_manifesto()):
+        with open(caminho_manifesto(), encoding="utf-8") as f:
+            for linha in f:
+                if linha.strip():
+                    x = json.loads(linha)
+                    manifesto[x["path"]] = x  # a última anotação de cada decreto vale
+    manifesto = {p: x for p, x in sorted(manifesto.items()) if os.path.exists(os.path.join(raiz, p))}
+    with _trava_manifesto:
+        if manifesto:
+            gravar_bytes(caminho_manifesto(), "".join(json.dumps(x, ensure_ascii=False, sort_keys=True) + "\n"
+                                                      for x in manifesto.values()).encode("utf-8"))
+        elif os.path.exists(caminho_manifesto()):
+            os.remove(caminho_manifesto())
+    relativo = os.path.relpath(caminho_manifesto(), raiz).replace(os.sep, "/")
+    sha_manifesto = sha256_de(caminho_manifesto()) if manifesto else None
+    registro = [e for e in pendencias_integralidade.ler(raiz)
+                if not (e["path"].startswith(f"estaduais/{UF}/") and e["estado"] == ESTADO)]
+    for p, x in manifesto.items():
+        registro.append({
+            "path": p, "sha256_md": sha256_de(os.path.join(raiz, p)), "estado": ESTADO, "motivo": MOTIVO_PENDENCIA,
+            "evidencia": {"manifesto": relativo, "sha256_manifesto": sha_manifesto, "fonte": x["fonte"],
+                          "arquivo": x["arquivo"], "sha256_arquivo": x["sha256_arquivo"], "regra": REGRA,
+                          "detectado_por": f"camada de OCR do PDF, conferida por scripts/estados/se.py, {x['aplicado_em']}",
+                          "trecho": {"medidas": x["medidas"]}}})
+    pendencias_integralidade.gravar(raiz, registro, hoje or dt.date.today().isoformat())
+    return len(manifesto)
+
+
 def converter(it):
     """Do cache para o Markdown. ("ok"|"pulado"|"sem_texto", registro de falha ou None), como pede o comum.executar."""
     if motivo := retido_sem_pedido(it):
@@ -636,11 +711,14 @@ def converter(it):
     texto, escaneadas, riscadas = ler_pdf(pdf)
     if riscadas:
         return retencao(it, f"{riscadas} letras riscadas no PDF", det)
+    medidas = {}
     corpo, motivo = corpo_do_texto(texto, escaneadas, it["numero"], it["data"], it["ementa"],
-                                   ocr=lambda: ocr_da_primeira_pagina(pdf))
+                                   ocr=lambda: ocr_da_primeira_pagina(pdf), medidas=medidas)
     if motivo:
         return retencao(it, motivo, det)
     md, fonte = destino_md(it, det.get("id"))
+    if escaneadas:
+        anotar_no_manifesto(md, it, arquivo, pdf, medidas)
     gravar(md, fonte, pdf, metadados(it, arquivo), f"# {titulo_do(it)}\n\n{corpo}")
     return "ok", None
 
@@ -666,7 +744,7 @@ def coletar(it):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("etapa", choices=("indice", "lexico", "baixar", "converter", "coletar"))
+    ap.add_argument("etapa", choices=("indice", "lexico", "baixar", "converter", "coletar", "pendencias"))
     ap.add_argument("--anos", help="AAAA-AAAA: só os decretos com a data do ato nesses anos")
     ap.add_argument("--numeros", help="números separados por vírgula, como estão no índice")
     ap.add_argument("--limite", type=int, default=0, help="no máximo N decretos")
@@ -679,6 +757,9 @@ def main(argv=None):
     if a.etapa == "lexico":
         commit, candidatos, atos, palavras_ = montar_lexico()
         print(f"[{UF}] léxico do commit {commit}: {palavras_} palavras de {atos} dos {candidatos} decretos", flush=True)
+        return 0
+    if a.etapa == "pendencias":
+        print(f"[{UF}] {registrar_pendencias()} escaneados no registro de pendências", flush=True)
         return 0
     anos = None
     if a.anos:
@@ -697,6 +778,8 @@ def main(argv=None):
     itens = selecionar(indice(), anos, numeros_, a.limite)
     print(f"[{UF}] {len(itens)} decretos selecionados", flush=True)
     executar(UF, itens, {"baixar": baixar, "converter": converter, "coletar": coletar}[a.etapa], workers=a.workers)
+    if a.etapa != "baixar":
+        print(f"[{UF}] {registrar_pendencias()} escaneados no registro de pendências", flush=True)
     if PARAR.is_set():
         print(f"[{UF}] PAROU: a fonte recusou ou limitou o acesso; veja estaduais/{UF}/_falhas.jsonl", flush=True)
         return 2

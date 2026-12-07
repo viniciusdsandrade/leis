@@ -1,6 +1,7 @@
 """Os decretos de Sergipe no LegisOn, sem rede: o índice em CSV, o cache do detalhe e do PDF, os sinais de que o texto é
 o do decreto, a camada de OCR da fonte e o Markdown."""
 import gzip
+import hashlib
 import json
 import os
 import subprocess
@@ -83,7 +84,7 @@ class RedeFalsa:
 class ComCache(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        raiz = self.tmp.name
+        self.raiz = raiz = os.path.join(self.tmp.name, "estaduais")  # a raiz do acervo é a pasta temporária
         for alvo, valor in ((se, "RAIZ_ESTADUAIS"), (comum, "RAIZ_ESTADUAIS")):
             p = mock.patch.object(alvo, valor, raiz)
             p.start()
@@ -421,7 +422,7 @@ class ConverterTests(ComCache):
         with mock.patch.object(se, "ler_pdf", return_value=(DIGITAL, [], 0)):
             self.assertEqual(se.converter(item()), ("ok", None))
             self.assertEqual(se.converter(item()), ("pulado", None))
-        md = os.path.join(self.tmp.name, "SE", "decretos", "2025", "dec-1478-2025-id37186.md")
+        md = os.path.join(self.raiz, "SE", "decretos", "2025", "dec-1478-2025-id37186.md")
         with open(md, encoding="utf-8") as f:
             texto = f.read()
         cabecalho = texto.split("\n---\n", 1)[0].splitlines()[1:-1]
@@ -431,7 +432,7 @@ class ConverterTests(ComCache):
             'versao_texto: "original (PDF do ato no LegisOn)"', 'fonte: "https://legislacao.se.gov.br/decreto-numerado/1478"',
             'arquivo: "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/37186/DN-1478-2025.pdf"'])
         self.assertIn("\n---\n# Decreto nº 1478/2025\n\nGOVERNO DO ESTADO\n\nDECRETO Nº 1.478 DE 09 DE JUNHO DE 2025\n", texto)
-        fonte = os.path.join(self.tmp.name, "SE", "_fonte", "decretos", "2025", "dec-1478-2025-id37186.html.gz")
+        fonte = os.path.join(self.raiz, "SE", "_fonte", "decretos", "2025", "dec-1478-2025-id37186.html.gz")
         with gzip.open(fonte, "rb") as f:
             self.assertEqual(f.read(), b"%PDF-1.7 decreto")
 
@@ -441,7 +442,7 @@ class ConverterTests(ComCache):
         digital = DIGITAL.replace("1.478", "391").replace("09 DE JUNHO DE 2025", "23 DE AGOSTO DE 2023")
         with mock.patch.object(se, "ler_pdf", return_value=(digital, [], 0)):
             self.assertEqual(se.converter(item("391")), ("ok", None))
-        md = os.path.join(self.tmp.name, "SE", "decretos", "2023", "dec-391-2023-id28209.md")
+        md = os.path.join(self.raiz, "SE", "decretos", "2023", "dec-391-2023-id28209.md")
         with open(md, encoding="utf-8") as f:
             self.assertIn(f'versao_texto: "{se.VERSAO_CONSOLIDADO}"', f.read())
 
@@ -463,6 +464,78 @@ class ConverterTests(ComCache):
         self.guardar()
         with mock.patch.object(se, "ler_pdf", return_value=(DIGITAL, [], 12)):
             self.assertEqual(se.converter(item())[1]["motivo"], "12 letras riscadas no PDF")
+
+    def escaneado(self):
+        """Converte o 1478 como se o PDF fosse escaneado, com a camada de OCR e o Vision falsos."""
+        self.guardar()
+        camada = OCR.replace("DE 05 DESeTeWBRODE 1985", "DE 09 DEJUNHODE 2025")
+        vision = "GOVERNO DE SERGIPE\nDECRETO Nº 1.478\nDE 09 DE JUNHO DE 2025\n"
+        with mock.patch.object(se, "ler_pdf", return_value=(camada, [1], 0)), \
+                mock.patch.object(se, "ocr_da_primeira_pagina", return_value=vision), \
+                mock.patch.object(se, "_lexico", frozenset(se.palavras_longas(camada))):
+            return se.converter(item())
+
+    def registro(self):
+        arq = os.path.join(self.tmp.name, "scripts", "dados", "pendencias-integralidade-publicadas", "estaduais", "SE.json")
+        if not os.path.exists(arq):
+            return None
+        with open(arq, encoding="utf-8") as f:
+            return json.load(f)
+
+    def test_escaneado_entra_no_registro_de_pendencias(self):
+        self.maxDiff = None
+        self.assertEqual(self.escaneado(), ("ok", None))
+        caminho = "estaduais/SE/decretos/2025/dec-1478-2025-id37186.md"
+        self.assertEqual(se.registrar_pendencias(hoje="2026-12-07"), 1)
+        with open(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl"), encoding="utf-8") as f:
+            manifesto = [json.loads(linha) for linha in f]
+        self.assertEqual(manifesto, [{
+            "path": caminho, "fonte": "https://legislacao.se.gov.br/decreto-numerado/1478",
+            "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/37186/DN-1478-2025.pdf",
+            "sha256_arquivo": hashlib.sha256(b"%PDF-1.7 decreto").hexdigest(), "aplicado_em": se.dt.date.today().isoformat(),
+            "medidas": {"letras_soltas": manifesto[0]["medidas"]["letras_soltas"], "palavras_conhecidas": 1.0,
+                        "sinais_da_camada": ["data"], "sinais_do_vision": ["número", "data"], "titulos_corrigidos": 2}}])
+        registro = self.registro()
+        self.assertEqual((registro["data"], registro["criterio"]), ("2026-12-07", se.pendencias_integralidade.CRITERIO))
+        [pendencia] = registro["pendentes"]
+        with open(os.path.join(self.tmp.name, caminho), "rb") as f:
+            self.assertEqual(pendencia["sha256_md"], hashlib.sha256(f.read()).hexdigest())
+        self.assertEqual((pendencia["path"], pendencia["estado"]), (caminho, "texto_por_ocr_sem_revisao"))
+        evidencia = pendencia["evidencia"]
+        self.assertEqual(evidencia["manifesto"], "estaduais/SE/_ocr_sem_revisao.jsonl")
+        with open(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl"), "rb") as f:
+            self.assertEqual(evidencia["sha256_manifesto"], hashlib.sha256(f.read()).hexdigest())
+        self.assertEqual(evidencia["trecho"], {"medidas": manifesto[0]["medidas"]})
+        self.assertEqual(se.pendencias_integralidade.carregar(self.tmp.name)[caminho]["estado"], se.ESTADO)  # o formato
+
+    def test_nascido_do_word_conta_no_progresso(self):
+        self.guardar()
+        with mock.patch.object(se, "ler_pdf", return_value=(DIGITAL, [], 0)):
+            self.assertEqual(se.converter(item()), ("ok", None))
+        self.assertEqual(se.registrar_pendencias(), 0)
+        self.assertIsNone(self.registro())
+        self.assertFalse(os.path.exists(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl")))
+
+    def test_o_registro_acompanha_o_markdown(self):
+        self.escaneado()
+        md = os.path.join(self.raiz, "SE", "decretos", "2025", "dec-1478-2025-id37186.md")
+        with open(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl"), encoding="utf-8") as f:
+            anotacao = f.read()
+        with open(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl"), "a", encoding="utf-8") as f:
+            f.write(anotacao.replace(se.dt.date.today().isoformat(), "2027-01-02"))  # reconvertido depois: vale a última
+        self.assertEqual(se.registrar_pendencias(), 1)
+        with open(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl"), encoding="utf-8") as f:
+            self.assertEqual([json.loads(x)["aplicado_em"] for x in f], ["2027-01-02"])
+        self.assertTrue(self.registro()["pendentes"][0]["evidencia"]["detectado_por"].endswith(", 2027-01-02"))
+        with open(md, "a", encoding="utf-8") as f:
+            f.write("\nreconvertido\n")
+        se.registrar_pendencias()
+        with open(md, "rb") as f:
+            self.assertEqual(self.registro()["pendentes"][0]["sha256_md"], hashlib.sha256(f.read()).hexdigest())
+        os.remove(md)  # o decreto saiu do acervo: sai do manifesto e do registro
+        self.assertEqual(se.registrar_pendencias(), 0)
+        self.assertIsNone(self.registro())
+        self.assertFalse(os.path.exists(os.path.join(self.raiz, "SE", "_ocr_sem_revisao.jsonl")))
 
     def test_sem_cache_espera_o_download(self):
         self.assertEqual(se.converter(item()), ("pulado", None))
