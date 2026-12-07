@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11080",
+  "data": "2017-11-30",
+  "data_publicacao": "2017-12-01",
+  "titulo": "Lei nº 11.080, de 30 de novembro de 2017",
+  "slug": "leis-ordinarias-11080-2017",
+  "arquivo_sil": "lei11080-atual.doc",
+  "ementa_sil": "Concede reajustes remuneratórios aos servidores e empregados públicos da administração direta e indireta do Poder Executivo e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11080/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7670e47b6c0171148be80f00a9",
+  "sil_id_doc_da_norma": "2c907f7670e47b6c0171148be80f00a9",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2017/leis-ordinarias-11080-2017.md",
+  "sha256": "5578b175eccf574a1bec07924cf84babcfabda74ead7cfa0b89a9cf72050d554",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11080-2017.doc",
+  "sha256_fonte": "4cdf65f30f47ab64d3d360b25e7b31aaff9b37d343d25e6ae86a526b78ac6126",
+  "sha256_corpo": "de4fd96ba459fbbde8190a4ef1b8030127c5d06517b2324cd68c36a5174603c6",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:32:06.805099",
+  "anexos": [
+    {
+      "nome": "lei11080-ANEXOS-atual.doc",
+      "sil_id_doc_da_norma": "2c907f7667c5d0dc0168377804d90231",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7667c5d0dc0168377804d90231",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11080-anexos-atual.doc",
+      "sha256_fonte": "efdd99e088abd30510313c7438157d7459d24d15c6eff4134206eae2d2f2bf95",
+      "bytes": 987136
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
