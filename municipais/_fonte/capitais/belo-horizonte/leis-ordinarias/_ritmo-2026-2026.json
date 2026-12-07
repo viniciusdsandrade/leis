@@ -1,0 +1,36 @@
+{
+  "metodo": "nº a nº via pesquisar.php (buscaViaUrl=1, gzip descomprimido); consulta só por ano/assunto do SIL devolve lista vazia",
+  "rps": 0.1,
+  "janela": [
+    2026,
+    2026
+  ],
+  "ancora": {
+    "numero": 12185,
+    "ano": 2026,
+    "promulgacao": "2026-11-23"
+  },
+  "ultimo_numero": 12191,
+  "ultimo_ano": 2026,
+  "primeiro_numero_janela": 12132,
+  "consultados": 60,
+  "por_ano": {
+    "2026": {
+      "primeiro": 12132,
+      "ultimo": 12191,
+      "hits": 60,
+      "promulgadas": 60,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    }
+  },
+  "gravados": 27,
+  "pulados": 33,
+  "anexos_binarios": 0,
+  "teto": 60,
+  "teto_duro": 60,
+  "so_mapear": false,
+  "falhas": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/_falhas.jsonl",
+  "quando": "2026-12-07T03:55:36.318054"
+}
