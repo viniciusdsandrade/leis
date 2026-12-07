@@ -1,0 +1,283 @@
+"""OCR recortado do PDF sem camada de texto: o carimbo 1Doc da margem direita e o timbre acima do fio ficam fora.
+
+Em João Pessoa, o PDF impresso pelo "Microsoft: Print To PDF" desenha o texto como contorno, e o OCR da página inteira
+punha as linhas verticais do carimbo no meio dos parágrafos ("Realocação de CÍCERO DE LUCENA FILHO Dotações
+Orçamentárias", Lei 15.415/2024) e o lema do brasão ("INTREPIDA & ORIGIND") no começo de cada página.
+"""
+import os
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comum  # noqa: E402
+
+
+def pagina(largura=400, altura=600, corpo=(40, 350), carimbo=None, fio=None, pontos=()):
+    """PGM sintético: linhas de texto de 4 px alternando tinta e papel, com letras simuladas por pixels alternados, de
+    x = corpo[0] a corpo[1] e de y = 120 a altura - 40; `carimbo` = (x0, x1, y0, y1), faixa vertical de colunas de
+    tinta de 4 px separadas por 2 px de papel, como as linhas de texto vertical do carimbo (a corrida horizontal de
+    tinta é curta); `fio` = (y, x0, x1), linha horizontal de 2 px; `pontos`, pixels de tinta soltos (x, y)."""
+    pixels = bytearray(b"\xff" * (largura * altura))
+    for y in range(120, altura - 40):
+        if (y // 4) % 2 == 0:
+            for x in range(corpo[0], corpo[1] + 1):
+                pixels[y * largura + x] = 0 if (x // 3) % 2 == 0 or x == corpo[1] else 255
+    if carimbo:
+        x0, x1, y0, y1 = carimbo
+        for y in range(y0, y1):
+            for x in range(x0, x1 + 1):
+                if (x - x0) % 6 < 4 or x == x1:
+                    pixels[y * largura + x] = 0
+    if fio:
+        y, x0, x1 = fio
+        for yy in (y, y + 1):
+            for x in range(x0, x1 + 1):
+                pixels[yy * largura + x] = 0
+    for x, y in pontos:
+        pixels[y * largura + x] = 0
+    return b"P5\n%d %d\n255\n" % (largura, altura) + bytes(pixels)
+
+
+def ler(pgm):
+    return comum.ler_pgm(pgm)
+
+
+class FioDoTimbre(unittest.TestCase):
+    def test_fio_no_topo_e_achado_pela_ultima_linha(self):
+        self.assertEqual(comum.fio_do_timbre(*ler(pagina(fio=(60, 40, 380)))), 61)
+
+    def test_texto_nao_e_fio(self):
+        self.assertIsNone(comum.fio_do_timbre(*ler(pagina(corpo=(40, 380)))))
+
+    def test_fio_abaixo_do_quarto_de_cima_nao_e_timbre(self):
+        self.assertIsNone(comum.fio_do_timbre(*ler(pagina(fio=(200, 40, 380)))))
+
+
+class FaixaDoCarimbo1Doc(unittest.TestCase):
+    CARIMBO = (372, 392, 300, 560)  # de 93% a 98% da largura, como o de João Pessoa
+
+    def test_corta_no_meio_do_vao_entre_o_corpo_e_a_faixa(self):
+        self.assertEqual(comum.faixa_do_carimbo_1doc(*ler(pagina(carimbo=self.CARIMBO))), (350 + 372) // 2)
+
+    def test_sem_tinta_na_margem_direita_nao_ha_faixa(self):
+        self.assertIsNone(comum.faixa_do_carimbo_1doc(*ler(pagina())))
+
+    def test_corpo_que_encosta_na_faixa_recusa(self):
+        with self.assertRaises(ValueError):
+            comum.faixa_do_carimbo_1doc(*ler(pagina(corpo=(40, 369), carimbo=self.CARIMBO)))
+
+    def test_faixa_larga_demais_nao_e_o_carimbo(self):
+        with self.assertRaises(ValueError):
+            comum.faixa_do_carimbo_1doc(*ler(pagina(corpo=(40, 300), carimbo=(340, 392, 300, 560))))
+
+    def test_fio_do_timbre_e_pixel_solto_nao_fecham_o_vao(self):
+        # o fio do timbre de João Pessoa vai quase até a faixa; o antisserrilhado deixa um pixel solto no vão
+        pgm = pagina(carimbo=self.CARIMBO, fio=(60, 40, 380), pontos=((365, 400),))
+        self.assertEqual(comum.faixa_do_carimbo_1doc(*ler(pgm)), (350 + 372) // 2)
+
+
+class Rodape(unittest.TestCase):
+    def test_rodape_de_pagina_sai_do_fim(self):
+        self.assertEqual(comum.sem_rodape_de_pagina("Art. 4º Esta Lei entra em vigor.\n\nPágina 2 de 6\n"),
+                         "Art. 4º Esta Lei entra em vigor.\n\n")
+
+    def test_no_meio_da_pagina_a_linha_fica(self):
+        texto = "Página 1 de 3\nArt. 1º Um.\nArt. 2º Dois.\nArt. 3º Três.\nArt. 4º Quatro."
+        self.assertEqual(comum.sem_rodape_de_pagina(texto), texto)
+
+
+class TimbreSemFio(unittest.TestCase):
+    """O timbre digitalizado de 2019, sem fio: o brasão, que o OCR lê como "CABERI", e três linhas de nome."""
+
+    TIMBRE = "CABERI\nEstado da Paraíba\nPrefeitura Municipal de João Pessoa\nGabinete do Prefeito\n"
+    LEI = "LEI ORDINÁRIA N° 13.900, 30 DE DEZEMBRO DE 2019.\nDENOMINA DE RUA LIONS CLUBE\nArt. 1º Fica denominada"
+
+    CHAVES = {"estadodaparaiba", "prefeituramunicipaldejoaopessoa", "gabinetedoprefeito"}
+
+    def test_timbre_antes_da_epigrafe_sai(self):
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(self.TIMBRE + self.LEI), (self.LEI, self.CHAVES))
+
+    def test_outra_coisa_antes_da_epigrafe_fica(self):
+        texto = self.TIMBRE + "Projeto de autoria do Vereador Fulano de Tal, aprovado em sessão\n" + self.LEI
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(texto), (texto, set()))
+        # linha curta com dispositivo não é ruído do brasão
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe("ANEXO I\n" + self.LEI), ("ANEXO I\n" + self.LEI, set()))
+
+    def test_sem_epigrafe_no_comeco_fica(self):
+        texto = self.TIMBRE + "\n".join(f"linha {k} do texto corrido da página" for k in range(8)) + "\n" + self.LEI
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(texto), (texto, set()))
+        self.assertEqual(comum.sem_timbre_antes_da_epigrafe(self.LEI), (self.LEI, set()))
+
+    def test_timbre_da_primeira_pagina_sai_do_topo_das_outras(self):
+        pagina = "INTREPIDA & ORIGIND\nEstado da Paraiba\nPrefeitura Municipal de João Pessoa\nGabinete do Prefeito\n"
+        self.assertEqual(comum.sem_timbre_repetido(pagina + "III - A lei que estabelecer a revisão geral", self.CHAVES),
+                         "III - A lei que estabelecer a revisão geral")
+        # o título curto logo abaixo do timbre fica
+        self.assertEqual(comum.sem_timbre_repetido(pagina + "CAPÍTULO II\nArt. 10. Texto.", self.CHAVES),
+                         "CAPÍTULO II\nArt. 10. Texto.")
+
+    def test_tabela_de_orgaos_abaixo_do_timbre_fica(self):
+        tabela = "ÓRGÃO\nGabinete do Prefeito\nSecretaria da Fazenda"
+        self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + tabela, self.CHAVES), tabela)
+        tabela = "Gabinete do Prefeito\nSecretaria da Fazenda"
+        self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + tabela, self.CHAVES), tabela)
+        # o OCR pulou o "Gabinete do Prefeito" do timbre: o da tabela, depois do "ÓRGÃO", não é timbre
+        tabela = "ÓRGÃO\nGabinete do Prefeito\nSecretaria da Fazenda"
+        timbre = "Estado da Paraíba\nPrefeitura Municipal de João Pessoa\n"
+        self.assertEqual(comum.sem_timbre_repetido(timbre + tabela, self.CHAVES), tabela)
+
+    def test_pagina_sem_timbre_fica(self):
+        for texto in ("do Município.\nArt. 5º Esta Lei entra em vigor.",
+                      "Art. 3º O Gabinete do Prefeito\nGabinete do Prefeito\nArt. 4º"):
+            self.assertEqual(comum.sem_timbre_repetido(texto, self.CHAVES), texto)
+        self.assertEqual(comum.sem_timbre_repetido(self.TIMBRE + self.LEI, set()), self.TIMBRE + self.LEI)
+
+
+class CarimboNoOCR(unittest.TestCase):
+    def test_pedacos_do_carimbo_lidos_pelo_ocr(self):
+        for pedaco in ("a validade das assinaturas, acesse https://joaopessoa.", "1doc.com.br/verif",
+                       "Assinado por 1 pessoa: CÍCERO DE LUCENA FILHO", "Para verificar a validade"):
+            self.assertTrue(comum.CARIMBO_1DOC_OCR.search(pedaco), pedaco)
+
+    def test_texto_de_lei_nao_e_carimbo(self):
+        for texto in ("realizará fiscalização periódica para verificação do cumprimento",
+                      "CÍCERO DE LUCENA FILHO\nPrefeito", "Verificando-se a vacância do cargo de Prefeito"):
+            self.assertFalse(comum.CARIMBO_1DOC_OCR.search(texto), texto)
+
+
+class OcrPdfRecortado(unittest.TestCase):
+    """A ordem do recorte, com o pdftoppm e o OCR trocados por imagens sintéticas e textos prontos."""
+
+    def rodar(self, pgm, ocr, carimbo_1doc=True, timbre=True, paginas=1):
+        """`ocr`: o texto de cada recorte, pelo nome ("p2") ou pela primeira letra ("t", timbre; "p", página)."""
+        pedidos = []
+        with tempfile.TemporaryDirectory() as tmp:
+            arquivo = os.path.join(tmp, "g.pgm")
+            with open(arquivo, "wb") as f:
+                f.write(pgm)
+
+            def imagem(pdf, n, pasta, nome, *args):
+                pedidos.append((nome, args))
+                return arquivo if nome.startswith("g") else nome
+
+            with patch.object(comum, "numero_de_paginas", return_value=paginas), \
+                    patch.object(comum, "_pagina_em_imagem", side_effect=imagem), \
+                    patch.object(comum, "_ocr_de_png", side_effect=lambda png: ocr[png] if png in ocr else ocr[png[0]]):
+                return comum.ocr_pdf_recortado(b"%PDF-1.4", carimbo_1doc=carimbo_1doc, timbre=timbre), pedidos
+
+    @staticmethod
+    def recorte(pedidos, nome):
+        args = next(a for n, a in pedidos if n == nome)
+        return {k: int(args[args.index(k) + 1]) for k in ("-x", "-y", "-W", "-H")}
+
+    def test_le_abaixo_do_timbre_e_a_esquerda_do_carimbo(self):
+        pgm = pagina(carimbo=FaixaDoCarimbo1Doc.CARIMBO, fio=(60, 40, 380))
+        ocr = {"t": "INTREPIDA & ORIGIND\nPREFEITURA DE JOÃO PESSOA\nGabinete do Prefeito\n",
+               "p": "Art. 1º Fica autorizado.\nPágina 1 de 3\n"}
+        (texto, motivo), pedidos = self.rodar(pgm, ocr)
+        self.assertEqual((texto, motivo), ("Art. 1º Fica autorizado.", None))
+        self.assertEqual(self.recorte(pedidos, "p1"), {"-x": 0, "-y": 63 * 3, "-W": 361 * 3, "-H": (600 - 63) * 3})
+        self.assertEqual(self.recorte(pedidos, "t1"), {"-x": 0, "-y": 0, "-W": 361 * 3, "-H": 62 * 3})
+
+    def test_acima_do_fio_com_dispositivo_nao_e_timbre(self):
+        # o fio de cima de uma tabela, com o título do anexo acima dele, não é timbre: a página é lida inteira
+        pgm = pagina(fio=(60, 40, 380))
+        ocr = {"t": "ANEXO I\nPREFEITURA DE JOÃO PESSOA\n", "p": "ANEXO I\nQuadro de dotações\n"}
+        (texto, motivo), pedidos = self.rodar(pgm, ocr, carimbo_1doc=False)
+        self.assertEqual(texto, "ANEXO I\nQuadro de dotações")
+        self.assertEqual(self.recorte(pedidos, "p1")["-y"], 0)
+        self.assertEqual(self.recorte(pedidos, "p1")["-W"], 400 * 3)
+
+    def test_timbre_sem_fio_sai_da_primeira_pagina_e_das_outras(self):
+        pgm = pagina()
+        timbre = "CABERI\nEstado da Paraíba\nPrefeitura Municipal de João Pessoa\nGabinete do Prefeito\n"
+        ocr = {"p1": timbre + "LEI ORDINÁRIA N° 13.900, 30 DE DEZEMBRO DE 2019.\nArt. 1º Fica denominada.\n",
+               "p2": "INTREPIDA & ORIGIND\n" + timbre.split("\n", 1)[1] + "Art. 2º O Poder Executivo.\n"}
+        (texto, motivo), _ = self.rodar(pgm, ocr, carimbo_1doc=False, paginas=2)
+        self.assertEqual((texto, motivo), ("LEI ORDINÁRIA N° 13.900, 30 DE DEZEMBRO DE 2019.\nArt. 1º Fica denominada.\f"
+                                           "Art. 2º O Poder Executivo.", None))
+
+    def test_corpo_que_encosta_no_carimbo_recusa(self):
+        pgm = pagina(corpo=(40, 369), carimbo=FaixaDoCarimbo1Doc.CARIMBO)
+        (texto, motivo), _ = self.rodar(pgm, {}, timbre=False)
+        self.assertIsNone(texto)
+        self.assertIn("encosta na faixa do carimbo 1Doc na página 1", motivo)
+
+    def test_sobra_do_carimbo_no_texto_recusa(self):
+        pgm = pagina(carimbo=FaixaDoCarimbo1Doc.CARIMBO)
+        (texto, motivo), _ = self.rodar(pgm, {"p": "Art. 1º Fica autorizado.\nvalidade das assinaturas\n"}, timbre=False)
+        self.assertIsNone(texto)
+        self.assertIn("sobrou parte do carimbo", motivo)
+
+
+class DocumentoParaMd(unittest.TestCase):
+    """O recorte só entra no PDF lido por OCR; o do carimbo, só quando o OCR da página inteira leu o carimbo."""
+
+    CORPO = "Art. 1º Fica o Poder Executivo autorizado a abrir crédito especial no orçamento vigente do Município.\n"
+
+    def converter(self, ocr_inteiro, **opcoes):
+        chamadas = []
+
+        def recortado(bruto, carimbo_1doc=False, timbre=False):
+            chamadas.append({"carimbo_1doc": carimbo_1doc, "timbre": timbre})
+            return self.CORPO, None
+
+        with patch.object(comum, "extrair_texto", return_value=(None, "")), \
+                patch.object(comum, "ocr_pdf_detalhado", return_value=(ocr_inteiro, "pagina")), \
+                patch.object(comum, "ocr_pdf_recortado", side_effect=recortado):
+            corpo, motivo = comum.documento_para_md(b"%PDF-1.4 sem texto", "https://x/a.pdf", **opcoes)
+        return corpo, motivo, chamadas
+
+    def test_carimbo_lido_pelo_ocr_liga_o_recorte(self):
+        corpo, motivo, chamadas = self.converter(self.CORPO + "a validade das assinaturas, acesse", carimbo_1doc=True)
+        self.assertIsNone(motivo)
+        self.assertEqual(chamadas, [{"carimbo_1doc": True, "timbre": False}])
+        self.assertTrue(corpo.startswith(comum.AVISO_OCR) and "assinaturas" not in corpo)
+
+    def test_sem_carimbo_no_ocr_so_o_timbre(self):
+        _, _, chamadas = self.converter(self.CORPO, carimbo_1doc=True, timbre=True)
+        self.assertEqual(chamadas, [{"carimbo_1doc": False, "timbre": True}])
+
+    def test_sem_opcao_nada_muda(self):
+        corpo, motivo, chamadas = self.converter(self.CORPO + "a validade das assinaturas")
+        self.assertEqual((chamadas, motivo), ([], None))
+        self.assertIn("assinaturas", corpo)
+
+    def test_recusa_do_recorte_recusa_o_documento(self):
+        with patch.object(comum, "extrair_texto", return_value=(None, "")), \
+                patch.object(comum, "ocr_pdf_detalhado", return_value=(self.CORPO + "1doc.com.br/verif", "pagina")), \
+                patch.object(comum, "ocr_pdf_recortado", return_value=(None, "o corpo encosta na faixa")):
+            self.assertEqual(comum.documento_para_md(b"%PDF-1.4", "https://x/a.pdf", carimbo_1doc=True),
+                             (None, "o corpo encosta na faixa"))
+
+
+class SaplJoaoPessoa(unittest.TestCase):
+    """O coletor do SAPL liga os dois recortes para João Pessoa e os passa até o documento_para_md."""
+
+    def test_joao_pessoa_tem_carimbo_e_timbre(self):
+        import baixar_organicas_sapl as b
+        self.assertIn("sapl.joaopessoa.pb.leg.br", b.HOSTS_CARIMBO_1DOC & b.HOSTS_TIMBRE_COM_FIO)
+
+    def test_corpo_de_fonte_passa_o_timbre(self):
+        import baixar_organicas_sapl as b
+        with patch.object(b, "documento_para_md", return_value=("corpo", None)) as conversao:
+            b.corpo_de_fonte(b"%PDF-1.4", "https://x/a.pdf", carimbo_1doc=True, timbre=True)
+        self.assertEqual(conversao.call_args.kwargs, {"colunas": False, "carimbo_1doc": True, "timbre": True})
+
+    def test_executar_liga_o_timbre_pelo_host(self):
+        import ast
+        import baixar_organicas_sapl as b
+        with open(b.__file__, encoding="utf-8") as f:
+            arvore = ast.parse(f.read())
+        executar = next(n for n in arvore.body if isinstance(n, ast.FunctionDef) and n.name == "executar")
+        chamadas = [n for n in ast.walk(executar) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "corpo_de_fonte"]
+        self.assertEqual(len(chamadas), 1)
+        opcoes = {k.arg: ast.unparse(k.value) for k in chamadas[0].keywords}
+        self.assertEqual(opcoes.get("timbre"), "host in HOSTS_TIMBRE_COM_FIO")
+        self.assertEqual(opcoes.get("carimbo_1doc"), "host in HOSTS_CARIMBO_1DOC")
+
+
+if __name__ == "__main__":
+    unittest.main()

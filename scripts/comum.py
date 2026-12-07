@@ -753,12 +753,196 @@ def texto_pdf_sem_carimbo_1doc(pdf):
     return texto, None
 
 
-def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas=False, carimbo_1doc=False):
+# PDF sem camada de texto com o carimbo 1Doc: em João Pessoa, o ato sai do 1Doc impresso pelo "Microsoft: Print To
+# PDF", que desenha o texto como contorno, e só o OCR o lê. Lida a página inteira, as duas linhas verticais do carimbo
+# entram no meio dos parágrafos ("Realocação de CÍCERO DE LUCENA FILHO Dotações Orçamentárias"), em pedaços que o
+# OCR lê cada vez de um jeito ("a validade das assinaturas, acesse https://joaopessoa.", "1doc.com.br/verif"); o
+# CARIMBO_1DOC, feito para a camada de texto, não os reconhece todos.
+CARIMBO_1DOC_OCR = re.compile(CARIMBO_1DOC.pattern + r"|(?i:validade das assinaturas|verificar a validade|"
+                              r"1\s?doc\.com|assinado por \d+ pessoas?\b)")
+# o que fica acima do fio do timbre só sai quando o OCR dele é o de um timbre, sem nada de dispositivo
+TIMBRE_OCR = re.compile(r"(?i)prefeitura|c[âa]mara|gabinete|estado d[ae]|munic[íi]pio|secretaria")
+DISPOSITIVO_OCR = re.compile(r"(?i)\bart\b|§|\banexo\b|\blei\b|\bdecreto\b|\btabela\b|\bquadro\b|\bresolu")
+RODAPE_PAGINA = re.compile(r"(?i)^\s*p[áa]gina\s*\d+\s*(?:de|/)\s*\d+\s*$")
+# tinta: pixel cinza abaixo de 160, marcado "1"; papel, "0"
+_TINTA = bytes(49 if v < 160 else 48 for v in range(256))
+
+
+def _maior_corrida_de_tinta(linha):
+    return max(map(len, linha.translate(_TINTA).split(b"0")))
+
+
+def fio_do_timbre(largura, altura, pixels, ate=0.25, minimo=0.5):
+    """y (pixels da imagem) da última linha do fio horizontal que fecha o timbre: a primeira linha, no quarto de cima
+    da página, com tinta corrida em `minimo` da largura ou mais. Texto não faz corrida assim: há papel entre as
+    letras. None sem fio."""
+    for y in range(int(altura * ate)):
+        if _maior_corrida_de_tinta(pixels[y * largura:(y + 1) * largura]) >= largura * minimo:
+            while y + 1 < altura and _maior_corrida_de_tinta(pixels[(y + 1) * largura:(y + 2) * largura]) >= largura * minimo:
+                y += 1
+            return y
+    return None
+
+
+def faixa_do_carimbo_1doc(largura, altura, pixels, y0=0, ruido=2):
+    """x (pixels da imagem) onde cortar a página à esquerda da faixa vertical do carimbo 1Doc, na margem direita: o
+    meio do vão entre o corpo e a faixa. Conta a tinta por coluna no quarto direito da página, de `y0` para baixo,
+    sem as linhas de fio horizontal (do timbre ou de tabela), e sem as colunas com até `ruido` pixels de tinta
+    (antisserrilhado, sujeira). None sem tinta a partir de 92% da largura. ValueError quando o corpo encosta na
+    faixa: sem vão de 1% da largura entre os dois, ou faixa que começa antes de 85% da largura ou passa de 10% dela."""
+    inicio = int(largura * 0.75)
+    tinta = [0] * (largura - inicio)
+    for y in range(y0, altura):
+        marcada = pixels[y * largura + inicio:(y + 1) * largura].translate(_TINTA)
+        if max(map(len, marcada.split(b"0"))) >= largura * 0.08:
+            continue
+        for i, v in enumerate(marcada):
+            if v == 49:
+                tinta[i] += 1
+    colunas = [inicio + i for i, n in enumerate(tinta) if n > ruido]
+    if not colunas or colunas[-1] < largura * 0.92:
+        return None
+    vao = max(3, int(largura * 0.01))
+    blocos = []
+    for x in colunas:
+        if blocos and x - blocos[-1][1] <= vao:
+            blocos[-1][1] = x
+        else:
+            blocos.append([x, x])
+    x0, x1 = blocos[-1]
+    if x0 < largura * 0.85 or x1 - x0 > largura * 0.10:
+        raise ValueError("o corpo encosta na faixa do carimbo 1Doc")
+    corpo = blocos[-2][1] if len(blocos) > 1 else inicio
+    return (corpo + x0) // 2
+
+
+def _ruido_do_brasao(ln):
+    """Linha de até 3 palavras e 25 caracteres, sem dispositivo: o que o OCR tira do brasão ("CABERI")."""
+    return len(ln) <= 25 and len(ln.split()) <= 3 and not DISPOSITIVO_OCR.search(ln)
+
+
+def _chave_do_timbre(ln):
+    return normalizar_chave(ln).replace(" ", "")
+
+
+def sem_timbre_antes_da_epigrafe(texto):
+    """Tira, da primeira página lida pelo OCR, o timbre sem fio que vem antes da epígrafe: as linhas com o nome da
+    prefeitura ou da câmara (TIMBRE_OCR) e o ruído do brasão ("CABERI", "INTREPIDA & ORIGIND"). Só quando a epígrafe
+    está nas 8 primeiras linhas com texto e tudo antes dela é timbre, sem nada de dispositivo; senão o texto fica como
+    está. Devolve o texto e as chaves das linhas de nome tiradas, que sem_timbre_repetido tira das outras páginas."""
+    linhas = texto.split("\n")
+    cheias = [i for i, ln in enumerate(linhas) if ln.strip()]
+    for k, i in enumerate(cheias[:8]):
+        if EPIGRAFE_LINHA.match(linhas[i].strip()):
+            antes = [linhas[j].strip() for j in cheias[:k]]
+            if antes and all((TIMBRE_OCR.search(ln) and not DISPOSITIVO_OCR.search(ln)) or _ruido_do_brasao(ln) for ln in antes):
+                return "\n".join(linhas[i:]), {_chave_do_timbre(ln) for ln in antes if TIMBRE_OCR.search(ln)}
+            break
+    return texto, set()
+
+
+def sem_timbre_repetido(texto, chaves):
+    """Tira do topo de uma página seguinte o timbre que sem_timbre_antes_da_epigrafe achou na primeira: nas 6 primeiras
+    linhas com texto, o ruído do brasão e, depois dele, as linhas cujas chaves estão em `chaves`, cada uma uma vez. A
+    primeira outra linha fecha o timbre: a tabela de órgãos de um anexo que repete "Gabinete do Prefeito" logo abaixo
+    dele fica. Sem isso, o timbre da página 2 ficaria no texto: o texto_pdf_para_md só tira a linha de borda que se
+    repete em mais da metade das páginas, e a da primeira já saiu."""
+    linhas = texto.split("\n")
+    restantes, ultima = set(chaves), None
+    for i in [i for i, ln in enumerate(linhas) if ln.strip()][:6]:
+        ln = linhas[i].strip()
+        if _chave_do_timbre(ln) in restantes:
+            restantes.discard(_chave_do_timbre(ln))
+            ultima = i
+        elif not (ultima is None and _ruido_do_brasao(ln)):
+            break
+    return texto if ultima is None else "\n".join(linhas[ultima + 1:])
+
+
+def sem_rodape_de_pagina(texto):
+    """Tira o rodapé "Página 2 de 6" das três últimas linhas com texto da página lida pelo OCR."""
+    linhas = texto.split("\n")
+    finais = [i for i, ln in enumerate(linhas) if ln.strip()][-3:]
+    return "\n".join(ln for i, ln in enumerate(linhas) if not (i in finais and RODAPE_PAGINA.match(ln)))
+
+
+def _ocr_de_png(png):
+    """Texto do OCR de uma imagem PNG: o Vision (scripts/bin/ocr) ou, sem ele, o Tesseract em português."""
+    if os.path.exists(OCR_BIN):
+        return subprocess.run([OCR_BIN, png], capture_output=True, timeout=600).stdout.decode("utf-8", "replace")
+    tesseract = shutil.which("tesseract")
+    if not tesseract:
+        return ""
+    r = subprocess.run([tesseract, png, "stdout", "-l", "por", "--oem", "1", "--psm", "3"], capture_output=True,
+                       timeout=300, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+    return r.stdout.decode("utf-8", "replace")
+
+
+def _pagina_em_imagem(pdf, n, tmp, nome, *args):
+    """Caminho da página n renderizada pelo pdftoppm (um arquivo só, sem número de página no nome), ou None."""
+    raiz = os.path.join(tmp, nome)
+    r = subprocess.run(["pdftoppm", *args, "-singlefile", "-f", str(n), "-l", str(n), pdf, raiz], capture_output=True, timeout=600)
+    feitos = [os.path.join(tmp, f) for f in os.listdir(tmp) if f in (nome + ".png", nome + ".pgm")]
+    return feitos[0] if r.returncode == 0 and feitos else None
+
+
+def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
+    """OCR do PDF sem camada de texto página a página, a 300 dpi, cada página recortada pelo que se vê nela a 100 dpi:
+    com `carimbo_1doc`, à esquerda da faixa vertical do carimbo 1Doc (faixa_do_carimbo_1doc); com `timbre`, abaixo do
+    fio que fecha o timbre no topo (fio_do_timbre), quando o OCR do que fica acima dele é o de um timbre; e sem o timbre
+    sem fio que vem antes da epígrafe na primeira página (sem_timbre_antes_da_epigrafe) e no topo das outras
+    (sem_timbre_repetido). O rodapé "Página N de M" sai de cada página. (texto, None), páginas separadas por \\f;
+    (None, motivo) quando o corpo
+    encosta na faixa do carimbo, quando uma página não renderiza ou quando sobra pedaço do carimbo no texto."""
+    paginas, timbre_lido = [], set()
+    with _ocr_vagas, tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, "a.pdf")
+        with open(pdf, "wb") as f:
+            f.write(bruto)
+        for n in range(1, numero_de_paginas(pdf) + 1):
+            pgm = _pagina_em_imagem(pdf, n, tmp, f"g{n}", "-gray", "-r", "100")
+            if not pgm:
+                return None, f"a página {n} do PDF não renderizou; conferir o arquivo"
+            with open(pgm, "rb") as f:
+                largura, altura, pixels = ler_pgm(f.read())
+            fio = fio_do_timbre(largura, altura, pixels) if timbre else None
+            corte = largura
+            if carimbo_1doc:
+                try:
+                    corte = faixa_do_carimbo_1doc(largura, altura, pixels, 0 if fio is None else fio + 1) or largura
+                except ValueError as e:
+                    return None, f"{e} na página {n}; conferir o recorte da margem"
+
+            def ler(nome, y, h):
+                png = _pagina_em_imagem(pdf, n, tmp, nome, "-png", "-r", "300", "-x", "0", "-y", str(y * 3),
+                                        "-W", str(corte * 3), "-H", str(h * 3))
+                return _ocr_de_png(png) if png else ""
+            topo = 0
+            if fio is not None:
+                cabeca = ler(f"t{n}", 0, fio + 1)
+                if TIMBRE_OCR.search(cabeca) and not DISPOSITIVO_OCR.search(cabeca):
+                    topo = fio + 2
+            pagina = sem_rodape_de_pagina(ler(f"p{n}", topo, altura - topo))
+            if timbre and n == 1:
+                pagina, timbre_lido = sem_timbre_antes_da_epigrafe(pagina)
+            elif timbre and timbre_lido:
+                pagina = sem_timbre_repetido(pagina, timbre_lido)
+            paginas.append(pagina.rstrip("\n"))
+    texto = "\f".join(paginas)
+    if CARIMBO_1DOC_OCR.search(texto):
+        return None, "sobrou parte do carimbo de assinatura 1Doc no OCR; conferir o recorte da margem"
+    return texto, None
+
+
+def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas=False, carimbo_1doc=False,
+                      timbre=False):
     """Converte um documento baixado (HTML, PDF, DOC...) em Markdown. Retorna (corpo, None) ou (None, motivo).
 
     `colunas` liga, só no OCR de PDF escaneado, a leitura por coluna das páginas em duas colunas (detectar_colunas).
     `carimbo_1doc` lê o PDF que traz o carimbo de assinatura da plataforma 1Doc recortado à esquerda dele
-    (texto_pdf_sem_carimbo_1doc) e recusa o documento em que o recorte não é seguro."""
+    (texto_pdf_sem_carimbo_1doc; no PDF sem camada de texto, ocr_pdf_recortado) e recusa o documento em que o recorte
+    não é seguro. `timbre`, no PDF sem camada de texto, lê cada página abaixo do fio que fecha o timbre
+    (ocr_pdf_recortado)."""
     if b"\0" in bruto[:4096] and not (imagem_bruta(bruto) or bruto.startswith(
             (b"%PDF", b"\xd0\xcf\x11\xe0", b"PK", b"\xff\xfe", b"\xfe\xff"))):
         return None, "formato binário não reconhecido; arquivo oficial possivelmente corrompido"
@@ -774,6 +958,12 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
             texto_ocr, modo = ocr_pdf_detalhado(bruto, colunas)
             if len(re.sub(r"\W", "", texto_ocr)) > len(re.sub(r"\W", "", texto)):
                 texto, aviso = texto_ocr, (AVISO_OCR_COLUNAS if modo == "colunas" else AVISO_OCR)
+                # o carimbo só é recortado quando o OCR da página inteira o leu: margem direita sem ele fica
+                recortar_carimbo = carimbo_1doc and bool(CARIMBO_1DOC_OCR.search(texto))
+                if modo == "pagina" and (recortar_carimbo or timbre):
+                    texto, motivo = ocr_pdf_recortado(bruto, carimbo_1doc=recortar_carimbo, timbre=timbre)
+                    if motivo:
+                        return None, motivo
         if carimbo_1doc and bruto[:4] == b"%PDF" and CARIMBO_1DOC.search(texto):
             with tempfile.TemporaryDirectory() as tmp:
                 pdf = os.path.join(tmp, "a.pdf")

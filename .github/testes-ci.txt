@@ -136,4 +136,5 @@ estados/test_word_fiel.py
 test_carimbo_1doc.py
 test_transcricao_manaus.py
 test_legibilidade_ocr.py
+test_recorte_ocr.py
 test_indice_promulgacoes.py
