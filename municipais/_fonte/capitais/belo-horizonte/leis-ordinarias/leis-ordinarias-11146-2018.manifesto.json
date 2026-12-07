@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11146",
+  "data": "2018-12-26",
+  "data_publicacao": "2018-12-27",
+  "titulo": "Lei nº 11.146, de 26 de dezembro de 2018",
+  "slug": "leis-ordinarias-11146-2018",
+  "arquivo_sil": "lei11146.doc",
+  "ementa_sil": "Dispõe sobre a revisão do Plano Plurianual de Ação Governamental - PPAG 2018-2021, para o período 2019-2021.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11146/2018",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7667c5d0dc0167ef5a4bcc00d9",
+  "sil_id_doc_da_norma": "2c907f7667c5d0dc0167ef5a4bcc00d9",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2018/leis-ordinarias-11146-2018.md",
+  "sha256": "1d0b91589d47a04a6219468546f759ae7c6bb66066f7d4e9909d3c5892349842",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11146-2018.doc",
+  "sha256_fonte": "cb55c3e113cbaa23775a21ed8e5937a6bb0b13ac6eb222d1faff786fd6b36054",
+  "sha256_corpo": "eaeaea8ddcf48d6cdfc8d9f294e203d9d1189549b448b8a7cf6474adc958fa73",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:20:57.080560",
+  "anexos": [
+    {
+      "nome": "Anexo PPAG - Revisão 2019-2021.pdf",
+      "sil_id_doc_da_norma": "2c907f7669ed4b0b016a08885e9b0042",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7669ed4b0b016a08885e9b0042",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-ppag-revisao-2019-2021.pdf",
+      "sha256_fonte": "9421436457994b25cf74a3152e2d8134a44090c99ef15118a21aa1f5ac1a2d80",
+      "bytes": 4178951
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
