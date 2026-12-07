@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, yaml_str
+from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, yaml_str
 from robots_txt import RedeConformeRobots
 from granularidade_sapl import EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, numero_base
 
@@ -1055,6 +1055,9 @@ if __name__ == "__main__":
     if a.catalogo_sigi:
         catalogo_sigi(a.rps)
         raise SystemExit(0)
+    if not ocr_disponivel():
+        ap.error("sem motor de OCR: falta o scripts/bin/ocr (o Vision do macOS, binário local fora do Git; numa worktree, "
+                 "um link para o da main) e o Tesseract com o pdftoppm. Sem ele, todo PDF escaneado sairia como ilegível")
     registro_path = RAIZ / "_indice/organicas-sapl/municipios.json"
     fontes = list(FONTES)
     if registro_path.exists():

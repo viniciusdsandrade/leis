@@ -113,5 +113,30 @@ class TravaEmTodoHost(unittest.TestCase):
         self.assertEqual(condicoes, ["corpo.startswith(AVISO_OCR_INICIO)"])
 
 
+class MotorDeOCR(unittest.TestCase):
+    """Sem o Vision nem o Tesseract, o PDF escaneado saía como ilegível, em silêncio: a worktree do piloto de João
+    Pessoa não tinha o link para o scripts/bin/ocr, em 7/12/2026."""
+
+    def test_sem_vision_nem_tesseract_nao_ha_motor(self):
+        import comum
+        with patch.object(comum, "OCR_BIN", "/nao/existe/ocr"):
+            with patch.object(comum.shutil, "which", return_value=None):
+                self.assertFalse(comum.ocr_disponivel())
+            with patch.object(comum.shutil, "which", side_effect=lambda programa: "/usr/bin/" + programa):
+                self.assertTrue(comum.ocr_disponivel())
+
+    def test_a_coleta_recusa_comecar_sem_motor(self):
+        import subprocess
+        scripts = Path(b.__file__).resolve().parent
+        codigo = ("import runpy, sys; sys.path.insert(0, %r); import comum; comum.OCR_BIN = '/nao/existe/ocr'; "
+                  "sys.argv = ['baixar_organicas_sapl.py', '--descobrir', 'sapl.exemplo.leg.br']; "
+                  "runpy.run_path(%r, run_name='__main__')") % (str(scripts), str(scripts / "baixar_organicas_sapl.py"))
+        with tempfile.TemporaryDirectory() as vazio:  # PATH vazio: nem tesseract nem pdftoppm
+            r = subprocess.run([sys.executable, "-I", "-c", codigo], capture_output=True, text=True,
+                               env={"PATH": vazio}, timeout=120)
+        self.assertEqual(r.returncode, 2, r.stderr)
+        self.assertIn("sem motor de OCR", r.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
