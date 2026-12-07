@@ -626,6 +626,12 @@ def tipo_selecionado(descricao, modo, categorias):
     return modo == "legislacao" or cat[0] in ("lei-organica", "emendas-lei-organica")
 
 
+def tipos_da_coleta(tipos_reais, modo, categorias, siglas=()):
+    """Os tipos do SAPL que a coleta pede: os municipais com categoria canônica e, se dadas, só as siglas pedidas."""
+    return [t for t in tipos_reais if tipo_selecionado(t["descricao"], modo, categorias)
+            and (not siglas or t["sigla"] in siglas)]
+
+
 def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, siglas=(), categorias=None, ano_minimo=0):
     ibge = json.loads((RAIZ / "_indice/ibge-municipios.json").read_text())
     registro_path = RAIZ / "_indice/organicas-sapl/municipios.json"
@@ -664,17 +670,15 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
             registro[str(codigo)]["fontes"].setdefault(host, {"identidade": f"https://{host}/api/base/casalegislativa/",
                                                   "estado": "índice em processamento"})
             salvar_registro(registro_path, registro, codigo, host)
-            tipos = []
             tipos_reais = []
             page = 1
             while True:
                 d = api(f"norma/tiponormajuridica/?page_size=100&page={page}")
                 tipos_reais.extend(d["results"])
-                tipos += [t for t in d["results"] if tipo_selecionado(t["descricao"], modo, categorias)
-                          and (not siglas or t["sigla"] in siglas)]
                 if not d["pagination"].get("next_page"):
                     break
                 page += 1
+            tipos = tipos_da_coleta(tipos_reais, modo, categorias, siglas)
             excluidos_esfera = [{"id": t["id"], "sigla": t.get("sigla"), "descricao": t["descricao"]}
                                 for t in tipos_reais if not esfera_municipal(t["descricao"])]
             print(host, "tipos municipais", [(t["id"], t.get("sigla"), t["descricao"]) for t in tipos], flush=True)
