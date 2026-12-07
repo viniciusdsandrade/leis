@@ -18,16 +18,16 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 07/12/2026 eram **1.557.690 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 07/12/2026 eram **1.557.715 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 529.969 | 91,8% |
-| 2 | Infralegal e jurisprudência | 892.393 | 38,0% |
+| 2 | Infralegal e jurisprudência | 892.418 | 38,0% |
 | 3 | Direito municipal | 135.328 | 1,2% |
-| | **Total** | **1.557.690** | |
+| | **Total** | **1.557.715** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -223,6 +223,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | RN | Assembleia Legislativa | PDF; leis ordinárias a partir de 1994 e complementares a partir de 1971 |
 | RS | Sistema LEGIS da Assembleia; Constituição no portal do DAL | PDF nas recentes, HTML nas antigas |
 | SC | Legislação SC (ALESC) | texto anotado, com a redação revogada tachada |
+| SE (decretos) | LegisOn, portal de legislação do Governo (PGE-SE) | PDF original de cada decreto; nos escaneados (quase todos até 2013), a camada de OCR que a fonte pôs no PDF, com aviso |
 | SP | ALESP (dados abertos, API e repositório de textos) | texto atualizado quando existe |
 
 | Município ou órgão | Fonte |

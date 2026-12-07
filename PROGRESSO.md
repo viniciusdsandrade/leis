@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 07/12/2026 03:46:44 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 07/12/2026 03:46:56 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.557.690 documentos · 1.402.863 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
+**1.557.715 documentos · 1.402.888 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-892.393 documentos · 756.497 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
+892.418 documentos · 756.522 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-461.116 documentos · 455.855 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
+461.141 documentos · 455.880 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -308,7 +308,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
 | 🟦 | Rio Grande do Sul (RS) | 30.357 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
 | 🟦 | Santa Catarina (SC) | 16.709 | 94.897 | `estaduais/SC/decretos` | Legislação SC, da ALESC |
-| ⬜️ | Sergipe (SE) | 0 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
+| 🟦 | Sergipe (SE) | 25 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
 | ✅ | São Paulo (SP) | 129.180 | 123.919 | `estaduais/SP/decretos` | ALESP (dados abertos) |
 | ⬜️ | Tocantins (TO) | 0 | 7.270 | `estaduais/TO/decretos` | Diário Oficial |
 
