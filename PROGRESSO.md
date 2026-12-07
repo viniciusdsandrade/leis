@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 07/12/2026 01:58:29 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 07/12/2026 02:09:05 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.557.639 documentos · 1.402.812 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
+**1.557.638 documentos · 1.402.811 / ~12.894.880 nas séries com meta (10.9%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -332,15 +332,15 @@ Diários oficiais e portais de órgãos e tribunais.
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-135.329 documentos · 122.348 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+135.328 documentos · 122.347 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 ### Legislação municipal
 
-135.329 documentos · 122.348 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
+135.328 documentos · 122.347 / ~10.332.713 nas séries com meta (1.2%) · 12.981 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Leis orgânicas municipais e suas emendas | 2.364 | 5.571 | `municipais/*/*/lei-organica`, `municipais/*/*/emendas-lei-organica` | diários das associações estaduais de municípios |
+| 🟦 | Leis orgânicas municipais e suas emendas | 2.363 | 5.571 | `municipais/*/*/lei-organica`, `municipais/*/*/emendas-lei-organica` | diários das associações estaduais de municípios |
 | 🟦 | Planos diretores | 11 | 5.571 | `municipais/*/*/plano-diretor` | portais municipais |
 | 🟦 | Códigos tributários municipais | 11 | 5.571 | `municipais/*/*/codigo-tributario` | portais municipais |
 | 🟦 | Códigos de obras, posturas e zoneamento | 11 | 16.000 | `municipais/*/*/codigos` | portais municipais |
