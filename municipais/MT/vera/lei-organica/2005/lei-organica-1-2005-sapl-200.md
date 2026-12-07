@@ -11,15 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vera.mt.leg.br/norma/200"
 fonte_texto: "https://sapl.vera.mt.leg.br/media/sapl/public/normajuridica/2005/200/lei_organica_2005_-_atualizada.doc"
 sha256_fonte: "1166d718f5d9f1002057b1f31de87010bfbccc3618f302a31fcb1f9bdfa7d301"
-sha256_texto: "e790a7abb9a9a0ced850322d2f6b773d94a5222d6de6024dab582c221f27f0c3"
+sha256_texto: "b0f79a51e0719f007805e09af1cd4b2c91912e3645420afc882e1b71e74def0f"
 baixado_em: "2026-10-15"
 ---
 
 # Lei Orgânica Municipal nº 1, de 15 de dezembro de 2005
 
 **SUMÁRIO**
-
-**TOC \\o "1-5"**
 
 **PREÂMBULO** 3
 
@@ -181,7 +179,7 @@ baixado_em: "2026-10-15"
 
 **Parágrafo Único -** Salvo as exceções previstas nesta Lei, é vedado a qualquer dos Poderes delegar atribuições, sendo que, aquele que for investido na função de um deles, não poderá exercer a do outro.
 
-**Art. 6º** - Os bens imóveis do Município poderão ser objetos de doação ou de concessão de uso gratuito, mediante lei específica, quando resultarem de programas sociais ou campanhas de incentivos, bem como, quando destas concessões resultarem em benefícios à comunidade. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2006\\\\Emenda modificativa nº 001.06 LOM.doc"(Redação dada pela Emenda Modificativa nº 001/2006)
+**Art. 6º** - Os bens imóveis do Município poderão ser objetos de doação ou de concessão de uso gratuito, mediante lei específica, quando resultarem de programas sociais ou campanhas de incentivos, bem como, quando destas concessões resultarem em benefícios à comunidade. (Redação dada pela Emenda Modificativa nº 001/2006)
 
 **Parágrafo Único -** A alienação, a título oneroso, de bens imóveis do Município dependerá de autorização prévia da Câmara Municipal e será precedida de concorrência pública, a qual será dispensada quando o adquirente for uma das pessoas jurídicas de direito público interno referidas neste artigo, ou para fins de assentamentos de caráter social.
 
@@ -413,7 +411,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **§ 1º -** Em virtude da verba pública investida, o material gráfico já impresso pela atual gestão deverá ser utilizado; sendo que novas impressões deverão conter apenas o brasão do município.
 
-**§ 2º -** O Poder Executivo Municipal deverá, no prazo de 01 (um) ano adequar as fachadas dos prédios públicos, plotagens de veículos oficiais e uniformes escolares, substituindo símbolos e slogans da gestão pelo brasão do Município. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2017\\\\Emenda Aditiva 002.2017 - LOM.doc"(Artigo incluído pela Emenda Aditiva nº 002/2017)
+**§ 2º -** O Poder Executivo Municipal deverá, no prazo de 01 (um) ano adequar as fachadas dos prédios públicos, plotagens de veículos oficiais e uniformes escolares, substituindo símbolos e slogans da gestão pelo brasão do Município. (Artigo incluído pela Emenda Aditiva nº 002/2017)
 
 ### TÍTULO II Da Organização dos Poderes
 
@@ -473,7 +471,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **Parágrafo Único -** A fixação do valor dos subsídios do Presidente da Mesa e dos Vereadores da Câmara Municipal far-se-á, também, por instrumento análogo ao previsto neste artigo.
 
-**Parágrafo Único -** A fixação do valor dos subsídios do Presidente da Mesa e dos Vereadores da Câmara Municipal far-se-á, através de Resolução. HYPERLINK "D:\\\\001SECRETARIA\\\\11Emendas\\\\2.024\\\\Emenda à Lei Orgânica 001-2024.doc"(Redação dada pela Emenda a LOM nº 001/2024)
+**Parágrafo Único -** A fixação do valor dos subsídios do Presidente da Mesa e dos Vereadores da Câmara Municipal far-se-á, através de Resolução. (Redação dada pela Emenda a LOM nº 001/2024)
 
 **Art. 17 -** Compete privativamente à Câmara Municipal:
 
@@ -491,7 +489,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **VII –** conhecer da renúncia do Prefeito, do Vice-Prefeito e de seus membros;
 
-**VIII –** conceder licença e autorizar o Prefeito e o Vice-Prefeito a ausentar-se do município por mais de 15 (quinze) dias. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2010\\\\Emenda supressiva 001.2010.doc"(Redação dada pela Emenda Supressiva nº 001/2010)
+**VIII –** conceder licença e autorizar o Prefeito e o Vice-Prefeito a ausentar-se do município por mais de 15 (quinze) dias. (Redação dada pela Emenda Supressiva nº 001/2010)
 
 **IX –** criar comissões de inquérito sobre fato determinado e referente à administração pública;
 
@@ -579,13 +577,13 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 ##### Seção IV Das Reuniões
 
-**Art. 24 -** A Câmara Municipal reunir-se-á, anualmente, na sede do Município, independentemente de convocação, de 02 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2007\\\\Emenda modificativa nº 002 LOM.doc"(Redação dada pela Emenda Modificativa nº 002/2007)
+**Art. 24 -** A Câmara Municipal reunir-se-á, anualmente, na sede do Município, independentemente de convocação, de 02 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. (Redação dada pela Emenda Modificativa nº 002/2007)
 
 **§ 1º -** A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias.
 
 **§ 2º -** A Câmara Municipal reunir-se-á, em sessão preparatória, a partir do dia 1º de janeiro, no primeiro ano da legislatura, para posse de seus membros e eleição da Mesa, para mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo.
 
-**§ 2º -** A Câmara Municipal reunir-se-á, em sessão preparatória, no período compreendido entre os dias 20 de dezembro e 01 de janeiro do ano de encerramento e início de Legislatura, em dia e horário a serem definidos pelo Presidente da Casa, em Sessão Solene, para a posse dos seus membros, com efeito do mandato a contar do dia primeiro de janeiro do início da nova Legislatura, e eleição da Mesa, para mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2.022\\\\Emenda a LOM 001.2022.doc"(Redação dada pela Emenda Modificativa nº 001/2022)
+**§ 2º -** A Câmara Municipal reunir-se-á, em sessão preparatória, no período compreendido entre os dias 20 de dezembro e 01 de janeiro do ano de encerramento e início de Legislatura, em dia e horário a serem definidos pelo Presidente da Casa, em Sessão Solene, para a posse dos seus membros, com efeito do mandato a contar do dia primeiro de janeiro do início da nova Legislatura, e eleição da Mesa, para mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo. (Redação dada pela Emenda Modificativa nº 001/2022)
 
 **§ 3º -** No ato da Posse os Vereadores prestarão, na forma regimental, o seguinte compromisso:
 
@@ -791,7 +789,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **Art. 49 -** O Prefeito e o Vice-Prefeito tomarão posse em Sessão da Câmara Municipal, no dia 1º de janeiro do ano subseqüente ao da eleição, prestando individualmente o seguinte compromisso:
 
-**Art. 49 -** O Prefeito e o Vice-Prefeito tomarão posse em Sessão da Câmara Municipal, no período compreendido entre os dias 20 de dezembro e 01 de janeiro do ano de encerramento e início de Legislaturas, em dia e horário a serem definidos pelo Presidente da Casa, em Sessão Solene, prestando individualmente o seguinte compromisso: HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2.022\\\\Emenda a LOM 001.2022.doc"(Redação dada pela Emenda Modificativa nº 001/2022)
+**Art. 49 -** O Prefeito e o Vice-Prefeito tomarão posse em Sessão da Câmara Municipal, no período compreendido entre os dias 20 de dezembro e 01 de janeiro do ano de encerramento e início de Legislaturas, em dia e horário a serem definidos pelo Presidente da Casa, em Sessão Solene, prestando individualmente o seguinte compromisso: (Redação dada pela Emenda Modificativa nº 001/2022)
 
 “***PROMETO CUMPRIR E FAZER CUMPRIR A LEI ORGÂNICA, ÀS LEIS DA UNIÃO, DO ESTADO E DO MUNICÍPIO, EXERCER MEU MANDATO SOB A INSPIRAÇÃO DO PATRIOTISMO, DA LEALDADE, DA HONRA E DO BEM COMUM”.***
 
@@ -849,7 +847,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **VIII –** alienar bens imóveis mediante prévia e expressa autorização legislativa;
 
-**IX –** Enviar à Câmara Municipal o Plano Plurianual até o dia 31 de agosto, o projeto de Lei de Diretrizes Orçamentárias até o dia 20 de setembro e as propostas de Orçamento Anual até o dia 15 de outubro, obedecido o disposto na Lei Complementar nº 101, de 04/05/2000. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2013\\\\Emenda modificativa 001.2013.docx"(Redação dada pela Emenda Modificativa nº 001/2013)
+**IX –** Enviar à Câmara Municipal o Plano Plurianual até o dia 31 de agosto, o projeto de Lei de Diretrizes Orçamentárias até o dia 20 de setembro e as propostas de Orçamento Anual até o dia 15 de outubro, obedecido o disposto na Lei Complementar nº 101, de 04/05/2000. (Redação dada pela Emenda Modificativa nº 001/2013)
 
 **X –** superintender a arrecadação de tributos e de preços dos serviços públicos;
 
@@ -869,7 +867,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **XVIII –** solicitar o auxílio dos órgãos de segurança para o cumprimento dos seus atos;
 
-**XIX –** encaminhar a Câmara Municipal, até o trigésimo dia do mês subsequente, o balancete financeiro do mês anterior acompanhado dos balancetes analíticos da receita e da despesa, bem como, dos contratos e convênios firmados, planos de trabalho das obras quando houver, relativos à administração pública direta e indireta. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2014\\\\Projeto de Emenda a LOM.docx"(Redação dada pela Emenda Modificativa 2014)
+**XIX –** encaminhar a Câmara Municipal, até o trigésimo dia do mês subsequente, o balancete financeiro do mês anterior acompanhado dos balancetes analíticos da receita e da despesa, bem como, dos contratos e convênios firmados, planos de trabalho das obras quando houver, relativos à administração pública direta e indireta. (Redação dada pela Emenda Modificativa 2014)
 
 **XX –** prestar à Câmara as informações requeridas e enviar-lhe os documentos solicitados, no prazo de 15 (quinze) dias.
 
@@ -1033,7 +1031,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **XI –** a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes do Município, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal;
 
-**XII – *os vencimentos dos cargos do Poder Legislativo não poderão ser superiores aos pagos pelo Executivo.*** HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2013\\\\Emenda Supressiva a LOM.docx"(Revogado pela Emenda Supressiva nº 001/2013)
+**XII – *os vencimentos dos cargos do Poder Legislativo não poderão ser superiores aos pagos pelo Executivo.*** (Revogado pela Emenda Supressiva nº 001/2013)
 
 **XIII –** é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;
 
@@ -1167,7 +1165,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **§ 13 -** O servidor de que trata este artigo que tenha completado as exigências para aposentadoria voluntária estabelecidas no inciso III, “a”, do “*caput*” e que opte por permanecer em atividade fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória contidas no inciso II do *“caput”.*
 
-**Art. 64.** O servidor público do Município de Vera dos poderes executivo e legislativo será aposentado em conformidade com as regras estabelecida pela lei do Regime Próprio de Previdência Social do Município de Vera-MT. HYPERLINK "\\\\\\\\servidornovo\\\\d\\\\Publico\\\\001SECRETARIA\\\\11Emendas\\\\2.026\\\\Emenda à Lei Orgânica 001-2026.doc"(Redação dada pela Emenda à LOM nº 001/2026)
+**Art. 64.** O servidor público do Município de Vera dos poderes executivo e legislativo será aposentado em conformidade com as regras estabelecida pela lei do Regime Próprio de Previdência Social do Município de Vera-MT. (Redação dada pela Emenda à LOM nº 001/2026)
 
 **Art. 65 -** São estáveis após 3 (três) anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
@@ -1183,13 +1181,13 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **§ 3º -** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.
 
-**§ 4º -** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade, que deverá ser composta por no mínimo 03 (três) e no máximo 05 (cinco) membros que sejam efetivos, lotados na mesma secretaria e unidade de trabalho em que o servidor está alocado. HYPERLINK "Z:\\\\001SECRETARIA\\\\11Emendas\\\\2.023\\\\Emenda à Lei Orgânica 002-2023.doc"(Redação dada pela Emenda Modificativa nº 002/2023)
+**§ 4º -** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade, que deverá ser composta por no mínimo 03 (três) e no máximo 05 (cinco) membros que sejam efetivos, lotados na mesma secretaria e unidade de trabalho em que o servidor está alocado. (Redação dada pela Emenda Modificativa nº 002/2023)
 
 **Art. 66 -** É vedada a interferência e a intervenção do Poder Público Municipal na organização sindical.
 
-**Art. 67.** Ao servidor público eleito para cargo na Diretoria sindical é assegurado todos os direitos inerentes ao cargo, a partir do registro da candidatura, e enquanto perdurar o mandato, salvo se ocorrer a exoneração, nos termos da lei. HYPERLINK "9Emendas/2008/Emenda%20modificativa%20nº%20001%20LOM.doc"(Redação dada pela Emenda Modificativa nº 001/2008)
+**Art. 67.** Ao servidor público eleito para cargo na Diretoria sindical é assegurado todos os direitos inerentes ao cargo, a partir do registro da candidatura, e enquanto perdurar o mandato, salvo se ocorrer a exoneração, nos termos da lei. (Redação dada pela Emenda Modificativa nº 001/2008)
 
-**Parágrafo Único -** É facultado ao servidor público, eleito para a Presidência de sindicato de classe, o afastamento de seu cargo sem prejuízo dos vencimentos, vantagens e ascensão funcional. HYPERLINK "Z:\\\\001SECRETARIA\\\\Emendas\\\\2009\\\\Emenda modificativa 008.2009.doc"(Redação dada pela Emenda Modificativa nº 008/2009)
+**Parágrafo Único -** É facultado ao servidor público, eleito para a Presidência de sindicato de classe, o afastamento de seu cargo sem prejuízo dos vencimentos, vantagens e ascensão funcional. (Redação dada pela Emenda Modificativa nº 008/2009)
 
 **Art. 68 -** O direito de greve será exercido nos termos e nos limites definidos em lei complementar federal.
 
@@ -1365,7 +1363,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **§ 1º** - As emendas individuais ao Projeto de Lei Orçamentário serão aprovadas no limite de 1,2 % (um inteiro e dois décimos por cento) da Receita Corrente Líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde.
 
-**§ 1º** - As emendas individuais ao Projeto de Lei Orçamentário serão aprovadas no limite de 2% (dois por cento) da Receita Corrente Líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde. HYPERLINK "8Emendas/2.023/Emenda%20à%20Lei%20Orgânica-001-2023.doc"(Redação dada pela Emenda Modificativa nº 001/2023)
+**§ 1º** - As emendas individuais ao Projeto de Lei Orçamentário serão aprovadas no limite de 2% (dois por cento) da Receita Corrente Líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde. (Redação dada pela Emenda Modificativa nº 001/2023)
 
 **§ 2º -** As programações orçamentárias previstas no *“caput”* deste artigo não serão de execução obrigatória nos casos dos impedimentos estritamente de ordem técnica, nestes casos, serão adotadas as seguintes medidas:
 
@@ -1379,7 +1377,7 @@ normas de construção dos logradouros e dos edifícios de uso Público e de ada
 
 **§ 3º -** Para fins do disposto no *“caput”* deste artigo, a execução da programação orçamentária será demonstrada em dotações orçamentárias específicas da Lei Orçamentária Anual, preferencialmente a nível de subunidade orçamentária vinculada à Secretaria Municipal correspondente à despesa, para fins de apuração de seus respectivos custos e prestação de contas.
 
-**§ 4º -** A não execução da programação orçamentária das emendas parlamentares prevista neste artigo implicará em crime de responsabilidade. HYPERLINK "Z:\\\\001SECRETARIA\\\\11Emendas\\\\2017\\\\Emenda Aditiva 001.2017 - LOM.doc"(Artigo incluído pela Emenda Aditiva nº 001/2017)
+**§ 4º -** A não execução da programação orçamentária das emendas parlamentares prevista neste artigo implicará em crime de responsabilidade. (Artigo incluído pela Emenda Aditiva nº 001/2017)
 
 **Art. 78 -** Os projetos de lei relativos ao plano plurianual, as diretrizes orçamentárias, o orçamento anual e os créditos adicionais, serão apreciados pela Câmara Municipal, na forma de seu regimento interno.
 

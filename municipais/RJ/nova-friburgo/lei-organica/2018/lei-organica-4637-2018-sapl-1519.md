@@ -12,7 +12,7 @@ fonte: "https://sapl.novafriburgo.rj.leg.br/norma/1519"
 fonte_texto: "https://sapl.novafriburgo.rj.leg.br/media/sapl/public/normajuridica/2018/1519/1519_texto_integral.doc"
 data_publicacao: "2018-07-28"
 sha256_fonte: "ca9ec90ece23897819e19bdfddbbea996e9f830274bbeb5adb7fdca8f910f399"
-sha256_texto: "75cf9c038bbbb1da817a37130d26c7a18b051b3418c90f4b956bc97700ad1941"
+sha256_texto: "30bfefc45199d9c0cf0a6d9b5ce70aac1a51537d7c78d60bfa811a76062df968"
 baixado_em: "2026-10-30"
 revogada: null
 ---
@@ -2763,7 +2763,7 @@ III - comunicar direitos e deveres constituídos em lei aos cidadãos.
 
 **Art. 217.** Transição administrativa é o processo que objetiva propiciar condições para que o candidato eleito para o cargo de Chefe do Poder Executivo ou para o cargo de Presidente do Poder Legislativo possa receber de seu antecessor todos os dados e informações necessários à implementação do programa da nova gestão, desde a data da publicação do resultado do respectivo pleito.
 
-**Art. 218.** São princípios da transição, além daqueles estabelecidos no HYPERLINK "http://www.planalto.gov.br/ccivil\_03/Constituicao/Constituiçao.htm" \\l "art37"art. 37 da Constituição da República:
+**Art. 218.** São princípios da transição, além daqueles estabelecidos no art. 37 da Constituição da República:
 
 I - no âmbito do Poder Legislativo:
 
@@ -2901,7 +2901,7 @@ II - proposta ou alteração de lei dispor da reformulação de conselho existen
 
 **Art. 229.** A administração tributária municipal, atividade essencial ao funcionamento do Município, exercida por servidores de carreiras específicas, terá recursos prioritários para a realização de suas atividades e atuará de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio, com o Estado e a União.
 
-**Art. 230.** A administração fazendária e seus HYPERLINK "http://www.google.com.br/search?as\_q=&as\_epq=servidores+fiscais&as\_oq=&as\_eq=&hl=pt-BR&tbs=lr%3Alang\_1pt&num=30&lr=lang\_pt&cr=&as\_ft=i&as\_filetype=&as\_qdr=all&as\_occt=any&as\_dt=i&as\_sitesearch=blogdoafr.com&as\_rights=&safe=images&btnG=Pesquisa+Google" \\n \_blankservidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei.
+**Art. 230.** A administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei.
 
 **Art. 231.** A remuneração dos servidores públicos fiscais poderá ser fixada ou alterada por lei específica, observada a iniciativa privativa em cada caso, assegurada a revisão constante do inciso X do art. 57.
 
