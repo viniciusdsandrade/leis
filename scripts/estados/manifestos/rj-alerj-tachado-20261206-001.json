@@ -1,0 +1,36 @@
+{
+  "auditado_em": "2026-12-06",
+  "base_commit": "887ae62c91b3a14a923326b112400db4a3022494",
+  "complementa": "scripts/estados/manifestos/rj-alerj-20261206-001.json",
+  "total_auditado": 2489,
+  "total_publicavel": 791,
+  "total_retido": 1698,
+  "por_especie": {
+    "emendas-constitucionais": {
+      "auditado": 8,
+      "publicavel": 2
+    },
+    "leis-complementares": {
+      "auditado": 60,
+      "publicavel": 15
+    },
+    "leis-ordinarias": {
+      "auditado": 2421,
+      "publicavel": 774
+    }
+  },
+  "criterio": "Os 2.489 atos que a auditoria da entrega rj-alerj-20261206-001 reteve, regerados do cache da ALERJ, sem rede, pelo rj.py, que mantém tachado o que a base mostra tachado (a redação revogada) e passa a <del> o par de ~~ que o leitor de Markdown não reconheceria. Auditados por auditar_rj_complementar.py sobre o snapshot de 6/12/2026, com as mesmas travas da entrega anterior e a prova do tachado: as letras tachadas do Markdown são as da página, a página não esconde texto, e o Markdown lido com o tachado tem o texto visível e a assinatura numérica da página. Só com a prova saem os três problemas que o tachado causa no snapshot (a retenção de todo campo com tachado e as divergências do texto visível e da assinatura numérica, com o ~~ lido como texto); a prova de cada ato fica no recibo. Hardbreaks normalizados para <br> só com DOM CommonMark idêntico, antes desta auditoria. Publica-se só o publicável; o retido fica fora da árvore.",
+  "codigo": {
+    "scripts/estados/rj.py": "11fee4152b650aadd6f9a103ed08b94edb1b3fbed7bb1f5f2f6a7e7de0ff658b",
+    "scripts/estados/auditar_rj_complementar.py": "afc6bd639a7823c1e13a6e8591abe6a4bd293539dd42af27d20f027d3de4a750",
+    "scripts/estados/tachado.py": "bb6536ea5500ae53b4fe5f4f49e2cd33562cbf8a3701001200ef39fb599d78c8",
+    "scripts/estados/snapshots/auditar_rj_cache_20261206_001.py": "139dc4fa00b6fb38b035746671e507451c17d7cb39c1ee10dc981d169802bffb",
+    "scripts/estados/normalizar_rj_apresentacao.py": "eef635064d2db94bbb271983f98ae1af86fc70252facf5212fb91503e370007d"
+  },
+  "recibo": {
+    "path": "estaduais/RJ/_fonte/auditorias/rj-alerj-tachado-20261206-001.jsonl.gz",
+    "sha256": "21d957d229ad791c826e23c3b47aa79a12614e848bb5d0537fdcaee6e61c06ff",
+    "sha256_jsonl": "332103ed17d1ffa1fcaa08ad3ec473be0d9f9be4073b12b41582ce06c2c2a832",
+    "linhas": 2489
+  }
+}

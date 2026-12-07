@@ -22,8 +22,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, executar, gravar, html_para_md
 from datas import data_do_texto
+from tachado import tachado_que_aparece
 
 UF = "RJ"
 BASE = "https://www3.alerj.rj.gov.br/lotus_notes/default.asp"
@@ -169,7 +171,9 @@ def corpo_normativo(pagina):
         parser.feed(m[0])
         return "" if imagem_de_interface(parser.attrs) else m[0]
     trecho = re.sub(r"<img\b[^>]*>", remover_interface, trecho, flags=re.I)
-    return html_para_md(trecho)
+    # O que a base mostra tachado, a redação revogada, fica tachado (~~). O par de ~~ que o leitor de Markdown não
+    # reconheceria ("d~~) Auditoria~~") vira <del>.
+    return tachado_que_aparece(html_para_md(trecho))
 
 
 def pagina_indice(form, route):

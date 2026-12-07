@@ -1,7 +1,8 @@
 import unittest
 
 try:
-    from auditar_rj_complementar import complementar, dispensar_interface, IMAGENS_INTERFACE, BASE_ICONE
+    from auditar_rj_complementar import (complementar, conferir_tachado, dispensar_interface, dispensar_tachado,
+                                         IMAGENS_INTERFACE, BASE_ICONE)
 except ModuleNotFoundError as e:
     if e.name != 'markdown_it':
         raise
@@ -69,6 +70,35 @@ class RJComplementarTests(unittest.TestCase):
         r = dict(problemas=[problema], evidencias=dict(imagens_nao_comprovadas=[self.LINK, figura]))
         self.assertEqual(dispensar_interface(r), [])
         self.assertEqual(r['problemas'], [problema])
+
+    TACHADO = 'tachado no campo requer separar redação histórica/compilada'
+    VISIVEL = 'texto visível CommonMark diverge da fonte'
+    CAMPO = '<p>Art. 1º <s>O prazo é de 10 dias.</s> O prazo é de 30 dias.</p>'
+
+    def test_tachado_conferido_tira_so_os_problemas_que_ele_causa(self):
+        r = dict(problemas=[self.TACHADO, self.VISIVEL, 'outro'])
+        prova = dispensar_tachado(r, self.CAMPO, 'Art. 1º ~~O prazo é de 10 dias.~~ O prazo é de 30 dias.')
+        self.assertTrue(prova['valida'])
+        self.assertEqual(r['problemas'], ['outro'])
+
+    def test_tachado_de_outro_alcance_perdido_ou_com_texto_oculto_fica_retido(self):
+        oculto = self.CAMPO + '<span style="display:none">Art. 2º Oculto.</span>'
+        for campo, corpo in ((self.CAMPO, 'Art. 1º ~~O prazo~~ é de 10 dias. O prazo é de 30 dias.'),
+                             (self.CAMPO, 'Art. 1º O prazo é de 10 dias. O prazo é de 30 dias.'),
+                             (oculto, 'Art. 1º ~~O prazo é de 10 dias.~~ O prazo é de 30 dias. Art. 2º Oculto.')):
+            r = dict(problemas=[self.TACHADO, self.VISIVEL])
+            self.assertFalse(dispensar_tachado(r, campo, corpo)['valida'], corpo)
+            self.assertEqual(r['problemas'], [self.TACHADO, self.VISIVEL])
+
+    def test_par_de_til_que_o_leitor_nao_reconhece_nao_passa(self):
+        campo = '<p>Inciso d<s>) Auditoria</s> interna.</p>'
+        self.assertFalse(conferir_tachado(campo, 'Inciso d~~) Auditoria~~ interna.')['valida'])
+        self.assertTrue(conferir_tachado(campo, 'Inciso d<del>) Auditoria</del> interna.')['valida'])
+
+    def test_sem_tachado_acusado_nada_muda(self):
+        r = dict(problemas=[self.VISIVEL])
+        self.assertIsNone(dispensar_tachado(r, '<p>Texto</p>', 'Texto'))
+        self.assertEqual(r['problemas'], [self.VISIVEL])
 
 
 if __name__ == '__main__':
