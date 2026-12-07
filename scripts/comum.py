@@ -425,6 +425,12 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None):
 
 OCR_BIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bin", "ocr")
 _ocr_vagas = threading.Semaphore(2)  # OCR é pesado: no máximo 2 simultâneos por processo
+
+
+def ocr_disponivel():
+    """Há motor de OCR de PDF nesta máquina: o Vision (scripts/bin/ocr, binário local fora do Git) ou o Tesseract com o
+    pdftoppm. Sem nenhum, o ocr_pdf devolve texto vazio, e o PDF escaneado sai como ilegível."""
+    return os.path.exists(OCR_BIN) or bool(shutil.which("tesseract") and shutil.which("pdftoppm"))
 AVISO_OCR = "> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.\n\n"
 AVISO_OCR_COLUNAS = ("> Texto obtido por OCR a partir de PDF escaneado, com cada página lida em duas colunas; "
                      "pode conter erros de reconhecimento.\n\n")

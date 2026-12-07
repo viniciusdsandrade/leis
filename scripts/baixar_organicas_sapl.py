@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, yaml_str
+from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, yaml_str
 from robots_txt import RedeConformeRobots
 from granularidade_sapl import EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, numero_base
 
@@ -651,19 +651,30 @@ PALAVRA = re.compile(r"[a-záàâãéêíóôõúüç]{3,}")
 AVISO_OCR_INICIO = "> Texto obtido por OCR"
 
 
+LEXICO_BASE = Path(__file__).resolve().parent / "dados/lexico-municipal-sem-ocr.json"
+MINIMO_DE_ATOS_DO_LEXICO_PROPRIO = 300
+
+
 def lexico_do_municipio(pasta_municipio, cache):
-    """Palavras dos textos já publicados do município sem OCR, presentes em três ou mais atos; guardado no cache."""
+    """Palavras dos textos já publicados do município sem OCR, presentes em três ou mais atos; guardado no cache.
+
+    Com menos de 300 atos sem OCR, junta o léxico-base, de atos municipais sem OCR do acervo inteiro (gerado pelo
+    gerar_lexico_municipal.py): só com os do município, João Pessoa (2 atos) reteria todo texto que viesse de OCR."""
     destino = cache / "lexico-municipio.json"
     if destino.exists():
         return set(json.loads(destino.read_text()))
-    docs = {}
+    docs, atos = {}, 0
     for p in pasta_municipio.glob("**/*.md"):
         corpo = p.read_text().split("\n---\n", 1)[-1]
         if AVISO_OCR_INICIO in corpo:
             continue
+        atos += 1
         for w in set(PALAVRA.findall(corpo.lower())):
             docs[w] = docs.get(w, 0) + 1
-    lexico = sorted(w for w, n in docs.items() if n >= 3)
+    lexico = {w for w, n in docs.items() if n >= 3}
+    if atos < MINIMO_DE_ATOS_DO_LEXICO_PROPRIO:
+        lexico |= set(json.loads(LEXICO_BASE.read_text(encoding="utf-8")))
+    lexico = sorted(lexico)
     escrever(destino, json.dumps(lexico, ensure_ascii=False).encode())
     return set(lexico)
 
@@ -854,12 +865,12 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                     raise RuntimeError("epígrafe da norma no meio de uma frase: página do Diário Oficial em duas colunas entrelaçadas; revisar")
                                 if "1948" in tipo["descricao"] and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                     raise RuntimeError("página do livro de leis não abre com a epígrafe da própria norma; recortar o ato antes de publicar")
-                                if corpo.startswith(AVISO_OCR_INICIO):
-                                    if lexico is None:
-                                        lexico = lexico_do_municipio(pasta_municipio, cache)
-                                    leg = legibilidade(corpo, lexico)
-                                    if leg is not None and leg < LEGIBILIDADE_MINIMA:
-                                        raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
+                            if corpo.startswith(AVISO_OCR_INICIO):
+                                if lexico is None:
+                                    lexico = lexico_do_municipio(pasta_municipio, cache)
+                                leg = legibilidade(corpo, lexico)
+                                if leg is not None and leg < LEGIBILIDADE_MINIMA:
+                                    raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
                             if host in HOSTS_EPIGRAFE_PROPRIA and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                 raise RuntimeError("o anexo não abre com a epígrafe da própria norma; conferir a identidade do documento")
                             if troca:
@@ -1044,6 +1055,9 @@ if __name__ == "__main__":
     if a.catalogo_sigi:
         catalogo_sigi(a.rps)
         raise SystemExit(0)
+    if not ocr_disponivel():
+        ap.error("sem motor de OCR: falta o scripts/bin/ocr (o Vision do macOS, binário local fora do Git; numa worktree, "
+                 "um link para o da main) e o Tesseract com o pdftoppm. Sem ele, todo PDF escaneado sairia como ilegível")
     registro_path = RAIZ / "_indice/organicas-sapl/municipios.json"
     fontes = list(FONTES)
     if registro_path.exists():
