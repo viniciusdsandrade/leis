@@ -3,7 +3,8 @@ import unittest
 try:
     from auditar_rj_complementar import (complementar, conferir_tachado, dispensar_interface, dispensar_tachado,
                                          IMAGENS_INTERFACE, BASE_ICONE)
-    from snapshots.auditar_rj_cache_20261206_002 import EP, EP_DECRETO, PROXIMA_SECAO
+    from snapshots.auditar_rj_cache_20261206_003 import EP, EP_DECRETO, PROXIMA_SECAO
+    from snapshots import auditar_rj_cache_20261206_002 as snapshot_002
 except ModuleNotFoundError as e:
     if e.name != 'markdown_it':
         raise
@@ -114,6 +115,36 @@ class RJComplementarTests(unittest.TestCase):
         self.assertEqual(ep.groups(), ('DECRETO', '35398', '10', 'MAIO', '2004'))
         self.assertIsNone(EP.search(pl))
         self.assertEqual(PROXIMA_SECAO['Decreto'], PROXIMA_SECAO['Lei Complementar'])
+
+
+    def test_epigrafe_do_decreto_com_erro_de_grafia_da_fonte(self):
+        casos = {
+            'DECRETOS N.º 24.312 DE 26 DE MAIO DE 1998.': ('DECRETO', '24.312', '26', 'MAIO', '1998'),
+            'DECRETO 20.491 DE 08 DE SETEMBRO DE 1994': ('DECRETO', '20.491', '08', 'SETEMBRO', '1994'),
+            'DECRETO Nº 26.518;DE 15 DE JUNHO DE 2000': ('DECRETO', '26.518', '15', 'JUNHO', '2000'),
+            'DECRETO Nº 65 EM 30 DE ABRIL DE 1975': ('DECRETO', '65', '30', 'ABRIL', '1975'),
+            'DECRETO Nº 20.498 08 DE SETEMBRO DE 1994': ('DECRETO', '20.498', '08', 'SETEMBRO', '1994'),
+            'DECRETO Nº 32. 978 DE 03 DE ABRIL DE 2003': ('DECRETO', '32. 978', '03', 'ABRIL', '2003'),
+            'DECRETO Nº 25 220 DE 23 DE MARÇO DE 1999': ('DECRETO', '25 220', '23', 'MARÇO', '1999'),
+            'DECRETO Nº 34.902, 27 DE FEVEREIRO DE 2004': ('DECRETO', '34.902', '27', 'FEVEREIRO', '2004'),
+        }
+        for texto, grupos in casos.items():
+            with self.subTest(texto=texto):
+                self.assertEqual(EP_DECRETO.search(texto).groups(), grupos)
+                self.assertIsNone(snapshot_002.EP_DECRETO.search(texto))
+
+    def test_epigrafe_tolerante_le_tudo_o_que_a_002_lia(self):
+        for texto in ('DECRETO Nº 35398, DE 10 DE MAIO DE 2004.', 'DECRETO Nº 20.462. DE 02 DE SETEMBRO DE 1994',
+                      'Decreto n° 22.968, de 21 de fevereiro de 1997'):
+            with self.subTest(texto=texto):
+                self.assertEqual(EP_DECRETO.search(texto).groups(), snapshot_002.EP_DECRETO.search(texto).groups())
+        self.assertEqual(EP.pattern, snapshot_002.EP.pattern)
+
+    def test_decreto_lei_e_ficha_nao_sao_epigrafe_de_decreto(self):
+        for texto in ('DECRETO-LEI Nº 215 DE 18 DE JULHO DE 1975',
+                      'Decretos Estaduais Decreto nº: 24312/1998 Data do Decreto: 26/05/1998 Texto do Decreto Estadual'):
+            with self.subTest(texto=texto):
+                self.assertIsNone(EP_DECRETO.search(texto))
 
 
 if __name__ == '__main__':
