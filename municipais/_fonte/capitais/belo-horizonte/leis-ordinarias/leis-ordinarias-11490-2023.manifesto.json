@@ -1,0 +1,580 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11490",
+  "data": "2023-05-05",
+  "data_publicacao": "2023-05-06",
+  "titulo": "Lei nº 11.490, de 5 de maio de 2023",
+  "slug": "leis-ordinarias-11490-2023",
+  "arquivo_sil": "lei11490.doc",
+  "ementa_sil": "Altera a Lei nº 9.691/09, que \"Dispõe sobre identificação de próprio público, de passagem, de bairro, de distrito e de imóvel urbano e dá outras providências\".",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11490/2023",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb1a27160004",
+  "sil_id_doc_da_norma": "2c907f7687fafd350187fb1a27160004",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2023/leis-ordinarias-11490-2023.md",
+  "sha256": "f2cffc27762d9cd478da6cfe77a910423d1403f0e7941aca04cdcb728530ba7a",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11490-2023.doc",
+  "sha256_fonte": "14f3298b824a0ff3253669feea31b6340527c2f03ed60d0a87388e5576944173",
+  "sha256_corpo": "b91bb36119944d6784d6775297beba8262849549e2605a4b30c49c1ba893acf2",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T04:22:55.386729",
+  "anexos": [
+    {
+      "nome": "lei11490 - Anexo I - mapa de limite dos bairros para endereçamento.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb301cdb0006",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb301cdb0006",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-mapa-de-limite-dos-bairros-para-enderecamento.pdf",
+      "sha256_fonte": "aad9abcb6b68835cc9d9566074607a6eda4bf308922b5532513185eed7e47b89",
+      "bytes": 17686493
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 1.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb304cba0008",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb304cba0008",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-1.pdf",
+      "sha256_fonte": "bd5d26f2723de7509c94218c303187d11ab0625dd78bf60a504141e13a720359",
+      "bytes": 364503
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 2.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb30662d000a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb30662d000a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-2.pdf",
+      "sha256_fonte": "a5abb1ff9eb0f087464231cfc0511b6f11eb768fd06c6b1b70835a9421293b70",
+      "bytes": 415845
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 3.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb307f18000c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb307f18000c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-3.pdf",
+      "sha256_fonte": "bbb145791ce8bb20b010fe3f7ff7a4c69b12951e72e1a21fae8e606412165619",
+      "bytes": 725787
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 4.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb309be1000e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb309be1000e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-4.pdf",
+      "sha256_fonte": "ec215b20e49412c6b97bd54e76b9e706a421c876fd52e9124049ba25a90449bc",
+      "bytes": 1234473
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 5.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb30b8600010",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb30b8600010",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-5.pdf",
+      "sha256_fonte": "f48eaabd1614cd42086f5b3d58f8ad1778d2c0e217bffa59496d80156f3f3e01",
+      "bytes": 865521
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 6.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb30ce100012",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb30ce100012",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-6.pdf",
+      "sha256_fonte": "6b302514837f3a2739b61f1387ca004b25032d1ebe0e3e2d09ea89bdb4429a85",
+      "bytes": 453823
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 7.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb30e9900014",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb30e9900014",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-7.pdf",
+      "sha256_fonte": "c31f2f18face260fdfa3fd9389a86a36623e4364eebce84cf3a31803a288d39e",
+      "bytes": 1485289
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 8.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb315e40001a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb315e40001a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-8.pdf",
+      "sha256_fonte": "64afe1c61db74db42431351055e24bc06aacd130e2576d6b57d87f468cd307c6",
+      "bytes": 1545070
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 9.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb318225001c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb318225001c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-9.pdf",
+      "sha256_fonte": "21f1c0654a5b217fbccc58e5b7b9dac16dfad5186d5da43de7c841b39fec7d2a",
+      "bytes": 1346786
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 10.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb319d33001e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb319d33001e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-10.pdf",
+      "sha256_fonte": "c9722833a156390f679a725e7e9344ebffd3165996adb678bfe982de37e2e2f5",
+      "bytes": 740581
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 11.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb31b8f80020",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb31b8f80020",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-11.pdf",
+      "sha256_fonte": "eb5690e748a052e7d6990f992aadbf8cb3407ae60d5bf58e0153c858cecd588b",
+      "bytes": 707511
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 12.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb31d7680022",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb31d7680022",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-12.pdf",
+      "sha256_fonte": "0f139e115b2907ca47c1467b1454e5fcb8ed6019ddea3406dbca6fb46603797b",
+      "bytes": 609056
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 13.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb32e2470024",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb32e2470024",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-13.pdf",
+      "sha256_fonte": "8cb40c577a27825343fed1372f2da8ea9552d538b6bab65c91856e97b7feb7c7",
+      "bytes": 1323757
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 14.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb33206d0026",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb33206d0026",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-14.pdf",
+      "sha256_fonte": "17d5ff983378ca44eccab31f5b5d7d7b36f8dd1af20495af4ad7deab6923f819",
+      "bytes": 1356551
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 15.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3355440028",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3355440028",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-15.pdf",
+      "sha256_fonte": "8ded69546b66f4de66f79cc5b272208acd01f3eb3079c5614427cd144f933dd0",
+      "bytes": 1679355
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 16.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb33713c002a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb33713c002a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-16.pdf",
+      "sha256_fonte": "03b3fdc1ed2a2d070052ca9b60d19be8e77120faf97897149fa11b5b584c954b",
+      "bytes": 1684967
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 17.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb33988b002c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb33988b002c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-17.pdf",
+      "sha256_fonte": "ad02b50cadbef21f2a58ad442349bfb00719d5f23fb20c08386c6949dcc45f27",
+      "bytes": 1179359
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 18.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb33ccbe002e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb33ccbe002e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-18.pdf",
+      "sha256_fonte": "d9fbde98be6d70c6f3aba79e5b3d7df907e2bc21a479aa6471ac7d644d6a5c3a",
+      "bytes": 496943
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 19.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb33e3610030",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb33e3610030",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-19.pdf",
+      "sha256_fonte": "5d08dc4f54685030c68ce37420c329a677b0db8dc8d8b22fb178ad3a6b299e6c",
+      "bytes": 565315
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 20.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3406900032",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3406900032",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-20.pdf",
+      "sha256_fonte": "06115994584a3aae4b9678edb70e437b2f06fcdd52198fad21aecef19439caf3",
+      "bytes": 1065347
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 21.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb34238e0034",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb34238e0034",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-21.pdf",
+      "sha256_fonte": "db9de966e42da498b27035cfc5b37b89990a26d10ea73968d7e145806a96e881",
+      "bytes": 983779
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 22.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb344f420036",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb344f420036",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-22.pdf",
+      "sha256_fonte": "569a3407a8c97670ad06b332064bb24f30f4f913356817531b9cd2fd10e0f9af",
+      "bytes": 1494665
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 23.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb34772c0038",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb34772c0038",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-23.pdf",
+      "sha256_fonte": "6c6bac338ab2c9f29ef5f20f98a04aee212cb46f5a38cee47c27c09fc9dca487",
+      "bytes": 1675639
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 24.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb349048003a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb349048003a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-24.pdf",
+      "sha256_fonte": "e46e2f925fa7269461b0981debfc2017ea6206098e882930f75b17584366f4da",
+      "bytes": 1041300
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 25.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb34ac1e003c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb34ac1e003c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-25.pdf",
+      "sha256_fonte": "5fe8added2e2fcee4c13e1edc9b7cfa84b609d15cfc2aae83483b8f05c81c395",
+      "bytes": 440001
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 26.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb34cd26003e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb34cd26003e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-26.pdf",
+      "sha256_fonte": "e15c4769246a2812c6503f7eaf6fb2106535d346481852234c838ddfcf84eba8",
+      "bytes": 627069
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 27.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb34e72d0040",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb34e72d0040",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-27.pdf",
+      "sha256_fonte": "f319076c82e2a7d2a07d741595d02f2b106b2c8525b47d4b80a0ba1a160f85ec",
+      "bytes": 1398157
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 28.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3500ea0042",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3500ea0042",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-28.pdf",
+      "sha256_fonte": "967b9a735efc9ef6d3e5f89cd87454ae1fa70d74934cbef77e999357241cd9b1",
+      "bytes": 1066241
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 29.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb351bde0044",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb351bde0044",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-29.pdf",
+      "sha256_fonte": "cca918a0089dfd00ee298424634a2449b44caac18f7d8fe4c72896af5fb8813c",
+      "bytes": 1625464
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 30.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb35398b0046",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb35398b0046",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-30.pdf",
+      "sha256_fonte": "b3d0fa617f8f37608e16cb82e060189e72e2c4ef09abef62c30226462b93b9db",
+      "bytes": 1355643
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 31.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb356c320048",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb356c320048",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-31.pdf",
+      "sha256_fonte": "825a31422302e45b91d2f71f16478b1553af946f5dda227efa197f9a2f31e20d",
+      "bytes": 454292
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 32.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb35862a004a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb35862a004a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-32.pdf",
+      "sha256_fonte": "b04f34922f1018f138d8152f17fed35bad175cd2765f9585b89995bbb7edf3c4",
+      "bytes": 917686
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 33.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb35ad2c004c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb35ad2c004c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-33.pdf",
+      "sha256_fonte": "67281e934aff661894cd61a84bf5adbbc64a7fce0a2ad3190e82f7cc9b109053",
+      "bytes": 1571686
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 34.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb35d827004e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb35d827004e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-34.pdf",
+      "sha256_fonte": "0add274fe84e17eb0cdffb44448a8ca949f4a30792c108a289a4c6f1a7f58d5c",
+      "bytes": 1436607
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 35.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb360be20050",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb360be20050",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-35.pdf",
+      "sha256_fonte": "17bbd447bdbcd55f18e12ea318def5e4002d8d62e0a0d85d594e0f8d166744d0",
+      "bytes": 1624114
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 36.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb364ee70052",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb364ee70052",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-36.pdf",
+      "sha256_fonte": "78bd95666db4de02a37c590b1e9f16299170f6fd89240c4d4d822aeafd3dcc4e",
+      "bytes": 1489020
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 37.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb367a040054",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb367a040054",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-37.pdf",
+      "sha256_fonte": "4c14ba3bdaf39b132556616d9ddaa98fec1b3cf9241a30fbaae5c84cc16d6329",
+      "bytes": 1085206
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 38.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb369ede0056",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb369ede0056",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-38.pdf",
+      "sha256_fonte": "5da1b70bf3a6639163ea4817d5f9e2aa4c32b9a295b2aa58ecc2a24b35ea19b8",
+      "bytes": 806285
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 39.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb36b9a90058",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb36b9a90058",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-39.pdf",
+      "sha256_fonte": "16c0d54599cd849f332fba533a491352ffc7590e6161857c476c743bb2900478",
+      "bytes": 1578643
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 40.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb36d1aa005a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb36d1aa005a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-40.pdf",
+      "sha256_fonte": "b739ed7a56ee83f4f21722a84ba402693735e385f905389c1ac79712454f7fc7",
+      "bytes": 1456000
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 41.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb36eb6d005c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb36eb6d005c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-41.pdf",
+      "sha256_fonte": "3c8fbc1e36061b5d27c5af4dacc136990e6355ae7192ea69a2812dce789729d8",
+      "bytes": 1300749
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 42.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb370490005e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb370490005e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-42.pdf",
+      "sha256_fonte": "00cca8380abaf1f8fa896de7f057af954f2b400364bb244b73b7287e7dd90dda",
+      "bytes": 1622379
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 43.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb37226d0060",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb37226d0060",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-43.pdf",
+      "sha256_fonte": "c9ec2e25488f64986fd57f16bcc5ff3d461045942b71bccac9e752b712d97b4c",
+      "bytes": 951408
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 44.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb373adc0062",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb373adc0062",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-44.pdf",
+      "sha256_fonte": "c85a4b572206f8574b66560d8e58fe390b59b0feab4d06672d2c5e26803d9f69",
+      "bytes": 581825
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 45.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3759790064",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3759790064",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-45.pdf",
+      "sha256_fonte": "d53590049beb8f0915279134971110499d7f7c3c48f2fbb486ac10a87c65dd55",
+      "bytes": 1753328
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 46.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb377a960066",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb377a960066",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-46.pdf",
+      "sha256_fonte": "3e72e7a8bd50b4d1081e31b3dc57b8aa901528d08664c7b450321e5d3ab4e284",
+      "bytes": 1812747
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 47.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb37a34f0068",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb37a34f0068",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-47.pdf",
+      "sha256_fonte": "14f67970554a5106d08b18648c85eba496379953f00140fad1f25d0dca1b36c9",
+      "bytes": 1587478
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 48.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb37bee4006a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb37bee4006a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-48.pdf",
+      "sha256_fonte": "9c1413ec2cce585129479258afb3525e7dd1ae4b932a9ca14f5460253e9ad5d4",
+      "bytes": 1027696
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 49.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb37f34e006c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb37f34e006c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-49.pdf",
+      "sha256_fonte": "c44e9eb463d83a26fe1ca3a78da82497da5e20bb3a7ff848c3dde266b7067fb0",
+      "bytes": 421402
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 50.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3822f7006e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3822f7006e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-50.pdf",
+      "sha256_fonte": "945b11f86022bc31b45e03386a3f5ebc89105ebcdf6763a0ca8403dd89541bf8",
+      "bytes": 728825
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 51.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb383c6d0070",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb383c6d0070",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-51.pdf",
+      "sha256_fonte": "5e96037ecfbcd079391f45ac209df5c46ce8549a0f04567f8f18f41a9c885a82",
+      "bytes": 907570
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 52.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb385d7d0072",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb385d7d0072",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-52.pdf",
+      "sha256_fonte": "54a0a097b892f078d46237f6c1a68375ae0795562be21b1f303ac9eb03e02f91",
+      "bytes": 1240279
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 53.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb387e000074",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb387e000074",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-53.pdf",
+      "sha256_fonte": "e6bac105ffa133d1bccb78a08ef0f094d563bc0dae9ef27f7bb98921a1d2f46b",
+      "bytes": 1149055
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 54.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3896c50076",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3896c50076",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-54.pdf",
+      "sha256_fonte": "498c27b140787446877dc382b76aad5c11f0974f3f14b507a94b6f15e3b40aad",
+      "bytes": 930345
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 55.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb38b5130078",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb38b5130078",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-55.pdf",
+      "sha256_fonte": "a2e78004c6153f7cb1d5b1a0b463cedb4cb07857edf4383145241ce79ab51ce4",
+      "bytes": 388530
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 56.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb38cbc2007a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb38cbc2007a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-56.pdf",
+      "sha256_fonte": "760cb824e4c4191f38ab10824571b252a49c3aede506a35c3efc7707f1e56108",
+      "bytes": 958234
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 57.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb38ea9f007c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb38ea9f007c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-57.pdf",
+      "sha256_fonte": "c7546588fc39248433783c89c3baae920faa078859dcef6c54818ea95c918b0b",
+      "bytes": 1623418
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 58.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb39103a007e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb39103a007e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-58.pdf",
+      "sha256_fonte": "79925a34522acc57d70c2d3ee6a57bc11808d6a721234918fe221258274b61a6",
+      "bytes": 1372149
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 59.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb392fab0080",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb392fab0080",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-59.pdf",
+      "sha256_fonte": "dc947a89dca206ae8919fe4183aac67f61d3b4857977937bffc6fb0e374ac2a8",
+      "bytes": 870099
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 60.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3967a30082",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3967a30082",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-60.pdf",
+      "sha256_fonte": "fc1c414096a2a9f3625b7eccd31c5c8691a9fe0bd6a60225497db2492e4bb0bf",
+      "bytes": 387964
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 61.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb397fe60084",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb397fe60084",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-61.pdf",
+      "sha256_fonte": "07faaa7428792cbf40c6b16b80f82b4620708dec091ecab8cb7bee22be8b3824",
+      "bytes": 416675
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 62.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb39ad520086",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb39ad520086",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-62.pdf",
+      "sha256_fonte": "8ba48a6ab33356526a0a727529f867f390e4ee8ea619c8f2343f3b0b80a97a36",
+      "bytes": 1318502
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 63.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb39da1b0088",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb39da1b0088",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-63.pdf",
+      "sha256_fonte": "0b9d4c192771ba2cfa49cccf1613e0846738295caee4237b0e704fbed3596b5c",
+      "bytes": 531686
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 64.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb39f668008a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb39f668008a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-64.pdf",
+      "sha256_fonte": "8493d8b00e97a82a939c428df7a8bd1f57800e6f59bc9e7ab5ccaf68b107fbf0",
+      "bytes": 381050
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 65.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3a1210008c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3a1210008c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-65.pdf",
+      "sha256_fonte": "9a609c519a5e9af211e1e1ed2d127dc456dc6a2069b884632947db6c9d301409",
+      "bytes": 456029
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 66.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3a3a48008e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3a3a48008e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-66.pdf",
+      "sha256_fonte": "96382dcc730e790732d6b1416d98d808ec5a69f63f151258c6598058076cae48",
+      "bytes": 475915
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 67.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3a75670090",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3a75670090",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-67.pdf",
+      "sha256_fonte": "f76b4af981e918fd3ade5593692a477d96ba6ef39f769b52b3da89fbf76d6d8b",
+      "bytes": 387944
+    },
+    {
+      "nome": "lei11490 - Anexo I - folha 68.pdf",
+      "sil_id_doc_da_norma": "2c907f7687fafd350187fb3a946c0092",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7687fafd350187fb3a946c0092",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11490-anexo-i-folha-68.pdf",
+      "sha256_fonte": "dcd8ffb63544398b6fe7ce3d1d068e6a67fb7fe437c548fcc227baead7926e59",
+      "bytes": 389749
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

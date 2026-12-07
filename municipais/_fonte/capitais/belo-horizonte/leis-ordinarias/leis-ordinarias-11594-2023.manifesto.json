@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11594",
+  "data": "2023-09-22",
+  "data_publicacao": "2023-09-23",
+  "titulo": "Lei nº 11.594, de 22 de setembro de 2023",
+  "slug": "leis-ordinarias-11594-2023",
+  "arquivo_sil": "lei11594.doc",
+  "ementa_sil": "Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual de 2024 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11594/2023",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768a8a5f52018acc1fd9b600d1",
+  "sil_id_doc_da_norma": "2c907f768a8a5f52018acc1fd9b600d1",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2023/leis-ordinarias-11594-2023.md",
+  "sha256": "e1ae49884c29296be88493208df21c9854addbdc4edc67476b37aec9fb546e99",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11594-2023.doc",
+  "sha256_fonte": "4efa63496fcd64711f27bcc76af3c75b9675b2ba02be376377447b2a41598199",
+  "sha256_corpo": "279056cf3a436f46b1e00c4cc90fe2ea427177de783241efcd21cf0fededfc3b",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T04:04:38.178241",
+  "anexos": [
+    {
+      "nome": "lei11594 - anexos.docx",
+      "sil_id_doc_da_norma": "2c907f768a8a5f52018acc201b0500d3",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768a8a5f52018acc201b0500d3",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11594-anexos.docx",
+      "sha256_fonte": "f4e2a24334a6e821d46f0de33b0d2fe51dcec0c1dd90e29b15ddd4dc99ad959f",
+      "bytes": 1559514
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

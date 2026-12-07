@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11644",
+  "data": "2023-12-29",
+  "data_publicacao": "2023-12-29",
+  "titulo": "Lei nº 11.644, de 29 de dezembro de 2023",
+  "slug": "leis-ordinarias-11644-2023",
+  "arquivo_sil": "lei11644.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2024.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11644/2023",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768cb64008018ccbf4a2fe0075",
+  "sil_id_doc_da_norma": "2c907f768cb64008018ccbf4a2fe0075",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2023/leis-ordinarias-11644-2023.md",
+  "sha256": "8ad3fbd2c25aa5800718270a8e642e68eb869648615bfe0a0bdc68684cf5651c",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11644-2023.doc",
+  "sha256_fonte": "2cba64fe8d2b267075bbdc7c15a055f844e667c9940942cdfac959740963fbca",
+  "sha256_corpo": "5647c60f7755ff27e1363ddfd2b51949bf22b76e0e1a4d2bc758f9242e7de6bd",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T03:56:18.165826",
+  "anexos": [
+    {
+      "nome": "lei11644-anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f7691e05fc501920a7d8caf00da",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc501920a7d8caf00da",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11644-anexo.pdf",
+      "sha256_fonte": "1f4e2b8c39e38737088d36992ec93957b21e940604760eb80b594ea806863d13",
+      "bytes": 820979
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
