@@ -9,6 +9,10 @@ Catálogo explícito: números, datas e `idDocDaNorma` vieram da ficha SIL, não
 de URL inventada. Anexos do Plano Diretor são binários da mesma norma — não
 contam como leis novas. Belo Horizonte não publica tipo Lei Complementar.
 
+As leis e os decretos saem nº a nº (`leis-ordinarias` e `decretos`). A ficha de
+decreto do SIL não traz data: a do decreto sai da epígrafe do texto, que tem de
+conferir com o número e o ano da ficha.
+
 O robots.txt de www.cmbh.mg.gov.br pede `Crawl-delay: 10` a todo robô e veda
 `/modules/` só na raiz, o que não alcança o `pesquisar.php` (conferido em
 6/12/2026); o cmbhsildownload não tem robots.txt. Os pedidos passam pelo
@@ -42,6 +46,7 @@ CATALOGO_PAGINA = "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-le
 TIPO_LEI = "2c907f78064b443701064b444c020008"
 TIPO_EMENDA = "2c907f78064b443701064b444bb80006"
 TIPO_ORGANICA = "2c907f7619968b1a011a0179819f12aa"
+TIPO_DECRETO = "2c907f7809dba21a0109df3553190007"  # da página de pesquisa, lida em 7/12/2026
 IBGE_BH = "3106200"
 OLE = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 MESES = ("janeiro", "fevereiro", "março", "abril", "maio", "junho",
@@ -721,12 +726,21 @@ def doc_principal(docs, numero):
     return max(visiveis, key=nota)
 
 
-def identidade_lei(ficha, numero, ano):
+def titulo_numerado(especie):
+    """A espécie, o número e o ano no título da ficha do SIL ("Lei - 11181/2019")."""
+    return re.compile(re.escape(especie["rotulo"]) + r"\s*[-–]\s*(\d+)\s*/\s*(\d{4})", re.I)
+
+
+def identidade(ficha, especie, numero, ano):
     titulo = (ficha or {}).get("titulo") or ""
-    m = re.search(r"Lei\s*[-–]\s*(\d+)\s*/\s*(\d{4})", titulo, re.I)
+    m = titulo_numerado(especie).search(titulo)
     if not m:
         return False
     return int(m.group(1)) == int(numero) and int(m.group(2)) == int(ano)
+
+
+def identidade_lei(ficha, numero, ano):
+    return identidade(ficha, ESPECIES["lei"], numero, ano)
 
 
 def binario_oficial(bruto):
@@ -809,6 +823,39 @@ def corpo_lei_reconhecivel(corpo):
     return len(re.sub(r"\W", "", corpo)) > 400
 
 
+def corpo_decreto_reconhecivel(corpo):
+    if re.search(r"art(?:igo)?\.?\s*1(?:[º°o]|\b)", corpo, re.I):
+        return True
+    if re.search(r"DECRETO\s+N", corpo, re.I) and len(re.sub(r"\W", "", corpo)) > 120:
+        return True
+    return len(re.sub(r"\W", "", corpo)) > 400
+
+
+CITACAO_COM_DATA = (r"\s+N\s*[º°o.]*\s*([\d.]+)\s*,?\s+DE\s+(\d{1,2})\s*[º°o]?\s+DE\s+([A-Za-zÇç]+)\s+DE\s+"
+                    r"(\d{4})")
+
+
+def data_da_epigrafe(corpo, especie, numero, ano):
+    """Data ISO da epígrafe ("DECRETO Nº 19.679, DE 31 DE JULHO DE 2026") no começo do texto.
+
+    A ficha de decreto do SIL não traz data. Vale a primeira citação com data, no começo do texto, que traga o número e
+    o ano da ficha: uma nota antes da epígrafe, ou a ementa, cita às vezes outro decreto, com data. Sem nenhuma,
+    ValueError."""
+    inicio = re.sub(r"[*_]", "", corpo[:600])
+    citacoes = list(re.finditer(re.escape(especie["rotulo"]) + CITACAO_COM_DATA, inicio, re.I))
+    if not citacoes:
+        raise ValueError("epígrafe com a data não encontrada no começo do texto; a ficha do SIL não traz data")
+    for m in citacoes:
+        if int(m[1].replace(".", "") or 0) == int(numero) and int(m[4]) == int(ano):
+            break
+    else:
+        raise ValueError(f"a epígrafe ({' '.join(citacoes[0][0].split())}) não confere com a ficha {numero}/{ano}")
+    mes = m[3].lower()
+    if mes not in MESES:
+        raise ValueError(f"mês da epígrafe não reconhecido: {m[3]}")
+    return dt.date(int(m[4]), MESES.index(mes) + 1, int(m[2])).isoformat()
+
+
 def ibge_bh():
     ibge_path = RAIZ / "municipais/_indice/ibge-municipios.json"
     ibge = {str(x["id"]): x for x in json.loads(ibge_path.read_text())}
@@ -847,31 +894,43 @@ def anos_candidatos(ano_corrente, ano_min, ano_max):
     return ordem
 
 
-def pesquisar_lei(rede, numero, anos):
+# Espécies que o coletor percorre nº a nº: o tipo no SIL, o rótulo do título da ficha, o trecho do endereço da ficha,
+# a pasta e o tipo no cabeçalho.
+# A data da lei vem da ficha (promulgação); a do decreto, da epígrafe do texto (data_na_ficha falso).
+ESPECIES = {
+    "lei": {"tipo_sil": TIPO_LEI, "rotulo": "Lei", "url": "lei", "categoria": "leis-ordinarias",
+            "tipo": "Lei Ordinária", "data_na_ficha": True, "reconhecivel": corpo_lei_reconhecivel},
+    "decreto": {"tipo_sil": TIPO_DECRETO, "rotulo": "Decreto", "url": "decreto", "categoria": "decretos",
+                "tipo": "Decreto", "data_na_ficha": False, "reconhecivel": corpo_decreto_reconhecivel},
+}
+
+
+def pesquisar_numerada(rede, especie, numero, anos):
     for ano in anos:
-        ficha = pesquisar(rede, TIPO_LEI, numero, ano)
-        if ficha and identidade_lei(ficha, numero, ano):
+        ficha = pesquisar(rede, especie["tipo_sil"], numero, ano)
+        if ficha and identidade(ficha, especie, numero, ano):
             return int(ano), ficha
     return None, None
 
 
-def ano_sil(ficha, numero, ano_consulta):
+def ano_sil(ficha, numero, ano_consulta, especie=None):
     titulo = (ficha or {}).get("titulo") or ""
-    m = re.search(r"Lei\s*[-–]\s*(\d+)\s*/\s*(\d{4})", titulo, re.I)
+    m = titulo_numerado(especie or ESPECIES["lei"]).search(titulo)
     if m and int(m.group(1)) == int(numero):
         return int(m.group(2))
     return int(ano_consulta)
 
 
-def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
+def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max, especie=None):
     """Sobe nº a nº a partir de uma âncora promulgada até N vazios consecutivos."""
+    especie = especie or ESPECIES["lei"]
     ultimo_n, ultimo_ano, ultima = ancora, ano_ancora, None
     ano = ano_ancora
     vazios = 0
     n = ancora
     while vazios < 20:
         n += 1
-        a, ficha = pesquisar_lei(rede, n, [ano, min(ano + 1, ano_max + 1)])
+        a, ficha = pesquisar_numerada(rede, especie, n, [ano, min(ano + 1, ano_max + 1)])
         if ficha:
             ultimo_n, ultimo_ano, ultima = n, a, ficha
             ano = a
@@ -885,7 +944,15 @@ def achar_teto_numeracao(rede, ancora, ano_ancora, ano_max):
 def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
                                  ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
                                  inicio=None, ano_inicio=None):
-    """Janela de leis ordinárias promulgadas, nº a nº (listagem anual do SIL é vazia).
+    """Janela de leis ordinárias promulgadas, nº a nº: materializar_numeradas da espécie "lei"."""
+    return materializar_numeradas(ESPECIES["lei"], ano_min, ano_max, teto, teto_duro, ancora, ano_ancora, so_mapear,
+                                  rede, inicio, ano_inicio)
+
+
+def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
+                           ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
+                           inicio=None, ano_inicio=None):
+    """Janela de uma espécie do SIL, nº a nº (listagem anual do SIL é vazia).
 
     `inicio` retoma a descida nesse número; `ano_inicio` é o ano em que ele é procurado primeiro (sem ele, o
     `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
@@ -893,7 +960,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
-    pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / "leis-ordinarias"
+    pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / especie["categoria"]
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
     ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
@@ -904,20 +971,20 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
         ultimo_n = int(inicio)
         ano_base = int(ano_inicio) if ano_inicio else ano_min
         candidatos = anos_candidatos(ano_base, ano_min, ano_max)
-        a0, f0 = pesquisar_lei(rede, ultimo_n, candidatos)
+        a0, f0 = pesquisar_numerada(rede, especie, ultimo_n, candidatos)
         if f0:
-            ultimo_ano = ano_sil(f0, ultimo_n, a0)
+            ultimo_ano = ano_sil(f0, ultimo_n, a0, especie)
             print("retoma", ultimo_n, ultimo_ano, f0.get("promulgacao"), f0["titulo"], flush=True)
         else:
             ultimo_ano = ano_base
             a0, f0 = ultimo_ano, {"promulgacao": None, "titulo": None}
             print("retoma sem ficha em", ultimo_n, "ano_corrente", ultimo_ano, flush=True)
     else:
-        a0, f0 = pesquisar_lei(rede, ancora, [ano_ancora, ano_ancora - 1, ano_ancora + 1])
+        a0, f0 = pesquisar_numerada(rede, especie, ancora, [ano_ancora, ano_ancora - 1, ano_ancora + 1])
         if not f0:
-            raise RuntimeError(f"âncora Lei {ancora}/{ano_ancora} não encontrada no SIL")
+            raise RuntimeError(f"âncora {especie['rotulo']} {ancora}/{ano_ancora} não encontrada no SIL")
         print("ancora", ancora, a0, f0.get("promulgacao"), f0["titulo"], flush=True)
-        ultimo_n, ultimo_ano, _ = achar_teto_numeracao(rede, ancora, a0, ano_max)
+        ultimo_n, ultimo_ano, _ = achar_teto_numeracao(rede, ancora, a0, ano_max, especie)
         print("ultimo", ultimo_n, ultimo_ano, flush=True)
 
     por_ano = {str(y): {"primeiro": None, "ultimo": None, "hits": 0, "promulgadas": 0,
@@ -934,7 +1001,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             break
         anos = anos_candidatos(ano_corrente, ano_min, ano_max)
         try:
-            a, ficha = pesquisar_lei(rede, n, anos)
+            a, ficha = pesquisar_numerada(rede, especie, n, anos)
         except Exception as e:
             registrar_falha(falhas_path, {"numero": n, "anos_tentados": anos, "status": "rede",
                                           "motivo": str(e), "quando": dt.datetime.now().isoformat()})
@@ -944,7 +1011,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
         consultados += 1
         if not ficha:
             registrar_falha(falhas_path, {"numero": n, "anos_tentados": anos, "status": "ausente",
-                                          "motivo": "SIL não retornou ficha para tipo Lei",
+                                          "motivo": f"SIL não retornou ficha para tipo {especie['rotulo']}",
                                           "quando": dt.datetime.now().isoformat()})
             if str(ano_corrente) in por_ano:
                 por_ano[str(ano_corrente)]["ausentes"] += 1
@@ -955,14 +1022,14 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             n -= 1
             continue
         consecutivos_vazios = 0
-        ano = ano_sil(ficha, n, a)
+        ano = ano_sil(ficha, n, a, especie)
         ano_corrente = ano
         if ano < ano_min:
             print("saida da janela", n, ano, ficha.get("promulgacao"), flush=True)
             break
         if ano > ano_max:
             registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "fora_da_janela",
-                                          "motivo": f"Lei {n}/{ano} posterior a {ano_max}",
+                                          "motivo": f"{especie['rotulo']} {n}/{ano} posterior a {ano_max}",
                                           "quando": dt.datetime.now().isoformat()})
             n -= 1
             continue
@@ -971,7 +1038,7 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
         stats["ultimo"] = n if stats["ultimo"] is None else max(stats["ultimo"], n)
         stats["primeiro"] = n if stats["primeiro"] is None else min(stats["primeiro"], n)
         primeiro_janela = n
-        if not ficha.get("promulgacao"):
+        if especie["data_na_ficha"] and not ficha.get("promulgacao"):
             stats["sem_promulgacao"] += 1
             registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "sem_promulgacao",
                                           "titulo": ficha.get("titulo"),
@@ -979,16 +1046,17 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                                           "quando": dt.datetime.now().isoformat()})
             n -= 1
             continue
-        stats["promulgadas"] += 1
-        slug_md = f"leis-ordinarias-{n}-{ano}"
-        destino = (RAIZ / "municipais" / uf / slug / "leis-ordinarias" / str(ano)
+        if especie["data_na_ficha"]:
+            stats["promulgadas"] += 1
+        slug_md = f"{especie['categoria']}-{n}-{ano}"
+        destino = (RAIZ / "municipais" / uf / slug / especie["categoria"] / str(ano)
                    / (slug_md + ".md"))
         if destino.exists():
             print("já existente", destino, flush=True)
             pulados += 1
             n -= 1
             continue
-        if {ficha.get("fonte"), url_ficha("lei", n, ano)} & publicadas:
+        if {ficha.get("fonte"), url_ficha(especie["url"], n, ano)} & publicadas:
             print("já publicada em outra categoria", n, ano, flush=True)
             pulados += 1
             n -= 1
@@ -1016,17 +1084,21 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
             corpo, motivo = converter_oficial(bruto, principal["url"])
             if motivo:
                 raise ValueError(motivo)
-            if not corpo_lei_reconhecivel(corpo):
+            if not especie["reconhecivel"](corpo):
                 raise ValueError("corpo sem artigo inicial nem texto legislativo reconhecível")
-            data = ficha["promulgacao"]
-            publicacao = ficha.get("publicacao")
-            titulo = f"Lei nº {numero_br(n)}, de {data_por_extenso(data)}"
-            fonte = ficha.get("fonte") or url_ficha("lei", n, ano)
+            if especie["data_na_ficha"]:
+                data = ficha["promulgacao"]
+                publicacao = ficha.get("publicacao")
+            else:
+                data = data_da_epigrafe(corpo, especie, n, ano)
+                publicacao = None
+            titulo = f"{especie['rotulo']} nº {numero_br(n)}, de {data_por_extenso(data)}"
+            fonte = ficha.get("fonte") or url_ficha(especie["url"], n, ano)
             fonte_texto = url_download(principal["id"])
             meta = {
                 "titulo": titulo,
-                "tipo": "Lei Ordinária",
-                "tipo_na_fonte": "Lei",
+                "tipo": especie["tipo"],
+                "tipo_na_fonte": especie["rotulo"],
                 "numero": str(n),
                 "data": data,
             }
@@ -1037,8 +1109,9 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                 "uf": "MG",
                 "codigo_ibge": IBGE_BH,
                 "versao_texto": (f"texto integral oficial do SIL da CMBH ({principal['nome']}); "
-                                 f"promulgação {data}"
-                                 + (f" e publicação {publicacao}" if publicacao else "")
+                                 + ((f"promulgação {data}" + (f" e publicação {publicacao}" if publicacao else ""))
+                                    if especie["data_na_ficha"] else
+                                    f"data {data}, da epígrafe do texto (a ficha do SIL não traz data)")
                                  + "; não certifica atualização posterior"),
                 "fonte": fonte,
                 "fonte_texto": fonte_texto,
@@ -1067,11 +1140,11 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                 anexos += 1
             comprovacao = {
                 "municipio": "Belo Horizonte", "uf": "MG", "codigo_ibge": IBGE_BH,
-                "tipo": "Lei Ordinária", "categoria": "leis-ordinarias",
+                "tipo": especie["tipo"], "categoria": especie["categoria"],
                 "numero": str(n), "data": data, "data_publicacao": publicacao,
                 "titulo": titulo, "slug": slug_md, "arquivo_sil": principal["nome"],
                 "ementa_sil": ficha.get("ementa"), "fonte": fonte, "fonte_texto": fonte_texto,
-                "sil_id_doc_da_norma": principal["id"], "sil_tipo_id": TIPO_LEI,
+                "sil_id_doc_da_norma": principal["id"], "sil_tipo_id": especie["tipo_sil"],
                 "arquivo": str(destino.relative_to(RAIZ)),
                 "sha256": hashlib.sha256(texto.encode()).hexdigest(),
                 "arquivo_fonte": str(cache.relative_to(RAIZ)),
@@ -1080,7 +1153,9 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
                 "verificado_em": dt.datetime.now().isoformat(),
                 "anexos": anexos_gravados,
                 "observacao": ("Varredura nº a nº no SIL (listagem só por ano vazia); "
-                               "somente leis promulgadas; anexos são binários da mesma norma."),
+                               + ("somente leis promulgadas" if especie["data_na_ficha"] else
+                                  "data da epígrafe do texto, conferida com o número e o ano da ficha")
+                               + "; anexos são binários da mesma norma."),
             }
             with (pasta_fonte / (slug_md + ".manifesto.json")).open("x") as f:
                 json.dump(comprovacao, f, ensure_ascii=False, indent=2)
@@ -1206,28 +1281,30 @@ def materializar_emendas(rede=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("modo", nargs="?", default="emendas",
-                    choices=["emendas", "leis-ordinarias"])
+                    choices=["emendas", "leis-ordinarias", "decretos"])
     ap.add_argument("--anos", default="2024-2026",
-                    help="janela inclusiva AAAA-AAAA (leis ordinárias)")
+                    help="janela inclusiva AAAA-AAAA (leis ordinárias e decretos)")
     ap.add_argument("--teto", type=int, default=500)
     ap.add_argument("--teto-duro", type=int, default=1000)
-    ap.add_argument("--ancora", default="12000/2026")
+    ap.add_argument("--ancora", help="nº/ano de uma norma que existe, de onde se acha o fim da numeração "
+                                     "(padrão: 12000/2026 nas leis e 19679/2026 nos decretos)")
     ap.add_argument("--inicio", type=int, help="retoma a descida neste número (inclusive)")
     ap.add_argument("--ano-inicio", type=int,
-                    help="ano da lei do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
+                    help="ano da norma do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
     ap.add_argument("--so-mapear", action="store_true")
     a = ap.parse_args(argv)
     if a.modo == "emendas":
         print(json.dumps(materializar_emendas(), ensure_ascii=False), flush=True)
         return
     ano_min, ano_max = (int(x) for x in a.anos.split("-", 1))
-    num, ano = a.ancora.split("/", 1)
+    especie = ESPECIES["decreto" if a.modo == "decretos" else "lei"]
+    num, ano = (a.ancora or ("19679/2026" if a.modo == "decretos" else "12000/2026")).split("/", 1)
     if not 1 <= a.teto <= a.teto_duro:
         ap.error("--teto deve ficar entre 1 e --teto-duro")
     if a.ano_inicio is not None and (a.inicio is None or not ano_min <= a.ano_inicio <= ano_max):
         ap.error("--ano-inicio pede --inicio e um ano dentro de --anos")
-    ritmo = materializar_leis_ordinarias(
-        ano_min=ano_min, ano_max=ano_max, teto=a.teto, teto_duro=a.teto_duro,
+    ritmo = materializar_numeradas(
+        especie, ano_min=ano_min, ano_max=ano_max, teto=a.teto, teto_duro=a.teto_duro,
         ancora=int(num), ano_ancora=int(ano), so_mapear=a.so_mapear,
         inicio=a.inicio, ano_inicio=a.ano_inicio)
     print(json.dumps(ritmo, ensure_ascii=False), flush=True)
