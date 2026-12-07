@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11832.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11832/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769543c08e0195a3d4946e00cf"
 sha256_fonte: "030d4809ea3b37bc14aece2f13ebe20dbdb067d025009ede41b6ce20de98a865"
-sha256_texto: "731634061b8f8cf4b461557aacc3b586a51b6fe77f4395de54fc3911c99bf312"
+sha256_texto: "65a4a44fe1449dfdb3cf3eb6f09c0c16312727dfbe29cb21610da834535742ac"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.832, de 14 de março de 2025
 
-LEI Nº 11.832, DE 14 DE MARÇO DE 2025
+**LEI Nº 11.832, DE 14 DE MARÇO DE 2025**
 
-Autoriza a desafetação da área que menciona.
+**Autoriza a desafetação da área que menciona.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 6º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, tendo sido rejeitado o Veto Total oposto pelo Excelentíssimo Senhor Prefeito à Proposição de Lei nº 164/24, promulga a seguinte lei:
 
@@ -35,7 +35,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 14 de março de 2025
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 919/24, de autoria do vereador Irlan Melo)
+Presidente
+
+*(Originária do Projeto de Lei nº 919/24, de autoria do vereador Irlan Melo)*
 

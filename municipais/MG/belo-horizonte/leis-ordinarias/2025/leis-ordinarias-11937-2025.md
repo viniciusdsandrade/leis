@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11937.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11937/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b8e341bde03b6"
 sha256_fonte: "5b8a70973697984f84045cf381bf977d5366361802ecc07ef6d692c0ed791a62"
-sha256_texto: "53f1a0c410d0ce76770233c0caab34dbd076fe6dd1a217fabb3d478665316ae2"
+sha256_texto: "a8177c3b3204ef40759ecd513ed0adea39741e2bba852a0fd2c8eebe696e9387"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.937, de 23 de dezembro de 2025
 
-LEI Nº 11.937, DE 23 DE DEZEMBRO DE 2025
+**LEI Nº 11.937, DE 23 DE DEZEMBRO DE 2025**
 
-Dá o nome de Clemente Rodrigues de Oliveira à ponte que especifica.
+**Dá o nome de Clemente Rodrigues de Oliveira à ponte que especifica.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 23 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 417/25, de autoria da vereadora Janaina Cardoso)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 417/25, de autoria da vereadora Janaina Cardoso)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11804.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11804/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e490194406adea701f3"
 sha256_fonte: "7e5c5d7946c43ce36b08501973a8fb3d7c295b2bc1dd4b40247bdcf243617a5a"
-sha256_texto: "790a3667b2efd6895256fd2004e1c55a52d96b0ca3beeefc3ae6143ce910eb81"
+sha256_texto: "99694554ffa303400ba90dc59ba476b9386bc80f84f34e505b027352795614c0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.804, de 6 de janeiro de 2025
 
-LEI Nº 11.804, DE 6 DE JANEIRO DE 2025
+**LEI Nº 11.804, DE 6 DE JANEIRO DE 2025**
 
-Dá nova denominação às ruas 1, 2 e 3, no Bairro Novo Tupi.
+**Dá nova denominação às ruas 1, 2 e 3, no Bairro Novo Tupi.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -37,7 +37,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 6 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 982/24, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 982/24, de autoria da vereadora Loíde Gonçalves)*
 

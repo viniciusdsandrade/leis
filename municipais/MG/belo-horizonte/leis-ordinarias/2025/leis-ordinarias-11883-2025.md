@@ -12,30 +12,32 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11883.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11883/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76987b841f01989e64ae5800fa"
 sha256_fonte: "91313872bf8923c808faf8e5bc26ec1c6fec43d17adb2751873f0aadece3271e"
-sha256_texto: "b40dbac179f4935c00c8114b8254c14c513ec644f7b77d78774d14d1a2e1a7a5"
+sha256_texto: "9bd6dc4813c4f0aa61e5c704685d5f499feb148b147bc8b7c7fdcbfc51223295"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.883, de 11 de agosto de 2025
 
-LEI Nº 11.883, DE 11 DE AGOSTO DE 2025
+**LEI Nº 11.883, DE 11 DE AGOSTO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BK:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-BK**:
 
 “Art. 65-BK - O Dia Municipal do Atirador Desportivo, constante no Anexo I desta lei, será incluído no calendário oficial de datas comemorativas do Município.”.
 
-**Art. 2º** - A letra H do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra H do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
+
+DIA COMEMORATIVO
 
 H - Dias comemorativos de agosto:
 
-|DATA |COMEMORAÇÃO | |3/8 |Dia Municipal do Atirador Desportivo |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>3/8</p>       </td>       <td>         <p>Dia Municipal do Atirador Desportivo</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -43,7 +45,9 @@ H - Dias comemorativos de agosto:
 
 Belo Horizonte, 11 de agosto de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 224/25, de autoria do vereador Pablo Almeida)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 224/25, de autoria do vereador Pablo Almeida)*
 

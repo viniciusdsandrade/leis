@@ -12,16 +12,18 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11811-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11811/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f1d8a8e9f0055"
 sha256_fonte: "e0a3d08be0c1ccfd5507c1b867e36f63be83296f70616bdd478ba13611c51bf2"
-sha256_texto: "402fe2165ada1ed8b23c51b97998e0b3c65474fd623c0001e6f8e1d0f5dce0c3"
+sha256_texto: "b1f2c842fbc46c6c6f4d3d3ac3f4460e40d63c66817faa030f33c463605dfbfc"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.811, de 7 de janeiro de 2025
 
-LEI Nº 11.811, DE 7 DE JANEIRO DE 2025 REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, IX)
+**LEI Nº 11.811, DE 7 DE JANEIRO DE 2025**
 
-Institui o Selo Estabelecimento Amigo do Celíaco, para certificar estabelecimentos comerciais que fabriquem ou comercializem alimentos que não contenham glúten em sua composição.
+***REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, IX)***
+
+**Institui o Selo Estabelecimento Amigo do Celíaco, para certificar estabelecimentos comerciais que fabriquem ou comercializem alimentos que não contenham glúten em sua composição.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -45,7 +47,9 @@ II - a adoção de medidas para evitar a contaminação cruzada por glúten dos 
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 940/24, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 940/24, de autoria do vereador Irlan Melo)*
 

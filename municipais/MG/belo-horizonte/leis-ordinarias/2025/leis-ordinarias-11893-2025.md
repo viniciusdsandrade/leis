@@ -12,24 +12,28 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11893.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11893/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7698e0a9b80198f5c703f0007f"
 sha256_fonte: "45605d35d4571fb68c26b947ddd3c78c5194e418ebc6bd7ac0242756b4cd6d7e"
-sha256_texto: "e8d45dc824f12e84214dfb780cc3261bfb1214447ffd6de9312b47e37b892534"
+sha256_texto: "5a2770445b4ba0a9f3848609e5f8299a272816fb7ac56506f07e828e658875f3"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.893, de 28 de agosto de 2025
 
-LEI Nº 11.893, DE 28 DE AGOSTO DE 2025
+**LEI Nº 11.893, DE 28 DE AGOSTO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O POVO DO MUNICÍPIO DE BELO HORIZONTE, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar com o seguinte acréscimo:
+**Art. 1º** - A **letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO G - Dias comemorativos de julho:
+“ANEXO I
 
-|DATA |COMEMORAÇÃO | |4/7 |Dia Municipal do Cooperativismo BH |
+DIA COMEMORATIVO
+
+G - Dias comemorativos de julho:
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>4/7</p>       </td>       <td>         <p>Dia Municipal do Cooperativismo BH</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -41,7 +45,9 @@ O POVO DO MUNICÍPIO DE BELO HORIZONTE, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 28 de agosto de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 333/25, de autoria dos vereadores Maninho Félix, Bruno Miranda, Diego Sanches, Helinho da Farmácia, Helton Junior, Juninho Los Hermanos, Uner Augusto e Wagner Ferreira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 333/25, de autoria dos vereadores Maninho Félix, Bruno Miranda, Diego Sanches, Helinho da Farmácia, Helton Junior, Juninho Los Hermanos, Uner Augusto e Wagner Ferreira)*
 

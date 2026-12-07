@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11895.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11895/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7698e0a9b8019914545c7100a9"
 sha256_fonte: "e374c8d19f076c461aa00feba1fda18e22fbcfc7c7d19fcdf275cb50f01b6849"
-sha256_texto: "28421a908860197957ffa8e49fd21598f466663d5223d3b449d6de52422fbb16"
+sha256_texto: "86d39b802b0b8bd7c0700f14656cac6d20fac697e4c455a8f538b46115902b96"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.895, de 3 de setembro de 2025
 
-LEI Nº 11.895, DE 3 DE SETEMBRO DE 2025
+**LEI Nº 11.895, DE 3 DE SETEMBRO DE 2025**
 
-Dá o nome de Cardeal Dom Serafim à Praça da Federação, no Bairro Coração Eucarístico.
+**Dá o nome de Cardeal Dom Serafim à Praça da Federação, no Bairro Coração Eucarístico.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 3 de setembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 322/25, de autoria do vereador Pedro Patrus)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 322/25, de autoria do vereador Pedro Patrus)*
 

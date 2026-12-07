@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11904.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11904/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7699a464500199a51a32990028"
 sha256_fonte: "db75d2d40fa74e5d5d4e6ea619d29a2f5e7f8c52ef41c678ea6a916d9aa8aa4e"
-sha256_texto: "3a8a88967a878f840e64b550ef21e9ff95974220fb9138625d442b71b1e7bd7c"
+sha256_texto: "ac3a40f91c17a26643355313edde7a03ec3e2d51efccbe153cbd1b7884db6190"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.904, de 1 de outubro de 2025
 
-LEI Nº 11.904, DE 1º DE OUTUBRO DE 2025
+**LEI Nº 11.904, DE 1º DE OUTUBRO DE 2025**
 
-Autoriza o Executivo a fornecer o sensor de monitoramento contínuo de glicose aos pacientes com diabetes tipo 1.
+**Autoriza o Executivo a fornecer o sensor de monitoramento contínuo de glicose aos pacientes com diabetes tipo 1.**
 
 O povo do Município de Belo Horizonte por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,9 @@ O povo do Município de Belo Horizonte por seus representantes, decreta e eu san
 
 Belo Horizonte, 1º de outubro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 18/25, de autoria do vereador Pablo Almeida)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 18/25, de autoria do vereador Pablo Almeida)*
 

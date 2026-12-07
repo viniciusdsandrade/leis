@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11818.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11818/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76946cc672019483964600006e"
 sha256_fonte: "eeb9869567375a3f9e7ebdcec33bf4b02ceb057060f40d4796584b30f11e02bd"
-sha256_texto: "a96e609de5c7fc7e3bd3b955ecbc13233e95a75136c9347e6cb800b39c2b245f"
+sha256_texto: "4a5d3033f6c9165bf8b3e45fef7c6f8f224fa829956f05f98041fe8286106745"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.818, de 17 de janeiro de 2025
 
-LEI Nº 11.818, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.818, DE 17 DE JANEIRO DE 2025**
 
-Institui a Política Municipal de Enfrentamento da Violência Política contra a Mulher.
+**Institui a Política Municipal de Enfrentamento da Violência Política contra a Mulher.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -87,7 +87,7 @@ V - visem fraudar a legislação eleitoral.
 
 **Art. 6º** - A Câmara Municipal de Belo Horizonte, a Prefeitura de Belo Horizonte e demais ambientes de atuação político-institucional do Município deverão expor em locais visíveis cartazes informativos sobre a política de que trata esta lei.
 
-**Parágrafo único** - Os cartazes a que se refere o caput deste artigo devem informar, ainda, os canais de denúncia disponíveis para o enfrentamento da violência política de que trata esta lei.
+**Parágrafo único** - Os cartazes a que se refere o *caput* deste artigo devem informar, ainda, os canais de denúncia disponíveis para o enfrentamento da violência política de que trata esta lei.
 
 **Art. 7º** - Os casos de violência política contra a mulher, conforme disposto no art. 1º desta lei, deverão ser comunicados às autoridades competentes, especialmente ao Ministério Público e, em se tratando de agentes políticos ou públicos, deverá ser instaurado processo administrativo e denúncia do caso perante a instituição a que pertencer a agressora ou o agressor, a fim de que seja aplicada a sanção disciplinar ou administrativa cabível, de acordo com procedimentos estabelecidos em lei.
 
@@ -95,7 +95,9 @@ V - visem fraudar a legislação eleitoral.
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 899/24, de autoria das vereadoras Cida Falabella, Iza Lourença, Professora Marli e Professora Nara)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 899/24, de autoria das vereadoras Cida Falabella, Iza Lourença, Professora Marli e Professora Nara)*
 

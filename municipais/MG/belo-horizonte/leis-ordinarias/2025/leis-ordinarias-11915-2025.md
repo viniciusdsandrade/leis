@@ -12,42 +12,48 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11915-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11915/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769dce59ed019df832fbea0183"
 sha256_fonte: "ce9d18bb53f586e6bd8931bfd1116300ed60e00fff7d4ade82060d9327a5feaf"
-sha256_texto: "543f1af749cac068a17e34ef1440f0068f174c631b2fda9ff4f4a31aae198776"
+sha256_texto: "0ee9afeade09d3f7a9d15646c81d6f3c12b777c2ea6f5f69b80d7c3cb353a7e2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.915, de 4 de novembro de 2025
 
-LEI Nº 11.915, DE 4 DE NOVEMBRO DE 2025
+**LEI Nº 11.915, DE 4 DE NOVEMBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 1º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, promulga a seguinte Lei:
 
-**Art. 1º** - O Anexo III - Mês Comemorativo - da Lei n° 11.397, de 30 de agosto de 2022, passa a vigorar com o seguinte acréscimo:
+**Art. 1º** - O **Anexo III - Mês Comemorativo - da Lei n° 11.397, de 30 de agosto de 2022**, passa a vigorar com o seguinte acréscimo:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |outubro |Outubro Violeta - Conscientização sobre o Respeito ao Idoso |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>outubro</p>       </td>       <td>         <p>Outubro Violeta - Conscientização sobre o Respeito ao Idoso</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
-**Art. 1º** - O Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar com o seguinte acréscimo:
+**Art. 1º** - O **Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar com o seguinte acréscimo:
 
-"ANEXO III MÊS COMEMORATIVO
+"ANEXO III
 
-|DATA |COMEMORAÇÃO | |junho |Junho Violeta - Combate à violência contra a pessoa idosa |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>junho</p>       </td>       <td>         <p>Junho Violeta - Combate à violência contra a pessoa idosa</p>       </td>     </tr>   </tbody> </table>
 
 ".
 
-**Art. 1º** com redação dada pela Lei nº 12.005, de 4/5/2026 (Art. 3º)
+***Art. 1º com redação dada pela Lei nº 12.005, de 4/5/2026 (Art. 3º)***
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Belo Horizonte, 4 de novembro de 2025
 
-Vereador Professor Juliano Lopes Presidente
+Vereador Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 398/25, de autoria do vereador Neném da Farmácia)
+Presidente
+
+*(Originária do Projeto de Lei nº 398/25, de autoria do vereador Neném da Farmácia)*
 

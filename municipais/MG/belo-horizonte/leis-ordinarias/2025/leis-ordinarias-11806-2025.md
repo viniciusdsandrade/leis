@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11806.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11806/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019445bdac1d020e"
 sha256_fonte: "eec0fa7939713c7e9eac7d71cc9a593f107e6f290152c5632bdbc3b42047d1a6"
-sha256_texto: "4cc8f361ba4f26e3a1f71e5d993392f2b617d46d243b3df7761ca83faab661d4"
+sha256_texto: "efe379c796aebeac9d6d737e60f35ea02e13d7e7c21e82100c8048be6287c2c2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.806, de 7 de janeiro de 2025
 
-LEI Nº 11.806, DE 7 DE JANEIRO DE 2025
+**LEI Nº 11.806, DE 7 DE JANEIRO DE 2025**
 
-Institui o Programa Farmácia Viva na Rede Municipal de Saúde de Belo Horizonte.
+**Institui o Programa Farmácia Viva na Rede Municipal de Saúde de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -67,7 +67,9 @@ XI - divulgar o Programa Farmácia Viva no sítio eletrônico da Prefeitura de B
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 831/24, de autoria das vereadoras Cida Falabella e Iza Lourença, e dos vereadores Dr. Bruno Pedralva e Pedro Patrus)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 831/24, de autoria das vereadoras Cida Falabella e Iza Lourença, e dos vereadores Dr. Bruno Pedralva e Pedro Patrus)*
 

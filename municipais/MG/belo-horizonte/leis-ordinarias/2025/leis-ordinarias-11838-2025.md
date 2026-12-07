@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11838.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11838/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695f1daae0195f1ddb4fc0003"
 sha256_fonte: "7f1eca31e2dbd4c421fb2d0abeefe8710d4964b882473914e05488d0bb71b111"
-sha256_texto: "952c5b5975b398076acbe95b7bd99d546688eedbbd949d0c8a5e531673841565"
+sha256_texto: "8ee310c1f738a25df1fca207bf3381700e6910e6d7a8540b05108ed47d128ecf"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.838, de 31 de março de 2025
 
-LEI Nº 11.838, DE 31 DE MARÇO DE 2025
+**LEI Nº 11.838, DE 31 DE MARÇO DE 2025**
 
-Dispõe sobre a adoção de medidas de estímulo ao desenvolvimento de startups e às atividades de ciência, tecnologia e inovação no Município.
+**Dispõe sobre a adoção de medidas de estímulo ao desenvolvimento de startups e às atividades de ciência, tecnologia e inovação no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** - Esta lei dispõe sobre a adoção de medidas de estímulo ao desenvolvimento de startups e às atividades de ciência, tecnologia e inovação no Município, com a finalidade de promover a inovação dos métodos de negócio e produção, aumentar a produtividade e a competitividade e promover a modernidade tecnológica, econômica e social de Belo Horizonte.
 
@@ -75,7 +75,7 @@ VII - transferência de tecnologia;
 
 VIII - estímulo à inovação nas empresas de Belo Horizonte.
 
-#### CAPÍTULO II DA ENCOMENDA TECNOLÓGICA
+#### CAPÍTULO II — DA ENCOMENDA TECNOLÓGICA
 
 **Art. 4º** - Os órgãos e as entidades da administração pública municipal poderão contratar diretamente ICTs públicas ou privadas, entidades de direito privado sem fins lucrativos ou empresas, isoladamente ou em consórcio, voltadas para atividades de pesquisa e de reconhecida capacitação tecnológica no setor, com vistas à realização de atividades de pesquisa, desenvolvimento e inovação que envolvam risco tecnológico, para solução de problema técnico específico ou obtenção de produto, serviço, design ou processo inovador, nos termos do art. 20 da Lei nº 10.973/04 e do inciso V do art. 75 da Lei Federal nº 14.133 , de 1º de abril de 2021.
 
@@ -209,7 +209,7 @@ III - os métodos objetivos de mensuração do desempenho dos produtos, dos serv
 
 IV - as exigências de certificações emitidas por instituições públicas ou privadas credenciadas, quando houver.
 
-#### CAPÍTULO III DO DESAFIO PÚBLICO
+#### CAPÍTULO III — DO DESAFIO PÚBLICO
 
 **Art. 10** - Ficam os órgãos e as entidades da administração pública municipal autorizados a promover ciclos de inovação aberta por meio da realização de desafios públicos.
 
@@ -229,19 +229,19 @@ V - os critérios de análise e classificação das propostas;
 
 VI - as premiações a serem concedidas às soluções mais bem classificadas.
 
-#### CAPÍTULO IV DA CONTRATAÇÃO PÚBLICA PARA SOLUÇÃO INOVADORA
+#### CAPÍTULO IV — DA CONTRATAÇÃO PÚBLICA PARA SOLUÇÃO INOVADORA
 
 **Art. 11** - Ficam os órgãos e as entidades da administração pública municipal autorizados a contratar pessoas físicas ou jurídicas, isoladamente ou em consórcio, para o teste de soluções inovadoras por elas desenvolvidas ou a serem desenvolvidas, com ou sem risco tecnológico, por meio de licitação na modalidade especial, nos termos dos arts. 12 e 13 da Lei Complementar Federal nº 182/21.
 
 **Art. 12** - Encerrado o contrato, os órgãos e as entidades da administração pública municipal poderão, sem nova licitação, celebrar contrato para fornecimento do produto, do processo ou da solução resultante da CPSI, ou para integração da solução à infraestrutura tecnológica ou ao processo de trabalho dos órgãos e entidades da administração pública municipal, nos termos do art. 15 da Lei Complementar Federal nº 182/21.
 
-#### CAPÍTULO V DO ESTÍMULO À FORMAÇÃO DE AMBIENTES PROMOTORES DE INOVAÇÃO
+#### CAPÍTULO V — DO ESTÍMULO À FORMAÇÃO DE AMBIENTES PROMOTORES DE INOVAÇÃO
 
 **Art. 13** - Ficam os órgãos e as entidades da administração pública municipal autorizados a apoiar a criação, a implantação e a consolidação de ambientes promotores da inovação, como forma de incentivar o desenvolvimento tecnológico, o aumento da competitividade e a interação entre as startups e as ICTs.
 
 **Parágrafo único** - Para atendimento ao caput deste artigo, serão observadas as determinações estabelecidas no Capítulo II da Lei Federal nº 10.973/04 e na Seção III do Capítulo II do Decreto Federal nº 9.283, de 7 de fevereiro de 2018.
 
-#### CAPÍTULO VI DO PROGRAMA DE AMBIENTE REGULATÓRIO EXPERIMENTAL - SANDBOX REGULATÓRIO
+#### CAPÍTULO VI — DO PROGRAMA DE AMBIENTE REGULATÓRIO EXPERIMENTAL - SANDBOX REGULATÓRIO
 
 **Art. 14** - Ficam os órgãos e as entidades da administração pública municipal autorizados a disponibilizar ambiente regulatório experimental - sandbox regulatório, sendo este um conjunto de condições especiais simplificadas para que as pessoas jurídicas participantes possam receber autorização temporária dos órgãos ou das entidades com competência de regulamentação setorial para desenvolver modelos de negócios inovadores e testar técnicas e tecnologias experimentais mediante o cumprimento de critérios e de limites previamente estabelecidos pelo órgão ou pela entidade reguladora e por meio de procedimento facilitado.
 
@@ -261,11 +261,11 @@ III - as normas abrangidas.
 
 **Parágrafo único** - Os processos realizados nos living labs serão regulados nos moldes do Programa de Ambiente Regulatório Experimental.
 
-#### CAPÍTULO VII DA PROMOÇÃO E DA DIVULGAÇÃO DE PESQUISAS E TECNOLOGIAS DESENVOVIDAS LOCALMENTE - VITRINE TECNOLÓGICA
+#### CAPÍTULO VII — DA PROMOÇÃO E DA DIVULGAÇÃO DE PESQUISAS E TECNOLOGIAS DESENVOVIDAS LOCALMENTE - VITRINE TECNOLÓGICA
 
 **Art. 17** - Ficam os órgãos e as entidades da administração pública municipal autorizados a instituir vitrine tecnológica, consistente em uma base de dados aberta que reúne trabalhos de várias áreas, oferecendo uma amostra das tecnologias.
 
-#### CAPÍTULO VIII DA TRANSFERÊNCIA DE TECNOLOGIA
+#### CAPÍTULO VIII — DA TRANSFERÊNCIA DE TECNOLOGIA
 
 **Art. 18** - Ficam os órgãos e as entidades da administração pública municipal autorizados a celebrar contrato de transferência de tecnologia e de licenciamento para outorga de direito de uso ou de exploração de criação por ela desenvolvida isoladamente ou por meio de parceria.
 
@@ -273,13 +273,13 @@ III - as normas abrangidas.
 
 **Parágrafo único** - A cessão a terceiro mediante remuneração de que trata o caput deste artigo será precedida de ampla publicidade no sítio eletrônico oficial da administração pública municipal.
 
-#### CAPÍTULO IX DO ESTÍMULO À INOVAÇÃO NAS EMPRESAS DO MUNICÍPIO
+#### CAPÍTULO IX — DO ESTÍMULO À INOVAÇÃO NAS EMPRESAS DO MUNICÍPIO
 
 **Art. 20** - Ficam os órgãos e as entidades da administração pública municipal autorizados a promover e incentivar a pesquisa e o desenvolvimento de produtos, serviços e processos inovadores em empresas situadas no Município e em entidades municipais de direito privado sem fins econômicos, mediante a concessão de recursos financeiros, humanos, materiais ou de infraestrutura a serem ajustados em instrumentos específicos e destinados a apoiar atividades de pesquisa, desenvolvimento e inovação - PD&I.
 
 **Parágrafo único** - Para atendimento ao disposto no caput deste artigo, serão observadas as determinações estabelecidas no Capítulo IV da Lei Federal nº 10.973/04 e no Capítulo IV do Decreto Federal nº 9.283/18.
 
-#### CAPÍTULO X DISPOSIÇÕES FINAIS
+#### CAPÍTULO X — DISPOSIÇÕES FINAIS
 
 **Art. 21** - O Executivo regulamentará o disposto nesta lei.
 
@@ -287,7 +287,9 @@ III - as normas abrangidas.
 
 Belo Horizonte, 31 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.012/24, de autoria das vereadoras Cida Falabella, Fernanda Pereira Altoé, Flávia Borja, Iza Lourença, Janaina Cardoso, Loíde Gonçalves, Professora Marli e Trópia, e dos vereadores Braulio Lara, Bruno Miranda, Ciro Pereira, Dr. Bruno Pedralva, Gilson Guimarães, Helinho da Farmácia, Henrique Braga, Irlan Melo, Maninho Félix, Pedro Patrus, Professor Juliano Lopes, Rubão, Wanderley Porto e Wilsinho da Tabu)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 1.012/24, de autoria das vereadoras Cida Falabella, Fernanda Pereira Altoé, Flávia Borja, Iza Lourença, Janaina Cardoso, Loíde Gonçalves, Professora Marli e Trópia, e dos vereadores Braulio Lara, Bruno Miranda, Ciro Pereira, Dr. Bruno Pedralva, Gilson Guimarães, Helinho da Farmácia, Henrique Braga, Irlan Melo, Maninho Félix, Pedro Patrus, Professor Juliano Lopes, Rubão, Wanderley Porto e Wilsinho da Tabu)*
 

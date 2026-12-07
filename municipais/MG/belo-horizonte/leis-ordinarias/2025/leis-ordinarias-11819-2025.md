@@ -12,16 +12,18 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11819-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11819/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f1d8eff230059"
 sha256_fonte: "593bcf0ce523d7019c16f3be03b5bc2b5c32957f5052cf3cfeeec3b7c91a9615"
-sha256_texto: "2d075692840c19a305460150beaa1aab062faadce6af90b45aadee99e2f6e368"
+sha256_texto: "2f3be6febe62bbfed24eb450ddb8bdc6bfd8df3e35329bc0cdcc92af1c10f730"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.819, de 17 de janeiro de 2025
 
-LEI Nº 11.819, DE 17 DE JANEIRO DE 2025 REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, X)
+**LEI Nº 11.819, DE 17 DE JANEIRO DE 2025**
 
-Institui o Selo Contabilista Amigo da Criança, do Adolescente e do Idoso.
+***REVOGADA PELA LEI Nº 12.062, DE 30/6/2026 (ART. 46, X)***
+
+**Institui o Selo Contabilista Amigo da Criança, do Adolescente e do Idoso.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -49,7 +51,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 936/24, de autoria do vereador Bruno Miranda)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 936/24, de autoria do vereador Bruno Miranda)*
 

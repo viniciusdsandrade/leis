@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11909.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11909/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a03eef1019a2aab4d1400ae"
 sha256_fonte: "2182f933ace3a2d8466f85feb1f4df4a8409ae9399eee73064c5aa10ff6e095f"
-sha256_texto: "b220dcf8a39e4ef5ce63f61c168359fa6772ca24c756eaba5b34030efb04a8d0"
+sha256_texto: "85062563151182c51e42cbc605196dad5bc090de17de0ebfdad7e9c916a8902e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.909, de 24 de outubro de 2025
 
-LEI Nº 11.909, DE 24 DE OUTUBRO DE 2025
+**LEI Nº 11.909, DE 24 DE OUTUBRO DE 2025**
 
-Altera a classificação da Rua Borges quanto à permissividade de usos no trecho que especifica, no Bairro Indaiá.
+**Altera a classificação da Rua Borges quanto à permissividade de usos no trecho que especifica, no Bairro Indaiá.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,9 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 24 de outubro de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 87/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 87/25, de autoria do Executivo)*
 

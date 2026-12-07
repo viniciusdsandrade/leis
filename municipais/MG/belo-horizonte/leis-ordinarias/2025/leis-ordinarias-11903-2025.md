@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11903.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11903/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769994e6f301999a8a52b70024"
 sha256_fonte: "7d3fa674b99860990b748487ffea907d408b8204410904dd8b206a1e35612818"
-sha256_texto: "10c654411f71b75b320ae60f15a454252a362e3487e15057c91215a1ed8e7cce"
+sha256_texto: "28f800396eb401ba66f8cbcf66586f4e413fae7417b69d349d957645e0330bea"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.903, de 29 de setembro de 2025
 
-LEI Nº 11.903, DE 29 DE SETEMBRO DE 2025
+**LEI Nº 11.903, DE 29 DE SETEMBRO DE 2025**
 
-Cria vagas para cargos efetivos na estrutura organizacional da CMBH e dá outras providências.
+**Cria vagas para cargos efetivos na estrutura organizacional da CMBH e dá outras providências.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,9 @@ IV - 1 (uma) vaga para o cargo efetivo de Administrador.
 
 Belo Horizonte, 29 de setembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 456/25, de autoria da Mesa)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 456/25, de autoria da Mesa)*
 

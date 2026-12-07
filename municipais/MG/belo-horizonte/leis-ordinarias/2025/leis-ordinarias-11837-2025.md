@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11837.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11837/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695a58bed0195d25f17cb00a4"
 sha256_fonte: "abeaf7ae22d50f83185ae859e005462ed242c7abf637984b44e017036cb9436f"
-sha256_texto: "3c2d59faf47f7e35d7bdace073ee473fdd5ac1c360719b0b20d10427d02ad886"
+sha256_texto: "5e5b500c743bfa029a50e4b127230d998449d92fad13a4a25c5ae0460cc5bbac"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.837, de 25 de março de 2025
 
-LEI Nº 11.837, DE 25 DE MARÇO DE 2025
+**LEI Nº 11.837, DE 25 DE MARÇO DE 2025**
 
-Altera a Lei nº 11.397/22, que “Consolida legislação que institui datas comemorativas no Município”.
+**Altera a Lei nº 11.397/22, que “Consolida legislação que institui datas comemorativas no Município”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-AX:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-AX**:
 
 “Art. 65-AX - O Dia Municipal de Doar, constante no Anexo I desta lei, tem por objetivos:
 
@@ -37,13 +37,13 @@ III - incentivar a promoção de atividades relacionadas ao Dia Municipal de Doa
 
 IV - divulgar as ações do Dia Municipal de Doar em canais oficiais de imprensa e em meios eletrônicos do Município.”.
 
-**Art. 2º** - Fica acrescentada ao Anexo I - Dia Comemorativo - da Lei nº 11.397/22 a seguinte letra N - Dias comemorativos móveis:
+**Art. 2º** - Fica acrescentada ao **Anexo I - Dia Comemorativo - da Lei nº 11.397/22** a seguinte **letra N - Dias comemorativos móveis**:
 
 “ANEXO I
 
 N - Dias comemorativos móveis:
 
-|DATA |COMEMORAÇÃO | |terça-feira subsequente ao Dia Nacional de Ação de Graças |Dia Municipal de Doar |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>terça-feira subsequente ao Dia Nacional de Ação de Graças</p>       </td>       <td>         <p>Dia Municipal de Doar</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -51,7 +51,9 @@ N - Dias comemorativos móveis:
 
 Belo Horizonte, 25 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.017/24, de autoria da vereadora Marilda Portela)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 1.017/24, de autoria da vereadora Marilda Portela)*
 

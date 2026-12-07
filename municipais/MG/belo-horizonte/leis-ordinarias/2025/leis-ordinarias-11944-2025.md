@@ -12,22 +12,22 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11944.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11944/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b8dffc63d0387"
 sha256_fonte: "007581f6d89495403a6011f384f6379620017aebb7b10887f5b7f929d1944f9a"
-sha256_texto: "dfd7d1562a26f42708cf267d7ceeaa5b989371e245e1251c592b03146f037577"
+sha256_texto: "41f3d5eeba290ec394784e53586ffbd3e53efca7d847c3be0bd8cf54851b93c0"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.944, de 30 de dezembro de 2025
 
-LEI Nº 11.944, DE 30 DE DEZEMBRO DE 2025
+**LEI Nº 11.944, DE 30 DE DEZEMBRO DE 2025**
 
-Autoriza o Poder Executivo a instituir a Política Municipal de Atenção Integral à Saúde do Homem.
+**Autoriza o Poder Executivo a instituir a Política Municipal de Atenção Integral à Saúde do Homem.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a instituir a Política Municipal de Atenção Integral à Saúde do Homem.
 
-**Parágrafo único** - A política de que trata o caput deste artigo visa promover a melhoria das condições de saúde da população masculina do Município de Belo Horizonte, contribuindo de modo efetivo para a redução da morbidade e da mortalidade dessa população, por meio do enfrentamento racional dos fatores de risco e da facilitação do acesso, das ações e dos serviços de assistência integral à saúde.
+**Parágrafo único** - A política de que trata o *caput* deste artigo visa promover a melhoria das condições de saúde da população masculina do Município de Belo Horizonte, contribuindo de modo efetivo para a redução da morbidade e da mortalidade dessa população, por meio do enfrentamento racional dos fatores de risco e da facilitação do acesso, das ações e dos serviços de assistência integral à saúde.
 
 **Art. 2º** - A política de que trata o art. 1º desta lei será regida pelos seguintes princípios:
 
@@ -75,7 +75,9 @@ VIII - analisar os indicadores que permitam o monitoramento das ações e dos se
 
 Belo Horizonte, 30 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 62/25, de autoria do vereador Maninho Félix)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 62/25, de autoria do vereador Maninho Félix)*
 

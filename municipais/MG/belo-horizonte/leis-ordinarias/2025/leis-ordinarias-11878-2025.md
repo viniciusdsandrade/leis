@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11878.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11878/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76987b841f0198996c8878006c"
 sha256_fonte: "4e451fb59b49af851859122d4232e8b5255d09a301fb3f50ba1b02f0797e2c5c"
-sha256_texto: "4a962f046b5c1100eb7fadc8a40f6c1d5b001fa0b1ea27b49cec49599bcace51"
+sha256_texto: "4d915557913b7cd5c0400d783a38b5a21aead51c4cb684b046f3a2820c9bfcbd"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.878, de 8 de agosto de 2025
 
-LEI Nº 11.878, DE 8 DE AGOSTO DE 2025
+**LEI Nº 11.878, DE 8 DE AGOSTO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BJ:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BJ**:
 
 “Art. 65-BJ - O Dia Municipal da Música Gospel, constante no Anexo I desta lei, tem como objetivos:
 
@@ -33,9 +33,15 @@ I - celebrar a música gospel como um dos gêneros musicais mais expressivos e p
 
 II - reconhecer e valorizar a contribuição da música gospel para o Município e para o País.”.
 
-**Art. 2º** - A letra F do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - **A letra F do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO F - Dias comemorativos de junho: |DATA |COMEMORAÇÃO | |9/6 |Dia Municipal da Música Gospel |
+“ANEXO I
+
+DIA COMEMORATIVO
+
+F - Dias comemorativos de junho:
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>9/6</p>       </td>       <td>         <p>Dia Municipal da Música Gospel</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -43,7 +49,9 @@ II - reconhecer e valorizar a contribuição da música gospel para o Município
 
 Belo Horizonte, 8 de agosto de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 209/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 209/25, de autoria do vereador Neném da Farmácia)*
 

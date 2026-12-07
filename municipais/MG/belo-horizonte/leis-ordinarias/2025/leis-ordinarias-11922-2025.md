@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11922.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11922/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a916734019a9171dec10003"
 sha256_fonte: "708fd565669d217d14f83ae9adc81a30cd0585cb3bbd6b8a3bb766181bc9dcf4"
-sha256_texto: "839f1a95cdb4682560aa301246936f07a9fbb69e8330e80ac0a98ac4e8531017"
+sha256_texto: "94e9d60069d278d243b53decb7d9a98c42d5fb2ac1e3b7545d3cdea274f88c21"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.922, de 14 de novembro de 2025
 
-LEI Nº 11.922, DE 14 DE NOVEMBRO DE 2025
+**LEI Nº 11.922, DE 14 DE NOVEMBRO DE 2025**
 
-Autoriza a desafetação e a alienação do bem imóvel que especifica.
+**Autoriza a desafetação e a alienação do bem imóvel que especifica.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,13 +29,15 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 2º** - Fica autorizada a alienação do bem imóvel localizado na área especificada no art. 1º desta lei, nos termos da Lei Federal nº 14.133, de 1º de abril de 2021.
 
-**Parágrafo único** - A alienação de que trata o caput deste artigo deve atender ao interesse público e ser precedida de avaliação realizada pelo Executivo, considerando os valores de mercado, e atualizada antes de finalizado o processo de alienação.
+**Parágrafo único** - A alienação de que trata o *caput* deste artigo deve atender ao interesse público e ser precedida de avaliação realizada pelo Executivo, considerando os valores de mercado, e atualizada antes de finalizado o processo de alienação.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
 Belo Horizonte, 14 de novembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.016/24, de autoria do vereador Irlan Melo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 1.016/24, de autoria do vereador Irlan Melo)*
 

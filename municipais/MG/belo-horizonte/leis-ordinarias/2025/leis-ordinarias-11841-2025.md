@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11841-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11841/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e50626d019eb12918ba029b"
 sha256_fonte: "60ac29c1604d3358c9209dea351b6c3a7021b43c6b9f681341dd9ca0a7b4804c"
-sha256_texto: "6ac8d26f108f395f4677c3a142b052334a7d39be6046243a4c98cda8de7cfc88"
+sha256_texto: "20a926ee708fd7a574618db0ed8ff14a295472969979fc56c0eba29b7b5ae0a6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.841, de 31 de março de 2025
 
-LEI Nº 11.841, DE 31 DE MARÇO DE 2025
+**LEI Nº 11.841, DE 31 DE MARÇO DE 2025**
 
-Autoriza a desafetação da área que menciona.
+**Autoriza a desafetação da área que menciona.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 1º** - Fica autorizada a desafetação, passando a integrar o patrimônio dominial do Município, da área de aproximadamente 346,74m2 (trezentos e quarenta e seis vírgula setenta e quatro metros quadrados) correspondente ao trecho não implantado da Rua Rovigo, código 059457, localizado entre trecho do lote 16 e lote 21 da quadra 74 e trecho do lote 39 da quadra 75, conforme planta CP 158111H, no Bairro Bandeirantes.
 
-**Art. 1º** com redação dada pela Lei nº 12.032, de 9/6/2026 (Art. 1º)
+***Art. 1º com redação dada pela Lei nº 12.032, de 9/6/2026 (Art. 1º)***
 
 **Art. 2º** - Fica autorizada a alienação, na forma de venda ou permuta, da área descrita no art. 1º desta lei.
 
@@ -47,7 +47,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 31 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 933/24, de autoria do vereador Jorge Santos)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 933/24, de autoria do vereador Jorge Santos)*
 

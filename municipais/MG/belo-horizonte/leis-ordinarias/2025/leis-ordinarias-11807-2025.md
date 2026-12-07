@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11807.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11807/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019445bfe0550213"
 sha256_fonte: "bafc0b7abce4f3ee098f55cd6fd48bda1bddd804cb48cd465ab39d38f8d47d55"
-sha256_texto: "505f742dd0bc7f53484cf89d0bfd6a0e6d0a23e5005f18bb612e8f657fa2fe91"
+sha256_texto: "66770e102be637a410589210e1a652fe725db95408220cbad65f68b0339824a1"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.807, de 7 de janeiro de 2025
 
-LEI Nº 11.807, DE 7 DE JANEIRO DE 2025
+**LEI Nº 11.807, DE 7 DE JANEIRO DE 2025**
 
-Institui a Campanha Municipal de Conscientização sobre os Riscos da Exposição Prolongada a Telas para Crianças e Adolescentes.
+**Institui a Campanha Municipal de Conscientização sobre os Riscos da Exposição Prolongada a Telas para Crianças e Adolescentes.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,7 @@ IV - propor estratégias e atividades que estimulem o desenvolvimento social, f�
 
 **Art. 3º** - A campanha a que se refere esta lei poderá ser desenvolvida no Município por meio das seguintes ações:
 
-I - apresentação de palestras e workshops em escolas, em unidades de saúde e em outros espaços comunitários;
+I - apresentação de palestras e *workshops* em escolas, em unidades de saúde e em outros espaços comunitários;
 
 II - distribuição de materiais educativos, como folhetos, cartazes e vídeos informativos;
 
@@ -55,7 +55,9 @@ V - incentivo à prática de atividades ao ar livre e de esportes, bem como a cr
 
 Belo Horizonte, 7 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 921/24, de autoria do vereador Fernando Luiz)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 921/24, de autoria do vereador Fernando Luiz)*
 

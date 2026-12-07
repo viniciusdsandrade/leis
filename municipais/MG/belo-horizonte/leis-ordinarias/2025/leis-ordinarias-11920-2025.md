@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11920.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11920/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a6e6ae2019a7d0c1fff0095"
 sha256_fonte: "af6f26ef4c395393610d8a271e0f0f4e63c1d58bff825d262e29ce1438b29207"
-sha256_texto: "2b8f02e468c87e8cd8f382ec8e0c923f1aeb75559991447bded0f769a8bdab48"
+sha256_texto: "7718ff5c4a75363d9fa9327c0ce3d57abbb648cbbb1cd8c5343e693d9de34da1"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.920, de 12 de novembro de 2025
 
-LEI Nº 11.920, DE 12 DE NOVEMBRO DE 2025
+**LEI Nº 11.920, DE 12 DE NOVEMBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo no município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BT:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022,** o seguinte **art. 65-BT:**
 
 “Art. 65-BT - O Dia Municipal de Incentivo à Política de Planejamento Familiar, constante no Anexo I desta lei, terá por objetivo:
 
@@ -45,13 +45,15 @@ VII - realizar o acesso à informação sobre as Infecções Sexualmente Transmi
 
 **Parágrafo único** - O Executivo, por meio de seu órgão competente, ficará responsável pela realização das atividades previstas neste artigo.”.
 
-**Art. 2º** - A letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra G do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO
+“ANEXO I
+
+DIA COMEMORATIVO
 
 G - Dias comemorativos de julho:
 
-|DATA |COMEMORAÇÃO | |7/7 |Dia Municipal de Incentivo à Política de Planejamento Familiar |
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>7/7</p>       </td>       <td>         <p>Dia Municipal de Incentivo à Política de Planejamento Familiar</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -59,7 +61,9 @@ G - Dias comemorativos de julho:
 
 Belo Horizonte, 12 de novembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 256/25, de autoria das vereadoras Iza Lourença, Cida Falabella, Juhlia Santos e Luiza Dulci)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 256/25, de autoria das vereadoras Iza Lourença, Cida Falabella, Juhlia Santos e Luiza Dulci)*
 

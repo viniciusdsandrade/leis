@@ -12,22 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11884.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11884/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76987b841f01989e66c9ad0100"
 sha256_fonte: "c4a85b27515c5a0ff3a9efa63fb099da4c68fdc5bf7a681c827543414d76fb74"
-sha256_texto: "b2171369c557598c10976f812275d4388ab326b04d033d3a6be0a5ce2c316237"
+sha256_texto: "c623d08f71b45ff1002088229b2a42cce5edad710be3b19ec15d6c5b8e29bcc4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.884, de 11 de agosto de 2025
 
-LEI Nº 11.884, DE 11 DE AGOSTO DE 2025
+**LEI Nº 11.884, DE 11 DE AGOSTO DE 2025**
 
-Acrescenta inciso ao Anexo Único da Lei nº 8.762/04, que “Dispõe sobre o Calendário Oficial de Festas e Eventos do Município”.
+**Acrescenta inciso ao Anexo Único da Lei nº 8.762/04, que “Dispõe sobre o Calendário Oficial de Festas e Eventos do Município”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Anexo Único da Lei nº 8.762, de 16 de janeiro de 2004, o seguinte inciso LXXXV:
+**Art. 1º** - Fica acrescentado ao **Anexo Único da Lei nº 8.762, de 16 de janeiro de 2004**, o seguinte **inciso LXXXV**:
 
-“ANEXO ÚNICO CALENDÁRIO OFICIAL DE FESTAS E EVENTOS DO MUNICÍPIO DE BELO HORIZONTE - COFEM-BH
+“ANEXO ÚNICO
+
+CALENDÁRIO OFICIAL DE FESTAS E EVENTOS DO MUNICÍPIO DE BELO HORIZONTE - COFEM-BH
 
 [...]
 
@@ -37,7 +39,9 @@ LXXXV - Comida di Buteco.”.
 
 Belo Horizonte, 11 de agosto de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 245/25, de autoria do vereador Sargento Jalyson)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 245/25, de autoria do vereador Sargento Jalyson)*
 

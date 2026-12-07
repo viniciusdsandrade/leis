@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11817.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11817/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76946cc6720194838f3fe20060"
 sha256_fonte: "b2949330b735c7de2f111b462200c71228d018b43c423aebd112c961a972a3ed"
-sha256_texto: "58291d34a185344dbaadddbe5203e228c0ab12ed9334b5bb1f1508cef666bd2f"
+sha256_texto: "62311100463aa9385de5abd089ec50fb836585bea0a7f1ee3879ce0528392467"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.817, de 17 de janeiro de 2025
 
-LEI Nº 11.817, DE 17 DE JANEIRO DE 2025
+**LEI Nº 11.817, DE 17 DE JANEIRO DE 2025**
 
-Institui o Programa de Atendimento Especializado às Crianças e aos Adolescentes com Deficiência nas Escolas Municipais de Belo Horizonte.
+**Institui o Programa de Atendimento Especializado às Crianças e aos Adolescentes com Deficiência nas Escolas Municipais de Belo Horizonte.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,9 @@ VII - planejamento pedagógico das necessidades educacionais.
 
 Belo Horizonte, 17 de janeiro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 944/24, de autoria da Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 944/24, de autoria da Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo)*
 

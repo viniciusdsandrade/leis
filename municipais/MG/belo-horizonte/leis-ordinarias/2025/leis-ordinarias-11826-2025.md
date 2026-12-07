@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11826.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11826/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7694f97e930194f9b2fdfb000f"
 sha256_fonte: "c4fb6809398db7a89dc080404539e257d0899c2eaa2e41ec25f9846c5aafc40e"
-sha256_texto: "4a7f663108238f2031e51aa6ba98e145fc222d581b8ee56accffa9d2c5ee2b7e"
+sha256_texto: "18de7ccb0457c3d25d053a2914fa443657d3e78ed725b96baf8b6cb09a3c1ea6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.826, de 11 de fevereiro de 2025
 
-LEI Nº 11.826, DE 11 DE FEVEREIRO DE 2025
+**LEI Nº 11.826, DE 11 DE FEVEREIRO DE 2025**
 
-Autoriza a desafetação das partes não implantadas da área verde que menciona no Bairro Tupi A e sua alienação na forma de venda ou permuta.
+**Autoriza a desafetação das partes não implantadas da área verde que menciona no Bairro Tupi A e sua alienação na forma de venda ou permuta.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 6º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, tendo sido rejeitado o Veto Total oposto pelo Excelentíssimo Senhor Prefeito à Proposição de Lei nº 141/24, promulga a seguinte lei:
 
@@ -39,7 +39,9 @@ O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuiçõe
 
 Belo Horizonte, 11 de fevereiro de 2025
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 776/23, de autoria da vereadora Loíde Gonçalves)
+Presidente
+
+*(Originária do Projeto de Lei nº 776/23, de autoria da vereadora Loíde Gonçalves)*
 

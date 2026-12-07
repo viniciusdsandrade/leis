@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11918.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11918/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a6e6ae2019a7d00dfcd0089"
 sha256_fonte: "b6d7322198e46cb4b0bf9752186edf3f5e853f7783c2c556f8c4229bd6fe9597"
-sha256_texto: "060f7ddf74870d930307f1e7696736a58b4f4e86295231d5f76e5a868b55dbb3"
+sha256_texto: "791e6d607362863feec9884e45425c443c5ebb227826324f733dfe43246a3422"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.918, de 12 de novembro de 2025
 
-LEI Nº 11.918, DE 12 DE NOVEMBRO DE 2025
+**LEI Nº 11.918, DE 12 DE NOVEMBRO DE 2025**
 
-Institui a Política Municipal de Proteção dos Direitos da Pessoa com Fibromialgia.
+**Institui a Política Municipal de Proteção dos Direitos da Pessoa com Fibromialgia.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -59,7 +59,9 @@ V - estímulo à inserção das pessoas com fibromialgia no mercado de trabalho.
 
 Belo Horizonte, 12 de novembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 872/24, de autoria da vereadora Loíde Gonçalves)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 872/24, de autoria da vereadora Loíde Gonçalves)*
 

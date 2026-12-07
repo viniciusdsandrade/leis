@@ -12,24 +12,26 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11906.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11906/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7699a464500199a51b592d002e"
 sha256_fonte: "393affc296b1e7c750e88fc95addce58c8cf9f5f807977df899f6f154f960412"
-sha256_texto: "ad68f398a7d0369b8e1c0522425701ea3dc9c7bd55415645d6b06d0002892290"
+sha256_texto: "e2f54a28f1ccf004fb52b5cc15ad8aebb98ccf7328de19f6ac1997868505792b"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.906, de 1 de outubro de 2025
 
-LEI Nº 11.906, DE 1º DE OUTUBRO DE 2025
+**LEI Nº 11.906, DE 1º DE OUTUBRO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022, passa a vigorar com o seguinte acréscimo:
+**Art. 1º** - **O Anexo III - Mês Comemorativo - da Lei nº 11.397, de 30 de agosto de 2022**, passa a vigorar com o seguinte acréscimo:
 
-“ANEXO III MÊS COMEMORATIVO
+“ANEXO III
 
-|DATA |COMEMORAÇÃO | |abril |Mês da Conscientização da Doença de Parkinson, denominado Tulipa Vermelha |
+MÊS COMEMORATIVO
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>abril</p>       </td>       <td>         <p>Mês da Conscientização da Doença de Parkinson, denominado Tulipa Vermelha</p>       </td>     </tr>   </tbody> </table>
 
 ”.
 
@@ -37,7 +39,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 1º de outubro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 369/25, de autoria do vereador Neném da Farmácia)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 369/25, de autoria do vereador Neném da Farmácia)*
 

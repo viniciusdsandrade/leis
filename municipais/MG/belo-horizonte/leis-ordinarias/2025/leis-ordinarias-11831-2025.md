@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11831.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11831/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769543c08e01958a24613b00a7"
 sha256_fonte: "39bcaf6de3495fe030932c56bebaac3a6a3dd4daa06a3c259a5118a79f3f36b5"
-sha256_texto: "fec10f9a3bc9f17f8bc6496343ce886d98b5260d9806cfc9802df6d26e55f4c7"
+sha256_texto: "a9d73a2b3575bbe9caf436b289d7251895fc7135385a5c9ae21c76259e08d100"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.831, de 11 de março de 2025
 
-LEI Nº 11.831, DE 11 DE MARÇO DE 2025
+**LEI Nº 11.831, DE 11 DE MARÇO DE 2025**
 
-Dá nova redação ao § 5º do art. 19 da Lei nº 7.031/96, que “Dispõe sobre a normatização complementar dos procedimentos relativos à saúde pelo Código Sanitário Municipal e dá outras providências”.
+**Dá nova redação ao § 5º do art. 19 da Lei nº 7.031/96, que “Dispõe sobre a normatização complementar dos procedimentos relativos à saúde pelo Código Sanitário Municipal e dá outras providências”.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-Art. 1º- O § 5º do art. 19 da Lei nº 7.031, de 12 de janeiro de 1996, passa a vigorar com a seguinte redação:
+Art. 1º- O **§ 5º do art. 19 da Lei nº 7.031, de 12 de janeiro de 1996**, passa a vigorar com a seguinte redação:
 
 “Art. 19 - [...]
 
@@ -39,7 +39,9 @@ II - 3 (três) anos para os estabelecimentos de que trata o inciso I do art. 18 
 
 Belo Horizonte, 11 de março de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte em exercício
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 1.020/24, de autoria do Executivo)
+Prefeito de Belo Horizonte em exercício
+
+*(Originária do Projeto de Lei nº 1.020/24, de autoria do Executivo)*
 

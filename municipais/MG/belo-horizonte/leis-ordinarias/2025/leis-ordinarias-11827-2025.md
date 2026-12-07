@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11827.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11827/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7694f97e9301951dc98d0b0130"
 sha256_fonte: "3c26841f06f71607bb813b102bc48948f0ae9aaa484dd29acad9c032cf6cb2f0"
-sha256_texto: "abc1c00704b848df6daca62093ba52e79c75fb98f7b2f1daf8a414f1dee09a9f"
+sha256_texto: "94d30f7375f8dc90593b0392b408fad5531b419ac14b2d34a939316e0ada6fba"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.827, de 18 de fevereiro de 2025
 
-LEI Nº 11.827, DE 18 DE FEVEREIRO DE 2025
+**LEI Nº 11.827, DE 18 DE FEVEREIRO DE 2025**
 
-Institui o Programa Jovem Atleta.
+**Institui o Programa Jovem Atleta.**
 
 O Presidente da Câmara Municipal de Belo Horizonte, no uso de suas atribuições legais e atendendo ao que dispõe o § 6º, combinado com o § 8º do art. 92 da Lei Orgânica do Município de Belo Horizonte, tendo sido rejeitado o Veto Total oposto pelo Excelentíssimo Senhor Prefeito à Proposição de Lei nº 147/24, promulga a seguinte lei:
 
@@ -69,7 +69,9 @@ V - a forma de premiação.
 
 Belo Horizonte, 18 de fevereiro de 2025
 
-Professor Juliano Lopes Presidente
+Professor Juliano Lopes
 
-(Originária do Projeto de Lei nº 705/23, de autoria do vereador Rubão)
+Presidente
+
+*(Originária do Projeto de Lei nº 705/23, de autoria do vereador Rubão)*
 

@@ -12,24 +12,24 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11892.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11892/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7698e0a9b80198f5c22e0e007c"
 sha256_fonte: "4bb092f7f4955ab1d566f4f5a6aaed4a9d85985b133d2d57748d4dd4694cc350"
-sha256_texto: "2a0b45c020840803616706dfc4e7785f8c9459b796103ac54bcfdb946ac37971"
+sha256_texto: "f0b3dac94822c7064ac525152be9c6030c1e7b22fcefa361294a259596f9d436"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.892, de 28 de agosto de 2025
 
-LEI Nº 11.892, DE 28 DE AGOSTO DE 2025
+**LEI Nº 11.892, DE 28 DE AGOSTO DE 2025**
 
-Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.
+**Altera a Lei nº 11.397/22, que consolida legislação que institui datas comemorativas no Município.**
 
 O POVO DO MUNICÍPIO DE BELO HORIZONTE, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica acrescentado ao Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022, o seguinte art. 65-BQ:
+**Art. 1º** - Fica acrescentado ao **Capítulo II - Dos Dias Comemorativos - da Lei nº 11.397, de 30 de agosto de 2022**, o seguinte **art. 65-BQ**:
 
 “Art.65-BQ - O Dia Municipal de Conscientização sobre a Síndrome de Prader-Willi - SPW, constante no Anexo I desta lei, observará o disposto neste artigo.
 
-**Parágrafo único** - A data a que se refere o caput deste artigo tem como objetivos:
+**Parágrafo único** - A data a que se refere o *caput* deste artigo tem como objetivos:
 
 I - difundir informações sobre a SPW, suas causas, sintomas e possibilidades de intervenção precoce;
 
@@ -41,11 +41,15 @@ IV - apoiar iniciativas da sociedade civil organizada voltadas ao acolhimento de
 
 V - incentivar parcerias interinstitucionais para desenvolver políticas públicas específicas para doenças genéticas raras.”.
 
-**Art. 2º** - A letra E do Anexo I - Dia Comemorativo - da Lei nº 11.397/22 passa a vigorar com o seguinte acréscimo:
+**Art. 2º** - A **letra E do Anexo I - Dia Comemorativo - da Lei nº 11.397/22** passa a vigorar com o seguinte acréscimo:
 
-“ANEXO I DIA COMEMORATIVO E - Dias comemorativos de maio:
+“ANEXO I
 
-|DATA |COMEMORAÇÃO | |15/5 |Dia Municipal de Conscientização sobre a Síndrome de Prader-Willi – SPW |
+DIA COMEMORATIVO
+
+E - Dias comemorativos de maio:
+
+<table>   <tbody>     <tr>       <td>         <p>DATA</p>       </td>       <td>         <p>COMEMORAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>15/5</p>       </td>       <td>         <p>Dia Municipal de Conscientização sobre a Síndrome de Prader-Willi – SPW</p>       </td>     </tr>   </tbody> </table>
 
 .”.
 
@@ -53,7 +57,9 @@ V - incentivar parcerias interinstitucionais para desenvolver políticas públic
 
 Belo Horizonte, 28 de agosto de 2025
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 321/25, de autoria da vereadora Dra. Michelly Siqueira)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 321/25, de autoria da vereadora Dra. Michelly Siqueira)*
 

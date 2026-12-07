@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11943.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11943/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b8dfd8d8c037d"
 sha256_fonte: "c8ec6ba49304bca440b74b21ed6ab5419aa8fc125c681de6f2a162dc80b8d1a2"
-sha256_texto: "de19802c5a9af74d7ab9b470d75c2b4b2fc27f799f8e82f5867a149707af4458"
+sha256_texto: "d1d82e016b9f6b2a9aa883907e95500b266bb04573f24b3cf0fbfd63ddb2edbf"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.943, de 30 de dezembro de 2025
 
-LEI Nº 11.943, DE 30 DE DEZEMBRO DE 2025
+**LEI Nº 11.943, DE 30 DE DEZEMBRO DE 2025**
 
-Dispõe sobre a garantia de vacinação domiciliar para pessoas com Transtorno do Espectro Autista no Município de Belo Horizonte e dá outras providências.
+**Dispõe sobre a garantia de vacinação domiciliar para pessoas com Transtorno do Espectro Autista no Município de Belo Horizonte e dá outras providências.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -69,7 +69,9 @@ V - assegurar o acompanhamento do processo de vacinação por familiar ou respon
 
 Belo Horizonte, 30 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 93/25, de autoria do vereador Diego Sanches)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 93/25, de autoria do vereador Diego Sanches)*
 

@@ -12,16 +12,16 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11870.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11870/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e4ced5aa00e4"
 sha256_fonte: "84e9366d4d21ba6ebcb46a442658d481fe04b5619ff2940f28b3651fa4151f66"
-sha256_texto: "6a6c4c2356cdd5b2731a18146fba196a39707e9dbe4db1481c2e2b78c9da19f4"
+sha256_texto: "e865b2b100e17c13dc72e7337546c692e7d08dbfa0d778591a4f325f383eb589"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.870, de 4 de julho de 2025
 
-LEI Nº 11.870, DE 4 DE JULHO DE 2025
+**LEI Nº 11.870, DE 4 DE JULHO DE 2025**
 
-Dá o nome de Aracy Lucas de Jesus à praça que menciona, no Bairro São Marcos.
+**Dá o nome de Aracy Lucas de Jesus à praça que menciona, no Bairro São Marcos.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,9 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 4 de julho de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 103/25, de autoria do vereador Dr. Bruno Pedralva)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 103/25, de autoria do vereador Dr. Bruno Pedralva)*
 
