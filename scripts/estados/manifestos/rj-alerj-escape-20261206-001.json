@@ -1,0 +1,36 @@
+{
+  "auditado_em": "2026-12-06",
+  "base_commit": "dbc99da142911de706a62370c2c69cd30057f341",
+  "complementa": "scripts/estados/manifestos/rj-alerj-tachado-20261206-001.json",
+  "total_auditado": 130,
+  "total_publicavel": 87,
+  "total_retido": 43,
+  "por_especie": {
+    "emendas-constitucionais": {
+      "auditado": 1,
+      "publicavel": 1
+    },
+    "leis-complementares": {
+      "auditado": 7,
+      "publicavel": 5
+    },
+    "leis-ordinarias": {
+      "auditado": 122,
+      "publicavel": 81
+    }
+  },
+  "criterio": "As 130 leis e emendas que a auditoria da entrega rj-alerj-tachado-20261206-001 reteve e que o escape do começo de linha muda, regeradas do cache da ALERJ, sem rede, pelo rj.py, que passa a escapar o hífen ou o número que abre uma linha depois de um <br> (\"CONSIDERANDO<br>- o Decreto\"): o Markdown leria uma lista, e o sinal sumiria do texto lido. Só o escape muda nelas. Auditadas por auditar_rj_complementar.py sobre o snapshot de 6/12/2026 (a cópia _002, igual à _001 nas leis e emendas), com as mesmas travas e a prova do tachado da entrega anterior. Hardbreaks normalizados para <br> só com DOM CommonMark idêntico, antes desta auditoria. Publica-se só o publicável; o retido fica fora da árvore.",
+  "codigo": {
+    "scripts/estados/rj.py": "6309ef24e931fd1e865d18fd0d1945b1e522313a9f2a268be0309ccdf6b72d78",
+    "scripts/estados/auditar_rj_complementar.py": "c0a00d4b9b508ecab984d0b6b6a7563ec7057eb1a84e1695c0a7ced0caa81301",
+    "scripts/estados/tachado.py": "bb6536ea5500ae53b4fe5f4f49e2cd33562cbf8a3701001200ef39fb599d78c8",
+    "scripts/estados/snapshots/auditar_rj_cache_20261206_002.py": "d2d39305a59763a0c7dda3daf703cd52201971b2b2208e2b149083d6f9eeedaf",
+    "scripts/estados/normalizar_rj_apresentacao.py": "eef635064d2db94bbb271983f98ae1af86fc70252facf5212fb91503e370007d"
+  },
+  "recibo": {
+    "path": "estaduais/RJ/_fonte/auditorias/rj-alerj-escape-20261206-001.jsonl.gz",
+    "sha256": "be38e7e976901f2e530eb798f7f4b6a265542fec6e26e79b482c675408da209b",
+    "sha256_jsonl": "71a1ec6bf80e16abc4b0a19799e65b805f4250afa5fa91728953bc2106f7144d",
+    "linhas": 130
+  }
+}
