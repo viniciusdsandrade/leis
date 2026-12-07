@@ -738,14 +738,45 @@ def sem_instrucoes_de_campo(html, txt, texto):
     return saidas[0], saidas[1], None
 
 
+# Onde o FIB começa a dar o tamanho, em caracteres, de cada parte do documento: texto principal, notas de rodapé,
+# cabeçalhos e rodapés, macros, comentários e notas de fim, nessa ordem (FibRgLw97.ccpText no Word 97 em diante; no
+# FIB do Word 6 e 95, que não tem csw nem cslw, o mesmo ccpText vem antes).
+_CCP_WORD_97, _CCP_WORD_6 = 0x4C, 0x34
+
+
+def motivo_retencao_word(bruto):
+    """O motivo para reter o .doc do Word que o textutil não converte como o Word o mostra, ou None. O textutil põe no
+    texto os comentários de revisão ("Verificar a constitucionalidade desse limite.", no fim da Lei Complementar
+    154/2005 do Acre) e não traz as notas de rodapé e de fim do Word 6 e 95 (as do Código Tributário de Porto Alegre
+    dizem que lei deu a redação de cada artigo e que dispositivo tem a aplicação suspensa). O tamanho de cada parte
+    vem do FIB; o OLE que não é do Word passa."""
+    fluxos = _fluxos_do_word(bruto)
+    wd = fluxos["WordDocument"] if fluxos else b""
+    # a assinatura do FIB: 0xA5EC no Word 97 em diante (e em parte do Word 6), 0xA5DC no Word 6 e 95
+    if len(wd) < _CCP_WORD_97 + 24 or struct.unpack_from("<H", wd, 0)[0] not in (0xA5EC, 0xA5DC):
+        return None
+    word_97 = struct.unpack_from("<H", wd, 2)[0] >= 0xC1
+    _, notas, _, _, comentarios, notas_de_fim = struct.unpack_from("<6i", wd, _CCP_WORD_97 if word_97 else _CCP_WORD_6)
+    if comentarios > 0:
+        return "comentários de revisão do Word, que o textutil põe no texto; conferir o documento"
+    if not word_97 and (notas > 0 or notas_de_fim > 0):
+        return "notas de rodapé ou de fim do Word 6 ou 95, que o textutil não traz; conferir o documento"
+    return None
+
+
 def html_do_doc_word(src):
     """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo) e
     com as células de tabela coladas separadas (separar_celulas_word). O .doc que não se lê do binário (Word 6 ou 95,
-    criptografado) e o OLE que não é do Word passam sem a retirada das instruções."""
+    criptografado) e o OLE que não é do Word passam sem a retirada das instruções. O .doc com comentários de revisão,
+    ou com notas no Word 6 ou 95, fica retido antes do textutil (motivo_retencao_word)."""
+    with open(src, "rb") as f:
+        bruto = f.read()
+    motivo = motivo_retencao_word(bruto)
+    if motivo:
+        return None, motivo
     html, txt = (subprocess.run(["textutil", "-convert", formato, "-stdout", src], capture_output=True, timeout=300)
                  .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
-    with open(src, "rb") as f:
-        texto, _ = texto_do_word(f.read())
+    texto, _ = texto_do_word(bruto)
     if texto is not None:
         html, txt, motivo = sem_instrucoes_de_campo(html, txt, texto)
         if motivo:
@@ -757,7 +788,8 @@ def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
     O .doc do Word passa por html_do_doc_word, que tira as instruções de campo e separa as células de tabela que o
-    HTML do textutil cola; quando não faz isso com segurança, levanta DocWordRetido."""
+    HTML do textutil cola; quando não faz isso com segurança, ou quando o textutil não daria o documento como o
+    Word o mostra (comentários de revisão; notas no Word 6 e 95), levanta DocWordRetido."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]

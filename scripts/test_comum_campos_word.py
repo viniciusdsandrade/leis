@@ -64,10 +64,11 @@ def cfb(fluxos):
             + struct.pack("<128I", *minifat, *[LIVRE] * (128 - len(minifat))) + b"".join(setores))
 
 
-def doc_word(*pecas, opcoes=0x0200, nfib=0x00C1, ccp=None):
+def doc_word(*pecas, opcoes=0x0200, nfib=0x00C1, ccp=None, contagens=None):
     """.doc mínimo do Word 97: o FIB, o texto nas peças dadas, (texto, comprimido), e no 1Table a tabela de peças,
     depois de um Prc (propriedades), como o Word grava às vezes. Na árvore do diretório, o WordDocument fica à
-    esquerda do SummaryInformation e o 1Table à direita."""
+    esquerda do SummaryInformation e o 1Table à direita. `contagens`, {posição no FIB: inteiro}, grava outros
+    campos do FIB, como o tamanho das notas e dos comentários."""
     texto, cps, pcds = b"", [0], b""
     for parte, comprimido in pecas:
         fc = 0x400 + len(texto)
@@ -84,6 +85,8 @@ def doc_word(*pecas, opcoes=0x0200, nfib=0x00C1, ccp=None):
     struct.pack_into("<I", fib, 0x4C, cps[-1] if ccp is None else ccp)
     struct.pack_into("<H", fib, 0x98, 93)
     struct.pack_into("<II", fib, 0x9A + 33 * 8, 0, len(clx))
+    for posicao, valor in (contagens or {}).items():
+        struct.pack_into("<i", fib, posicao, valor)
     return cfb({"WordDocument": (bytes(fib) + texto).ljust(4096, b"\0"), "\x05SummaryInformation": b"\xfe\xff" * 24,
                 "1Table": clx})
 
