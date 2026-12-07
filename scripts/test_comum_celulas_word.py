@@ -6,7 +6,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comum  # noqa: E402
-from comum import CelulasWordColadas, documento_para_md, extrair_texto, html_para_md, separar_celulas_word  # noqa: E402
+from comum import DocWordRetido, documento_para_md, extrair_texto, html_para_md, separar_celulas_word  # noqa: E402
 
 OLE = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" + b"\0" * 64
 ARTIGO_HTML = "<p><b>Art. 1º</b> Fica aprovada a tabela de vencimentos dos cargos do quadro.</p>"
@@ -103,7 +103,7 @@ class TextutilDoWordTest(unittest.TestCase):
     def test_extrair_texto_levanta_quando_nao_separa(self):
         with mock.patch("comum.shutil.which", return_value="/usr/bin/textutil"), \
                 mock.patch("comum.subprocess.run", side_effect=textutil("<p>12x</p>", "1\x072\x07y")):
-            with self.assertRaises(CelulasWordColadas):
+            with self.assertRaises(DocWordRetido):
                 extrair_texto(OLE, "https://exemplo.leg.br/a.doc")
 
 

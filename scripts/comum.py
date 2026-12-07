@@ -334,9 +334,8 @@ MARCA_CELULA_WORD = "\x07"
 PEDACO_HTML = re.compile(r"<[^>]*>|&(?:#\d+|#[xX][0-9a-fA-F]+|[A-Za-z]\w*);|[^<&]|[<&]")
 
 
-class CelulasWordColadas(ValueError):
-    """Células de tabela do .doc do Word que o HTML do textutil cola e que separar_celulas_word não separa com
-    segurança."""
+class DocWordRetido(ValueError):
+    """O .doc do Word que html_do_doc_word não converte com segurança; a mensagem diz o motivo."""
 
 
 def _letras_do_pedaco(pedaco):
@@ -482,7 +481,7 @@ def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
     O .doc do Word passa por html_do_doc_word, que separa as células de tabela que o HTML do textutil cola; quando não
-    as separa com segurança, levanta CelulasWordColadas."""
+    as separa com segurança, levanta DocWordRetido."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]
@@ -502,7 +501,7 @@ def extrair_texto(bruto, url="", content_type=""):
                 if bruto.startswith(b"\xd0\xcf\x11\xe0"):
                     html, motivo = html_do_doc_word(src)
                     if motivo:
-                        raise CelulasWordColadas(motivo)
+                        raise DocWordRetido(motivo)
                     return html, None
                 r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
                 return r.stdout.decode("utf-8", "replace"), None
@@ -1173,7 +1172,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     else:
         try:
             html, texto = extrair_texto(bruto, url, content_type)
-        except CelulasWordColadas as e:
+        except DocWordRetido as e:
             return None, str(e)
     if texto is not None:
         recortado = False
