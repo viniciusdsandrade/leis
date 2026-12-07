@@ -2,6 +2,9 @@
 
 Índice: listagem paginada /norma-juridica?page=N (10 por página, todos os tipos), cada norma com URN LexML.
 Texto: PDF gerado pelo site com a redação atual (/norma-juridica/{urn}/gerar-pdf-redacao).
+
+Os pedidos seguem o robots.txt da ALMT (robots_txt.RedeConformeRobots): o caminho vedado não é pedido. Em dezembro de
+2026, ele veda a todo robô a listagem paginada (/norma-juridica?), e a coleta para nela com erro.
 """
 import html as htmllib
 import json
@@ -10,7 +13,8 @@ import re
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, documento_para_md, executar, gravar  # noqa: E402
+from comum import RAIZ_ESTADUAIS, caminhos, decodificar, documento_para_md, executar, gravar  # noqa: E402
+from robots_txt import RedeConformeRobots  # noqa: E402
 
 UF = "MT"
 B = "https://www.al.mt.gov.br"
@@ -33,7 +37,7 @@ CARD = re.compile(
     r'href="/norma-juridica/(urn:lex:[^"/]+)/gerar-pdf-redacao"',
     re.S,
 )
-rede = Rede(rps=3)
+rede = RedeConformeRobots(rps=3)
 
 
 def indice(refazer=False):

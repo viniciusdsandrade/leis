@@ -99,6 +99,7 @@ estados/test_integridade_texto.py
 estados/test_ma.py
 estados/test_mg_fallback.py
 estados/test_ms.py
+estados/test_mt.py
 estados/test_pa.py
 estados/test_pdf_com_carimbo.py
 estados/test_pdf_glifos.py
