@@ -74,7 +74,8 @@ import unicodedata
 from urllib.parse import quote
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import OCR_BIN, RAIZ_ESTADUAIS, caminhos, executar, gravar, ocr_pdf, texto_pdf_para_md  # noqa: E402
+from comum import (OCR_BIN, RAIZ_ESTADUAIS, caminhos, executar, gravar, ocr_disponivel, ocr_pdf,  # noqa: E402
+                   texto_pdf_para_md)
 from corrigir_ocr import corrigir, corrigir_titulos, numeros, quantos_converter  # noqa: E402
 import pendencias_integralidade  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
@@ -769,8 +770,8 @@ def main(argv=None):
         anos = (int(m[1]), int(m[2]))
     if a.etapa != "baixar":
         faltam = [p for p in ("pdftotext", "pdfimages", "pdfinfo", "pdfseparate", "mutool") if not shutil.which(p)]
-        if not (os.path.exists(OCR_BIN) or shutil.which("tesseract")):
-            faltam.append(f"{OCR_BIN} ou tesseract")
+        if not ocr_disponivel():  # o OCR do Vision na primeira página, quando a camada não traz o número
+            faltam.append(f"{OCR_BIN}, ou o tesseract com o pdftoppm")
         if faltam:
             raise SystemExit(f"faltam programas para converter: {', '.join(faltam)}")
         lexico()  # antes das linhas de execução: sem o léxico, a conversão nem começa

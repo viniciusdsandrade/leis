@@ -312,6 +312,17 @@ class LegibilidadeTests(unittest.TestCase):
             self.assertEqual([x for x in linhas if not x.startswith("#")], ["aprovado", "estadual", "fica", "regulamento"])
 
 
+class EntradaTests(unittest.TestCase):
+    def test_a_conversao_nao_comeca_sem_motor_de_ocr(self):
+        with mock.patch.object(se.shutil, "which", lambda programa: f"/usr/bin/{programa}"), \
+                mock.patch.object(se, "ocr_disponivel", return_value=False), \
+                mock.patch.object(se, "lexico", side_effect=AssertionError("passou da conferência dos programas")):
+            for etapa in ("converter", "coletar"):
+                with self.subTest(etapa=etapa), self.assertRaises(SystemExit) as saida:
+                    se.main([etapa])
+                self.assertIn("ou o tesseract com o pdftoppm", str(saida.exception))
+
+
 class CorpoTests(unittest.TestCase):
     def setUp(self):
         p = mock.patch.object(se, "_lexico", frozenset(se.palavras_longas(OCR + DIGITAL + VISION + EMENTA_OCR)))
