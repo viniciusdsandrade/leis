@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10753",
+  "data": "2014-09-17",
+  "data_publicacao": "2014-09-18",
+  "titulo": "Lei nº 10.753, de 17 de setembro de 2014",
+  "slug": "leis-ordinarias-10753-2014",
+  "arquivo_sil": "lei10753-atual.doc",
+  "ementa_sil": "Concede reajustes remuneratórios aos servidores e empregados públicos da Administração Direta e Indireta do Poder Executivo, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10753/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765d42518f015da2a96b8b011a",
+  "sil_id_doc_da_norma": "2c907f765d42518f015da2a96b8b011a",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2014/leis-ordinarias-10753-2014.md",
+  "sha256": "c7f50b78950acd87b866825c4a79467af425a50ad540198fc361619b9072e5de",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10753-2014.doc",
+  "sha256_fonte": "fa5b4c6bc70b4f5e23e6422c092dff4c2d8d7c1de6649fe14ea355ab59634e14",
+  "sha256_corpo": "f34e26ce79134a5d69b3bda436850cf851d189be0206ca9689e1c64f2f0b957d",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T06:27:06.538554",
+  "anexos": [
+    {
+      "nome": "lei 10753 anexos.doc",
+      "sil_id_doc_da_norma": "2c907f764bc6de7f014ca3dbd3d50477",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764bc6de7f014ca3dbd3d50477",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei-10753-anexos.doc",
+      "sha256_fonte": "e6a4b44c5966c7f725c22ac35682b9c5ad0ed378a67e67ae2bb3849130bf9753",
+      "bytes": 1709056
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
