@@ -46,9 +46,3 @@ II – o símbolo da campanha de que trata o *caput* deste artigo será um laço
 Governador
 
 Publicada no DOE do dia 20/6/2018.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-2051/2018

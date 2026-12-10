@@ -58,9 +58,3 @@ II – R$ 160,00 (cento e sessenta reais) para os militares estaduais que exerç
 Governador
 
 Publicada no DOE do dia 13/12/2017.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-5435/2017

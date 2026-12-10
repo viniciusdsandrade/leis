@@ -56,5 +56,3 @@ F-5 - ..........................................................................
 **OMAR SABINO DE PAULA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

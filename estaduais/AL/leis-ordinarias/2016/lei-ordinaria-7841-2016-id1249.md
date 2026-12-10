@@ -1130,19 +1130,3 @@ As espécies e famílias em “exceção” podem ser criadas.
 As Ordens (sem indicações das famílias que são proibidas) devem ser entendidas como completamente proibidas.
 
 \*REPUBLICADA NO DOE DE 19/12/2016
-
-**ESTADO DE ALAGOAS**
-
-**ASSEMBLÉIA LEGISLATIVA ESTADUAL**
-
-PAGE \\\* MERGEFORMAT - 23 -
-
-**- PAGE \\\* MERGEFORMAT iv-**
-
-**ESTADO DE ALAGOAS**
-
-**ASSEMBLÉIA LEGISLATIVA ESTADUAL**
-
-EMBED MSPhotoEd.3
-
-EMBED MSPhotoEd.3
