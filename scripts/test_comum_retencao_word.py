@@ -170,6 +170,44 @@ class ImagemEObjetoWordTest(unittest.TestCase):
                 [(astral.index("\x08") + 1, 1026)], forma(1026, FIGURA, {IMAGEM_DA_FORMA: 1})))),
             IMAGEM.format("1 em figura ancorada"))
 
+    def test_assinatura_no_fecho_passa(self):
+        # Lei 7.952/2017 de Alagoas: a assinatura do governador, entre a data e o nome
+        fecho = ("Art. 2º Esta Lei entra em vigor.\rPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 12 de dezembro"
+                 "                       de 2017, 200 anos de Emancipação Política e 128 anos de República.\r\r")
+        nome = "\r\rJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\rGovernador\rPublicada no DOE do dia 13/12/2017.\r"
+        figura = forma(1026, FIGURA, {IMAGEM_DA_FORMA: 1})
+        texto = EPIGRAFE + fecho + "\x08" + nome
+        self.assertIsNone(self.motivo(texto, na_tabela=desenhos([(texto.index("\x08"), 1026)], figura)))
+        self.assertIsNone(self.motivo(EPIGRAFE + fecho + "\x01" + nome))
+        # duas figuras no fecho, a assinatura e o carimbo (Lei 8.438/2021)
+        duas = EPIGRAFE + fecho + "\x08\r\r\x08" + nome
+        cps = [i for i, c in enumerate(duas) if c == "\x08"]
+        self.assertIsNone(self.motivo(duas, na_tabela=desenhos([(cps[0], 1026), (cps[1], 1027)], figura,
+                                                                forma(1027, FIGURA, {IMAGEM_DA_FORMA: 1}))))
+        # o cargo na mesma linha do nome
+        self.assertIsNone(self.motivo(EPIGRAFE + fecho + "\x01\rFulano de Tal, Prefeito Municipal\r"))
+
+    def test_imagem_fora_do_fecho_conta(self):
+        fecho = "Belo Horizonte, 30 de maio de 1986\r"
+        casos = (
+            # depois do cargo, pode ser anexo
+            fecho + "Sérgio Ferrara\rPrefeito de Belo Horizonte\r\x01\r",
+            # o anexo logo depois da data
+            fecho + "\x01\rANEXO I\rPerímetro\r",
+            # o que vem depois tem algarismo: não é nome
+            fecho + "\x01\rTabela 1 - Valores de 2026\rPrefeito\r",
+            # sem a data antes
+            "Art. 3º O mapa é este:\r\x01\rFulano de Tal\rPrefeito\r",
+        )
+        for texto in casos:
+            with self.subTest(texto=texto[-40:]):
+                self.assertEqual(self.motivo(EPIGRAFE + texto), IMAGEM.format("1 em linha"))
+        # o grupo de formas no fecho conta: é desenho, não assinatura
+        texto = EPIGRAFE + fecho + "\x08\rFulano de Tal\rPrefeito\r"
+        self.assertEqual(self.motivo(texto, na_tabela=desenhos([(texto.index("\x08"), 1026)],
+                                                               forma(1026, 0, grupo=True))),
+                         IMAGEM.format("1 em grupo de formas"))
+
     def test_caixa_de_texto_retem_quando_tem_texto(self):
         # o textutil põe no fim do documento o "AT x VT / VR" da fórmula da Lei 6.706/1994 de Belo Horizonte
         texto = EPIGRAFE + "Art. 1º O valor é:\r\x08\rArt. 2º Texto.\r"

@@ -765,6 +765,13 @@ _BRANCOS_E_MARCAS_WORD = "".join(map(chr, range(0x21))) + "\xa0"
 # o timbre cabe nestas letras: o nome do ente e o do órgão e, nas leis promulgadas pela Assembleia, a fórmula de
 # promulgação que vem antes da epígrafe
 _LETRAS_DO_TIMBRE = 300
+# O fecho do ato: o local e a data ("PALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 12 de dezembro de 2017") e, depois, o
+# nome de quem assina e o cargo. A imagem entre os dois é a assinatura escaneada
+_DATA_DO_FECHO = re.compile(r"\b\d{1,2}\s*[º°o]?\s*de\s+(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|"
+                            r"setembro|outubro|novembro|dezembro)\s+de\s+\d{4}", re.I)
+_CARGO_DE_QUEM_ASSINA = re.compile(r"(?:Governador|Governadora|Prefeit[oa]|Presidente|Vice-|Secret[áa]ri[oa]|"
+                                   r"Deputad[oa]|Vereador[a]?)\b", re.I)
+_FIM_DE_PARAGRAFO_WORD = "[\r\x07\x0b\x0c]"
 # No OfficeArt (MS-ODRAW) do fluxo de tabela: o registro de cada forma, o da identidade dela e os das propriedades;
 # e as propriedades que dizem o que a forma traz: o texto (lTxid), a imagem (pib) e a imagem de preenchimento
 _ODRAW_DESENHOS, _ODRAW_DESENHO, _ODRAW_FORMA, _ODRAW_IDENTIDADE = 0xF000, 0xF002, 0xF004, 0xF00A
@@ -772,6 +779,22 @@ _ODRAW_PROPRIEDADES = (0xF00B, 0xF121, 0xF122)
 _ODRAW_TEXTO, _ODRAW_IMAGEM, _ODRAW_PREENCHIMENTO = 0x0080, 0x0104, 0x0186
 # no FIB, os pares (posição, tamanho) das âncoras dos objetos desenhados do texto principal (PlcSpaMom) e do OfficeArt
 _PAR_ANCORAS_WORD, _PAR_OFFICEART_WORD = 40, 50
+
+
+def _no_fecho(visivel, i):
+    """A imagem na posição i do texto do Word fica entre o local e a data do fecho e o nome de quem assina: o
+    parágrafo com letra antes dela traz a data, e o seguinte é um nome, sem algarismo, com o cargo nele ou logo
+    depois."""
+    def com_letra(trecho):
+        return [p for p in (re.sub(f"[{_BRANCOS_E_MARCAS_WORD}]+", " ", parte).strip()
+                            for parte in re.split(_FIM_DE_PARAGRAFO_WORD, trecho)) if p]
+    antes, depois = com_letra(visivel[max(0, i - 2000):i]), com_letra(visivel[i + 1:i + 2000])
+    if not antes or not depois or not _DATA_DO_FECHO.search(antes[-1]):
+        return False
+    nome = depois[0]
+    if len(nome) > 80 or re.search(r"\d", nome) or re.match(r"(?:Art|ANEXO|TABELA|QUADRO)\b", nome, re.I):
+        return False
+    return bool(_CARGO_DE_QUEM_ASSINA.search(nome) or len(depois) > 1 and _CARGO_DE_QUEM_ASSINA.match(depois[1]))
 
 
 def _registros_officeart(dados, inicio, fim):
@@ -854,7 +877,11 @@ def _motivo_imagem_word(bruto, fluxos):
     o brasão e o logotipo passam. Passa também o brasão que volta no meio do documento, à frente da primeira linha do
     timbre: as leis de Alagoas repetem "ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR", com o brasão, na folha do anexo.
     No documento sem título (o arquivo só com o anexo), tudo conta. O documento cujo texto não se lê do binário passa,
-    como antes."""
+    como antes.
+
+    Passa também a assinatura escaneada: a imagem em linha ou a figura ancorada entre o local e a data do fecho e o
+    nome de quem assina (_no_fecho), como nas leis de Alagoas de 2017 a 2021, assinadas pelo governador na folha. O
+    grupo de formas, o objeto embutido e a imagem depois do cargo contam."""
     texto, _ = texto_do_word(bruto)
     if texto is None:
         return None
@@ -888,7 +915,8 @@ def _motivo_imagem_word(bruto, fluxos):
         return i >= fim_do_timbre and not (
             len(timbre) >= 10 and comparavel(visivel[i:i + 600 + len(timbre)]).startswith(timbre))
 
-    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel) if conta(m.start()))
+    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
     campos = set()
     for m in re.finditer("\x13([^\x13\x14\x15]*)", texto):
         campo = CAMPO_DE_OBJETO_WORD.match(re.sub(r"[\x00-\x1f]", " ", m.group(1)))
@@ -897,8 +925,10 @@ def _motivo_imagem_word(bruto, fluxos):
     desenhos = _desenhos_do_word(fluxos)
     # a posição do Word conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
     fora_do_plano = [m.start() for m in re.finditer("[\U00010000-\U0010ffff]", texto)]
-    tipos = collections.Counter(desenhos.get(m.start() + bisect.bisect_left(fora_do_plano, m.start()))
-                                for m in re.finditer(DESENHO_WORD, visivel) if conta(m.start()))
+    tipos = collections.Counter(tipo for tipo, i in (
+        (desenhos.get(m.start() + bisect.bisect_left(fora_do_plano, m.start())), m.start())
+        for m in re.finditer(DESENHO_WORD, visivel) if conta(m.start()))
+        if not (tipo == "figura" and _no_fecho(visivel, i)))
     achados = [f"{quantos} {nome}" for quantos, nome in (
         (em_linha, "em linha"), (tipos["figura"], "em figura ancorada"), (tipos["grupo"], "em grupo de formas"),
         (tipos[None], "em desenho que o arquivo não descreve")) if quantos]
