@@ -1,0 +1,718 @@
+#!/usr/bin/env python3
+"""Gera os dados do site de consulta ao acervo (a pasta `site/`, publicada no GitHub Pages).
+
+O site é estático: navega pelas pastas do acervo, lista as normas de cada pasta, busca palavras
+no título e na ementa e abre o texto, lido do raw.githubusercontent.com no commit do catálogo.
+Este script produz o catálogo e o índice de busca que o site consome.
+
+Lê o acervo direto do git, sem checkout: a lista de arquivos vem de `git ls-tree` e o cabeçalho
+de cada norma, de `git cat-file --batch`. No CI o clone é parcial (sem blobs): com
+--buscar-ausentes, o script baixa do origin, em lotes, só os blobs que faltam no --cache. O
+cache guarda o que foi extraído de cada blob, pelo id do blob, e torna a atualização incremental.
+
+    python3 -I scripts/catalogo_site.py --saida /tmp/site --estatico site
+    python3 -I scripts/catalogo_site.py --saida "$RUNNER_TEMP/site" --estatico site \\
+        --cache "$RUNNER_TEMP/catalogo.jsonl.gz" --buscar-ausentes
+
+Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
+
+    dados/atual.json                 a versão publicada; o site o lê sem cache
+    dados/<versão>/estado.json       commit, datas, totais e parâmetros da busca
+    dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
+    dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
+    dados/<versão>/b/<prefixo>.json  índice invertido dos termos com o mesmo prefixo
+    dados/<versão>/t/<termo>.json    lista de um termo frequente
+
+Ids: as pastas em pré-ordem, ordenadas pelos componentes do caminho, e, dentro de cada pasta, os
+arquivos em ordem de nome. Assim cada subárvore é um intervalo contíguo de ids, o que dá ao
+site o filtro por pasta e as facetas da busca sem dado extra.
+
+Índice: cada termo tem uma lista crescente de valores id*2 + 1, se o termo está no título, no
+número, no tipo, no ano, no município ou no órgão da norma, ou id*2, se só aparece no resumo.
+A lista vai em diferenças sucessivas (o primeiro valor, depois cada um menos o anterior).
+"""
+import argparse
+import collections
+import datetime
+import gzip
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+import unicodedata
+from array import array
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AREAS = ("federal", "estaduais", "municipais", "reguladores", "jurisprudencia", "tratados")
+SOLTOS = ("constituicao.md",)
+PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
+
+VERSAO_CACHE = "catalogo-site 1"
+VERSAO_TERMOS = 2           # regras de termos() e formato do índice; o site confere antes de buscar
+LIMITE_CABECALHO = 16384    # bytes lidos do começo de cada norma
+LIMITE_RESUMO = 300         # caracteres do resumo nas listas do site
+LIMITE_INDICE = 1000        # caracteres da ementa que entram no índice
+PREFIXO = 3                 # termos com o mesmo prefixo dividem um arquivo do índice
+LIMITE_BALDE = 20000        # lista de ids maior que isso (em JSON) vai para arquivo próprio
+TENTATIVAS = 3              # pedidos de git fetch por lote em --buscar-ausentes
+
+# Marcas de cada norma, somadas num inteiro.
+SEM_VIGOR = 1        # revogada ou sem vigor, segundo o cabeçalho
+INICIO_DO_TEXTO = 2  # sem ementa: o resumo é o começo do texto
+OCR = 4              # texto obtido por OCR
+PENDENTE = 8         # no registro de pendências de integralidade
+
+AREA_ROTULO = {
+    "federal": "Federal", "estaduais": "Estadual", "municipais": "Municipal",
+    "reguladores": "Reguladores", "jurisprudencia": "Jurisprudência", "tratados": "Tratados",
+}
+UF_ROTULO = {
+    "AC": "Acre", "AL": "Alagoas", "AM": "Amazonas", "AP": "Amapá", "BA": "Bahia", "CE": "Ceará",
+    "DF": "Distrito Federal", "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão",
+    "MG": "Minas Gerais", "MS": "Mato Grosso do Sul", "MT": "Mato Grosso", "PA": "Pará",
+    "PB": "Paraíba", "PE": "Pernambuco", "PI": "Piauí", "PR": "Paraná", "RJ": "Rio de Janeiro",
+    "RN": "Rio Grande do Norte", "RO": "Rondônia", "RR": "Roraima", "RS": "Rio Grande do Sul",
+    "SC": "Santa Catarina", "SE": "Sergipe", "SP": "São Paulo", "TO": "Tocantins",
+}
+PASTA_ROTULO = {
+    "ajustes": "Ajustes", "atos-cotepe": "Atos COTEPE", "atos-declaratorios": "Atos declaratórios",
+    "atos-normativos": "Atos normativos", "bitributacao": "Bitributação", "cartas-circulares": "Cartas circulares",
+    "circulares": "Circulares", "codigo-tributario": "Código Tributário", "codigos": "Códigos",
+    "constituicao": "Constituição", "constituicoes-historicas": "Constituições históricas",
+    "controle-concentrado": "Controle concentrado", "convenios": "Convênios", "decretos": "Decretos",
+    "decretos-legislativos": "Decretos legislativos", "decretos-lei": "Decretos-leis",
+    "decretos-lei-complementares": "Decretos-leis complementares", "decretos-nao-numerados": "Decretos não numerados",
+    "deliberacoes": "Deliberações", "despachos": "Despachos", "direitos-humanos": "Direitos humanos",
+    "emendas-constitucionais": "Emendas constitucionais", "emendas-lei-organica": "Emendas à Lei Orgânica",
+    "instrucoes-normativas": "Instruções normativas", "lei-organica": "Lei Orgânica",
+    "leis-complementares": "Leis complementares", "leis-constitucionais": "Leis constitucionais",
+    "leis-delegadas": "Leis delegadas", "leis-ordinarias": "Leis ordinárias", "leis-promulgadas": "Leis promulgadas",
+    "medidas-provisorias": "Medidas provisórias", "oit": "Convenções da OIT",
+    "orientacoes-jurisprudenciais": "Orientações jurisprudenciais", "outros-tribunais": "Outros tribunais",
+    "pareceres-normativos": "Pareceres normativos", "plano-diretor": "Plano Diretor", "portarias": "Portarias",
+    "protocolos": "Protocolos", "provimentos": "Provimentos", "recomendacoes": "Recomendações",
+    "regimentos": "Regimentos", "regulamentos": "Regulamentos", "repercussao-geral": "Repercussão geral",
+    "repetitivos": "Recursos repetitivos", "resolucoes": "Resoluções",
+    "resolucoes-camara": "Resoluções da Câmara dos Deputados", "resolucoes-congresso": "Resoluções do Congresso Nacional",
+    "resolucoes-senado": "Resoluções do Senado Federal", "sem-ano": "Sem ano",
+    "solucoes-de-consulta": "Soluções de consulta", "sumulas": "Súmulas", "sumulas-vinculantes": "Súmulas vinculantes",
+    "uniformizacao": "Uniformização de jurisprudência",
+    # tribunais
+    "stf": "STF", "stj": "STJ", "stm": "STM", "tcu": "TCU", "tnu": "TNU", "trf4": "TRF4", "tst": "TST",
+}
+ORGAO_ROTULO = {
+    "atos-do-poder-executivo": "Atos do Poder Executivo", "bcb": "Banco Central e CMN",
+    "cidades": "Ministério das Cidades", "comunicacoes": "Ministério das Comunicações",
+    "conselhos-profissionais": "Conselhos profissionais", "cultura": "Ministério da Cultura",
+    "defesa": "Ministério da Defesa", "editais-e-avisos": "Editais e avisos",
+    "empreendedorismo": "Empreendedorismo", "entidades-de-fiscalizacao-dos-profission":
+    "Entidades de fiscalização das profissões", "esporte": "Esporte", "fazenda": "Ministério da Fazenda",
+    "gestao": "Gestão", "icmbio": "ICMBio", "igualdade-racial": "Igualdade Racial", "integracao": "Integração",
+    "ministerio-da-cidadania": "Ministério da Cidadania", "ministerio-da-economia": "Ministério da Economia",
+    "ministerio-da-industria-comercio-exterio": "Ministério da Indústria e Comércio Exterior",
+    "ministerio-da-infraestrutura": "Ministério da Infraestrutura",
+    "ministerio-da-mulher-da-familia-e-dos-di": "Ministério da Mulher, da Família e dos Direitos Humanos",
+    "ministerio-da-seguranca-publica": "Ministério da Segurança Pública",
+    "ministerio-do-desenvolvimento-regional": "Ministério do Desenvolvimento Regional",
+    "ministerio-extraordinario-da-seguranca-p": "Ministério Extraordinário da Segurança Pública",
+    "ms": "Ministério da Saúde", "mulheres": "Mulheres", "pesca": "Pesca", "planejamento": "Planejamento",
+    "poder-judiciario": "Poder Judiciário", "poder-legislativo": "Poder Legislativo",
+    "portos-aeroportos": "Portos e Aeroportos", "presidencia": "Presidência da República",
+    "rfb": "Receita Federal", "secretaria-especial-da-cultura": "Secretaria Especial da Cultura",
+    "transportes": "Transportes", "turismo": "Turismo",
+}
+
+STOP = frozenset("""
+a o as os e de da do das dos em no na nos nas num numa um uma uns umas por para pra pelo pela pelos pelas
+com sem que se ao aos ou sobre sua seu suas seus entre ate apos como mais nao sao ser sera este esta estes
+estas esse essa isso the of and dispoe outras providencias art arts
+""".split())
+DIACRITICOS = re.compile("[̀-ͯ]")
+# ASCII e espaço simples (o texto chega com os espaços normalizados): o mesmo comportamento das
+# expressões de app.js, onde \b e \d só conhecem ASCII
+MESES = "janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro"
+DATA_NUMERICA = re.compile(r"\b\d{1,2}[/.-]\d{1,2}[/.-](\d{4})\b", re.A)
+DATA_EXTENSO = re.compile("\\b\\d{1,2}[oº°]? ?de (?:%s) de (\\d{4})\\b" % MESES, re.A)
+PONTO_MILHAR = re.compile(r"(\d)\.(?=\d{3}(?!\d))", re.A)
+SEPARADOR = re.compile(r"[^a-z0-9]+")
+ANO = re.compile(r"(?<!\d)(\d{4})(?!\d)", re.A)
+REFERENCIA = re.compile(r'(\b(?:src|href)=")([^":?#]+\.(?:js|css))(")')
+
+CAMPO = re.compile(r"^([A-Za-z_][\w-]*):[ \t]?(.*)$")
+FIM_CABECALHO = re.compile(r"\n---[ \t]*\r?(?:\n|$)")
+TITULO_MD = re.compile(r"^#\s+(.+?)\s*#*\s*$", re.M)
+BLOCO_SEM_TEXTO = re.compile(r"<(style|script|head)\b.*?</\1\s*>", re.S | re.I)
+ETIQUETA = re.compile(r"<[^>]*>")
+MARCA_MD = re.compile(r"\\(?=[\\`*_{}\[\]()#+\-.!|~<>])|[*_~`]+|!?\[([^\]]*)\]\([^)]*\)")
+ENTIDADE = re.compile(r"&(nbsp|amp|lt|gt|quot|#\d+|#x[0-9a-fA-F]+);")
+PREAMBULO = re.compile(
+    r"(?i)^(?:o|a)\s+(?:prefeit|president|governador|vice|secret[áa]ri|c[âa]mara|assembl|mesa|ministr|diretor)"
+    r"|no uso d[ae]s? (?:suas )?atribui|fa[çc]o saber|decreta\s*:|promulgo|resolve\s*:|sanciono")
+REVOGADA = re.compile(r"^(?:revogad|cancelad|anulad|caducad|extint|sem efeito|tornad[ao] sem efeito)")
+
+
+# --- leitura do cabeçalho -------------------------------------------------------------------------
+
+def valor_yaml(bruto):
+    """Valor de uma linha `chave: valor` do cabeçalho, como `comum.cabecalho` o grava."""
+    v = bruto.strip()
+    if not v or v in ("null", "~"):
+        return None
+    if v == "true":
+        return True
+    if v == "false":
+        return False
+    if v[0] == '"':
+        try:
+            return json.loads(v)
+        except ValueError:
+            return v.strip('"')
+    if v[0] == "'" and len(v) > 1 and v[-1] == "'":
+        return v[1:-1].replace("''", "'")
+    return v
+
+
+def ler_cabecalho(texto):
+    """(campos, corpo). Sem cabeçalho YAML, os campos ficam vazios e o texto inteiro é o corpo."""
+    if not texto.startswith("---"):
+        return {}, texto
+    fim = FIM_CABECALHO.search(texto, 3)
+    if not fim:
+        return {}, texto
+    campos = {}
+    for linha in texto[3:fim.start()].splitlines():
+        m = CAMPO.match(linha)
+        if m:
+            campos[m.group(1)] = valor_yaml(m.group(2))
+    return campos, texto[fim.end():]
+
+
+def texto_simples(s):
+    """Texto de um trecho de Markdown/HTML: sem etiquetas, marcas e espaços repetidos."""
+    s = BLOCO_SEM_TEXTO.sub(" ", s)
+    s = ETIQUETA.sub(" ", s)
+    s = MARCA_MD.sub(lambda m: m.group(1) or "", s)
+    s = ENTIDADE.sub(lambda m: {"nbsp": " ", "amp": "&", "lt": "<", "gt": ">", "quot": '"'}.get(m.group(1), " "), s)
+    return " ".join(s.split())
+
+
+def maiusculo(s):
+    letras = [c for c in s if c.isalpha()]
+    return len(letras) >= 8 and sum(c.isupper() for c in letras) > 0.7 * len(letras)
+
+
+def chave(s):
+    return " ".join(SEPARADOR.split(DIACRITICOS.sub("", unicodedata.normalize("NFD", s.lower())))).strip()
+
+
+def inicio_do_texto(corpo, titulo):
+    """O primeiro parágrafo que diz do que a norma trata, para quem não tem ementa no cabeçalho.
+
+    Pula o título, a epígrafe e o preâmbulo (em caixa alta ou com as fórmulas de praxe), os avisos
+    em citação, as tabelas e os blocos de código. Devolve "" quando nada serve.
+    """
+    corpo = BLOCO_SEM_TEXTO.sub("\n", corpo)
+    corpo = re.sub(r"```.*?(?:```|$)", "\n", corpo, flags=re.S)
+    tit = chave(titulo or "")
+    vistos = 0
+    for paragrafo in re.split(r"\n\s*\n|<br\s*/?>|</p>|</div>", corpo):
+        bruto = paragrafo.strip()
+        if not bruto or bruto[0] in "#>|":
+            continue
+        vistos += 1
+        if vistos > 15:
+            break
+        t = texto_simples(bruto)
+        if len(t) < 15 or maiusculo(t) or PREAMBULO.search(t[:160]):
+            continue
+        if tit and chave(t).startswith(tit[:40]):
+            continue
+        return t[:LIMITE_INDICE]
+    return ""
+
+
+def sem_vigor(campos):
+    if campos.get("revogada") is True or campos.get("vigente_fonte") is False:
+        return True
+    situacao = campos.get("situacao")
+    if isinstance(situacao, str):
+        s = chave(situacao)
+        return bool(REVOGADA.match(s)) and "parcial" not in s
+    return False
+
+
+def extrair(texto, nome):
+    """Registro de uma norma: [título, resumo, data, número, tipo, marcas, município]."""
+    campos, corpo = ler_cabecalho(texto)
+
+    def campo(k):
+        v = campos.get(k)
+        return " ".join(str(v).split()) if v not in (None, "", True, False) else ""
+
+    titulo = campo("titulo")
+    if not titulo:
+        m = TITULO_MD.search(corpo)
+        titulo = texto_simples(m.group(1)) if m else nome[:-3]
+    marcas = 0
+    resumo = campo("ementa")[:LIMITE_INDICE]
+    if not resumo:
+        resumo = inicio_do_texto(corpo, titulo)
+        if resumo:
+            marcas |= INICIO_DO_TEXTO
+    if sem_vigor(campos):
+        marcas |= SEM_VIGOR
+    if "OCR" in campo("versao_texto") or "obtido por OCR" in corpo[:4000]:
+        marcas |= OCR
+    if campo("integralidade").lower() == "pendente":
+        marcas |= PENDENTE
+    data = campo("data")
+    if re.match(r"\d{4}-\d{2}-\d{2}", data):
+        data = data[:10]
+    return [titulo, resumo, data[:12], campo("numero")[:40], campo("tipo")[:80], marcas, campo("municipio")[:80]]
+
+
+# --- termos da busca -------------------------------------------------------------------------------
+
+def termos(texto):
+    """Termos de busca de um texto. O site aplica as mesmas regras à consulta (app.js, termos()).
+
+    Caixa e acentos não contam; "8.078" vira "8078"; das datas fica só o ano; números perdem os
+    zeros à esquerda; palavras de uma letra e as de STOP ficam de fora.
+    """
+    t = " ".join(DIACRITICOS.sub("", unicodedata.normalize("NFD", texto.lower())).split())
+    t = DATA_NUMERICA.sub(r"\1", t)
+    t = DATA_EXTENSO.sub(r"\1", t)
+    t = PONTO_MILHAR.sub(r"\1", t)
+    saida = []
+    for p in SEPARADOR.split(t):
+        if not p:
+            continue
+        if p.isdigit():
+            p = p.lstrip("0") or "0"
+        elif len(p) < 2 or p in STOP:
+            continue
+        saida.append(p)
+    return saida
+
+
+def termos_da_norma(caminho, reg):
+    """{termo: 1 se identifica a norma, 0 se só aparece no resumo}.
+
+    Identificam a norma o título, o número, o tipo, o ano da data, o município e a sigla do órgão
+    regulador. O site põe primeiro as normas em que a consulta casa com esses campos: quem busca
+    "Lei 8.078/1990" quer a própria lei antes das que só a citam na ementa.
+    """
+    titulo, resumo, data, numero, tipo, _marcas, municipio = reg
+    identidade = [titulo, numero, tipo, municipio]
+    ano = ANO.search(data)
+    if ano:
+        identidade.append(ano.group(1))
+    componentes = caminho.split("/")
+    if componentes[0] == "reguladores" and len(componentes) > 2:
+        identidade.append(componentes[1].replace("-", " "))  # sigla do órgão: anvisa, cvm, rfb...
+    saida = dict.fromkeys(termos(resumo), 0)
+    saida.update(dict.fromkeys(termos(" ".join(identidade)), 1))
+    return saida
+
+
+# --- git ---------------------------------------------------------------------------------------------
+
+def git(repo, *args, **kw):
+    return subprocess.run(["git", "-C", repo, *args], check=True, stdout=subprocess.PIPE, **kw).stdout
+
+
+def listar(repo, commit, escopo=()):
+    """[(caminho, blob)] das normas do commit, e [(caminho, blob)] do registro de pendências."""
+    normas, pendencias = [], []
+    saida = git(repo, "ls-tree", "-r", "-z", "--full-tree", commit)
+    for item in saida.split(b"\0"):
+        if not item:
+            continue
+        info, _, caminho = item.partition(b"\t")
+        _modo, tipo, blob = info.split(b" ")
+        if tipo != b"blob":
+            continue
+        try:
+            caminho = caminho.decode("utf-8")
+        except UnicodeDecodeError:
+            print(f"aviso: caminho fora de UTF-8 ignorado: {caminho!r}", file=sys.stderr)
+            continue
+        blob = blob.decode()
+        if caminho.startswith(PENDENCIAS) and caminho.endswith(".json"):
+            pendencias.append((caminho, blob))
+            continue
+        if not caminho.endswith(".md"):
+            continue
+        partes = caminho.split("/")
+        if len(partes) == 1:
+            if caminho not in SOLTOS:
+                continue
+        elif partes[0] not in AREAS or any(p[:1] in ("_", ".") for p in partes):
+            continue
+        if escopo and not any(caminho.startswith(e) for e in escopo):
+            continue
+        normas.append((caminho, blob))
+    return normas, pendencias
+
+
+def buscar_ausentes(repo, blobs, lote):
+    """Baixa os blobs do origin em lotes (clone parcial). Os que já estão no clone vêm de novo."""
+    blobs = sorted(set(blobs))
+    for i in range(0, len(blobs), lote):
+        parte = blobs[i:i + lote]
+        print(f"buscando blobs {i + 1}-{i + len(parte)} de {len(blobs)}", file=sys.stderr, flush=True)
+        for tentativa in range(1, TENTATIVAS + 1):
+            r = subprocess.run(["git", "-C", repo, "-c", "fetch.negotiationAlgorithm=noop", "fetch", "--no-tags",
+                                "--no-write-fetch-head", "--recurse-submodules=no", "--filter=blob:none", "origin",
+                                "--stdin"], input="\n".join(parte).encode() + b"\n")
+            if r.returncode == 0:
+                break
+            if tentativa == TENTATIVAS:
+                raise SystemExit(f"git fetch falhou {TENTATIVAS} vezes no lote {i + 1}-{i + len(parte)}")
+            print(f"git fetch falhou (código {r.returncode}); nova tentativa em {30 * tentativa} s",
+                  file=sys.stderr, flush=True)
+            time.sleep(30 * tentativa)
+
+
+def ler_blobs(repo, blobs, limite=LIMITE_CABECALHO):
+    """Gera (blob, começo do conteúdo em bytes) na ordem pedida, via `git cat-file --batch`."""
+    proc = subprocess.Popen(["git", "-C", repo, "cat-file", "--batch"], stdin=subprocess.PIPE,
+                            stdout=subprocess.PIPE, bufsize=1 << 20)
+
+    def escrever():
+        try:
+            for b in blobs:
+                proc.stdin.write(b.encode() + b"\n")
+            proc.stdin.close()
+        except OSError:  # o git foi encerrado antes de ler tudo (erro no consumidor)
+            pass
+
+    escritor = threading.Thread(target=escrever, daemon=True)
+    escritor.start()
+    completo = False
+    try:
+        for b in blobs:
+            cab = proc.stdout.readline().split()
+            if len(cab) != 3 or cab[1] != b"blob":
+                raise RuntimeError(f"git cat-file: {b} ausente ({b' '.join(cab).decode(errors='replace')})")
+            tamanho = int(cab[2])
+            inicio = proc.stdout.read(min(tamanho, limite))
+            resto = tamanho - len(inicio)
+            while resto > 0:
+                resto -= len(proc.stdout.read(min(resto, 1 << 20)))
+            proc.stdout.read(1)
+            yield b, inicio
+        completo = True
+    finally:
+        if not completo and proc.poll() is None:
+            proc.kill()  # parou no meio: o git e o escritor podem estar bloqueados no pipe
+        proc.stdout.close()
+        escritor.join()
+        if proc.wait() and completo:
+            raise RuntimeError(f"git cat-file terminou com código {proc.returncode}")
+
+
+def ler_pendencias(repo, itens):
+    """{caminho: motivo} do registro de pendências de integralidade."""
+    pendentes = {}
+    blobs = [b for _c, b in itens]
+    for (caminho, _b), (_blob, bruto) in zip(itens, list(ler_blobs(repo, blobs, limite=1 << 40))):
+        try:
+            dados = json.loads(bruto.decode("utf-8"))
+        except ValueError:
+            print(f"aviso: {caminho} não é JSON", file=sys.stderr)
+            continue
+        for p in dados.get("pendentes", []) if isinstance(dados, dict) else []:
+            if isinstance(p, dict) and isinstance(p.get("path"), str):
+                pendentes[p["path"]] = str(p.get("motivo") or p.get("estado") or "integralidade não validada")[:400]
+    return pendentes
+
+
+# --- cache por blob -----------------------------------------------------------------------------------
+
+def carregar_cache(arquivo):
+    cache = {}
+    if not arquivo or not os.path.exists(arquivo):
+        return cache
+    try:
+        with gzip.open(arquivo, "rt", encoding="utf-8") as f:
+            if f.readline().rstrip("\n") != VERSAO_CACHE:
+                print("cache de outra versão: ignorado", file=sys.stderr)
+                return {}
+            for linha in f:
+                blob, _, reg = linha.rstrip("\n").partition("\t")
+                cache[blob] = json.loads(reg)
+    except (OSError, EOFError, ValueError) as e:  # corrompido: lê tudo de novo
+        print(f"cache ilegível ({e}): ignorado", file=sys.stderr)
+        return {}
+    return cache
+
+
+def gravar_cache(arquivo, registros):
+    tmp = arquivo + ".tmp"
+    with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=6) as f:
+        f.write(VERSAO_CACHE + "\n")
+        for blob in sorted(registros):
+            f.write(blob + "\t" + json.dumps(registros[blob], ensure_ascii=False, separators=(",", ":")) + "\n")
+    os.replace(tmp, arquivo)
+
+
+# --- árvore e saída -----------------------------------------------------------------------------------
+
+def rotulo(partes, municipios):
+    """Rótulo de uma pasta pelo caminho; None quando o nome basta (anos)."""
+    nome = partes[-1]
+    if len(partes) == 1:
+        return AREA_ROTULO.get(nome)
+    if partes[0] in ("estaduais", "municipais") and len(partes) == 2:
+        return UF_ROTULO.get(nome)
+    if partes[0] == "municipais" and len(partes) == 3:
+        return municipios.get("/".join(partes)) or nome.replace("-", " ").title()
+    if partes[0] == "reguladores" and len(partes) == 2:
+        if nome in ORGAO_ROTULO:
+            return ORGAO_ROTULO[nome]
+        return nome.upper() if len(nome) <= 6 and "-" not in nome else nome.replace("-", " ").capitalize()
+    if re.fullmatch(r"\d{3,4}", nome):
+        return None
+    return PASTA_ROTULO.get(nome) or nome.replace("-", " ").capitalize()
+
+
+def chave_pasta(pasta):
+    return tuple(pasta.split("/")) if pasta else ()
+
+
+def arquivo_pasta(pasta):
+    return "p/" + (pasta or "_raiz") + ".json"
+
+
+def gravar_json(caminho, dados):
+    os.makedirs(os.path.dirname(caminho), exist_ok=True)
+    with open(caminho, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def deltas(ids):
+    anterior, saida = 0, []
+    for i in ids:
+        saida.append(i - anterior)
+        anterior = i
+    return saida
+
+
+def versionar_referencias(pagina, estatico):
+    """Acrescenta ?v=<hash do conteúdo> aos .js e .css locais da página.
+
+    O GitHub Pages manda o navegador guardar cada arquivo por 10 minutos: sem isso, logo depois de
+    uma publicação a página nova podia rodar com o app.js velho, ou o contrário.
+    """
+    if not os.path.isfile(pagina):
+        return
+    with open(pagina, encoding="utf-8") as f:
+        html = f.read()
+
+    def versionar(m):
+        arquivo = os.path.join(estatico, m.group(2))
+        if not os.path.isfile(arquivo):
+            return m.group(0)
+        with open(arquivo, "rb") as f:
+            return "%s%s?v=%s%s" % (m.group(1), m.group(2), hashlib.sha256(f.read()).hexdigest()[:10], m.group(3))
+
+    with open(pagina, "w", encoding="utf-8") as f:
+        f.write(REFERENCIA.sub(versionar, html))
+
+
+def repo_github(repo):
+    if os.environ.get("GITHUB_REPOSITORY"):
+        return os.environ["GITHUB_REPOSITORY"]
+    url = git(repo, "remote", "get-url", "origin").decode().strip()
+    m = re.search(r"github\.com[:/]([^/]+/[^/]+?)(?:\.git)?/?$", url)
+    if not m:
+        raise SystemExit(f"origin não é do GitHub ({url}); use --repo-github")
+    return m.group(1)
+
+
+def gerar(args):
+    repo = os.path.abspath(args.repo)
+    commit = git(repo, "rev-parse", "--verify", args.commit + "^{commit}").decode().strip()
+    data_commit = git(repo, "show", "-s", "--format=%cI", commit).decode().strip()
+    versao = commit[:12]
+    saida = os.path.abspath(args.saida)
+    if os.path.exists(saida) and os.listdir(saida):
+        raise SystemExit(f"{saida} já existe e não está vazia")
+    base = os.path.join(saida, "dados", versao)
+
+    escopo = tuple(e for e in (args.escopo or "").split(",") if e)
+    normas, itens_pendencias = listar(repo, commit, escopo)
+    print(f"{len(normas)} normas no commit {versao}", file=sys.stderr, flush=True)
+
+    # pastas em pré-ordem e arquivos por nome: os ids de cada subárvore ficam contíguos
+    por_pasta = collections.defaultdict(list)
+    for caminho, blob in normas:
+        pasta, _, nome = caminho.rpartition("/")
+        por_pasta[pasta].append((nome, blob))
+    pastas = sorted(por_pasta, key=chave_pasta)
+    for pasta in pastas:
+        por_pasta[pasta].sort()
+
+    cache = carregar_cache(args.cache)
+    # na ordem dos ids, sem repetir: é a ordem em que o laço abaixo consome o cat-file
+    faltam = list(dict.fromkeys(b for p in pastas for _n, b in por_pasta[p] if b not in cache))
+    print(f"cache: {len(cache)} registros; {len(faltam)} blobs a ler", file=sys.stderr, flush=True)
+    if args.buscar_ausentes:
+        buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias], args.lote)
+    pendentes = ler_pendencias(repo, itens_pendencias)
+
+    novos, usados = {}, {}
+    lidos = ler_blobs(repo, faltam)
+    postings = collections.defaultdict(lambda: array("I"))
+    municipios = collections.defaultdict(collections.Counter)
+    inicio_pasta = {}
+    contagem = collections.Counter()
+
+    i = 0
+    for pasta in pastas:
+        inicio_pasta[pasta] = i
+        tipos, docs, pend = [], [], {}
+        for nome, blob in por_pasta[pasta]:
+            caminho = pasta + "/" + nome if pasta else nome
+            reg = cache.get(blob) or novos.get(blob)
+            if reg is None:
+                b, bruto = next(lidos)
+                if b != blob:
+                    raise RuntimeError(f"ordem do cat-file: esperado {blob}, veio {b}")
+                reg = extrair(bruto.decode("utf-8", "replace"), nome)
+                novos[blob] = reg
+            usados[blob] = reg
+            titulo, resumo, data, numero, tipo, marcas, municipio = reg
+            if caminho in pendentes:
+                marcas |= PENDENTE
+                pend[len(docs)] = pendentes[caminho]
+            if tipo not in tipos:
+                tipos.append(tipo)
+            if len(resumo) > LIMITE_RESUMO:
+                resumo = resumo[:LIMITE_RESUMO - 1].rstrip() + "…"
+            docs.append([nome[:-3], titulo, resumo, data, numero, tipos.index(tipo), marcas])
+            for t, identifica in termos_da_norma(caminho, reg).items():
+                postings[t].append(2 * i + identifica)
+            if municipio and pasta.startswith("municipais/"):
+                municipios["/".join(pasta.split("/")[:3])][municipio] += 1
+            contagem["sem_vigor"] += bool(marcas & SEM_VIGOR)
+            contagem["ocr"] += bool(marcas & OCR)
+            contagem["inicio_do_texto"] += bool(marcas & INICIO_DO_TEXTO)
+            contagem["pendentes"] += bool(marcas & PENDENTE)
+            i += 1
+        dados = {"tipos": tipos, "docs": docs}
+        if pend:
+            dados["pend"] = pend
+        gravar_json(os.path.join(base, arquivo_pasta(pasta)), dados)
+    total = i
+    for _resto in lidos:  # esgota o gerador e espera o git terminar
+        raise RuntimeError("git cat-file devolveu blobs a mais")
+
+    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, s: filhos}
+    rotulo_municipio = {k: c.most_common(1)[0][0] for k, c in municipios.items()}
+    raiz = {"n": "", "t": 0, "i": 0, "s": []}
+    nos = {(): raiz}
+    for pasta in pastas:
+        partes = chave_pasta(pasta)
+        for k in range(1, len(partes) + 1):
+            if partes[:k] not in nos:
+                no = {"n": partes[k - 1]}
+                r = rotulo(partes[:k], rotulo_municipio)
+                if r and r != partes[k - 1]:
+                    no["r"] = r
+                no.update({"t": 0, "i": None, "s": []})
+                nos[partes[:k - 1]]["s"].append(no)
+                nos[partes[:k]] = no
+        no = nos[partes]
+        no["q"] = len(por_pasta[pasta])
+        for k in range(len(partes) + 1):
+            alvo = nos[partes[:k]]
+            alvo["t"] += len(por_pasta[pasta])
+            if alvo["i"] is None:
+                alvo["i"] = inicio_pasta[pasta]
+
+    def enxugar(no):
+        for filho in no["s"]:
+            enxugar(filho)
+        if not no["s"]:
+            del no["s"]
+    enxugar(raiz)
+    gravar_json(os.path.join(base, "arvore.json"), raiz)
+
+    # índice invertido: termos agrupados por prefixo; listas grandes em arquivo próprio
+    # no balde, cada termo leva a lista de ids em deltas ou, se ela for grande, o número de ids e a
+    # lista em t/<termo>.json
+    baldes = collections.defaultdict(dict)
+    proprios = tamanho_indice = 0
+    os.makedirs(os.path.join(base, "t"), exist_ok=True)
+    for termo in sorted(postings):
+        lista = deltas(postings[termo])
+        texto = json.dumps(lista, separators=(",", ":"))
+        tamanho_indice += len(texto)
+        if len(texto) > LIMITE_BALDE:
+            proprios += 1
+            with open(os.path.join(base, "t", termo + ".json"), "w", encoding="utf-8") as f:
+                f.write(texto)
+            baldes[termo[:PREFIXO]][termo] = len(lista)
+        else:
+            baldes[termo[:PREFIXO]][termo] = lista
+    for prefixo, termos_balde in baldes.items():
+        gravar_json(os.path.join(base, "b", prefixo + ".json"), termos_balde)
+
+    frequentes = sorted(postings, key=lambda t: -len(postings[t]))[:40]
+    estado = {
+        "versao": versao, "commit": commit, "data_commit": data_commit,
+        "gerado_em": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
+        "repo": args.repo_github or repo_github(repo), "total": total, "pastas": len(pastas),
+        "marcas": {"sem_vigor": SEM_VIGOR, "inicio_do_texto": INICIO_DO_TEXTO, "ocr": OCR, "pendente": PENDENTE},
+        "contagem": dict(contagem),
+        "busca": {"versao_termos": VERSAO_TERMOS, "prefixo": PREFIXO, "stop": sorted(STOP),
+                  "termos": len(postings), "arquivos_proprios": proprios, "baldes": len(baldes)},
+    }
+    gravar_json(os.path.join(base, "estado.json"), estado)
+    gravar_json(os.path.join(saida, "dados", "atual.json"),
+                {"versao": versao, "commit": commit, "data_commit": data_commit, "gerado_em": estado["gerado_em"]})
+
+    if args.estatico:
+        for raiz_est, _dirs, arquivos in os.walk(args.estatico):
+            for nome in arquivos:
+                origem = os.path.join(raiz_est, nome)
+                destino = os.path.join(saida, os.path.relpath(origem, args.estatico))
+                os.makedirs(os.path.dirname(destino), exist_ok=True)
+                shutil.copyfile(origem, destino)
+        versionar_referencias(os.path.join(saida, "index.html"), args.estatico)
+        open(os.path.join(saida, ".nojekyll"), "w").close()
+
+    if args.cache:
+        gravar_cache(args.cache, usados)
+
+    print(json.dumps({"normas": total, "pastas": len(pastas), "lidos_do_git": len(novos), "do_cache": total - len(novos),
+                      "termos": len(postings), "baldes": len(baldes), "arquivos_proprios": proprios,
+                      "indice_mb": round(tamanho_indice / 1e6, 1), **contagem,
+                      "frequentes": [(t, len(postings[t])) for t in frequentes]}, ensure_ascii=False),
+          file=sys.stderr)
+    return estado
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--saida", required=True, help="pasta de saída (nova ou vazia)")
+    ap.add_argument("--repo", default=RAIZ, help="repositório git do acervo (padrão: este)")
+    ap.add_argument("--commit", default="HEAD")
+    ap.add_argument("--estatico", help="pasta com os arquivos do site (index.html, app.js...) a copiar")
+    ap.add_argument("--cache", help="cache .jsonl.gz do que foi extraído de cada blob; lido e regravado")
+    ap.add_argument("--buscar-ausentes", action="store_true", help="baixar do origin os blobs fora do cache")
+    ap.add_argument("--lote", type=int, default=50000, help="blobs por pedido em --buscar-ausentes")
+    ap.add_argument("--escopo", help="prefixos de caminho, separados por vírgula (para testes)")
+    ap.add_argument("--repo-github", help="dono/repositório no GitHub (padrão: o do origin)")
+    gerar(ap.parse_args(argv))
+
+
+if __name__ == "__main__":
+    main()

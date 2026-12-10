@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legislação brasileira · consulta ao acervo</title>
+<meta name="description" content="Consulta ao acervo de legislação brasileira em Markdown: Constituição, leis federais, estaduais e municipais, atos de reguladores e jurisprudência, com link para a fonte oficial.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239a3412'/%3E%3Cpath d='M9 8h4v13h10v3H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <div class="env topo-env">
+    <a class="marca" href="#/" aria-label="Início">
+      <span class="marca-icone" aria-hidden="true">L</span>
+      <span class="marca-texto">Legislação brasileira<small>consulta ao acervo</small></span>
+    </a>
+    <form class="busca-topo" id="busca-topo" role="search">
+      <label class="visualmente-oculto" for="q-topo">Buscar normas</label>
+      <input id="q-topo" name="q" type="search" placeholder="Buscar: Lei 8.078/1990, licitação, ICMS…" autocomplete="off" enterkeyhint="search">
+      <button type="submit" aria-label="Buscar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+  </div>
+</header>
+
+<main id="conteudo" class="env" tabindex="-1">
+  <div id="app" aria-live="polite">
+    <p class="carregando">Carregando o acervo…</p>
+  </div>
+  <noscript><p class="aviso">Esta página precisa de JavaScript para consultar o acervo. Os textos também estão no <a href="https://github.com/viniciusdsandrade/leis">repositório no GitHub</a>.</p></noscript>
+</main>
+
+<footer class="rodape">
+  <div class="env">
+    <p><strong>Os textos têm caráter informativo e não substituem a publicação oficial.</strong> São conversões automáticas, parte delas por OCR de documentos escaneados: confira sempre a fonte indicada em cada norma antes de citar.</p>
+    <p id="rodape-acervo" class="suave"></p>
+  </div>
+</footer>
+
+<script src="vendor/markdown-it.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

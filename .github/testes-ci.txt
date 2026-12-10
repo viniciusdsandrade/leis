@@ -22,6 +22,7 @@ test_baseline_municipal_head_20261027.py
 test_bibjuri_campinas.py
 test_capitais_https.py
 test_carimbo_campinas.py
+test_catalogo_site.py
 test_catraca_robots.py
 test_cmbh_sil.py
 test_cmrj.py

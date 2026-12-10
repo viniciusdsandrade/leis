@@ -1,0 +1,100 @@
+name: Site de consulta
+
+# Gera o catálogo do acervo (scripts/catalogo_site.py) e publica site/ no GitHub Pages.
+# Roda a cada atualização da main e uma vez por dia; em pull request que mexe no site, só testa
+# e gera um catálogo pequeno, sem publicar.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 9 * * *"  # 06:17 em Brasília
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - site/**
+      - scripts/catalogo_site.py
+      - scripts/test_catalogo_site.py
+      - .github/workflows/site.yml
+
+permissions:
+  contents: read
+
+jobs:
+  catalogo:
+    name: Catálogo do site
+    runs-on: ubuntu-latest
+    # sem cache (primeira execução ou cache expirado), baixa os blobs de todos os .md (~2,4 GB)
+    timeout-minutes: 180
+    concurrency:
+      group: site-catalogo-${{ github.ref }}
+      cancel-in-progress: true
+    steps:
+      # O tree de HEAD não cabe no disco do runner: clone sem blobs e checkout só do gerador e do
+      # site. O gerador lê o acervo direto do git e baixa só os blobs que faltam no cache.
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/catalogo_site.py
+            /scripts/test_catalogo_site.py
+            /site/
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Testes do gerador e paridade dos termos com o site
+        run: python3 scripts/test_catalogo_site.py
+
+      # o cache guarda o que foi extraído de cada blob: com ele, só os .md novos ou alterados são lidos
+      - name: Restaurar o cache do catálogo
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ runner.temp }}/catalogo.jsonl.gz
+          key: catalogo-site-v1-${{ github.sha }}
+          restore-keys: catalogo-site-v1-
+
+      - name: Gerar o catálogo
+        env:
+          ESCOPO: ${{ github.event_name == 'pull_request' && 'constituicao.md,federal/leis-complementares/' || '' }}
+        run: |
+          python3 -I scripts/catalogo_site.py --saida "$RUNNER_TEMP/site" --estatico site \
+            --cache "$RUNNER_TEMP/catalogo.jsonl.gz" --buscar-ausentes ${ESCOPO:+--escopo "$ESCOPO"}
+          echo "$(find "$RUNNER_TEMP/site" -type f | wc -l) arquivos, $(du -sh "$RUNNER_TEMP/site" | cut -f1)"
+
+      - name: Guardar o cache do catálogo
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ runner.temp }}/catalogo.jsonl.gz
+          key: catalogo-site-v1-${{ github.sha }}
+
+      - name: Empacotar o site
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+
+  publicar:
+    name: Publicar no GitHub Pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: catalogo
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacao.outputs.page_url }}
+    # uma publicação por vez, sem cancelar a que está em andamento
+    concurrency:
+      group: site-publicacao
+      cancel-in-progress: false
+    steps:
+      - id: publicacao
+        uses: actions/deploy-pages@v5
