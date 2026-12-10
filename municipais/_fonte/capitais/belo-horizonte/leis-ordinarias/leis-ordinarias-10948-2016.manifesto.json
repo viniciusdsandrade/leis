@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10948",
+  "data": "2016-07-13",
+  "data_publicacao": "2016-07-14",
+  "titulo": "Lei nº 10.948, de 13 de julho de 2016",
+  "slug": "leis-ordinarias-10948-2016",
+  "arquivo_sil": "lei10948-atual.doc",
+  "ementa_sil": "Reestrutura a carreira dos servidores públicos da área de atividades de Medicina do Município.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10948/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3bdd8cf90138",
+  "sil_id_doc_da_norma": "2c907f769a2f4485019a3bdd8cf90138",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2016/leis-ordinarias-10948-2016.md",
+  "sha256": "94c1c0d8d5ddc120784ef3d962b6820473fe046d7e0d9f12644a7035b129e502",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10948-2016.doc",
+  "sha256_fonte": "74ce93a72a8a4ba8dc81efe04a4c71206a785bb6eb9a1010eebcdb1f39bf69b8",
+  "sha256_corpo": "7cf79b179e5c7ad7ad5755f68a2071225b56196290353cc18e3b382c45248c8d",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:54:16.667911",
+  "anexos": [
+    {
+      "nome": "lei10948-anexos-atual.doc",
+      "sil_id_doc_da_norma": "2c907f7667c5d0dc016837699af60223",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7667c5d0dc016837699af60223",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10948-anexos-atual.doc",
+      "sha256_fonte": "11a3187340f44c80bee272fb00074afb74390d12b2b11f360f496b77f5cc16fb",
+      "bytes": 553984
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
