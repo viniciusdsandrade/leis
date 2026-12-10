@@ -583,7 +583,9 @@
     var textoEl = el('article', { class: 'texto', lang: 'pt-BR' });
     var irpara = el('form', { class: 'irpara', onsubmit: function (ev) {
       ev.preventDefault();
-      irParaArtigo(textoEl, campoArt.value);
+      var n = irParaArtigo(textoEl, campoArt.value);
+      // replaceState não dispara hashchange: a URL passa a levar ao artigo (e o "Copiar link" também) sem refazer a tela
+      if (n) history.replaceState(history.state, '', '#/d/' + codificar(caminho) + '?art=' + n);
     } }, el('label', { for: 'ir-art' }, 'Ir para o art.'), null);
     var campoArt = el('input', { id: 'ir-art', inputmode: 'numeric', placeholder: 'ex.: 5', autocomplete: 'off' });
     irpara.appendChild(campoArt);
@@ -640,14 +642,16 @@
     return b;
   }
 
+  /** Rola até o art. pedido e o destaca; devolve o número normalizado, ou null se não o achou. */
   function irParaArtigo(textoEl, valor) {
     var n = String(valor || '').toLowerCase().replace(/[^0-9a-z]+/g, '-').replace(/^-+|-+$/g, '');
-    if (!n) return;
+    if (!n) return null;
     var alvo = textoEl.querySelector('#art-' + CSS.escape(n));
+    if (!alvo) { alert('Não achei o art. ' + valor + ' neste texto.'); return null; }  // o destaque e a URL ficam no anterior
     textoEl.querySelectorAll('.alvo').forEach(function (e) { e.classList.remove('alvo'); });
-    if (!alvo) { alert('Não achei o art. ' + valor + ' neste texto.'); return; }
     alvo.classList.add('alvo');
     alvo.scrollIntoView({ block: 'start' });
+    return n;
   }
 
   // ---------------------------------------------------------------- renderização segura do Markdown
