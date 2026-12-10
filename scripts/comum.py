@@ -862,6 +862,36 @@ def _desenhos_do_word(fluxos):
         return {}
 
 
+def _fora_do_timbre(visivel):
+    """A função que diz se a posição i do texto do Word (com as marcas de imagem no lugar) fica depois do timbre: do
+    título do ato (TITULO_DE_ATO) em diante, fora das primeiras _LETRAS_DO_TIMBRE letras e fora do timbre que volta
+    no meio do documento. No documento sem título, toda posição conta."""
+    def comparavel(trecho):
+        return re.sub(f"[{_BRANCOS_E_MARCAS_WORD}]+", " ", trecho).strip().casefold()
+
+    titulo, timbre, posicao = None, "", 0
+    for trecho in re.split("([\r\x07\x0b\x0c])", visivel):
+        primeira_letra = len(trecho) - len(trecho.lstrip(_BRANCOS_E_MARCAS_WORD))
+        if TITULO_DE_ATO.match(trecho, primeira_letra):
+            titulo = posicao + primeira_letra
+            break
+        timbre = timbre or comparavel(trecho)
+        posicao += len(trecho)
+    fim_do_timbre = titulo
+    for k, letra in enumerate(re.finditer(r"[^\W_]", visivel[:titulo or 0])):
+        if k == _LETRAS_DO_TIMBRE:
+            fim_do_timbre = letra.start()
+            break
+
+    def conta(i):
+        if titulo is None:
+            return True
+        return i >= fim_do_timbre and not (
+            len(timbre) >= 10 and comparavel(visivel[i:i + 600 + len(timbre)]).startswith(timbre))
+
+    return conta
+
+
 def _motivo_imagem_word(bruto, fluxos):
     """O motivo para reter o .doc do Word 97 em diante cujo texto principal mostra, do título do ato em diante, o
     que o textutil não traz, ou None.
@@ -892,28 +922,7 @@ def _motivo_imagem_word(bruto, fluxos):
         fim_anterior = fim
     visivel = "".join(visivel) + texto[fim_anterior:]
 
-    def comparavel(trecho):
-        return re.sub(f"[{_BRANCOS_E_MARCAS_WORD}]+", " ", trecho).strip().casefold()
-
-    titulo, timbre, posicao = None, "", 0
-    for trecho in re.split("([\r\x07\x0b\x0c])", visivel):
-        primeira_letra = len(trecho) - len(trecho.lstrip(_BRANCOS_E_MARCAS_WORD))
-        if TITULO_DE_ATO.match(trecho, primeira_letra):
-            titulo = posicao + primeira_letra
-            break
-        timbre = timbre or comparavel(trecho)
-        posicao += len(trecho)
-    fim_do_timbre = titulo
-    for k, letra in enumerate(re.finditer(r"[^\W_]", visivel[:titulo or 0])):
-        if k == _LETRAS_DO_TIMBRE:
-            fim_do_timbre = letra.start()
-            break
-
-    def conta(i):
-        if titulo is None:
-            return True
-        return i >= fim_do_timbre and not (
-            len(timbre) >= 10 and comparavel(visivel[i:i + 600 + len(timbre)]).startswith(timbre))
+    conta = _fora_do_timbre(visivel)
 
     em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
                    if conta(m.start()) and not _no_fecho(visivel, m.start()))
@@ -940,6 +949,48 @@ def _motivo_imagem_word(bruto, fluxos):
         caixas, _ = texto_do_word(bruto, _PARTE_CAIXAS_DE_TEXTO)
         if caixas is None or re.search(r"[^\W_]", caixas):
             return "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+    return None
+
+
+# no document.xml do .docx: o parágrafo, o texto, a quebra e o que o textutil não traz (a imagem, o objeto)
+_PECA_DOCX = re.compile(r"<w:p\b[^>]*/>|</w:p>|<w:t(?:\s[^>]*)?>([^<]*)</w:t>|<w:(?:tab|br|cr)\b[^>]*/>|"
+                        r"<w:(drawing|pict|object)\b.*?</w:\2>", re.S)
+
+
+def motivo_retencao_docx(bruto):
+    """O motivo para reter o .docx cujo texto do ato mostra imagem ou objeto, que o textutil não traz, ou None.
+
+    É a regra do .doc (_motivo_imagem_word), lida do document.xml. Contam a figura (a:blip, v:imagedata), o gráfico, o
+    diagrama e o objeto embutido (w:object). A forma sem imagem e a caixa de texto passam: o textutil traz o texto
+    dela. Passam o timbre, antes do título do ato (_fora_do_timbre), e a assinatura escaneada no fecho
+    (_no_fecho): no Anexo Único da Lei 9.431/2024 de Alagoas e no anexo da Lei Complementar 621/2009 de Porto
+    Alegre, a tabela e o mapa são imagens, e o texto saía sem eles."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(bruto)) as z:
+            xml = z.read("word/document.xml").decode("utf-8", "replace")
+    except (zipfile.BadZipFile, KeyError, OSError):
+        return None
+    partes = []
+    for m in _PECA_DOCX.finditer(xml):
+        peca = m.group(0)
+        if m.group(1) is not None:
+            partes.append(_html.unescape(m.group(1)))
+        elif m.group(2):
+            if m.group(2) == "object" or re.search(r"<a:blip\b|<v:imagedata\b|<c:chart\b|<dgm:relIds\b", peca):
+                partes.append(IMAGEM_EM_LINHA_WORD)
+            else:
+                # a forma e a caixa de texto: o textutil traz o texto que houver nela
+                partes.append(" ".join(_html.unescape(x) for x in re.findall(r"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", peca)))
+        elif peca.startswith("<w:t"):
+            partes.append(" ")
+        else:
+            partes.append("\r")
+    visivel = "".join(partes)
+    conta = _fora_do_timbre(visivel)
+    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
+    if em_linha:
+        return f"imagem ou objeto do Word que o textutil não traz ({em_linha} no .docx); conferir o documento"
     return None
 
 
@@ -1013,6 +1064,9 @@ def extrair_texto(bruto, url="", content_type=""):
                     if motivo:
                         raise DocWordRetido(motivo)
                     return html, None
+                motivo = motivo_retencao_docx(bruto) if bruto[:2] == b"PK" else None
+                if motivo:
+                    raise DocWordRetido(motivo)
                 r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
                 return r.stdout.decode("utf-8", "replace"), None
             return None, texto_office_sem_textutil(bruto, src, ext)

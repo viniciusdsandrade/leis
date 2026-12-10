@@ -12,7 +12,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (DocWordRetido, documento_para_md, extrair_texto, html_do_doc_word,  # noqa: E402
-                   motivo_retencao_word, texto_do_word)
+                   motivo_retencao_docx, motivo_retencao_word, texto_do_word)
 from test_comum_campos_word import cfb, doc_word, textutil  # noqa: E402
 
 # posições, no FIB, do tamanho das notas de rodapé, dos comentários e das notas de fim
@@ -283,6 +283,50 @@ class HtmlDoDocWordTest(unittest.TestCase):
             with self.subTest():
                 (html, motivo), vezes = self.converter(bruto)
                 self.assertEqual((html, motivo, vezes), (HTML, None, 2))
+
+
+def docx(*paragrafos):
+    """.docx mínimo: o document.xml com os parágrafos dados, cada um texto ou um pedaço de XML já pronto."""
+    import io as _io
+    import zipfile as _zipfile
+    corpo = "".join(p if p.startswith("<") else f"<w:p><w:r><w:t>{p}</w:t></w:r></w:p>" for p in paragrafos)
+    buf = _io.BytesIO()
+    with _zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", '<?xml version="1.0"?><w:document xmlns:w="w"><w:body>' + corpo
+                   + "</w:body></w:document>")
+    return buf.getvalue()
+
+
+FIGURA_DOCX = '<w:p><w:r><w:drawing><wp:inline><a:graphic><pic:pic><a:blip r:embed="rId5"/></pic:pic></a:graphic></wp:inline></w:drawing></w:r></w:p>'
+CAIXA_DOCX = '<w:p><w:r><w:drawing><wps:wsp><wps:txbx><w:txbxContent><w:p><w:r><w:t>Nota</w:t></w:r></w:p></w:txbxContent></wps:txbx></wps:wsp></w:drawing></w:r></w:p>'
+
+
+class ImagemDocxTest(unittest.TestCase):
+    MOTIVO = "imagem ou objeto do Word que o textutil não traz (1 no .docx); conferir o documento"
+
+    def test_anexo_em_imagem_retem(self):
+        # Lei 9.431/2024 de Alagoas: o Anexo Único, a tabela do crédito, é uma imagem
+        bruto = docx("LEI Nº 9.431, DE 17 DE DEZEMBRO DE 2024.", "Art. 1º Fica aberto o crédito do Anexo Único.",
+                      "ANEXO ÚNICO", FIGURA_DOCX)
+        self.assertEqual(motivo_retencao_docx(bruto), self.MOTIVO)
+        self.assertEqual(motivo_retencao_docx(docx("LEI Nº 1, DE 2 DE MAIO DE 2020", "Art. 1º Texto.",
+                                                   "<w:p><w:r><w:object><o:OLEObject ProgID=\"Excel.Sheet.8\"/></w:object></w:r></w:p>")),
+                         self.MOTIVO)
+        with mock.patch("comum.shutil.which", return_value="/usr/bin/textutil"), self.assertRaises(DocWordRetido):
+            extrair_texto(bruto, "x.docx")
+
+    def test_timbre_assinatura_e_caixa_passam(self):
+        # o brasão antes do título (Lei Complementar 78/2006 do Piauí)
+        self.assertIsNone(motivo_retencao_docx(docx(FIGURA_DOCX, "LEI COMPLEMENTAR Nº 78, DE 01 DE DEZEMBRO DE 2006",
+                                                    "Art. 1º Texto.")))
+        # a assinatura entre a data e o nome de quem assina
+        self.assertIsNone(motivo_retencao_docx(docx("LEI Nº 1, DE 2 DE MAIO DE 2020", "Art. 1º Texto.",
+                                                    "Maceió, 2 de maio de 2020.", FIGURA_DOCX, "FULANO DE TAL",
+                                                    "Governador")))
+        # a caixa de texto e a forma sem imagem: o textutil traz o texto dela
+        self.assertIsNone(motivo_retencao_docx(docx("LEI Nº 1, DE 2 DE MAIO DE 2020", "Art. 1º Texto.", CAIXA_DOCX)))
+        # o que não é .docx passa
+        self.assertIsNone(motivo_retencao_docx(b"PK\x03\x04 quebrado"))
 
 
 if __name__ == "__main__":
