@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; <a href=\"http://dopaon
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43544"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2021/43544/lei_complementar_no___926.pdf"
 sha256_fonte: "fbed4e9a13fdb90dc0bb56901c74719e6d71852a79c75727d25f9b28b6999805"
-sha256_texto: "19fac2e534bdcaeea2a4cb4960190f8fa7bd0695cecd4c95046afb38e47688c4"
+sha256_texto: "52e2b97502a690b4677448fad75d2e376efbc5e94d2400d7c35638a9231d013e"
 baixado_em: "2026-12-07"
 ---
 
@@ -31,9 +31,13 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **§ 3º** A taxa de administração prevista no § 2º deste artigo é de 2,4% (dois vírgula quatro por cento), aplicados sobre o somatório da remuneração de contribuição de todos os servidores ativos vinculados ao RPPS, a ser deduzida mensalmente das contribuições previdenciárias, observados os parâmetros estabelecidos por normativa nacional de Previdência Social.
 
+....................................................................................................................................
+
 **§ 6º** O valor da taxa de administração que exceda o custeio das despesas de manutenção do RPPS, semestralmente, poderá ser revertida para pagamento dos benefícios
 
 previdenciários, observado o respectivo regime financeiro a que pertencem, mediante emissão administrativa do Certificado de Regularidade Previdenciária (CRP) e aprovação pelo Conselho de Administração do Previmpa.
+
+....................................................................................................................................
 
 **§ 8º** O limite anual dos gastos com as despesas custeadas pela Taxa de Administração é de 2,4% (dois vírgula quatro por cento), aplicados sobre o somatório da remuneração de contribuição de todos os servidores ativos vinculados ao RPPS, apurado no exercício financeiro anterior, excluídos os gastos realizados com os recursos da Reserva Administrativa, decorrentes das sobras de custeio administrativo e dos rendimentos mensais auferidos.
 

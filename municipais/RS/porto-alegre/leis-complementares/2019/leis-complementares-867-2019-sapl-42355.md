@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 17.13.00000262
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42355"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2019/42355/lei_complementar_no_867.pdf"
 sha256_fonte: "9434d3a1e5c66c91b3a7184519d9bcc9bb459daa041af4b50ee1badf33d75157"
-sha256_texto: "ec73d0b2d4edce19629b5494f32372970bddfb31aab72d0aac561aa4543a9a97"
+sha256_texto: "8ab2e574cde8aaa20de39b3dac7968f90539428e05f74b74fbcb2b8c67e5263f"
 baixado_em: "2026-12-07"
 ---
 
@@ -27,7 +27,11 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 “Art. 25. ....................................................................................................................
 
+....................................................................................................................................
+
 **§ 3º** O enteado equipara-se aos filhos mediante declaração escrita do segurado e desde que comprovada a dependência econômica, na forma da lei.
+
+....................................................................................................................................
 
 **§ 6º** Considera-se união estável aquela verificada como entidade familiar, quando forem solteiros, separados judicialmente ou de fato, divorciados ou viúvos, comprovada na forma da lei.
 
@@ -85,7 +89,11 @@ c) isenção do imposto de renda; e
 
 “Art. 64. ....................................................................................................................
 
+....................................................................................................................................
+
 II – da decisão judicial, no caso de declaração de ausência ou de morte presumida.
+
+....................................................................................................................................
 
 **§ 3º** Será reservada a respectiva quota na forma prevista no regulamento, nas
 
@@ -113,9 +121,13 @@ II – quando, após a concessão da pensão por morte, houver o ingresso de aç
 
 “Art. 70. ....................................................................................................................
 
+....................................................................................................................................
+
 II – para o filho, a pessoa a ele equiparada ou o irmão, de ambos os sexos, ao completar 21 (vinte e um) anos de idade ou pela emancipação, ressalvada a hipótese contida no parágrafo único do art. 26 desta Lei Complementar, salvo se for inválido;
 
 III – para o pensionista inválido, pela cessação da invalidez, verificada em exame médico-pericial, por meio do órgão de perícia médica previdenciária do Previmpa, ressalvado, no caso de cônjuge, companheiro ou companheira, os períodos mínimos decorrentes da aplicação das als. a e b do inc. V deste artigo;
+
+....................................................................................................................................
 
 V – para cônjuge, companheiro ou companheira:
 

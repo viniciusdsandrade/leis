@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 009;\r\n25.17.0000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/50308"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2025/50308/lc1045.pdf"
 sha256_fonte: "2fb5953f870d30c983c7738383d2ecb0e3d68c8fd1066194f695c5f05ea9e713"
-sha256_texto: "95251e22ad7e331d8fd358b9a4337f06b77cb3ca5727fa80d859b1497e092f0a"
+sha256_texto: "2f89c99a2a3558e50bd2b3233f21bc75018607d8e4141b25ef9b09564505c14a"
 baixado_em: "2026-12-07"
 ---
 
@@ -45,9 +45,13 @@ I – Conselho Consultivo;
 
 “Art. 8º Ao Conselho Consultivo compete:
 
+....................................................................................................................................
+
 II – opinar, quando convocado, sobre o plano de realizações da autarquia;
 
 III – opinar, quando convocado, sobre operações financeiras, licitações, convênios, contratos, fixação de preços, alienações e permutas;
+
+....................................................................................................................................
 
 V – opinar, quando convocado, sobre os demais empreendimentos relacionados com os objetos da autarquia; e
 
