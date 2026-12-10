@@ -1,0 +1,72 @@
+{
+  "metodo": "nº a nº via pesquisar.php (buscaViaUrl=1, gzip descomprimido); consulta só por ano/assunto do SIL devolve lista vazia",
+  "rps": 0.1,
+  "janela": [
+    1974,
+    1978
+  ],
+  "ancora": {
+    "numero": 12000,
+    "ano": 1976,
+    "promulgacao": "1976-09-14"
+  },
+  "ultimo_numero": 2653,
+  "ultimo_ano": 1976,
+  "primeiro_numero_janela": 2653,
+  "consultados": 1,
+  "por_ano": {
+    "1974": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1975": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1976": {
+      "primeiro": 2653,
+      "ultimo": 2653,
+      "hits": 1,
+      "promulgadas": 1,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1977": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1978": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    }
+  },
+  "gravados": 1,
+  "pulados": 0,
+  "anexos_binarios": 0,
+  "teto": 1,
+  "teto_duro": 1,
+  "so_mapear": false,
+  "falhas": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/_falhas.jsonl",
+  "quando": "2026-12-10T11:56:14.490594"
+}
