@@ -9,6 +9,10 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 [![progresso](progresso.svg)](PROGRESSO.md)
 
+**[Consulta no navegador](https://viniciusdsandrade.github.io/leis/)**: busca por número, ano ou
+palavras da ementa, navegação pelas pastas e leitura de cada norma, com o link para a fonte
+oficial. O site é refeito a cada atualização deste repositório.
+
 > [!IMPORTANT]
 > Os textos têm caráter informativo e **não substituem a publicação oficial**. São conversões
 > automáticas, parte delas por OCR de documentos escaneados. Confira sempre a fonte indicada no
@@ -18,7 +22,7 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 ## O acervo
 
-Em 07/12/2026 eram **1.558.354 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 10/12/2026 eram **1.558.354 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -122,7 +126,10 @@ municipais/UF/<municipio>/<tipo>/    legislação municipal
 scripts/                             coletores, conversores, auditorias e testes
 scripts/municipios/campinas/         verificação do acervo de Campinas
 scripts/plano.py                     o escopo: todo tipo de norma que deve estar aqui
+scripts/catalogo_site.py             catálogo e índice de busca do site de consulta, lidos do git
+site/                                o site de consulta, publicado no GitHub Pages
 .github/workflows/auditoria.yml      auditoria e testes no CI
+.github/workflows/site.yml           gera o catálogo e publica o site a cada atualização da main
 .githooks/pre-commit                 regenera PROGRESSO.md, progresso.svg e a tabela "O acervo" a cada commit
 COBERTURA.md                         números por esfera e tipo, e as lacunas
 PROGRESSO.md                         o plano medido contra o acervo, item a item
@@ -392,6 +399,8 @@ python3 -I scripts/corrigir_datas_invalidas.py    # datas que não existem no ca
 python3 -I scripts/relatorio.py                   # atualiza COBERTURA.md
 python3 -I scripts/progresso.py                   # atualiza PROGRESSO.md e progresso.svg
 python3 -I scripts/estatisticas.py                # atualiza estatisticas.html
+python3 -I scripts/catalogo_site.py --saida /tmp/site --estatico site   # site de consulta, que
+python3 -m http.server -d /tmp/site 8000          # abre em http://localhost:8000/
 ```
 
 Os quatro scripts de manutenção são **idempotentes** e rodam em simulação por padrão: só gravam
