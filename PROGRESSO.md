@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 10/12/2026 12:30:26 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 10/12/2026 12:30:40 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.569.775 documentos · 1.414.948 / ~12.894.880 nas séries com meta (11.0%) · 29.040 sem meta**
+**1.570.111 documentos · 1.415.284 / ~12.894.880 nas séries com meta (11.0%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 64.994 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 65.014 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-893.050 documentos · 757.154 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
+893.386 documentos · 757.490 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-461.773 documentos · 456.512 / ~1.519.588 nas séries com meta (30.0%) · 0 sem meta
+462.109 documentos · 456.848 / ~1.519.588 nas séries com meta (30.1%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -308,7 +308,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
 | 🟦 | Rio Grande do Sul (RS) | 30.357 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
 | 🟦 | Santa Catarina (SC) | 16.709 | 94.897 | `estaduais/SC/decretos` | Legislação SC, da ALESC |
-| 🟦 | Sergipe (SE) | 657 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
+| 🟦 | Sergipe (SE) | 993 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
 | ✅ | São Paulo (SP) | 129.180 | 123.919 | `estaduais/SP/decretos` | ALESP (dados abertos) |
 | ⬜️ | Tocantins (TO) | 0 | 7.270 | `estaduais/TO/decretos` | Diário Oficial |
 
