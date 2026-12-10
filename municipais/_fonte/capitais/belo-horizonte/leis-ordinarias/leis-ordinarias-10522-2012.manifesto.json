@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10522",
+  "data": "2012-08-24",
+  "data_publicacao": "2012-08-25",
+  "titulo": "Lei nº 10.522, de 24 de agosto de 2012",
+  "slug": "leis-ordinarias-10522-2012",
+  "arquivo_sil": "lei10522-atual.doc",
+  "ementa_sil": "Institui o Sistema de Gestão Sustentável de Resíduos da Construção Civil e Resíduos Volumosos - SGRCC - e o Plano Municipal de Gerenciamento Integrado de Resíduos da Construção Civil e Resíduos Volumosos - PMRCC, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10522/2012",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a6a8d1b70086",
+  "sil_id_doc_da_norma": "2c907f76909bf2d70190a6a8d1b70086",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2012/leis-ordinarias-10522-2012.md",
+  "sha256": "64925c871ac43c8e779879e983b80ac3f02fa2422bd1eec53099c4719496266d",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10522-2012.doc",
+  "sha256_fonte": "0c8b198ca4a3e0130ce2e2f5e3e0b982b0a32986691324b26629ee386b7776d5",
+  "sha256_corpo": "4f9bb5d8828790432489ea83b46711c292f6049a2fe5b0e71d2222529e86baf2",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:05:55.895676",
+  "anexos": [
+    {
+      "nome": "lei10522-atual- anexos.xls",
+      "sil_id_doc_da_norma": "2c907f76394e2a7801397291d6b8007f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76394e2a7801397291d6b8007f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10522-atual-anexos.xls",
+      "sha256_fonte": "bdf2a7ff0c60f4739bc38b211a3a6a65a5d979ec5b394ee91205c5ff844965b5",
+      "bytes": 45056
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
