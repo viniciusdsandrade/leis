@@ -1,0 +1,116 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9801",
+  "data": "2009-12-30",
+  "data_publicacao": "2009-12-31",
+  "titulo": "Lei nº 9.801, de 30 de dezembro de 2009",
+  "slug": "leis-ordinarias-9801-2009",
+  "arquivo_sil": "lei9801.doc",
+  "ementa_sil": "Dispõe sobre o Plano Plurianual de Ação Governamental  PPAG  para o período 2010/2013.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9801/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7625bc40850125fe6ab4dc0205",
+  "sil_id_doc_da_norma": "2c907f7625bc40850125fe6ab4dc0205",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2009/leis-ordinarias-9801-2009.md",
+  "sha256": "01cca6386b534c1df6592c75fca72c6222bb29ed1bfcdfb30a360bc54a0d50bb",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9801-2009.doc",
+  "sha256_fonte": "e1e52e86d7657413f73d136c26a53369e6c5edcf211dba62e618cd44e2ec1994",
+  "sha256_corpo": "5958ac53370674ad94e7964efec6848339ece757f953876387aba37b6df0b622",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T09:06:51.789664",
+  "anexos": [
+    {
+      "nome": "1 - Texto de Apresentação.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132edeafc640077",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132edeafc640077",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/1-texto-de-apresentacao.pdf",
+      "sha256_fonte": "b174f2dbf7fb067c5cd835663a8f9db29807292cf9117e5f9deec7389c259b28",
+      "bytes": 163567
+    },
+    {
+      "nome": "10 - Demonstrativo Físico e Financeiro dos Programas por Àrea de Resultado.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132ededb254008b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132ededb254008b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/10-demonstrativo-fisico-e-financeiro-dos-programas-por-area-de-resultado.pdf",
+      "sha256_fonte": "cb6161dc483eebcf3359dce50f3febf3d1ccb6dc4e0e11a4e139b51cbf59c260",
+      "bytes": 618786
+    },
+    {
+      "nome": "11 - Parcerias Público Privadas- PPP.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132ededd6ad008d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132ededd6ad008d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/11-parcerias-publico-privadas-ppp.pdf",
+      "sha256_fonte": "c1d01ab1bf74b4e27b30ba36a75f21f6e08003a37b2709f2ac1e19097e958093",
+      "bytes": 52905
+    },
+    {
+      "nome": "2 - Receitas por Categoria, Subcategoria e Fonte.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132edeb293c0079",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132edeb293c0079",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/2-receitas-por-categoria-subcategoria-e-fonte.pdf",
+      "sha256_fonte": "64012487838d724660e80e5e81f9ff4903f8ce77e1afb05cd3ea6c25506e3a05",
+      "bytes": 49801
+    },
+    {
+      "nome": "3 - Evolução da Despesa do Tesouro.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132edece190007d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132edece190007d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/3-evolucao-da-despesa-do-tesouro.pdf",
+      "sha256_fonte": "63aef3c48d8a9a6121f0aeaaaf89abe3ca2dfb806fa78b65107a8838da0ef74d",
+      "bytes": 46127
+    },
+    {
+      "nome": "4 - Consolidado da Despesa.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132edecfbff007f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132edecfbff007f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/4-consolidado-da-despesa.pdf",
+      "sha256_fonte": "7ffe3edef8f8093dedc4d285b82c9d385a5eec7681cb2d11279a9a7f26ab1dec",
+      "bytes": 40661
+    },
+    {
+      "nome": "5 - Aplicação Programada e Origem da Aplicação de Recursos.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132eded15780081",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132eded15780081",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/5-aplicacao-programada-e-origem-da-aplicacao-de-recursos.pdf",
+      "sha256_fonte": "370a46c1d7eaa01ba08a8b846a4cec58a9b2e38be13f4d285bf26519d0278f1f",
+      "bytes": 48581
+    },
+    {
+      "nome": "6 - Demonstrativo Sintético da Alocação de Recursos.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132eded30960083",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132eded30960083",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/6-demonstrativo-sintetico-da-alocacao-de-recursos.pdf",
+      "sha256_fonte": "600cdbc7e954ec37bc57a51b3c500d45d6972540281798f84ed16b4c5811cfaf",
+      "bytes": 95576
+    },
+    {
+      "nome": "7 - Plano de Obras.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132eded4b5c0085",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132eded4b5c0085",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/7-plano-de-obras.pdf",
+      "sha256_fonte": "8951c5d8863aa1dd51d7caceb93a5f35749d15d8717a2c4b458e735cb4e22612",
+      "bytes": 60619
+    },
+    {
+      "nome": "8 - Demonstrativo dos Programas - Sintético.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132eded67170087",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132eded67170087",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/8-demonstrativo-dos-programas-sintetico.pdf",
+      "sha256_fonte": "8b2dd0689dedafaf56200c98a782016998a81940c886e0aceef79f2d8fc8e76e",
+      "bytes": 53113
+    },
+    {
+      "nome": "9 - Demonstrativo dos Programas - Analítico.pdf",
+      "sil_id_doc_da_norma": "2c907f7632cae7390132eded812e0089",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7632cae7390132eded812e0089",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/9-demonstrativo-dos-programas-analitico.pdf",
+      "sha256_fonte": "d91d93bac0873704051d2f56e4a05caf3171744da4d1504e15b209d8284c744e",
+      "bytes": 302386
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
