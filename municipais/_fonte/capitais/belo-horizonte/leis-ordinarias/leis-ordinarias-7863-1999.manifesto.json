@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "7863",
+  "data": "1999-11-18",
+  "data_publicacao": "1999-11-19",
+  "titulo": "Lei nº 7.863, de 18 de novembro de 1999",
+  "slug": "leis-ordinarias-7863-1999",
+  "arquivo_sil": "lei7863-atual.doc",
+  "ementa_sil": "Institui o Estatuto dos Servidores da Câmara Municipal de Belo Horizonte e dá outras Providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7863/1999",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1aba9068a030f",
+  "sil_id_doc_da_norma": "2c907f76a10b73fb01a1aba9068a030f",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1999/leis-ordinarias-7863-1999.md",
+  "sha256": "0312c23abcce718826eba2558c6780209fe1558ab5375f9a7c9f039d9e8cb0b0",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-7863-1999.doc",
+  "sha256_fonte": "5478f82b954fcec2cc19e07253fb49cdfc2dc207a21e0710d9d525ed3f624b71",
+  "sha256_corpo": "a959d8925c10bdd71b4f4f1612d26b97f487fd7b716ffad52c8c5c9ae4a5821e",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T14:32:32.191065",
+  "anexos": [
+    {
+      "nome": "lei7863-anexos IV e V-atual.doc",
+      "sil_id_doc_da_norma": "2c907f769fbe234101a02eacb8f00300",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a02eacb8f00300",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7863-anexos-iv-e-v-atual.doc",
+      "sha256_fonte": "2589e8099cf4d58562a13adba6869a49f86b8c01934e736a9a4970c054243fb7",
+      "bytes": 183296
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

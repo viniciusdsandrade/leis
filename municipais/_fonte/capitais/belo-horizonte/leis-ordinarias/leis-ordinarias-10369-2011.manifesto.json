@@ -1,0 +1,52 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10369",
+  "data": "2011-12-30",
+  "data_publicacao": "2011-12-31",
+  "titulo": "Lei nº 10.369, de 30 de dezembro de 2011",
+  "slug": "leis-ordinarias-10369-2011",
+  "arquivo_sil": "lei10369.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2012.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10369/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763432218501349f4fab000415",
+  "sil_id_doc_da_norma": "2c907f763432218501349f4fab000415",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2011/leis-ordinarias-10369-2011.md",
+  "sha256": "cf328e67574e5fc2191331bbad46502406703f3be0d3da1edfda0e479d99a590",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10369-2011.doc",
+  "sha256_fonte": "e32f71b4bc0d360621ab8590fdb52d82049cedbfcc94fa7fd5deb9f22f38bbe8",
+  "sha256_corpo": "aad28d3e046edb9c76210eaead17929bad611aa0b5f6da1a1d90f9a2e0f2c2f3",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:31:37.993244",
+  "anexos": [
+    {
+      "nome": "Orcamento Programa 2012 - Volume 1- parte 1.pdf",
+      "sil_id_doc_da_norma": "2c907f76353a65ca01357c67713000f7",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76353a65ca01357c67713000f7",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/orcamento-programa-2012-volume-1-parte-1.pdf",
+      "sha256_fonte": "9cdf903683d21ae36848be10a47125a64f6f7aeedcab441953417ea331ac0050",
+      "bytes": 1733051
+    },
+    {
+      "nome": "Orcamento Programa 2012 - Volume 1- parte 2.pdf",
+      "sil_id_doc_da_norma": "2c907f76353a65ca01357c68171200f9",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76353a65ca01357c68171200f9",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/orcamento-programa-2012-volume-1-parte-2.pdf",
+      "sha256_fonte": "19e09826546d56730097d30732bfa54279d69043cb0d9bed0210c1f9d1eecdc5",
+      "bytes": 1271990
+    },
+    {
+      "nome": "Orcamento Programa 2012 - volume 2.pdf",
+      "sil_id_doc_da_norma": "2c907f76353a65ca01357c685dd400fb",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76353a65ca01357c685dd400fb",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/orcamento-programa-2012-volume-2.pdf",
+      "sha256_fonte": "e54327a04a00eb7520a8f8edabe45439f8d61c91e2d57cef7e6145813055996c",
+      "bytes": 1570346
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
