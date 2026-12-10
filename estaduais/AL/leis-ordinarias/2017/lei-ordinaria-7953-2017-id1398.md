@@ -36,15 +36,3 @@ Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Le
 Governador
 
 Publicada no DOE do dia 20/12/2017.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**PALÁCIO REPÚBLICA DOS PALMARES**
-
-Rua Cincinato Pinto s/n – Centro – Maceió/AL – CEP 57020-050
-
-Tel: 0\*\* 82 3315-2004 – FAX : 0\*\* 82 3315-2002 1101-5289/2017

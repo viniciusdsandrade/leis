@@ -53,8 +53,4 @@ Promulga a seguinte Emenda ao Texto Constitucional:
 
 **\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_4º SECRETÁRIO**
 
-PUBLICADA NO DOE DE 07/04/2016 EMBED Word.Picture.8
-
-**ESTADO DE ALAGOAS**
-
-**ASSEMBLÉIA LEGISLATIVA ESTADUAL**
+PUBLICADA NO DOE DE 07/04/2016

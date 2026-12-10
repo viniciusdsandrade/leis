@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14503"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1974/14503/14503_texto_integral.pdf"
 sha256_fonte: "2e64fd4e4746bd003994ffc89576d5b01ce0ae3a21d6c37c52f6603645b8c92f"
-sha256_texto: "179482381f8e13e57bfbac902819eb0fb1f43152ecb4e207d036e216d1dc0ea6"
+sha256_texto: "21b0df38107997e289b09e5069d8c4376afa934f4367764836eca33b74fa8366"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,13 +29,11 @@ I – Parte da passagem para pedestres, localizada no quarteirão nº 2796, com 
 
 II – Parte da passagem para pedestres, localizada no quarteirão nº 2796, com 90,25m² de área, medindo: 3,00m pelo alinhamento da avenida 11, 30,00m divisando com o lote 18 e 29,50m mais 3,00m divisando com remanescente da passagem.
 
-III - Parte da passagem para pedestres, localizada no quarteirão nº 2796, com
+III - Parte da passagem para pedestres, localizada no quarteirão nº 2796, com 113,75m² de área, medindo: 3,00m pelo alinhamento da avenida Almeida Garret,
 
 37,50m divisando com o lote 7 e 37,50m mais 3,00m divisando com remanescente da passagem.
 
-IV - Parte da passagem para pedestres, localizada no quarteirão nº 2796, com
-
-38,00m divisando com o lote 6 e 37,50m mais 3,00m divisando com remanescente da passagem.
+IV - Parte da passagem para pedestres, localizada no quarteirão nº 2796, com 113,75m² de área, medindo: 3,00m pelo alinhamento da avenida Almeida Garret, 38,00m divisando com o lote 6 e 37,50m mais 3,00m divisando com remanescente da passagem.
 
 **Artigo 2º** - Fica a Prefeitura Municipal autorizada a vender, aos proprietários lindeiros, as faixas descritas no artigo anterior, pelos preços mínimos constantes do protocolado n.º 37.730, de 30 de dezembro de 1971, em nome de Roberto Wingeter.
 

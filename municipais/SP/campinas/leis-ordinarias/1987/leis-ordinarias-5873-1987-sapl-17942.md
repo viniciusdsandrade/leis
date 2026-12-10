@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17942"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17942/17942_texto_integral.pdf"
 sha256_fonte: "2985d9674ec764971c7fa6c7662ab02c14076419876a8c590d4fd303618c780e"
-sha256_texto: "5eb16acad13377c9bd51334795875edc73b8334b68b2c7dd9e50a22ec04d0cf2"
+sha256_texto: "6e87d446edc3f4a12b032710e508a78fa95d872334abb95477dbfa8fbd8ebf1c"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,11 +37,11 @@ II - Parte da passagem para pedestres, localizada na quadra 6, loteamento Jardim
 
 **Artigo 6º** - Será instituída servidão de viela sanitária a favor da Sociedade de Abastecimento de Água e Saneamento S.A - SANASA-CAMPINAS, nos seguintes trechos:
 
-I - Medindo 3,00m de comprimento, 3,00m de largura e 9,00m² de área, localizado na confrontando à esquerda com o lote 4, à direita com o lote 5, na frente com área remanescente da passagem entre os lotes 4 e 5 no fundo com o 2º trecho;
+I - Medindo 3,00m de comprimento, 3,00m de largura e 9,00m² de área, localizado na passagem de pedestres da Quadra 6 - Quarteirão nº 2994 do Jardim das Bandeiras,
 
-II - Medindo 35,00m de comprimento, 3,00m de largura e 105,00m² de área, localizado na
+confrontando à esquerda com o lote 4, à direita com o lote 5, na frente com área remanescente da passagem entre os lotes 4 e 5 no fundo com o 2º trecho;
 
-confrontando à esquerda com o lote 28, à direita com o lote 29, no fundo com o 1º trecho e na frente com a Rua dos Gerânios.
+II - Medindo 35,00m de comprimento, 3,00m de largura e 105,00m² de área, localizado na passagem de pedestres da Quadra 6 - Quarteirão nº 2994 do Jardim das Bandeiras, confrontando à esquerda com o lote 28, à direita com o lote 29, no fundo com o 1º trecho e na frente com a Rua dos Gerânios.
 
 **Artigo 7º** - A concorrência será revogada se não houver interessados na compra de ambas as faixas de terreno.
 

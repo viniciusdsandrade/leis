@@ -38,5 +38,3 @@ baixado_em: 2026-10-13
 | **N. DE ORDEM** | **N. CARGOS** | **DENOMINAÇÃO** | **SÍMBOLO OU NÍVEL** |
 | --- | --- | --- | --- |
 | 1 2 3 | 1 1 1 | Secretário Geral Assistente Jurídico Chefe de Serviço Administrativo | C-2 C-2 F-1 |
-
-SEITE \\\*Arabisch 2

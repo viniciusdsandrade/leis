@@ -38,5 +38,3 @@ Item IV - Secretaria de Estado de Planejamento e Coordenação Geral.
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

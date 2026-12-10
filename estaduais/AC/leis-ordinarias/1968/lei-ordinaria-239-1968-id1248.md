@@ -132,5 +132,3 @@ Seleção e aperfeiçoamento de pessoal 1.000,00 2.200,00
 Gêneros alimentícios 800,00 800,00
 
 TOTAL GERAL 5.000,00
-
-SEITE \\\*Arabisch 4

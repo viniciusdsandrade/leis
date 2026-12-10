@@ -476,5 +476,3 @@ em Vila Plácido de Castro 8.000,00
 \- Conclusão do prédio dos serviços administrativos do Estado (antigo mercado) ...... 90.000,00 ............................ 1.390.000,00
 
 TOTAL................................. 6.369.000,00
-
-SEITE \\\*Arabisch 9

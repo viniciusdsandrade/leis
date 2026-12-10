@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26119 , PLO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13596"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13596/13596_texto_integral.pdf"
 sha256_fonte: "4ce9b1e860bf984d1d974715a0b9db25559c54ce8e2594f409a17f788536004b"
-sha256_texto: "ea857a745101a2b13c01a52c89cafd6df0d4c7ccc552b075a1b90a12b0063c29"
+sha256_texto: "731d8b1de4028defa42d0b9142190325ef423ec785cd14ec3071dd926c73d160"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,11 +27,11 @@ A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, DE ACORDO C
 
 **Artigo 2º** ­ Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais, as faixas de terreno abaixo descritas, de propriedade da Prefeitura Municipal de Campinas.
 
-I – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº7; 3,00m divisando com o remanescente da passagem e 30,00m divisando também com o
+I – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº7; 3,00m divisando com o remanescente da passagem e 30,00m divisando também com o remanescente da passagem.
 
 II – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº 8; 3,00m
 
-divisando com o remanescente da passagem, e 30,00m divisando também com o
+divisando com o remanescente da passagem, e 30,00m divisando também com o remanescente da passagem.
 
 **Artigo 3º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender, independentemente de concorrência, aos srs. Milton Antônio Gonçalves Jampaulo e Vicente Ferreira da Costa, as faixas descritas no artigo anterior, pelo preço de Cr$ 4.500,00 (quatro mil e quinhentos cruzeiros) cada uma.
 

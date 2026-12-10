@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12040"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12040/12040_texto_integral.pdf"
 sha256_fonte: "a88d40530110f2acb4c7f1f87b92a51dca60c64df1c498952c0777db1dde9b24"
-sha256_texto: "ac13d016dfce3beec6d791a31663a3e88e05b01892bc7d56d0244e36a1174020"
+sha256_texto: "6db57a87b468b5f45d6c757526664cf035d3379cb23c19305ea31466c6a68b5b"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,13 +35,13 @@ Rua 08.
 
 IV ­ RUA PALMEIRA IMPERIAL – a Rua 05, com início na Rua 01 e término na divisa do loteamento.
 
-V ­ RUA PALMEIRA TAMAREIRA – a Rua 06, com início na Rua 05 e término na
+V ­ RUA PALMEIRA TAMAREIRA – a Rua 06, com início na Rua 05 e término na Rua 01.
 
 VI ­ RUA PALMEIRA REAL – a Rua 07, com início na Rua 05 e término na Rua 01.
 
 VII ­ RUA PALMEIRA RÄFIA – a Rua 09, com início na Rua 03 e término na Rua 01.
 
-VIII ­ RUA PALMEIRA SEAFÖRSIA – a Rua 10, com início na Rua 03 e término na
+VIII ­ RUA PALMEIRA SEAFÖRSIA – a Rua 10, com início na Rua 03 e término na Rua 01.
 
 **Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

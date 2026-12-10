@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2036"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/2036/2036_texto_integral.pdf"
 sha256_fonte: "b51c629515d9d7ad2c6d3d02fc00c6224ba2a3467c969b3439b41263c501e702"
-sha256_texto: "095734034d2c9565ccc78766b197bd51b81c42bcc1b2f1034dee105c03827416"
+sha256_texto: "642e85e22d7a2ab1acb32c14e3ee8e644caf5e23152b7f90af18a460aede2db5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE A CRIAÇÃO DE ÔNIBUS-BIBLIOTECA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica autorizada a Prefeitura Municipal de Campinas, através da sua Secretaria Municipal de Educação (SME), a implantar o Programa ônibus-
+**Art. 1º** - Fica autorizada a Prefeitura Municipal de Campinas, através da sua Secretaria Municipal de Educação (SME), a implantar o Programa ônibus- biblioteca.
 
 **Art. 2º** - A Prefeitura Municipal deverá adotar medidas para a adaptação do ônibus para a finalidade prevista na presente lei.
 
@@ -39,7 +39,7 @@ Parágrafo Único - As unidades de ensino farão suas programações anuais no
 
 início do ano letivo, por ocasião do planejamento pedagógico e enviarão à COPE que centralizará as atividades e planejará a demanda mensal junto as permissionárias.
 
-**Art. 5°** - Fica proibida qualquer forma de cobrança de tarifa pelo uso do ônibus-
+**Art. 5°** - Fica proibida qualquer forma de cobrança de tarifa pelo uso do ônibus- biblioteca.
 
 **Art. 6°** - Fica proibida qualquer forma de cobrança de contribuição dos alunos ou pais de alunos para as atividades definidas.
 

@@ -140,5 +140,3 @@ TOTAL 11.600,00
 3.2.8.0 - Contribuição para previdência social 7.000,00 8.160,00
 
 TOTAL GERAL 70.173,15
-
-SEITE \\\*Arabisch 3

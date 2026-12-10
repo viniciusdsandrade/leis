@@ -606,5 +606,3 @@ Total Parcial 6.000,00
 Total Parcial 58.000,00
 
 T O T A L G E R A L 89.390,95
-
-SEITE \\\*Arabisch 1

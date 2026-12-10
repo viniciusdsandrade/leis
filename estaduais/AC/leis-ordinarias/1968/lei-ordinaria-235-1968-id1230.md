@@ -190,5 +190,3 @@ TOTAL GERAL........................................................... 53.000,00
 3.1.2.8 - Animais para laboratório 500,00 500,00
 
 TOTAL GERAL 24.604,00
-
-SEITE \\\*Arabisch 5

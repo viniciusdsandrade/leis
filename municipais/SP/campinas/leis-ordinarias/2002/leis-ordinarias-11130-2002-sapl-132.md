@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/132"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/132/132_texto_integral.pdf"
 sha256_fonte: "27abe9cde82495ccc0f1d97832f7e64f47cdd2f76582addfa002fa7eedd6b499"
-sha256_texto: "761c13445f809b2596f2efe0a7f8f28c867c93d890755c277a4a9c8a79d884a7"
+sha256_texto: "296b91632cf287be8bed4a0302c368d6dfeeafa5fd75222aef54fed0b6fed241"
 baixado_em: "2026-10-22"
 ---
 
@@ -45,9 +45,15 @@ I - ............................
 
 1 (um) representante da Secretaria Municipal de Assistência Social;
 
+................................
+
 d) 1 (um) representante da Secretaria Municipal de Obras, Serviços Públicos e Projetos;
 
+................................
+
 f) 1 (um) representante da Secretaria Municipal de Assuntos Jurídicos e da Cidadania;
+
+................................
 
 h) 1 (um) representante da Secretaria Municipal de Cultura, Esportes e Turismo;
 

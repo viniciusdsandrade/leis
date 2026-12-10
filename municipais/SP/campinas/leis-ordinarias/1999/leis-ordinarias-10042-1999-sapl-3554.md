@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3554"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3554/3554_texto_integral.pdf"
 sha256_fonte: "db324379051e4e282d5255296171391f5c6e8d4bfb1546f4d89d2b4cf0f0ba65"
-sha256_texto: "cb3ff73a24913f3a2741f763c9ebf5398881cf994b18f650c4ae16d27baadec4"
+sha256_texto: "6ef49e6c703756035c0c0d887024e1cc7c566dbd1a9900085082e1df930e5fbd"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI Nº 10.042 DE 09 DE ABRIL DE 1999
 
-LOCAIS DE USO PÚBLICO E PRIVADO
+ASSEGURA O INGRESSO DE CÃES GUIA PARA DEFICIENTES VISUAIS EM LOCAIS DE USO PÚBLICO E PRIVADO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
@@ -47,7 +47,7 @@ autoria: Vereador Pedro Serafim PROTOCOLO P.M.C N° 18.681/99.
 
 LEI N° 10.042, DE 09 DE ABRIL DE 1999.
 
-LOCAIS DE USO PÚBLICO E PRIVADO.
+ASSEGURA O INGRESSO DE CÃES GUIA PARA DEFICIENTES VISUAIS EM LOCAIS DE USO PÚBLICO E PRIVADO.
 
 A Câmara Municipal aprovou e eu, Tadeu Marcos Ferreira, seu Presidente, nos termos do artigo 51, § 5°, da lei Orgânica do Município de Campinas, promulgo o seguinte artigo da lei n° 10.042, de 09 de Abril de 1999:
 

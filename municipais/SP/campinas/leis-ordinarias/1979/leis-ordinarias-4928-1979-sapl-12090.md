@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12090"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12090/12090_texto_integral.pdf"
 sha256_fonte: "e935f2b9c5e8fdd299fa2ef10bf964ebb3b52b66660cf6496636b77a10f9b616"
-sha256_texto: "3d46d1bb1d6639cafdc75ee6238d9d7b61d775639e9449ae4bb1272b4fd7fa39"
+sha256_texto: "755473099020e6f51c59ddba0e21b189d15fbba61e9b6c74866112bfa0e84e48"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,13 +27,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 I – “Parte da passagem de pedestres, situada na quadra 25 do Jardim Eulina (gleba A – 2ª parte), quarteirão nº 3211 do Cadastro Municipal, medindo: 6,00m de frente para a Rua Hermano Ribeiro da Silva; 6,00m nos fundos, onde confronta com o remanescente da passagem; 25,00m lateralmente a direita, onde confronta com o lote 14 e 25,00m lateralmente a esquerda, onde confronta com o lote 13, com área de 15,00m²”.
 
-II – “Parte da passagem de pedestres, situada na quadra 25 do Jardim Eulina
+II – “Parte da passagem de pedestres, situada na quadra 25 do Jardim Eulina (gleba A – 2ª parte), quarteirão nº 3211 do Cadastro Municipal, medindo: 3,00m de frente pelo alinhamento da Rua 06; 3,00m nos fundos, onde confronta com o remanescente da passagem; 25,00m lateralmente a direita, onde confronta com o lote 46 e 25,00m lateralmente a esquerda, onde confronta com o remanescente da passagem, com área de 75,00m²”.
 
-lote 46 e 25,00m lateralmente a esquerda, onde confronta com o remanescente da passagem, com área de 75,00m²”.
-
-III – “Parte da passagem de pedestres, situada na quadra 25 do Jardim Eulina
-
-remanescente da passagem, com área de 75,00m²”.
+III – “Parte da passagem de pedestres, situada na quadra 25 do Jardim Eulina (gleba A – 2ª parte), quarteirão nº 3211 do Cadastro Municipal, medindo: 3,00m de frente pelo alinhamento da Rua 06; 3,00m nos fundos, onde confronta com o remanescente da passagem; 25,00m lateralmente a direita, onde confronta com o remanescente da passagem, com área de 75,00m²”.
 
 **Artigo 2º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender as faixas descritas no artigo anterior, independentemente de concorrência aos lindeiros Manoel Francisco Sobrinho, Armando Giacomin e Ari Chiodi, ou seus sucessores, respectivamente, únicos e legítimos interessados como proprietários dos imóveis contíguos a passagem de pedestres.
 

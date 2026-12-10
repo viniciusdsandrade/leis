@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/1813"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1813/1813_texto_integral.pdf"
 sha256_fonte: "a238b5a4c0f332d98d8d6065e420fef08bd338968a0c65cca2dda2e9437d93f8"
-sha256_texto: "ad06335d177b9d10f29515c75308db376899cee57b98b9592141c3dec4c70429"
+sha256_texto: "6a08c6e5165aaf8da78c953d2171120414e463088a89c884ef3b542f3890a002"
 baixado_em: "2026-10-22"
 ---
 
@@ -45,13 +45,9 @@ b) de 13 (treze) até 24 (vinte e quatro) parcelas mensais iguais, não podendo 
 
 c) de 25 (vinte e cinco) até 36 (trinta e seis) parcelas mensais iguais, não podendo o valor de cada uma delas ser inferior a 35 (trinta e cinco) UFIR (Unidade Fiscal de Referência), vencendo-se a primeira no ato da formalização do acordo e as demais nos meses subseqüentes, com acréscimo de 3% (três por cento) em cada parcela a título de custo financeiro;
 
-d) de 37 (trinta e sete) até 48 (quarenta e oito) parcelas mensais iguais, não podendo o valor de
+d) de 37 (trinta e sete) até 48 (quarenta e oito) parcelas mensais iguais, não podendo o valor de cada uma delas ser inferior a 35 (trinta e cinco) UFIR (Unidade Fiscal de Referência), vencendo-se a primeira no ato da formalização do acordo, e as demais nos meses subseqüentes, com acréscimo de 4% (quatro por cento) em cada parcela a título de custo financeiro;
 
-acréscimo de 4% (quatro por cento) em cada parcela a título de custo financeiro;
-
-e) de 49 (quarenta e nove) até 60 (sessenta) parcelas mensais iguais, não podendo o valor de
-
-acréscimo de 5% (cinco por cento) em cada parcela a título de custo financeiro.
+e) de 49 (quarenta e nove) até 60 (sessenta) parcelas mensais iguais, não podendo o valor de cada uma delas ser inferior a 35 (trinta e cinco) UFIR (Unidade Fiscal de Referência), vencendo-se a primeira no ato da formalização do acordo, e as demais nos meses subseqüentes, com acréscimo de 5% (cinco por cento) em cada parcela a título de custo financeiro.
 
 **§ 1º** - O valor do débito a ser parcelado será expresso em UFIR (Unidade Fiscal de Referência), ou em outra Unidade Fiscal que vier a substituí-la oficialmente.
 

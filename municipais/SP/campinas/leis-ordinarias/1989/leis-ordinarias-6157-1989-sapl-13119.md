@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13119"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13119/13119_texto_integral.pdf"
 sha256_fonte: "5ad6d62bcfa4960a38360cd69731d1415e31c38f1471e012995f2bdc2d961efd"
-sha256_texto: "9477f87c0ea85f4ac997786d4d9567168084d9c77a28fd231220e2409c669b5f"
+sha256_texto: "5601f07f4ba51758b2e3b0fee6c9b9a7abbb41505505490f34e9cc28b9735cba"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,31 +31,23 @@ TABELA Nº 1
 
 I – PRÉDIOS PROLETÁRIOS INACABADOS NCz$ POR M² Prédios obedecendo aos projetos da Prefeitura (habitações proletárias), com habite­se parcial ou com acabamento precário ou incompleto
 
-331,00
+......................................................................................... 331,00
 
-II – PRÉDIO PROLETÁRIOS Construções de acordo com os projetos da Prefeitura (habitações proletárias), incluídas e com acabamento mínimo
-
-408,00
+II – PRÉDIO PROLETÁRIOS Construções de acordo com os projetos da Prefeitura (habitações proletárias), incluídas e com acabamento mínimo ......................................................................................... 408,00
 
 III – PRÉDIOS POPULARES OU PROLETÁRIOS MELHORADOS Construídos com paredes de meio tijolo, obedecendo ao projeto da Prefeitura ou não, com revestimento de uma demão, forros de estuque ou madeira, instalações elétricas ou hidráulicas completas, ladrilhos de cimento, tacos, etc ......................................................................................... 556,00
 
 IV – PRÉDIOS RESIDENCIAIS REGULARES Paredes externas com espessura de um tijolo, uma demão de massa, piso de ladrilhos, hidráulicos com uma só cor, cacos cerâmicos, tacos de peroba, barra de estuque lúcido ou azulejo que não seja de primeira qualidade, ferragens de tipo regular, pintura à base de têmpera, um só banheiro incompleto
 
-658,00
+......................................................................................... 658,00
 
-V – PRÉDIOS RESIDENCIAIS MÉDIOS Um só banheiro, duas demos de massa, piso de taco de peroba e cerâmica comum, pintura à base de têmpera, ferragens do tipo médio
-
-1.157,00
+V – PRÉDIOS RESIDENCIAIS MÉDIOS Um só banheiro, duas demos de massa, piso de taco de peroba e cerâmica comum, pintura à base de têmpera, ferragens do tipo médio ......................................................................................... 1.157,00
 
 VI – PRÉDIOS RESIDENCIAIS BONS Dois banheiros, revestimento das paredes em duas demãos de massa, pisos em caco de mármore, granito artificial, tacos de ipê ou similar, marfim ou similar, azulejos e peças sanitárias de primeira qualidade, pintura à base de látex ......................................................................................... 1.605,00
 
-VII – CONSTRUÇÕES RESIDENCIAIS FINAS Casa com dois banheiro, metais na linha italiana ou similar, azulejos de primeira qualidade até o forro e banheira, portas dos armários de cozinha em fórmica, pisos em cerâmica esmaltada ou vitrificada, massa corrida em parte do prédio, pisos de madeira executados com tábuas largas
+VII – CONSTRUÇÕES RESIDENCIAIS FINAS Casa com dois banheiro, metais na linha italiana ou similar, azulejos de primeira qualidade até o forro e banheira, portas dos armários de cozinha em fórmica, pisos em cerâmica esmaltada ou vitrificada, massa corrida em parte do prédio, pisos de madeira executados com tábuas largas ......................................................................................... 1.925,00
 
-1.925,00
-
-VIII – CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão­de­obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármore, azulejos decorados, piscina
-
-2.319,00
+VIII – CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão­de­obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármore, azulejos decorados, piscina ......................................................................................... 2.319,00
 
 IX – PRÉDIOS DE TRÊS OU MAIS ANDARES
 
@@ -65,17 +57,13 @@ b) comercial, de acabamento bom, com elevador ..................................
 
 c) comercial, de acabamento fino, com elevador ......................................................................................... 1.750,00
 
-d) residencial coletivo, de acabamento regular, com elevador
-
-1.440,00
+d) residencial coletivo, de acabamento regular, com elevador ......................................................................................... 1.440,00
 
 e) residencial coletivo, de acabamento bom, com elevador
 
-1.750,00
+......................................................................................... 1.750,00
 
-f) residencial coletivo, de acabamento fino, com elevador
-
-2.289,00
+f) residencial coletivo, de acabamento fino, com elevador ......................................................................................... 2.289,00
 
 g) residencial coletivo, de acabamento de luxo, com elevador ......................................................................................... 2.800,00
 
@@ -89,11 +77,9 @@ a) galpões abertos, pilares de alvenaria, telhado sobre estrutura comum de made
 
 b) galpões abertos, pilares de concreto, telhado sobre estrutura de madeira comum, pisos baratos (cimento, concreto magro, etc)
 
-371,00
+......................................................................................... 371,00
 
-c) galpões fechados, com alvenaria, sem revestimento e nos demais, semelhante à alínea “b”
-
-630,00
+c) galpões fechados, com alvenaria, sem revestimento e nos demais, semelhante à alínea “b” ......................................................................................... 630,00
 
 d) galpões fechados semelhantes à alínea “c”, com paredes revestidas e pintadas, com caixilhos envidraçados ......................................................................................... 1.225,00
 
