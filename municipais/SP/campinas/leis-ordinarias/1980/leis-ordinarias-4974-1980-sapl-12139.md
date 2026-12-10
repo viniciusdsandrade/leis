@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12139"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1980/12139/12139_texto_integral.pdf"
 sha256_fonte: "6dae7639bab98ddcadd89a8a45b19e68a40d0a8aa901382a79491a388895e023"
-sha256_texto: "2f4db66ea7243b0487f967e872c75f4c8be65a3d99621ed39fef33abbe91a256"
+sha256_texto: "76863dd7f5c0f0ddb344e68385b75f44e1cb73d735bf914740cfe012600769ee"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,15 +27,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 I – “Parte da viela para passagem de pedestres, localizada na quadra 65 do Jardim Eulina, quarteirão 6048 do Cadastro Municipal, com área de 75,00m² e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua Flávio de Carvalho; 25,00m lateralmente à direita, onde confronta com o remanescente da viela; 3,00m aos fundos onde confronta com o remanescente da viela; 25,00m lateralmente a esquerda, onde confronta com o lote 29 da Quadra 65 do loteamento Jardim Eulina, avaliada em Cr$ 18.750,00 (dezoito mil, setecentos e cinqüenta cruzeiros)”.
 
-II – “Parte da viela para passagem de pedestres, localizada na quadra 65 do
-
-seguintes medidas: 3,00m de frente pelo alinhamento da Rua Flávio de Carvalho; 25,00m lateralmente à direita, onde confronta com o lote 30 da quadra 65 do loteamento Jardim Eulina; 3,00m aos fundos onde confronta com o remanescente
+II – “Parte da viela para passagem de pedestres, localizada na quadra 65 do Jardim Eulina, quarteirão 6048 do Cadastro Municipal, com área de 75,00m² e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua Flávio de Carvalho; 25,00m lateralmente à direita, onde confronta com o lote 30 da quadra 65 do loteamento Jardim Eulina; 3,00m aos fundos onde confronta com o remanescente
 
 da viela; 25,00m lateralmente a esquerda, onde confronta com o remanescente da viela, avaliada em Cr$ 18.750,00 (dezoito mil, setecentos e cinqüenta cruzeiros)”.
 
-III – “Parte da viela para passagem de pedestres, localizada na quadra 65 do
-
-seguintes medidas: 3,00m de frente pelo alinhamento da Rua Engenheiro Gilberto Bueno Pain Pamplona; 25,00m lateralmente à direita, onde confronta com o remanescente da viela; 3,00m aos fundos onde confronta com o remanescente da viela; 25,00m lateralmente a esquerda, onde confronta com o lote 11 da quadra 65 do loteamento Jardim Eulina, avaliada em Cr$ 18.750,00 (dezoito mil, setecentos e cinqüenta cruzeiros)”.
+III – “Parte da viela para passagem de pedestres, localizada na quadra 65 do Jardim Eulina, quarteirão 6048 do Cadastro Municipal, com área de 75,00m² e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua Engenheiro Gilberto Bueno Pain Pamplona; 25,00m lateralmente à direita, onde confronta com o remanescente da viela; 3,00m aos fundos onde confronta com o remanescente da viela; 25,00m lateralmente a esquerda, onde confronta com o lote 11 da quadra 65 do loteamento Jardim Eulina, avaliada em Cr$ 18.750,00 (dezoito mil, setecentos e cinqüenta cruzeiros)”.
 
 IV – “Parte da viela para passagem de pedestres, localizada na quadra 65 do Jardim Eulina, quarteirão 6048 do Cadastro Municipal, com área de 75,00m² e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua Engenheiro Gilberto Bueno Pain Pamplona; 25,00m lateralmente à direita, onde confronta com o lote 12 da quadra 65 do loteamento Jardim Eulina; 3,00m aos fundos onde confronta com o remanescente da viela; 25,00m lateralmente a esquerda, onde confronta com o remanescente da viela, avaliada em Cr$ 18.750,00 (dezoito mil, setecentos e cinqüenta cruzeiros)”.
 

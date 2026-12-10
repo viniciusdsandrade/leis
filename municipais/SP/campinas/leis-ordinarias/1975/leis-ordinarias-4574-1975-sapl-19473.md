@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19473"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19473/19473_texto_integral.pdf"
 sha256_fonte: "41a032534fbdb14c6684142d188eda2454617a200b89e9837338a6ed94dba56a"
-sha256_texto: "bc2ff91672e3e13ebedf5a93355e0b5a343444d140f2b2ef310fd6f82c749b0f"
+sha256_texto: "04e65cf0205781bd577a8a0d235508f18e8f5ce2d632eb7d95a822baf3ddfa4c"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou, e eu, Prefeito do Município de Campinas, sanciono 
 
 **§ 2º** - Para os débitos fiscais anteriores a 1970 e que tiverem sua prescrição interrompida, serão computados juros de 12% (doze por cento)ao ano.
 
-**Artigo 2º** - Findo o prazo fixado nesta lei, os débitos fiscais serão exigidos
+**Artigo 2º** - Findo o prazo fixado nesta lei, os débitos fiscais serão exigidos integralmente com todos os acréscimos legais.
 
-**Artigo 3º** - Os débitos pagos com os benefícios fiscais serão exigidos
+**Artigo 3º** - Os débitos pagos com os benefícios fiscais serão exigidos integralmente com todos os acréscimos legais.
 
 **Artigo 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

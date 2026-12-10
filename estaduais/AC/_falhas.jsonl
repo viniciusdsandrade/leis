@@ -24,3 +24,7 @@
 {"id": 3496, "norma": "Lei Ordinária nº 250, de ", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 3564, "norma": "Lei Ordinária nº 1.948, de ", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 3190, "norma": "Regimento Interno nº 3, de ", "motivo": "sem arquivo", "status": "sem_texto"}
+{"id": 1889, "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1889/1889_texto_integral.doc", "motivo": "comentários de revisão do Word, que o textutil põe no texto; conferir o documento", "status": "sem_texto"}
+{"id": 1707, "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1707/1707_texto_integral.doc", "motivo": "imagem ou objeto do Word que o textutil não traz (1 em grupo de formas); conferir o documento", "status": "sem_texto"}
+{"id": 1715, "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1715/1715_texto_integral.doc", "motivo": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento", "status": "sem_texto"}
+{"id": 1993, "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/1993/1993_texto_integral.doc", "motivo": "imagem ou objeto do Word que o textutil não traz (1 em grupo de formas); conferir o documento", "status": "sem_texto"}

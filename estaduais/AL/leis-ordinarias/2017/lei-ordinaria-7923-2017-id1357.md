@@ -32,7 +32,3 @@ Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Le
 Governador
 
 Este texto não substitui o publicado no DOE do dia 08.09.2017.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR

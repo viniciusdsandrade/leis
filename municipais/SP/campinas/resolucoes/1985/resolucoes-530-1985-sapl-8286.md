@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: LINDENBERG."
 fonte: "https://sapl.campinas.sp.leg.br/norma/8286"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1985/8286/8286_texto_integral.pdf"
 sha256_fonte: "233abf15b1c17a1507a4675b270efb184478e78c520ee783f2af656fc1854030"
-sha256_texto: "1489c5df55538f626578344d6eceb8d2491f003908c5c263fec1cbc1afa7584b"
+sha256_texto: "2b2f60e080d8e4ab19330cc616ef2312065f6698ede542bdbacc93407517ad67"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,9 +41,9 @@ VIII - Redação, com 3 (três) membros. Artigo 2º. - A Seção III do Título 
 
 Seção III - Obras, Serviços Públicos e Atividades Privadas. Artigo 3º. - 0 Artigo 73, da Resolução nº. 479, de 19 de dezembro de 1.978, passa a ter a seguinte redação: Artigo 73. - Compete-â Comissão de Obras, Serviços - Públicos e Atividades Privadas, emitir parecer sobre todos os processos atinentes i realização de obras e execução de serviços •elo Município, autarquias, entidades paraestatais e concessionários de serviços públicos, servidores públicos e outras atividades que digam respeito a Transportes e Comunicação, mesmo que se relacione - com atividades privadas, mas sujeitas a deliberação da Câmara. Artigo 4º. - 0 § único, do Artigo 73, da Resolução nº. 479, de 19 de dezembro de 1978, passa a ter a seguinte redação: § único - A Comissão de Obras, Serviços Públicos e Atividades Privadas, compete, também, fiscalizar a execução do Plano Diretor de Desenvolvimento Integrado. Artigo 5º. - A Seção VII, do Título V, Capítulo IV, da Resolução no 479, de 19 de dezembro de 1978, passa a ter a seguinte redação:
 
-Seção VII p Agricultura e Abastecimento. Artigo 6º. - A Seção VII, do Título V, Capítulo IV, da Resolução nº. 479, de 19 de dezembro de 1978, passa a ser Seção VIII e terá a seguinte redação: Secção VIII p Redação. Artigo 7º. - A Secção VIII, do Título V, Capitulo IV, da Resolução nº. 479, de 19 de dezembro de 1978, passa a ser Seção IX e terá a seguinte redação: Secção IX - Das Temporárias. Artigo 8º. - A Secção VII, do Título V do Capítulo IV da Resolução nº. 479, passa a ter a Secção VII - Agricultura e Abastecimento. Artigo 76-A - Compete á Comissão de Agricultura e Abastecimento, emitir parecer sobre todos processos atinentes a Agricultura e ao Abastecimento, mesmo que se relacione com atividades privadas, mas sujeitos a deliberação da Câmara. Artigo 9º. - 0 Artigo 52 da Resolução nº. 479, de 19 de dezembro de 1978, passa a ter a
+Seção VII p Agricultura e Abastecimento. Artigo 6º. - A Seção VII, do Título V, Capítulo IV, da Resolução nº. 479, de 19 de dezembro de 1978, passa a ser Seção VIII e terá a seguinte redação: Secção VIII p Redação. Artigo 7º. - A Secção VIII, do Título V, Capitulo IV, da Resolução nº. 479, de 19 de dezembro de 1978, passa a ser Seção IX e terá a seguinte redação: Secção IX - Das Temporárias. Artigo 8º. - A Secção VII, do Título V do Capítulo IV da Resolução nº. 479, passa a ter a seguinte redação:
 
-**Artigo 52** - As Comissões Permanentes são 8 (oito) p com as seguintes denominações:
+Secção VII - Agricultura e Abastecimento. Artigo 76-A - Compete á Comissão de Agricultura e Abastecimento, emitir parecer sobre todos processos atinentes a Agricultura e ao Abastecimento, mesmo que se relacione com atividades privadas, mas sujeitos a deliberação da Câmara. Artigo 9º. - 0 Artigo 52 da Resolução nº. 479, de 19 de dezembro de 1978, passa a ter a seguinte redação: Artigo 52 - As Comissões Permanentes são 8 (oito) p com as seguintes denominações:
 
 I - Justiça;
 

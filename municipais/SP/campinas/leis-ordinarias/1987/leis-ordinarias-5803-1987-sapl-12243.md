@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12243"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12243/12243_texto_integral.pdf"
 sha256_fonte: "d5670963e1640034583d460088847df3a0ccdd2ef3e8bd95a73195a22c211d27"
-sha256_texto: "98be4f02b1416ea4307f783643219ba07963aa54da52231f75681f93e7e7ea66"
+sha256_texto: "607832826f1c4c024ca220a8cef74399cd9f4f699f17e624108054b5140af314"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ II – Parte da passagem de pedestres localizada na quadra 5, quarteirão 2.436 
 
 **Artigo 2º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender as faixas descritas no artigo anterior, mediante concorrência limitada aos proprietários lindeiros.
 
-**Artigo 3º** ­ Para aquisição das partes da passagem de pedestres, deverão prevalecer como preços mínimos os constantes do Protocolado n° 5.620, de 18 de fevereiro de 1.986, em nome de Francesco Antonio Colombo, que serão reavaliados antes da publicação do edital de concorrência, a fim de serem adequados às
+**Artigo 3º** ­ Para aquisição das partes da passagem de pedestres, deverão prevalecer como preços mínimos os constantes do Protocolado n° 5.620, de 18 de fevereiro de 1.986, em nome de Francesco Antonio Colombo, que serão reavaliados antes da publicação do edital de concorrência, a fim de serem adequados às eventuais alterações de valor do mercado imobiliário.
 
 **Artigo 4º** ­ O pagamento dos preços referidos no artigo anterior poderá ser feito à vista ou a prazo.
 
@@ -45,7 +45,7 @@ II – Parte da passagem de pedestres localizada na quadra 5, quarteirão 2.436 
 
 **§ 3°** ­ A aplicação de juros prevista neste artigo será convencionada mediante cláusula inserida na escritura.
 
-**Artigo 7º** ­ Na hipótese de a escritura não ser outorgada por culpa do interessado, nos prazos previstos nos artigos 5º e 6º, o Executivo poderá revogar a concorrência ou determinar a reavaliação dos imóveis, para adequação de seus preços às
+**Artigo 7º** ­ Na hipótese de a escritura não ser outorgada por culpa do interessado, nos prazos previstos nos artigos 5º e 6º, o Executivo poderá revogar a concorrência ou determinar a reavaliação dos imóveis, para adequação de seus preços às eventuais alterações de valor do mercado imobiliário.
 
 **Artigo 8º** ­ A concorrência será revogada se não houver interessados na compra de ambas as faixas de terreno.
 

@@ -493,7 +493,7 @@ def ole_doc_para_md(bruto):
             html, motivo = html_do_doc_word(src)
             if motivo:
                 return None, motivo
-            corpo = sem_campo_pagina_word(html_para_md(html))
+            corpo = sem_campo_pagina_word(html_para_md(html), bruto)
         elif shutil.which("antiword"):
             r = subprocess.run(["antiword", "-w", "0", src], capture_output=True, timeout=300)
             if r.returncode != 0 or not r.stdout.strip():

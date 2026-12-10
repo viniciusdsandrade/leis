@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18616"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/18616/18616_texto_integral.pdf"
 sha256_fonte: "d1f41ed2087f6ec8da54a57cbdd2a741ebc10459d66b2b1357ee61ee599db97f"
-sha256_texto: "2ec890ac9f54ca591bc2ddc6886368deb56919f7d080377cbb7940b9db672ce2"
+sha256_texto: "c3e41534d740bd64eee0243ee763e223cf7e8dfdb8aa7f9544b4d94bf216282c"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,7 +41,7 @@ Diretor Geral
 
 ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
-1 – Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Jardim Novo Conceição – Sousas – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+1 – Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Jardim Novo Conceição – Sousas – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 2 - Área correspondente às Praças designadas sob nºs 5 e s/nº do Loteamento Vila San Martin - Aparecidinha – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -57,7 +57,7 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 8 - Área correspondente às Praças designadas sob nºs 2 e 3 do Loteamento Vila Nogueira – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-9 - Área correspondente à Praça designada sob nº 6 do Loteamento Parque São Quirino – como certificada e descrita no respectivo plano de arruamento, e
+9 - Área correspondente à Praça designada sob nº 6 do Loteamento Parque São Quirino – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 10 - Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Jardim Novo Conceição – Sousas – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -67,13 +67,13 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 13 - Área correspondente à Praça designada sob nº 12 (parte), do Loteamento Jardim do Lago – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-14 - Área correspondente às Praças designadas sob nºs 2 e 4 (2ª gleba) do Loteamento da Vila Formosa – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+14 - Área correspondente às Praças designadas sob nºs 2 e 4 (2ª gleba) do Loteamento da Vila Formosa – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-15 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Santo Expedito – como certificada e descrita no respectivo plano de
+15 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Santo Expedito – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-16 - Área correspondente às Praças designadas sob nºs 1 e 8 do Loteamento Jardim da Andorinhas, como certificada e descrita no respectivo plano de
+16 - Área correspondente às Praças designadas sob nºs 1 e 8 do Loteamento Jardim da Andorinhas, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-17 - Área correspondente à Praça designada sob nºs 5 do Loteamento Jardim Carlos Lourenço - 2ª Parte, como certificada e descrita no respectivo plano de
+17 - Área correspondente à Praça designada sob nºs 5 do Loteamento Jardim Carlos Lourenço - 2ª Parte, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 18 - Área correspondente às Praças designadas sob nºs 1 e s/nº do Loteamento Jardim Santa Eudoxia, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -87,9 +87,9 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 23 – Área correspondente às Praças designadas sob nºs 1, 2 e 3 do Loteamento Jardim das Oliveiras (3ª Parte) – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-24 - Área correspondente à Praça designada sob nº 1 (parte) do Loteamento Vila Ipê, como certificada e descrita no respectivo plano de arruamento, e
+24 - Área correspondente à Praça designada sob nº 1 (parte) do Loteamento Vila Ipê, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-25 - Área correspondente às Praças designadas sob nºs 1, 2, 4 (parte) e 7, do Loteamento Jardim Campos Elíseos – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+25 - Área correspondente às Praças designadas sob nºs 1, 2, 4 (parte) e 7, do Loteamento Jardim Campos Elíseos – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 26 - Área correspondente à Praça designada sob nº 1 (1ª e 3ª parte), Praça 7 (4ª parte) e Praça nº 6, do Loteamento Jardim Novo Campos Elíseos (2ª parte) – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -99,13 +99,13 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 29 - Área correspondente às Praças designadas sob nºs 1, 3 e 4 do Loteamento Jardim das Bandeiras, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-30 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Campo Belo Descampado, como certificada e descrita no respectivo plano de
+30 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Campo Belo Descampado, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-31 - Área correspondente à Praça designada sob nº 6 do Loteamento Jardim Capivari, como certificada e descrita no respectivo plano de arruamento, e
+31 - Área correspondente à Praça designada sob nº 6 do Loteamento Jardim Capivari, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-32 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Icaraí, como certificada e descrita no respectivo plano de arruamento, e
+32 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Icaraí, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-33 - Áreas correspondentes às Praças designadas sob nºs 4 e 5 do Loteamento Jardim Ieda, como certificada e descrita no respectivo plano de
+33 - Áreas correspondentes às Praças designadas sob nºs 4 e 5 do Loteamento Jardim Ieda, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 34 - Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Parque Ipiranga – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -117,11 +117,11 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 38 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim das Andorinhas, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-39 - Área correspondente à Praça designada como s/nº do Loteamento Jardim Itatiaia – como certificada e descrita no respectivo plano de arruamento, e
+39 - Área correspondente à Praça designada como s/nº do Loteamento Jardim Itatiaia – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-40 - Área correspondente à Praça designada sob nº 2 do Loteamento Jardim Alvorada – como certificada e descrita no respectivo plano de arruamento, e
+40 - Área correspondente à Praça designada sob nº 2 do Loteamento Jardim Alvorada – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-41 - Área correspondente à Praça designada como s/nº do Loteamento Jardim Paranapanema – como certificada e descrita no respectivo plano de
+41 - Área correspondente à Praça designada como s/nº do Loteamento Jardim Paranapanema – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 42 - Área correspondente à Praça designada sob nº 29 do Loteamento Jardim São Judas Tadeu – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -133,11 +133,11 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 46 - Área correspondente às Praças designadas sob nºs 1, 2, 3, 4, 6 e 8 do Loteamento Vila Aeroporto – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-47 - Área correspondente às Praças designadas sob nºs 1 e 3 do Loteamento Jardim Paraíso de Viracopos – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+47 - Área correspondente às Praças designadas sob nºs 1 e 3 do Loteamento Jardim Paraíso de Viracopos – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 48 - Área correspondente à Praça designada sob nº s/nº do Loteamento Recanto do Sol, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-49 - Área correspondente à Praça designada sob nº 4 do Loteamento Jardim Ipaussurama, como certificada e descrita no respectivo plano de arruamento, e
+49 - Área correspondente à Praça designada sob nº 4 do Loteamento Jardim Ipaussurama, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 50 - Área correspondente à Praça designada sob nº 3 do Loteamento Jardim Maria Rosa – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -153,11 +153,11 @@ ANEXO ÚNICO A QUE SE REFERE O DECRETO Nº 6.449, DE 30/03/81
 
 56 - Área correspondente às Praças designadas sob nºs 1 e 3 do Loteamento Jardim Santa Rita de Cássia, como certificada e descrita no respectivo plano
 
-de arruamento, e constante dos “Atos de Identificação das Favelas de
+de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-57 - Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Vila Lourdes, como certificada e descrita no respectivo plano de arruamento, e
+57 - Área correspondente às Praças designadas sob nºs 1 e 2 do Loteamento Vila Lourdes, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-58 - Área correspondente às Praças designadas sob nºs 3 e 4 do Loteamento Jardim São José, como certificada e descrita no respectivo plano de
+58 - Área correspondente às Praças designadas sob nºs 3 e 4 do Loteamento Jardim São José, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 59 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Nossa Senhora de Lourdes, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
@@ -167,15 +167,15 @@ de arruamento, e constante dos “Atos de Identificação das Favelas de
 
 62 - Área correspondente às Praças designadas sob nºs 1 e 3 do Loteamento Jardim Londres, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-63 - Área correspondente à Praça designada sob nº 7 do Loteamento Jardim Novo Campos Elíseos – 4ª parte, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+63 - Área correspondente à Praça designada sob nº 7 do Loteamento Jardim Novo Campos Elíseos – 4ª parte, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-64 - Área correspondente às Praças designadas sob nºs 3, 9 e 4 do Loteamento Jardim Santa Lúcia, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+64 - Área correspondente às Praças designadas sob nºs 3, 9 e 4 do Loteamento Jardim Santa Lúcia, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-65 - Área correspondente à Praça designada sob nº 3 do Loteamento Jardim Paulicéia, como certificada e descrita no respectivo plano de arruamento, e
+65 - Área correspondente à Praça designada sob nº 3 do Loteamento Jardim Paulicéia, como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
 66 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Novo Campos Elíseos – 1ª parte, – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-67 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Novo Campos Elíseos – 3ª parte, – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de
+67 - Área correspondente à Praça designada sob nº 1 do Loteamento Jardim Novo Campos Elíseos – 3ª parte, – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 
-68 - Área correspondente às Praças designadas sob nºs 1 do Loteamento Jardim Flamboyant – como certificada e descrita no respectivo plano de
+68 - Área correspondente às Praças designadas sob nºs 1 do Loteamento Jardim Flamboyant – como certificada e descrita no respectivo plano de arruamento, e constante dos “Atos de Identificação das Favelas de Campinas”.
 

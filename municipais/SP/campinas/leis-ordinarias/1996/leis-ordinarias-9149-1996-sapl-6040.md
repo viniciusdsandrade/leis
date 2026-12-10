@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6040"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/6040/6040_texto_integral.pdf"
 sha256_fonte: "1df14d22ba3760e057594577642ccac6420ac6aae711a47fa0e29c6e949c6449"
-sha256_texto: "7445cd5a4db11509ce02db183f5839daa74dfde322c50e4e791764a53e3d0fc4"
+sha256_texto: "13d0fa62aaa14f51c128db2d1884586d7b220ab77b66d18d4193215c1406bc55"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,15 +33,11 @@ Parágrafo Único - O tombamento deverá realizar-se atendendo ao princípio da 
 
 a) Grau de Proteção I (GPI) - aplicável aos bens imóveis de alto valor histórico, arquitetônico e ambiental determinando que: 1 - A preservação das edificações seja integral. 2 - A utilização do imóvel se dê por intermédio de funções compatíveis 3 - Sejam aplicados métodos adequados em sua conservação e restauração.
 
-b) Grau de Proteção 2 (GP2) - aplicável aos bens imóveis de valor histórico, arquitetônico e ambiental cuja importância não abranja a totalidade do bem,
-
-1 - A preservação se refira a apenas partes delimitadas do imóvel. 2 - A utilização de imóvel não degrade a parte protegida.
+b) Grau de Proteção 2 (GP2) - aplicável aos bens imóveis de valor histórico, arquitetônico e ambiental cuja importância não abranja a totalidade do bem, determinando que: 1 - A preservação se refira a apenas partes delimitadas do imóvel. 2 - A utilização de imóvel não degrade a parte protegida.
 
 3 - Sejam utilizados métodos adequados de conservação e restauração.
 
-c) Grau de Proteção 3 (GP3) - aplicável aos bens imóveis de valor histórico, arquitetônicos, e ambiental, cujo principal valor resida em suas características externas, ou que a proteção da fachada seja suficiente para assegurar a preservação dos valores, ou cujo tombamento integral ou parcial não seja adequado por retirar desnecessariamente a vocação e utilização natural do bem,
-
-1 - A preservação se refira à conservação das fachadas, componentes arquitetônicos externos e cobertura. 2 - As edificações poderão sofrer alterações internas desde que respeitado o item anterior. 3 - Sejam utilizados métodos adequados de conservação e restauração.
+c) Grau de Proteção 3 (GP3) - aplicável aos bens imóveis de valor histórico, arquitetônicos, e ambiental, cujo principal valor resida em suas características externas, ou que a proteção da fachada seja suficiente para assegurar a preservação dos valores, ou cujo tombamento integral ou parcial não seja adequado por retirar desnecessariamente a vocação e utilização natural do bem, determinando que: 1 - A preservação se refira à conservação das fachadas, componentes arquitetônicos externos e cobertura. 2 - As edificações poderão sofrer alterações internas desde que respeitado o item anterior. 3 - Sejam utilizados métodos adequados de conservação e restauração.
 
 **§ 2º** - O proprietário do imóvel pode a qualquer tempo e em pedido fundamentado, requerer ao Secretário de Cultura a reclassificação do tombamento de um grau para outro.
 

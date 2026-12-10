@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.225, de 15 de janeiro de 2001
 
-**EMBED PBrush**
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
