@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.222, de 08 de janeiro de 2001
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -253,8 +251,6 @@ G o v e r n a d o r
 
 (\*) Publicada no DOE de 09/01/2001.
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -265,26 +261,4 @@ EMBED PBrush
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR** **UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 1 | 6.000,00 |
-| Secretário Adjunto | SE-3 | 1 | 3.000,00 |
-| Diretor de Diretoria | DS-2 | 3 | 1.517,00 |
-| Chefe de Gabinete | DS-2 | 1 | 1.517,00 |
-| Diretor do Depto. de Administração e Finanças | DS-2 | 1 | 1.517,00 |
-| Assessor Técnico | AS-2 | 2 | 1.008,00 |
-| Assessor de Planejamento e Orçamento | AS-2 | 1 | 1.008,00 |
-| Assessor de Comunicação | AS-2 | 1 | 1.008,00 |
-| Assessor de Tecnologia de Informática e Informação | AS-2 | 1 | 1.008,00 |
-| Gerente Administrativo | DS-3 | 7 | 1.008,00 |
-| Secretária Administrativa | DI | 1 | 509,00 |
-| Chefe de Divisão | DI | 3 | 509,00 |
-| Gerente de Programa | DS-3 | 3 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 6 | 780,00 |
-| Assessor Intermediário | AI | 30 | 350,00 |
-| Função Gratificada | FG-1 | 2 | 271,00 |
-| Função Gratificada | FG-2 | 2 | 237,00 |
-| Função Gratificada | FG-3 | 10 | 203,00 |
-| Função Gratificada | FG-4 | 1 | 169,00 |
-
-PAGE
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>         <p><strong>UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Diretoria</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>3</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor do Depto. de Administração e Finanças</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Planejamento e Orçamento</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Comunicação</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Tecnologia de Informática e Informação</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente Administrativo</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>7</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretária Administrativa</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>3</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>3</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>6</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Intermediário</p>       </td>       <td>         <p>AI</p>       </td>       <td>         <p>30</p>       </td>       <td>         <p>350,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>

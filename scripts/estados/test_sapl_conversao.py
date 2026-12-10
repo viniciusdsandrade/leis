@@ -35,6 +35,18 @@ class ConversaoSAPL(unittest.TestCase):
         self.assertIsNone(corpo)
         self.assertIn('não reproduzido', erro)
 
+    def test_numero_de_pagina_do_word_sai_do_fim(self):
+        html = ('<p>Art. 1º ' + 'Norma com conteúdo suficiente. ' * 4 + '</p><p>Governador do Estado</p>'
+                '<p>PAGE</p><p>PAGE \\*ARABIC 13</p>')
+        with patch.object(sapl, 'extrair_texto', return_value=(html, None)):
+            corpo, erro = sapl.converter_anexo_sem_omissoes(b'\xd0\xcf\x11\xe0' + bytes(60), 'norma.doc')
+        self.assertIsNone(erro)
+        self.assertTrue(corpo.rstrip().endswith('Governador do Estado'), corpo[-80:])
+        # fora do Word, o parágrafo fica: não é campo
+        corpo, erro = sapl.converter_anexo_sem_omissoes(html.encode(), 'norma.html')
+        self.assertIsNone(erro)
+        self.assertIn('PAGE', corpo)
+
 
 class CacheSAPL(unittest.TestCase):
     def test_cache_divergente_ou_corrompido_preserva_ambos_sem_md(self):
