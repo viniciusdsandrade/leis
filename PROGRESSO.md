@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 10/12/2026 12:30:53 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 10/12/2026 12:31:06 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.570.318 documentos · 1.415.491 / ~12.894.880 nas séries com meta (11.0%) · 29.040 sem meta**
+**1.570.558 documentos · 1.415.731 / ~12.894.880 nas séries com meta (11.0%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-893.593 documentos · 757.697 / ~1.991.401 nas séries com meta (38.0%) · 16.059 sem meta
+893.833 documentos · 757.937 / ~1.991.401 nas séries com meta (38.1%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-462.316 documentos · 457.055 / ~1.519.588 nas séries com meta (30.1%) · 0 sem meta
+462.556 documentos · 457.295 / ~1.519.588 nas séries com meta (30.1%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -308,7 +308,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
 | 🟦 | Rio Grande do Sul (RS) | 30.357 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
 | 🟦 | Santa Catarina (SC) | 16.709 | 94.897 | `estaduais/SC/decretos` | Legislação SC, da ALESC |
-| 🟦 | Sergipe (SE) | 1.200 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
+| 🟦 | Sergipe (SE) | 1.440 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
 | ✅ | São Paulo (SP) | 129.180 | 123.919 | `estaduais/SP/decretos` | ALESP (dados abertos) |
 | ⬜️ | Tocantins (TO) | 0 | 7.270 | `estaduais/TO/decretos` | Diário Oficial |
 
