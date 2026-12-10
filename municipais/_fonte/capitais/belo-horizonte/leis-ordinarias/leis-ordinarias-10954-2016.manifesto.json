@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10954",
+  "data": "2016-08-10",
+  "data_publicacao": "2016-08-11",
+  "titulo": "Lei nº 10.954, de 10 de agosto de 2016",
+  "slug": "leis-ordinarias-10954-2016",
+  "arquivo_sil": "lei10954.doc",
+  "ementa_sil": "Institui a Operação Urbana Simplificada da Rua Francisco Deslandes e Adjacências e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10954/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765675f57c015679a711ac0024",
+  "sil_id_doc_da_norma": "2c907f765675f57c015679a711ac0024",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2016/leis-ordinarias-10954-2016.md",
+  "sha256": "3a412cacb701a8fc305dbf217fdd131327b8aa0643e821e995d5041b58e79c12",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10954-2016.doc",
+  "sha256_fonte": "30a15f87dcaa018a8f7e759d528de22d01364abb4f123fbe96c4be1ad9440413",
+  "sha256_corpo": "affd9cd815d2b424190786b5b2d6e8d6f9abba29afe6606f8f8774b10b4da805",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:53:16.554509",
+  "anexos": [
+    {
+      "nome": "lei10954-anexo-I.pdf",
+      "sil_id_doc_da_norma": "2c907f765675f57c015679a7c09d0026",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765675f57c015679a7c09d0026",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10954-anexo-i.pdf",
+      "sha256_fonte": "bfa8fe9e1ac04e5fd203b80ef6db594b80b69d0f4ccda619156dbc2943e2c8d9",
+      "bytes": 503851
+    },
+    {
+      "nome": "lei10954-anexo-II.pdf",
+      "sil_id_doc_da_norma": "2c907f765675f57c015679a7e0040028",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765675f57c015679a7e0040028",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10954-anexo-ii.pdf",
+      "sha256_fonte": "db7e0c1910d0376f914a121fc84e79851904caccb39f24aecae722630a07ed3c",
+      "bytes": 515320
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10789",
+  "data": "2014-12-30",
+  "data_publicacao": "2014-12-31",
+  "titulo": "Lei nº 10.789, de 30 de dezembro de 2014",
+  "slug": "leis-ordinarias-10789-2014",
+  "arquivo_sil": "lei10789.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2015.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10789/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7649f63e42014abb1269d2041c",
+  "sil_id_doc_da_norma": "2c907f7649f63e42014abb1269d2041c",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2014/leis-ordinarias-10789-2014.md",
+  "sha256": "0670f2f6575e6c2966ea876091a08af24440db18e0fddbe786b48dfaef42bae5",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10789-2014.doc",
+  "sha256_fonte": "f3163a5c7b4053d875ac7a0df6f4aab0e8717af5b2c57fa7b04b3681449bc0aa",
+  "sha256_corpo": "8762dd0ee64551c9e464e16c62faffbe15a033fa5c4858a05bda5f835c692feb",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T06:21:06.551950",
+  "anexos": [
+    {
+      "nome": "Lei 10.789 - Anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f7649f63e42014abb9d47080426",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7649f63e42014abb9d47080426",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei-10-789-anexo.pdf",
+      "sha256_fonte": "4d7f02c0fbf5a7df3420ca2616590ad9d222c3bf260a8552f5583db026077c47",
+      "bytes": 367630
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
