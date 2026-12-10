@@ -1,0 +1,108 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9795",
+  "data": "2009-12-28",
+  "data_publicacao": "2009-12-29",
+  "titulo": "Lei nº 9.795, de 28 de dezembro de 2009",
+  "slug": "leis-ordinarias-9795-2009",
+  "arquivo_sil": "lei9795-atual.doc",
+  "ementa_sil": "Altera a Política Tributária do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9795/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766ef062fb016f239896270122",
+  "sil_id_doc_da_norma": "2c907f766ef062fb016f239896270122",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2009/leis-ordinarias-9795-2009.md",
+  "sha256": "24cb33e9c0c148d7bc25891ca234f47104c8cb1c95f522a6792c4b091c92c4e1",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9795-2009.doc",
+  "sha256_fonte": "d7cf21a406a6891fa0c5c7879a715704ea05baf29396abe4ebdbad1e864b1eaa",
+  "sha256_corpo": "3646488b8e509795ebc7de788240274321d87140c6ec6b43198103f963b5a6de",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T09:08:19.855037",
+  "anexos": [
+    {
+      "nome": "lei9795-anexo Mapa Centro Sul.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d44e07af01d7",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d44e07af01d7",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-centro-sul.pdf",
+      "sha256_fonte": "a9f0775dc3fd6a84a55ff8a966180d5b3b1ff5ef6e026acb90e6bc2fb6ff82ad",
+      "bytes": 5336064
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Barreiro.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d4147ea0016a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d4147ea0016a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-barreiro.pdf",
+      "sha256_fonte": "4c01c40ee38614f6764ad68b593a6864d5848aa9bed5726750fbb60538d70c89",
+      "bytes": 4630528
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Leste.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d415cbf10171",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d415cbf10171",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-leste.pdf",
+      "sha256_fonte": "77973d44504cdd342a3fb369b47fc7db1c8c54d6130eff84a5c0e104e70964ba",
+      "bytes": 5386240
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional NoroesteI.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d41711c10176",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d41711c10176",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-noroestei.pdf",
+      "sha256_fonte": "19fbac8d350d7455cd0c9b6bba45213a153c3b3423751ee79fa0ba5068fb8bc6",
+      "bytes": 6773760
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional NoroesteII.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d447933e01ca",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d447933e01ca",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-noroesteii.pdf",
+      "sha256_fonte": "11753003e18ef7fa5ae3d7256b50da78abe7604771ffcbc8749629679d2d770b",
+      "bytes": 5092352
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Norte.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d448bec601cc",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d448bec601cc",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-norte.pdf",
+      "sha256_fonte": "ccc143c64d07794c8cce00674d99d84e43788871465667974b4599295966179d",
+      "bytes": 4370432
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Oeste.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d449d6da01cf",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d449d6da01cf",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-oeste.pdf",
+      "sha256_fonte": "aaf51f062828376574aee9760ec0f55e0a9479ec6b2a32b7d22393d68e22a0d1",
+      "bytes": 5483520
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Pampulha.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d44af2b601d1",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d44af2b601d1",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-pampulha.pdf",
+      "sha256_fonte": "69a935309e121b84eed4e99523c4cb1b813f5c01d9b0b58ae134f9761db6a91b",
+      "bytes": 6432768
+    },
+    {
+      "nome": "lei9795-anexo-Mapa Regional Venda Nova.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d44bedb001d3",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d44bedb001d3",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexo-mapa-regional-venda-nova.pdf",
+      "sha256_fonte": "9f8e495758a21685e32a7f91fcf4c8c1dd8f2533e4325b836289c8ba4e14ed36",
+      "bytes": 6342656
+    },
+    {
+      "nome": "lei9795-anexoI, II, III, IV e V.pdf",
+      "sil_id_doc_da_norma": "2c907f7627d006370127d44d15ae01d5",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7627d006370127d44d15ae01d5",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9795-anexoi-ii-iii-iv-e-v.pdf",
+      "sha256_fonte": "a06f0e0afdaa127d5ed4796fd6f3e0955b5d15adbce063b32223b7d5ac2e9925",
+      "bytes": 330752
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
