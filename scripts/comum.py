@@ -832,37 +832,114 @@ EPIGRAFE_LINHA = re.compile(
 NUMERO_SO = re.compile(r"(?:R\$ ?)?\d[\d.,]*")
 
 
+# fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
+FIO_DECORATIVO = re.compile(r"_{5,}|[-–—=]{8,}")
+# Linha que nunca é cabeçalho nem rodapé, por mais que se repita na borda das páginas: o começo do dispositivo, as
+# reticências de emenda ("Art. 20. ....", a linha só de pontos) e o "(NR)" que fecha o texto alterado. Na lei que
+# altera outra, a linha só de pontos e o "...” (NR)" caem na borda de quase toda página
+LINHA_DE_DISPOSITIVO = re.compile(r"^(?:Art|§)|\.{5,}|…{2,}|\(NR\)\W*$")
+# O local e data que fecham o ato ("Manaus, 10 de agosto de 2020.", "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de
+# novembro de 2021.", "Palácio Felipe Camarão, em Natal, 20 de janeiro de 2017."). Não são fecho o cabeçalho do diário,
+# que traz o dia da semana ("Manaus, segunda-feira, 10 de agosto de 2020"), nem a epígrafe ou a citação de outra norma,
+# que trazem número antes da data ("LEI Nº 10.680, DE 13 DE NOVEMBRO DE 2000")
+LOCAL_E_DATA = re.compile(
+    r"(?!.*(?i:-feira|s[áa]bado|domingo))[A-ZÀ-Ú][^,\d]{1,70}(?:, [^,\d]{1,40})?, (?i:em |aos )?\d{1,2}[º°]? "
+    r"(?i:de (?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de) "
+    r"\d{4}\W{0,3}")
+# o contador de página ("7", "Página 7 de 8", "7/8", "fls. 12", "- 7 -") não separa o cabeçalho da ponta da página
+CONTADOR_DE_PAGINA = re.compile(
+    r"(?:(?:p[áa]g(?:ina)?\.?:?|fls?\.?|folhas?) ?)?\d{1,4}(?: ?(?:de|/) ?\d{1,4})?|- ?\d{1,4} ?-", re.I)
+# nem a linha do timbre que traz o contador numa das pontas ("CÂMARA MUNICIPAL DE CAMPINAS 1/2", "ESTADO DO RIO GRANDE
+# DO NORTE 2"): o que sobra dela sem o contador se repete de página em página
+CONTADOR_NA_PONTA = re.compile(r"^\d{1,4}(?: ?/ ?\d{1,4})? +(?=\D)|(?<=\D) +(?:" + CONTADOR_DE_PAGINA.pattern + ")$", re.I)
+
+
+def cabecalhos_e_rodapes(paginas, topo=8, pe=5, manter_numeros=False):
+    """Posições (página, linha) das linhas de cabeçalho e de rodapé de `paginas` (uma lista de linhas por página).
+
+    O cabeçalho é o bloco colado ao topo da página, e o rodapé o bloco colado ao pé: até a ponta da página só pode
+    haver outra linha do bloco, contador de página, fio ou linha em branco. A linha entra no bloco quando se repete na
+    borda (as `topo` primeiras e as `pe` últimas linhas com texto) de mais da metade das páginas e está no bloco do
+    mesmo lado em mais da metade delas. Linha repetida na borda que não está colada à ponta é corpo: a lei que altera
+    outra repete "alterações posteriores, conforme segue:", e o PDF que traz o ato duas vezes (o texto compilado e o
+    fac-símile do diário) repete a ementa e os incisos, que caem no topo de uma página e no meio da outra.
+
+    Nunca são cabeçalho nem rodapé o dispositivo (LINHA_DE_DISPOSITIVO), o local e data que fecham o ato
+    (LOCAL_E_DATA) e, com `manter_numeros`, a linha só de número. No topo, o bloco acaba na epígrafe: abaixo dela vem
+    a ementa. No pé, o bloco que encosta no local e data é o das assinaturas, e a linha que só aparece em bloco assim
+    fica: o PDF que traz o ato duas vezes repete o fecho e as assinaturas no pé de duas páginas, e o rodapé de verdade
+    aparece também no pé das páginas sem o fecho, ou abaixo de assinaturas que não se repetem. A linha do timbre que
+    traz o contador de página (CONTADOR_NA_PONTA) não sai, porque muda de página em página, mas não interrompe o
+    bloco."""
+    normal = [[re.sub(r"\s+", " ", FIO_DECORATIVO.sub(" ", x).strip()) for x in p] for p in paginas]
+    indices = [[i for i, x in enumerate(p) if x.strip()] for p in paginas]
+    cheias = sum(1 for idx in indices if idx)
+    if cheias < 2:
+        return set()
+    bordas = [set(idx[:topo] + idx[-pe:]) for idx in indices]
+    freq = collections.Counter(
+        ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln)
+    repetidas = {ln for ln, c in freq.items() if c > cheias / 2 and not LINHA_DE_DISPOSITIVO.search(ln)
+                 and not LOCAL_E_DATA.fullmatch(ln) and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
+    sem_contador = collections.Counter(
+        ln for p, b in zip(normal, bordas)
+        for ln in {CONTADOR_NA_PONTA.sub("", p[i]) for i in b if CONTADOR_NA_PONTA.search(p[i])})
+    com_contador = {ln for ln, c in sem_contador.items() if c > cheias / 2 and not LINHA_DE_DISPOSITIVO.search(ln)}
+
+    def bloco(np, lado, candidatas):
+        """(linhas do bloco, se ele encosta no local e data) da ponta `lado` da página `np`."""
+        idx = indices[np]
+        dentro = []
+        for i in (idx[:topo] if lado == "topo" else idx[::-1][:pe]):
+            n = normal[np][i]
+            if n in candidatas:
+                dentro.append(i)
+                if lado == "topo" and EPIGRAFE_LINHA.match(n):
+                    break
+            elif LOCAL_E_DATA.fullmatch(n):
+                return dentro, lado == "pe"
+            elif CONTADOR_DE_PAGINA.fullmatch(n):
+                if manter_numeros and NUMERO_SO.fullmatch(n) and i not in (idx[0], idx[-1]):
+                    break
+            elif n and not (CONTADOR_NA_PONTA.search(n) and CONTADOR_NA_PONTA.sub("", n) in com_contador):
+                break
+        return dentro, False
+
+    achadas = set()
+    for lado in ("topo", "pe"):
+        candidatas = repetidas
+        while candidatas:
+            blocos = [bloco(np, lado, candidatas) for np in range(len(paginas))]
+            vezes = collections.Counter(ln for np, (b, _) in enumerate(blocos) for ln in {normal[np][i] for i in b})
+            longe_do_fecho = {normal[np][i] for np, (b, junto) in enumerate(blocos) if not junto for i in b}
+            firmes = {ln for ln in candidatas if vezes[ln] > cheias / 2 and ln in longe_do_fecho}
+            if firmes == candidatas:
+                achadas.update((np, i) for np, (b, _) in enumerate(blocos) for i in b)
+                break
+            candidatas = firmes
+    return achadas
+
+
 def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=False):
     """Reconstrói parágrafos de texto extraído de PDF e marca artigos/títulos.
 
-    Linha de borda que se repete em mais da metade das páginas é cabeçalho ou rodapé e sai. A epígrafe e as linhas que
-    casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:", "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco
-    Central, por exemplo) ficam na primeira vez em que aparecem. O número de até 3 algarismos sozinho na linha sai como
-    número de página. Com `manter_numeros`, a linha só de número (NUMERO_SO, o valor ou o código de uma célula de
-    tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai na primeira ou na última linha da página: no meio
-    dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603 / 28 / DE Dezembro DE 1990")."""
-    # cabeçalhos/rodapés: linhas nas bordas que se repetem em mais da metade das páginas
+    A linha de cabeçalho ou de rodapé (cabecalhos_e_rodapes: a que se repete, colada à ponta da página, em mais da
+    metade das páginas) sai. A epígrafe e as linhas que casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:",
+    "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco Central, por exemplo) ficam na primeira vez em que aparecem. O
+    número de até 3 algarismos sozinho na linha sai como número de página. Com `manter_numeros`, a linha só de número
+    (NUMERO_SO, o valor ou o código de uma célula de tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai
+    na primeira ou na última linha da página: no meio dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603
+    / 28 / DE Dezembro DE 1990")."""
     paginas = [p.split("\n") for p in texto.split("\f")]
-    cheias = [p for p in paginas if any(x.strip() for x in p)]
-    bordas, pontas = [], []
-    for p in paginas:
-        idx = [i for i, x in enumerate(p) if x.strip()]
-        bordas.append(set(idx[:topo] + idx[-pe:]))
-        pontas.append({idx[0], idx[-1]} if idx else set())
-    repetidas = set()
-    if len(cheias) >= 2:
-        freq = collections.Counter(
-            ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln
-        )
-        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)
-                     and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
-    # fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
+    correntes = cabecalhos_e_rodapes(paginas, topo, pe, manter_numeros)
     linhas, vistas = [], set()
-    for p, b, pt in zip(paginas, bordas, pontas):
+    for np, p in enumerate(paginas):
+        idx = [i for i, x in enumerate(p) if x.strip()]
+        pt = {idx[0], idx[-1]} if idx else set()
         for i, ln in enumerate(p):
-            ln = re.sub(r"_{5,}|[-–—=]{8,}", " ", ln).strip()
+            ln = FIO_DECORATIVO.sub(" ", ln).strip()
             n = re.sub(r"\s+", " ", ln)
-            if i in b and n in repetidas:
+            if (np, i) in correntes:
                 if (EPIGRAFE_LINHA.match(n) or (manter_primeira and manter_primeira.match(n))) and n not in vistas:
                     vistas.add(n)
                 else:
