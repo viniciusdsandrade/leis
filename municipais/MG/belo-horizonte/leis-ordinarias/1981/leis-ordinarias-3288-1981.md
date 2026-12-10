@@ -1,0 +1,39 @@
+---
+titulo: "Lei nº 3.288, de 6 de janeiro de 1981"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "3288"
+data: "1981-01-06"
+data_publicacao: "1981-01-08"
+municipio: "Belo Horizonte"
+uf: "MG"
+codigo_ibge: "3106200"
+versao_texto: "texto integral oficial do SIL da CMBH (lei3288-atual.doc); promulgação 1981-01-06 e publicação 1981-01-08; não certifica atualização posterior"
+fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/3288/1981"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767fc764da01803db0dba7116d"
+sha256_fonte: "dc9d5bcbdb9d4e0430fbae6340ca4a7985351c6472b63f37a3cbc12e99e235d0"
+sha256_texto: "9f86eeed4069fae2e2b2b5c5a92741d91ea2f7161045c4d0c70551729c8a4672"
+baixado_em: "2026-12-08"
+revogada: null
+---
+
+# Lei nº 3.288, de 6 de janeiro de 1981
+
+**LEI Nº 3.288, DE 6 DE JANEIRO DE 1981**
+
+***REVOGADA PELA LEI Nº 11.352 DE 06/04/2022 (ART. 1º, DIV)***
+
+**Declara de utilidade pública o AGAP Esporte Clube.**
+
+O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
+
+**Art.1º** - Fica declarado de utilidade pública o AGAP Esporte Clube, com sede e foro nesta Capital.
+
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.
+
+Belo Horizonte, 6 de janeiro de 1981
+
+Maurício de Freitas Teixeira Campos
+
+Prefeito de Belo Horizonte
+
