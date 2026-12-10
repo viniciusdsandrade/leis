@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.199, de 27 de setembro de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 ASSEMBLÉIA LEGISLATIVA ESTADUAL

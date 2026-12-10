@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.206, de 21 de dezembro de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**

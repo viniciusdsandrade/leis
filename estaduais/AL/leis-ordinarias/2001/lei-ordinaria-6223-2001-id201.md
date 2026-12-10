@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.223, de 08 de janeiro de 2001
 
-**EMBED PBrush**
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -183,14 +181,4 @@ G o v e r n a d o r
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR** **UNITÁRIO** |
-| --- | --- | --- | --- |
-| Presidente | SE-3 | 01 | 3.000,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Chefe da Procuradoria Jurídica | DS-2 | 01 | 1.517,00 |
-| Diretor do Departamento de Administração e Finanças | DS-2 | 01 | 1.517,00 |
-| Diretor Técnico | DS-2 | 01 | 1.517,00 |
-| Coordenador de Acompanhamento de Programas e Projetos | DS-2 | 01 | 1.517,00 |
-| Assessor Técnico | AS-1 | 01 | 1.149,00 |
-| Função Gratificada | FG-2 | 10 | 237,00 |
-| Função Gratificada | FG-3 | 11 | 203,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>         <p><strong>UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Presidente</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe da Procuradoria Jurídica</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor do Departamento de Administração e Finanças</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Técnico</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Acompanhamento de Programas e Projetos</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>11</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>   </tbody> </table>

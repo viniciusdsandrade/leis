@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.174, de 31 de julho de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -211,8 +209,6 @@ Governador
 
 (\*) Publicada no DOE de 01/08/2000.
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -223,17 +219,4 @@ EMBED PBrush
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Secretário Adjunto | SE-3 | 01 | 3.000,00 |
-| Chefe do Gabinete | DS-2 | 01 | 1517,00 |
-| Assessor Técnico | AS-1 | 01 | 1.149,00 |
-| Assessor Técnico | AS-2 | 08 | 1008,00 |
-| Assessor Técnico | AS-3 | 03 | 780,00 |
-| Diretor | DS-2 | 04 | 1.517,00 |
-| Diretor de Divisão | DI | 03 | 509,00 |
-| Gerente de Programa | DS-3 | 05 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 05 | 780,00 |
-| Função Gratificada | FG-1 | 02 | 271,00 |
-| Função Gratificada | FG-3 | 07 | 203,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>         <p><br></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe do Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>08</p>       </td>       <td>         <p>1008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>   </tbody> </table>

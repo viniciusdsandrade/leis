@@ -52,5 +52,3 @@ baixado_em: 2026-10-13
 **EDGAR PEDREIRA DE CERQUEIRA FILHO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2
