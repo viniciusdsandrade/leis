@@ -9,7 +9,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4095",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43393/DN-4095-1978.pdf",
         "sha256_arquivo": "5689e2fc5924fdddee9d4234990b1bf352552d2fc5187cbc86a106ce790920ec",
@@ -38,7 +38,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4100",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43388/DN-4100-1978.pdf",
         "sha256_arquivo": "dc5cc1c192c143822a4296098d92d4bd20f83245bdd88d7665bd2057aab34053",
@@ -66,7 +66,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4107",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43381/DN-4107-1978.pdf",
         "sha256_arquivo": "0c7bf97a28f54f988c3bbf378b0908b8602bd32a1aa7dfdf0cb258a7d748debb",
@@ -93,7 +93,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4109",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43379/DN-4109-1978.pdf",
         "sha256_arquivo": "770eac24f33da3a99c4e036e1eb43e81d4dac3a77a295f32448b0afd76d46869",
@@ -123,7 +123,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4116",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43372/DN-4116-1978.pdf",
         "sha256_arquivo": "b615de2f7400fe7d0bf45a3f9560f5cf3d528062108087939e631888aa7d54dd",
@@ -153,7 +153,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4117",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43371/DN-4117-1978.pdf",
         "sha256_arquivo": "188f8e0a66685d89ae040e00f0c495f35ae1575c759da1170a99f7cc66aab3ac",
@@ -183,7 +183,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4118",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43370/DN-4118-1978.pdf",
         "sha256_arquivo": "980cd562beff73c358acde097d61eb644749b285c0f9ac69d4154fda06cdb026",
@@ -212,7 +212,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4119",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43368/DN-4119-1978.pdf",
         "sha256_arquivo": "514fbae3dec48b5004dea3bc0384dbf808b76ddd00ce355060b38a1e767ec362",
@@ -242,7 +242,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4122",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43365/DN-4122-1978.pdf",
         "sha256_arquivo": "290a73366c88d38b0ae060ff7d83fddddfd1af188f687cafa3b83ebc27fe8657",
@@ -269,7 +269,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4124",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43363/DN-4124-1978.pdf",
         "sha256_arquivo": "9b18044669a0c0b91d6d6681f8eef235d348e958f168f2e721a14861b2dc453c",
@@ -298,7 +298,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4128",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43359/DN-4128-1978.pdf",
         "sha256_arquivo": "b4859e8ba92e2eecbb1b4dc2769d9507afbb04cda552ad44b404100ee7186fee",
@@ -327,7 +327,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4129",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43358/DN-4129-1978.pdf",
         "sha256_arquivo": "84ec05f0adc7a6c532ab3aed0bcc71025525bb6115b21aa08381d4dcc00e2bb4",
@@ -355,7 +355,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4137",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43350/DN-4137-1978.pdf",
         "sha256_arquivo": "b393406d88a76b9d5855ce78b4621eb35ea93eb10129c71b3abfb0d85b9d80cb",
@@ -385,7 +385,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4139",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43348/DN-4139-1978.pdf",
         "sha256_arquivo": "7b6a0eaf698399efc15d1eb0275691d0faa57c6f91ee216d2d6042728c126fed",
@@ -415,7 +415,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4152",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43332/DN-4152-1978.pdf",
         "sha256_arquivo": "13edec487185f98f72af96404104dffe36fda2e558c9bba9e6e0143217032a2e",
@@ -445,7 +445,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4154",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43330/DN-4154-1978.pdf",
         "sha256_arquivo": "7378023f3cb6c8548828a7bc2a4f74f4ea94f88ecab27c973d56006554104c01",
@@ -475,7 +475,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4159",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43325/DN-4159-1978.pdf",
         "sha256_arquivo": "5d0699fbc2235f7761052cb6dc372f6beae7c02307ae4dee6f555fb686d51677",
@@ -503,7 +503,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4160",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43324/DN-4160-1978.pdf",
         "sha256_arquivo": "3c517ee2363baa87e90fa0a247c868a99e909dc529f1041610a570aed73be8e9",
@@ -534,7 +534,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4161",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43323/DN-4161-1978.pdf",
         "sha256_arquivo": "a73fb62fdef850ffe165a967c8f90bd283add783cfaff63a4370b107ffcd43eb",
@@ -564,7 +564,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4164",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43320/DN-4164-1978.pdf",
         "sha256_arquivo": "d3155127002f41af54fd9253c39cad96a7ed325df0b9eef9ffdbc09a60cb19ad",
@@ -593,7 +593,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4165",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43319/DN-4165-1978.pdf",
         "sha256_arquivo": "497be42a11ac53f3988a4fb6e74400e0e97c99db190b232e7765e00cecd2c1a0",
@@ -623,7 +623,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4170",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43314/DN-4170-1978.pdf",
         "sha256_arquivo": "10915f98444867b14ccea9112bcaf967daca0a58247a66513fe9ff6585ea18c0",
@@ -652,7 +652,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4171",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43313/DN-4171-1978.pdf",
         "sha256_arquivo": "da7716b0b7366544f7c480c3d92942b5b7cb6a7661ce5923c88ba4aa13eee7e5",
@@ -682,7 +682,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4176",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43308/DN-4176-1978.pdf",
         "sha256_arquivo": "3ba11dc98dc5b17908a4df06098b99a18078b11eae98bb0c9f3d1f9f880116ac",
@@ -712,7 +712,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4177",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43307/DN-4177-1978.pdf",
         "sha256_arquivo": "e711924c316934484f068a45995ba0042d1d5089fe7c1d4b8263ec9ad3a329a7",
@@ -742,7 +742,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4178",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43306/DN-4178-1978.pdf",
         "sha256_arquivo": "7be33e4f3b7dc8242321dba3821a1a553dab7f539bc0a5ebc8fad62a4cf52210",
@@ -771,7 +771,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4197",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43283/DN-4197-1978.pdf",
         "sha256_arquivo": "52fdb041af306371d2d726778e5c2655b9e5c229d10acb40d46ae52a9d747f98",
@@ -800,7 +800,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4200",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43280/DN-4200-1978.pdf",
         "sha256_arquivo": "db39dab8ca4528c48fd748281d1fb42114cb0d1c2a6ef0c5369e351c8f54126f",
@@ -830,7 +830,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4202",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43278/DN-4202-1978.pdf",
         "sha256_arquivo": "fef82e4ed3011e6db4c6360ed52e9a1a8cf6b317577b3b0bb3f427ee49648c31",
@@ -860,7 +860,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4204",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43276/DN-4204-1978.pdf",
         "sha256_arquivo": "dc533b54f0ae182a31bb08e03d2e96d4d58629ee046c99751c1ee7e66ecfedee",
@@ -889,7 +889,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4340",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43108/DN-4340-1979.pdf",
         "sha256_arquivo": "189096212ea43d6d8693ab7c27d484635e5ab7e991beef02a56de43657ea4fd6",
@@ -918,7 +918,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4351",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43097/DN-4351-1979.pdf",
         "sha256_arquivo": "ff0f2658fd8a78ed28df4fc026207f11a1ba426672e31d38da3e8656f605f908",
@@ -947,7 +947,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4352",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43096/DN-4352-1979.pdf",
         "sha256_arquivo": "fff4914db61d2a18cbaf0a84c3d67ec9d348021b44c5bba048e7bc06216b48f4",
@@ -975,7 +975,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4353",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43095/DN-4353-1979.pdf",
         "sha256_arquivo": "6e49560241b8fbdaed80650c69318261f6b95e416c893212190039a184b8cdfe",
@@ -1001,7 +1001,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4354",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43094/DN-4354-1979.pdf",
         "sha256_arquivo": "0bb3841015c9982452e05a81f24ee2d4a1465a49a6516737713d8050e8f69285",
@@ -1031,7 +1031,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4355",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43093/DN-4355-1979.pdf",
         "sha256_arquivo": "88fc328b5e6e447d5046e01b0d553ef1cf2857e6af9e4747e89d0d3bd5093eb1",
@@ -1058,7 +1058,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4409",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43039/DN-4409-1979.pdf",
         "sha256_arquivo": "e68a9b88b0cdb2414a28730cbc3dbab64f1c44aca2d8ab81743d59088a96aca9",
@@ -1085,7 +1085,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4418",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43030/DN-4418-1979.pdf",
         "sha256_arquivo": "ea532a1d4f81fb58f6e8dd8555bf201ad8c09732060c08635dc8e8f02dd1edc7",
@@ -1112,7 +1112,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4438",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43010/DN-4438-1979.pdf",
         "sha256_arquivo": "e8037fd4a63019547de85e8c7adb4dcc108e51a7476fa8db5d8d2c0dc00cfe7f",
@@ -1142,7 +1142,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4439",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43009/DN-4439-1979.pdf",
         "sha256_arquivo": "84b7d3924c55cd624981616581f9be1e330b03b414ebd40b97deb8c10b08e055",
@@ -1170,7 +1170,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4440",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43008/DN-4440-1979.pdf",
         "sha256_arquivo": "055d43864279a7bf6bba51e759e5ccad9d064c231ac99633b6ff40614aa81f45",
@@ -1200,7 +1200,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5085",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/37402/DN-5085-1981.pdf",
         "sha256_arquivo": "96cd4522e5c5de655cdcc630c49959b15d113447689a2e7282a3963e975b4f8e",
@@ -1230,7 +1230,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5418",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36899/DN-5418-1982.pdf",
         "sha256_arquivo": "c5f8c29fa751cd44f3950181f29e5d2ccfb1d805ef4f27f146a79fc17dfd3355",
@@ -1257,7 +1257,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5480",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36827/DN-5480-1982.pdf",
         "sha256_arquivo": "3a35b93b6152c2719781438276d3a38a1c94024d36c8f79d565d1dd3cc3d298f",
@@ -1287,7 +1287,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5483",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36824/DN-5483-1982.pdf",
         "sha256_arquivo": "5f60b76fc056fa1888ff7e24e73288f87d6d71c28152bb928ebec11018e5823e",
@@ -1317,7 +1317,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5505",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36801/DN-5505-1982.pdf",
         "sha256_arquivo": "324dd72d4fb6a523a742697b267d10d605a4c3a477af4a6b4a53f69539ac95ce",
@@ -1347,7 +1347,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5513",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36793/DN-5513-1982.pdf",
         "sha256_arquivo": "fdd8ba8588feccd8277eb0beb80a51e4e2fb30ed4cddd487fa6f3d6c9f8756e7",
@@ -1376,7 +1376,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5545",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36750/DN-5545-1982.pdf",
         "sha256_arquivo": "70ee12c46762d2e10d6593a67eedd134f573c18106750afd643d7f8d9915d89d",
@@ -1403,7 +1403,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5572",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36712/DN-5572-1982.pdf",
         "sha256_arquivo": "34b7e5bbc8881d48aa4bc8de044fe9d4da48ce72d1684628d0cbcba2a4bf5eaa",
@@ -1425,13 +1425,2187 @@
       }
     },
     {
+      "path": "estaduais/SE/decretos/1983/dec-5873-1983-id36295.md",
+      "sha256_md": "eadcf4cb2e1868804e5cbe3c34769f4a0fb41cacbf3f78d0823b834ef6d4910c",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5873",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36295/DN-5873-1983.pdf",
+        "sha256_arquivo": "926561d276d43d33f82f4d530533d0f79876b3e86b3946f6b0e37387ead1dca6",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.13,
+            "palavras_conhecidas": 0.909,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5894-1983-id36253.md",
+      "sha256_md": "b029a2b9d5a5bb0b79caaa4202073fd220496c0525e2dee6c61342902dc44951",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5894",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36253/DN-5894-1983.pdf",
+        "sha256_arquivo": "aba1ae790cc5ebe908d446da33662d25ad797ec95ff3b47bdf4bd2a6816bb58d",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.35,
+            "palavras_conhecidas": 0.865,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5895-1983-id36251.md",
+      "sha256_md": "d3f360d1833fde13e792eb4eae0a2f0994bf5fc8380db81c7e4dc4b45bc6224d",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5895",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36251/DN-5895-1983.pdf",
+        "sha256_arquivo": "c85dcbbb56ae605819a75cad0ab446970c0d5e12ddfe4cf7044647c6c8d9f471",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.173,
+            "palavras_conhecidas": 0.862,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5896-1983-id36249.md",
+      "sha256_md": "7c55874c9ff3b176c462dc2661989ae5ed19c91e0beb0e12e6cc4e221a264e55",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5896",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36249/DN-5896-1983.pdf",
+        "sha256_arquivo": "721134ec8b9f3263035e937e108aca2293fb71ddbb54156642219cd466748380",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.094,
+            "palavras_conhecidas": 0.891,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5898-1983-id36247.md",
+      "sha256_md": "20ecd64b2035a509fe938e9a5a1cc522fedc10b9854a05f99d6f7a3d31d56a99",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5898",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36247/DN-5898-1983.pdf",
+        "sha256_arquivo": "9def1482f604915557b93f157999a9da47ebc5778db0494ab83976f8c7a925cd",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.139,
+            "palavras_conhecidas": 0.87,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5899-1983-id36246.md",
+      "sha256_md": "353c693c0cdcbf2e8f8b0601ad94d6dd5e29b48e5659e6d5d5699b2b04f32068",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5899",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36246/DN-5899-1983.pdf",
+        "sha256_arquivo": "84177d02686ee8af031fa8e9f2f26bb358e3280813e8e0c3e71c2893e65fcbdd",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.071,
+            "palavras_conhecidas": 0.856,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5908-1983-id36256.md",
+      "sha256_md": "150cb4d8f3841575b70de9819feb785dddddb45241cdf1f40482bbe4ffca9a0d",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5908",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36256/DN-5908-1983.pdf",
+        "sha256_arquivo": "d7e22626fbc9fd57c887c847cf2c593c1a05dc388bc61d752a8d556037c782e3",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.151,
+            "palavras_conhecidas": 0.916,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5909-1983-id36255.md",
+      "sha256_md": "f7fd7eccfb99c08ed578c584c92a142db8656bece827eb0f3c19624b6be0eb2b",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5909",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36255/DN-5909-1983.pdf",
+        "sha256_arquivo": "7560672caab8e1fb6d745bc7d948e54b49794ac7eae3ffad4ead49a23953b8b1",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.143,
+            "palavras_conhecidas": 0.865,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5915-1983-id36237.md",
+      "sha256_md": "670ff94f1d7370f13d0461cb443bc00aa87940a7ba277de2fbca1b8251839e12",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5915",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36237/DN-5915-1983.pdf",
+        "sha256_arquivo": "53547e52d99ac9d75f0cf4f4be65b416039de2aedb58f48976cdb661ca085a85",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.273,
+            "palavras_conhecidas": 0.885,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5916-1983-id36236.md",
+      "sha256_md": "8eba13a5b6b61c21634ac8069f60d44777d314137762d53423d31413b50ba4b9",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5916",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36236/DN-5916-1983.pdf",
+        "sha256_arquivo": "7d0224682fd77e4ea6b4ee94cd4e6c5be1ddb1ec5c01102713f06562911bb49c",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.159,
+            "palavras_conhecidas": 0.864,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 6
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5954-1983-id36198.md",
+      "sha256_md": "702b52e1ca55c4111bd6a92fc31fd592afb2f3dee7709790184850cdd2bf565a",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5954",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36198/DN-5954-1983.pdf",
+        "sha256_arquivo": "2bc7194ead58d5281e3913e2e5be24c2fa87996dda363b485ad4926222792fd0",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.158,
+            "palavras_conhecidas": 0.866,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 5
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5956-1983-id36196.md",
+      "sha256_md": "16b10eef292b3dd094aebb3cd769b3f46d397b8d5510f4ba49c175244c2fdd2b",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5956",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36196/DN-5956-1983.pdf",
+        "sha256_arquivo": "133b6ed07df29f8dc960c5a150671f7d2d98f98b91b749c91132cbf24321f4b4",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.156,
+            "palavras_conhecidas": 0.865,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5965-1983-id36187.md",
+      "sha256_md": "77b0770b94df415ef4bbc3ef404389feda85abf020cd53d5e24cab1545f1a6ce",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5965",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36187/DN-5965-1983.pdf",
+        "sha256_arquivo": "439a98b0763e6978ad9d64f02d93d1c5256a782d97593791768afd3cd831217e",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.155,
+            "palavras_conhecidas": 0.864,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5981-1983-id36171.md",
+      "sha256_md": "494c7fbfa5c66b51005b6ea6d321063e21c9333db398df70f5b083ff571514d4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5981",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36171/DN-5981-1983.pdf",
+        "sha256_arquivo": "cbc16788a9a253298459dc2fa73627c46e2d639d18c0d9520bda513a1ca36f59",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.189,
+            "palavras_conhecidas": 0.861,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5982-1983-id36170.md",
+      "sha256_md": "4590fd9932dcd6e27eae5db913d2f86de99f939507f73652e4094b066922b997",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5982",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36170/DN-5982-1983.pdf",
+        "sha256_arquivo": "019ed7c0495de7c21927946d3418b7858af3bc86771c7f173685425b0ead26fd",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.208,
+            "palavras_conhecidas": 0.857,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5983-1983-id36169.md",
+      "sha256_md": "7d24a445fa18a938aa7cf9f8c92ed5c9c69257505a928b840e197b884914a4cc",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5983",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36169/DN-5983-1983.pdf",
+        "sha256_arquivo": "f9587893b21e14d8cb27f7404f26003ae54b7d13841b05a11209031e7e67dde5",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.26,
+            "palavras_conhecidas": 0.892,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-5984-1983-id36168.md",
+      "sha256_md": "92c0336343a1d27a8d7b7a56af65c1ea5f1e4ccdb19cc23a0fc5632b5d682c21",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5984",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36168/DN-5984-1983.pdf",
+        "sha256_arquivo": "58ebfd9455458b4a8f1336c691030d0033a39149ab79d446f2a5f8e6e0355f6b",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.245,
+            "palavras_conhecidas": 0.944,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6005-1983-id36145.md",
+      "sha256_md": "e33de1aea068373404f003b666f08d1520f5934dab0ff57dbf0c07968d891869",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6005",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36145/DN-6005-1983.pdf",
+        "sha256_arquivo": "279f31e3168eeccf933ac4e8992494be59ab0589701fc263cd6706ebd20d962e",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.151,
+            "palavras_conhecidas": 0.856,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6006-1983-id36136.md",
+      "sha256_md": "75f0edb672ab5406b2b441f73dfcfe86b7ffa7770f2064550a76ff948b1003b8",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6006",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36136/DN-6006-1983.pdf",
+        "sha256_arquivo": "6705f817449bc310fbafde6996ae96ca34ad824250f531c964996b524dfb8eaf",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.128,
+            "palavras_conhecidas": 0.867,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6007-1983-id36135.md",
+      "sha256_md": "ce2dae77a57e813a829192b62d1efafcfdeea8fdc3f3e88569d078efb6920c99",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6007",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36135/DN-6007-1983.pdf",
+        "sha256_arquivo": "22193e4aceb5a74a9a1575eb2483f67a641549ec8d8affe656553bfe7602dd1c",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.202,
+            "palavras_conhecidas": 0.891,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6010-1983-id36130.md",
+      "sha256_md": "549a1cfaccaca1fed7661e2128f2bced7b9b179485cbe4f6bfa94206a7a068e2",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6010",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36130/DN-6010-1983.pdf",
+        "sha256_arquivo": "dde350ac0eb6827bbd8bb15528d8862b74837b8a4b9a0546c298b88f8c8bc9e3",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.216,
+            "palavras_conhecidas": 0.899,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6013-1983-id36127.md",
+      "sha256_md": "66a3195d67ce2df7cbc0a88ef38b009fde48b2bd6defb4e7eb01a2bcdd1c01de",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6013",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36127/DN-6013-1983.pdf",
+        "sha256_arquivo": "08a79aa0166b5f0984905e2cdd0ecdee788536ccf1c3e2d2c68fffbf1c8e2e0e",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.14,
+            "palavras_conhecidas": 0.863,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6014-1983-id36126.md",
+      "sha256_md": "0714bf206647cb8b07c5168bdd830ddaee5b361852c7546673b64916b9ea0166",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6014",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36126/DN-6014-1983.pdf",
+        "sha256_arquivo": "d349409c46a2bb037ddb10806dea5916faf2b01677edb48957169053e19e3ca9",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.143,
+            "palavras_conhecidas": 0.859,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6016-1983-id36124.md",
+      "sha256_md": "0093e79841a979f7e41ec7da1b23578b330d89adb098f9aba16e99ce8fa7e7f3",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6016",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36124/DN-6016-1983.pdf",
+        "sha256_arquivo": "80cab36af931fb1061e4cb5f566af3d8ed2a672a1e7260a0531a713aaa2e1f46",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.146,
+            "palavras_conhecidas": 0.869,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6017-1983-id36123.md",
+      "sha256_md": "3732b46759840607f23171acab6d1e4bc561925ea229cb7d08a836f03d9a8f5f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6017",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36123/DN-6017-1983.pdf",
+        "sha256_arquivo": "10590b0d3f703842205031b9b2a95eb9a7de880565279235ed17502640ca8952",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.133,
+            "palavras_conhecidas": 0.871,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6018-1983-id36121.md",
+      "sha256_md": "840bf5c8cea556338df6c453547e138f45f29df95e254663b86dc7732d4b8405",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6018",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36121/DN-6018-1983.pdf",
+        "sha256_arquivo": "38d16866af358054814c19ca69b687fb8968c00540af7becec834fa6eb0014bc",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.132,
+            "palavras_conhecidas": 0.913,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6020-1983-id36119.md",
+      "sha256_md": "11029e162141674684f96cf1f5917218d86c1cd89a79264ba6e952a69d3e2bd9",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6020",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36119/DN-6020-1983.pdf",
+        "sha256_arquivo": "15b34f887df2777a6872b767abdcd766949c0876ca11b226b70457e565cd922f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.182,
+            "palavras_conhecidas": 0.887,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6021-1983-id36118.md",
+      "sha256_md": "b6e206bde72c588b82771dfa1b70cc8f6ebe44c7bfcfbb2e7efa7bd922459d46",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6021",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36118/DN-6021-1983.pdf",
+        "sha256_arquivo": "af1f3574a9bcae163e4e7b159c05740c12576b177e6233b0b9bf4bdc477ae27c",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.17,
+            "palavras_conhecidas": 0.868,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6022-1983-id36116.md",
+      "sha256_md": "cb748db19c0a2894f7516cf27a3dc2b02401e87fbe62fc65ed700b05c6d9e60d",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6022",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36116/DN-6022-1983.pdf",
+        "sha256_arquivo": "6398d6d5fde6743928967826a20c6f772ffcd7dcb1f9af30eb1d10dae0df7ac7",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.101,
+            "palavras_conhecidas": 0.913,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6023-1983-id36115.md",
+      "sha256_md": "eb353b4854fb454da5e0a8ccb62bbb1347fbf6a957380e503ab9d0fc5e6a87f2",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6023",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36115/DN-6023-1983.pdf",
+        "sha256_arquivo": "9b28ee352ba8c5dd83feaaeba72dc742e7ebbcb4887ba642baad60e71bd28941",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.188,
+            "palavras_conhecidas": 0.926,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6024-1983-id36114.md",
+      "sha256_md": "2c3089fa222571293976bf4048840e45dd985a3d65b77ea267be1a5be794ca95",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6024",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36114/DN-6024-1983.pdf",
+        "sha256_arquivo": "ba62751ba62d8f962df021cff424cc369fc590c74e25a5233d957a82f904a58b",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.13,
+            "palavras_conhecidas": 0.912,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6027-1983-id36143.md",
+      "sha256_md": "9f86f387f525ef8c4794569b653d1fada6e1933a6a56ebd2b3875b1328dc64b8",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6027",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36143/DN-6027-1983.pdf",
+        "sha256_arquivo": "da69dc1becc2bd6c6624334e6061ca403d1ea1dd7327789513f537114639aca0",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.113,
+            "palavras_conhecidas": 0.88,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6028-1983-id36142.md",
+      "sha256_md": "001676355851004e5c9032256b9d169f177143909475ef546bb77011d3587d27",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6028",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36142/DN-6028-1983.pdf",
+        "sha256_arquivo": "20882f598cde7fbf1543e3f9b5fbd540f332a1a62ea260e44675b5b212fa0492",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.207,
+            "palavras_conhecidas": 0.872,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6029-1983-id36141.md",
+      "sha256_md": "a8f10b968567dcd049ec9ec0f290eef7b636c1ecf0a159dc755bf55be40d49ae",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6029",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36141/DN-6029-1983.pdf",
+        "sha256_arquivo": "38f267a1343199230cb651cbc0a0dacace88b60c51da90184f2fb3723bbc4812",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.16,
+            "palavras_conhecidas": 0.939,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6030-1983-id36140.md",
+      "sha256_md": "64b0805b153a74921206a6a7b5f0e4686460ed88191691fdd6adb970b93cae4f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6030",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36140/DN-6030-1983.pdf",
+        "sha256_arquivo": "ccb650d513fd36490b9a7d2872d203b59c73be2df54be0097510b043bf21b907",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.125,
+            "palavras_conhecidas": 0.909,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6031-1983-id36139.md",
+      "sha256_md": "b2f8c7530f831f2517abb84999ff608869c70c01d96602b758dd728e73135324",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6031",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36139/DN-6031-1983.pdf",
+        "sha256_arquivo": "765aaeff555abc698aca8b160f642d386d5c3d06d6b96cc301d3f6c47abf8e65",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.148,
+            "palavras_conhecidas": 0.862,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6032-1983-id36138.md",
+      "sha256_md": "f4e98abb8bea71685643ae24e5f15bbd52f32efaba54614fcc351920ae04ffd6",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6032",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36138/DN-6032-1983.pdf",
+        "sha256_arquivo": "1e557bbca60eb889e8bb169bb2dcb287602fccdcc691fd9c96088e521d50f154",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.126,
+            "palavras_conhecidas": 0.899,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6033-1983-id36137.md",
+      "sha256_md": "0f44e7660f745a8886d8d620c14109c65392351e83542559cc37c55ccf5a3036",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6033",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36137/DN-6033-1983.pdf",
+        "sha256_arquivo": "96a3aea3ced2cbd1ad6ddee80a33f8ec3dbf55c301d817cfd01795703be3b28a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.12,
+            "palavras_conhecidas": 0.925,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6035-1983-id36132.md",
+      "sha256_md": "e7fb202b1dc1bd224f4293dd366d4980125070c1bebc3622690800ed338c409f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6035",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36132/DN-6035-1983.pdf",
+        "sha256_arquivo": "4fef091e3ddde34fca7bc63c919915701cb4e0bff63eb1ff3153ad8382fb89c2",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.177,
+            "palavras_conhecidas": 0.9,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6036-1983-id36122.md",
+      "sha256_md": "9060abc2dcedcef2c3bdc41f950ea6979361c289fa6f68aea043788ce885c85f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6036",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36122/DN-6036-1983.pdf",
+        "sha256_arquivo": "c0eaff536a185f0180bb2de696dde8d93b1c8780c24a876d916626663fd9f15a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.104,
+            "palavras_conhecidas": 0.85,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6037-1983-id36117.md",
+      "sha256_md": "27e6c7d3933abd35e16e0f873828bc9d097d273c2ce9e2024bba877396b65c0a",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6037",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36117/DN-6037-1983.pdf",
+        "sha256_arquivo": "cb9b6c4199eada516754b49e8b6bacec9a5297c5c0bc1ba79bedb3cfcaae6f08",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.093,
+            "palavras_conhecidas": 0.871,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6038-1983-id36112.md",
+      "sha256_md": "2fb891b8b6ddf7ac095cbadc2a4b8d3931b27836e0acfbe5fb8415b912bebc71",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6038",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36112/DN-6038-1983.pdf",
+        "sha256_arquivo": "b98149bfb86209889f7aaffbe821bdeeee9c32d022cea982bfe30361c3f046a4",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.083,
+            "palavras_conhecidas": 0.891,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6039-1983-id36111.md",
+      "sha256_md": "2511729da968c12bbd43911f148fb04202df942577b57f9c899b088100244b83",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6039",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36111/DN-6039-1983.pdf",
+        "sha256_arquivo": "28addf9c357ca9b022837806b5e43a428f4fd5e16bb9287841300a776e523d1a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.182,
+            "palavras_conhecidas": 0.889,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6044-1983-id36104.md",
+      "sha256_md": "0dad5fdcb0954f40da664df0f9e4a57f030d4b3e94bb0e54af3af64098b3c714",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6044",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36104/DN-6044-1983.pdf",
+        "sha256_arquivo": "e02be974aaf8fc1c6190701f4b7f18e0df38b80f08d3a02ec8aaf5f9c4d59548",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.133,
+            "palavras_conhecidas": 0.898,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6045-1983-id36103.md",
+      "sha256_md": "1934bd9a748b716045b4374063e4bd19a82f1025f10051226004cd2443d064bb",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6045",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36103/DN-6045-1983.pdf",
+        "sha256_arquivo": "bca04eb3aa3a5918c28dbe85bc985f781fdef357f3d21e5cdada7d0337ed3440",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.104,
+            "palavras_conhecidas": 0.85,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6046-1983-id36081.md",
+      "sha256_md": "99b951fc894e450ae77b74efd65175b7cf64c70d61ab9e738d9018f4647cc539",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6046",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36081/DN-6046-1983.pdf",
+        "sha256_arquivo": "a93ea95030ae8ca6fdc8ebbcde609eda8b857f5c2340977c9a8e225084e6d214",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.106,
+            "palavras_conhecidas": 0.872,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6047-1983-id36080.md",
+      "sha256_md": "0a921868853cbb0145740647ccb02c06c196889540568b571028a92240e787e3",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6047",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36080/DN-6047-1983.pdf",
+        "sha256_arquivo": "c57b1cad03310378868ca93cff96fd7cd0912e3492be3dc13d5598e105a6531f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.161,
+            "palavras_conhecidas": 0.894,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6050-1983-id36077.md",
+      "sha256_md": "aab8f54ca5888c1d22e72da191517093faafb86f7f7df047efc01b0b19848fa4",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6050",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36077/DN-6050-1983.pdf",
+        "sha256_arquivo": "223708c66db439072a5952ae1f7032ede823d5126f46a7e80d6eada351fd8bdf",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.212,
+            "palavras_conhecidas": 0.899,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6051-1983-id36076.md",
+      "sha256_md": "d5567820ee67ede26bd4c0b1837b0e84305f1fa31de8407570f6f64b27d7bb50",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6051",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36076/DN-6051-1983.pdf",
+        "sha256_arquivo": "b439aa078ba1fb7c5be7ab9e41602136abf2f7d528c9737f1ffb245fe4cab4d1",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.075,
+            "palavras_conhecidas": 0.93,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6054-1983-id36073.md",
+      "sha256_md": "4b965747330ad13aa3d9ae2eb86b3ae038d10313cb9b917b485a1d5fc7db3226",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6054",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36073/DN-6054-1983.pdf",
+        "sha256_arquivo": "35d3489effa6235ad913e040bfece911ddca33cb8c8ec17aff45a48b2637f982",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.135,
+            "palavras_conhecidas": 0.912,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6057-1983-id36070.md",
+      "sha256_md": "e9a8571d8b22a132fef9dfdcc616a5ab8a8eea16834729789ca6f2ef7ba6f2b0",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6057",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36070/DN-6057-1983.pdf",
+        "sha256_arquivo": "149e5b413f1357a16caba6df83ee054610a6ec4232f7150f926c98effa0e5182",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.164,
+            "palavras_conhecidas": 0.885,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6058-1983-id36069.md",
+      "sha256_md": "25131604040cadc6fa396332fe46fe160c90c8749bf86336df6f9343ecc22567",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6058",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36069/DN-6058-1983.pdf",
+        "sha256_arquivo": "5b0b1f9ad7774add4315611b8d03a3a5cdd02b3e241609ae14c7db30f19bed32",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.16,
+            "palavras_conhecidas": 0.877,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6060-1983-id36067.md",
+      "sha256_md": "04b6017fcffe754f6697bf5c5d3d586b7d0c500cf9633801e2bf58a44d3c17a9",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6060",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36067/DN-6060-1983.pdf",
+        "sha256_arquivo": "070e4d8fbd3443e50cc070b0229cd87bdb3624c130ad8bc9878a88dac33283c3",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.184,
+            "palavras_conhecidas": 0.868,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6061-1983-id36066.md",
+      "sha256_md": "0fd84c05841479e69bef09fef0b31e23fb77b3baf83e8406677b2581537ae50f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6061",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36066/DN-6061-1983.pdf",
+        "sha256_arquivo": "ba7bb6055b7485a50efa5991d08637024479d249ae61110e7b21b4835189e168",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.138,
+            "palavras_conhecidas": 0.869,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6062-1983-id36065.md",
+      "sha256_md": "a8cc81f697a2c40c2dcd2965981e99baa2aa2d51fc40be8b23ef35802f4fbff6",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6062",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36065/DN-6062-1983.pdf",
+        "sha256_arquivo": "5a29d060ccefc90ff1039d2010c306d86694f779ae397cea0521213627f490da",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.1,
+            "palavras_conhecidas": 0.9,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6066-1983-id36102.md",
+      "sha256_md": "284b6870b3d8cbdf69e3e0abc03bdd686b411cef4543b7816528bf32041005fe",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6066",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36102/DN-6066-1983.pdf",
+        "sha256_arquivo": "e2205f8b6c160908608b45187766f552e7d3580d51a94b4a0f2598f5812453ae",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.211,
+            "palavras_conhecidas": 0.896,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6068-1983-id36100.md",
+      "sha256_md": "82199fa9d1452177466eb8b1810ffce343862e07830035de81fff3b919fb19fd",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6068",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36100/DN-6068-1983.pdf",
+        "sha256_arquivo": "eed6336ba42c1a2967f59630812eead330d61d13179c6f31d2702e140bb04609",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.176,
+            "palavras_conhecidas": 0.859,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6070-1983-id36098.md",
+      "sha256_md": "2d0d10cd083bdf2e38d149466ff907bf9caf08ddac7bb2237c51c686cf415a62",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6070",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36098/DN-6070-1983.pdf",
+        "sha256_arquivo": "5827cd7d6b2e1df3d6a852dcf7a55f46a0990459ee1943e67fac7b703e4c619f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.228,
+            "palavras_conhecidas": 0.853,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6072-1983-id36096.md",
+      "sha256_md": "71cb0c4dbe224d72f3167f9b5e10606413c8b25fae3bc3028dd2d83c986fc6db",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6072",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36096/DN-6072-1983.pdf",
+        "sha256_arquivo": "9f3cde80c5de8e78979dbf9b99a369819fa880c67d34b1751cabaa00d4350d3b",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.157,
+            "palavras_conhecidas": 0.886,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6073-1983-id36095.md",
+      "sha256_md": "d5e6c3954e1a071d6724f92e3ff6631d1f0a5ad9408f5fa1094ec39f71d30820",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6073",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36095/DN-6073-1983.pdf",
+        "sha256_arquivo": "f0f50bfeced99f17c150eff68da0f42ef6c41709232eb02d0253311a686d9fee",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.154,
+            "palavras_conhecidas": 0.889,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6074-1983-id36094.md",
+      "sha256_md": "3dbb25826c05d037486d7016da3694f7001ad47f4d599081b8191b2f686c3ae8",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6074",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36094/DN-6074-1983.pdf",
+        "sha256_arquivo": "675b7609981a7c66aaa6fe12d425ab29b0c024646f7340b1ce6a8e917bdf403e",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.164,
+            "palavras_conhecidas": 0.914,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "data"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6078-1983-id36089.md",
+      "sha256_md": "a761215b9f66b0a2d30fc24270056541cf236201c2a239f583bc72fd95fb8a9e",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6078",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36089/DN-6078-1983.pdf",
+        "sha256_arquivo": "429306da0e435d24338f36cf2d0da88a2e59d460d4c92956f312a57f7ad33b7a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.131,
+            "palavras_conhecidas": 0.881,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6082-1983-id36085.md",
+      "sha256_md": "c2b6d38bd074b9db0739d2dddb53708235a5d476d073b747f1cb524bde8c1eef",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6082",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36085/DN-6082-1983.pdf",
+        "sha256_arquivo": "5773c8d6ebdfadeca93de407023ccfeb666d0c71638128fed373baacae26459f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.186,
+            "palavras_conhecidas": 0.854,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6083-1983-id36084.md",
+      "sha256_md": "e396eff04c4c84ee4cb37a078a9c5e44b5f1ba5e9da35f6a62bb8d6bd4e1b624",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6083",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36084/DN-6083-1983.pdf",
+        "sha256_arquivo": "a20937e3350d42daabe8fe459aa16c4152771dbdc14aaf88ec404cf634c7d8bb",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.116,
+            "palavras_conhecidas": 0.891,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6089-1983-id36032.md",
+      "sha256_md": "f59d5e9b3e6baa1d4a9e7f65eb7afed979427657238ef5f673910dc213cf3450",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6089",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36032/DN-6089-1983.pdf",
+        "sha256_arquivo": "1566ab48323258e084067a7b62b2276d8da96210c83e8a4b4895e2bc83be183b",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.214,
+            "palavras_conhecidas": 0.892,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6091-1983-id36031.md",
+      "sha256_md": "8750c27453820c5cc66631936de23f185e241e35e37eff801ac33721ed7449c1",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6091",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36031/DN-6091-1983.pdf",
+        "sha256_arquivo": "4c1da8ab9c597d96ea29e8137435d8c74a54ee45152a878a65cd56b05c7d62fc",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.148,
+            "palavras_conhecidas": 0.895,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6099-1983-id36022.md",
+      "sha256_md": "53ce07aeccf86c62ae7011711ce2184d44497788e2cac538ab91cf44d3a968fb",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6099",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36022/DN-6099-1983.pdf",
+        "sha256_arquivo": "3b30d8c800baaae8dc482f6670991ec72289ff2e2cf75f77ab4ab24473fde424",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.176,
+            "palavras_conhecidas": 0.889,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6103-1983-id36018.md",
+      "sha256_md": "d8cb6293378e3e3434f6167706df1ba17ab4101895da4bd2f691255b980f447f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6103",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36018/DN-6103-1983.pdf",
+        "sha256_arquivo": "8e3515bca866bafa155bae97ced2b59d8478660ec219b52261d53f843b94eee5",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.129,
+            "palavras_conhecidas": 0.866,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6106-1983-id36056.md",
+      "sha256_md": "eb686edd2d77e52b62ade7dbdc31e533a65213d585c5e040c61ebe54d02e5561",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6106",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36056/DN-6106-1983.pdf",
+        "sha256_arquivo": "717c2202459eda238e24230c0a5efe6a7b0bf089b8f989e79437c74252030335",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.218,
+            "palavras_conhecidas": 0.858,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 5
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6108-1983-id36053.md",
+      "sha256_md": "3c61739a898684e7d7da5ea06b44147f1d76776e8feead6c3bb1d164276b7144",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6108",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36053/DN-6108-1983.pdf",
+        "sha256_arquivo": "5fc730e34ab52c9c8bfdb91f70dc51b4a8307913f23d4d4bb0ba737dc5ad4c52",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.197,
+            "palavras_conhecidas": 0.853,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 5
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6111-1983-id36057.md",
+      "sha256_md": "03de0446071e72c64140c89bdc9e461ea88f754c490be47a187e7e173cf7d559",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6111",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36057/DN-6111-1983.pdf",
+        "sha256_arquivo": "7208cfd23a578f8d8c0390fae8b71929bf2c208727d15c04c5a28416bef6803a",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.131,
+            "palavras_conhecidas": 0.918,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6115-1983-id36049.md",
+      "sha256_md": "746583b4e197ccf8fbb93d8816001a472b4e8cfdf0bcea6d4efcea65b13f8d47",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6115",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36049/DN-6115-1983.pdf",
+        "sha256_arquivo": "6f2522d94f9ea2ee3b1e7109b988cbc7c31bfacfe9e7126130999a48396edfc9",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.225,
+            "palavras_conhecidas": 0.932,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 6
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6119-1983-id36042.md",
+      "sha256_md": "69f6d837ef65300751049a5256af7f07cfb7036e0aaf52b240bd11420da58fec",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6119",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36042/DN-6119-1983.pdf",
+        "sha256_arquivo": "a098b01db47c7fb6a0cd39120c9ea2f8f53edecdbe29cad3da347964203bf928",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.142,
+            "palavras_conhecidas": 0.867,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 6
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6120-1983-id36041.md",
+      "sha256_md": "ec18bb37ca802c03842461d2a1e0f7a6e3ff0f3ca7f93cbd4b91e349e9df7381",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6120",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36041/DN-6120-1983.pdf",
+        "sha256_arquivo": "7578e35775bf000f01c09c4cd5849a197b8b797c112cc533a304479e4ef890b8",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.142,
+            "palavras_conhecidas": 0.907,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 6
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1983/dec-6123-1983-id36038.md",
+      "sha256_md": "4bf31f4fdff23e65cfecf2bd8c1314457144f8f0958912f9c72e0424976b8e5c",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/6123",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36038/DN-6123-1983.pdf",
+        "sha256_arquivo": "ec5e70f548bb9c74ec65ffd92f4561205f715cb0655a577834c5ba3d35de5b26",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.136,
+            "palavras_conhecidas": 0.857,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
       "path": "estaduais/SE/decretos/1985/dec-7208-1985-id34613.md",
       "sha256_md": "7b5df104054e97536d823b77767f06c71e18afc755f620debcc86fb9b7cf9922",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/7208",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/34613/DN-7208-1985.pdf",
         "sha256_arquivo": "69e231ceff3cfa1c33a57c33abdea51b71cbb6ea5392291c77420c9dd2f93a6b",
@@ -1460,7 +3634,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/7678-A",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/33932/DN-7678A-1986.pdf",
         "sha256_arquivo": "fe824adc5726f74ec04a7caff0d3a1868238edc3791d29318e6108afef753bfe",
@@ -1490,7 +3664,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/10731",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/29659/DN-10731-1989_ocred.pdf",
         "sha256_arquivo": "ba8231f66ba2e9f71e685ebe1c95a0d98b78e0af2aa44152c2d76fea9e2ffe28",
@@ -1520,7 +3694,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/13630",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/351/MDQvMDUvMTk5M18xMy42MzA%3D.pdf",
         "sha256_arquivo": "56c63eaa23648b6f17a8c0316e883e1a728434ae36a27ec7ac944cd48d922765",
@@ -1550,7 +3724,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/15438",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16790/MDIvMDgvMTk5NV8xNS40Mzg%3D.pdf",
         "sha256_arquivo": "bb07e43c09452d3c38bdf8d2681ea7b4aeabfac084ea55db01e2a81928fed57c",
@@ -1579,7 +3753,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/16666",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/23429/MjEvMDgvMTk5N18xNi42NjY%3D.pdf",
         "sha256_arquivo": "cdf0b06f7e88012b6b534ba3191913c340b0f228b913b257b3da385107dfc3ae",
@@ -1609,7 +3783,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/19921",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16656/MTMvMDgvMjAwMV8xOS45MjE%3D.pdf",
         "sha256_arquivo": "c711db6057c268918f5ad877d0bc21e8cc0d06435baf1992938987999ebb2a4c",
@@ -1639,7 +3813,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/22122",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/7109/MjUvMDgvMjAwM18yMi4xMjI%3D.pdf",
         "sha256_arquivo": "17b8853fd3971a125847d38b0e4da0169c7bf5b5e302664ce0272353f82d6fa0",
@@ -1668,7 +3842,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/22868",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16536/MjcvMDcvMjAwNF8yMi44Njg%3D.pdf",
         "sha256_arquivo": "d34ed729a544cb068a91e467398b7dacf96aff22646c17d0a5d8a077b9399b36",
@@ -1697,7 +3871,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/23901",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/21501/MjEvMDcvMjAwNl8yMy45MDE%3D.pdf",
         "sha256_arquivo": "bac7777d06b4930f1536992a519dcdd2e71cfe52b0e69b183b24ba9193bc24c1",
@@ -1726,7 +3900,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/25411",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/18684/MTAvMDcvMjAwOF8yNS40MTE%3D.pdf",
         "sha256_arquivo": "5739a6cca2ed8ecb4364eb5f86aa5fbc0dbb3057f19696775188279d56a65e8a",
@@ -1755,7 +3929,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/26007%2FA",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6049/MjAvMDMvMjAwOV8yNi4wMDcvQQ%3D%3D.pdf",
         "sha256_arquivo": "3b3fb7411c73168ee489eb4a80606bfd9b754e3d4b776658d7b88121f9c790c6",
@@ -1785,7 +3959,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/27960",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6439/MjIvMDcvMjAxMV8yNy45NjA%3D.pdf",
         "sha256_arquivo": "619946b7204787dba44b168e05a262a600da91396069872ae7d9b3194cb1857f",
@@ -1813,7 +3987,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "sha256_manifesto": "1eb4e13deff5893d9996b444a209d5087a8b4c4394a79eab187eb86655debcea",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/29343",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/4575/MTYvMDcvMjAxM18yOS4zNDM%3D.pdf",
         "sha256_arquivo": "b4f443e3b52eb0640d32b0e1402e29bd489de881c3ef41d7e3662d496c3afe66",
