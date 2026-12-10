@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10252",
+  "data": "2011-09-13",
+  "data_publicacao": "2011-09-14",
+  "titulo": "Lei nº 10.252, de 13 de setembro de 2011",
+  "slug": "leis-ordinarias-10252-2011",
+  "arquivo_sil": "lei10252-atual.doc",
+  "ementa_sil": "Concede reajustes remuneratórios aos servidores e empregados públicos da Administração Direta e Indireta do Poder Executivo e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10252/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689207b8f018930d935940192",
+  "sil_id_doc_da_norma": "2c907f7689207b8f018930d935940192",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2011/leis-ordinarias-10252-2011.md",
+  "sha256": "1fa96cf92b8b03e4644f2deb05499f3639903e01638c57679b3e49cd7267b627",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10252-2011.doc",
+  "sha256_fonte": "ac670af8fe2b7b66234e0c27f44e1d03d2697a7941b55ce87ac63c6f5a0b55f6",
+  "sha256_corpo": "ce655aa20fba402ed29f0ff2d11179303c5b030de3ba82d98e717512349996c1",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:51:07.970964",
+  "anexos": [
+    {
+      "nome": "lei10252-anexos.doc",
+      "sil_id_doc_da_norma": "2c907f7641f057730142043789d4001f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7641f057730142043789d4001f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10252-anexos.doc",
+      "sha256_fonte": "849fd37fa35240d9860bc07b8a481cea3c7611c71b89b4beed199f1b879bae7a",
+      "bytes": 2392576
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
