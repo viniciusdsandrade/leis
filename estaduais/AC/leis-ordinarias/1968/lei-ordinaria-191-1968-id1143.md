@@ -60,5 +60,3 @@ chapa: 2.095 - Belém-Pará
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-PAGE \\\*ARABIC 2
