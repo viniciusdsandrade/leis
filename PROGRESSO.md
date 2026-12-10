@@ -1,6 +1,6 @@
 # Progresso
 
-Gerado em 10/12/2026 12:26:46 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 10/12/2026 12:27:05 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
@@ -8,7 +8,7 @@ Percentuais usam somente documentos e metas das séries com universo estimado ou
 
 ![progresso](progresso.svg)
 
-Há 58.953 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 59.927 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
