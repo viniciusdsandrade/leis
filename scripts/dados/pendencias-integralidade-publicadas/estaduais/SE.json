@@ -9,7 +9,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4095",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43393/DN-4095-1978.pdf",
         "sha256_arquivo": "5689e2fc5924fdddee9d4234990b1bf352552d2fc5187cbc86a106ce790920ec",
@@ -38,7 +38,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4100",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43388/DN-4100-1978.pdf",
         "sha256_arquivo": "dc5cc1c192c143822a4296098d92d4bd20f83245bdd88d7665bd2057aab34053",
@@ -66,7 +66,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4107",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43381/DN-4107-1978.pdf",
         "sha256_arquivo": "0c7bf97a28f54f988c3bbf378b0908b8602bd32a1aa7dfdf0cb258a7d748debb",
@@ -93,7 +93,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4109",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43379/DN-4109-1978.pdf",
         "sha256_arquivo": "770eac24f33da3a99c4e036e1eb43e81d4dac3a77a295f32448b0afd76d46869",
@@ -123,7 +123,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4116",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43372/DN-4116-1978.pdf",
         "sha256_arquivo": "b615de2f7400fe7d0bf45a3f9560f5cf3d528062108087939e631888aa7d54dd",
@@ -153,7 +153,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4117",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43371/DN-4117-1978.pdf",
         "sha256_arquivo": "188f8e0a66685d89ae040e00f0c495f35ae1575c759da1170a99f7cc66aab3ac",
@@ -183,7 +183,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4118",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43370/DN-4118-1978.pdf",
         "sha256_arquivo": "980cd562beff73c358acde097d61eb644749b285c0f9ac69d4154fda06cdb026",
@@ -212,7 +212,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4119",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43368/DN-4119-1978.pdf",
         "sha256_arquivo": "514fbae3dec48b5004dea3bc0384dbf808b76ddd00ce355060b38a1e767ec362",
@@ -242,7 +242,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4122",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43365/DN-4122-1978.pdf",
         "sha256_arquivo": "290a73366c88d38b0ae060ff7d83fddddfd1af188f687cafa3b83ebc27fe8657",
@@ -269,7 +269,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4124",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43363/DN-4124-1978.pdf",
         "sha256_arquivo": "9b18044669a0c0b91d6d6681f8eef235d348e958f168f2e721a14861b2dc453c",
@@ -298,7 +298,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4128",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43359/DN-4128-1978.pdf",
         "sha256_arquivo": "b4859e8ba92e2eecbb1b4dc2769d9507afbb04cda552ad44b404100ee7186fee",
@@ -327,7 +327,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4129",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43358/DN-4129-1978.pdf",
         "sha256_arquivo": "84ec05f0adc7a6c532ab3aed0bcc71025525bb6115b21aa08381d4dcc00e2bb4",
@@ -355,7 +355,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4137",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43350/DN-4137-1978.pdf",
         "sha256_arquivo": "b393406d88a76b9d5855ce78b4621eb35ea93eb10129c71b3abfb0d85b9d80cb",
@@ -385,7 +385,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4139",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43348/DN-4139-1978.pdf",
         "sha256_arquivo": "7b6a0eaf698399efc15d1eb0275691d0faa57c6f91ee216d2d6042728c126fed",
@@ -415,7 +415,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4152",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43332/DN-4152-1978.pdf",
         "sha256_arquivo": "13edec487185f98f72af96404104dffe36fda2e558c9bba9e6e0143217032a2e",
@@ -445,7 +445,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4154",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43330/DN-4154-1978.pdf",
         "sha256_arquivo": "7378023f3cb6c8548828a7bc2a4f74f4ea94f88ecab27c973d56006554104c01",
@@ -475,7 +475,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4159",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43325/DN-4159-1978.pdf",
         "sha256_arquivo": "5d0699fbc2235f7761052cb6dc372f6beae7c02307ae4dee6f555fb686d51677",
@@ -503,7 +503,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4160",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43324/DN-4160-1978.pdf",
         "sha256_arquivo": "3c517ee2363baa87e90fa0a247c868a99e909dc529f1041610a570aed73be8e9",
@@ -534,7 +534,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4161",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43323/DN-4161-1978.pdf",
         "sha256_arquivo": "a73fb62fdef850ffe165a967c8f90bd283add783cfaff63a4370b107ffcd43eb",
@@ -564,7 +564,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4164",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43320/DN-4164-1978.pdf",
         "sha256_arquivo": "d3155127002f41af54fd9253c39cad96a7ed325df0b9eef9ffdbc09a60cb19ad",
@@ -593,7 +593,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4165",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43319/DN-4165-1978.pdf",
         "sha256_arquivo": "497be42a11ac53f3988a4fb6e74400e0e97c99db190b232e7765e00cecd2c1a0",
@@ -623,7 +623,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4170",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43314/DN-4170-1978.pdf",
         "sha256_arquivo": "10915f98444867b14ccea9112bcaf967daca0a58247a66513fe9ff6585ea18c0",
@@ -652,7 +652,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4171",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43313/DN-4171-1978.pdf",
         "sha256_arquivo": "da7716b0b7366544f7c480c3d92942b5b7cb6a7661ce5923c88ba4aa13eee7e5",
@@ -682,7 +682,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4176",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43308/DN-4176-1978.pdf",
         "sha256_arquivo": "3ba11dc98dc5b17908a4df06098b99a18078b11eae98bb0c9f3d1f9f880116ac",
@@ -712,7 +712,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4177",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43307/DN-4177-1978.pdf",
         "sha256_arquivo": "e711924c316934484f068a45995ba0042d1d5089fe7c1d4b8263ec9ad3a329a7",
@@ -742,7 +742,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4178",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43306/DN-4178-1978.pdf",
         "sha256_arquivo": "7be33e4f3b7dc8242321dba3821a1a553dab7f539bc0a5ebc8fad62a4cf52210",
@@ -771,7 +771,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4197",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43283/DN-4197-1978.pdf",
         "sha256_arquivo": "52fdb041af306371d2d726778e5c2655b9e5c229d10acb40d46ae52a9d747f98",
@@ -800,7 +800,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4200",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43280/DN-4200-1978.pdf",
         "sha256_arquivo": "db39dab8ca4528c48fd748281d1fb42114cb0d1c2a6ef0c5369e351c8f54126f",
@@ -830,7 +830,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4202",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43278/DN-4202-1978.pdf",
         "sha256_arquivo": "fef82e4ed3011e6db4c6360ed52e9a1a8cf6b317577b3b0bb3f427ee49648c31",
@@ -860,7 +860,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4204",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43276/DN-4204-1978.pdf",
         "sha256_arquivo": "dc533b54f0ae182a31bb08e03d2e96d4d58629ee046c99751c1ee7e66ecfedee",
@@ -889,7 +889,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4340",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43108/DN-4340-1979.pdf",
         "sha256_arquivo": "189096212ea43d6d8693ab7c27d484635e5ab7e991beef02a56de43657ea4fd6",
@@ -918,7 +918,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4351",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43097/DN-4351-1979.pdf",
         "sha256_arquivo": "ff0f2658fd8a78ed28df4fc026207f11a1ba426672e31d38da3e8656f605f908",
@@ -947,7 +947,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4352",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43096/DN-4352-1979.pdf",
         "sha256_arquivo": "fff4914db61d2a18cbaf0a84c3d67ec9d348021b44c5bba048e7bc06216b48f4",
@@ -975,7 +975,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4353",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43095/DN-4353-1979.pdf",
         "sha256_arquivo": "6e49560241b8fbdaed80650c69318261f6b95e416c893212190039a184b8cdfe",
@@ -1001,7 +1001,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4354",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43094/DN-4354-1979.pdf",
         "sha256_arquivo": "0bb3841015c9982452e05a81f24ee2d4a1465a49a6516737713d8050e8f69285",
@@ -1031,7 +1031,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4355",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43093/DN-4355-1979.pdf",
         "sha256_arquivo": "88fc328b5e6e447d5046e01b0d553ef1cf2857e6af9e4747e89d0d3bd5093eb1",
@@ -1058,7 +1058,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4409",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43039/DN-4409-1979.pdf",
         "sha256_arquivo": "e68a9b88b0cdb2414a28730cbc3dbab64f1c44aca2d8ab81743d59088a96aca9",
@@ -1085,7 +1085,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4418",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43030/DN-4418-1979.pdf",
         "sha256_arquivo": "ea532a1d4f81fb58f6e8dd8555bf201ad8c09732060c08635dc8e8f02dd1edc7",
@@ -1112,7 +1112,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4438",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43010/DN-4438-1979.pdf",
         "sha256_arquivo": "e8037fd4a63019547de85e8c7adb4dcc108e51a7476fa8db5d8d2c0dc00cfe7f",
@@ -1142,7 +1142,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4439",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43009/DN-4439-1979.pdf",
         "sha256_arquivo": "84b7d3924c55cd624981616581f9be1e330b03b414ebd40b97deb8c10b08e055",
@@ -1170,7 +1170,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/4440",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/43008/DN-4440-1979.pdf",
         "sha256_arquivo": "055d43864279a7bf6bba51e759e5ccad9d064c231ac99633b6ff40614aa81f45",
@@ -1200,7 +1200,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/5085",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/37402/DN-5085-1981.pdf",
         "sha256_arquivo": "96cd4522e5c5de655cdcc630c49959b15d113447689a2e7282a3963e975b4f8e",
@@ -1224,13 +1224,214 @@
       }
     },
     {
+      "path": "estaduais/SE/decretos/1982/dec-5418-1982-id36899.md",
+      "sha256_md": "55b57a3ebcf82544d72f7304e99fc333583da0bcc20383c3a4493b2a13d43a8c",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5418",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36899/DN-5418-1982.pdf",
+        "sha256_arquivo": "c5f8c29fa751cd44f3950181f29e5d2ccfb1d805ef4f27f146a79fc17dfd3355",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.236,
+            "palavras_conhecidas": 0.89,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5480-1982-id36827.md",
+      "sha256_md": "ef706427726cf782c9eb33571d15111d2bfd7af09cbaa4e80e18e89dbbde0fef",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5480",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36827/DN-5480-1982.pdf",
+        "sha256_arquivo": "3a35b93b6152c2719781438276d3a38a1c94024d36c8f79d565d1dd3cc3d298f",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.1,
+            "palavras_conhecidas": 0.856,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5483-1982-id36824.md",
+      "sha256_md": "78801efe3bd1e8777c1272cca345c024711e84bcdd33a4231057a0f25f60292f",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5483",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36824/DN-5483-1982.pdf",
+        "sha256_arquivo": "5f60b76fc056fa1888ff7e24e73288f87d6d71c28152bb928ebec11018e5823e",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.13,
+            "palavras_conhecidas": 0.888,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5505-1982-id36801.md",
+      "sha256_md": "9e3337f3f37b98d94f91e8698194c7b2e6b12b70538237f0af822a89c9239cf5",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5505",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36801/DN-5505-1982.pdf",
+        "sha256_arquivo": "324dd72d4fb6a523a742697b267d10d605a4c3a477af4a6b4a53f69539ac95ce",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.178,
+            "palavras_conhecidas": 0.867,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 3
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5513-1982-id36793.md",
+      "sha256_md": "b2aaaa29e6bf00816dc49c4db6430e1794ac358f2af9fb2c1147e81ca5975969",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5513",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36793/DN-5513-1982.pdf",
+        "sha256_arquivo": "fdd8ba8588feccd8277eb0beb80a51e4e2fb30ed4cddd487fa6f3d6c9f8756e7",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.142,
+            "palavras_conhecidas": 0.869,
+            "sinais_da_camada": [
+              "ementa"
+            ],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 0
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5545-1982-id36750.md",
+      "sha256_md": "726a5d429c145645864c51abb8e1ba1e79ed4c7c476b20358be3e3323b22c306",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5545",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36750/DN-5545-1982.pdf",
+        "sha256_arquivo": "70ee12c46762d2e10d6593a67eedd134f573c18106750afd643d7f8d9915d89d",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.068,
+            "palavras_conhecidas": 0.878,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data"
+            ],
+            "titulos_corrigidos": 4
+          }
+        }
+      }
+    },
+    {
+      "path": "estaduais/SE/decretos/1982/dec-5572-1982-id36712.md",
+      "sha256_md": "69b3d67781698912428f6b46b80ec33da6ec16c24677cd7eb61b872f71b51ac1",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
+      "evidencia": {
+        "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
+        "fonte": "https://legislacao.se.gov.br/decreto-numerado/5572",
+        "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/36712/DN-5572-1982.pdf",
+        "sha256_arquivo": "34b7e5bbc8881d48aa4bc8de044fe9d4da48ce72d1684628d0cbcba2a4bf5eaa",
+        "regra": "scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)",
+        "detectado_por": "camada de OCR do PDF, conferida por scripts/estados/se.py, 2026-12-07",
+        "trecho": {
+          "medidas": {
+            "letras_soltas": 0.194,
+            "palavras_conhecidas": 0.886,
+            "sinais_da_camada": [],
+            "sinais_do_vision": [
+              "número",
+              "data",
+              "ementa"
+            ],
+            "titulos_corrigidos": 2
+          }
+        }
+      }
+    },
+    {
       "path": "estaduais/SE/decretos/1985/dec-7208-1985-id34613.md",
       "sha256_md": "7b5df104054e97536d823b77767f06c71e18afc755f620debcc86fb9b7cf9922",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/7208",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/34613/DN-7208-1985.pdf",
         "sha256_arquivo": "69e231ceff3cfa1c33a57c33abdea51b71cbb6ea5392291c77420c9dd2f93a6b",
@@ -1259,7 +1460,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/7678-A",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/33932/DN-7678A-1986.pdf",
         "sha256_arquivo": "fe824adc5726f74ec04a7caff0d3a1868238edc3791d29318e6108afef753bfe",
@@ -1289,7 +1490,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/10731",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/29659/DN-10731-1989_ocred.pdf",
         "sha256_arquivo": "ba8231f66ba2e9f71e685ebe1c95a0d98b78e0af2aa44152c2d76fea9e2ffe28",
@@ -1319,7 +1520,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/13630",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/351/MDQvMDUvMTk5M18xMy42MzA%3D.pdf",
         "sha256_arquivo": "56c63eaa23648b6f17a8c0316e883e1a728434ae36a27ec7ac944cd48d922765",
@@ -1349,7 +1550,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/15438",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16790/MDIvMDgvMTk5NV8xNS40Mzg%3D.pdf",
         "sha256_arquivo": "bb07e43c09452d3c38bdf8d2681ea7b4aeabfac084ea55db01e2a81928fed57c",
@@ -1378,7 +1579,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/16666",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/23429/MjEvMDgvMTk5N18xNi42NjY%3D.pdf",
         "sha256_arquivo": "cdf0b06f7e88012b6b534ba3191913c340b0f228b913b257b3da385107dfc3ae",
@@ -1408,7 +1609,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/19921",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16656/MTMvMDgvMjAwMV8xOS45MjE%3D.pdf",
         "sha256_arquivo": "c711db6057c268918f5ad877d0bc21e8cc0d06435baf1992938987999ebb2a4c",
@@ -1438,7 +1639,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/22122",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/7109/MjUvMDgvMjAwM18yMi4xMjI%3D.pdf",
         "sha256_arquivo": "17b8853fd3971a125847d38b0e4da0169c7bf5b5e302664ce0272353f82d6fa0",
@@ -1467,7 +1668,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/22868",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/16536/MjcvMDcvMjAwNF8yMi44Njg%3D.pdf",
         "sha256_arquivo": "d34ed729a544cb068a91e467398b7dacf96aff22646c17d0a5d8a077b9399b36",
@@ -1496,7 +1697,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/23901",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/21501/MjEvMDcvMjAwNl8yMy45MDE%3D.pdf",
         "sha256_arquivo": "bac7777d06b4930f1536992a519dcdd2e71cfe52b0e69b183b24ba9193bc24c1",
@@ -1525,7 +1726,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/25411",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/18684/MTAvMDcvMjAwOF8yNS40MTE%3D.pdf",
         "sha256_arquivo": "5739a6cca2ed8ecb4364eb5f86aa5fbc0dbb3057f19696775188279d56a65e8a",
@@ -1554,7 +1755,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/26007%2FA",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6049/MjAvMDMvMjAwOV8yNi4wMDcvQQ%3D%3D.pdf",
         "sha256_arquivo": "3b3fb7411c73168ee489eb4a80606bfd9b754e3d4b776658d7b88121f9c790c6",
@@ -1584,7 +1785,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/27960",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/6439/MjIvMDcvMjAxMV8yNy45NjA%3D.pdf",
         "sha256_arquivo": "619946b7204787dba44b168e05a262a600da91396069872ae7d9b3194cb1857f",
@@ -1612,7 +1813,7 @@
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {
         "manifesto": "estaduais/SE/_ocr_sem_revisao.jsonl",
-        "sha256_manifesto": "e1c2187c5ec39f6279e0eb2431d406793fbac10d02dd60b1a3a5c9bef9c7ddec",
+        "sha256_manifesto": "d22c4ef84633e30f5a82eab468d3e423515f87fb26c18913fa36e2a174cfad01",
         "fonte": "https://legislacao.se.gov.br/decreto-numerado/29343",
         "arquivo": "https://api.staging.pge.se.gov.br/minio/legisonprd/uploads/atos/4575/MTYvMDcvMjAxM18yOS4zNDM%3D.pdf",
         "sha256_arquivo": "b4f443e3b52eb0640d32b0e1402e29bd489de881c3ef41d7e3662d496c3afe66",
