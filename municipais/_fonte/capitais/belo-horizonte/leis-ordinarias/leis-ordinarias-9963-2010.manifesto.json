@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9963",
+  "data": "2010-08-25",
+  "data_publicacao": "2010-08-26",
+  "titulo": "Lei nº 9.963, de 25 de agosto de 2010",
+  "slug": "leis-ordinarias-9963-2010",
+  "arquivo_sil": "lei9963.doc",
+  "ementa_sil": "Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual - LOA - de 2011 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9963/2010",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762aa560e7012ab3935e620340",
+  "sil_id_doc_da_norma": "2c907f762aa560e7012ab3935e620340",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2010/leis-ordinarias-9963-2010.md",
+  "sha256": "801ce38b6fc4c56037c25f707a0cbdf2b838cc9a4d941c6758b481e5a20370c0",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9963-2010.doc",
+  "sha256_fonte": "f0750a5ceffd26b6cb413692f445ce82f579ce5db393b4f60afa455224bf087a",
+  "sha256_corpo": "42167f61a41537d486e23b7bb140c5ce86c0afc56134c573e474b0b2434e62c5",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T08:39:27.056482",
+  "anexos": [
+    {
+      "nome": "lei9963-Anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f762aa560e7012ab4008b160346",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762aa560e7012ab4008b160346",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9963-anexo.pdf",
+      "sha256_fonte": "98d9044ebb08527c0f3d2597bdbfde8e06f0e9737709627bcd1a0e932e01d352",
+      "bytes": 2186666
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

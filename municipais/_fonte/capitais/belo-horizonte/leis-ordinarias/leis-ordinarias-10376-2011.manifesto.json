@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10376",
+  "data": "2011-12-30",
+  "data_publicacao": "2011-12-31",
+  "titulo": "Lei nº 10.376, de 30 de dezembro de 2011",
+  "slug": "leis-ordinarias-10376-2011",
+  "arquivo_sil": "lei10376.doc",
+  "ementa_sil": "Dispõe sobre a revisão do Plano Plurianual de Ação Governamental - PPAG 2010-2013, para os exercícios de 2012 e 2013.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10376/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763432218501349f66757d043c",
+  "sil_id_doc_da_norma": "2c907f763432218501349f66757d043c",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2011/leis-ordinarias-10376-2011.md",
+  "sha256": "5903211a21c971989b6bd8e4942a137096c949da060a6b37a2fcbe2343f52dba",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10376-2011.doc",
+  "sha256_fonte": "df08c7682124b7d362c76e7288e085d5fe3cafa561b27393fb0e5bbe10dc649b",
+  "sha256_corpo": "3a6e151328c56e2ddff0aba360e734809985ddd906f3252cebd9131b8c0c2ceb",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:30:26.024749",
+  "anexos": [
+    {
+      "nome": "PPAG_Revisao_completo 2012.pdf",
+      "sil_id_doc_da_norma": "2c907f76353a65ca01357c6c704c00fd",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76353a65ca01357c6c704c00fd",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/ppag-revisao-completo-2012.pdf",
+      "sha256_fonte": "e3472a2c1998bcc73cc6264f6c02a7abf52e4aa982894c16e5756fdf8bc555ac",
+      "bytes": 1787230
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
