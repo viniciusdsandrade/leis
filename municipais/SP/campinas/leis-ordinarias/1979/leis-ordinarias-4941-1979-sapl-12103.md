@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12103"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12103/12103_texto_integral.pdf"
 sha256_fonte: "93b36b1fa611db4439ef8650a3c1d065a0d45f70b1ded557361ea340400d5a82"
-sha256_texto: "7c21804f368f8358ad043420851cba5b6440d1b2025b5807d02c7b1de4984d9c"
+sha256_texto: "ba694b57eb974d689a2bbbef51817f269850523b0e61c1f66612f00c10675d1e"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,13 +41,9 @@ total de 90,00m², avaliada em Cr$ 28.620,00 (vinte e oito mil, seiscentos e vin
 
 **Artigo 5º** ­ Será instituída servidão de viela sanitária a favor da Sociedade de Abastecimento de Água e Saneamento S/A – SANASA­CAMPINAS –, sobre os seguintes trechos das faixas descritas nos itens I e II do artigo 1º, respectivamente:
 
-a) – “Medindo 30,00m de comprimento, 3,00m de largura, 90,00m² de área,
+a) – “Medindo 30,00m de comprimento, 3,00m de largura, 90,00m² de área, localizado na passagem de pedestres da quadra 05, do loteamento Jardim do Lago, quarteirão nº 2933, situado entre os lotes 10 e 11 com escoamento pela Avenida Mirandópolis”.
 
-do Lago, quarteirão nº 2933, situado entre os lotes 10 e 11 com escoamento pela Avenida Mirandópolis”.
-
-b) – “Medindo 30,00m de comprimento, 3,00m de largura, 90,00m² de área,
-
-do Lago, quarteirão nº 2933, situado entre os lotes 31 e 32 com escoamento pela Avenida Artur Leite de Barros Júnior”. Artigo 6º ­ As despesas decorrentes das vendas autorizadas por esta lei ficarão a cargo dos compradores.
+b) – “Medindo 30,00m de comprimento, 3,00m de largura, 90,00m² de área, localizado na passagem de pedestres da quadra 05, do loteamento Jardim do Lago, quarteirão nº 2933, situado entre os lotes 31 e 32 com escoamento pela Avenida Artur Leite de Barros Júnior”. Artigo 6º ­ As despesas decorrentes das vendas autorizadas por esta lei ficarão a cargo dos compradores.
 
 **Artigo 7º** ­ O produto da venda das faixas que trata a presente lei, será revertida ao Fundo Especial para pagamento de indenização a expropriados, criado pela Lei nº 4851 de 15 de dezembro de 1978, regulamentada pelo Decreto nº 5634 de 22 de fevereiro de 1979.
 

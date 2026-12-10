@@ -52,5 +52,3 @@ baixado_em: 2026-10-13
 **Governador do Estado do Acre, em exercício**
 
 ‘
-
-PAGE \\\*ARABIC 2

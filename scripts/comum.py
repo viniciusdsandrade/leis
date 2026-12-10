@@ -480,6 +480,12 @@ INICIO_CAMPO_WORD, SEPARADOR_CAMPO_WORD, FIM_CAMPO_WORD = "\x13", "\x14", "\x15"
 # a instrução de campo é procurada na saída do textutil com estas letras de contexto de cada lado, até esta distância
 # (em letras) do lugar que a ordem do documento dá a ela
 _CONTEXTO_CAMPO, _FOLGA_CAMPO = 12, 300
+# Onde o FIB começa a dar o tamanho, em caracteres, de cada parte do documento: texto principal, notas de rodapé,
+# cabeçalhos e rodapés, macros, comentários, notas de fim, caixas de texto e caixas de texto dos cabeçalhos, nessa
+# ordem (FibRgLw97.ccpText no Word 97 em diante; no FIB do Word 6 e 95, que não tem csw nem cslw, o mesmo ccpText vem
+# antes).
+_CCP_WORD_97, _CCP_WORD_6 = 0x4C, 0x34
+_PARTE_CAIXAS_DE_TEXTO = 6
 
 
 def _fluxos_do_word(bruto):
@@ -557,10 +563,12 @@ def _fluxos_do_word(bruto):
         return None
 
 
-def texto_do_word(bruto):
+def texto_do_word(bruto, parte=0):
     """(texto, None) do documento principal do .doc do Word 97 em diante, lido do binário (FIB e tabela de peças do
     MS-DOC), com os caracteres de controle do Word, entre eles as marcas de campo; (None, motivo) quando não dá para
-    lê-lo: OLE que não é do Word, Word 6 ou 95, documento criptografado ou estrutura que não fecha."""
+    lê-lo: OLE que não é do Word, Word 6 ou 95, documento criptografado ou estrutura que não fecha. `parte` escolhe
+    outra parte do documento, na ordem em que o FIB dá o tamanho de cada uma (_CCP_WORD_97): 6 é o texto das caixas
+    de texto."""
     fluxos = _fluxos_do_word(bruto)
     if fluxos is None:
         return None, "OLE sem o fluxo WordDocument legível"
@@ -575,7 +583,8 @@ def texto_do_word(bruto):
         tabela = fluxos.get("1Table" if opcoes & 0x0200 else "0Table")
         if tabela is None:
             return None, "sem o fluxo de tabela do Word"
-        cslw, ccp_text = struct.unpack_from("<H", wd, 0x3E)[0], struct.unpack_from("<I", wd, 0x4C)[0]
+        cslw, ccps = struct.unpack_from("<H", wd, 0x3E)[0], struct.unpack_from("<8I", wd, _CCP_WORD_97)
+        de, ccp_text = sum(ccps[:parte]), ccps[parte]
         rg = 0x40 + cslw * 4
         if struct.unpack_from("<H", wd, rg)[0] < 34:
             return None, "FIB sem a posição da tabela de peças"
@@ -590,15 +599,16 @@ def texto_do_word(bruto):
         cps = struct.unpack_from(f"<{n + 1}I", pecas)
         partes = []
         for k in range(n):
-            if cps[k] >= ccp_text:
+            if cps[k] >= de + ccp_text:
                 break
-            qtd = min(cps[k + 1], ccp_text) - cps[k]
+            pulo = max(de - cps[k], 0)
+            qtd = max(min(cps[k + 1], de + ccp_text) - cps[k] - pulo, 0)
             fc = struct.unpack_from("<I", pecas, 4 * (n + 1) + 8 * k + 2)[0]
             if fc & 0x40000000:  # comprimido: um byte por caractere
-                inicio = (fc & 0x3FFFFFFF) // 2
+                inicio = (fc & 0x3FFFFFFF) // 2 + pulo
                 partes.append("".join(_ANSI_WORD[b] for b in wd[inicio:inicio + qtd]))
             else:
-                inicio = fc & 0x3FFFFFFF
+                inicio = (fc & 0x3FFFFFFF) + 2 * pulo
                 partes.append(wd[inicio:inicio + 2 * qtd].decode("utf-16-le", "surrogatepass"))
         texto = "".join(partes)
     except (struct.error, IndexError, UnicodeDecodeError):
@@ -712,8 +722,9 @@ def sem_instrucoes_de_campo(html, txt, texto):
     ordem do documento dá a ela; sem o contexto de um lado, ou dos dois, quando ele não bate (o símbolo do Word sai
     como o caractere dele). A instrução que a saída não traz, com o contexto de um lado encostado no do outro, fica de
     fora. Sai só o texto da instrução: as tags ficam, e o resultado também, que é o que o Word mostra (a imagem de
-    EMBED e de INCLUDEPICTURE o textutil não traz). Os campos de cabeçalho e rodapé, que o textutil põe depois do
-    texto, ficam como estão (sem_campo_pagina_word)."""
+    EMBED e de INCLUDEPICTURE o textutil não traz; aqui só chega a do timbre, porque a do texto do ato retém o
+    documento antes, em motivo_retencao_word). Os campos de cabeçalho e rodapé, que o textutil põe depois do texto,
+    ficam como estão (sem_campo_pagina_word)."""
     faixas = faixas_de_instrucao(texto)
     if not faixas:
         return html, txt, None
@@ -738,10 +749,249 @@ def sem_instrucoes_de_campo(html, txt, texto):
     return saidas[0], saidas[1], None
 
 
-# Onde o FIB começa a dar o tamanho, em caracteres, de cada parte do documento: texto principal, notas de rodapé,
-# cabeçalhos e rodapés, macros, comentários e notas de fim, nessa ordem (FibRgLw97.ccpText no Word 97 em diante; no
-# FIB do Word 6 e 95, que não tem csw nem cslw, o mesmo ccpText vem antes).
-_CCP_WORD_97, _CCP_WORD_6 = 0x4C, 0x34
+# No texto do Word, a imagem ou o objeto em linha (a figura colada, a planilha e a equação embutidas) e o objeto
+# desenhado, ancorado ao parágrafo (a figura solta, a caixa de texto, o grupo de formas, o traço). Dentro da instrução
+# de campo, o primeiro é o dado do hyperlink ou do campo de formulário, e não conta.
+IMAGEM_EM_LINHA_WORD, DESENHO_WORD = "\x01", "\x08"
+# Os campos de objeto: o embutido (EMBED Excel.Sheet.8, EMBED Equation.3), a imagem vinculada, o desenho e a ligação
+# com outro arquivo; e os que só existem na instrução, que sai com as demais: a fórmula (EQ) e o símbolo (SYMBOL)
+CAMPO_DE_OBJETO_WORD = re.compile(r"\s*(EMBED|INCLUDEPICTURE|SHAPE|LINK|DDE|DDEAUTO|IMPORT|EQ|SYMBOL)\b\s*([\w.]*)", re.I)
+# O título do ato no .doc: a epígrafe ou o nome do diploma ("LEI ORGÂNICA DO MUNICÍPIO"). Antes dele vem o timbre, com
+# o brasão e o nome do órgão
+TITULO_DE_ATO = re.compile(
+    r"(?:LEI|DECRETO|RESOLU[ÇC][ÃA]O|PORTARIA|EMENDA|ATO|DELIBERA[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|CONSTITUI[ÇC][ÃA]O|"
+    r"REGIMENTO|C[ÓO]DIGO|ESTATUTO|MEDIDA PROVIS[ÓO]RIA)\b", re.I)
+_BRANCOS_E_MARCAS_WORD = "".join(map(chr, range(0x21))) + "\xa0"
+# o timbre cabe nestas letras: o nome do ente e o do órgão e, nas leis promulgadas pela Assembleia, a fórmula de
+# promulgação que vem antes da epígrafe
+_LETRAS_DO_TIMBRE = 300
+# O fecho do ato: o local e a data ("PALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 12 de dezembro de 2017") e, depois, o
+# nome de quem assina e o cargo. A imagem entre os dois é a assinatura escaneada
+_DATA_DO_FECHO = re.compile(r"\b\d{1,2}\s*[º°o]?\s*de\s+(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|"
+                            r"setembro|outubro|novembro|dezembro)\s+de\s+\d{4}", re.I)
+_CARGO_DE_QUEM_ASSINA = re.compile(r"(?:Governador|Governadora|Prefeit[oa]|Presidente|Vice-|Secret[áa]ri[oa]|"
+                                   r"Deputad[oa]|Vereador[a]?)\b", re.I)
+_FIM_DE_PARAGRAFO_WORD = "[\r\x07\x0b\x0c]"
+# No OfficeArt (MS-ODRAW) do fluxo de tabela: o registro de cada forma, o da identidade dela e os das propriedades;
+# e as propriedades que dizem o que a forma traz: o texto (lTxid), a imagem (pib) e a imagem de preenchimento
+_ODRAW_DESENHOS, _ODRAW_DESENHO, _ODRAW_FORMA, _ODRAW_IDENTIDADE = 0xF000, 0xF002, 0xF004, 0xF00A
+_ODRAW_PROPRIEDADES = (0xF00B, 0xF121, 0xF122)
+_ODRAW_TEXTO, _ODRAW_IMAGEM, _ODRAW_PREENCHIMENTO = 0x0080, 0x0104, 0x0186
+# no FIB, os pares (posição, tamanho) das âncoras dos objetos desenhados do texto principal (PlcSpaMom) e do OfficeArt
+_PAR_ANCORAS_WORD, _PAR_OFFICEART_WORD = 40, 50
+
+
+def _no_fecho(visivel, i):
+    """A imagem na posição i do texto do Word fica entre o local e a data do fecho e o nome de quem assina: o
+    parágrafo com letra antes dela traz a data, e o seguinte é um nome, sem algarismo, com o cargo nele ou logo
+    depois."""
+    def com_letra(trecho):
+        return [p for p in (re.sub(f"[{_BRANCOS_E_MARCAS_WORD}]+", " ", parte).strip()
+                            for parte in re.split(_FIM_DE_PARAGRAFO_WORD, trecho)) if p]
+    antes, depois = com_letra(visivel[max(0, i - 2000):i]), com_letra(visivel[i + 1:i + 2000])
+    if not antes or not depois or not _DATA_DO_FECHO.search(antes[-1]):
+        return False
+    nome = depois[0]
+    if len(nome) > 80 or re.search(r"\d", nome) or re.match(r"(?:Art|ANEXO|TABELA|QUADRO)\b", nome, re.I):
+        return False
+    return bool(_CARGO_DE_QUEM_ASSINA.search(nome) or len(depois) > 1 and _CARGO_DE_QUEM_ASSINA.match(depois[1]))
+
+
+def _registros_officeart(dados, inicio, fim):
+    """(versão, instância, tipo, início e fim do conteúdo) de cada registro do OfficeArt no intervalo."""
+    while inicio + 8 <= fim:
+        cabeca, tipo, tamanho = struct.unpack_from("<HHI", dados, inicio)
+        yield cabeca & 0xF, cabeca >> 4, tipo, inicio + 8, min(fim, inicio + 8 + tamanho)
+        inicio += 8 + tamanho
+
+
+def _formas_officeart(dados, inicio, fim, formas):
+    """Põe em `formas` {id da forma: tipo} das formas do intervalo, com as de dentro dos grupos. O tipo é "grupo" (o
+    desenho de várias formas), "figura" (a forma com imagem, ou preenchida com uma), "texto" (a caixa de texto e a
+    forma com texto) ou "traço" (a linha, o retângulo e as demais formas sem imagem nem texto)."""
+    for versao, _, tipo, a, z in _registros_officeart(dados, inicio, fim):
+        if tipo == _ODRAW_FORMA:
+            spid, grupo, propriedades = None, False, {}
+            for _, instancia, t, a2, z2 in _registros_officeart(dados, a, z):
+                if t == _ODRAW_IDENTIDADE and z2 - a2 >= 8:
+                    spid, opcoes = struct.unpack_from("<II", dados, a2)
+                    grupo = bool(opcoes & 1)
+                elif t in _ODRAW_PROPRIEDADES:
+                    for k in range(min(instancia, (z2 - a2) // 6)):
+                        opid, valor = struct.unpack_from("<HI", dados, a2 + 6 * k)
+                        propriedades[opid & 0x3FFF] = valor
+            if spid is not None:
+                formas[spid] = ("grupo" if grupo
+                                else "figura" if propriedades.get(_ODRAW_IMAGEM) or propriedades.get(_ODRAW_PREENCHIMENTO)
+                                else "texto" if propriedades.get(_ODRAW_TEXTO) else "traço")
+        elif versao == 0xF:  # o registro que contém outros
+            _formas_officeart(dados, a, z, formas)
+
+
+def _desenhos_do_word(fluxos):
+    """{posição no texto principal, em caracteres do Word: tipo} dos objetos desenhados do .doc: as âncoras do
+    PlcSpaMom, cada uma com o tipo que _formas_officeart dá à forma dela, ou None quando o OfficeArt não a traz. Vazio
+    quando o documento não tem objeto desenhado ou a estrutura não fecha."""
+    try:
+        wd = fluxos["WordDocument"]
+        tabela = fluxos["1Table" if struct.unpack_from("<H", wd, 0x0A)[0] & 0x0200 else "0Table"]
+        rg = 0x40 + struct.unpack_from("<H", wd, 0x3E)[0] * 4
+        pares = struct.unpack_from("<H", wd, rg)[0]
+        if pares <= _PAR_ANCORAS_WORD:
+            return {}
+        fc, lcb = struct.unpack_from("<II", wd, rg + 2 + 8 * _PAR_ANCORAS_WORD)
+        n = (lcb - 4) // 30 if lcb >= 34 else 0  # n + 1 posições e n âncoras de 26 bytes, que começam pelo id da forma
+        cps = struct.unpack_from(f"<{n + 1}I", tabela, fc) if n else ()
+        ids = [struct.unpack_from("<I", tabela, fc + 4 * (n + 1) + 26 * k)[0] for k in range(n)]
+        formas = {}
+        if n and pares > _PAR_OFFICEART_WORD:
+            fc, lcb = struct.unpack_from("<II", wd, rg + 2 + 8 * _PAR_OFFICEART_WORD)
+            dados = tabela[fc:fc + lcb]
+            # o que vale para o documento inteiro e, cada um depois de um byte que diz se é do texto principal ou dos
+            # cabeçalhos, os desenhos
+            primeiro = next(_registros_officeart(dados, 0, len(dados)), None)
+            i = primeiro[4] if primeiro and primeiro[2] == _ODRAW_DESENHOS else len(dados)
+            while i + 9 <= len(dados):
+                _, _, tipo, a, z = next(_registros_officeart(dados, i + 1, len(dados)))
+                if tipo != _ODRAW_DESENHO:
+                    break
+                _formas_officeart(dados, a, z, formas)
+                i = z
+        return {cp: formas.get(spid) for cp, spid in zip(cps, ids)}
+    except (struct.error, KeyError, IndexError, RecursionError):
+        return {}
+
+
+def _fora_do_timbre(visivel):
+    """A função que diz se a posição i do texto do Word (com as marcas de imagem no lugar) fica depois do timbre: do
+    título do ato (TITULO_DE_ATO) em diante, fora das primeiras _LETRAS_DO_TIMBRE letras e fora do timbre que volta
+    no meio do documento. No documento sem título, toda posição conta."""
+    def comparavel(trecho):
+        return re.sub(f"[{_BRANCOS_E_MARCAS_WORD}]+", " ", trecho).strip().casefold()
+
+    titulo, timbre, posicao = None, "", 0
+    for trecho in re.split("([\r\x07\x0b\x0c])", visivel):
+        primeira_letra = len(trecho) - len(trecho.lstrip(_BRANCOS_E_MARCAS_WORD))
+        if TITULO_DE_ATO.match(trecho, primeira_letra):
+            titulo = posicao + primeira_letra
+            break
+        timbre = timbre or comparavel(trecho)
+        posicao += len(trecho)
+    fim_do_timbre = titulo
+    for k, letra in enumerate(re.finditer(r"[^\W_]", visivel[:titulo or 0])):
+        if k == _LETRAS_DO_TIMBRE:
+            fim_do_timbre = letra.start()
+            break
+
+    def conta(i):
+        if titulo is None:
+            return True
+        return i >= fim_do_timbre and not (
+            len(timbre) >= 10 and comparavel(visivel[i:i + 600 + len(timbre)]).startswith(timbre))
+
+    return conta
+
+
+def _motivo_imagem_word(bruto, fluxos):
+    """O motivo para reter o .doc do Word 97 em diante cujo texto principal mostra, do título do ato em diante, o
+    que o textutil não traz, ou None.
+
+    O textutil não traz a imagem nem o objeto embutido: a tabela de despesa da Lei 1.470/2002 do Acre é uma planilha
+    do Excel, as tabelas da Lei 11.130/2018 de Belo Horizonte são imagens e as fórmulas dela são objetos do editor
+    de equações. O texto sai sem eles e sem marca do lugar. Contam a imagem ou o objeto em linha
+    (IMAGEM_EM_LINHA_WORD), o campo de objeto (CAMPO_DE_OBJETO_WORD) e o objeto desenhado (DESENHO_WORD) que é figura
+    ou grupo de formas, ou que o OfficeArt não descreve. O traço (a linha, o retângulo) é enfeite, e passa. A caixa de
+    texto retém por outro motivo: o textutil traz o texto dela, mas no fim do documento, fora do lugar.
+
+    O que vem antes do título do ato (TITULO_DE_ATO), nas primeiras _LETRAS_DO_TIMBRE letras do documento, é timbre:
+    o brasão e o logotipo passam. Passa também o brasão que volta no meio do documento, à frente da primeira linha do
+    timbre: as leis de Alagoas repetem "ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR", com o brasão, na folha do anexo.
+    No documento sem título (o arquivo só com o anexo), tudo conta. O documento cujo texto não se lê do binário passa,
+    como antes.
+
+    Passa também a assinatura escaneada: a imagem em linha ou a figura ancorada entre o local e a data do fecho e o
+    nome de quem assina (_no_fecho), como nas leis de Alagoas de 2017 a 2021, assinadas pelo governador na folha. O
+    grupo de formas, o objeto embutido e a imagem depois do cargo contam."""
+    texto, _ = texto_do_word(bruto)
+    if texto is None:
+        return None
+    # o texto sem as instruções de campo, com as posições no lugar
+    visivel, fim_anterior = [], 0
+    for inicio, fim in faixas_de_instrucao(texto):
+        visivel += [texto[fim_anterior:inicio + 1], "\0" * (fim - inicio - 1)]
+        fim_anterior = fim
+    visivel = "".join(visivel) + texto[fim_anterior:]
+
+    conta = _fora_do_timbre(visivel)
+
+    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
+    campos = set()
+    for m in re.finditer("\x13([^\x13\x14\x15]*)", texto):
+        campo = CAMPO_DE_OBJETO_WORD.match(re.sub(r"[\x00-\x1f]", " ", m.group(1)))
+        if campo and conta(m.start()):
+            campos.add(" ".join(parte for parte in (campo.group(1).upper(), campo.group(2)) if parte))
+    desenhos = _desenhos_do_word(fluxos)
+    # a posição do Word conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
+    fora_do_plano = [m.start() for m in re.finditer("[\U00010000-\U0010ffff]", texto)]
+    tipos = collections.Counter(tipo for tipo, i in (
+        (desenhos.get(m.start() + bisect.bisect_left(fora_do_plano, m.start())), m.start())
+        for m in re.finditer(DESENHO_WORD, visivel) if conta(m.start()))
+        if not (tipo == "figura" and _no_fecho(visivel, i)))
+    achados = [f"{quantos} {nome}" for quantos, nome in (
+        (em_linha, "em linha"), (tipos["figura"], "em figura ancorada"), (tipos["grupo"], "em grupo de formas"),
+        (tipos[None], "em desenho que o arquivo não descreve")) if quantos]
+    if achados or campos:
+        return ("imagem ou objeto do Word que o textutil não traz ("
+                + "; ".join(parte for parte in (", ".join(achados), ", ".join(sorted(campos))) if parte)
+                + "); conferir o documento")
+    if tipos["texto"]:
+        caixas, _ = texto_do_word(bruto, _PARTE_CAIXAS_DE_TEXTO)
+        if caixas is None or re.search(r"[^\W_]", caixas):
+            return "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+    return None
+
+
+# no document.xml do .docx: o parágrafo, o texto, a quebra e o que o textutil não traz (a imagem, o objeto)
+_PECA_DOCX = re.compile(r"<w:p\b[^>]*/>|</w:p>|<w:t(?:\s[^>]*)?>([^<]*)</w:t>|<w:(?:tab|br|cr)\b[^>]*/>|"
+                        r"<w:(drawing|pict|object)\b.*?</w:\2>", re.S)
+
+
+def motivo_retencao_docx(bruto):
+    """O motivo para reter o .docx cujo texto do ato mostra imagem ou objeto, que o textutil não traz, ou None.
+
+    É a regra do .doc (_motivo_imagem_word), lida do document.xml. Contam a figura (a:blip, v:imagedata), o gráfico, o
+    diagrama e o objeto embutido (w:object). A forma sem imagem e a caixa de texto passam: o textutil traz o texto
+    dela. Passam o timbre, antes do título do ato (_fora_do_timbre), e a assinatura escaneada no fecho
+    (_no_fecho): no Anexo Único da Lei 9.431/2024 de Alagoas e no anexo da Lei Complementar 621/2009 de Porto
+    Alegre, a tabela e o mapa são imagens, e o texto saía sem eles."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(bruto)) as z:
+            xml = z.read("word/document.xml").decode("utf-8", "replace")
+    except (zipfile.BadZipFile, KeyError, OSError):
+        return None
+    partes = []
+    for m in _PECA_DOCX.finditer(xml):
+        peca = m.group(0)
+        if m.group(1) is not None:
+            partes.append(_html.unescape(m.group(1)))
+        elif m.group(2):
+            if m.group(2) == "object" or re.search(r"<a:blip\b|<v:imagedata\b|<c:chart\b|<dgm:relIds\b", peca):
+                partes.append(IMAGEM_EM_LINHA_WORD)
+            else:
+                # a forma e a caixa de texto: o textutil traz o texto que houver nela
+                partes.append(" ".join(_html.unescape(x) for x in re.findall(r"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", peca)))
+        elif peca.startswith("<w:t"):
+            partes.append(" ")
+        else:
+            partes.append("\r")
+    visivel = "".join(partes)
+    conta = _fora_do_timbre(visivel)
+    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
+    if em_linha:
+        return f"imagem ou objeto do Word que o textutil não traz ({em_linha} no .docx); conferir o documento"
+    return None
 
 
 def motivo_retencao_word(bruto):
@@ -749,7 +999,8 @@ def motivo_retencao_word(bruto):
     texto os comentários de revisão ("Verificar a constitucionalidade desse limite.", no fim da Lei Complementar
     154/2005 do Acre) e não traz as notas de rodapé e de fim do Word 6 e 95 (as do Código Tributário de Porto Alegre
     dizem que lei deu a redação de cada artigo e que dispositivo tem a aplicação suspensa). O tamanho de cada parte
-    vem do FIB; o OLE que não é do Word passa."""
+    vem do FIB; o OLE que não é do Word passa. Do Word 97 em diante, retém também a imagem, o objeto embutido e a
+    caixa de texto que o texto do ato mostra (_motivo_imagem_word)."""
     fluxos = _fluxos_do_word(bruto)
     wd = fluxos["WordDocument"] if fluxos else b""
     # a assinatura do FIB: 0xA5EC no Word 97 em diante (e em parte do Word 6), 0xA5DC no Word 6 e 95
@@ -761,14 +1012,15 @@ def motivo_retencao_word(bruto):
         return "comentários de revisão do Word, que o textutil põe no texto; conferir o documento"
     if not word_97 and (notas > 0 or notas_de_fim > 0):
         return "notas de rodapé ou de fim do Word 6 ou 95, que o textutil não traz; conferir o documento"
-    return None
+    return _motivo_imagem_word(bruto, fluxos) if word_97 else None
 
 
 def html_do_doc_word(src):
     """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo) e
     com as células de tabela coladas separadas (separar_celulas_word). O .doc que não se lê do binário (Word 6 ou 95,
     criptografado) e o OLE que não é do Word passam sem a retirada das instruções. O .doc com comentários de revisão,
-    ou com notas no Word 6 ou 95, fica retido antes do textutil (motivo_retencao_word)."""
+    com notas no Word 6 ou 95, ou com imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do
+    textutil (motivo_retencao_word)."""
     with open(src, "rb") as f:
         bruto = f.read()
     motivo = motivo_retencao_word(bruto)
@@ -789,7 +1041,8 @@ def extrair_texto(bruto, url="", content_type=""):
 
     O .doc do Word passa por html_do_doc_word, que tira as instruções de campo e separa as células de tabela que o
     HTML do textutil cola; quando não faz isso com segurança, ou quando o textutil não daria o documento como o
-    Word o mostra (comentários de revisão; notas no Word 6 e 95), levanta DocWordRetido."""
+    Word o mostra (comentários de revisão; notas no Word 6 e 95; imagem, objeto embutido e caixa de texto no texto do
+    ato), levanta DocWordRetido."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]
@@ -811,6 +1064,9 @@ def extrair_texto(bruto, url="", content_type=""):
                     if motivo:
                         raise DocWordRetido(motivo)
                     return html, None
+                motivo = motivo_retencao_docx(bruto) if bruto[:2] == b"PK" else None
+                if motivo:
+                    raise DocWordRetido(motivo)
                 r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
                 return r.stdout.decode("utf-8", "replace"), None
             return None, texto_office_sem_textutil(bruto, src, ext)
@@ -832,37 +1088,114 @@ EPIGRAFE_LINHA = re.compile(
 NUMERO_SO = re.compile(r"(?:R\$ ?)?\d[\d.,]*")
 
 
+# fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
+FIO_DECORATIVO = re.compile(r"_{5,}|[-–—=]{8,}")
+# Linha que nunca é cabeçalho nem rodapé, por mais que se repita na borda das páginas: o começo do dispositivo, as
+# reticências de emenda ("Art. 20. ....", a linha só de pontos) e o "(NR)" que fecha o texto alterado. Na lei que
+# altera outra, a linha só de pontos e o "...” (NR)" caem na borda de quase toda página
+LINHA_DE_DISPOSITIVO = re.compile(r"^(?:Art|§)|\.{5,}|…{2,}|\(NR\)\W*$")
+# O local e data que fecham o ato ("Manaus, 10 de agosto de 2020.", "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de
+# novembro de 2021.", "Palácio Felipe Camarão, em Natal, 20 de janeiro de 2017."). Não são fecho o cabeçalho do diário,
+# que traz o dia da semana ("Manaus, segunda-feira, 10 de agosto de 2020"), nem a epígrafe ou a citação de outra norma,
+# que trazem número antes da data ("LEI Nº 10.680, DE 13 DE NOVEMBRO DE 2000")
+LOCAL_E_DATA = re.compile(
+    r"(?!.*(?i:-feira|s[áa]bado|domingo))[A-ZÀ-Ú][^,\d]{1,70}(?:, [^,\d]{1,40})?, (?i:em |aos )?\d{1,2}[º°]? "
+    r"(?i:de (?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de) "
+    r"\d{4}\W{0,3}")
+# o contador de página ("7", "Página 7 de 8", "7/8", "fls. 12", "- 7 -") não separa o cabeçalho da ponta da página
+CONTADOR_DE_PAGINA = re.compile(
+    r"(?:(?:p[áa]g(?:ina)?\.?:?|fls?\.?|folhas?) ?)?\d{1,4}(?: ?(?:de|/) ?\d{1,4})?|- ?\d{1,4} ?-", re.I)
+# nem a linha do timbre que traz o contador numa das pontas ("CÂMARA MUNICIPAL DE CAMPINAS 1/2", "ESTADO DO RIO GRANDE
+# DO NORTE 2"): o que sobra dela sem o contador se repete de página em página
+CONTADOR_NA_PONTA = re.compile(r"^\d{1,4}(?: ?/ ?\d{1,4})? +(?=\D)|(?<=\D) +(?:" + CONTADOR_DE_PAGINA.pattern + ")$", re.I)
+
+
+def cabecalhos_e_rodapes(paginas, topo=8, pe=5, manter_numeros=False):
+    """Posições (página, linha) das linhas de cabeçalho e de rodapé de `paginas` (uma lista de linhas por página).
+
+    O cabeçalho é o bloco colado ao topo da página, e o rodapé o bloco colado ao pé: até a ponta da página só pode
+    haver outra linha do bloco, contador de página, fio ou linha em branco. A linha entra no bloco quando se repete na
+    borda (as `topo` primeiras e as `pe` últimas linhas com texto) de mais da metade das páginas e está no bloco do
+    mesmo lado em mais da metade delas. Linha repetida na borda que não está colada à ponta é corpo: a lei que altera
+    outra repete "alterações posteriores, conforme segue:", e o PDF que traz o ato duas vezes (o texto compilado e o
+    fac-símile do diário) repete a ementa e os incisos, que caem no topo de uma página e no meio da outra.
+
+    Nunca são cabeçalho nem rodapé o dispositivo (LINHA_DE_DISPOSITIVO), o local e data que fecham o ato
+    (LOCAL_E_DATA) e, com `manter_numeros`, a linha só de número. No topo, o bloco acaba na epígrafe: abaixo dela vem
+    a ementa. No pé, o bloco que encosta no local e data é o das assinaturas, e a linha que só aparece em bloco assim
+    fica: o PDF que traz o ato duas vezes repete o fecho e as assinaturas no pé de duas páginas, e o rodapé de verdade
+    aparece também no pé das páginas sem o fecho, ou abaixo de assinaturas que não se repetem. A linha do timbre que
+    traz o contador de página (CONTADOR_NA_PONTA) não sai, porque muda de página em página, mas não interrompe o
+    bloco."""
+    normal = [[re.sub(r"\s+", " ", FIO_DECORATIVO.sub(" ", x).strip()) for x in p] for p in paginas]
+    indices = [[i for i, x in enumerate(p) if x.strip()] for p in paginas]
+    cheias = sum(1 for idx in indices if idx)
+    if cheias < 2:
+        return set()
+    bordas = [set(idx[:topo] + idx[-pe:]) for idx in indices]
+    freq = collections.Counter(
+        ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln)
+    repetidas = {ln for ln, c in freq.items() if c > cheias / 2 and not LINHA_DE_DISPOSITIVO.search(ln)
+                 and not LOCAL_E_DATA.fullmatch(ln) and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
+    sem_contador = collections.Counter(
+        ln for p, b in zip(normal, bordas)
+        for ln in {CONTADOR_NA_PONTA.sub("", p[i]) for i in b if CONTADOR_NA_PONTA.search(p[i])})
+    com_contador = {ln for ln, c in sem_contador.items() if c > cheias / 2 and not LINHA_DE_DISPOSITIVO.search(ln)}
+
+    def bloco(np, lado, candidatas):
+        """(linhas do bloco, se ele encosta no local e data) da ponta `lado` da página `np`."""
+        idx = indices[np]
+        dentro = []
+        for i in (idx[:topo] if lado == "topo" else idx[::-1][:pe]):
+            n = normal[np][i]
+            if n in candidatas:
+                dentro.append(i)
+                if lado == "topo" and EPIGRAFE_LINHA.match(n):
+                    break
+            elif LOCAL_E_DATA.fullmatch(n):
+                return dentro, lado == "pe"
+            elif CONTADOR_DE_PAGINA.fullmatch(n):
+                if manter_numeros and NUMERO_SO.fullmatch(n) and i not in (idx[0], idx[-1]):
+                    break
+            elif n and not (CONTADOR_NA_PONTA.search(n) and CONTADOR_NA_PONTA.sub("", n) in com_contador):
+                break
+        return dentro, False
+
+    achadas = set()
+    for lado in ("topo", "pe"):
+        candidatas = repetidas
+        while candidatas:
+            blocos = [bloco(np, lado, candidatas) for np in range(len(paginas))]
+            vezes = collections.Counter(ln for np, (b, _) in enumerate(blocos) for ln in {normal[np][i] for i in b})
+            longe_do_fecho = {normal[np][i] for np, (b, junto) in enumerate(blocos) if not junto for i in b}
+            firmes = {ln for ln in candidatas if vezes[ln] > cheias / 2 and ln in longe_do_fecho}
+            if firmes == candidatas:
+                achadas.update((np, i) for np, (b, _) in enumerate(blocos) for i in b)
+                break
+            candidatas = firmes
+    return achadas
+
+
 def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=False):
     """Reconstrói parágrafos de texto extraído de PDF e marca artigos/títulos.
 
-    Linha de borda que se repete em mais da metade das páginas é cabeçalho ou rodapé e sai. A epígrafe e as linhas que
-    casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:", "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco
-    Central, por exemplo) ficam na primeira vez em que aparecem. O número de até 3 algarismos sozinho na linha sai como
-    número de página. Com `manter_numeros`, a linha só de número (NUMERO_SO, o valor ou o código de uma célula de
-    tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai na primeira ou na última linha da página: no meio
-    dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603 / 28 / DE Dezembro DE 1990")."""
-    # cabeçalhos/rodapés: linhas nas bordas que se repetem em mais da metade das páginas
+    A linha de cabeçalho ou de rodapé (cabecalhos_e_rodapes: a que se repete, colada à ponta da página, em mais da
+    metade das páginas) sai. A epígrafe e as linhas que casam com `manter_primeira` (regex; os cabeçalhos "TÍTULO:",
+    "CAPÍTULO:" e "SEÇÃO:" das folhas de manual do Banco Central, por exemplo) ficam na primeira vez em que aparecem. O
+    número de até 3 algarismos sozinho na linha sai como número de página. Com `manter_numeros`, a linha só de número
+    (NUMERO_SO, o valor ou o código de uma célula de tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai
+    na primeira ou na última linha da página: no meio dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603
+    / 28 / DE Dezembro DE 1990")."""
     paginas = [p.split("\n") for p in texto.split("\f")]
-    cheias = [p for p in paginas if any(x.strip() for x in p)]
-    bordas, pontas = [], []
-    for p in paginas:
-        idx = [i for i, x in enumerate(p) if x.strip()]
-        bordas.append(set(idx[:topo] + idx[-pe:]))
-        pontas.append({idx[0], idx[-1]} if idx else set())
-    repetidas = set()
-    if len(cheias) >= 2:
-        freq = collections.Counter(
-            ln for p, b in zip(paginas, bordas) for ln in {re.sub(r"\s+", " ", p[i]).strip() for i in b} if ln
-        )
-        repetidas = {ln for ln, c in freq.items() if c > len(cheias) / 2 and not re.match(r"^(Art|§)", ln)
-                     and not (manter_numeros and NUMERO_SO.fullmatch(ln))}
-    # fios decorativos (____ ou ----); as reticências de emendas ("Art. 5º .....") ficam
+    correntes = cabecalhos_e_rodapes(paginas, topo, pe, manter_numeros)
     linhas, vistas = [], set()
-    for p, b, pt in zip(paginas, bordas, pontas):
+    for np, p in enumerate(paginas):
+        idx = [i for i, x in enumerate(p) if x.strip()]
+        pt = {idx[0], idx[-1]} if idx else set()
         for i, ln in enumerate(p):
-            ln = re.sub(r"_{5,}|[-–—=]{8,}", " ", ln).strip()
+            ln = FIO_DECORATIVO.sub(" ", ln).strip()
             n = re.sub(r"\s+", " ", ln)
-            if i in b and n in repetidas:
+            if (np, i) in correntes:
                 if (EPIGRAFE_LINHA.match(n) or (manter_primeira and manter_primeira.match(n))) and n not in vistas:
                     vistas.add(n)
                 else:
@@ -1182,10 +1515,70 @@ def pdf_escaneado(texto):
 CAMPO_PAGINA_WORD = re.compile(r"[^\n]{0,80}\bPAGE(?: \\*\*ARABIC)? \d+(?: de NUMPAGES \d+)?|PAGE")
 
 
-def sem_campo_pagina_word(corpo):
-    """Tira do fim o cabeçalho/rodapé do Word que a conversão anexa com o código de campo ("LM 4637 Página PAGE 32")."""
+# a instrução da imagem do timbre, que a conversão traz como parágrafo próprio ("EMBED Word.Picture.8")
+_SO_INSTRUCAO_DE_OBJETO = re.compile(r"(?:EMBED\s+[\w.]+\s*)+")
+
+
+def _chave_de_paragrafo(texto):
+    return re.sub(r"[\W_]+", "", texto).casefold()
+
+
+def _paragrafos_do_cabecalho_word(bruto):
+    """As chaves (só letras e algarismos) dos parágrafos do cabeçalho e do rodapé do .doc do Word 97 em diante, a
+    parte 2 do documento (ccpHdd), e das caixas de texto deles, a parte 7, com quantas vezes cada uma aparece. O campo vale de dois jeitos, porque a conversão
+    ora traz o resultado, ora a instrução com ele ("EMBED Word.Picture.8", "PAGE 5")."""
+    texto = "\r".join(t for t in (texto_do_word(bruto, 2)[0], texto_do_word(bruto, 7)[0]) if t)
+    contagem = collections.Counter()
+    for paragrafo in re.split(r"[\r\x07\x0b\x0c]", texto):
+        paragrafo = re.sub(r"[\x00-\x08\x0e-\x12\x16-\x1f]", "", paragrafo)
+        so_resultado = paragrafo
+        while True:
+            antes = so_resultado
+            so_resultado = re.sub(r"\x13[^\x13\x14\x15]*\x14", " ", so_resultado)
+            so_resultado = re.sub(r"\x13[^\x13\x14\x15]*\x15", " ", so_resultado)
+            if so_resultado == antes:
+                break
+        chaves = {_chave_de_paragrafo(re.sub(r"[\x13\x14\x15]", " ", paragrafo)),
+                  _chave_de_paragrafo(re.sub(r"[\x13\x14\x15]", " ", so_resultado))} - {""}
+        for chave in chaves:
+            contagem[chave] += 1
+    return contagem
+
+
+def sem_campo_pagina_word(corpo, bruto=None):
+    """Tira do fim o cabeçalho/rodapé do Word que a conversão anexa com o código de campo ("LM 4637 Página PAGE 32").
+
+    Com o `bruto` do .doc do Word 97 em diante, tira também o cabeçalho e o rodapé inteiros, que o textutil põe
+    depois do texto: o timbre ("ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR / EMBED Word.Picture.8") e o que mais
+    houver, menos a nota que explica o asterisco do texto e a nota de publicação, que ficam no fim. Sai do fim cada parágrafo igual, em letras, a um parágrafo do cabeçalho ou do rodapé lido do binário, e só
+    tantas vezes quantas ele aparece lá, para não levar junto o fecho do ato que repita uma linha do timbre; os
+    parágrafos sem letra e os que são só a instrução da imagem ("EMBED MSPhotoEd.3") saem com o bloco."""
     fim = corpo[len(corpo.rstrip("\n")):]
     paragrafos = corpo.rstrip("\n").split("\n\n")
+    cabecalho = _paragrafos_do_cabecalho_word(bruto) if bruto and bruto.startswith(b"\xd0\xcf\x11\xe0") else None
+    if cabecalho:
+        resto, notas, tirou = list(paragrafos), [], False
+        while len(resto) > 1:
+            chave = _chave_de_paragrafo(resto[-1])
+            # ficam, no fim: a nota do rodapé que explica o asterisco do texto ("* Dispositivos promulgados pela
+            # Câmara") e a nota de publicação do cabeçalho ("PUBLICADA NO DOE DE 09/11/2015"), como a do fim do ato
+            if (re.match(r"[*_\s]*(?:\\\*|\(\\?\*\))", resto[-1])
+                    or re.search(r"\b(?:re)?publicad[ao]s?\b", resto[-1], re.I)):
+                # sem a instrução da imagem do timbre colada ("PUBLICADA NO DOE DE 07/04/2016 EMBED Word.Picture.8")
+                nota = resto.pop()
+                limpa = re.sub(r"(?:\s+EMBED\s+[\w.]+)+(\**)$", r"\1", nota)
+                if limpa != nota and cabecalho[_chave_de_paragrafo(limpa)] > 0:
+                    nota, tirou = limpa, True
+                notas.insert(0, nota)
+                continue
+            if chave and cabecalho[chave] > 0:
+                cabecalho[chave] -= 1
+                tirou = True
+            elif chave and not _SO_INSTRUCAO_DE_OBJETO.fullmatch(resto[-1].strip("* \n")):
+                break
+            resto.pop()
+        if tirou:
+            paragrafos = resto + notas
     while paragrafos and CAMPO_PAGINA_WORD.fullmatch(paragrafos[-1].strip()):
         paragrafos.pop()
     return "\n\n".join(paragrafos) + fim
@@ -1513,7 +1906,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
         return aviso + corpo, None
     corpo = html_para_md(html, remover_inicio)
     if bruto.startswith(b"\xd0\xcf\x11\xe0") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf":
-        corpo = sem_campo_pagina_word(corpo)  # DOC/DOCX/ODT/RTF convertidos via HTML
+        corpo = sem_campo_pagina_word(corpo, bruto)  # DOC/DOCX/ODT/RTF convertidos via HTML
     if len(re.sub(r"\W", "", corpo)) < 40:
         return None, "documento vazio"
     return corpo, None

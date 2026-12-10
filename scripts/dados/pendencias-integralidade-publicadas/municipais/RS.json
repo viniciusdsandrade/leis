@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-10",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/RS/porto-alegre/leis-complementares/2009/leis-complementares-621-2009-sapl-36186.md",
+      "sha256_md": "ea7e4a7d63747c4ada9678f2549af573493cdbdd70574690643cc3f39bb52044",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .docx da fonte traz no corpo do ato uma imagem (o anexo, em tabela ou mapa) que o textutil não extrai: o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "fonte": "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2009/36186/lei_complementar_no_621.docx",
+        "sha256_fonte": "63a3977eea41ead7becd8984885fa4c61b55d5e52bf924ea3658c81a35306db3",
+        "regra": "scripts/comum.py: motivo_retencao_docx retém o .docx com imagem ou objeto fora do timbre e do fecho",
+        "detectado_por": "nova leitura dos .docx publicados com motivo_retencao_docx, 2026-12-10",
+        "trecho": {
+          "imagens": [
+            {
+              "arquivo": "word/media/image1.png",
+              "bytes": 402159,
+              "sha256": "a010cdf5fd7102dc07c945fa349c88945261b12ee410b8bfc8257efca7a525db"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RS/porto-alegre/leis-complementares/2024/leis-complementares-1011-2024-sapl-48437.md",
+      "sha256_md": "a28d13de113138bf8686bd08316bd65c8ddfba9276016f598cd52fdcfb7c38f4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .docx da fonte traz no corpo do ato uma imagem (o anexo, em tabela ou mapa) que o textutil não extrai: o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "fonte": "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48437/1.011_-_r0095-24-_plce_003-24-20.0.000032127-4_-_desafetacao.docx",
+        "sha256_fonte": "11b4f72b5cd20ba4b5fcc74954ae7d48bcd673bc9b24d6375628e32e0a926e1d",
+        "regra": "scripts/comum.py: motivo_retencao_docx retém o .docx com imagem ou objeto fora do timbre e do fecho",
+        "detectado_por": "nova leitura dos .docx publicados com motivo_retencao_docx, 2026-12-10",
+        "trecho": {
+          "imagens": [
+            {
+              "arquivo": "word/media/image1.png",
+              "bytes": 39423,
+              "sha256": "5ce40a959186c8cac977b497e6eab3eaa9777ff1d3b32d1cdb56dc3884f2c176"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RS/porto-alegre/leis-complementares/2024/leis-complementares-1019-2024-sapl-49096.md",
+      "sha256_md": "5181d8834c6792079fa9fd260966765b7a45e72b0f19b00f4fac692cb0ae343b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .docx da fonte traz no corpo do ato uma imagem (o anexo, em tabela ou mapa) que o textutil não extrai: o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "fonte": "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49096/lc_1019_-_promulgada.docx",
+        "sha256_fonte": "a2023cc0efc939631546013b5654480a2e12097ac0ac322506880e042a4d389a",
+        "regra": "scripts/comum.py: motivo_retencao_docx retém o .docx com imagem ou objeto fora do timbre e do fecho",
+        "detectado_por": "nova leitura dos .docx publicados com motivo_retencao_docx, 2026-12-10",
+        "trecho": {
+          "imagens": [
+            {
+              "arquivo": "word/media/image1.jpeg",
+              "bytes": 856530,
+              "sha256": "7ea0c6d88464c039a4644dba56980ab131cfb6cd89d95dbbcc29e7e06d3fa43d"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -386,7 +386,3 @@ Cargos de provimento em comissão e funções gratificadas criadas nesta Lei e n
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Processo nº 1101-4687/2003
-
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**

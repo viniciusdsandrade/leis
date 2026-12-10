@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARMO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38429"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38429/38429_texto_integral.pdf"
 sha256_fonte: "8504ab3debc83326d660133415a8425729bd7210456861704a0d599ea82b2e65"
-sha256_texto: "eece2347a9b1971b711f130129b446fa02d2f921ed752fad03f2b8511c4bb284"
+sha256_texto: "b9b5f9f90301cc9a576ab8825f3335bb989236385bfb2a4f6135565cfba23b85"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ DECRETO LEGISLATIVO Nº 3801, DE 08 DE SETEMBRO DE 2014
 
 CONCEDE DIPLOMA DE MÉRITO ODONTOLÓGICO A FERNANDO BIOCALTI CHIANTIA.
 
-A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente,
+A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Odontológico a Fernando Biocalti Chiantia, pelos relevantes serviços prestados na área odontológica no município de Campinas.
 
@@ -48,6 +48,8 @@ DECRETO LEGISLATIVO Nº 3801, DE 08 DE SETEMBRO DE 2014 (PUBLICADO NOVAMENTE POR
 CONCEDE DIPLOMA DE MÉRITO ODONTOLÓGICO A FERNANDO BIOLCATI CHIANTIA.
 
 A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente,
+
+promulgo o seguinte Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Odontológico a Fernando Biolcati Chiantia, pelos relevantes serviços prestados na área odontológica no município de Campinas.
 

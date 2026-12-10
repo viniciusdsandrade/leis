@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36663"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36663/36663_texto_integral.pdf"
 sha256_fonte: "54fc8a4a9f28774b7776868c0ed9824b431343dc4cd2665ef6f9030da33066d6"
-sha256_texto: "caccec4ec773e26784e027ad78e32088988dd5049894ead512951f3ad4ab1e45"
+sha256_texto: "1624acb89b1aebeb70fa30b2c8086cf671eab7e9c5f0fb8c3c02863c68402914"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,9 +47,9 @@ Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 564 Melhoria do atend
 
 Programa : 017 - Reestruturação e Modernização Administrativa Objetivo : Reestruturar os serviços e modernizar os recursos humanos para melhorar e otimizar os trabalhos, tornando a unidade administrada mais ágil e menos burocratica atendendo de forma mais eficaz o cidadão
 
-244 Concurso público 04 122 Concurso Públ. Unidade 2 realizado Programa : 115 - Crematório Municipal Objetivo : Disponibilizar ao Munícipe alternativa para tratar o cadáver
+Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 244 Concurso público 04 122 Concurso Públ. Unidade 2 realizado Programa : 115 - Crematório Municipal Objetivo : Disponibilizar ao Munícipe alternativa para tratar o cadáver
 
-565 Construção Crematório 04 122 Construção Percentual 100% Municipal Realizada
+Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 565 Construção Crematório 04 122 Construção Percentual 100% Municipal Realizada
 
 LEI Nº 14.314 DE 03 DE JULHO DE 2012 ALTERA A LEI Nº 14.101, DE 26 DE JULHO DE 2011, QUE “DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O ANO DE 2012, E DÁ OUTRAS PROVIDÊNCIAS”.
 

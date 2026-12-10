@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/32471"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1974/32471/32471_texto_integral.pdf"
 sha256_fonte: "f9cf49b1ad7e1256076510ac832fc3382bbe979b5f8309addf23151fe9c7ebe3"
-sha256_texto: "82e36e54e47d20162f4e2e16376199802cd3fcb02ae7bb90397f35f3f4ba2c04"
+sha256_texto: "875b09c5969cc8acd0dbae18c1d58e2b9cf7fd7dda4b55715cca9669209ef42c"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,13 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, de acordo 
 
 **Artigo 2º** – Fica a Prefeitura Municipal de Campinas autorizada a transmitir à Escola Salesiana “São José”, como dação em pagamento de crédito da mesma, no valor de Cr$ 400.000,00 (quatrocentos mil cruzeiros) as frações isoladas de parte da praça descrita no artigo anterior, mais os seguintes bens públicos patrimoniais:
 
-1. O lote 6 da Quadra 46 do Jardim Nossa Senhora Auxiliadora, quarteirão
+1. O lote 6 da Quadra 46 do Jardim Nossa Senhora Auxiliadora, quarteirão 821 do Cadastro Municipal, medindo: 15,50m de frente em curva pelo alinhamento da Av. Theodureto de Almeida Camargo; 24,50m em curva nos fundos pelo alinhamento da Rua Gil Vicente; 40,00m lateralmente à esquerda onde divisa com o lote 7; 55,00m lateralmente à direita onde divisa com o lote 5-A, com 756,00m² de área, avaliado em Cr$ 34.020,00 (trinta e quatro mil e vinte cruzeiros).
 
-alinhamento da Av. Theodureto de Almeida Camargo; 24,50m em curva nos fundos pelo alinhamento da Rua Gil Vicente; 40,00m lateralmente à esquerda onde divisa com o lote 7; 55,00m lateralmente à direita onde divisa com o lote 5-A, com 756,00m² de área, avaliado em Cr$ 34.020,00 (trinta e quatro mil e vinte cruzeiros).
-
-2. O lote 7 da Quadra 46 do Jardim Nossa Senhora Auxiliadora, quarteirão
-
-alinhamento da Av. Theodureto de Almeida Camargo; 18,50m em curva nos fundos pelo alinhamento da Rua Gil Vicente; 42,50m lateralmente à esquerda, onde divisa com os lotes 8 e 32; 40,00m lateralmente à direita onde divisa com o lote 6, com 672,00m² de área, avaliado em Cr$ 30.240,00 (trinta mil, duzentos e quarenta cruzeiros).
+2. O lote 7 da Quadra 46 do Jardim Nossa Senhora Auxiliadora, quarteirão 821 do Cadastro Municipal, medindo: 15,50m de frente em curva pelo alinhamento da Av. Theodureto de Almeida Camargo; 18,50m em curva nos fundos pelo alinhamento da Rua Gil Vicente; 42,50m lateralmente à esquerda, onde divisa com os lotes 8 e 32; 40,00m lateralmente à direita onde divisa com o lote 6, com 672,00m² de área, avaliado em Cr$ 30.240,00 (trinta mil, duzentos e quarenta cruzeiros).
 
 3. O lote 8 da Quadra 46 do Jardim Nossa Senhora Auxiliadora, quarteirão 821 do Cadastro Municipal, medindo: 15,50m de frente em curva pelo alinhamento da Av. Theodureto de Almeida Camargo; 17,00m nos fundos onde confronta com o lote 32; 35,00m lateralmente à esquerda onde divisa com o lote 9; 35,50m lateralmente à direita onde divisa com o lote 7, com 587,00m² de área, avaliado em Cr$ 26.415,00 (vinte e seis mil, quatrocentos e quinze cruzeiros).
 

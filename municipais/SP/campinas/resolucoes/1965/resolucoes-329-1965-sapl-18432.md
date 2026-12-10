@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18432"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1965/18432/18432_texto_integral.pdf"
 sha256_fonte: "f4fc3cb2c957399266bf25e6ff130abea697950b2207de7c08ca2fd2ec93feb3"
-sha256_texto: "6c9669fbdf5fcd61e78442c2a0336568def0feb7d148ecb7f2b9709b58ea3766"
+sha256_texto: "0aff5031018180d1c12991af92374dddac91af5883f8f8cb0375c638dc7852e6"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,11 +39,11 @@ II - Para aquisição de peças e acessórios necessários á manutenção do ca
 
 B) - SECRETARIA DA CÂMARA 001/3.120/01 - Material de Consumo Para aquisição de impressos, artigos de escritório, materiais de expediente, de limpeza, açúcar, café e outros materiais de consumo....................................................................................950.000
 
-A) PODER LEGISLATIVO
+A) PODER LEGISLATIVO 001/3.130/01 - Serviços de Terceiros
 
 II - Para atender às despesas com o serviço ao Corpo Taquigráfico...........1.300.000
 
-B) - SECRETARIA DA CÂMARA
+B) - SECRETARIA DA CÂMARA 001/3.130/01 - Serviços de Terceiros
 
 III - Para atender às despesas com assinaturas de jornais, revistas, telefones, pagamento de publicidade, telegramas e outros serviços prestados por terceiros............................................950.000 001/3.240/01 - PENSIONISTAS Para atender às despesas coma pensão mensal vitalícia a Dª. Maria José Bruno Mendes, com, Resolução nº. 252, de 17/03/1963..................................................................................70.000 001/4.130/01 - Material Permanente
 

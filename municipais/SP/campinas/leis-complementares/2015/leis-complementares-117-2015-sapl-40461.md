@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40461"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40461/40461_texto_integral.pdf"
 sha256_fonte: "37ead3289d4bb2853f4b8cccd3d0d1427ff3f4729e185969a8a10b9aaa7861e9"
-sha256_texto: "f45e13f879a0d8e43c8154bf1b301ec66372188c02e7c6bb8f27b22a346fe13c"
+sha256_texto: "de2869f52f1b89a6106fb04e34e9587e780dd9c9c3d85c21b2f5e0b9658387ff"
 baixado_em: "2026-10-21"
 ---
 
@@ -43,9 +43,9 @@ a) até 55% (cinquenta e cinco por cento), no caso de associação civil, de mem
 
 b) 35% (trinta e cinco por cento) de membros eleitos pelos demais integrantes do Conselho, dentre pessoas de notória capacidade profissional e reconhecida idoneidade moral;
 
-c) 10% (dez por cento) de membros eleitos pelos empregados da entidade;
+c) 10% (dez por cento) de membros eleitos pelos empregados da entidade; ...................................
 
-II - os membros eleitos ou indicados para compor o Conselho, que não poderão ser parentes consanguíneos ou afins até o 3º grau do Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores, terão mandato de 04 (quatro) anos, admitida uma recondução;
+II - os membros eleitos ou indicados para compor o Conselho, que não poderão ser parentes consanguíneos ou afins até o 3º grau do Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores, terão mandato de 04 (quatro) anos, admitida uma recondução; ...................................
 
 IV - o primeiro mandato de metade dos membros eleitos ou indicados deve ser de 02 (dois) anos, segundo critérios estabelecidos no estatuto; ..................................." (NR).
 

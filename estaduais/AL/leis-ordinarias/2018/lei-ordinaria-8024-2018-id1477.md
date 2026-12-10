@@ -84,9 +84,3 @@ IV – encaminhar à apreciação do Conselho Estadual dos Direitos da Mulher re
 Governador
 
 Publicada no DOE do dia 20/6/2018.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-2053/2018

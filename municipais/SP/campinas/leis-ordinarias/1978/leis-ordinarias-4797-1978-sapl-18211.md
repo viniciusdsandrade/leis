@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18211"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1978/18211/18211_texto_integral.pdf"
 sha256_fonte: "0e6e0a4626d2f127ce8903a08139b698361f97261b56fb22604c79728056f364"
-sha256_texto: "cce0b730fc8aa51cf7a2014031d78ade158b8dca38652e51129abb0a008f1e2c"
+sha256_texto: "3e282c08ea578464445e92a60654d4a92c7efe693f1bf337296c4aa823c6bd8e"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,13 +29,11 @@ I – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim Eu
 
 II – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim Eulina, quadra 58, quarteirão nº 6041 do Cadastro Municipal, medindo: 3,00m de frente pelo alinhamento da Rua Flavio de Carvalho: 3,00m nos fundos onde confronta com o remanescente da passagem; 25,00m lateralmente à esquerda onde confronta com o remanescente da passagem: 25,00m lateralmente a direita onde confronta com o lote 13, com área total de 75,00m²”.
 
-III – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim
+III – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim Eulina, quadra 58, quarteirão nº 6041 do Cadastro Municipal, medindo: 3,00m de
 
 frente pelo alinhamento da Avenida 06: 3,00m nos fundos onde confronta com o remanescente da passagem; 25,00m lateralmente à direita onde confronta com o remanescente da passagem: 25,00m lateralmente a esquerda onde confronta com o lote 30, com área total de 75,00m²”.
 
-IV – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim
-
-frente pelo alinhamento da Avenida 06: 3,00m nos fundos onde confronta com o remanescente da passagem; 25,00m lateralmente à direita onde confronta com o lote 31: 25,00m lateralmente a esquerda onde confronta com o remanescente da passagem, com 75,00m² de área total”.
+IV – “Faixa destinada a passagem para pedestres, localizada no Alto Jardim Eulina, quadra 58, quarteirão nº 6041 do Cadastro Municipal, medindo: 3,00m de frente pelo alinhamento da Avenida 06: 3,00m nos fundos onde confronta com o remanescente da passagem; 25,00m lateralmente à direita onde confronta com o lote 31: 25,00m lateralmente a esquerda onde confronta com o remanescente da passagem, com 75,00m² de área total”.
 
 **Artigo 2º** - Fica a Prefeitura Municipal autorizada a vender as faixas descritas no artigo anterior, independentemente de concorrência aos Srs. Rolando Lyra Miranda, Glauco Pittigliani e Sérgio Mauro Baptista Gouvêa, únicos e legítimos lindeiros interessados.
 

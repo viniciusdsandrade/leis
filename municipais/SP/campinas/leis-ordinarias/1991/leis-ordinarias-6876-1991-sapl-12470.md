@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12470"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12470/12470_texto_integral.pdf"
 sha256_fonte: "d686b4de845b3bce2435f54a04bed4de2c55aa83c0316f1d206621ee5bb8c40b"
-sha256_texto: "29e9af1e9ec8758e17e8c847adc6e0d69dd14016df477eb41bb37aac7e3c2ac1"
+sha256_texto: "d3895b0a14a63d0fb38120d5354c563333b3c8c68e9b836a5c76c262b17a77b0"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,13 +27,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 1 – Lote 11, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 307,20 m² de área e as seguintes medidas: 8,00m onde confronta com a Rua Camargo Paes, 38,40m onde confronta com o lote G, da mesma quadra, 8,00 onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”; 38,34m onde confronta com o lote 10, da mesma quadra.
 
-2 – Lote 10, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 307,20 m² de
+2 – Lote 10, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 307,20 m² de área e as seguintes medidas: 8,00m onde confronta com a Rua Camargo Paes, 38,40m onde confronta com o lote 11, da mesma quadra; 8,00m onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”; 38,40m onde confronta com o lote 9, da mesma quadra.
 
-38,40m onde confronta com o lote 11, da mesma quadra; 8,00m onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”; 38,40m onde confronta com o lote 9, da mesma quadra.
-
-3 – Lote 9, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 307,20 m² de
-
-38,40m onde confronta com o lote 10, da mesma quadra; 8,00m onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”.
+3 – Lote 9, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 307,20 m² de área e as seguintes medidas: 8,00m onde confronta com a Rua Camargo Paes, 38,40m onde confronta com o lote 10, da mesma quadra; 8,00m onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”.
 
 4 – Lote E, da quadra 36, loteamento Jardim Guanabara, localizado no quarteirão 310 do Cadastro Municipal, de propriedade da Municipalidade, com 423,31 m² de área e as seguintes medidas: 11,43m onde confronta com a Rua Camargo Paes, 38,40m onde confronta com o lote F, da mesma quadra; 11,40m onde confronta com a área do estádio Dr. “Horacio Antonio da Costa”, 36,62m onde confronta com o lote D da mesma quadra.
 

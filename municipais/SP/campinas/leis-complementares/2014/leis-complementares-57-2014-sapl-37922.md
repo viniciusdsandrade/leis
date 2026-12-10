@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; VER ANEXO IV na p. 2 do
 fonte: "https://sapl.campinas.sp.leg.br/norma/37922"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/37922/37922_texto_integral.pdf"
 sha256_fonte: "4d792144c5d8ad905666dfca76de217c0d0ba65fbe834208ac481c1842e18c52"
-sha256_texto: "6fb2c7b1f8c22ded5c74b14a79c3300441e089bf8b37dd4418fd476045949bf0"
+sha256_texto: "c5a07ecc1f0119c10b04ba3a301e4a4cb47ecadb0d62c066e6d4e1001e9c3997"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,9 +39,7 @@ g) Trabalho Docente de Formação (TDF) compreende o tempo utilizado pelos docen
 
 **§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo- TDC e Trabalho Docente Individual- TDI, Trabalho Docente entre Pares- TDEP e Trabalho Docente de Formação- TDF a fi m de garantir a efetividade da sua execução.” (NR)
 
-**Art. 2º** Fica alterado o art. 13 da Lei nº 12.987, de 28 de junho de 2007, que passa a
-
-“Art. 13. As jornadas do Grupo de Docentes e sua composição são aquelas descritas no Anexo IV.
+**Art. 2º** Fica alterado o art. 13 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: “Art. 13. As jornadas do Grupo de Docentes e sua composição são aquelas descritas no Anexo IV.
 
 **§ 1°** Aos titulares de cargos de PEB I, podem ser atribuídas as Jornadas Completa e a Integral I.
 
@@ -81,9 +79,7 @@ V - em Trabalho Docente de Formação.” (NR)
 
 **§ 5º** Excepcionalmente e devidamente justificado, a Secretaria Municipal de Educação determinará o exercício de outra jornada, por tempo determinado, ao Professor Adjunto I e II, em regime de substituição de PEB I, PEB II, PEB III e PEB IV na forma do Anexo IV.” (NR)
 
-**Art. 7º** Fica alterado o art. 24 da Lei nº 12.987, de 28 de junho de 2007, que passa a
-
-“Art. 24...................................................................
+**Art. 7º** Fica alterado o art. 24 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: “Art. 24...................................................................
 
 **§ 4º** Será lavrado o Termo de Substituição de Docente Efetivo em livro próprio determinando ao Professor Adjunto I e II o exercício.” (NR)
 
@@ -143,15 +139,11 @@ V - em Trabalho Docente de Formação." (NR)
 
 **§ 3º** Não haverá redução de jornada de trabalho docente nas Escolas de Educação Integral." (NR)
 
-**Art. 4º** Fica alterado o art. 19 da Lei nº 12.987, de 28 de junho de 2007, que passa a
-
-"Art. 19. Na atribuição de horas de trabalho prestadas como Carga Suplementar de Trabalho de Docente (CSTD) não devem ser atribuídas horas de Trabalho Docente Coletivo, Trabalho Docente Individual, Trabalho Docente Entre Pares e Trabalho Docente
+**Art. 4º** Fica alterado o art. 19 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: "Art. 19. Na atribuição de horas de trabalho prestadas como Carga Suplementar de Trabalho de Docente (CSTD) não devem ser atribuídas horas de Trabalho Docente Coletivo, Trabalho Docente Individual, Trabalho Docente Entre Pares e Trabalho Docente
 
 de Formação." (NR)
 
-**Art. 5º** Fica alterado o art. 20 da Lei nº 12.987, de 28 de junho de 2007, que passa a
-
-"Art. 20................................................................
+**Art. 5º** Fica alterado o art. 20 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: "Art. 20................................................................
 
 **§ 3°** Às horas de trabalho prestadas como "horas-aula excepcionais" não se aplicam as horas de Trabalho Docente Coletivo, Trabalho Docente Individual, Trabalho Docente Entre Pares, Trabalho Docente de Formação e de Trabalho Docente de Preparação de Aulas calculadas com base no Anexo IV." (NR)
 

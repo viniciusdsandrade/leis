@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12749"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12749/12749_texto_integral.pdf"
 sha256_fonte: "7b53305c53bf1acf9e99df8d60f85ebc61786ab8aefd08f679b7ba0e3c4def88"
-sha256_texto: "66e4521ca602b3a0ac3b8498c373b172cbfe3e1d4b17d5f9dcf6fa5c3bb07fb3"
+sha256_texto: "f3729c713622166bfe30a45900014787a12cb0d3f829a788a99e5cf0c305ef85"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,13 +33,15 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 4. “Rua Saturno”, a rua 12 do Jardim do Sol e rua 8 do Condomínio Residencial Parque Rio das Pedras, com inicio na Estrada Municipal e término na avenida 1 do Condomínio Residencial Parque Rio das Pedras.
 
-5. “Rua Vênus”, a rua 7 do Jardim do Sol, com início na rua 2 e término na rua 6
+5. “Rua Vênus”, a rua 7 do Jardim do Sol, com início na rua 2 e término na rua 6 do mesmo loteamento.
 
 6. “Rua Terra”, a rua 8 do Jardim do Sol, com inicio na rua 2 e término na rua 4
 
+do mesmo loteamento.
+
 7. “Rua Lua”, a rua 9 do Jardim do Sol, com inicio na rua 2 e término na Estrada Municipal.
 
-8. "Rua Urano", a rua 10 do Jardim do Sol, com inicio na rua 2 e término na rua 4
+8. "Rua Urano", a rua 10 do Jardim do Sol, com inicio na rua 2 e término na rua 4 do mesmo loteamento.
 
 9. “Rua Meteoro”, a rua 11 do Jardim do Sol, com inicio na rua 2 e término na rua 4 do mesmo loteamento.
 

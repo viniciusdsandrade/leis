@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12757"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12757/12757_texto_integral.pdf"
 sha256_fonte: "cfd634018f7695412728e51f3a971cb735491332e8804b62cd4afed2bfe61b81"
-sha256_texto: "2c36785d0c4f56fc79601e7258c7df3ab4ba30ed5f7c2bc5eef9f15a1340074e"
+sha256_texto: "a7148f040bcca197f78a57d752004769b1eb9bc613f5b10f4bdee244a30f086b"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,15 +27,11 @@ Antigo 1º ­ Ficam desincorporadas da classe de bens públicos de uso comum do 
 
 I ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861 do Cadastro Municipal, do loteamento Jardim das Paineiras, com 84,00m2 de área e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua João Alves dos Santos; 28,00m na lateral direita onde confronta com o lote 10 da mesma quadra; 3,00m aos fundos onde confronta com o remanescente da passagem; 28,00m na lateral, esquerda onde confronta com o lote 11 da mesma quadra;
 
-II ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do Cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m2 de área e as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o remanescente da passagem;
-
-lateral esquerda onde confronta com o lote 31 da mesma quadra;
+II ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do Cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m2 de área e as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o remanescente da passagem; 1,50m aos fundos onde confronta com o remanescente da passagem; 30,00m na lateral esquerda onde confronta com o lote 31 da mesma quadra;
 
 III ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m de área e
 
-as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o lote 30 da mesma quadra;
-
-lateral esquerda onde confronta com o remanescente da passagem.
+as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o lote 30 da mesma quadra; 1,50m aos fundos onde confronta com o remanescente da passagem; 30,00m na lateral esquerda onde confronta com o remanescente da passagem.
 
 **Artigo 2º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender as faixas descritas no artigo anterior da seguinte forma:
 

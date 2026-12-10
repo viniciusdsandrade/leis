@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/1122"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/1122/1122_texto_integral.pdf"
 sha256_fonte: "56bc92c31ceee72e627b71f451a2ce941217a0e444877c22975916ebc7c57ecb"
-sha256_texto: "c677369dd41397ae92661abdf77dc38fb55a1b9941c2ba297e027549f08565b4"
+sha256_texto: "3fbac8bb81c766526917fb2a56d1cf55d4572fe48a4f4e0bf2940f371a5d96dc"
 baixado_em: "2026-10-30"
 ---
 
@@ -69,9 +69,7 @@ Chapa: 365 arquivo de aço Grupo: 1013 MÓVEIS Tipo: arquivo e/ou fichários de 
 
 Chapa: 372 armário de madeira Grupo: 1002 MÓVEIS Tipo: armários de madeira 15/04/1991 0,00 11/11/1998 0,00
 
-Chapa: 374 cadeira fixa estofada Grupo: 1015 MÓVEIS
-
-09/09/1993 0,00 11/11/1998 0,00
+Chapa: 374 cadeira fixa estofada Grupo: 1015 MÓVEIS Tipo: Cadeiras Diversas 09/09/1993 0,00 11/11/1998 0,00
 
 Chapa: 382 cadeira fixa Grupo: 1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
@@ -91,9 +89,7 @@ Chapa:703 mesa escrivaninha madeira Grupo:1014 MÓVEIS Tipo: Mesas Diversas 01/0
 
 Chapa:706 mesa escrivaninha madeira Grupo:1014 MÓVEIS Tipo: Mesas Diversas 01/03/1989 112,94 11/11/1998 112,94
 
-Chapa:716 cadeira giratória estofada Grupo:1015 MÓVEIS
-
-31/12/1960 0,00 11/11/1998 0,00
+Chapa:716 cadeira giratória estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
 Chapa:722 poltrona giratória c/braco Grupo:1016 MÓVEIS
 
@@ -121,15 +117,11 @@ Chapa:819 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03
 
 Chapa:821 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-Chapa:822 cadeira fixa estofada
+Chapa:822 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-01/03/1989 24,98 11/11/1998 24,98
+Chapa:827 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-Chapa:827 cadeira fixa estofada 01/03/1989 24,98 11/11/1998 24,98
-
-Chapa:832 cadeira fixa estofada
-
-01/03/1989 24,98 11/11/1998 24,98
+Chapa:832 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
 Chapa:833 cadeira fixa Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 0,00 11/11/1998 0,00
 
@@ -151,17 +143,11 @@ Chapa:876 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03
 
 Chapa:881 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-Chapa:882 cadeira fixa estofada
+Chapa:882 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-01/03/1989 24,98 11/11/1998 24,98
+Chapa:887 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
-Chapa:887 cadeira fixa estofada
-
-01/03/1989 24,98 11/11/1998 24,98
-
-Chapa:889 cadeira fixa estofada
-
-01/03/1989 24,98 11/11/1998 24,98
+Chapa:889 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 01/03/1989 24,98 11/11/1998 24,98
 
 Chapa:924 mesa para impressora Grupo:1014 MÓVEIS Tipo: Mesas Diversas 27/12/1990 0,00 11/11/1998 0,00
 
@@ -183,7 +169,9 @@ Chapa:1003 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 24/0
 
 Chapa:1004 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 25/04/1991 4.490,00 11/11/1998 4.490,00
 
-Chapa:1007 cadeira fixa estofada 25/04/1991 4.490,00 11/11/1998 4.490,00
+Chapa:1007 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas
+
+25/04/1991 4.490,00 11/11/1998 4.490,00
 
 Chapa:1021 mesa madeira escrivaninha Grupo:1014 MÓVEIS Tipo: Mesas Diversas 31/12/1960 0,00 11/11/1998 0,00
 
@@ -211,9 +199,7 @@ Chapa:1252 mesa escrivaninha em madeira Grupo:1014 MÓVEIS Tipo: Mesas Diversas 
 
 Chapa:1258 mesa para microcomputador Grupo:1014 MÓVEIS Tipo: Mesas Diversas 15/07/1991 0,00 11/11/1998 0,00
 
-Chapa:1265 cadeira fixa estofada
-
-19/08/1991 9.150,00 11/11/1998 9.150,00
+Chapa:1265 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 19/08/1991 9.150,00 11/11/1998 9.150,00
 
 Chapa:1278 armários de aço conjugado Grupo:1001 MÓVEIS Tipo: Armários de Aço 23/08/1991 0,00 11/11/1998 0,00
 
@@ -259,13 +245,11 @@ Chapa:1477 cadeira fixa estofada 11/40 Grupo:1015 MÓVEIS Tipo: Cadeiras Diversa
 
 Chapa:1478 cadeira fixa estofada 20/40 Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 05/07/1993 0,00 11/11/1998 0,00
 
-Chapa:1483 cadeira fixa estofada 5/40 Grupo:1015 MÓVEIS
+Chapa:1483 cadeira fixa estofada 5/40 Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 05/07/1993 0,00 11/11/1998 0,00
 
-05/07/1993 0,00 11/11/1998 0,00
+Chapa:1490 cadeira fixa estofada 27/40 Grupo:1015 MÓVEIS
 
-Chapa:1490 cadeira fixa estofada 27/40
-
-05/07/1993 0,00 11/11/1998 0,00
+Tipo: Cadeiras Diversas 05/07/1993 0,00 11/11/1998 0,00
 
 Chapa:1515 mesa escrivaninha madeira Grupo:1014 MÓVEIS Tipo: Mesas Diversas 13/04/1993 0,00 11/11/1998 0,00
 
@@ -289,13 +273,9 @@ Chapa:1824 mesa datilografia de madeira Grupo:1014 MÓVEIS Tipo: Mesas Diversas 
 
 Chapa:1839 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
-Chapa:1842 cadeira fixa estofada
+Chapa:1842 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
-31/12/1960 0,00 11/11/1998 0,00
-
-Chapa:1843 cadeira fixa estofada
-
-31/12/1960 0,00 11/11/1998 0,00
+Chapa:1843 cadeira fixa estofada Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
 Chapa:1872 mesa p/ micro e impressora Grupo:1014 MÓVEIS Tipo: Mesas Diversas 05/10/1994 0,00 11/11/1998 0,00
 
@@ -325,9 +305,7 @@ Chapa:2127 mesa escrivaninha Grupo:1014 MÓVEIS Tipo: Mesas Diversas
 
 Chapa:2219 aparelho telefônico 11/14 Grupo:1031 MÓVEIS Tipo: Aparelhos de Transm.recep.ampl.de som 27/12/1995 0,00 11/11/1998 0,00
 
-Chapa:2375 cadeira fixa
-
-Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
+Chapa:2375 cadeira fixa Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 31/12/1960 0,00 11/11/1998 0,00
 
 Chapa:2386 máquina fotocopiadora canon pc 3 II Grupo:1008 MÓVEIS Tipo: Mimeógrafos e outras Máquinas Copiadoras 31/10/1996 1.350,00 11/11/1998 0,00
 
@@ -377,13 +355,9 @@ Chapa:3302 Cadeira Fixa Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 17/09/1997 42
 
 Chapa:3424 Mesa para reunião oval Grupo:1014 MÓVEIS Tipo: Mesas Diversas 18/12/1998 442,00 18/12/1998 442,00
 
-Chapa:3556 cadeira secretária
+Chapa:3556 cadeira secretária Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 14/04/1999 72,00 14/04/1999 72,00
 
-14/04/1999 72,00 14/04/1999 72,00
-
-Chapa:3970 Cadeira fixa estofada modelo SIN170P, marca Stiloflex
-
-27/09/2000 65,00 27/09/2000 65,00
+Chapa:3970 Cadeira fixa estofada modelo SIN170P, marca Stiloflex Grupo:1015 MÓVEIS Tipo: Cadeiras Diversas 27/09/2000 65,00 27/09/2000 65,00
 
 Chapa:3984 Porta sanfonada em PVC Grupo:1005 MÓVEIS Tipo: Utensílios Diversos 14/07/1997 0,00 11/11/1998 0,00
 

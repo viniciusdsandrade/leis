@@ -199,19 +199,3 @@ c) a Seção IV, do Capítulo II do Título II.
 Governador
 
 Publicada no DOE de 06 / 01 / 2005.
-
-EMBED Word.Picture.8
-
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
-PAGE
-
-PAGE 5
-
-EMBED Word.Picture.8
-
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**

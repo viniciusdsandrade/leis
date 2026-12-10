@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.173, de 31 de julho de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -115,8 +113,6 @@ Governador
 
 **(Revogada pelo art. 31 da Lei nº 6.423, de 17/12/2003)**
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -127,10 +123,4 @@ EMBED PBrush
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANTIDADE** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Diretor do ESEAL | SE-2 | 01 | 4.100,00 |
-| Diretor Adjunto | DS-1 | 01 | 2.276,00 |
-| Assessor Técnico | AS-2 | 02 | 1.008,00 |
-| Assessor Técnico | AS-3 | 04 | 780,00 |
-| Função Gratificada | FG-3 | 01 | 203,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANTIDADE</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Diretor do ESEAL</p>       </td>       <td>         <p>SE-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>4.100,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>2.276,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>   </tbody> </table>

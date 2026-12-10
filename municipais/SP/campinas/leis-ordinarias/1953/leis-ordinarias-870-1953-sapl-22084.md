@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 2864 , PLO 71/
 fonte: "https://sapl.campinas.sp.leg.br/norma/22084"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1953/22084/22084_texto_integral.pdf"
 sha256_fonte: "9a39059a0c3711d13d1a087b4b576a497f78ec9f2562203a030578fefc92c7bb"
-sha256_texto: "75fc8df504b20f8474e57ff4a21d7bd29109bf24a74a3844f26f086dcd4fa7d4"
+sha256_texto: "c89d2271f6bbadc6763798a8e750f4f0b34cd9c6cfc1b1c5ebd71e53168f3aa7"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,13 +37,9 @@ c) - valor das soluções porventura apontadas para os problemas focalizados;
 
 d) - ilustração;
 
-e) - paginação; § único - Não serão aceitos trabalhos de cunho político e religioso. Artigo 8º. - Os prêmios serão os seguintes 1º. - Prêmio - "Júlio de Mesquita" - Cr.$10.000,00. 2º. - Prêmio - "Quirino dos Santos" - Cr$ 6.000,00. 3º. - Prêmio - "Antonio Sarmento" - Cr$ 3.000,00. § único - Ao jornal que tiver publicado a reportagem vencedora será conferido um diploma de
+e) - paginação; § único - Não serão aceitos trabalhos de cunho político e religioso. Artigo 8º. - Os prêmios serão os seguintes 1º. - Prêmio - "Júlio de Mesquita" - Cr.$10.000,00. 2º. - Prêmio - "Quirino dos Santos" - Cr$ 6.000,00. 3º. - Prêmio - "Antonio Sarmento" - Cr$ 3.000,00. § único - Ao jornal que tiver publicado a reportagem vencedora será conferido um diploma de mérito. Artigo 9º. - A comissão deverá concluir o julgamento até 31 de janeiro. Artigo 10. - Poderá a comissão deixar de conferir os prêmios, caso os trabalhos não lhes fizerem jus a eles.
 
-**Artigo 9º.** - A comissão deverá concluir o julgamento até 31 de janeiro. Artigo 10. - Poderá a comissão deixar de conferir os prêmios, caso os trabalhos não lhes fizerem jus a eles.
-
-§ único - Ficará ainda a Comissão autorizada a conceder tantas menções honrosas quantas julgar necessárias. Artigo 11. - Aos vencedores, além dos prêmios em dinheiro, serão conferidos diplomas de
-
-**Artigo 12.** - As decisões da Comissão Julgadora serão inapeláveis. Artigo 13. - Para ocorrer às despesas desta Lei será consignada verba nos orçamentos municipais. Artigo 14. - Esta Lei entrará em vigor a partir de 11 de janeiro de 1964, revogadas as disposições em contrário.
+§ único - Ficará ainda a Comissão autorizada a conceder tantas menções honrosas quantas julgar necessárias. Artigo 11. - Aos vencedores, além dos prêmios em dinheiro, serão conferidos diplomas de mérito. Artigo 12. - As decisões da Comissão Julgadora serão inapeláveis. Artigo 13. - Para ocorrer às despesas desta Lei será consignada verba nos orçamentos municipais. Artigo 14. - Esta Lei entrará em vigor a partir de 11 de janeiro de 1964, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 26 de março de 1963 A. Mendonça de Barros Prefeito Municipal Publicada no Departamento do Expediente da Prefeitura Municipal, em 26 de março de 1963 O Diretor Admar Maia
 

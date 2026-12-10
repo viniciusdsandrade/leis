@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.372, de 03 de julho de 2012
 
-EMBED Word.Picture.8
-
 ESTADO DE ALAGOAS
 
 ASSEMBLEIA LEGISLATIVA ESTADUAL

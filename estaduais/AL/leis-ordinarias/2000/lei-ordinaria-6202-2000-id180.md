@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.202, de 21 de dezembro de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -295,8 +293,6 @@ Modificada pela Lei nº 6.325, de 03/07/2002, para inclusão do Arquivo Público
 
 Conselho Estadual de Educação estruturado e regulamentado pelo Decreto nº 108, de 20/04/2001. Regimento Interno do Conselho Estadual de Educação publicado no DOE de 09/10/03, páginas 09 a 11.
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -305,34 +301,4 @@ EMBED Word.Picture.8
 
 **Secretaria de Estado da Educação - SEE - Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR** **UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Secretário Adjunto | DS-1 | 01 | 3.000,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Assessor Técnico | AS-1 | 04 | 1.149,00 |
-| Assessor Técnico | AS-2 | 04 | 1.008,00 |
-| Assessor Técnico | AS-3 | 05 | 780,00 |
-| Assessor Técnico | AS-4 | 15 | 509,00 |
-| Secretária Administrativa | DI | 01 | 509,00 |
-| Assessor Intermediário | AI | 10 | 350,00 |
-| Coordenador de Coordenadoria | DS-2 | 04 | 1.517,00 |
-| Gerente de Programa | DS-3 | 13 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 26 | 780,00 |
-| Diretor de Departamento | DS-2 | 01 | 1.517,00 |
-| Diretor de Divisão | DI | 03 | 509,00 |
-| Função Gratificada | FG-1 | 10 | 271,00 |
-| Função Gratificada | FG-2 | 10 | 237,00 |
-| Função Gratificada | FG-3 | 10 | 203,00 |
-| Função Gratificada | FG-4 | 10 | 169,00 |
-| Coordenador de Coordenadoria Regional | FG-2 | 13 | 237,00 |
-| Diretor Geral de Escola 1 | FGDE-1 | 21 | 153,00 |
-| Diretor Geral de Escola 2 | FGDE-2 | 38 | 131,00 |
-| Diretor Geral de Escola 3 | FGDE-3 | 132 | 109,00 |
-| Diretor Geral de Escola 4 | FGDE-4 | 291 | 109,00 |
-| Diretor Adjunto de Escola 1 | FGDAE-1 | 42 | 87,00 |
-| Diretor Adjunto de Escola 2 | FGDAE-2 | 76 | 87,00 |
-| Diretor Adjunto de Escola 3 | FGDAE-3 | 265 | 51,00 |
-| Diretor Adjunto de Escola 4 | FGDAE-4 | 79 | 51,00 |
-
-PAGE
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>         <p><strong>UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-4</p>       </td>       <td>         <p>15</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretária Administrativa</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Intermediário</p>       </td>       <td>         <p>AI</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>350,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Coordenadoria</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>13</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>26</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Coordenadoria Regional</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>13</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Geral de Escola 1</p>       </td>       <td>         <p>FGDE-1</p>       </td>       <td>         <p>21</p>       </td>       <td>         <p>153,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Geral de Escola 2</p>       </td>       <td>         <p>FGDE-2</p>       </td>       <td>         <p>38</p>       </td>       <td>         <p>131,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Geral de Escola 3</p>       </td>       <td>         <p>FGDE-3</p>       </td>       <td>         <p>132</p>       </td>       <td>         <p>109,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Geral de Escola 4</p>       </td>       <td>         <p>FGDE-4</p>       </td>       <td>         <p>291</p>       </td>       <td>         <p>109,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto de Escola 1</p>       </td>       <td>         <p>FGDAE-1</p>       </td>       <td>         <p>42</p>       </td>       <td>         <p>87,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto de Escola 2</p>       </td>       <td>         <p>FGDAE-2</p>       </td>       <td>         <p>76</p>       </td>       <td>         <p>87,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto de Escola 3</p>       </td>       <td>         <p>FGDAE-3</p>       </td>       <td>         <p>265</p>       </td>       <td>         <p>51,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto de Escola 4</p>       </td>       <td>         <p>FGDAE-4</p>       </td>       <td>         <p>79</p>       </td>       <td>         <p>51,00</p>       </td>     </tr>   </tbody> </table>

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12000"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12000/12000_texto_integral.pdf"
 sha256_fonte: "93e1202bf37de7cfb1e9369926929ae4d9b8278a737b7bd14e0d662712de0f43"
-sha256_texto: "6e31bc54d50db316f12178f7e43968a8242a40b86ff2360a2b5ba9548c7eee30"
+sha256_texto: "915ea2fb57f02de0823949cb5f9d571a11843f8f1f9eaa117353b39628049db3"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,9 +31,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Classe A, Tipo 1A ­ Em vias públicas de largura mínima de 8,00m (oito metros) e tráfego regular, situada no centro urbano e comercial da cidade, afastada 50,00m (cinqüenta metros) de escolas, igrejas, hospitais, cinemas, teatros, campos atléticos ou quaisquer locais de reuniões públicas.
 
-Classe A, Tipo 2A ­ Em vias públicas de largura mínima de 12,00m (doze metros) e tráfego regular, situada na zona urbana da cidade, distanciados 7,50m (sete metros e cinqüenta centímetros) de prédios considerados importantes e afastados
+Classe A, Tipo 2A ­ Em vias públicas de largura mínima de 12,00m (doze metros) e tráfego regular, situada na zona urbana da cidade, distanciados 7,50m (sete metros e cinqüenta centímetros) de prédios considerados importantes e afastados 100,00m (cem metros) de escolas, igrejas, hospitais, cinemas, teatros, campos atléticos ou quaisquer locais de reuniões públicas.
 
-Classe B, Tipo 1B ­ Em vias públicas de largura mínima de 12,00m (doze metros) e tráfego regular, situada na periferia da zona urbana da cidade, afastados
+Classe B, Tipo 1B ­ Em vias públicas de largura mínima de 12,00m (doze metros) e tráfego regular, situada na periferia da zona urbana da cidade, afastados 100,00m (cem metros) de escolas, igrejas, hospitais, cinemas, teatros, campos atléticos ou quaisquer locais de reuniões públicas.
 
 **Artigo 2º** ­ O artigo 24º fica acrescido de parágrafo único com a seguinte redação:
 

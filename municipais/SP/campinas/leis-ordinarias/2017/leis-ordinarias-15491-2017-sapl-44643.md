@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/44643"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44643/44643_texto_integral.pdf"
 sha256_fonte: "05993654576437d67b54d21e0d17f3e3fd50e9efc10e9f1a5c6cec821660cab4"
-sha256_texto: "d88680a3d223d5607a9a8e4203bd8d2f92cf993bc90dcc7981faade9ffe0281f"
+sha256_texto: "6cf903cd6ae09dbb0151aab37fd4eb31fdf719f71b3b32f233b8cfd59b1bbfcc"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ Altera a Lei nº 14.759, de 28 de fevereiro de 2014, que “aprova as tabelas de
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica alterado o Anexo II da Lei nº 14.759, de 28 de fevereiro de 2014, que
+**Art. 1º** Fica alterado o Anexo II da Lei nº 14.759, de 28 de fevereiro de 2014, que passa a ter a seguinte redação:
 
-**Art. 2º** Fica alterado o art. 3º da Lei nº 14.759, de 28 de fevereiro de 2014, que
+**Art. 2º** Fica alterado o art. 3º da Lei nº 14.759, de 28 de fevereiro de 2014, que passa a ter a seguinte redação:
 
 “Art. 3º As remunerações dos cargos em comissão integrantes da estrutura administrativa da Câmara Municipal são as estabelecidas no Anexo II desta Lei, o qual contém as denominações dos cargos, os símbolos e os valores das remunerações.
 

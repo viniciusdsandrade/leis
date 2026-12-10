@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.207, de 21 de dezembro de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -72,5 +70,3 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 Governador
 
 (\*) Publicada no DOE de 22-12-00
-
-PAGE
