@@ -1,0 +1,92 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10534",
+  "data": "2012-09-10",
+  "data_publicacao": "2012-09-11",
+  "titulo": "Lei nº 10.534, de 10 de setembro de 2012",
+  "slug": "leis-ordinarias-10534-2012",
+  "arquivo_sil": "lei10534-atual.doc",
+  "ementa_sil": "Dispõe sobre a limpeza urbana, seus serviços e o manejo de resíduos sólidos urbanos no Município, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10534/2012",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101515daa3f94000c",
+  "sil_id_doc_da_norma": "2c907f76515d93b101515daa3f94000c",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2012/leis-ordinarias-10534-2012.md",
+  "sha256": "9e41cc4cce741f2db66740c01fa2269d519bd6554a1182485161a933668596ec",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10534-2012.doc",
+  "sha256_fonte": "3bd80a2e7fac90ada63eaa076ae662a77d3a5532f4fc41d78df0c76b8e1e3e48",
+  "sha256_corpo": "f5aba6c0505915915f241d34a542be3bb00bc65aa966cd8463303c48efd4817d",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:03:58.204534",
+  "anexos": [
+    {
+      "nome": "lei10534_Anexo II - Cap.II.xls",
+      "sil_id_doc_da_norma": "2c907f763b61576b013b8addc204008f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763b61576b013b8addc204008f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-ii.xls",
+      "sha256_fonte": "8705bdbcd4d152775d485d16e307fcbb8fb63a0a063e6a4339a9ae9af2099d55",
+      "bytes": 59904
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap.III.xls",
+      "sil_id_doc_da_norma": "2c907f763b61576b013b8addf1710091",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763b61576b013b8addf1710091",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-iii.xls",
+      "sha256_fonte": "ee48088d43e607f36963c4cde858fd8063a693f93fae934d3f6d3951d5d4377e",
+      "bytes": 82944
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap.IV.xls",
+      "sil_id_doc_da_norma": "2c907f763b61576b013b8ade1e530093",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763b61576b013b8ade1e530093",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-iv.xls",
+      "sha256_fonte": "e03a3b1e65dcf7975314a789f560c86c8cf9c9484b99ab0dc2aa48b02726c415",
+      "bytes": 58368
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap.VI.xls",
+      "sil_id_doc_da_norma": "2c907f765fbb03df01603160aa6d0217",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765fbb03df01603160aa6d0217",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-vi.xls",
+      "sha256_fonte": "26725d75d6354ad2a19f3c33d0c4319721fba1993222726476edbdb82c29f9a3",
+      "bytes": 30208
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap.VII.xls",
+      "sil_id_doc_da_norma": "2c907f763b61576b013b8ae1723e0097",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763b61576b013b8ae1723e0097",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-vii.xls",
+      "sha256_fonte": "2cf6ddb84253cb8942d544c15d3e76b5d473fa15e0eccc631e41895309313cf2",
+      "bytes": 32768
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap.VIII.xls",
+      "sil_id_doc_da_norma": "2c907f763b61576b013b8ae1a4c80099",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763b61576b013b8ae1a4c80099",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-viii.xls",
+      "sha256_fonte": "ef95462f9a1aed8096bf9cdf23bb87a7debf8956b4dae25ea5c3159212aac9e0",
+      "bytes": 34816
+    },
+    {
+      "nome": "lei10534_Anexo II - Cap X-atual.xls",
+      "sil_id_doc_da_norma": "2c907f76515d93b101515d9f99460006",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101515d9f99460006",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10534-anexo-ii-cap-x-atual.xls",
+      "sha256_fonte": "a731c13cef2202845fcf6ad807a1e647756af5c903a23a5e41479737502bf2e7",
+      "bytes": 81408
+    },
+    {
+      "nome": "lei-10534 -Anexo II - Cap. XIV.xls",
+      "sil_id_doc_da_norma": "2c907f765fbb03df0160316de9e4021b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765fbb03df0160316de9e4021b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei-10534-anexo-ii-cap-xiv.xls",
+      "sha256_fonte": "3635c18da544b1850f222ed0112f8b91a2432aa0805bbfd869aeba3921ed9308",
+      "bytes": 29696
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
