@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10691",
+  "data": "2013-12-27",
+  "data_publicacao": "2013-12-28",
+  "titulo": "Lei nº 10.691, de 27 de dezembro de 2013",
+  "slug": "leis-ordinarias-10691-2013",
+  "arquivo_sil": "lei10691.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2014.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10691/2013",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764335bcfe014343920ca80036",
+  "sil_id_doc_da_norma": "2c907f764335bcfe014343920ca80036",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2013/leis-ordinarias-10691-2013.md",
+  "sha256": "6a793538344db4f867231ce60a0a97edba290a650a83822e4355a462cb590f1f",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10691-2013.doc",
+  "sha256_fonte": "f7116a14b51934b080f4e488f91c8f40f64732e3cb2c3045d10abff9b968fe9a",
+  "sha256_corpo": "e95c4b41119966664bbb674ac339d2b9bdce3cdbde6a2451176ab98f41c50f22",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T06:37:37.238084",
+  "anexos": [
+    {
+      "nome": "QDD.pdf",
+      "sil_id_doc_da_norma": "2c907f764335bcfe01438b2d83d10192",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764335bcfe01438b2d83d10192",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/qdd.pdf",
+      "sha256_fonte": "a535fd1c3bc0470ceabf6a95c3b3773502bb70870e160ee91285ec5078d1bf3f",
+      "bytes": 1471371
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}
