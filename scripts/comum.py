@@ -1461,10 +1461,70 @@ def pdf_escaneado(texto):
 CAMPO_PAGINA_WORD = re.compile(r"[^\n]{0,80}\bPAGE(?: \\*\*ARABIC)? \d+(?: de NUMPAGES \d+)?|PAGE")
 
 
-def sem_campo_pagina_word(corpo):
-    """Tira do fim o cabeçalho/rodapé do Word que a conversão anexa com o código de campo ("LM 4637 Página PAGE 32")."""
+# a instrução da imagem do timbre, que a conversão traz como parágrafo próprio ("EMBED Word.Picture.8")
+_SO_INSTRUCAO_DE_OBJETO = re.compile(r"(?:EMBED\s+[\w.]+\s*)+")
+
+
+def _chave_de_paragrafo(texto):
+    return re.sub(r"[\W_]+", "", texto).casefold()
+
+
+def _paragrafos_do_cabecalho_word(bruto):
+    """As chaves (só letras e algarismos) dos parágrafos do cabeçalho e do rodapé do .doc do Word 97 em diante, a
+    parte 2 do documento (ccpHdd), e das caixas de texto deles, a parte 7, com quantas vezes cada uma aparece. O campo vale de dois jeitos, porque a conversão
+    ora traz o resultado, ora a instrução com ele ("EMBED Word.Picture.8", "PAGE 5")."""
+    texto = "\r".join(t for t in (texto_do_word(bruto, 2)[0], texto_do_word(bruto, 7)[0]) if t)
+    contagem = collections.Counter()
+    for paragrafo in re.split(r"[\r\x07\x0b\x0c]", texto):
+        paragrafo = re.sub(r"[\x00-\x08\x0e-\x12\x16-\x1f]", "", paragrafo)
+        so_resultado = paragrafo
+        while True:
+            antes = so_resultado
+            so_resultado = re.sub(r"\x13[^\x13\x14\x15]*\x14", " ", so_resultado)
+            so_resultado = re.sub(r"\x13[^\x13\x14\x15]*\x15", " ", so_resultado)
+            if so_resultado == antes:
+                break
+        chaves = {_chave_de_paragrafo(re.sub(r"[\x13\x14\x15]", " ", paragrafo)),
+                  _chave_de_paragrafo(re.sub(r"[\x13\x14\x15]", " ", so_resultado))} - {""}
+        for chave in chaves:
+            contagem[chave] += 1
+    return contagem
+
+
+def sem_campo_pagina_word(corpo, bruto=None):
+    """Tira do fim o cabeçalho/rodapé do Word que a conversão anexa com o código de campo ("LM 4637 Página PAGE 32").
+
+    Com o `bruto` do .doc do Word 97 em diante, tira também o cabeçalho e o rodapé inteiros, que o textutil põe
+    depois do texto: o timbre ("ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR / EMBED Word.Picture.8") e o que mais
+    houver, menos a nota que explica o asterisco do texto e a nota de publicação, que ficam no fim. Sai do fim cada parágrafo igual, em letras, a um parágrafo do cabeçalho ou do rodapé lido do binário, e só
+    tantas vezes quantas ele aparece lá, para não levar junto o fecho do ato que repita uma linha do timbre; os
+    parágrafos sem letra e os que são só a instrução da imagem ("EMBED MSPhotoEd.3") saem com o bloco."""
     fim = corpo[len(corpo.rstrip("\n")):]
     paragrafos = corpo.rstrip("\n").split("\n\n")
+    cabecalho = _paragrafos_do_cabecalho_word(bruto) if bruto and bruto.startswith(b"\xd0\xcf\x11\xe0") else None
+    if cabecalho:
+        resto, notas, tirou = list(paragrafos), [], False
+        while len(resto) > 1:
+            chave = _chave_de_paragrafo(resto[-1])
+            # ficam, no fim: a nota do rodapé que explica o asterisco do texto ("* Dispositivos promulgados pela
+            # Câmara") e a nota de publicação do cabeçalho ("PUBLICADA NO DOE DE 09/11/2015"), como a do fim do ato
+            if (re.match(r"[*_\s]*(?:\\\*|\(\\?\*\))", resto[-1])
+                    or re.search(r"\b(?:re)?publicad[ao]s?\b", resto[-1], re.I)):
+                # sem a instrução da imagem do timbre colada ("PUBLICADA NO DOE DE 07/04/2016 EMBED Word.Picture.8")
+                nota = resto.pop()
+                limpa = re.sub(r"(?:\s+EMBED\s+[\w.]+)+(\**)$", r"\1", nota)
+                if limpa != nota and cabecalho[_chave_de_paragrafo(limpa)] > 0:
+                    nota, tirou = limpa, True
+                notas.insert(0, nota)
+                continue
+            if chave and cabecalho[chave] > 0:
+                cabecalho[chave] -= 1
+                tirou = True
+            elif chave and not _SO_INSTRUCAO_DE_OBJETO.fullmatch(resto[-1].strip("* \n")):
+                break
+            resto.pop()
+        if tirou:
+            paragrafos = resto + notas
     while paragrafos and CAMPO_PAGINA_WORD.fullmatch(paragrafos[-1].strip()):
         paragrafos.pop()
     return "\n\n".join(paragrafos) + fim
@@ -1792,7 +1852,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
         return aviso + corpo, None
     corpo = html_para_md(html, remover_inicio)
     if bruto.startswith(b"\xd0\xcf\x11\xe0") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf":
-        corpo = sem_campo_pagina_word(corpo)  # DOC/DOCX/ODT/RTF convertidos via HTML
+        corpo = sem_campo_pagina_word(corpo, bruto)  # DOC/DOCX/ODT/RTF convertidos via HTML
     if len(re.sub(r"\W", "", corpo)) < 40:
         return None, "documento vazio"
     return corpo, None

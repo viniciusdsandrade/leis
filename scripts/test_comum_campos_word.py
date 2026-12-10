@@ -10,7 +10,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (DocWordRetido, documento_para_md, extrair_texto, faixas_de_instrucao,  # noqa: E402
-                   html_do_doc_word, html_para_md, sem_instrucoes_de_campo, texto_do_word)
+                   html_do_doc_word, html_para_md, sem_campo_pagina_word, sem_instrucoes_de_campo, texto_do_word)
 
 LIVRE, FIM, SETOR_DA_FAT = 0xFFFFFFFF, 0xFFFFFFFE, 0xFFFFFFFD
 
@@ -303,6 +303,82 @@ class DocDoWordTest(unittest.TestCase):
     def test_ole_que_nao_e_do_word_passa_como_antes(self):
         self.assertEqual(self.converter(cfb({"Workbook": b"\x09\x08" * 3000}), "<p>Planilha</p>", "\x00Planilha\n"),
                          ("<p>Planilha</p>", None))
+
+
+class CabecalhoNoFimTest(unittest.TestCase):
+    """O cabeçalho e o rodapé do Word, que o textutil põe depois do texto, lidos da parte 2 do .doc (ccpHdd)."""
+    CABECALHO = 0x54  # ccpHdd no FIB do Word 97
+
+    def doc(self, cabecalho):
+        texto = "LEI Nº 6.567, DE 5 DE JANEIRO DE 2005\rArt. 1º Texto.\r"
+        return doc_word((texto, True), (cabecalho, True), ccp=len(texto), contagens={self.CABECALHO: len(cabecalho)})
+
+    def test_tira_o_timbre_e_o_rodape_do_fim(self):
+        # Lei 6.567/2005 de Alagoas: o brasão, o timbre e o número de página, no cabeçalho e no rodapé
+        cabecalho = ("\x13 EMBED Word.Picture.8  \x14\x01\x15\rESTADO DE ALAGOAS\rGABINETE DO GOVERNADOR\r\r"
+                     "\x13PAGE  \x15\r\r\x13PAGE  \x145\x15\r\r")
+        corpo = ("Art. 2º Revogam-se as disposições em contrário.\n\n***RONALDO LESSA***\n\nGovernador\n\n"
+                 "Publicada no DOE de 06 / 01 / 2005.\n\nEMBED Word.Picture.8\n\n**ESTADO DE ALAGOAS**\n\n"
+                 "**GABINETE DO GOVERNADOR**\n\nPAGE\n\nPAGE 5\n")
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc(cabecalho)),
+                         "Art. 2º Revogam-se as disposições em contrário.\n\n***RONALDO LESSA***\n\nGovernador\n\n"
+                         "Publicada no DOE de 06 / 01 / 2005.\n")
+
+    def test_o_fecho_igual_a_linha_do_timbre_fica(self):
+        # a linha do fecho que repete uma do cabeçalho fica quando o cabeçalho já saiu: cada linha sai uma vez
+        cabecalho = "GABINETE DO GOVERNADOR\rESTADO DE ALAGOAS\r"
+        corpo = "Art. 1º Texto.\n\nGABINETE DO GOVERNADOR\n\nGABINETE DO GOVERNADOR\n\nESTADO DE ALAGOAS\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc(cabecalho)),
+                         "Art. 1º Texto.\n\nGABINETE DO GOVERNADOR\n")
+        # a nota de publicação do cabeçalho fica, como a do fim do ato
+        corpo = "Art. 1º Texto.\n\n**PUBLICADA NO DOE DE 09/11/2015**\n\n**ESTADO DE ALAGOAS**\n\nEMBED MSPhotoEd.3\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("PUBLICADA NO DOE DE 09/11/2015\rESTADO DE ALAGOAS\r")),
+                         "Art. 1º Texto.\n\n**PUBLICADA NO DOE DE 09/11/2015**\n")
+        # sem a instrução da imagem colada nela (Emenda Constitucional 41/2016 de Alagoas)
+        corpo = "Art. 1º Texto.\n\nPUBLICADA NO DOE DE 07/04/2016 EMBED Word.Picture.8\n\nESTADO DE ALAGOAS\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("PUBLICADA NO DOE DE 07/04/2016\rESTADO DE ALAGOAS\r")),
+                         "Art. 1º Texto.\n\nPUBLICADA NO DOE DE 07/04/2016\n")
+        corpo = "Art. 1º Texto.\n\nPUBLICADA NO DOE DE 07/04/2016 EMBED Word.Picture.8\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("PUBLICADA NO DOE DE 07/04/2016\r")),
+                         "Art. 1º Texto.\n\nPUBLICADA NO DOE DE 07/04/2016\n")
+        # a nota que não é do cabeçalho fica como está
+        corpo = "Art. 1º Texto.\n\nPublicada no DOE de 1º/1/2000 EMBED Word.Picture.8\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("ESTADO DE ALAGOAS\r")), corpo)
+        # e o timbre acima dela sai também (Resolução 984/2026 de Alagoas)
+        corpo = ("Art. 1º Texto.\n\n**Presidente**\n\nE **ESTADO DE ALAGOAS**\n\n**PODER LEGISLATIVO**\n\n"
+                 "***Publicada no Diário Oficial Eletrônico da Assembleia Legislativa***\n\nEMBED MSPhotoEd.3\n")
+        cabecalho = "E ESTADO DE ALAGOAS\rPODER LEGISLATIVO\rPublicada no Diário Oficial Eletrônico da Assembleia Legislativa\r"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc(cabecalho)),
+                         "Art. 1º Texto.\n\n**Presidente**\n\n"
+                         "***Publicada no Diário Oficial Eletrônico da Assembleia Legislativa***\n")
+        # o fim que não é do cabeçalho fica, ainda que tenha letras dele ("Governador" em "GABINETE DO GOVERNADOR")
+        corpo = "Art. 1º Texto.\n\nFULANO DE TAL\n\nGovernador\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("GABINETE DO GOVERNADOR\r")), corpo)
+
+    def test_a_instrucao_da_imagem_do_timbre_sai_com_ele(self):
+        # Lei 7.841/2016 de Alagoas: o brasão é objeto desenhado no cabeçalho, e a instrução não está no texto dele
+        corpo = ("Art. 1º Texto.\n\nPAGE \\\\\\* MERGEFORMAT 23\n\n**ESTADO DE ALAGOAS**\n\nEMBED MSPhotoEd.3\n\n"
+                 "EMBED MSPhotoEd.3\n")
+        cabecalho = "\x13PAGE \\* MERGEFORMAT \x1423\x15\r\x08ESTADO DE ALAGOAS\r"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc(cabecalho)), "Art. 1º Texto.\n")
+        # a instrução sozinha, sem o cabeçalho, fica
+        corpo = "Art. 1º Texto.\n\nEMBED Excel.Sheet.8\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("ESTADO DE ALAGOAS\r")), corpo)
+
+    def test_a_nota_do_asterisco_fica(self):
+        # Lei 6.856/1995 de Belo Horizonte: o rodapé diz quais dispositivos a Câmara promulgou, que o texto marca com *
+        nota = "\\* Dispositivos promulgados pela Câmara Municipal, em 2 de junho de 1995."
+        corpo = "Art. 1º Texto.\n\nPrefeito de Belo Horizonte\n\n" + nota + "\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc(nota.replace("\\", "") + "\r")), corpo)
+
+    def test_sem_cabecalho_ou_sem_o_word_como_antes(self):
+        corpo = "Art. 1º Texto.\n\nESTADO DE ALAGOAS\n\nPAGE 5\n"
+        self.assertEqual(sem_campo_pagina_word(corpo, self.doc("")), "Art. 1º Texto.\n\nESTADO DE ALAGOAS\n")
+        self.assertEqual(sem_campo_pagina_word(corpo, b"PK\x03\x04"), "Art. 1º Texto.\n\nESTADO DE ALAGOAS\n")
+        self.assertEqual(sem_campo_pagina_word(corpo), "Art. 1º Texto.\n\nESTADO DE ALAGOAS\n")
+        # não esvazia o texto que fosse só o cabeçalho
+        self.assertEqual(sem_campo_pagina_word("ESTADO DE ALAGOAS\n", self.doc("ESTADO DE ALAGOAS\r")),
+                         "ESTADO DE ALAGOAS\n")
 
 
 if __name__ == "__main__":

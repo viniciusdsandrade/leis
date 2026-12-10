@@ -218,8 +218,8 @@ def converter_anexo_sem_omissoes(bruto, url):
             exigir_sem_imagem_omitida(html)
             corpo = html_para_md(html)
             if bruto.startswith(b"\xd0\xcf\x11\xe0") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf":
-                # o número de página do rodapé do Word, que o textutil põe no fim ("PAGE 13"), como em documento_para_md
-                corpo = sem_campo_pagina_word(corpo)
+                # o cabeçalho, o rodapé e o número de página do Word, que o textutil põe no fim, como em documento_para_md
+                corpo = sem_campo_pagina_word(corpo, bruto)
         if len(re.sub(r"\W", "", corpo)) < 80:
             return None, "anexo sem texto normativo suficiente"
         if motivo_retencao(corpo):
