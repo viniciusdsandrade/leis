@@ -40,5 +40,3 @@ baixado_em: 2026-10-13
 **OMAR SABINO DE PAULA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

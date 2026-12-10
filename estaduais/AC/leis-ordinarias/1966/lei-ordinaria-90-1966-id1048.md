@@ -128,5 +128,3 @@ TOTAL GERAL 86.620.700
 4.2.1.0 - Aquisição de imóveis 20.000.000 20.000.000
 
 TOTAL GERAL 87.991.700
-
-SEITE \\\*Arabisch 3

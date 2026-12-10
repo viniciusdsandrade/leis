@@ -42,5 +42,3 @@ Chapa de Serviço de Trânsito: RB-1-30
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

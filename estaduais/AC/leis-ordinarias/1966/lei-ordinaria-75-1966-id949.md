@@ -1863,5 +1863,3 @@ TOTAL GERAL CR$ 381.898.290
 | Total | 667.424.197,00 | 667.424.197,00 |
 
 **SALDO NEGATIVO** - Operações de Créditos autorizadas - CR$ 285.525.907,00 (duzentos e oitenta e cinco milhões, quinhentos e vinte e cinco mil e novecentos e sete cruzeiros).
-
-SEITE \\\*Arabisch 32

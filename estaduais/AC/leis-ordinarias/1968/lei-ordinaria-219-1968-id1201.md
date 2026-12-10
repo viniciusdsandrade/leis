@@ -171,7 +171,3 @@ SUB-TOTAL
 |  |  | 13 - SECRETARIA DE EDUCAÇÃO E CULTURA 5 - DEPARTAMENTO DE EDUCAÇÃO FÍSICA |  |  |  |
 |  | 3.1.2.0 3.1.2.21 3.1.4.7 | MATERIAL DE CONSUMO Vestuários, uniformes e equipamentos Congressos, conferências, feiras, festivais e outros certames, prêmios, condecorações e medalhas SUB-TOTAL 14 - SECRETARIA DE SAÚDE E SERVIÇO SOCIAL 5- DESPESA DE ASSISTÊNCIA MÉDICA HOSPITALAR | 3.000,00 800,00 | 3.800,00 |  |
 |  | 4.0.0.0 4.1.0.0 4.1.1.0 | DESPESAS DE CAPITAL INVESTIMENTOS OBRAS PÚBLICAS 01- Para construção do hospital de Feijó, inclusive equipamento SUB-TOTAL | 40.000,00 | 40.000,00 |  |
-
-SEITE \\\*Arabisch 6
-
-SEITE \\\*Arabisch 6

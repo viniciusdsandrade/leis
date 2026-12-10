@@ -1088,5 +1088,3 @@ ELETROACRE............. 100.000,00 ....... 100.000,00
 13 - Gratificação de serviços extraordinários................. 1.000,00
 
 19 - Ajuda de Custo .... 12.000,00.... 36.993,50 ........857.208,98
-
-SEITE \\\*Arabisch 19
