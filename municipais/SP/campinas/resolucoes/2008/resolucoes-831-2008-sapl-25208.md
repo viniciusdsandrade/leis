@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/25208"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/25208/25208_texto_integral.pdf"
 sha256_fonte: "473b1f29a3e5ca4753854bdab94570f6a803b5b4902636ad33d846733ab00bb3"
-sha256_texto: "5f2d0fd9753e057d79a68973198822493ec624f7c7fac7becd1308fd3f1e2b98"
+sha256_texto: "2d0b07f1e516c4b579a1b25479eaac3c6d37a62ab95e41091cf2dc913f19e44c"
 baixado_em: "2026-10-30"
 ---
 
@@ -47,7 +47,7 @@ ISRAEL MAZZO Diretor Geral
 
 Publicada no Diário Oficial Municipal de Campinas em 19/12/2008
 
-Retificação ONDE SE LÊ:
+RESOLUÇÃO Nº 831 DE 16 DE DEZEMBRO DE 2008 Retificação ONDE SE LÊ:
 
 Art.1°... 01.0101.01.0312002.4188.3.3.90.36 OUTROS SERV.TERC.PES.FIS R$22,70
 

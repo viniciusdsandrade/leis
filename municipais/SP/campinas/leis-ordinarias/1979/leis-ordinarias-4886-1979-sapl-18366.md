@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18366"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/18366/18366_texto_integral.pdf"
 sha256_fonte: "1e3a4627dbc3f332361b04f48440cfccf8978badcf070c185e0c67b6215457d0"
-sha256_texto: "8ea5364dfe59e65ffb8f677f8bb957731f70f0c9fd3278d785cdc4895bd38154"
+sha256_texto: "5b7df884c511fc3fdb4440fe107c670db8273eed092227fd0627819a9c3fa478"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,9 +37,9 @@ III – Proceder a estudos para elaboração e aperfeiçoamento de recursos inst
 
 **Artigo 3º** - Cabe ao Conselho de Defesa do patrimônio Histórico e Artístico:
 
-I – Sugerir aos poderes competentes, (VETADO), quando forem de âmbito estadual ou federal, medidas, inclusive pela modificação da legislação existente, para cumprimento das exigências no tocante à defesa do patrimônio histórico e
+I – Sugerir aos poderes competentes, (VETADO), quando forem de âmbito estadual ou federal, medidas, inclusive pela modificação da legislação existente, para cumprimento das exigências no tocante à defesa do patrimônio histórico e artístico;
 
-II – Efetuar, sempre que necessário, gestões junto a entidades privadas, objetivando que estas colaborem na execução da defesa do patrimônio histórico e
+II – Efetuar, sempre que necessário, gestões junto a entidades privadas, objetivando que estas colaborem na execução da defesa do patrimônio histórico e artístico;
 
 III – Elaborar o seu regimento interno.
 

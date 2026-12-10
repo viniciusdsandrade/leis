@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46356"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46356/46356_texto_integral.pdf"
 sha256_fonte: "3e2654e1d550ab4f059dbf05cd1a9fd2da11fcb91ed55b311f1825e96405f011"
-sha256_texto: "17ff1577e7ba51c0dbf19c627f1f1dfe50fff0ee1f9357d6249e6ff6873fc893"
+sha256_texto: "823c37ef5c84ec8efea51d56ffa1470dd4b924eba8d45ed6993e78b8a72612ac"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,13 +35,9 @@ IV - Rua Eustáquio Gomes: Rua 04, com início na Avenida Antonio Carlos do Amar
 
 V - Rua Camilo Chagas: Rua 05, com início na Avenida Antonio Carlos do Amaral e término na Rua Romeu Marinelli, ambas localizadas no loteamento Cidade Satélite Íris;
 
-VI - Rua Beto Carioca: Rua 06, com início na Avenida Antonio Carlos do Amaral e
+VI - Rua Beto Carioca: Rua 06, com início na Avenida Antonio Carlos do Amaral e término na Rua Romeu Marinelli, ambas localizadas no loteamento Cidade Satélite Íris;
 
-Íris;
-
-VII - Rua Lorde Edgar: Rua 07, com início na Avenida Antonio Carlos do Amaral e
-
-Íris;
+VII - Rua Lorde Edgar: Rua 07, com início na Avenida Antonio Carlos do Amaral e término na Rua Romeu Marinelli, ambas localizadas no loteamento Cidade Satélite Íris;
 
 VIII - Rua Lucas da Rosa: Rua 08, com início na Rua Reverendo José Coelho Ferraz e término na Rua Romeu Marinelli, ambas localizadas no loteamento Cidade Satélite Íris;
 

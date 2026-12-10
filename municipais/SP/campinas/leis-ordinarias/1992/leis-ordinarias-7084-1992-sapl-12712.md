@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12712"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12712/12712_texto_integral.pdf"
 sha256_fonte: "f668ace35b72fac8f3078a818dd34180095b42d3be174b660c1cab2ca1b38c99"
-sha256_texto: "caa5a24aeec431241ae0aa44707afd2e3b73a34cdb9771c36c4e4c8bf5e5b5b4"
+sha256_texto: "97b60528eaeea1c5279727d17cda01aa791af921ab74e8b61b956b20e6aa9ef3"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,13 +41,9 @@ I – Parte da passagem de pedestres, situada no jardim Carlos Lourenço (1ª pa
 
 **Artigo 7º** ­ Será instituída servidão de viela sanitária a favor da Sociedade de Abastecimento de Água e Saneamento S/A – SANASA – Campinas, nos seguintes trechos:
 
-I – Medindo 4,00m de comprimento, 3,00m de largura, perfazendo 12,00m² de
+I – Medindo 4,00m de comprimento, 3,00m de largura, perfazendo 12,00m² de área, localizada na passagem de pedestres de Quadra J – Quarteirão 6971 – Jardim Carlos Lourenço, confrontando à esquerda com o lote 30, à direita com o lote 31, no fundo com o 2º trecho da área remanescente da passagem entre os
 
-Jardim Carlos Lourenço, confrontando à esquerda com o lote 30, à direita com o lote 31, no fundo com o 2º trecho da área remanescente da passagem entre os
-
-lotes 06 e 07 e na frente com área remanescente da passagem entre os lotes 30 e 31. II ­ Medindo 25,00m de comprimento, 3,00m de largura, perfazendo 75,00m² de
-
-Jardim Carlos Lourenço, distando em toda sua extensão, 0,50m da lateral direita do lote 6 confrontando à esquerda e à direita com área remanescente da passagem entre os lotes 6 e 7, no fundo com o 1º e na frente com a Rua Hermantino Prado.
+lotes 06 e 07 e na frente com área remanescente da passagem entre os lotes 30 e 31. II ­ Medindo 25,00m de comprimento, 3,00m de largura, perfazendo 75,00m² de área, localizada na passagem de pedestres de Quadra J – Quarteirão 6971 – Jardim Carlos Lourenço, distando em toda sua extensão, 0,50m da lateral direita do lote 6 confrontando à esquerda e à direita com área remanescente da passagem entre os lotes 6 e 7, no fundo com o 1º e na frente com a Rua Hermantino Prado.
 
 **Artigo 8º** ­ Será instituída servidão para passagem de galerias de águas pluviais em toda a extensão da área, em favor da Municipalidade de Campinas.
 
