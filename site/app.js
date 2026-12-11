@@ -24,6 +24,7 @@
   var SUMARIO_ABERTO = 60;        // entradas do sumário visíveis antes de recolher os níveis de baixo
   var MIN_ARTIGOS = 8;            // a partir daí a norma ganha o campo "Ir para o art."
   var MIN_EXTENSO = 400;          // parágrafos a partir dos quais o texto é tratado como extenso
+  var MAX_MEMORIA = 120;          // respostas JSON guardadas; passando disso, sai a usada há mais tempo
   // Num texto extenso o navegador pode calcular o leiaute só dos parágrafos perto da janela
   // (content-visibility: auto). Isso exige a ancoragem de rolagem, que segura o trecho em leitura
   // quando a altura estimada de um parágrafo acima dele é corrigida. O WebKit 27 declara a ancoragem
@@ -119,17 +120,29 @@
   }
 
   function obterJSON(url, semCache) {
-    if (!semCache && memoria.has(url)) return memoria.get(url);
+    if (!semCache && memoria.has(url)) {
+      var guardada = memoria.get(url);
+      memoria.delete(url);  // volta para o fim: o Map guarda a ordem de uso
+      memoria.set(url, guardada);
+      return guardada;
+    }
     var p = fetch(url, semCache ? { cache: 'no-store' } : undefined).then(function (r) {
       if (!r.ok) { var e = new Error('HTTP ' + r.status + ' em ' + url); e.status = r.status; throw e; }
       return r.json();
     });
     if (!semCache) {
       memoria.set(url, p);
-      p.then(function (dados) { prontos.set(url, dados); }, function () { memoria.delete(url); });
+      if (memoria.size > MAX_MEMORIA) {
+        var antiga = memoria.keys().next().value;
+        memoria.delete(antiga);
+        prontos.delete(antiga);
+      }
+      p.then(function (dados) { if (memoria.get(url) === p) prontos.set(url, dados); }, function () { if (memoria.get(url) === p) memoria.delete(url); });
     }
     return p;
   }
+
+  function tem(objeto, chave) { return Object.prototype.hasOwnProperty.call(objeto, chave); }
 
   function numeroBR(n) { return Number(n).toLocaleString('pt-BR'); }
 
@@ -144,6 +157,20 @@
 
   function decodificar(caminho) {
     try { return caminho.split('/').map(decodeURIComponent).join('/'); } catch (e) { return caminho; }
+  }
+
+  // Caminho de uma norma do acervo: termina em .md e não tem trecho vazio, "." nem "..", que no
+  // endereço do texto sairiam do repositório e do commit publicados
+  function semSaltos(caminho) {
+    return caminho.split('/').every(function (p) { return p && p !== '.' && p !== '..'; });
+  }
+
+  function caminhoValido(caminho) { return typeof caminho === 'string' && /\.md$/.test(caminho) && semSaltos(caminho); }
+
+  // Endereço da tela sem a query que redes sociais e buscadores penduram antes do # (?fbclid=…);
+  // semParametros tira também os da rota (?art=…)
+  function enderecoDaTela(semParametros) {
+    return location.origin + location.pathname + (semParametros ? location.hash.split('?')[0] : location.hash);
   }
 
   function urlTexto(caminho) {
@@ -198,6 +225,22 @@
     } catch (e) { /* navegação privada ou armazenamento cheio: segue sem lembrar */ }
   }
 
+  // O histórico guardado pode ter sido escrito por outra versão da página, ou à mão: só entra o
+  // que tem o formato esperado
+  function buscasGuardadas() {
+    var v = ler('buscas', []);
+    return Array.isArray(v) ? v.filter(function (b) { return typeof b === 'string' && b.trim(); }) : [];
+  }
+
+  function recentesGuardados() {
+    var v = ler('recentes', []), saida = [];
+    if (!Array.isArray(v)) return saida;
+    v.forEach(function (r) {
+      if (r && caminhoValido(r.c) && typeof r.t === 'string' && r.t) saida.push({ c: r.c, t: r.t, e: typeof r.e === 'string' ? r.e : '' });
+    });
+    return saida;
+  }
+
   // Região de status criada com a página: quem usa leitor de tela ouve contagens e avisos sem perder o foco.
   var regiaoAnuncio = document.getElementById('anuncio'), tempoAnuncio = 0;
 
@@ -225,12 +268,13 @@
 
   function copiarPelaSelecao(texto) {
     var t = el('textarea', { class: 'visualmente-oculto', readonly: true, 'aria-hidden': 'true', tabindex: '-1' });
+    var antes = document.activeElement, ok = false;
     t.value = texto;
     document.body.appendChild(t);
     t.select();
-    var ok = false;
     try { ok = document.execCommand('copy'); } catch (e) { /* sem permissão */ }
     t.remove();
+    if (antes && antes.isConnected && antes.focus) antes.focus({ preventScroll: true });  // select() levou o foco
     return ok;
   }
 
@@ -262,9 +306,21 @@
       var ativo = document.activeElement;
       if (gatilho && gatilho.isConnected && (!ativo || ativo === document.body || ativo.id === 'conteudo')) gatilho.focus({ preventScroll: true });
     });
-    d.addEventListener('click', function (ev) { if (ev.target === d) d.close(); });  // clique fora da caixa
+    // clique fora da caixa: o botão tem de ter sido apertado lá também, senão a seleção de texto
+    // arrastada para além da borda fecharia a caixa
+    var apertouFora = false;
+    d.addEventListener('pointerdown', function (ev) { apertouFora = ev.target === d; });
+    d.addEventListener('click', function (ev) {
+      if (ev.target === d && apertouFora) d.close();
+      apertouFora = false;
+    });
     document.body.appendChild(d);
-    d.showModal();
+    if (typeof d.showModal === 'function') d.showModal();
+    else {  // navegador sem <dialog> (anterior a 2022): a caixa abre por cima da página, sem prender o foco
+      d.close = function () { d.dispatchEvent(new Event('close')); };
+      d.setAttribute('open', '');
+      d.classList.add('sem-modal');
+    }
     return d;
   }
 
@@ -284,8 +340,31 @@
       el('p', null, el('strong', null, mensagem)),
       el('p', null, dica || (semRede ? 'Você parece estar sem conexão. Reconecte e tente de novo.' :
         'Pode ser uma falha passageira da rede ou do GitHub, de onde vêm os dados. Tente de novo em instantes.')),
-      tentarDeNovo ? el('div', { class: 'acoes-aviso' }, el('button', { class: 'botao', type: 'button', onclick: tentarDeNovo }, 'Tentar de novo')) : null,
+      tentarDeNovo ? el('div', { class: 'acoes-aviso' }, el('button', { class: 'botao', type: 'button', onclick: function () {
+        segurarFoco();  // o botão sai da página com a nova tentativa
+        tentarDeNovo();
+      } }, 'Tentar de novo')) : null,
       e ? el('details', { class: 'tecnico' }, el('summary', null, 'Detalhe técnico'), el('p', null, String(e.message || e))) : null)));
+  }
+
+  // Antes de tirar da página o botão que está em foco: o foco passa para o título da tela (ou para a
+  // área de conteúdo, se ainda não há título) em vez de cair no <body>, de onde o Tab recomeça do topo
+  function segurarFoco() {
+    if (app.querySelector('h1')) focarTitulo();
+    else document.getElementById('conteudo').focus({ preventScroll: true });
+  }
+
+  // "Tentar de novo" numa tela inteira: desfaz o que a tentativa anterior ligou (o observador do
+  // campo de busca, ouvintes de rolagem) e deixa a tela refeita levar o foco ao título
+  function refazer(tela) {
+    return function () {
+      limpezas.splice(0).forEach(function (desfazer) { desfazer(); });
+      document.body.classList.remove('busca-na-pagina', 'rolou');
+      telaAtual = null;
+      nav.focado = false;
+      nav.inicial = false;
+      tela();
+    };
   }
 
   // Marcador de espera: só aparece se a resposta demorar (o CSS atrasa a entrada) e, se demorar
@@ -300,9 +379,13 @@
   }
 
   // 404 nos dados: se houve publicação com a página aberta, a versão em uso saiu do ar e a
-  // página recarrega (uma vez por versão nova) para usar a atual
+  // página recarrega (uma vez por versão nova) para usar a atual. A conferência tem intervalo
+  // mínimo, porque a busca também recebe 404 quando nenhuma palavra do acervo tem o prefixo pedido.
+  var versaoConferida = 0;        // quando dados/atual.json foi relido pela última vez
+
   function talvezVersaoNova(e) {
-    if (!e || e.status !== 404 || !estado) return;
+    if (!e || e.status !== 404 || !estado || Date.now() - versaoConferida < 60000) return;
+    versaoConferida = Date.now();
     obterJSON('dados/atual.json', true).then(function (atual) {
       if (atual.versao === estado.versao) return;
       try {
@@ -310,7 +393,7 @@
         sessionStorage.setItem('versao-recarregada', atual.versao);
       } catch (x) { /* sem sessionStorage: recarrega mesmo assim */ }
       location.reload();
-    }).catch(function () {});
+    }).catch(function () { versaoConferida = 0; });
   }
 
   // ---------------------------------------------------------------- termos (espelho de termos() em scripts/catalogo_site.py)
@@ -569,6 +652,7 @@
 
   function pastasParaSugerir() {
     if (indicePastas) return indicePastas;
+    if (!arvore) return [];  // o catálogo ainda não chegou: nada a guardar
     indicePastas = [];
     porCaminho.forEach(function (no) {
       if (!no.pai || ehAno(no)) return;
@@ -608,10 +692,10 @@
     var palavras = q ? q.split(' ') : [];
     var limite = window.innerWidth < 720 ? 6 : 8;
     if (!palavras.length) {
-      ler('buscas', []).slice(0, 5).forEach(function (b) {
+      buscasGuardadas().slice(0, 5).forEach(function (b) {
         saida.push({ icone: 'relogio', nome: b, extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
       });
-      ler('recentes', []).slice(0, 3).forEach(function (r) {
+      recentesGuardados().slice(0, 3).forEach(function (r) {
         saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: '#/d/' + codificar(r.c) });
       });
       return saida.slice(0, limite);
@@ -639,7 +723,7 @@
       saida.push({ icone: 'pasta', nome: completar(rotulo(p.no), palavras), extra: p.no.pai && p.no.pai.pai ? nomeDaPasta(p.no.pai) : 'Pasta do acervo',
         fim: numeroBR(p.no.t), href: '#/p/' + codificar(p.no.caminho) });
     });
-    ler('buscas', []).filter(function (b) { return semPontuacao(b).indexOf(q) === 0 && semPontuacao(b) !== q; }).slice(0, 2).forEach(function (b) {
+    buscasGuardadas().filter(function (b) { return semPontuacao(b).indexOf(q) === 0 && semPontuacao(b) !== q; }).slice(0, 2).forEach(function (b) {
       saida.push({ icone: 'relogio', nome: completar(b, palavras), extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
     });
     return saida.slice(0, limite);
@@ -767,7 +851,7 @@
 
   function registrarBusca(consulta) {
     var chave = semPontuacao(consulta);
-    var lista = ler('buscas', []).filter(function (b) { return semPontuacao(b) !== chave; });
+    var lista = buscasGuardadas().filter(function (b) { return semPontuacao(b) !== chave; });
     lista.unshift(consulta);
     gravar('buscas', lista.slice(0, MAX_RECENTES));
   }
@@ -881,13 +965,14 @@
   }
 
   function blocoRecentes() {
-    var docs = ler('recentes', []), buscas = ler('buscas', []);
+    var docs = recentesGuardados(), buscas = buscasGuardadas();
     if (!docs.length && !buscas.length) return null;
     var secao = el('section', { class: 'bloco', 'aria-labelledby': 't-recentes' },
       el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-recentes' }, 'Continue de onde parou'),
         el('button', { class: 'botao fantasma', type: 'button', onclick: function () {
           gravar('recentes', null);
           gravar('buscas', null);
+          segurarFoco();  // o botão sai da página junto com o bloco
           secao.remove();
           anunciar('Histórico apagado deste navegador.');
         } }, 'Limpar histórico')),
@@ -1027,7 +1112,7 @@
     }).catch(function (e) {
       talvezVersaoNova(e);
       if (minha !== rota) return;
-      erro(lista, 'Não foi possível carregar as normas desta pasta.', e, function () { telaPasta(caminho, params, minha); });
+      erro(lista, 'Não foi possível carregar as normas desta pasta.', e, refazer(function () { telaPasta(caminho, params, minha); }));
       telaPronta(minha);
     });
   }
@@ -1059,6 +1144,7 @@
           clearTimeout(tempo);
           tempo = setTimeout(function () { anunciar(plural(visiveis, 'pasta', 'pastas') + (palavras.length ? ' de ' + outras.length : '')); }, 500);
         });
+        limpezas.push(function () { clearTimeout(tempo); });
         cabeca.appendChild(el('div', { class: 'campo' }, icone('lupa'),
           el('label', { class: 'visualmente-oculto', for: 'filtro-pastas' }, 'Filtrar ' + titulo.toLowerCase() + ' por nome'), campo));
       }
@@ -1186,6 +1272,8 @@
       clearTimeout(atraso);
       atraso = setTimeout(function () { aplicar(); sincronizar(); anunciar(contador.textContent || plural(itens.length, 'norma', 'normas')); }, 160);
     });
+    // saindo da tela com o filtro recém-digitado, o atraso pendente reescreveria o endereço da tela seguinte
+    limpezas.push(function () { clearTimeout(atraso); });
     ordem.addEventListener('change', function () { aplicar(); sincronizar(); });
     telaAtual = { estado: function () { return { mostrados: mostrados }; } };
     trocar(alvo,
@@ -1236,7 +1324,7 @@
     return el('li', { class: 'norma' },
       el('span', { class: 'norma-data' }, doc[3] ? dataBR(doc[3]) : ''),
       el('div', { class: 'norma-corpo' },
-        noDaPasta ? el('a', { class: 'norma-local', href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null,
+        noDaPasta && noDaPasta !== arvore ? el('a', { class: 'norma-local', href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null,
         el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: '#/d/' + codificar(caminho) }, realce(titulo, re)),
         resumo ? el('p', { class: 'norma-resumo' + (doTexto ? ' do-texto' : '') + (caixaAlta(resumo) ? ' caixa-alta' : '') },
           doTexto ? el('span', { class: 'visualmente-oculto' }, 'Início do texto: ') : null, realce(resumo, re)) : null,
@@ -1339,7 +1427,7 @@
   }
 
   function registrarRecente(caminho, titulo, ementa) {
-    var lista = ler('recentes', []).filter(function (r) { return r.c !== caminho; });
+    var lista = recentesGuardados().filter(function (r) { return r.c !== caminho; });
     lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '' });
     gravar('recentes', lista.slice(0, MAX_RECENTES));
   }
@@ -1350,6 +1438,7 @@
   }
 
   function telaDocumento(caminho, params, minha) {
+    if (!caminhoValido(caminho)) { naoEncontrado('Este endereço não é de uma norma do acervo.', minha); return; }
     var corte = caminho.lastIndexOf('/');
     var pasta = corte >= 0 ? caminho.slice(0, corte) : '';
     var arquivo = caminho.slice(corte + 1), stem = arquivo.replace(/\.md$/, '');
@@ -1382,7 +1471,7 @@
       var sumiu = e && e.status === 404;
       if (!ctx.titulo.textContent) ctx.titulo.textContent = sumiu ? 'Norma não encontrada' : 'Não foi possível abrir esta norma';
       erro(ctx.corpo, sumiu ? 'Este arquivo não existe na versão publicada do acervo.' : 'O texto desta norma não chegou.', e,
-        sumiu ? null : function () { telaDocumento(caminho, params, minha); },
+        sumiu ? null : refazer(function () { telaDocumento(caminho, params, minha); }),
         sumiu ? 'O endereço pode estar errado, ou a norma mudou de pasta. Procure-a pela busca ou volte pela trilha acima.' : null);
       telaPronta(minha);
     });
@@ -1402,7 +1491,7 @@
       var mes = MESES_POR_EXTENSO[Number(m) - 1];
       return mes ? ', de ' + (Number(d) === 1 ? '1º' : Number(d)) + ' de ' + mes + ' de ' + a : tudo;
     });
-    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : location.href.split('?')[0];
+    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : enderecoDaTela(true);
     return [autor, epigrafe, ementa, c.publicacao, 'Disponível em: ' + fonte,
       'Acesso em: ' + hoje.getDate() + ' ' + MESES_ABREVIADOS[hoje.getMonth()] + ' ' + hoje.getFullYear()]
       .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
@@ -1460,7 +1549,7 @@
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : null;
     var acoes = el('div', { class: 'acoes' },
       fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(location.href, 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
+      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaTela(), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
       el('button', { class: 'botao', type: 'button', onclick: function (ev) {
         copiarComAviso(referencia(c, ctx.caminho, titulo, ementa), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
       } }, icone('citar'), 'Copiar referência'),
@@ -1501,7 +1590,7 @@
     }
     trocar(ctx.corpo, grade, vizinhas,
       el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
-        '. Impresso de ' + location.href.split('?')[0] + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
+        '. Impresso de ' + enderecoDaTela(true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
     registrarRecente(ctx.caminho, titulo, ementa);
     cabecaPronta(ctx.minha);
 
@@ -1610,7 +1699,8 @@
           textoEl.classList.toggle('sem-notas', caixa.checked);
           gravar('sem-notas', caixa.checked || null);
         });
-        leitura.appendChild(el('label', { class: 'opcao', for: 'sem-notas' }, caixa, 'Ocultar as ' + numeroBR(estrutura.notas) + ' notas de alteração'));
+        leitura.appendChild(el('label', { class: 'opcao', for: 'sem-notas' }, caixa,
+          estrutura.notas === 1 ? 'Ocultar a nota de alteração' : 'Ocultar as ' + numeroBR(estrutura.notas) + ' notas de alteração'));
       }
       if (temSumario) {
         var sumario = montarSumario(estrutura.secoes, ctx.caminho);
@@ -1709,7 +1799,11 @@
       trocar(textoEl, aviso('info', [
         el('p', null, 'Este texto é grande (' + (texto.length / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' MB): formatar pode levar alguns segundos.'),
         el('div', { class: 'acoes-aviso' },
-          el('button', { class: 'botao primario', type: 'button', onclick: function () { desenhar(true); } }, 'Exibir o texto'),
+          el('button', { class: 'botao primario', type: 'button', onclick: function () {
+            textoEl.setAttribute('tabindex', '-1');  // o botão sai da página: o foco passa para o texto
+            textoEl.focus({ preventScroll: true });
+            desenhar(true);
+          } }, 'Exibir o texto'),
           externo(urlTexto(ctx.caminho), 'Abrir o Markdown', 'botao'))]));
       telaPronta(ctx.minha);
     } else {
@@ -1769,10 +1863,28 @@
   var PARENTESES = /\(([^()]{2,300}(?:\([^()]{0,80}\)[^()]{0,200})?)\)/g;
   // "(Revogado)", "(VETADO)": dizem a situação do dispositivo e nunca são ocultadas
   var NOTA_DE_SITUACAO = /^\s*(?:revogad[oa]s?|vetad[oa]s?|suprimid[oa]s?|cancelad[oa]s?)\b|\b(?:revogad[oa]s?|vetad[oa]s?|suprimid[oa]s?) (?:pel[oa]s?|por)\b/i;
-  // "(Redação dada pela Lei nº…)", "(Incluído pela…)", "(Vide…)", "(Regulamento)": de onde veio o texto
-  var NOTA_DE_ALTERACAO = new RegExp('^\\s*(?:vide\\b|vig[êe]ncia\\b|regulamento\\b|produ[çc][ãa]o de efeitos?\\b|promulga[çc][ãa]o\\b|mensagem de veto\\b|nr\\b)|' +
-    '\\b(?:reda[çc][ãa]o dada|nova reda[çc][ãa]o|inclu[íi]d[oa]s? (?:pel[oa]s?|por|dada)|acrescid[oa]s? (?:pel[oa]s?|por)|acrescentad[oa]s? (?:pel[oa]s?|por)|' +
-    'renumerad[oa]s?|alterad[oa]s? (?:pel[oa]s?|por)|declarad[oa]s? inconstitucional)', 'i');
+  // Nota de alteração é a anotação de quem compilou o texto: "(Redação dada pela Lei nº…)",
+  // "(Incluído pela…)", "(Parágrafo acrescido pela…)", "(Vide Lei nº…)", "(Regulamento)", "(NR)".
+  // O texto da própria norma usa parênteses parecidos ("nos termos do art. 3º (com a redação dada
+  // pela Lei nº…), e…", "(Regulamento Aduaneiro)", "(NR-12)", "(Lei 6.374/89, art. 8º, na redação
+  // da Lei…)"), e esses não podem encolher nem sumir com "Ocultar as notas". Para ser nota, o
+  // parêntese tem de começar por maiúscula, trazer antes do verbo da alteração no máximo o
+  // dispositivo alterado (e não a citação de outra norma) e fechar a linha (fechaALinha).
+  var ALTERACAO = new RegExp('\\b(?:reda[çc][ãa]o dada|nova reda[çc][ãa]o|inclu[íi]d[oa]s? (?:pel[oa]s?|por|dada)|acrescid[oa]s? (?:pel[oa]s?|por)|' +
+    'acrescentad[oa]s? (?:pel[oa]s?|por)|renumerad[oa]s?|alterad[oa]s? (?:pel[oa]s?|por)|declarad[oa]s? inconstitucional)', 'i');
+  // dispositivos que a nota costuma nomear com número: "Item 2 acrescido…", "Primitivo § 3º renumerado…"
+  var DISPOSITIVO_ALTERADO = new RegExp('^(?:par[áa]grafo|inciso|al[íi]nea|artigo|caput|item|subitem|n[úu]mero|letra|anexo|quadro|tabela|se[çc][ãa]o|' +
+    'subse[çc][ãa]o|cap[íi]tulo|t[íi]tulo|livro|primitiv)', 'i');
+  // rótulos soltos do compilador; "Vide" só quando remete a outra norma ou a uma decisão
+  var ROTULO_DE_NOTA = new RegExp('^(?:nr\\.?|regulamento|regulamenta[çc][ãa]o|texto compilado|vide|' +
+    'vig[êe]ncia(?:\\s*:.*|\\s+(?:encerrada|prorrogada|esgotada)\\b.*)?|promulga[çc][ãa]o(?:\\s+(?:de\\s+)?partes?\\s+vetadas?|\\s+publicada\\b.*)?|' +
+    'produ[çc][ãa]o de efeitos?\\b.*|mensagem de veto\\b.*|' +
+    'vide\\b.*\\b(?:leis?|lcp|decretos?(?:-lei)?|del|dlg|medidas? provis[óo]rias?|mpv|emendas?|emc|ec|constitui[çc][ãa]o|adct|ad(?:i|in|pf|c|o)s?|' +
+    's[úu]mulas?|decis(?:[ãa]o|[õo]es)|ac[óo]rd[ãa]os?|argui[çc][ãa]o|resolu[çc](?:[ãa]o|[õo]es)|portarias?|instru[çc](?:[ãa]o|[õo]es)|atos?|' +
+    'regulamento|mensagem|retifica[çc][ãa]o)\\b.*)$', 'i');
+  var PARENTESES_SOLTOS = new RegExp(PARENTESES.source, 'g');  // para replace(), que mexe no lastIndex do outro
+  var SO_PONTUACAO = /^[\s.…;:,"“”'‘’*_~|–—()[\]-]+|[\s.…;:,"“”'‘’*_~|–—()[\]-]+$/g;
+  var BLOCO = /^(?:p|li|td|th|div|blockquote|h[1-6]|dd|dt|article|section|table|tr|ul|ol|pre)$/;
 
   function estruturar(raiz, caminho, titulo, ementa) {
     raiz.querySelectorAll('table').forEach(function (t) {
@@ -1853,8 +1965,46 @@
     }
   }
 
+  function ehNotaDeAlteracao(miolo) {
+    var t = miolo.replace(/^[\s"“”'‘’*_]+/, '').replace(/[\s.*_]+$/, ''), c = t.charAt(0);
+    if (!c || c === c.toLowerCase()) return false;  // a nota começa por maiúscula; a citação no meio da frase, não
+    if (ROTULO_DE_NOTA.test(t)) return true;
+    var m = ALTERACAO.exec(t);
+    if (!m) return false;
+    // antes do verbo vem, no máximo, o que foi alterado ("Parágrafo único", "“Caput” do artigo", "Item 2",
+    // "Pena"); a citação de outra norma traz vírgula e número ("Lei nº 6.374/89, art. 8º, na redação…")
+    var antes = t.slice(0, m.index);
+    return antes.length <= 60 && antes.indexOf(',') < 0 && (DISPOSITIVO_ALTERADO.test(t) || !/\d/.test(antes));
+  }
+
   function classeDaNota(miolo) {
-    return NOTA_DE_SITUACAO.test(miolo) ? 'nota situacao' : NOTA_DE_ALTERACAO.test(miolo) ? 'nota' : null;
+    return NOTA_DE_SITUACAO.test(miolo) ? 'nota situacao' : ehNotaDeAlteracao(miolo) ? 'nota' : null;
+  }
+
+  // o texto que vem depois de um nó, até a quebra de linha ou o fim do bloco em que ele está
+  function restoDaLinha(no) {
+    var saida = '', atual = no;
+    while (saida.length < 600) {
+      while (!atual.nextSibling) {
+        atual = atual.parentNode;
+        if (!atual || atual.nodeType !== 1 || BLOCO.test(atual.localName)) return saida;
+      }
+      atual = atual.nextSibling;
+      if (atual.nodeType === 1 && (atual.localName === 'br' || BLOCO.test(atual.localName))) return saida;
+      var t = atual.textContent, q = t.indexOf('\n');
+      if (q >= 0) return saida + t.slice(0, q);
+      saida += t;
+    }
+    return saida;
+  }
+
+  // depois da nota, até o fim da linha, só há outras notas, pontuação e os rótulos que o compilador
+  // deixa soltos, sem parênteses ("Vigência", "Regulamento", "Vide art. 96 - ADCT")
+  function fechaALinha(resto) {
+    if (!resto) return true;
+    var sobra = resto.replace(PARENTESES_SOLTOS, function (tudo, miolo) { return classeDaNota(miolo) ? '' : tudo; })
+      .replace(/vig[êe]ncia|regulamento|produ[çc][ãa]o de efeitos?/gi, '').replace(SO_PONTUACAO, '');
+    return !sobra || ehNotaDeAlteracao(sobra);
   }
 
   // devolve quantas notas de alteração (as que dá para ocultar) o texto tem
@@ -1864,7 +2014,7 @@
       var t = e.textContent.trim();
       if (t.length < 4 || t.length > 400 || t[0] !== '(' || t[t.length - 1] !== ')') return;
       var classe = classeDaNota(t.slice(1, -1));
-      if (!classe) return;
+      if (!classe || (classe === 'nota' && !fechaALinha(restoDaLinha(e)))) return;
       e.className = classe;
       if (classe === 'nota') quantas++;
     });
@@ -1878,6 +2028,10 @@
       while ((m = PARENTESES.exec(texto))) {
         var classe = classeDaNota(m[1]);
         if (!classe) continue;
+        if (classe === 'nota') {
+          var depois = texto.slice(m.index + m[0].length), quebra = depois.indexOf('\n');
+          if (!fechaALinha(quebra >= 0 ? depois.slice(0, quebra) : depois + restoDaLinha(n))) continue;
+        }
         if (!frag) frag = document.createDocumentFragment();
         if (m.index > ultimo) frag.appendChild(document.createTextNode(texto.slice(ultimo, m.index)));
         frag.appendChild(el('span', { class: classe }, m[0]));
@@ -2086,6 +2240,7 @@
     try { u = new URL(v, 'https://acervo.invalid/' + codificar(caminho)); } catch (e) { return null; }
     if (u.origin === 'https://acervo.invalid') {
       try { alvo = decodeURIComponent(u.pathname.slice(1)); } catch (e) { return null; }
+      if (!semSaltos(alvo)) return null;  // "..%2F" decodificado sairia do repositório
       if (imagem) return urlTexto(alvo);
       return /\.md$/.test(alvo) ? '#/d/' + codificar(alvo) : urlGithub(alvo);
     }
@@ -2097,10 +2252,13 @@
 
   // ---------------------------------------------------------------- busca
 
+  // sem nenhuma palavra com o prefixo, o balde não existe (404) e a busca segue vazia; se o 404 veio
+  // de uma publicação nova, talvezVersaoNova recarrega a página
   function balde(prefixo) {
     return obterJSON(base + 'b/' + encodeURIComponent(prefixo) + '.json').catch(function (e) {
-      if (e.status === 404) return {};
-      throw e;
+      if (e.status !== 404) throw e;
+      talvezVersaoNova(e);
+      return {};
     });
   }
 
@@ -2182,7 +2340,7 @@
           it.truncado = alvos.length > MAX_EXPANSAO;
           alvos = alvos.slice(0, MAX_EXPANSAO);
         } else {
-          alvos = variantes(it.termo).filter(function (t) { return t in b; });
+          alvos = variantes(it.termo).filter(function (t) { return tem(b, t); });
         }
         it.encontrados = alvos;
         return Promise.all(alvos.map(function (t) { return idsDoTermo(t, b); })).then(uniao);
@@ -2251,7 +2409,7 @@
 
   function telaBusca(params, minha) {
     var consulta = (params.get('q') || '').trim();
-    var ordem = ORDENS_BUSCA[params.get('ordem')] ? params.get('ordem') : 'relevancia';
+    var ordem = tem(ORDENS_BUSCA, params.get('ordem')) ? params.get('ordem') : 'relevancia';
     var pagina = Math.max(0, parseInt(params.get('pag') || '0', 10) || 0);
     var escopo = porCaminho.get(params.get('em') || '') || arvore;
     var noEscopo = escopo !== arvore;
@@ -2275,7 +2433,7 @@
     var cartao = melhor ? el('a', { class: 'melhor', href: '#/d/' + codificar(melhor.caminho) },
       el('span', { class: 'melhor-rotulo' }, 'Talvez você procure'), el('strong', null, melhor.nome), el('span', { class: 'melhor-ref' }, melhor.ref), icone('seta-dir')) : null;
     if (!itens.length) {
-      if (!consulta) proximoFoco = '.busca-grande input';
+      if (!consulta && !nav.inicial && !nav.restaurar) proximoFoco = '.busca-grande input';
       trocar(corpo, cartao,
         consulta ? aviso('', 'A consulta só tem palavras comuns demais para buscar (de, a, o, que…). Acrescente um termo mais específico.') : null, dicas());
       telaPronta(minha);
@@ -2298,7 +2456,7 @@
     }).catch(function (e) {
       talvezVersaoNova(e);
       if (minha !== rota) return;
-      erro(corpo, 'A busca falhou.', e, function () { telaBusca(params, minha); });
+      erro(corpo, 'A busca falhou.', e, refazer(function () { telaBusca(params, minha); }));
       telaPronta(minha);
     });
   }
@@ -2478,7 +2636,17 @@
     telaPronta(minha);
   }
 
+  // Um defeito ao montar a tela não pode deixar a página no marcador de espera nem passar por falha
+  // de rede: a tela diz o que houve, e o erro segue para o console
   function rotear() {
+    try { abrirRota(); } catch (e) {
+      erro(app, 'Não foi possível montar esta tela.', e, function () { location.reload(); },
+        'A falha é desta página, não da sua conexão. Tente de novo ou volte ao início pelo nome do site, no alto.');
+      setTimeout(function () { throw e; }, 0);
+    }
+  }
+
+  function abrirRota() {
     var h = location.hash.replace(/^#/, '') || '/';
     if (h[0] !== '/') {  // âncora comum (#conteudo), não uma rota: a tela fica como está
       if (rota) return;
@@ -2489,6 +2657,7 @@
     var params = new URLSearchParams(q);
     // outro artigo ou outra seção da norma que já está na tela: só rola até lá
     if (h.indexOf('/d/') === 0 && docAberto && docAberto.pronto && docAberto.caminho === decodificar(h.slice(3))) {
+      fecharFolhas();  // o sumário aberto em tela estreita ficaria por cima do trecho
       if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, true);
       return;
     }
@@ -2562,7 +2731,13 @@
   }
 
   function ligarTopo() {
-    ligarBusca(document.getElementById('busca-topo'), { pasta: function () { return contexto; }, aoSair: fecharBuscaDoTopo });
+    var formTopo = document.getElementById('busca-topo');
+    ligarBusca(formTopo, { pasta: function () { return contexto; }, aoSair: fecharBuscaDoTopo });
+    // em tela estreita a busca aberta cobre o cabeçalho: quando o foco vai para fora dela (Tab), ela
+    // fecha, para o botão que recebeu o foco não ficar escondido atrás dela
+    document.addEventListener('focusin', function (ev) {
+      if (!formTopo.contains(ev.target)) document.body.classList.remove('busca-aberta');
+    });
     botaoBusca.addEventListener('click', abrirBuscaDoTopo);
     document.querySelector('.busca-fechar').addEventListener('click', fecharBuscaDoTopo);
 
