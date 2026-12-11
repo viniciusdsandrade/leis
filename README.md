@@ -10,8 +10,8 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 [![progresso](progresso.svg)](PROGRESSO.md)
 
 **[Consulta no navegador](https://viniciusdsandrade.github.io/leis/)**: busca por número, ano ou
-palavras da ementa, navegação pelas pastas e leitura de cada norma, com o link para a fonte
-oficial. O site é refeito a cada atualização deste repositório.
+palavras da ementa, navegação pelas pastas e leitura de cada norma, com sumário, link direto para
+cada artigo e o link para a fonte oficial. O site é refeito a cada atualização deste repositório.
 
 > [!IMPORTANT]
 > Os textos têm caráter informativo e **não substituem a publicação oficial**. São conversões
@@ -22,7 +22,7 @@ oficial. O site é refeito a cada atualização deste repositório.
 
 ## O acervo
 
-Em 10/12/2026 eram **1.558.354 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 11/12/2026 eram **1.558.354 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
