@@ -23,6 +23,14 @@
   var MAX_RECENTES = 8;           // normas e buscas lembradas no navegador
   var SUMARIO_ABERTO = 60;        // entradas do sumário visíveis antes de recolher os níveis de baixo
   var MIN_ARTIGOS = 8;            // a partir daí a norma ganha o campo "Ir para o art."
+  var MIN_EXTENSO = 400;          // parágrafos a partir dos quais o texto é tratado como extenso
+  // Num texto extenso o navegador pode calcular o leiaute só dos parágrafos perto da janela
+  // (content-visibility: auto). Isso exige a ancoragem de rolagem, que segura o trecho em leitura
+  // quando a altura estimada de um parágrafo acima dele é corrigida. O WebKit 27 declara a ancoragem
+  // mas deixa passar parte das correções (o texto salta uma ou duas linhas ao rolar para cima), por
+  // isso fica com o leiaute inteiro.
+  var SOB_DEMANDA = !!(window.CSS && CSS.supports && CSS.supports('content-visibility', 'auto') &&
+    CSS.supports('overflow-anchor', 'auto')) && navigator.vendor !== 'Apple Computer, Inc.';
 
   var app = document.getElementById('app');
   var campoTopo = document.getElementById('q-topo');
@@ -1409,11 +1417,11 @@
     return semMarcas(s);
   }
 
-  // "5", "5º", "art. 5º-A" ou "5a" -> "5", "5", "5-a", "5-a"
+  // "5", "5º", "art. 5º-A", "5a" ou "1.040" -> "5", "5", "5-a", "5-a", "1040"
   function idDoArtigo(valor) {
     var v = String(valor || '').toLowerCase().replace(/^\s*art(?:igo)?\.?\s*/, '').trim();
-    var m = /^(\d+)\s*(?:[º°]|o\b)?\.?\s*(?:[-–]?\s*([a-z]))?$/.exec(v);
-    return m ? String(Number(m[1])) + (m[2] ? '-' + m[2] : '') : null;
+    var m = /^(\d{1,3}(?:\.\d{3})+|\d+)\s*(?:[º°]|o\b)?\.?\s*(?:[-–]?\s*([a-z]))?$/.exec(v);
+    return m ? String(Number(m[1].replace(/\./g, ''))) + (m[2] ? '-' + m[2] : '') : null;
   }
 
   function montarDocumento(ctx, texto, dados) {
@@ -1478,6 +1486,7 @@
     anexar(ctx.cabeca, [avisos.length ? el('div', { class: 'doc-avisos' }, avisos) : null, acoes, leitura, detalhes]);
 
     var textoEl = el('article', { class: 'texto' + (ler('sem-notas', false) ? ' sem-notas' : ''), lang: 'pt-BR' });
+    var extenso = null;  // {paragrafos, tamanhos, recuos, largura} do texto extenso com leiaute sob demanda
     var grade = el('div', { class: 'doc-grade sem-lateral' }, textoEl);
     var vizinhas = null;
     if (dados && indice >= 0) {
@@ -1519,12 +1528,59 @@
         return;
       }
       alvo.scrollIntoView({ block: 'start' });
+      var topo = alvo.getBoundingClientRect().top;
+      firmar(alvo, function () { return topo; });
       if (focar) { alvo.setAttribute('tabindex', '-1'); alvo.focus({ preventScroll: true }); }
+    }
+
+    // Num texto extenso o navegador só calcula o leiaute dos parágrafos perto da janela, e os
+    // vizinhos do bloco a que se acabou de chegar ganham a altura real nos quadros seguintes:
+    // confere se o bloco continua onde foi posto.
+    function firmar(bloco, desejado) {
+      if (!extenso) return;
+      var vezes = 3;
+      var conferir = function () {
+        if (ctx.minha !== rota || !bloco.isConnected) return;
+        var desvio = bloco.getBoundingClientRect().top - desejado();
+        if (Math.abs(desvio) > 1) window.scrollBy(0, desvio);
+        if (--vezes > 0) requestAnimationFrame(conferir);
+      };
+      requestAnimationFrame(conferir);
+    }
+
+    function limiteDoTopo() {
+      return Math.max(0, document.querySelector('.topo').getBoundingClientRect().bottom);
+    }
+
+    // A posição de leitura é guardada pelo bloco do texto que está no alto da janela (e pela parte
+    // dele que já passou), além da rolagem em pixels: a mesma rolagem cai em outro artigo quando o
+    // texto é refeito com alturas estimadas ou em outra largura de janela.
+    function ancoraDeLeitura() {
+      var blocos = textoEl.children, lo = 0, hi = blocos.length - 1, achado = -1, limite = limiteDoTopo();
+      while (lo <= hi) {
+        var meio = (lo + hi) >> 1;
+        if (blocos[meio].getBoundingClientRect().bottom > limite) { achado = meio; hi = meio - 1; } else lo = meio + 1;
+      }
+      if (achado < 0) return null;
+      var caixa = blocos[achado].getBoundingClientRect();
+      return { bloco: achado, desvio: Math.round(caixa.top), limite: Math.round(limite),
+        parte: caixa.top < limite && caixa.height > 0 ? (limite - caixa.top) / caixa.height : 0 };
+    }
+
+    function reporLeitura(r) {
+      var a = r.extra, bloco = a && typeof a.bloco === 'number' ? textoEl.children[a.bloco] : null;
+      if (!bloco) { window.scrollTo(0, r.y); return; }
+      var desejado = function () {
+        var limite = limiteDoTopo();
+        return a.parte > 0 ? limite - a.parte * bloco.getBoundingClientRect().height : limite + a.desvio - (a.limite || 0);
+      };
+      window.scrollBy(0, bloco.getBoundingClientRect().top - desejado());
+      firmar(bloco, desejado);
     }
 
     function formIrPara(sufixo) {
       var id = 'ir-art-' + sufixo;
-      var campo = el('input', { id: id, inputmode: 'numeric', autocomplete: 'off', placeholder: 'nº', 'aria-describedby': id + '-erro' });
+      var campo = el('input', { id: id, autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'nº', 'aria-describedby': id + '-erro' });
       var falha = el('p', { class: 'irpara-erro', id: id + '-erro', role: 'alert' });
       return el('form', { class: 'irpara', onsubmit: function (ev) {
         ev.preventDefault();
@@ -1579,11 +1635,41 @@
         limpezas.push(function () { window.removeEventListener('scroll', aoRolar); });
         sumario.acompanhar();
       }
+      if (estrutura) {
+        // Ao girar o aparelho ou mudar a largura da janela, o navegador mantém a rolagem em pixels e
+        // o texto, refeito em outra largura, vai parar em outro artigo. O trecho em leitura fica
+        // anotado a cada rolagem e é reposto quando a largura muda.
+        var ancora = null, quadro = 0, larguraDaJanela = window.innerWidth;
+        var anotar = function () {
+          if (quadro) return;
+          quadro = requestAnimationFrame(function () { quadro = 0; ancora = ancoraDeLeitura(); });
+        };
+        var aoRedimensionar = function () {
+          if (window.innerWidth === larguraDaJanela) return;  // só a altura mudou (a barra do navegador, no celular)
+          larguraDaJanela = window.innerWidth;
+          if (extenso) extenso.largura = estimarAlturas(textoEl, extenso);
+          if (ancora && ancora.bloco > 0) reporLeitura({ y: window.scrollY, extra: ancora });
+        };
+        window.addEventListener('scroll', anotar, { passive: true });
+        window.addEventListener('resize', aoRedimensionar);
+        limpezas.push(function () {
+          cancelAnimationFrame(quadro);
+          window.removeEventListener('scroll', anotar);
+          window.removeEventListener('resize', aoRedimensionar);
+        });
+        // a lateral pode ter mudado a largura da coluna depois da primeira estimativa
+        if (extenso && Math.abs(textoEl.clientWidth - extenso.largura) > 8) extenso.largura = estimarAlturas(textoEl, extenso);
+      }
       docAberto.pronto = true;
       docAberto.irPara = irPara;
+      docAberto.repor = reporLeitura;
+      if (estrutura) telaAtual = { estado: ancoraDeLeitura };
       // quem chega pelo link de um artigo vai até ele; quem volta pelo histórico, para onde estava
       if (!(nav.restaurar && nav.restaurar.y) && (ctx.params.get('art') || ctx.params.get('sec'))) irPara(ctx.params, !nav.inicial);
-      else telaPronta(ctx.minha);
+      else {
+        telaPronta(ctx.minha);
+        if (nav.restaurar && estrutura) reporLeitura(nav.restaurar);
+      }
     }
 
     function desenhar(aPedido) {
@@ -1593,8 +1679,20 @@
         try {
           var frag = renderizar(corpoMd, ctx.caminho);
           estrutura = estruturar(frag, ctx.caminho, titulo, ementa);
+          var paragrafos = [];
+          for (var b = frag.firstElementChild; b; b = b.nextElementSibling) if (b.localName === 'p') paragrafos.push(b);
+          if (paragrafos.length >= MIN_EXTENSO) {
+            textoEl.classList.add('extenso');
+            if (SOB_DEMANDA) {
+              extenso = { paragrafos: paragrafos, tamanhos: paragrafos.map(tamanhoDoParagrafo), recuos: paragrafos.map(recuoDoParagrafo), largura: 0 };
+              extenso.largura = estimarAlturas(textoEl, extenso);
+              textoEl.classList.add('sob-demanda');
+            }
+          }
           trocar(textoEl, frag);
         } catch (e) {
+          extenso = null;
+          textoEl.classList.remove('extenso', 'sob-demanda');
           trocar(textoEl, el('pre', null, corpoMd));
         }
         if (aPedido) nav.restaurar = null;  // a página já foi usada: não há rolagem a repor
@@ -1619,6 +1717,36 @@
     }
   }
 
+  // Texto extenso (a Constituição, os códigos): o navegador só calcula o leiaute dos parágrafos perto
+  // da janela (content-visibility: auto, no CSS) e reserva para os outros a altura estimada aqui,
+  // pelo número de caracteres. Sem a estimativa a barra de rolagem mudaria de tamanho a cada trecho.
+  // 0,505 em por caractere é a média medida no corpo do texto, já com a sobra do fim das linhas; a
+  // nota de alteração vem em corpo menor e ocupa uns 70% disso.
+  function tamanhoDoParagrafo(e) {
+    var n = e.textContent.length;
+    e.querySelectorAll('.nota').forEach(function (nota) { n -= nota.textContent.length * 0.3; });
+    return n;
+  }
+
+  // recuo do inciso, da alínea e do item, em em: os mesmos de estilo.css
+  function recuoDoParagrafo(e) {
+    return e.classList.contains('d-inc') ? 1.5 : e.classList.contains('d-ali') ? 3 : e.classList.contains('d-item') ? 4.5 : 0;
+  }
+
+  function estimarAlturas(textoEl, extenso) {
+    var largura = textoEl.clientWidth;
+    if (!largura) return 0;
+    var estilo = getComputedStyle(textoEl), corpo = parseFloat(estilo.fontSize) || 18;
+    var linha = parseFloat(estilo.lineHeight) || corpo * 1.7;
+    var recuo = corpo * (window.innerWidth < 720 ? 1.1 / 1.5 : 1);  // em tela estreita os recuos encolhem
+    for (var k = 0; k < extenso.paragrafos.length; k++) {
+      var porLinha = Math.max(12, (largura - extenso.recuos[k] * recuo) / (corpo * 0.505));
+      var linhas = Math.max(1, Math.ceil(extenso.tamanhos[k] / porLinha));
+      extenso.paragrafos[k].style.setProperty('contain-intrinsic-block-size', 'auto ' + Math.round(linhas * linha) + 'px');
+    }
+    return largura;
+  }
+
   // tabela mais larga que a coluna rola para o lado: a caixa entra na ordem do Tab para rolar pelo teclado
   function rolagemDasTabelas(textoEl) {
     textoEl.querySelectorAll('.tabela').forEach(function (caixa) {
@@ -1635,7 +1763,8 @@
   // de incisos, alíneas e itens (a hierarquia da LC 95/1998), notas de alteração discretas e os
   // títulos numerados para o sumário. Nada disso muda as palavras do texto.
 
-  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d+)\s*(?:[ºo°]|\.)?(?:[-–]([a-z])\b)?/i;
+  // "Art. 5º", "Art. 5º-A", "Artigo 12" e, nos códigos, o milhar com ponto: "Art. 1.040."
+  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d{1,3}(?:\.\d{3})+(?!\d)|\d+)\s*(?:[ºo°]|\.)?(?:[-–]([a-z])\b)?/i;
   var ROMANO = /^M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/;
   var PARENTESES = /\(([^()]{2,300}(?:\([^()]{0,80}\)[^()]{0,200})?)\)/g;
   // "(Revogado)", "(VETADO)": dizem a situação do dispositivo e nunca são ocultadas
@@ -1665,7 +1794,7 @@
     raiz.querySelectorAll('p, li, td, h1, h2, h3, h4, h5, h6').forEach(function (e) {
       var m = ARTIGO.exec(e.textContent.slice(0, 40));
       if (!m) return;
-      var id = 'art-' + Number(m[1]) + (m[2] ? '-' + m[2].toLowerCase() : '');
+      var id = 'art-' + Number(m[1].replace(/\./g, '')) + (m[2] ? '-' + m[2].toLowerCase() : '');
       if (usados.has(id)) return;
       usados.add(id);
       e.id = id;
@@ -2360,7 +2489,7 @@
     var params = new URLSearchParams(q);
     // outro artigo ou outra seção da norma que já está na tela: só rola até lá
     if (h.indexOf('/d/') === 0 && docAberto && docAberto.pronto && docAberto.caminho === decodificar(h.slice(3))) {
-      if (nav.restaurar) window.scrollTo(0, nav.restaurar.y); else docAberto.irPara(params, true);
+      if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, true);
       return;
     }
     var minha = ++rota;

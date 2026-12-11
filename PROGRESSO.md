@@ -1,6 +1,6 @@
 # Progresso
 
-Gerado em 11/12/2026 13:22:36 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 11/12/2026 14:39:30 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
