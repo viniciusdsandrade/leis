@@ -5,7 +5,11 @@
  * de busca, b/<prefixo>.json e t/<termo>.json. O texto de cada norma é lido do
  * raw.githubusercontent.com, no commit do catálogo, e renderizado com o markdown-it (vendor/).
  *
- * Rotas, no hash: #/ · #/p/<pasta> · #/d/<arquivo.md>[?art=N] · #/busca?q=…&em=<pasta>&ordem=…&pag=…
+ * Rotas, no hash: #/ · #/p/<pasta>[?filtro=…&ordem=…] · #/d/<arquivo.md>[?art=N ou ?sec=<id>] ·
+ * #/busca?q=…&em=<pasta>&ordem=…&pag=…
+ *
+ * Fica só no navegador (localStorage, chaves "leis:…"): o tema escolhido, as normas e as buscas
+ * recentes, as notas de alteração ocultas e o atalho de teclado desligado.
  */
 (function () {
   'use strict';
@@ -13,19 +17,28 @@
   var SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8;
   var VERSAO_TERMOS = 2;          // a de scripts/catalogo_site.py
   var POR_PAGINA = 30;            // resultados de busca por página
-  var PASSO_LISTA = 200;          // normas exibidas por vez numa pasta
+  var PASSO_LISTA = 100;          // normas exibidas por vez numa pasta
   var TEXTO_GRANDE = 1500000;     // acima disso o texto só é renderizado a pedido
   var MAX_EXPANSAO = 200;         // termos de um prefixo (termo*)
+  var MAX_RECENTES = 8;           // normas e buscas lembradas no navegador
+  var SUMARIO_ABERTO = 60;        // entradas do sumário visíveis antes de recolher os níveis de baixo
+  var MIN_ARTIGOS = 8;            // a partir daí a norma ganha o campo "Ir para o art."
 
   var app = document.getElementById('app');
+  var campoTopo = document.getElementById('q-topo');
   var estado = null, arvore = null, base = '';
   var folhas = [], inicios = [];  // pastas com normas próprias, em ordem de id
   var porCaminho = new Map();     // caminho da pasta -> nó da árvore
   var memoria = new Map();        // url -> Promise do JSON
+  var prontos = new Map();        // url -> JSON já lido, para montar a tela sem esperar
   var stop = new Set();
   var md = null;
   var rota = 0;                   // cada navegação ganha um número; respostas antigas são descartadas
-  var ultimaBusca = null;         // ids ordenados da última busca, para paginar sem refazer
+  var ultimaBusca = null;         // resultado da última consulta, para refinar e paginar sem refazer
+  var limpezas = [];              // o que desfazer ao sair da tela (ouvintes de rolagem, observadores)
+  var telaAtual = null;           // {estado()} da tela em exibição: o que a volta do histórico repõe
+  var contexto = null;            // pasta da tela em exibição: a busca do topo oferece buscar só nela
+  var docAberto = null;           // norma em exibição: ir a outro artigo ou seção só rola a página
 
   // ---------------------------------------------------------------- utilidades
 
@@ -56,6 +69,47 @@
     for (var i = 1; i < arguments.length; i++) anexar(alvo, arguments[i]);
   }
 
+  // Ícones de traço, 24 × 24. Sempre decorativos: o texto ao lado, ou o aria-label do botão, diz o que é.
+  var ICONES = {
+    lupa: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
+    'seta-dir': '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    'seta-esq': '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    externo: '<path d="M14 5h5v5M19 5l-8 8"/><path d="M11 7H6.5A1.5 1.5 0 0 0 5 8.5v9A1.5 1.5 0 0 0 6.5 19h9a1.5 1.5 0 0 0 1.5-1.5V13"/>',
+    link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    citar: '<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 2.6-1.2 4.2-3.5 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 2.6-1.2 4.2-3.5 5"/>',
+    imprimir: '<path d="M7 9V4h10v5"/><path d="M7 17H5.5A1.5 1.5 0 0 1 4 15.5v-5A1.5 1.5 0 0 1 5.5 9h13a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5H17"/><path d="M7 14h10v6H7z"/>',
+    sumario: '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+    fechar: '<path d="M6 6l12 12M18 6 6 18"/>',
+    alerta: '<path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2v.01"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.01"/>',
+    'sem-vigor': '<circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/>',
+    ocr: '<path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 12h8"/>',
+    incompleto: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2 1-1.2 1.8M12 16.8v.01"/>',
+    relogio: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    pasta: '<path d="M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/>',
+    documento: '<path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+    check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+    chevron: '<path d="m9 6 6 6-6 6"/>',
+    escudo: '<path d="M12 3 5 6v5.5c0 4.3 2.9 7.6 7 9.5 4.1-1.9 7-5.2 7-9.5V6z"/><path d="m9 12 2.2 2.2L15 10.5"/>',
+    ramo: '<circle cx="6.5" cy="6" r="2"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="9" r="2"/><path d="M6.5 8v8M17.5 11c0 3-4 3.5-11 4"/>'
+  };
+
+  function icone(nome, classe) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('class', 'icone' + (classe ? ' ' + classe : ''));
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    svg.innerHTML = ICONES[nome];
+    return svg;
+  }
+
+  // link que sai do site: abre em outra aba e avisa disso, para quem vê e para quem ouve
+  function externo(href, rotuloLink, classe) {
+    return el('a', { class: classe || null, href: href, target: '_blank', rel: 'noopener noreferrer' },
+      rotuloLink, icone('externo'), el('span', { class: 'visualmente-oculto' }, ' (abre em outra aba)'));
+  }
+
   function obterJSON(url, semCache) {
     if (!semCache && memoria.has(url)) return memoria.get(url);
     var p = fetch(url, semCache ? { cache: 'no-store' } : undefined).then(function (r) {
@@ -64,7 +118,7 @@
     });
     if (!semCache) {
       memoria.set(url, p);
-      p.catch(function () { memoria.delete(url); });
+      p.then(function (dados) { prontos.set(url, dados); }, function () { memoria.delete(url); });
     }
     return p;
   }
@@ -88,8 +142,8 @@
     return 'https://raw.githubusercontent.com/' + estado.repo + '/' + estado.commit + '/' + codificar(caminho);
   }
 
-  function urlGithub(caminho) {
-    return 'https://github.com/' + estado.repo + '/blob/' + estado.commit + '/' + codificar(caminho);
+  function urlGithub(caminho, tipo) {
+    return 'https://github.com/' + estado.repo + '/' + (tipo || 'blob') + '/' + estado.commit + '/' + codificar(caminho);
   }
 
   function arquivoPasta(pasta) { return base + 'p/' + (pasta ? codificar(pasta) : '_raiz') + '.json'; }
@@ -98,16 +152,144 @@
 
   function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }
 
-  function definirTitulo(t) { document.title = (t ? t + ' · ' : '') + 'Legislação brasileira'; }
+  function definirTitulo(t) { document.title = t ? t + ' · Legislação brasileira' : 'Legislação brasileira · consulta ao acervo'; }
 
-  function erro(alvo, mensagem, e, tentarDeNovo) {
-    trocar(alvo, el('div', { class: 'aviso perigo', role: 'alert' },
-      el('p', null, el('strong', null, mensagem)),
-      e ? el('p', { class: 'suave' }, String(e.message || e)) : null,
-      tentarDeNovo ? el('p', null, el('button', { class: 'botao', type: 'button', onclick: tentarDeNovo }, 'Tentar de novo')) : null));
+  // Ementas e resumos que vieram da fonte com HTML (<a class="…">, &nbsp;): fica só o texto. O
+  // <template> não executa nem carrega nada do que recebe.
+  var ETIQUETA = /<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/i, ENTIDADE = /&(?:[a-z]+|#\d+|#x[0-9a-f]+);/i, ETIQUETA_CORTADA = /<[a-z][^<>]*$/i;
+  var modeloTexto = document.createElement('template');
+
+  function semMarcas(s) {
+    s = s == null ? '' : String(s);
+    if (s.indexOf('<') < 0 && s.indexOf('&') < 0) return s;
+    if (!ETIQUETA.test(s) && !ENTIDADE.test(s)) return s;
+    modeloTexto.innerHTML = s.replace(ETIQUETA_CORTADA, '');
+    return modeloTexto.content.textContent.replace(/\s+/g, ' ').trim();
   }
 
-  function carregando(texto) { return el('p', { class: 'carregando' }, texto); }
+  // texto todo em maiúsculas (com ao menos `minimo` letras): na tela ele sai menor e mais espaçado
+  function caixaAlta(s, minimo) {
+    var maiusculas = 0, minusculas = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s[i];
+      if (c !== c.toLowerCase()) maiusculas++; else if (c !== c.toUpperCase()) minusculas++;
+    }
+    return maiusculas >= (minimo || 14) && minusculas <= maiusculas * 0.2;
+  }
+
+  function slug(s) { return semAcento(String(s).toLowerCase()).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+
+  function ler(chave, padrao) {
+    try { var v = localStorage.getItem('leis:' + chave); return v == null ? padrao : JSON.parse(v); } catch (e) { return padrao; }
+  }
+
+  function gravar(chave, valor) {
+    try {
+      if (valor == null) localStorage.removeItem('leis:' + chave);
+      else localStorage.setItem('leis:' + chave, JSON.stringify(valor));
+    } catch (e) { /* navegação privada ou armazenamento cheio: segue sem lembrar */ }
+  }
+
+  // Região de status criada com a página: quem usa leitor de tela ouve contagens e avisos sem perder o foco.
+  var regiaoAnuncio = document.getElementById('anuncio'), tempoAnuncio = 0;
+
+  function anunciar(texto) {
+    clearTimeout(tempoAnuncio);
+    regiaoAnuncio.textContent = '';
+    tempoAnuncio = setTimeout(function () { regiaoAnuncio.textContent = texto; }, 80);
+  }
+
+  var regiaoRecados = document.getElementById('recados'), tempoRecado = 0;
+
+  function recado(texto, falhou) {
+    var r = el('div', { class: 'recado' }, icone(falhou ? 'alerta' : 'check'), el('span', null, texto));
+    trocar(regiaoRecados, r);
+    clearTimeout(tempoRecado);
+    tempoRecado = setTimeout(function () { r.remove(); }, 5000);
+  }
+
+  function copiar(texto) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(texto).then(function () { return true; }, function () { return copiarPelaSelecao(texto); });
+    }
+    return Promise.resolve(copiarPelaSelecao(texto));
+  }
+
+  function copiarPelaSelecao(texto) {
+    var t = el('textarea', { class: 'visualmente-oculto', readonly: true, 'aria-hidden': 'true', tabindex: '-1' });
+    t.value = texto;
+    document.body.appendChild(t);
+    t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { /* sem permissão */ }
+    t.remove();
+    return ok;
+  }
+
+  // copia e confirma; se o navegador não deixar, mostra o texto para copiar à mão
+  function copiarComAviso(texto, confirmacao, tituloDaCaixa, gatilho) {
+    return copiar(texto).then(function (ok) {
+      if (ok) { recado(confirmacao); return; }
+      var campo = el('textarea', { class: 'para-copiar', readonly: true, rows: '5', 'aria-label': tituloDaCaixa });
+      campo.value = texto;
+      abrirFolha(tituloDaCaixa, [el('p', null, 'O navegador não permitiu copiar sozinho. Selecione o texto abaixo e copie.'), campo], null, gatilho);
+      campo.focus();
+      campo.select();
+    });
+  }
+
+  // Caixa modal: o <dialog> prende o foco, fecha no Esc e devolve o foco a quem abriu.
+  // gatilho é o botão que abriu a caixa: ao fechar, o foco volta para ele. O navegador já faz isso
+  // quando o botão estava em foco, mas o Safari não põe o foco no botão que recebe um clique.
+  function abrirFolha(titulo, conteudo, aoFechar, gatilho) {
+    var d = el('dialog', { class: 'folha', 'aria-labelledby': 'folha-titulo' },
+      el('div', { class: 'folha-cabeca' }, el('h2', { id: 'folha-titulo' }, titulo),
+        el('button', { class: 'icone-botao', type: 'button', 'aria-label': 'Fechar', onclick: function () { d.close(); } }, icone('fechar'))),
+      el('div', { class: 'folha-corpo' }, conteudo));
+    d.addEventListener('close', function () {
+      if (aoFechar) aoFechar();
+      d.remove();
+      // se a tela já pôs o foco em outro lugar (a seção escolhida no sumário), ele fica lá; solto no
+      // corpo da página ou na área de conteúdo (onde o Safari o deixa), volta para o botão
+      var ativo = document.activeElement;
+      if (gatilho && gatilho.isConnected && (!ativo || ativo === document.body || ativo.id === 'conteudo')) gatilho.focus({ preventScroll: true });
+    });
+    d.addEventListener('click', function (ev) { if (ev.target === d) d.close(); });  // clique fora da caixa
+    document.body.appendChild(d);
+    d.showModal();
+    return d;
+  }
+
+  function fecharFolhas() {
+    document.querySelectorAll('dialog.folha[open]').forEach(function (d) { d.close(); });
+  }
+
+  function aviso(tipo, conteudo, props) {
+    var p = { class: 'aviso' + (tipo ? ' ' + tipo : '') };
+    if (props) Object.keys(props).forEach(function (k) { p[k] = props[k]; });
+    return el('div', p, icone(tipo === 'perigo' ? 'sem-vigor' : tipo === 'info' ? 'info' : 'alerta'), el('div', null, conteudo));
+  }
+
+  function erro(alvo, mensagem, e, tentarDeNovo, dica) {
+    var semRede = navigator.onLine === false;
+    trocar(alvo, el('div', { class: 'aviso perigo', role: 'alert' }, icone('alerta'), el('div', null,
+      el('p', null, el('strong', null, mensagem)),
+      el('p', null, dica || (semRede ? 'Você parece estar sem conexão. Reconecte e tente de novo.' :
+        'Pode ser uma falha passageira da rede ou do GitHub, de onde vêm os dados. Tente de novo em instantes.')),
+      tentarDeNovo ? el('div', { class: 'acoes-aviso' }, el('button', { class: 'botao', type: 'button', onclick: tentarDeNovo }, 'Tentar de novo')) : null,
+      e ? el('details', { class: 'tecnico' }, el('summary', null, 'Detalhe técnico'), el('p', null, String(e.message || e))) : null)));
+  }
+
+  // Marcador de espera: só aparece se a resposta demorar (o CSS atrasa a entrada) e, se demorar
+  // mais, o leitor de tela também é avisado.
+  function esqueleto(rotuloEspera, blocos) {
+    var caixa = el('div', { class: 'esqueleto' }, el('p', { class: 'esqueleto-rotulo' }, rotuloEspera));
+    for (var k = 0; k < (blocos || 3); k++) {
+      caixa.appendChild(el('div', { 'aria-hidden': 'true' }, el('i', { class: 'titulo' }), el('i', { class: 'longa' }), el('i', { class: 'media' })));
+    }
+    setTimeout(function () { if (caixa.isConnected) anunciar(rotuloEspera); }, 1500);
+    return caixa;
+  }
 
   // 404 nos dados: se houve publicação com a página aberta, a versão em uso saiu do ar e a
   // página recarrega (uma vez por versão nova) para usar a atual
@@ -196,27 +378,397 @@
     return f && id >= f.i && id < f.i + f.q ? f : null;
   }
 
-  function anoDe(no) { return /^\d{4}$/.test(no.n) ? Number(no.n) : 0; }
+  function ehAno(no) { return /^\d{4}$/.test(no.n); }
+
+  function anoDe(no) { return ehAno(no) ? Number(no.n) : 0; }
 
   function trilha(no, final) {
     var nos = [];
     for (var n = no; n; n = n.pai) nos.unshift(n);
-    var itens = [el('a', { href: '#/' }, 'Início')];
+    var itens = [el('li', null, el('a', { href: '#/' }, 'Início'))];
     nos.slice(1).forEach(function (n) {
-      itens.push(el('span', { class: 'sep', 'aria-hidden': 'true' }, '›'));
-      itens.push(el('a', { href: '#/p/' + codificar(n.caminho) }, rotulo(n)));
+      itens.push(el('li', null, el('a', { href: '#/p/' + codificar(n.caminho) }, rotulo(n))));
     });
-    if (final) {
-      itens.push(el('span', { class: 'sep', 'aria-hidden': 'true' }, '›'));
-      itens.push(el('span', { 'aria-current': 'page' }, final));
+    if (final) itens.push(el('li', null, el('span', { 'aria-current': 'page' }, final)));
+    // em tela estreita, de um caminho longo ficam o início e os dois últimos níveis
+    if (itens.length > 3) {
+      for (var k = 1; k < itens.length - 2; k++) itens[k].className = 'meio';
+      itens.splice(1, 0, el('li', { class: 'reticencias', 'aria-hidden': 'true' }, '…'));
     }
-    return el('nav', { class: 'trilha', 'aria-label': 'Caminho' }, itens);
+    return el('nav', { class: 'trilha', 'aria-label': 'Caminho no acervo' }, el('ol', null, itens));
   }
 
   function nomeDaPasta(no) {
     var nomes = [];
     for (var n = no; n && n.pai; n = n.pai) nomes.unshift(rotulo(n));
     return nomes.join(' › ');
+  }
+
+  // "Leis ordinárias de 1990", e não só "1990"
+  function tituloDaPasta(no) { return ehAno(no) && no.pai && no.pai.pai ? rotulo(no.pai) + ' de ' + no.n : rotulo(no); }
+
+  // ---------------------------------------------------------------- histórico, rolagem e foco
+  //
+  // Cada entrada do histórico ganha uma chave em history.state. Ao sair de uma tela ficam guardados
+  // a rolagem, o link que estava em foco e o que a tela tinha aberto ("mostrar mais"); o Voltar do
+  // navegador repõe os três. Em navegação nova, o foco vai para o título da tela (h1).
+
+  var posicoes = new Map();       // chave da entrada -> {y, foco, extra}
+  var chaveAtual = null;
+  var nav = { restaurar: null, focado: false, inicial: true };
+  var proximoFoco = null;         // seletor a focar na próxima tela, no lugar do título
+  var focoSilencioso = false;     // foco posto pela página, não pela pessoa: o campo de busca não abre as sugestões
+  var ultimoLink = null;          // href do último link usado na tela (o Safari não põe o foco no link clicado)
+
+  function novaChave() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
+
+  function guardarPosicao() {
+    if (!chaveAtual) return;
+    var ativo = document.activeElement;
+    var foco = ativo && ativo.tagName === 'A' && app.contains(ativo) ? ativo.getAttribute('href') : ultimoLink;
+    ultimoLink = null;
+    posicoes.delete(chaveAtual);  // volta para o fim: o Map guarda a ordem de uso
+    posicoes.set(chaveAtual, { y: Math.round(window.scrollY), foco: foco, extra: telaAtual && telaAtual.estado ? telaAtual.estado() : null });
+    if (posicoes.size > 50) posicoes.delete(posicoes.keys().next().value);
+  }
+
+  function prepararHistorico() {
+    try { history.scrollRestoration = 'manual'; } catch (e) { /* navegador antigo: rola por conta própria */ }
+    try {
+      JSON.parse(sessionStorage.getItem('leis:rolagem') || '[]').forEach(function (par) { posicoes.set(par[0], par[1]); });
+    } catch (e) { /* sem sessionStorage */ }
+    var st = history.state;
+    chaveAtual = st && st.k ? st.k : novaChave();
+    if (!st || !st.k) { try { history.replaceState({ k: chaveAtual }, ''); } catch (e) { /* segue sem chave */ } }
+    nav = { restaurar: posicoes.get(chaveAtual) || null, focado: false, inicial: true };
+    app.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      ultimoLink = a ? a.getAttribute('href') : null;
+    }, true);
+    window.addEventListener('pagehide', function () {
+      guardarPosicao();
+      try { sessionStorage.setItem('leis:rolagem', JSON.stringify(Array.from(posicoes.entries()).slice(-30))); } catch (e) { /* sem sessionStorage */ }
+    });
+  }
+
+  function aoMudarHash() {
+    guardarPosicao();
+    var st = history.state;
+    if (st && st.k) chaveAtual = st.k;
+    else {
+      chaveAtual = novaChave();
+      try { history.replaceState({ k: chaveAtual }, ''); } catch (e) { /* segue sem chave */ }
+    }
+    nav = { restaurar: st && st.k ? posicoes.get(st.k) || null : null, focado: false, inicial: false };
+    rotear();
+  }
+
+  function focarTitulo() {
+    var h = app.querySelector('h1');
+    if (!h) return;
+    h.setAttribute('tabindex', '-1');
+    h.focus({ preventScroll: true });
+  }
+
+  function focarLink(href) {
+    var links = app.querySelectorAll('a[href]');
+    for (var k = 0; k < links.length; k++) {
+      if (links[k].getAttribute('href') === href) { links[k].focus({ preventScroll: true }); return true; }
+    }
+    return false;
+  }
+
+  // o título da tela já está na página (o conteúdo pode ainda estar a caminho; com final, já chegou)
+  function cabecaPronta(minha, final) {
+    if (minha !== rota || nav.inicial || nav.focado || nav.restaurar) return;
+    var alvo = proximoFoco ? app.querySelector(proximoFoco) : null;
+    if (proximoFoco && !alvo && !final) return;  // o alvo do foco chega com o conteúdo
+    nav.focado = true;
+    proximoFoco = null;
+    if (!alvo) { focarTitulo(); return; }
+    focoSilencioso = true;
+    alvo.focus({ preventScroll: true });
+    focoSilencioso = false;
+  }
+
+  // o conteúdo da tela está na página: repõe a rolagem e o foco de quem voltou pelo histórico
+  function telaPronta(minha) {
+    if (minha !== rota) return;
+    var r = nav.restaurar;
+    if (!r) { cabecaPronta(minha, true); return; }
+    window.scrollTo(0, r.y);
+    if (nav.inicial || nav.focado) return;
+    nav.focado = true;
+    if (!(r.foco && focarLink(r.foco))) focarTitulo();
+  }
+
+  // ---------------------------------------------------------------- busca: campo e sugestões
+  //
+  // O campo segue o padrão "combobox" da WAI-ARIA: as setas percorrem as sugestões, Enter abre a
+  // escolhida (ou busca o que foi digitado) e Esc fecha a lista. As sugestões saem do que já está
+  // no navegador: códigos e leis mais citados, pastas do acervo e o histórico local.
+
+  // [sigla, nome, referência, arquivo]; quem não tem sigla consagrada entra pelo número
+  var CODIGOS = [
+    ['CF', 'Constituição Federal', 'de 1988, com o ADCT', 'constituicao.md'],
+    ['CC', 'Código Civil', 'Lei 10.406/2002', 'federal/leis-ordinarias/2002/lei-10406-2002-01-10.md'],
+    ['CPC', 'Código de Processo Civil', 'Lei 13.105/2015', 'federal/leis-ordinarias/2015/lei-13105-2015-03-16.md'],
+    ['CP', 'Código Penal', 'Decreto-Lei 2.848/1940', 'federal/decretos-lei/1940/del-2848-1940-12-07.md'],
+    ['CPP', 'Código de Processo Penal', 'Decreto-Lei 3.689/1941', 'federal/decretos-lei/1941/del-3689-1941-10-03.md'],
+    ['CLT', 'Consolidação das Leis do Trabalho', 'Decreto-Lei 5.452/1943', 'federal/decretos-lei/1943/del-5452-1943-05-01.md'],
+    ['CDC', 'Código de Defesa do Consumidor', 'Lei 8.078/1990', 'federal/leis-ordinarias/1990/lei-8078-1990-09-11.md'],
+    ['CTN', 'Código Tributário Nacional', 'Lei 5.172/1966', 'federal/leis-ordinarias/1966/lei-5172-1966-10-25.md'],
+    ['ECA', 'Estatuto da Criança e do Adolescente', 'Lei 8.069/1990', 'federal/leis-ordinarias/1990/lei-8069-1990-07-13.md'],
+    ['LGPD', 'Lei Geral de Proteção de Dados', 'Lei 13.709/2018', 'federal/leis-ordinarias/2018/lei-13709-2018-08-14.md'],
+    ['8.112', 'Regime Jurídico dos Servidores Federais', 'Lei 8.112/1990', 'federal/leis-ordinarias/1990/lei-8112-1990-12-11.md'],
+    ['14.133', 'Lei de Licitações e Contratos', 'Lei 14.133/2021', 'federal/leis-ordinarias/2021/lei-14133-2021-04-01.md'],
+    ['CTB', 'Código de Trânsito Brasileiro', 'Lei 9.503/1997', 'federal/leis-ordinarias/1997/lei-9503-1997-09-23.md'],
+    ['LAI', 'Lei de Acesso à Informação', 'Lei 12.527/2011', 'federal/leis-ordinarias/2011/lei-12527-2011-11-18.md'],
+    ['LRF', 'Lei de Responsabilidade Fiscal', 'Lei Complementar 101/2000', 'federal/leis-complementares/2000/lcp-101-2000-05-04.md'],
+    ['LINDB', 'Lei de Introdução às Normas do Direito Brasileiro', 'Decreto-Lei 4.657/1942', 'federal/decretos-lei/1942/del-4657-1942-09-04.md'],
+    ['LEP', 'Lei de Execução Penal', 'Lei 7.210/1984', 'federal/leis-ordinarias/1984/lei-7210-1984-07-11.md'],
+    ['8.429', 'Lei de Improbidade Administrativa', 'Lei 8.429/1992', 'federal/leis-ordinarias/1992/lei-8429-1992-06-02.md'],
+    ['12.965', 'Marco Civil da Internet', 'Lei 12.965/2014', 'federal/leis-ordinarias/2014/lei-12965-2014-04-23.md'],
+    ['11.340', 'Lei Maria da Penha', 'Lei 11.340/2006', 'federal/leis-ordinarias/2006/lei-11340-2006-08-07.md'],
+    ['10.741', 'Estatuto da Pessoa Idosa', 'Lei 10.741/2003', 'federal/leis-ordinarias/2003/lei-10741-2003-10-01.md'],
+    ['10.257', 'Estatuto da Cidade', 'Lei 10.257/2001', 'federal/leis-ordinarias/2001/lei-10257-2001-07-10.md'],
+    ['6.404', 'Lei das Sociedades por Ações', 'Lei 6.404/1976', 'federal/leis-ordinarias/1976/lei-6404-1976-12-15.md']
+  ].map(function (c) { return { sigla: c[0], nome: c[1], ref: c[2], caminho: c[3] }; });
+  var CODIGOS_NA_CAPA = 12;
+  var apelidos = new Map();       // consulta normalizada -> código ("cdc", "codigo civil", "lei 8078"…)
+
+  function semPontuacao(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
+
+  function prepararCodigos() {
+    CODIGOS.forEach(function (c) {
+      var corte = c.caminho.lastIndexOf('/');
+      c.existe = porCaminho.has(corte >= 0 ? c.caminho.slice(0, corte) : '') && (corte >= 0 || !!arvore.q);
+      if (!c.existe) return;
+      var ref = semPontuacao(c.ref), semAnoRef = ref.replace(/ \d{4}$/, ''), numero = /\d{3,}/.exec(semAnoRef);
+      c.chave = semPontuacao(c.sigla + ' ' + c.nome);
+      c.numero = numero ? numero[0] : '';
+      [semPontuacao(c.sigla), c.chave, semPontuacao(c.nome), ref, semAnoRef, c.numero.length > 3 && c.numero].forEach(function (a) {
+        if (a && !apelidos.has(a)) apelidos.set(a, c);
+      });
+    });
+    var cf = CODIGOS[0];
+    if (cf.existe) ['constituicao', 'constituicao federal de 1988', 'constituicao de 1988', 'cf 88', 'cf 1988', 'carta magna'].forEach(function (a) { apelidos.set(a, cf); });
+    var lrf = apelidos.get('lrf');
+    if (lrf) apelidos.set('lc 101', lrf);
+  }
+
+  var indicePastas = null;        // pastas que não são de ano, com o texto em que a sugestão procura
+
+  function pastasParaSugerir() {
+    if (indicePastas) return indicePastas;
+    indicePastas = [];
+    porCaminho.forEach(function (no) {
+      if (!no.pai || ehAno(no)) return;
+      indicePastas.push({ no: no, nome: semPontuacao(rotulo(no)), chave: semPontuacao(nomeDaPasta(no) + ' ' + no.caminho), prof: no.caminho.split('/').length });
+    });
+    return indicePastas;
+  }
+
+  // o que foi digitado fica como está; o que a sugestão acrescenta vai em negrito
+  function completar(texto, palavras) {
+    var norm = '', mapa = [];
+    for (var i = 0; i < texto.length; i++) {
+      var c = semAcento(texto[i].toLowerCase());
+      for (var k = 0; k < c.length; k++) { norm += c[k]; mapa.push(i); }
+    }
+    mapa.push(texto.length);
+    var marcado = new Uint8Array(texto.length);
+    palavras.forEach(function (p) {
+      var re = new RegExp('(^|[^a-z0-9])' + p.replace(/[^a-z0-9]/g, ''), 'g'), m;
+      while ((m = re.exec(norm))) {
+        for (var j = mapa[m.index + m[1].length]; j < mapa[m.index + m[0].length]; j++) marcado[j] = 1;
+        if (!m[0].length) re.lastIndex++;
+      }
+    });
+    var partes = [], ini = 0;
+    for (var x = 1; x <= texto.length; x++) {
+      if (x === texto.length || marcado[x] !== marcado[ini]) {
+        partes.push(marcado[ini] ? texto.slice(ini, x) : el('b', null, texto.slice(ini, x)));
+        ini = x;
+      }
+    }
+    return partes;
+  }
+
+  function sugerir(texto, pasta) {
+    var digitado = (texto || '').trim(), q = semPontuacao(digitado), saida = [];
+    var palavras = q ? q.split(' ') : [];
+    var limite = window.innerWidth < 720 ? 6 : 8;
+    if (!palavras.length) {
+      ler('buscas', []).slice(0, 5).forEach(function (b) {
+        saida.push({ icone: 'relogio', nome: b, extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
+      });
+      ler('recentes', []).slice(0, 3).forEach(function (r) {
+        saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: '#/d/' + codificar(r.c) });
+      });
+      return saida.slice(0, limite);
+    }
+    if (pasta && pasta !== arvore) {
+      saida.push({ icone: 'lupa', classe: 'de-escopo', nome: ['Buscar “' + digitado + '” só em ', el('b', null, tituloDaPasta(pasta))],
+        href: linkBusca(digitado, pasta), busca: digitado });
+    }
+    var comeca = palavras.map(function (p) { return new RegExp('(?:^| )' + p); });
+    var exato = apelidos.get(q), codigos = [], soNumero = /^\d{3,}$/.test(q);
+    CODIGOS.forEach(function (c) {
+      if (!c.existe) return;
+      if (c === exato || comeca.every(function (re) { return re.test(c.chave); }) || (soNumero && c.numero.indexOf(q) === 0)) codigos.push(c);
+    });
+    codigos.sort(function (a, b) { return (b === exato) - (a === exato); });
+    codigos.slice(0, 3).forEach(function (c) {
+      saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: '#/d/' + codificar(c.caminho) });
+    });
+    var pastas = pastasParaSugerir().filter(function (p) { return comeca.every(function (re) { return re.test(p.chave); }); });
+    var primeira = comeca[0];
+    pastas.sort(function (a, b) {
+      return primeira.test(b.nome) - primeira.test(a.nome) || a.prof - b.prof || b.no.t - a.no.t;
+    });
+    pastas.slice(0, 4).forEach(function (p) {
+      saida.push({ icone: 'pasta', nome: completar(rotulo(p.no), palavras), extra: p.no.pai && p.no.pai.pai ? nomeDaPasta(p.no.pai) : 'Pasta do acervo',
+        fim: numeroBR(p.no.t), href: '#/p/' + codificar(p.no.caminho) });
+    });
+    ler('buscas', []).filter(function (b) { return semPontuacao(b).indexOf(q) === 0 && semPontuacao(b) !== q; }).slice(0, 2).forEach(function (b) {
+      saida.push({ icone: 'relogio', nome: completar(b, palavras), extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
+    });
+    return saida.slice(0, limite);
+  }
+
+  var contadorDeBuscas = 0;
+
+  // liga um <form class="busca"> (campo + lista de sugestões): op.fixo é a pasta em que a busca
+  // fica presa; op.pasta() devolve a pasta que entra como sugestão de escopo
+  function ligarBusca(form, op) {
+    op = op || {};
+    var campo = form.querySelector('input'), lista = form.querySelector('.sugestoes');
+    var itens = [], ativa = -1, aberta = false, tempoAviso = 0;
+    if (!lista.id) lista.id = 'sugestoes-' + (++contadorDeBuscas);
+    campo.setAttribute('role', 'combobox');
+    campo.setAttribute('aria-autocomplete', 'list');
+    campo.setAttribute('aria-expanded', 'false');
+    campo.setAttribute('aria-controls', lista.id);
+
+    function fechar() {
+      clearTimeout(tempoAviso);
+      if (!aberta) return;
+      aberta = false;
+      ativa = -1;
+      lista.hidden = true;
+      trocar(lista);
+      campo.setAttribute('aria-expanded', 'false');
+      campo.removeAttribute('aria-activedescendant');
+    }
+
+    function abrir() {
+      itens = sugerir(campo.value, op.fixo || (op.pasta ? op.pasta() : null));
+      if (!itens.length) { fechar(); return; }
+      trocar(lista, itens.map(function (it, k) {
+        return el('a', { class: 'sug' + (it.classe ? ' ' + it.classe : ''), id: lista.id + '-' + k, role: 'option', 'aria-selected': 'false', tabindex: '-1', href: it.href },
+          icone(it.icone), el('span', { class: 'sug-nome' }, it.nome), it.extra ? el('span', { class: 'sug-extra' }, it.extra) : null,
+          it.fim ? el('span', { class: 'sug-fim' }, it.fim) : null);
+      }));
+      lista.hidden = false;
+      aberta = true;
+      ativa = -1;
+      campo.setAttribute('aria-expanded', 'true');
+      campo.removeAttribute('aria-activedescendant');
+      clearTimeout(tempoAviso);
+      tempoAviso = setTimeout(function () {
+        if (aberta) anunciar(plural(itens.length, 'sugestão', 'sugestões') + '. Use as setas para percorrer.');
+      }, 600);
+    }
+
+    function ativar(k) {
+      var opcoes = lista.children;
+      if (ativa >= 0 && opcoes[ativa]) { opcoes[ativa].classList.remove('ativa'); opcoes[ativa].setAttribute('aria-selected', 'false'); }
+      ativa = k;
+      if (k < 0) { campo.removeAttribute('aria-activedescendant'); return; }
+      opcoes[k].classList.add('ativa');
+      opcoes[k].setAttribute('aria-selected', 'true');
+      campo.setAttribute('aria-activedescendant', opcoes[k].id);
+      if (opcoes[k].scrollIntoView) opcoes[k].scrollIntoView({ block: 'nearest' });
+    }
+
+    campo.addEventListener('input', abrir);
+    campo.addEventListener('focus', function () { if (!focoSilencioso) abrir(); });
+    campo.addEventListener('blur', function () { setTimeout(function () { if (document.activeElement !== campo) fechar(); }, 150); });
+    campo.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+        if (!aberta) abrir();
+        if (!aberta) return;
+        ev.preventDefault();
+        if (ev.key === 'ArrowDown') ativar(ativa + 1 >= itens.length ? -1 : ativa + 1);
+        else ativar(ativa < 0 ? itens.length - 1 : ativa - 1);
+      } else if (ev.key === 'Enter' && aberta && ativa >= 0) {
+        ev.preventDefault();
+        var escolhida = itens[ativa];
+        fechar();
+        if (escolhida.busca) registrarBusca(escolhida.busca);
+        if (op.aoSair) op.aoSair();
+        location.hash = escolhida.href;
+      } else if (ev.key === 'Escape') {
+        if (aberta) { ev.preventDefault(); fechar(); }
+        else if (op.aoSair) op.aoSair();
+      }
+    });
+    lista.addEventListener('mousedown', function (ev) { ev.preventDefault(); });  // o foco fica no campo
+    lista.addEventListener('click', function (ev) {
+      var opcao = ev.target.closest('.sug'), escolhida = opcao ? itens[Array.prototype.indexOf.call(lista.children, opcao)] : null;
+      if (escolhida && escolhida.busca) registrarBusca(escolhida.busca);
+      fechar();
+      campo.blur();
+      if (op.aoSair) op.aoSair();
+    });
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      fechar();
+      if (!campo.value.trim()) return;
+      if (op.aoSair) op.aoSair();
+      irParaBusca(campo.value, op.fixo ? op.fixo.caminho : '');
+    });
+    return { fechar: fechar, campo: campo };
+  }
+
+  // formulário de busca montado na página (o do topo já vem no index.html)
+  function criarBusca(op) {
+    var id = 'q-' + (++contadorDeBuscas);
+    var form = el('form', { class: 'busca busca-grande', role: 'search', 'aria-label': op.rotulo },
+      el('label', { class: 'visualmente-oculto', for: id }, op.rotulo),
+      el('div', { class: 'busca-caixa' }, icone('lupa'),
+        el('input', { id: id, type: 'search', name: 'q', value: op.valor || '', placeholder: op.dica || 'Lei 8.078/1990, licitação, ICMS…',
+          autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'search' }),
+        el('button', { class: 'botao primario', type: 'submit' }, 'Buscar')),
+      el('div', { class: 'sugestoes', role: 'listbox', 'aria-label': 'Sugestões', hidden: true }));
+    limpezas.push(ligarBusca(form, { fixo: op.fixo }).fechar);
+    // com este campo à vista, o do topo some; quando ele sai da tela, o do topo volta
+    document.body.classList.add('busca-na-pagina');
+    if (window.IntersectionObserver) {
+      var olheiro = new IntersectionObserver(function (entradas) {
+        document.body.classList.toggle('rolou', !entradas[entradas.length - 1].isIntersecting);
+      }, { rootMargin: '-64px 0px 0px 0px' });
+      olheiro.observe(form);
+      limpezas.push(function () { olheiro.disconnect(); });
+    } else {
+      document.body.classList.add('rolou');
+    }
+    return form;
+  }
+
+  function registrarBusca(consulta) {
+    var chave = semPontuacao(consulta);
+    var lista = ler('buscas', []).filter(function (b) { return semPontuacao(b) !== chave; });
+    lista.unshift(consulta);
+    gravar('buscas', lista.slice(0, MAX_RECENTES));
+  }
+
+  function irParaBusca(consulta, escopo) {
+    consulta = (consulta || '').trim();
+    if (!consulta) return;
+    registrarBusca(consulta);
+    location.hash = '#/busca?q=' + encodeURIComponent(consulta) + (escopo ? '&em=' + encodeURIComponent(escopo) : '');
   }
 
   // ---------------------------------------------------------------- início
@@ -229,121 +781,305 @@
     jurisprudencia: 'Súmulas, repercussão geral, recursos repetitivos e controle concentrado.',
     tratados: 'Tratados internacionais internalizados.'
   };
+  var AREAS = ['federal', 'estaduais', 'municipais', 'reguladores', 'jurisprudencia', 'tratados'];
   var EXEMPLOS = ['Lei 8.078/1990', 'licitações e contratos', 'imposto de renda', 'proteção de dados pessoais', 'ICMS', 'plano diretor'];
+  var memoDecadas = null;
 
-  function formBusca(classe, valor, escopo, rotuloCampo, dica) {
-    var input = el('input', { type: 'search', name: 'q', value: valor || '', placeholder: dica || 'Número, ano ou palavras da ementa',
-      autocomplete: 'off', enterkeyhint: 'search', 'aria-label': rotuloCampo || 'Buscar normas' });
-    return el('form', { class: classe, role: 'search', onsubmit: function (ev) {
-      ev.preventDefault();
-      irParaBusca(input.value, escopo);
-    } }, input, el('button', { type: 'submit', 'aria-label': 'Buscar' }, iconeLupa()));
+  // normas por década, pela pasta do ano; o que não está em pasta de ano fica de fora
+  function decadas() {
+    if (memoDecadas) return memoDecadas;
+    var soma = new Map(), comAno = 0, primeiro = 9999, ultimo = 0, teto = new Date().getFullYear() + 1;
+    (function visitar(no) {
+      (no.s || []).forEach(function (f) {
+        if (!ehAno(f)) { visitar(f); return; }
+        var ano = Number(f.n);
+        if (ano < 1800 || ano > teto) return;  // ano de pasta impossível: erro de data na origem
+        var d = Math.floor(ano / 10) * 10;
+        soma.set(d, (soma.get(d) || 0) + f.t);
+        comAno += f.t;
+        if (ano < primeiro) primeiro = ano;
+        if (ano > ultimo) ultimo = ano;
+      });
+    })(arvore);
+    var lista = [];
+    if (comAno) for (var d = Math.floor(primeiro / 10) * 10; d <= ultimo; d += 10) lista.push([d, soma.get(d) || 0]);
+    memoDecadas = { lista: lista, comAno: comAno, primeiro: primeiro, ultimo: ultimo };
+    return memoDecadas;
   }
 
-  function iconeLupa() {
-    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('aria-hidden', 'true');
-    svg.innerHTML = '<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>' +
-      '<path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>';
-    return svg;
-  }
-
-  function irParaBusca(consulta, escopo) {
-    consulta = (consulta || '').trim();
-    if (!consulta) return;
-    location.hash = '#/busca?q=' + encodeURIComponent(consulta) + (escopo ? '&em=' + encodeURIComponent(escopo) : '');
-  }
-
-  function telaInicio() {
-    definirTitulo('');
-    var filhos = arvore.s || [];
-    var municipios = 0;
-    var mun = porCaminho.get('municipais');
-    if (mun) (mun.s || []).forEach(function (uf) { municipios += (uf.s || []).length; });
-    var cartoes = [];
-    if (porCaminho.get('') && arvore.q) {
-      cartoes.push(el('a', { class: 'cartao destaque', href: '#/d/constituicao.md' },
-        el('strong', null, 'Constituição Federal'),
-        el('p', null, 'Texto compilado da Constituição de 1988, com o ADCT.')));
-    }
-    filhos.forEach(function (no) {
-      var descricao = DESCRICAO[no.n] || '';
-      if (no.n === 'municipais' && municipios) descricao = plural(municipios, 'município', 'municípios') + ': ' + descricao.charAt(0).toLowerCase() + descricao.slice(1);
-      cartoes.push(el('a', { class: 'cartao', href: '#/p/' + codificar(no.caminho) },
-        el('strong', null, rotulo(no)), el('span', { class: 'num' }, numeroBR(no.t)), el('p', null, descricao)));
+  // Colunas por década. O gráfico é um só controle (role=slider): o mouse, o toque ou as setas
+  // escolhem a década, e o valor dela sai na linha de leitura; a tabela traz os mesmos números.
+  function graficoDecadas(d) {
+    var maximo = 0, atual = -1, n = d.lista.length;
+    d.lista.forEach(function (x) { if (x[1] > maximo) maximo = x[1]; });
+    var leitura = el('p', { class: 'grafico-leitura' });
+    var colunas = d.lista.map(function (x) {
+      var barra = el('i');
+      barra.style.height = (x[1] ? Math.max(1.5, 100 * x[1] / maximo) : 0) + '%';
+      return el('span', { class: 'coluna' }, barra);
     });
-    trocar(app, 
+    var area = el('div', { class: 'colunas', role: 'slider', tabindex: '0', 'aria-orientation': 'horizontal',
+      'aria-label': 'Década em destaque no gráfico de normas por década',
+      'aria-valuemin': String(d.lista[0][0]), 'aria-valuemax': String(d.lista[n - 1][0]) }, colunas);
+    function apontar(k) {
+      k = Math.max(0, Math.min(n - 1, k));
+      if (k === atual) return;
+      if (atual >= 0) colunas[atual].classList.remove('ativa');
+      atual = k;
+      colunas[k].classList.add('ativa');
+      area.setAttribute('aria-valuenow', String(d.lista[k][0]));
+      area.setAttribute('aria-valuetext', 'Década de ' + d.lista[k][0] + ': ' + plural(d.lista[k][1], 'norma', 'normas'));
+      trocar(leitura, el('strong', null, 'Década de ' + d.lista[k][0]), ' · ' + plural(d.lista[k][1], 'norma', 'normas'));
+    }
+    var peloPonteiro = function (ev) {
+      var r = area.getBoundingClientRect();
+      if (r.width) apontar(Math.floor((ev.clientX - r.left) / r.width * n));
+    };
+    area.addEventListener('pointermove', peloPonteiro);
+    area.addEventListener('pointerdown', peloPonteiro);
+    area.addEventListener('keydown', function (ev) {
+      var passo = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1, PageDown: -5, PageUp: 5 }[ev.key];
+      if (!passo && ev.key !== 'Home' && ev.key !== 'End') return;
+      ev.preventDefault();
+      apontar(ev.key === 'Home' ? 0 : ev.key === 'End' ? n - 1 : atual + passo);
+    });
+    apontar(n - 1);
+    var salto = n > 12 ? 5 : n > 6 ? 2 : 1;
+    return el('figure', { class: 'grafico' },
+      el('figcaption', null, el('span', { class: 'grafico-titulo' }, 'Normas por década'), leitura),
+      area,
+      el('div', { class: 'colunas-eixo', 'aria-hidden': 'true' }, d.lista.map(function (x, k) { return el('span', null, k % salto === 0 ? String(x[0]) : ''); })),
+      el('details', { class: 'tabela-dados' }, el('summary', null, 'Ver os números'),
+        el('table', null, el('thead', null, el('tr', null, el('th', { scope: 'col' }, 'Década'), el('th', { scope: 'col' }, 'Normas'))),
+          el('tbody', null, d.lista.map(function (x) { return el('tr', null, el('th', { scope: 'row' }, String(x[0])), el('td', null, numeroBR(x[1]))); }))),
+        estado.total > d.comAno ? el('p', null, plural(estado.total - d.comAno, 'norma fica', 'normas ficam') + ' fora do gráfico por não estarem em pasta de ano (súmulas, constituições e códigos avulsos).') : null));
+  }
+
+  function painelAcervo() {
+    var d = decadas(), partes = [];
+    var est = porCaminho.get('estaduais'), mun = porCaminho.get('municipais'), reg = porCaminho.get('reguladores');
+    if (est && est.s) partes.push(plural(est.s.length, 'unidade da federação', 'unidades da federação'));
+    if (mun && mun.s) {
+      var municipios = 0;
+      mun.s.forEach(function (uf) { municipios += (uf.s || []).length; });
+      if (municipios) partes.push(plural(municipios, 'município', 'municípios'));
+    }
+    if (reg && reg.s) partes.push(plural(reg.s.length, 'órgão regulador', 'órgãos reguladores'));
+    return el('aside', { class: 'painel', 'aria-label': 'O acervo em números' },
+      el('p', { class: 'painel-rotulo' }, 'Normas no acervo'),
+      el('p', { class: 'painel-numero' }, numeroBR(estado.total)),
+      el('p', { class: 'painel-nota' }, (d.comAno ? 'De ' + d.primeiro + ' a ' + d.ultimo + (partes.length ? ' · ' : '') : '') + partes.join(' · ')),
+      d.lista.length > 1 ? graficoDecadas(d) : null);
+  }
+
+  function blocoRecentes() {
+    var docs = ler('recentes', []), buscas = ler('buscas', []);
+    if (!docs.length && !buscas.length) return null;
+    var secao = el('section', { class: 'bloco', 'aria-labelledby': 't-recentes' },
+      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-recentes' }, 'Continue de onde parou'),
+        el('button', { class: 'botao fantasma', type: 'button', onclick: function () {
+          gravar('recentes', null);
+          gravar('buscas', null);
+          secao.remove();
+          anunciar('Histórico apagado deste navegador.');
+        } }, 'Limpar histórico')),
+      docs.length ? el('ul', { class: 'recentes' }, docs.slice(0, 6).map(function (r) {
+        return el('li', null, el('a', { class: 'recente', href: '#/d/' + codificar(r.c) }, el('strong', null, r.t), r.e ? el('span', null, r.e) : null));
+      })) : null,
+      buscas.length ? el('p', { class: 'fichas' }, el('span', null, 'Buscas recentes:'), buscas.slice(0, 6).map(function (b) {
+        return el('a', { class: 'ficha-link', href: '#/busca?q=' + encodeURIComponent(b) }, b);
+      })) : null,
+      el('p', { class: 'nota-local' }, 'Este histórico fica só neste navegador.'));
+    return secao;
+  }
+
+  function blocoCodigos() {
+    var lista = CODIGOS.filter(function (c) { return c.existe; });
+    if (!lista.length) return null;
+    var itens = lista.map(function (c, k) {
+      return el('li', { hidden: k >= CODIGOS_NA_CAPA }, el('a', { class: 'codigo', href: '#/d/' + codificar(c.caminho) },
+        el('span', { class: 'codigo-sigla' }, c.sigla), el('span', { class: 'codigo-nome' }, c.nome), el('span', { class: 'codigo-ref' }, c.ref)));
+    });
+    var mais = null, grade = el('ul', { class: 'codigos' }, itens);
+    if (lista.length > CODIGOS_NA_CAPA) {
+      mais = el('button', { class: 'botao fantasma', type: 'button', 'aria-expanded': 'false', onclick: function () {
+        var abrir = mais.getAttribute('aria-expanded') !== 'true';
+        itens.forEach(function (li, k) { if (k >= CODIGOS_NA_CAPA) li.hidden = !abrir; });
+        grade.classList.toggle('todos', abrir);  // em tela estreita o CSS mostra metade até aqui
+        mais.setAttribute('aria-expanded', String(abrir));
+        mais.textContent = abrir ? 'Mostrar menos' : 'Mostrar todos (' + lista.length + ')';
+      } }, 'Mostrar todos (' + lista.length + ')');
+    }
+    return el('section', { class: 'bloco', 'aria-labelledby': 't-codigos' },
+      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-codigos' }, 'Códigos e leis de referência'), mais),
+      grade);
+  }
+
+  function blocoAreas() {
+    var filhos = (arvore.s || []).slice().sort(function (a, b) {
+      var x = AREAS.indexOf(a.n), y = AREAS.indexOf(b.n);
+      return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || colacao.compare(rotulo(a), rotulo(b));
+    });
+    if (!filhos.length) return null;
+    return el('section', { class: 'bloco', 'aria-labelledby': 't-areas' },
+      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-areas' }, 'Navegar pelo acervo')),
+      el('ul', { class: 'areas' }, filhos.map(function (no) {
+        return el('li', null, el('a', { class: 'area', href: '#/p/' + codificar(no.caminho) },
+          el('span', { class: 'area-nome' }, rotulo(no)), el('span', { class: 'area-num' }, plural(no.t, 'norma', 'normas')),
+          DESCRICAO[no.n] ? el('span', { class: 'area-texto' }, DESCRICAO[no.n]) : null, icone('seta-dir')));
+      })));
+  }
+
+  function blocoGarantias() {
+    var c = estado.contagem || {};
+    return el('section', { class: 'bloco garantias', 'aria-label': 'Como ler este acervo' },
+      el('div', { class: 'garantia' }, icone('escudo'), el('h2', null, 'A fonte oficial em cada norma'),
+        el('p', null, 'Cada texto leva ao lugar de onde veio: Planalto, Senado, assembleias, câmaras e diários oficiais. O que está aqui é informativo; na dúvida, vale a publicação oficial.')),
+      el('div', { class: 'garantia' }, icone('alerta'), el('h2', null, 'Avisos de qualidade à vista'),
+        el('p', null, 'Normas sem vigor, textos lidos por OCR e textos ainda não conferidos por inteiro aparecem marcados' +
+          (c.sem_vigor ? ': ' + numeroBR(c.sem_vigor) + ' sem vigor, ' + numeroBR(c.ocr || 0) + ' por OCR e ' + numeroBR(c.pendentes || 0) + ' com a integralidade pendente.' : '.'))),
+      el('div', { class: 'garantia' }, icone('ramo'), el('h2', null, 'Aberto e versionado'),
+        el('p', null, 'O acervo é um ', externo('https://github.com/' + estado.repo, 'repositório público no GitHub'),
+          ', em Markdown: dá para baixar tudo, citar um arquivo exato e acompanhar o histórico de cada norma.')));
+  }
+
+  function telaInicio(minha) {
+    definirTitulo('');
+    trocar(app,
       el('section', { class: 'heroi' },
-        el('h1', null, 'Legislação brasileira, num lugar só'),
-        el('p', null, numeroBR(estado.total) + ' normas em texto, cada uma com o link para a fonte oficial: a Constituição, ' +
-          'leis federais, estaduais e municipais, atos de órgãos reguladores e jurisprudência.'),
-        formBusca('busca-grande', '', '', 'Buscar normas por número, ano ou palavras da ementa'),
-        el('div', { class: 'exemplos' }, el('span', null, 'Exemplos:'), EXEMPLOS.map(function (x) {
-          return el('a', { href: '#/busca?q=' + encodeURIComponent(x) }, x);
-        }))),
-      el('h2', null, 'Navegar pelo acervo'),
-      el('div', { class: 'cartoes' }, cartoes));
+        el('div', { class: 'heroi-texto' },
+          el('p', { class: 'sobretitulo' }, 'Acervo aberto · atualizado em ' + dataBR(estado.data_commit.slice(0, 10))),
+          el('h1', null, 'Legislação brasileira em ', el('span', { class: 'grifo' }, 'texto aberto'), ', num lugar só'),
+          el('p', { class: 'heroi-apoio' }, numeroBR(estado.total) + ' normas, cada uma com o link para a fonte oficial: a Constituição, leis federais, ' +
+            'estaduais e municipais, atos de órgãos reguladores e jurisprudência.'),
+          criarBusca({ rotulo: 'Buscar no acervo por número, ano ou palavras da ementa' }),
+          el('p', { class: 'exemplos' }, el('span', null, 'Exemplos:'), EXEMPLOS.map(function (x) {
+            return el('a', { href: '#/busca?q=' + encodeURIComponent(x) }, x);
+          }))),
+        painelAcervo()),
+      blocoRecentes(),
+      blocoCodigos(),
+      blocoAreas(),
+      blocoGarantias());
+    telaPronta(minha);
   }
 
   // ---------------------------------------------------------------- pastas
 
   var colacao = new Intl.Collator('pt-BR', { numeric: true, sensitivity: 'base' });
 
+  // Ordem das pastas de tipo: a hierarquia das normas e, na jurisprudência, a dos tribunais. O que
+  // não está aqui (UFs, municípios, órgãos e os demais tipos) vai em ordem alfabética, depois.
+  var TIPOS = ['constituicao', 'constituicoes-historicas', 'emendas-constitucionais', 'leis-constitucionais', 'lei-organica', 'emendas-lei-organica',
+    'leis-complementares', 'leis-ordinarias', 'leis-delegadas', 'leis-promulgadas', 'medidas-provisorias', 'decretos-lei', 'decretos-lei-complementares',
+    'decretos-legislativos', 'decretos', 'decretos-nao-numerados', 'resolucoes', 'resolucoes-senado', 'resolucoes-camara', 'resolucoes-congresso',
+    'codigos', 'codigo-tributario', 'plano-diretor', 'stf', 'stj', 'tst', 'tnu', 'trf4', 'outros-tribunais', 'sumulas-vinculantes', 'sumulas',
+    'repercussao-geral', 'repetitivos', 'controle-concentrado', 'orientacoes-jurisprudenciais', 'uniformizacao', 'regulamentos', 'regimentos'];
+
+  function ordemDasPastas(a, b) {
+    var x = TIPOS.indexOf(a.n), y = TIPOS.indexOf(b.n);
+    if (x !== y && (x >= 0 || y >= 0)) return x < 0 ? 1 : y < 0 ? -1 : x - y;
+    return colacao.compare(rotulo(a), rotulo(b));
+  }
+
+  function tituloDasSubpastas(no) {
+    var p = no.caminho ? no.caminho.split('/') : [];
+    if (p[0] === 'estaduais' || p[0] === 'municipais') {
+      if (p.length === 1) return 'Unidades da federação';
+      return p[0] === 'municipais' && p.length === 2 ? 'Municípios' : 'Tipos de norma';
+    }
+    if (p[0] === 'federal') return 'Tipos de norma';
+    if (p[0] === 'reguladores') return p.length === 1 ? 'Órgãos' : 'Tipos de ato';
+    if (p[0] === 'jurisprudencia') return p.length === 1 ? 'Tribunais' : 'Tipos de precedente';
+    return 'Pastas';
+  }
+
   function telaPasta(caminho, params, minha) {
     var no = porCaminho.get(caminho);
-    if (!no) return naoEncontrado('Esta pasta não existe no acervo publicado.');
-    definirTitulo(nomeDaPasta(no));
-    var titulo = /^\d{4}$/.test(no.n) && no.pai && no.pai.pai ? rotulo(no.pai) + ' de ' + no.n : rotulo(no);  // Leis ordinárias de 1990
-    var partes = [
-      trilha(no.pai, rotulo(no)),
-      el('div', { class: 'cabeca-pasta' }, el('h1', null, titulo), el('span', { class: 'contador' }, plural(no.t, 'norma', 'normas'))),
-      formBusca('busca-topo busca-pasta', '', caminho, 'Buscar em ' + titulo, 'Buscar em ' + titulo)
-    ];
-    if (no.s) partes.push(blocoSubpastas(no));
-    var lista = null;
-    if (no.q) {
-      lista = el('section', { 'aria-label': 'Normas desta pasta' }, carregando('Carregando as normas…'));
-      if (no.s) partes.push(el('h2', null, 'Normas nesta pasta'));
-      partes.push(lista);
-    }
-    trocar(app, partes);
-    if (!no.q) return;
+    if (!no) { naoEncontrado('Esta pasta não existe no acervo publicado.', minha); return; }
+    contexto = no === arvore ? null : no;
+    definirTitulo(nomeDaPasta(no) || 'Acervo');
+    var lista = no.q ? el('div', null, esqueleto('Carregando as normas…')) : null;
+    trocar(app,
+      trilha(no.pai),
+      el('header', { class: 'cabeca' },
+        el('h1', null, tituloDaPasta(no)),
+        el('p', { class: 'cabeca-sub' }, el('span', { class: 'contador' }, plural(no.t, 'norma', 'normas')),
+          no.s && no !== arvore ? el('a', { class: 'ligacao', href: '#/busca?em=' + encodeURIComponent(caminho) }, icone('lupa'), 'Buscar só nesta pasta') : null),
+        no.pai === arvore && DESCRICAO[no.n] ? el('p', { class: 'descricao' }, DESCRICAO[no.n]) : null),
+      no.s ? blocoSubpastas(no) : null,
+      lista ? el('section', { class: 'bloco', 'aria-label': 'Normas desta pasta' },
+        no.s ? el('div', { class: 'bloco-cabeca' }, el('h2', null, 'Normas nesta pasta')) : null, lista) : null);
+    cabecaPronta(minha);
+    if (!lista) { telaPronta(minha); return; }
     obterJSON(arquivoPasta(caminho)).then(function (dados) {
-      if (minha === rota) montarLista(lista, no, dados, params);
+      if (minha !== rota) return;
+      montarLista(lista, no, dados, params);
+      telaPronta(minha);
     }).catch(function (e) {
       talvezVersaoNova(e);
-      if (minha === rota) erro(lista, 'Não foi possível carregar as normas desta pasta.', e, function () { telaPasta(caminho, params, minha); });
+      if (minha !== rota) return;
+      erro(lista, 'Não foi possível carregar as normas desta pasta.', e, function () { telaPasta(caminho, params, minha); });
+      telaPronta(minha);
     });
   }
 
   function blocoSubpastas(no) {
-    var anos = [], outras = [];
-    no.s.forEach(function (f) { (/^\d{4}$/.test(f.n) ? anos : outras).push(f); });
-    var blocos = [];
+    var anos = [], outras = [], blocos = [];
+    no.s.forEach(function (f) { (ehAno(f) ? anos : outras).push(f); });
     if (outras.length) {
-      outras.sort(function (a, b) { return colacao.compare(rotulo(a), rotulo(b)); });
-      blocos.push(el('div', { class: 'subpastas' }, outras.map(function (f) {
-        return el('a', { class: 'subpasta', href: '#/p/' + codificar(f.caminho) }, el('span', null, rotulo(f)), el('span', null, numeroBR(f.t)));
-      })));
+      outras.sort(ordemDasPastas);
+      var titulo = tituloDasSubpastas(no);
+      var itens = outras.map(function (f) {
+        return el('li', null, el('a', { class: 'subpasta', href: '#/p/' + codificar(f.caminho) },
+          el('span', null, rotulo(f)), el('span', { class: 'num' }, numeroBR(f.t), el('span', { class: 'visualmente-oculto' }, f.t === 1 ? ' norma' : ' normas'))));
+      });
+      var cabeca = el('div', { class: 'bloco-cabeca' }, el('h2', null, titulo));
+      var nenhuma = el('p', { class: 'vazio', hidden: true }, 'Nenhuma pasta com esse nome.');
+      if (outras.length > 15) {
+        var chaves = outras.map(function (f) { return semPontuacao(rotulo(f) + ' ' + f.n); });
+        var campo = el('input', { id: 'filtro-pastas', type: 'search', placeholder: 'Filtrar por nome', autocomplete: 'off', spellcheck: 'false' });
+        var tempo = 0;
+        campo.addEventListener('input', function () {
+          var palavras = semPontuacao(campo.value).split(' ').filter(Boolean), visiveis = 0;
+          itens.forEach(function (li, k) {
+            var passa = palavras.every(function (p) { return chaves[k].indexOf(p) >= 0; });
+            li.hidden = !passa;
+            if (passa) visiveis++;
+          });
+          nenhuma.hidden = visiveis > 0;
+          clearTimeout(tempo);
+          tempo = setTimeout(function () { anunciar(plural(visiveis, 'pasta', 'pastas') + (palavras.length ? ' de ' + outras.length : '')); }, 500);
+        });
+        cabeca.appendChild(el('div', { class: 'campo' }, icone('lupa'),
+          el('label', { class: 'visualmente-oculto', for: 'filtro-pastas' }, 'Filtrar ' + titulo.toLowerCase() + ' por nome'), campo));
+      }
+      blocos.push(el('section', { class: 'bloco' }, cabeca, el('ul', { class: 'subpastas' }, itens), nenhuma));
     }
     if (anos.length) {
       anos.sort(function (a, b) { return Number(b.n) - Number(a.n); });
-      var porDecada = new Map();
+      var maximo = 0, porDecada = new Map(), grade = [];
       anos.forEach(function (f) {
+        if (f.t > maximo) maximo = f.t;
         var d = Math.floor(Number(f.n) / 10) * 10;
         if (!porDecada.has(d)) porDecada.set(d, []);
         porDecada.get(d).push(f);
       });
-      var grade = [];
+      // o fundo do ano escurece com o volume (raiz quadrada, para os anos pequenos não sumirem);
+      // o número ao lado diz o valor exato
       porDecada.forEach(function (lista, d) {
-        if (anos.length > 12) grade.push(el('div', { class: 'decada' }, 'Década de ' + d));
-        grade.push(el('div', { class: 'anos' }, lista.map(function (f) {
-          return el('a', { class: 'ano', href: '#/p/' + codificar(f.caminho), 'aria-label': f.n + ': ' + plural(f.t, 'norma', 'normas') },
-            el('b', null, f.n), el('small', null, numeroBR(f.t)));
+        if (anos.length > 12) grade.push(el('h3', { class: 'decada' }, 'Década de ' + d));
+        grade.push(el('ul', { class: 'anos' }, lista.map(function (f) {
+          var calor = anos.length > 1 && f.t ? Math.max(1, Math.ceil(5 * Math.sqrt(f.t / maximo))) : 0;
+          return el('li', null, el('a', { class: 'ano' + (calor ? ' calor-' + calor : ''), href: '#/p/' + codificar(f.caminho) },
+            el('b', null, f.n), el('small', null, numeroBR(f.t), el('span', { class: 'visualmente-oculto' }, f.t === 1 ? ' norma' : ' normas'))));
         })));
       });
-      blocos.push(el('div', null, grade));
+      blocos.push(el('section', { class: 'bloco' },
+        el('div', { class: 'bloco-cabeca' }, el('h2', null, 'Por ano'),
+          anos.length > 1 ? el('p', { class: 'legenda-calor', 'aria-hidden': 'true' }, 'menos',
+            [1, 2, 3, 4, 5].map(function (n) { return el('i', { class: 'calor-' + n }); }), 'mais normas') : null),
+        grade));
     }
     return blocos;
   }
@@ -371,17 +1107,20 @@
     };
   }
 
+  // Lista de uma pasta: filtro instantâneo e ordem, ambos guardados na URL (replaceState, sem criar
+  // entrada no histórico), e "Mostrar mais" em passos; o Voltar repõe quantas estavam à mostra.
   function montarLista(alvo, no, dados, params) {
     var itens = dados.docs.map(function (doc, k) {
       return { doc: doc, k: k, num: numeroDe(doc), busca: null };
     });
-    var filtro = el('input', { type: 'search', placeholder: 'Filtrar por número ou palavra', 'aria-label': 'Filtrar a lista', value: params.get('filtro') || '' });
-    var ordem = el('select', { 'aria-label': 'Ordem' }, ORDENS.map(function (o) { return el('option', { value: o[0] }, o[1]); }));
-    ordem.value = params.get('ordem') || 'data-desc';
-    var contador = el('span', { class: 'contador' });
+    var filtro = el('input', { id: 'filtro-lista', type: 'search', placeholder: 'Número ou palavra', autocomplete: 'off', spellcheck: 'false', value: params.get('filtro') || '' });
+    var ordem = el('select', { id: 'ordem-lista' }, ORDENS.map(function (o) { return el('option', { value: o[0] }, o[1]); }));
+    ordem.value = ORDENS.some(function (o) { return o[0] === params.get('ordem'); }) ? params.get('ordem') : 'data-desc';
+    var contador = el('p', { class: 'contador' });
     var ul = el('ul', { class: 'normas' });
     var mais = el('div', { class: 'mais' });
     var visiveis = [], mostrados = 0;
+    var guardado = nav.restaurar && nav.restaurar.extra ? nav.restaurar.extra.mostrados || 0 : 0;
 
     function aplicar() {
       var palavras = normalizar(filtro.value).split(/[^a-z0-9]+/).filter(Boolean);
@@ -391,32 +1130,63 @@
         return palavras.every(function (p) { return it.busca.indexOf(p) >= 0; });
       });
       visiveis.sort(comparador(ordem.value));
-      contador.textContent = palavras.length ? numeroBR(visiveis.length) + ' de ' + plural(itens.length, 'norma', 'normas') : plural(itens.length, 'norma', 'normas');
+      contador.textContent = palavras.length ? numeroBR(visiveis.length) + ' de ' + plural(itens.length, 'norma', 'normas') : '';
       trocar(ul);
       mostrados = 0;
-      mostrar();
+      mostrar(Math.max(PASSO_LISTA, guardado));
+      guardado = 0;
     }
 
-    function mostrar() {
+    function mostrar(quantas) {
       var re = regexFiltro(filtro.value);
-      var fim = Math.min(visiveis.length, mostrados + PASSO_LISTA);
-      var frag = document.createDocumentFragment();
-      for (var k = mostrados; k < fim; k++) frag.appendChild(itemNorma(no.caminho, visiveis[k].doc, dados, re, null));
+      var fim = Math.min(visiveis.length, mostrados + quantas);
+      var frag = document.createDocumentFragment(), primeira = null;
+      for (var k = mostrados; k < fim; k++) {
+        var li = itemNorma(no.caminho, visiveis[k].doc, visiveis[k].k, dados, re, null);
+        if (!primeira) primeira = li;
+        frag.appendChild(li);
+      }
       ul.appendChild(frag);
       mostrados = fim;
       trocar(mais);
       if (mostrados < visiveis.length) {
-        mais.append(el('button', { class: 'botao', type: 'button', onclick: mostrar }, 'Mostrar mais ' + numeroBR(Math.min(PASSO_LISTA, visiveis.length - mostrados))),
-          el('span', null, numeroBR(visiveis.length - mostrados) + ' restantes'));
+        var passo = Math.min(PASSO_LISTA, visiveis.length - mostrados);
+        mais.append(el('button', { class: 'botao', type: 'button', onclick: function () {
+          var nova = mostrar(PASSO_LISTA);  // o botão some: o foco segue para a primeira norma nova
+          if (nova) nova.querySelector('a.norma-titulo').focus();
+        } }, 'Mostrar mais ' + numeroBR(passo)), el('span', null, numeroBR(mostrados) + ' de ' + numeroBR(visiveis.length)));
       } else if (!visiveis.length) {
-        mais.append(el('span', null, 'Nenhuma norma desta pasta casa com o filtro.'));
+        var digitado = filtro.value.trim();
+        mais.append(el('div', { class: 'vazio' },
+          el('strong', null, 'Nenhuma norma desta pasta tem “' + digitado + '” no título, na ementa ou no número.'),
+          el('p', { class: 'acoes-vazio' },
+            el('button', { class: 'botao', type: 'button', onclick: function () { filtro.value = ''; aplicar(); sincronizar(); filtro.focus(); } }, 'Limpar o filtro'),
+            el('a', { class: 'botao', href: '#/busca?q=' + encodeURIComponent(digitado) }, 'Buscar “' + digitado + '” no acervo inteiro'))));
       }
+      return primeira;
+    }
+
+    function sincronizar() {
+      var p = [];
+      if (filtro.value.trim()) p.push('filtro=' + encodeURIComponent(filtro.value.trim()));
+      if (ordem.value !== 'data-desc') p.push('ordem=' + ordem.value);
+      try { history.replaceState(history.state, '', '#/p/' + codificar(no.caminho) + (p.length ? '?' + p.join('&') : '')); } catch (e) { /* a URL fica como estava */ }
     }
 
     var atraso = 0;
-    filtro.addEventListener('input', function () { clearTimeout(atraso); atraso = setTimeout(aplicar, 120); });
-    ordem.addEventListener('change', aplicar);
-    trocar(alvo, el('div', { class: 'ferramentas' }, el('div', { class: 'filtro' }, filtro), ordem, contador), ul, mais);
+    filtro.addEventListener('input', function () {
+      clearTimeout(atraso);
+      atraso = setTimeout(function () { aplicar(); sincronizar(); anunciar(contador.textContent || plural(itens.length, 'norma', 'normas')); }, 160);
+    });
+    ordem.addEventListener('change', function () { aplicar(); sincronizar(); });
+    telaAtual = { estado: function () { return { mostrados: mostrados }; } };
+    trocar(alvo,
+      el('div', { class: 'ferramentas' },
+        itens.length >= 8 ? el('div', { class: 'rotulado' }, el('label', { for: 'filtro-lista' }, 'Filtrar esta lista'), el('div', { class: 'campo' }, icone('lupa'), filtro)) : null,
+        itens.length >= 2 ? el('div', { class: 'rotulado' }, el('label', { for: 'ordem-lista' }, 'Ordenar por'), ordem) : null,
+        contador),
+      dados.docs.some(function (d) { return d[6] & (SEM_VIGOR | OCR | PENDENTE); }) ? legendaSelos() : null,
+      ul, mais);
     aplicar();
   }
 
@@ -426,27 +1196,46 @@
     return new RegExp('()(' + palavras.map(function (p) { return /^\d+$/.test(p) ? p.split('').join('\\.?') : p; }).join('|') + ')', 'g');
   }
 
+  // [marca, classe, ícone, o que se lê no selo, explicação]
+  var SELOS = [
+    [SEM_VIGOR, 'vigor', 'sem-vigor', 'Sem vigor', 'A fonte oficial informa que a norma foi revogada ou não está em vigor.'],
+    [OCR, 'ocr', 'ocr', 'OCR', 'Texto lido por OCR de um documento escaneado: pode ter erros de reconhecimento.'],
+    [PENDENTE, 'pendente', 'incompleto', 'Pode estar incompleto', 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']
+  ];
+
+  // o selo já diz o que é; o title só repete a explicação para quem usa mouse (a legenda da lista e
+  // os avisos da norma dizem o mesmo para todos)
   function selos(marcas, pendencia) {
-    return [
-      marcas & SEM_VIGOR ? el('span', { class: 'selo vigor', title: 'A fonte oficial informa que a norma foi revogada ou não está em vigor.' }, 'sem vigor') : null,
-      marcas & OCR ? el('span', { class: 'selo ocr', title: 'Texto obtido por OCR de documento escaneado; pode conter erros de reconhecimento.' }, 'OCR') : null,
-      marcas & PENDENTE ? el('span', { class: 'selo pendente', title: pendencia || 'Integralidade do texto ainda não validada: pode faltar anexo ou imagem.' }, 'texto incompleto?') : null
-    ];
+    return SELOS.map(function (s) {
+      return marcas & s[0] ? el('span', { class: 'selo ' + s[1], title: s[0] === PENDENTE && pendencia ? pendencia : s[4] }, icone(s[2]), s[3]) : null;
+    });
   }
 
-  // item de lista: doc = [arquivo, título, resumo, data, número, índice do tipo, marcas]
-  function itemNorma(pasta, doc, dados, re, noDaPasta) {
+  function legendaSelos() {
+    return el('details', { class: 'legenda-selos' }, el('summary', null, 'O que os selos querem dizer'),
+      el('dl', null, SELOS.map(function (s) {
+        return el('div', null, el('dt', null, el('span', { class: 'selo ' + s[1] }, icone(s[2]), s[3])), el('dd', null, s[4]));
+      })));
+  }
+
+  // item de lista: doc = [arquivo, título, resumo, data, número, índice do tipo, marcas]; k é a
+  // posição da norma na pasta
+  function itemNorma(pasta, doc, k, dados, re, noDaPasta) {
     var caminho = caminhoDe(pasta, doc[0] + '.md');
-    var inicio = doc[6] & INICIO_DO_TEXTO;
+    var doTexto = doc[6] & INICIO_DO_TEXTO;
     var tipo = dados.tipos[doc[5]];
+    var titulo = semMarcas(doc[1]), resumo = semMarcas(doc[2]);
     return el('li', { class: 'norma' },
-      el('a', { class: 'titulo', href: '#/d/' + codificar(caminho) }, realce(doc[1], re)),
-      doc[2] ? el('p', { class: 'resumo' + (inicio ? ' inicio' : ''), title: inicio ? 'Sem ementa no cabeçalho: início do texto' : null }, realce(doc[2], re)) : null,
-      el('div', { class: 'meta' },
-        doc[3] ? el('span', null, dataBR(doc[3])) : null,
-        tipo && !doc[1].toLowerCase().startsWith(tipo.toLowerCase()) ? el('span', null, tipo) : null,
-        selos(doc[6], dados.pend && dados.pend[dados.docs.indexOf(doc)]),
-        noDaPasta ? el('a', { href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null));
+      el('span', { class: 'norma-data' }, doc[3] ? dataBR(doc[3]) : ''),
+      el('div', { class: 'norma-corpo' },
+        noDaPasta ? el('a', { class: 'norma-local', href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null,
+        el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: '#/d/' + codificar(caminho) }, realce(titulo, re)),
+        resumo ? el('p', { class: 'norma-resumo' + (doTexto ? ' do-texto' : '') + (caixaAlta(resumo) ? ' caixa-alta' : '') },
+          doTexto ? el('span', { class: 'visualmente-oculto' }, 'Início do texto: ') : null, realce(resumo, re)) : null,
+        el('p', { class: 'norma-meta' },
+          doc[3] && titulo.indexOf(dataBR(doc[3])) < 0 ? el('span', { class: 'so-celular' }, dataBR(doc[3])) : null,
+          tipo && dados.tipos.length > 1 && titulo.toLowerCase().indexOf(tipo.toLowerCase()) !== 0 ? el('span', null, tipo) : null,
+          selos(doc[6], dados.pend && dados.pend[k]))));
   }
 
   // marca no texto os trechos que casam com re, sem diferenciar caixa e acentos
@@ -483,6 +1272,18 @@
     anexos_transcritos: 'Anexos transcritos', anexos_nao_transcritos: 'Anexos não transcritos'
   };
   var NAO_MOSTRAR = { titulo: 1, ementa: 1 };
+  var MESES_POR_EXTENSO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  var MESES_ABREVIADOS = ['jan.', 'fev.', 'mar.', 'abr.', 'maio', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+  var UFS = {
+    AC: 'Acre', AL: 'Alagoas', AP: 'Amapá', AM: 'Amazonas', BA: 'Bahia', CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo',
+    GO: 'Goiás', MA: 'Maranhão', MT: 'Mato Grosso', MS: 'Mato Grosso do Sul', MG: 'Minas Gerais', PA: 'Pará', PB: 'Paraíba', PR: 'Paraná',
+    PE: 'Pernambuco', PI: 'Piauí', RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RS: 'Rio Grande do Sul', RO: 'Rondônia', RR: 'Roraima',
+    SC: 'Santa Catarina', SP: 'São Paulo', SE: 'Sergipe', TO: 'Tocantins'
+  };
+  var TRIBUNAIS = {
+    STF: 'Supremo Tribunal Federal', STJ: 'Superior Tribunal de Justiça', TST: 'Tribunal Superior do Trabalho', STM: 'Superior Tribunal Militar',
+    TNU: 'Turma Nacional de Uniformização', TRF4: 'Tribunal Regional Federal da 4ª Região', TCU: 'Tribunal de Contas da União'
+  };
 
   function valorYaml(bruto) {
     var v = bruto.trim();
@@ -509,149 +1310,590 @@
     return { campos: campos, ordem: ordem, corpo: texto.slice(m.index + m[0].length) };
   }
 
-  function telaDocumento(caminho, params, minha) {
-    var corte = caminho.lastIndexOf('/');
-    var pasta = corte >= 0 ? caminho.slice(0, corte) : '';
-    var arquivo = caminho.slice(corte + 1);
-    var no = porCaminho.get(pasta);
-    definirTitulo(arquivo.replace(/\.md$/, ''));
-    trocar(app, trilha(no, arquivo.replace(/\.md$/, '')), carregando('Carregando o texto…'));
-    var pTexto = fetch(urlTexto(caminho)).then(function (r) {
-      if (!r.ok) { var e = new Error(r.status === 404 ? 'O arquivo não existe no commit publicado.' : 'HTTP ' + r.status + ' ao ler o texto.'); throw e; }
+  var textos = [];                // as últimas normas lidas: voltar a uma delas não espera a rede
+
+  function obterTexto(caminho) {
+    for (var k = 0; k < textos.length; k++) if (textos[k].caminho === caminho) return Promise.resolve(textos[k].texto);
+    return fetch(urlTexto(caminho)).then(function (r) {
+      if (!r.ok) { var e = new Error('HTTP ' + r.status + ' ao ler ' + caminho); e.status = r.status; throw e; }
       return r.text();
-    });
-    var pPasta = no && no.q ? obterJSON(arquivoPasta(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
-    Promise.all([pTexto, pPasta]).then(function (r) {
-      if (minha === rota) montarDocumento(caminho, pasta, arquivo, no, r[0], r[1], params);
-    }).catch(function (e) {
-      if (minha !== rota) return;
-      trocar(app, trilha(no, arquivo.replace(/\.md$/, '')));
-      var caixa = el('div');
-      app.appendChild(caixa);
-      erro(caixa, 'Não foi possível abrir esta norma.', e, function () { telaDocumento(caminho, params, rota); });
+    }).then(function (texto) {
+      var soma = 0;
+      textos.unshift({ caminho: caminho, texto: texto });
+      textos = textos.filter(function (t, i) { soma += t.texto.length; return i === 0 || (i < 6 && soma < 6e6); });
+      return texto;
     });
   }
 
-  function montarDocumento(caminho, pasta, arquivo, no, texto, dados, params) {
-    var lido = lerCabecalho(texto);
-    var c = lido.campos;
-    var corpo = lido.corpo.replace(/^\s*#\s+[^\n]*\n/, '');  // o título já vai no h1
-    var tituloMd = /^\s*#\s+(.+)$/m.exec(lido.corpo);
-    var titulo = c.titulo || (tituloMd ? tituloMd[1].replace(/[*_`]/g, '') : arquivo.replace(/\.md$/, ''));
-    definirTitulo(titulo);
+  function posicaoNaPasta(dados, stem) {
+    for (var k = 0; k < dados.docs.length; k++) if (dados.docs[k][0] === stem) return k;
+    return -1;
+  }
 
-    var stem = arquivo.replace(/\.md$/, ''), indice = -1, doc = null;
-    if (dados) {
-      for (var k = 0; k < dados.docs.length; k++) if (dados.docs[k][0] === stem) { indice = k; doc = dados.docs[k]; break; }
+  function registrarRecente(caminho, titulo, ementa) {
+    var lista = ler('recentes', []).filter(function (r) { return r.c !== caminho; });
+    lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '' });
+    gravar('recentes', lista.slice(0, MAX_RECENTES));
+  }
+
+  // linha acima do título: tipo, data, lugar e selos
+  function linhaMeta(alvo, tipo, data, lugar, marcas, pendencia) {
+    trocar(alvo, tipo ? el('span', null, tipo) : null, data ? el('span', null, data) : null, lugar ? el('span', null, lugar) : null, selos(marcas, pendencia));
+  }
+
+  function telaDocumento(caminho, params, minha) {
+    var corte = caminho.lastIndexOf('/');
+    var pasta = corte >= 0 ? caminho.slice(0, corte) : '';
+    var arquivo = caminho.slice(corte + 1), stem = arquivo.replace(/\.md$/, '');
+    var no = porCaminho.get(pasta);
+    contexto = no && no !== arvore ? no : null;
+    var ctx = {
+      caminho: caminho, pasta: pasta, stem: stem, no: no, params: params, minha: minha,
+      meta: el('p', { class: 'doc-meta' }), titulo: el('h1'), ementa: el('p', { class: 'ementa', hidden: true }),
+      cabeca: el('header', { class: 'doc-cabeca' }), corpo: el('div', { class: 'doc-corpo' }, esqueleto('Carregando o texto…', 4))
+    };
+    // vindo de uma lista, o catálogo da pasta já está na memória: título e ementa saem na hora
+    var previa = no && no.q ? prontos.get(arquivoPasta(pasta)) : null;
+    var k = previa ? posicaoNaPasta(previa, stem) : -1;
+    if (k >= 0) {
+      var doc = previa.docs[k];
+      ctx.titulo.textContent = semMarcas(doc[1]);
+      linhaMeta(ctx.meta, previa.tipos[doc[5]], doc[3] ? dataBR(doc[3]) : '', '', doc[6], previa.pend && previa.pend[k]);
+      if (doc[2] && !(doc[6] & INICIO_DO_TEXTO)) { ctx.ementa.textContent = semMarcas(doc[2]); ctx.ementa.hidden = false; }
     }
-    var marcas = doc ? doc[6] : 0;
-    var pendencia = dados && dados.pend && indice >= 0 ? dados.pend[indice] : null;
-    var revogada = c.revogada === true || c.vigente_fonte === false || (marcas & SEM_VIGOR);
-    var ocr = (marcas & OCR) || /OCR/.test(String(c.versao_texto || ''));
-
-    var avisos = [];
-    if (revogada) avisos.push(el('div', { class: 'aviso perigo' }, el('strong', null, 'Sem vigor, segundo a fonte. '),
-      c.situacao ? 'Situação informada: ' + c.situacao + '. ' : '', 'Confira a vigência na fonte oficial.'));
-    if (ocr) avisos.push(el('div', { class: 'aviso info' }, el('strong', null, 'Texto obtido por OCR. '), 'Pode conter erros de reconhecimento: confira o original antes de citar.'));
-    if (marcas & PENDENTE) avisos.push(el('div', { class: 'aviso' }, el('strong', null, 'Integralidade pendente. '), pendencia || 'O texto ainda não foi validado como completo: pode faltar um anexo ou uma imagem.'));
-
-    var acoes = el('div', { class: 'acoes' },
-      /^https?:\/\//.test(c.fonte || '') ? el('a', { class: 'botao primario', href: c.fonte, target: '_blank', rel: 'noopener noreferrer' }, 'Fonte oficial ↗') : null,
-      /^https?:\/\//.test(c.fonte_texto || '') ? el('a', { class: 'botao', href: c.fonte_texto, target: '_blank', rel: 'noopener noreferrer' }, 'Texto na fonte ↗') : null,
-      el('a', { class: 'botao', href: urlGithub(caminho), target: '_blank', rel: 'noopener noreferrer' }, 'Ver no GitHub ↗'),
-      el('a', { class: 'botao', href: urlTexto(caminho), target: '_blank', rel: 'noopener noreferrer' }, 'Markdown'),
-      botaoCopiar());
-
-    var principais = [], tecnicos = [];
-    lido.ordem.forEach(function (k) {
-      if (NAO_MOSTRAR[k]) return;
-      var v = c[k];
-      if (v === null || v === '') return;
-      var dd = el('dd', null, valorFicha(k, v));
-      (CAMPOS[k] ? principais : tecnicos).push(el('dt', null, CAMPOS[k] || k), dd);
+    definirTitulo(ctx.titulo.textContent || stem);
+    anexar(ctx.cabeca, [ctx.meta, ctx.titulo, ctx.ementa]);
+    trocar(app, el('div', { class: 'doc' }, trilha(no), ctx.cabeca, ctx.corpo));
+    docAberto = { caminho: caminho, pronto: false, irPara: null };
+    if (k >= 0) cabecaPronta(minha);
+    var pPasta = no && no.q ? obterJSON(arquivoPasta(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
+    Promise.all([obterTexto(caminho), pPasta]).then(function (r) {
+      if (minha === rota) montarDocumento(ctx, r[0], r[1]);
+    }).catch(function (e) {
+      if (minha !== rota) return;
+      var sumiu = e && e.status === 404;
+      if (!ctx.titulo.textContent) ctx.titulo.textContent = sumiu ? 'Norma não encontrada' : 'Não foi possível abrir esta norma';
+      erro(ctx.corpo, sumiu ? 'Este arquivo não existe na versão publicada do acervo.' : 'O texto desta norma não chegou.', e,
+        sumiu ? null : function () { telaDocumento(caminho, params, minha); },
+        sumiu ? 'O endereço pode estar errado, ou a norma mudou de pasta. Procure-a pela busca ou volte pela trilha acima.' : null);
+      telaPronta(minha);
     });
+  }
 
-    var seloTipo = c.tipo ? el('span', { class: 'selo' }, c.tipo) : null;
-    var cabeca = el('header', { class: 'doc-cabeca' },
-      el('h1', null, titulo),
-      el('div', { class: 'selos' }, seloTipo, c.data ? el('span', { class: 'selo' }, dataBR(String(c.data))) : null, selos(marcas, pendencia)),
-      c.ementa ? el('p', { class: 'ementa' }, c.ementa) : null,
-      avisos, acoes,
-      principais.length ? el('dl', { class: 'ficha' }, principais) : null,
-      tecnicos.length ? el('details', { class: 'tecnico' }, el('summary', null, 'Detalhes técnicos do cabeçalho (' + tecnicos.length / 2 + ')'), el('dl', { class: 'ficha' }, tecnicos)) : null);
-
-    var textoEl = el('article', { class: 'texto', lang: 'pt-BR' });
-    var irpara = el('form', { class: 'irpara', onsubmit: function (ev) {
-      ev.preventDefault();
-      var n = irParaArtigo(textoEl, campoArt.value);
-      // replaceState não dispara hashchange: a URL passa a levar ao artigo (e o "Copiar link" também) sem refazer a tela
-      if (n) history.replaceState(history.state, '', '#/d/' + codificar(caminho) + '?art=' + n);
-    } }, el('label', { for: 'ir-art' }, 'Ir para o art.'), null);
-    var campoArt = el('input', { id: 'ir-art', inputmode: 'numeric', placeholder: 'ex.: 5', autocomplete: 'off' });
-    irpara.appendChild(campoArt);
-    irpara.appendChild(el('button', { class: 'botao', type: 'submit' }, 'Ir'));
-
-    var navegacao = null;
-    if (dados && indice >= 0) {
-      var ant = dados.docs[indice - 1], prox = dados.docs[indice + 1];
-      navegacao = el('nav', { class: 'navegacao-doc', 'aria-label': 'Normas vizinhas na pasta' },
-        ant ? el('a', { href: '#/d/' + codificar(caminhoDe(pasta, ant[0] + '.md')) }, '← ' + ant[1]) : el('span'),
-        prox ? el('a', { href: '#/d/' + codificar(caminhoDe(pasta, prox[0] + '.md')), style: 'text-align:right' }, prox[1] + ' →') : el('span'));
-    }
-
-    trocar(app, trilha(no, titulo), cabeca, el('h2', { class: 'visualmente-oculto' }, 'Texto'), textoEl, navegacao);
-
-    function desenhar() {
-      trocar(textoEl, carregando('Formatando o texto…'));
-      setTimeout(function () {
-        try {
-          trocar(textoEl, renderizar(corpo, caminho));
-        } catch (e) {
-          trocar(textoEl, el('pre', null, corpo));
-        }
-        if (textoEl.querySelector('[id^="art-"]')) textoEl.parentNode.insertBefore(irpara, textoEl);
-        if (params.get('art')) irParaArtigo(textoEl, params.get('art'));
-      }, 0);
-    }
-    if (texto.length > TEXTO_GRANDE) {
-      trocar(textoEl, el('div', { class: 'aviso info grande' },
-        el('span', null, 'Texto grande (' + (texto.length / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' MB): formatar pode levar alguns segundos.'),
-        el('button', { class: 'botao', type: 'button', onclick: desenhar }, 'Exibir o texto'),
-        el('a', { class: 'botao', href: urlTexto(caminho), target: '_blank', rel: 'noopener noreferrer' }, 'Abrir o Markdown')));
-    } else {
-      desenhar();
-    }
+  // referência no modelo da ABNT NBR 6023 (jurisdição, epígrafe, ementa, publicação, endereço e data
+  // de acesso); a jurisdição sai da pasta e do cabeçalho, e fica de fora quando não dá para saber
+  function referencia(c, caminho, titulo, ementa) {
+    var p = caminho.split('/'), autor = '', hoje = new Date();
+    if (caminho === 'constituicao.md') { autor = 'BRASIL. [Constituição (1988)]'; titulo = 'Constituição da República Federativa do Brasil de 1988'; }
+    else if (p[0] === 'federal' || p[0] === 'tratados') autor = 'BRASIL';
+    else if (p[0] === 'estaduais' && UFS[p[1]]) autor = UFS[p[1]].toUpperCase() + (p[1] === 'SP' || p[1] === 'RJ' ? ' (Estado)' : '');
+    else if (p[0] === 'municipais' && c.municipio) autor = String(c.municipio).toUpperCase() + ' (' + (c.uf || p[1]) + ')';
+    else if (p[0] === 'reguladores') autor = 'BRASIL' + (c.orgao ? '. ' + String(c.orgao).split('/').map(function (x) { return x.trim(); }).join('. ') : '');
+    else if (p[0] === 'jurisprudencia') autor = 'BRASIL' + (c.tribunal ? '. ' + (TRIBUNAIS[String(c.tribunal).toUpperCase()] || c.tribunal) : '');
+    var epigrafe = titulo.replace(/,?\s+de\s+(\d{1,2})\/(\d{1,2})\/(\d{4})\s*$/i, function (tudo, d, m, a) {
+      var mes = MESES_POR_EXTENSO[Number(m) - 1];
+      return mes ? ', de ' + (Number(d) === 1 ? '1º' : Number(d)) + ' de ' + mes + ' de ' + a : tudo;
+    });
+    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : location.href.split('?')[0];
+    return [autor, epigrafe, ementa, c.publicacao, 'Disponível em: ' + fonte,
+      'Acesso em: ' + hoje.getDate() + ' ' + MESES_ABREVIADOS[hoje.getMonth()] + ' ' + hoje.getFullYear()]
+      .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
   }
 
   function valorFicha(chave, v) {
     if (v === true) return 'sim';
     if (v === false) return 'não';
     var s = String(v);
-    if (/^https?:\/\/\S/.test(s)) return el('a', { href: s, target: '_blank', rel: 'noopener noreferrer' }, s);  // há fontes com espaço na URL
+    if (/^https?:\/\/\S/.test(s)) return externo(s, s);  // há fontes com espaço na URL
     if (/^\d{4}-\d{2}-\d{2}$/.test(s) && /data|baixado|_em$/.test(chave)) return dataBR(s);
-    return s;
+    return semMarcas(s);
   }
 
-  function botaoCopiar() {
-    var b = el('button', { class: 'botao', type: 'button' }, 'Copiar link');
-    b.addEventListener('click', function () {
-      var feito = function () { b.textContent = 'Link copiado'; setTimeout(function () { b.textContent = 'Copiar link'; }, 1800); };
-      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(feito, function () { prompt('Copie o link:', location.href); });
-      else prompt('Copie o link:', location.href);
+  // "5", "5º", "art. 5º-A" ou "5a" -> "5", "5", "5-a", "5-a"
+  function idDoArtigo(valor) {
+    var v = String(valor || '').toLowerCase().replace(/^\s*art(?:igo)?\.?\s*/, '').trim();
+    var m = /^(\d+)\s*(?:[º°]|o\b)?\.?\s*(?:[-–]?\s*([a-z]))?$/.exec(v);
+    return m ? String(Number(m[1])) + (m[2] ? '-' + m[2] : '') : null;
+  }
+
+  function montarDocumento(ctx, texto, dados) {
+    var lido = lerCabecalho(texto);
+    var c = lido.campos;
+    var corpoMd = lido.corpo.replace(/^\s*#\s+[^\n]*\n/, '');  // o título já vai no h1
+    var tituloMd = /^\s*#\s+(.+)$/m.exec(lido.corpo);
+    var titulo = semMarcas(c.titulo) || (tituloMd ? tituloMd[1].replace(/[*_`]/g, '') : ctx.stem);
+    var ementa = semMarcas(c.ementa);
+    definirTitulo(titulo);
+
+    var indice = dados ? posicaoNaPasta(dados, ctx.stem) : -1;
+    var marcas = indice >= 0 ? dados.docs[indice][6] : 0;
+    var pendencia = dados && dados.pend && indice >= 0 ? dados.pend[indice] : null;
+    if (c.revogada === true || c.vigente_fonte === false) marcas |= SEM_VIGOR;
+    if (/OCR/.test(String(c.versao_texto || ''))) marcas |= OCR;
+
+    var partes = ctx.caminho.split('/'), lugar = '';
+    if (c.municipio) lugar = c.municipio + (c.uf ? ' (' + c.uf + ')' : '');
+    else if (partes[0] === 'estaduais' && UFS[partes[1]]) lugar = UFS[partes[1]];
+    else if ((partes[0] === 'reguladores' || partes[0] === 'jurisprudencia') && porCaminho.get(partes[0] + '/' + partes[1])) lugar = rotulo(porCaminho.get(partes[0] + '/' + partes[1]));
+    if (ctx.titulo.textContent !== titulo) ctx.titulo.textContent = titulo;
+    linhaMeta(ctx.meta, c.tipo, c.data ? dataBR(String(c.data)) : '', lugar, marcas, pendencia);
+    ctx.ementa.textContent = ementa;
+    ctx.ementa.hidden = !ementa;
+    ctx.ementa.classList.toggle('caixa-alta', caixaAlta(ementa));
+
+    var avisos = [];
+    if (marcas & SEM_VIGOR) {
+      avisos.push(aviso('perigo', [el('strong', null, 'Sem vigor, segundo a fonte. '),
+        c.situacao ? 'Situação informada: ' + semMarcas(c.situacao) + '. ' : '', 'Confira a vigência na fonte oficial antes de usar.']));
+    }
+    if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
+    if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
+
+    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : null;
+    var acoes = el('div', { class: 'acoes' },
+      fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
+      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(location.href, 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
+      el('button', { class: 'botao', type: 'button', onclick: function (ev) {
+        copiarComAviso(referencia(c, ctx.caminho, titulo, ementa), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
+      } }, icone('citar'), 'Copiar referência'),
+      el('button', { class: 'botao', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'));
+
+    var principais = [], tecnicos = [];
+    lido.ordem.forEach(function (k) {
+      if (NAO_MOSTRAR[k]) return;
+      var v = c[k];
+      if (v === null || v === '') return;
+      (CAMPOS[k] ? principais : tecnicos).push(el('div', null, el('dt', null, CAMPOS[k] || k), el('dd', null, valorFicha(k, v))));
     });
-    return b;
+    var detalhes = el('details', { class: 'detalhes' }, el('summary', null, 'Detalhes da norma'),
+      el('div', { class: 'detalhes-corpo' },
+        principais.length ? el('dl', { class: 'ficha' }, principais) : null,
+        el('ul', { class: 'links-fonte', 'aria-label': 'Este arquivo no acervo' },
+          /^https?:\/\//.test(c.fonte_texto || '') ? el('li', null, externo(c.fonte_texto, 'Texto na fonte')) : null,
+          el('li', null, externo(urlGithub(ctx.caminho), 'Arquivo no GitHub')),
+          el('li', null, externo(urlGithub(ctx.caminho, 'commits'), 'Histórico de alterações')),
+          el('li', null, externo(urlTexto(ctx.caminho), 'Markdown bruto'))),
+        tecnicos.length ? el('details', { class: 'tecnico' }, el('summary', null, 'Campos técnicos do cabeçalho (' + tecnicos.length + ')'), el('dl', { class: 'ficha' }, tecnicos)) : null));
+    var leitura = el('div', { class: 'doc-leitura' });
+    anexar(ctx.cabeca, [avisos.length ? el('div', { class: 'doc-avisos' }, avisos) : null, acoes, leitura, detalhes]);
+
+    var textoEl = el('article', { class: 'texto' + (ler('sem-notas', false) ? ' sem-notas' : ''), lang: 'pt-BR' });
+    var grade = el('div', { class: 'doc-grade sem-lateral' }, textoEl);
+    var vizinhas = null;
+    if (dados && indice >= 0) {
+      var ant = dados.docs[indice - 1], prox = dados.docs[indice + 1];
+      if (ant || prox) {
+        vizinhas = el('nav', { class: 'vizinhas', 'aria-label': 'Outras normas desta pasta' },
+          ant ? el('a', { class: 'vizinha', rel: 'prev', href: '#/d/' + codificar(caminhoDe(ctx.pasta, ant[0] + '.md')) },
+            el('small', null, icone('seta-esq'), 'Anterior na pasta'), el('strong', null, semMarcas(ant[1]))) : null,
+          prox ? el('a', { class: 'vizinha proxima', rel: 'next', href: '#/d/' + codificar(caminhoDe(ctx.pasta, prox[0] + '.md')) },
+            el('small', null, 'Próxima na pasta', icone('seta-dir')), el('strong', null, semMarcas(prox[1]))) : null);
+      }
+    }
+    trocar(ctx.corpo, grade, vizinhas,
+      el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
+        '. Impresso de ' + location.href.split('?')[0] + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
+    registrarRecente(ctx.caminho, titulo, ementa);
+    cabecaPronta(ctx.minha);
+
+    function acharArtigo(id) {
+      if (!id) return null;
+      return textoEl.querySelector('#art-' + CSS.escape(id)) || (id.indexOf('-') > 0 ? textoEl.querySelector('#art-' + CSS.escape(id.split('-')[0])) : null);
+    }
+
+    // leva ao artigo (?art=) ou à seção (?sec=) pedidos; sem nenhum dos dois, ao começo
+    function irPara(p, focar) {
+      var art = p.get('art'), sec = p.get('sec'), alvo = null;
+      textoEl.querySelectorAll('.alvo').forEach(function (e) { e.classList.remove('alvo'); });
+      if (art) {
+        alvo = acharArtigo(idDoArtigo(art) || String(art).toLowerCase().replace(/[^0-9a-z]+/g, '-').replace(/^-+|-+$/g, ''));
+        if (!alvo) { recado('Este texto não tem o art. ' + art + '.', true); return; }
+        alvo.classList.add('alvo');
+      } else if (sec) {
+        alvo = document.getElementById(sec);
+        if (alvo && !textoEl.contains(alvo)) alvo = null;
+      }
+      if (!alvo) {
+        window.scrollTo(0, 0);
+        if (focar) focarTitulo();
+        return;
+      }
+      alvo.scrollIntoView({ block: 'start' });
+      if (focar) { alvo.setAttribute('tabindex', '-1'); alvo.focus({ preventScroll: true }); }
+    }
+
+    function formIrPara(sufixo) {
+      var id = 'ir-art-' + sufixo;
+      var campo = el('input', { id: id, inputmode: 'numeric', autocomplete: 'off', placeholder: 'nº', 'aria-describedby': id + '-erro' });
+      var falha = el('p', { class: 'irpara-erro', id: id + '-erro', role: 'alert' });
+      return el('form', { class: 'irpara', onsubmit: function (ev) {
+        ev.preventDefault();
+        var pedido = campo.value.trim(), art = idDoArtigo(pedido);
+        if (!acharArtigo(art)) {
+          falha.textContent = pedido ? 'Este texto não tem o art. ' + pedido + '.' : 'Digite o número do artigo.';
+          campo.setAttribute('aria-invalid', 'true');
+          return;
+        }
+        falha.textContent = '';
+        campo.removeAttribute('aria-invalid');
+        fecharFolhas();
+        var destino = '#/d/' + codificar(ctx.caminho) + '?art=' + art;
+        if (location.hash === destino) irPara(new URLSearchParams('art=' + art), true); else location.hash = destino;
+      } }, el('label', { for: id }, 'Ir para o art.'), el('div', { class: 'campo' }, campo), el('button', { class: 'botao', type: 'submit' }, 'Ir'), falha);
+    }
+
+    function aposDesenhar(estrutura) {
+      rolagemDasTabelas(textoEl);
+      var temSumario = estrutura && estrutura.secoes.length >= 3;
+      var temIrPara = estrutura && estrutura.artigos >= MIN_ARTIGOS;
+      if (temIrPara && !temSumario) leitura.appendChild(formIrPara('cabeca'));
+      if (estrutura && estrutura.notas) {
+        var caixa = el('input', { type: 'checkbox', id: 'sem-notas' });
+        caixa.checked = textoEl.classList.contains('sem-notas');
+        caixa.addEventListener('change', function () {
+          textoEl.classList.toggle('sem-notas', caixa.checked);
+          gravar('sem-notas', caixa.checked || null);
+        });
+        leitura.appendChild(el('label', { class: 'opcao', for: 'sem-notas' }, caixa, 'Ocultar as ' + numeroBR(estrutura.notas) + ' notas de alteração'));
+      }
+      if (temSumario) {
+        var sumario = montarSumario(estrutura.secoes, ctx.caminho);
+        var lateral = el('aside', { class: 'lateral', 'aria-label': 'Sumário' }, temIrPara ? formIrPara('lateral') : null, sumario.el);
+        grade.insertBefore(lateral, textoEl);
+        grade.classList.remove('sem-lateral');
+        // em tela estreita a lateral some e o sumário abre numa caixa, a partir do botão flutuante
+        if (window.HTMLDialogElement) {
+          var abrirSumario = el('button', { class: 'botao primario flutuante', type: 'button', onclick: function () {
+            abrirFolha('Sumário', [temIrPara ? formIrPara('folha') : null, sumario.el], function () { lateral.appendChild(sumario.el); }, abrirSumario);
+            sumario.mostrarAtual();
+          } }, icone('sumario'), 'Sumário');
+          ctx.corpo.appendChild(abrirSumario);
+        }
+        sumario.el.addEventListener('click', function (ev) { if (ev.target.closest('a')) fecharFolhas(); });
+        var pedido = 0;
+        var aoRolar = function () {
+          if (pedido) return;
+          pedido = requestAnimationFrame(function () { pedido = 0; sumario.acompanhar(); });
+        };
+        window.addEventListener('scroll', aoRolar, { passive: true });
+        limpezas.push(function () { window.removeEventListener('scroll', aoRolar); });
+        sumario.acompanhar();
+      }
+      docAberto.pronto = true;
+      docAberto.irPara = irPara;
+      // quem chega pelo link de um artigo vai até ele; quem volta pelo histórico, para onde estava
+      if (!(nav.restaurar && nav.restaurar.y) && (ctx.params.get('art') || ctx.params.get('sec'))) irPara(ctx.params, !nav.inicial);
+      else telaPronta(ctx.minha);
+    }
+
+    function desenhar(aPedido) {
+      var formatar = function () {
+        if (ctx.minha !== rota) return;
+        var estrutura = null;
+        try {
+          var frag = renderizar(corpoMd, ctx.caminho);
+          estrutura = estruturar(frag, ctx.caminho, titulo, ementa);
+          trocar(textoEl, frag);
+        } catch (e) {
+          trocar(textoEl, el('pre', null, corpoMd));
+        }
+        if (aPedido) nav.restaurar = null;  // a página já foi usada: não há rolagem a repor
+        aposDesenhar(estrutura);
+      };
+      // quem volta pelo histórico recebe o texto no mesmo quadro, já na rolagem em que estava; nos
+      // outros casos o marcador de espera aparece antes de um texto longo travar a tela
+      if (nav.restaurar && !aPedido) { formatar(); return; }
+      trocar(textoEl, esqueleto('Formatando o texto…', 4));
+      setTimeout(formatar, 0);
+    }
+
+    if (texto.length > TEXTO_GRANDE) {
+      trocar(textoEl, aviso('info', [
+        el('p', null, 'Este texto é grande (' + (texto.length / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' MB): formatar pode levar alguns segundos.'),
+        el('div', { class: 'acoes-aviso' },
+          el('button', { class: 'botao primario', type: 'button', onclick: function () { desenhar(true); } }, 'Exibir o texto'),
+          externo(urlTexto(ctx.caminho), 'Abrir o Markdown', 'botao'))]));
+      telaPronta(ctx.minha);
+    } else {
+      desenhar(false);
+    }
   }
 
-  /** Rola até o art. pedido e o destaca; devolve o número normalizado, ou null se não o achou. */
-  function irParaArtigo(textoEl, valor) {
-    var n = String(valor || '').toLowerCase().replace(/[^0-9a-z]+/g, '-').replace(/^-+|-+$/g, '');
-    if (!n) return null;
-    var alvo = textoEl.querySelector('#art-' + CSS.escape(n));
-    if (!alvo) { alert('Não achei o art. ' + valor + ' neste texto.'); return null; }  // o destaque e a URL ficam no anterior
-    textoEl.querySelectorAll('.alvo').forEach(function (e) { e.classList.remove('alvo'); });
-    alvo.classList.add('alvo');
-    alvo.scrollIntoView({ block: 'start' });
-    return n;
+  // tabela mais larga que a coluna rola para o lado: a caixa entra na ordem do Tab para rolar pelo teclado
+  function rolagemDasTabelas(textoEl) {
+    textoEl.querySelectorAll('.tabela').forEach(function (caixa) {
+      if (caixa.scrollWidth <= caixa.clientWidth + 1) return;
+      caixa.setAttribute('tabindex', '0');
+      caixa.setAttribute('role', 'region');
+      caixa.setAttribute('aria-label', 'Tabela larga: role para o lado');
+    });
+  }
+
+  // ---------------------------------------------------------------- estrutura do texto
+  //
+  // Depois de limpo, o texto ganha o que ajuda a ler uma norma: âncora e link em cada artigo, recuo
+  // de incisos, alíneas e itens (a hierarquia da LC 95/1998), notas de alteração discretas e os
+  // títulos numerados para o sumário. Nada disso muda as palavras do texto.
+
+  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d+)\s*(?:[ºo°]|\.)?(?:[-–]([a-z])\b)?/i;
+  var ROMANO = /^M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/;
+  var PARENTESES = /\(([^()]{2,300}(?:\([^()]{0,80}\)[^()]{0,200})?)\)/g;
+  // "(Revogado)", "(VETADO)": dizem a situação do dispositivo e nunca são ocultadas
+  var NOTA_DE_SITUACAO = /^\s*(?:revogad[oa]s?|vetad[oa]s?|suprimid[oa]s?|cancelad[oa]s?)\b|\b(?:revogad[oa]s?|vetad[oa]s?|suprimid[oa]s?) (?:pel[oa]s?|por)\b/i;
+  // "(Redação dada pela Lei nº…)", "(Incluído pela…)", "(Vide…)", "(Regulamento)": de onde veio o texto
+  var NOTA_DE_ALTERACAO = new RegExp('^\\s*(?:vide\\b|vig[êe]ncia\\b|regulamento\\b|produ[çc][ãa]o de efeitos?\\b|promulga[çc][ãa]o\\b|mensagem de veto\\b|nr\\b)|' +
+    '\\b(?:reda[çc][ãa]o dada|nova reda[çc][ãa]o|inclu[íi]d[oa]s? (?:pel[oa]s?|por|dada)|acrescid[oa]s? (?:pel[oa]s?|por)|acrescentad[oa]s? (?:pel[oa]s?|por)|' +
+    'renumerad[oa]s?|alterad[oa]s? (?:pel[oa]s?|por)|declarad[oa]s? inconstitucional)', 'i');
+
+  function estruturar(raiz, caminho, titulo, ementa) {
+    raiz.querySelectorAll('table').forEach(function (t) {
+      var caixa = el('div', { class: 'tabela' });
+      t.parentNode.insertBefore(caixa, t);
+      caixa.appendChild(t);
+    });
+    var artigos = ancorarArtigos(raiz, caminho);
+    classificar(raiz);
+    abertura(raiz, titulo, ementa);
+    var notas = marcarNotas(raiz);
+    recolherDados(raiz);
+    return { artigos: artigos, notas: notas, secoes: secoes(raiz) };
+  }
+
+  // id "art-N" (ou "art-N-a") em cada artigo e, no rótulo "Art. N", o link direto para ele
+  function ancorarArtigos(raiz, caminho) {
+    var usados = new Set();
+    raiz.querySelectorAll('p, li, td, h1, h2, h3, h4, h5, h6').forEach(function (e) {
+      var m = ARTIGO.exec(e.textContent.slice(0, 40));
+      if (!m) return;
+      var id = 'art-' + Number(m[1]) + (m[2] ? '-' + m[2].toLowerCase() : '');
+      if (usados.has(id)) return;
+      usados.add(id);
+      e.id = id;
+      if (e.localName === 'p' || e.localName === 'li') rotularArtigo(e, '#/d/' + codificar(caminho) + '?art=' + id.slice(4));
+    });
+    return usados.size;
+  }
+
+  function rotularArtigo(e, href) {
+    var primeiro = e.firstChild;
+    while (primeiro && primeiro.nodeType === 3 && !primeiro.nodeValue.trim()) primeiro = primeiro.nextSibling;
+    if (!primeiro) return;
+    var a = el('a', { class: 'art-rotulo', href: href, title: 'Link direto para este artigo' });
+    if (primeiro.nodeType === 1 && (primeiro.localName === 'strong' || primeiro.localName === 'b') && ARTIGO.test(primeiro.textContent)) {
+      e.insertBefore(a, primeiro);
+      a.appendChild(primeiro);
+    } else if (primeiro.nodeType === 3) {
+      var m = ARTIGO.exec(primeiro.nodeValue);
+      if (!m) return;
+      var resto = primeiro.splitText(m[0].replace(/\s+$/, '').length);
+      e.insertBefore(a, resto);
+      a.appendChild(primeiro);
+    }
+  }
+
+  // parágrafo, inciso (romano), alínea (letra) e item (número): cada nível ganha a sua classe
+  function classificar(raiz) {
+    var anterior = '';
+    Array.prototype.forEach.call(raiz.children, function (e) {
+      var classe = '', m;
+      if (e.localName === 'p') {
+        var t = e.textContent.slice(0, 28).replace(/^\s+/, '');
+        if (e.id.indexOf('art-') === 0) classe = 'd-art';
+        else if (/^(?:§\s*\d|par[áa]grafo\s+[úu]nico)/i.test(t)) classe = 'd-par';
+        else if ((m = /^([IVXLCDM]+)\s*[-–—]\s/.exec(t)) && ROMANO.test(m[1]) && (m[1].length > 1 || 'IVX'.indexOf(m[1]) >= 0 || anterior === 'd-inc')) classe = 'd-inc';
+        else if (/^[a-z]{1,2}\)\s/.test(t)) classe = 'd-ali';
+        else if (/^\d{1,2}\s?[-–.)]\s/.test(t) && (anterior === 'd-ali' || anterior === 'd-item')) classe = 'd-item';
+        if (classe) e.classList.add(classe);
+      }
+      anterior = classe;
+    });
+  }
+
+  function chaveDeTexto(s) { return semAcento(String(s || '').toLowerCase()).replace(/[^a-z0-9]+/g, ''); }
+
+  // O começo do texto costuma repetir o título e a ementa, que já estão no cabeçalho da página: a
+  // repetição idêntica sai da tela; a epígrafe em maiúsculas ("LEI Nº 8.078, DE 11 DE…") fica, centrada.
+  function abertura(raiz, titulo, ementa) {
+    var doTitulo = chaveDeTexto(titulo), daEmenta = chaveDeTexto(ementa), vistos = 0;
+    for (var e = raiz.firstElementChild; e && vistos < 6; e = e.nextElementSibling, vistos++) {
+      if (/^h[1-6]$/.test(e.localName) || e.id) break;  // chegou a uma seção ou a um artigo
+      if (e.localName !== 'p') continue;
+      var chave = chaveDeTexto(e.textContent);
+      if (chave && (chave === doTitulo || (daEmenta.length > 12 && chave === daEmenta))) e.hidden = true;
+      else if (vistos === 0 && e.textContent.length < 200 && /\d/.test(e.textContent) && caixaAlta(e.textContent, 8)) e.classList.add('d-epigrafe');
+    }
+  }
+
+  function classeDaNota(miolo) {
+    return NOTA_DE_SITUACAO.test(miolo) ? 'nota situacao' : NOTA_DE_ALTERACAO.test(miolo) ? 'nota' : null;
+  }
+
+  // devolve quantas notas de alteração (as que dá para ocultar) o texto tem
+  function marcarNotas(raiz) {
+    var quantas = 0;
+    raiz.querySelectorAll('em, i').forEach(function (e) {
+      var t = e.textContent.trim();
+      if (t.length < 4 || t.length > 400 || t[0] !== '(' || t[t.length - 1] !== ')') return;
+      var classe = classeDaNota(t.slice(1, -1));
+      if (!classe) return;
+      e.className = classe;
+      if (classe === 'nota') quantas++;
+    });
+    var andador = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, null), nos = [], no;
+    while ((no = andador.nextNode())) if (no.nodeValue.indexOf('(') >= 0) nos.push(no);
+    nos.forEach(function (n) {
+      var pai = n.parentNode;
+      if (!pai || (pai.nodeType === 1 && pai.closest('pre, code, .nota'))) return;
+      var texto = n.nodeValue, ultimo = 0, frag = null, m;
+      PARENTESES.lastIndex = 0;
+      while ((m = PARENTESES.exec(texto))) {
+        var classe = classeDaNota(m[1]);
+        if (!classe) continue;
+        if (!frag) frag = document.createDocumentFragment();
+        if (m.index > ultimo) frag.appendChild(document.createTextNode(texto.slice(ultimo, m.index)));
+        frag.appendChild(el('span', { class: classe }, m[0]));
+        if (classe === 'nota') quantas++;
+        ultimo = m.index + m[0].length;
+      }
+      if (!frag) return;
+      if (ultimo < texto.length) frag.appendChild(document.createTextNode(texto.slice(ultimo)));
+      pai.replaceChild(frag, n);
+    });
+    return quantas;
+  }
+
+  // registro bruto em JSON (súmulas e precedentes trazem o do CNJ): fica recolhido
+  function recolherDados(raiz) {
+    raiz.querySelectorAll('pre').forEach(function (pre) {
+      var t = pre.textContent.trim(), linhas = t.split('\n').length;
+      if (linhas < 30 || !/^[{[]/.test(t) || !/[}\]]$/.test(t)) return;
+      var caixa = el('details', { class: 'bruto' }, el('summary', null, 'Mostrar o registro em JSON (' + numeroBR(linhas) + ' linhas)'));
+      pre.parentNode.insertBefore(caixa, pre);
+      caixa.appendChild(pre);
+    });
+  }
+
+  // O h1 da página é o título da norma: os títulos do texto passam a começar no h2 e a descer um
+  // nível por vez (o que conta é quantos títulos contêm o atual, não a marcação do Markdown), para
+  // quem navega pelos títulos com leitor de tela.
+  function renivelar(h, profundidade) {
+    var etiqueta = 'h' + Math.min(profundidade + 2, 6);
+    if (h.localName === etiqueta) return h;
+    var novo = document.createElement(etiqueta);
+    for (var k = 0; k < h.attributes.length; k++) novo.setAttribute(h.attributes[k].name, h.attributes[k].value);
+    while (h.firstChild) novo.appendChild(h.firstChild);
+    h.parentNode.replaceChild(novo, h);
+    return novo;
+  }
+
+  // títulos do texto, em ordem, com o nível (0 = o mais alto usado na norma) e um id estável:
+  // "sec-titulo-ii-capitulo-i" sai dos rótulos do título e dos que o contêm
+  function secoes(raiz) {
+    var titulos = raiz.querySelectorAll('h1, h2, h3, h4, h5, h6'), niveis = [], lista = [], usados = new Set(), pilha = [];
+    titulos.forEach(function (h) {
+      var n = Number(h.localName[1]);
+      if (niveis.indexOf(n) < 0) niveis.push(n);
+    });
+    niveis.sort();
+    var abertos = [];  // níveis, no Markdown, dos títulos que contêm o atual
+    titulos.forEach(function (velho) {
+      var marcado = Number(velho.localName[1]), nivel = niveis.indexOf(marcado);
+      while (abertos.length && abertos[abertos.length - 1] >= marcado) abertos.pop();
+      var h = renivelar(velho, abertos.length);
+      abertos.push(marcado);
+      var texto = h.textContent.replace(/\s+/g, ' ').trim();
+      h.classList.add('nv' + Math.min(nivel, 4));
+      if (caixaAlta(texto, 4)) h.classList.add('caixa-alta');
+      if (!texto || h.id) return;  // título que é um artigo fica fora do sumário
+      while (pilha.length && pilha[pilha.length - 1].nivel >= nivel) pilha.pop();
+      var proprio = slug(texto.split(/\s[—–-]\s/)[0]).slice(0, 32) || 'secao';
+      var id = ('sec-' + pilha.map(function (p) { return p.slug; }).concat(proprio).join('-')).slice(0, 96), base = id, k = 2;
+      while (usados.has(id)) id = base + '-' + k++;
+      usados.add(id);
+      h.id = id;
+      pilha.push({ nivel: nivel, slug: proprio });
+      lista.push({ el: h, nivel: nivel, texto: texto, id: id });
+    });
+    return lista;
+  }
+
+  // Sumário em árvore. Normas grandes (o Código Civil tem quase 400 títulos) mostram os níveis de
+  // cima e recolhem os de baixo; o ramo da seção em leitura abre sozinho, e os outros, pelo botão.
+  function montarSumario(lista, caminho) {
+    var porNivel = [], corte = 0, soma = 0;
+    lista.forEach(function (s) { porNivel[s.nivel] = (porNivel[s.nivel] || 0) + 1; });
+    for (var n = 0; n < porNivel.length; n++) {
+      soma += porNivel[n] || 0;
+      if (n > 0 && soma > SUMARIO_ABERTO) break;
+      corte = n;
+    }
+    var raiz = el('ol'), pilha = [{ nivel: -1, ol: raiz }], itens = [];
+    lista.forEach(function (s) {
+      while (pilha[pilha.length - 1].nivel >= s.nivel) pilha.pop();
+      var pai = pilha[pilha.length - 1];
+      if (!pai.ol) {
+        pai.ol = el('ol');
+        if (pai.nivel >= corte) {  // sublista recolhida, com o botão que a abre
+          pai.ol.hidden = true;
+          pai.botao = el('button', { class: 'sum-abrir', type: 'button', 'aria-expanded': 'false', 'aria-label': 'Subdivisões de ' + pai.texto }, icone('chevron'));
+          pai.botao.addEventListener('click', function () {
+            pai.manual = pai.ol.hidden;
+            abrirRamo(pai, pai.ol.hidden);
+          });
+          pai.li.appendChild(pai.botao);
+        }
+        pai.li.appendChild(pai.ol);
+      }
+      var a = el('a', { class: caixaAlta(s.texto, 4) ? 'caixa-alta' : null, href: '#/d/' + codificar(caminho) + '?sec=' + encodeURIComponent(s.id) }, s.texto);
+      var item = { nivel: s.nivel, texto: s.texto, el: s.el, a: a, li: el('li', null, a), ol: null, botao: null, pai: pai.li ? pai : null, manual: false, automatico: false };
+      pai.ol.appendChild(item.li);
+      pilha.push(item);
+      itens.push(item);
+    });
+
+    function abrirRamo(item, abrir) {
+      if (!item.botao) return;
+      item.ol.hidden = !abrir;
+      item.botao.setAttribute('aria-expanded', String(abrir));
+    }
+
+    var navegacao = el('nav', { class: 'sumario', 'aria-label': 'Sumário da norma' }, el('h2', { class: 'lateral-titulo' }, 'Sumário'), raiz);
+    var atual = -1;
+
+    // a seção em leitura: o último título que já passou do alto da janela
+    function acompanhar() {
+      var limite = document.querySelector('.topo').offsetHeight + 48, lo = 0, hi = itens.length - 1, achado = -1;
+      while (lo <= hi) {
+        var meio = (lo + hi) >> 1;
+        if (itens[meio].el.getBoundingClientRect().top <= limite) { achado = meio; lo = meio + 1; } else hi = meio - 1;
+      }
+      if (achado === atual) return;
+      if (atual >= 0) itens[atual].a.removeAttribute('aria-current');
+      var abertos = [];
+      for (var p = achado >= 0 ? itens[achado].pai : null; p; p = p.pai) abertos.push(p);
+      itens.forEach(function (it) {
+        if (!it.automatico || abertos.indexOf(it) >= 0) return;
+        it.automatico = false;
+        if (!it.manual) abrirRamo(it, false);
+      });
+      abertos.forEach(function (it) {
+        if (it.botao && it.ol.hidden) { it.automatico = true; abrirRamo(it, true); }
+      });
+      atual = achado;
+      if (achado >= 0) { itens[achado].a.setAttribute('aria-current', 'location'); mostrarAtual(); }
+    }
+
+    // mantém o item atual à vista dentro da lateral (ou da caixa), sem mexer na rolagem da página
+    function mostrarAtual() {
+      if (atual < 0) return;
+      var a = itens[atual].a, caixa = a.closest('.lateral, .folha-corpo');
+      if (!caixa) return;
+      var ra = a.getBoundingClientRect(), rc = caixa.getBoundingClientRect();
+      if (ra.top < rc.top + 12) caixa.scrollTop -= rc.top + 12 - ra.top;
+      else if (ra.bottom > rc.bottom - 12) caixa.scrollTop += ra.bottom - rc.bottom + 12;
+    }
+
+    return { el: navegacao, acompanhar: acompanhar, mostrarAtual: mostrarAtual };
   }
 
   // ---------------------------------------------------------------- renderização segura do Markdown
@@ -671,12 +1913,6 @@
     var modelo = document.createElement('template');
     modelo.innerHTML = md.render(corpo);
     limpar(modelo.content, caminho);
-    modelo.content.querySelectorAll('table').forEach(function (t) {
-      var caixa = el('div', { class: 'tabela' });
-      t.parentNode.insertBefore(caixa, t);
-      caixa.appendChild(t);
-    });
-    ancorarArtigos(modelo.content);
     return modelo.content;
   }
 
@@ -699,6 +1935,7 @@
         if (!href) f.removeAttribute('href');
         else {
           f.setAttribute('href', href);
+          // o que sai do site abre em outra aba; o CSS põe o sinal disso depois do link
           if (/^https?:/.test(href)) { f.setAttribute('target', '_blank'); f.setAttribute('rel', 'noopener noreferrer'); }
         }
       } else if (tag === 'img') {
@@ -727,20 +1964,6 @@
     if (!imagem && u.protocol === 'mailto:') return u.href;
     if (imagem && /^data:image\/(png|jpe?g|gif|webp)[;,]/i.test(u.href)) return u.href;
     return null;
-  }
-
-  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d+)\s*(?:[ºo°]|\.)?\s*(?:[-–]\s*([a-z])\b)?/i;
-
-  function ancorarArtigos(raiz) {
-    var usados = new Set();
-    raiz.querySelectorAll('p, li, td, h1, h2, h3, h4, h5, h6').forEach(function (e) {
-      var m = ARTIGO.exec(e.textContent.slice(0, 40));
-      if (!m) return;
-      var id = 'art-' + m[1] + (m[2] ? '-' + m[2].toLowerCase() : '');
-      if (usados.has(id)) return;
-      usados.add(id);
-      e.id = id;
-    });
   }
 
   // ---------------------------------------------------------------- busca
@@ -844,6 +2067,8 @@
     return { ids: r.ids.subarray(a, b), pontos: r.pontos.subarray(a, b) };
   }
 
+  function contarEm(r, no) { return limiteInferior(r.ids, no.i + no.t) - limiteInferior(r.ids, no.i); }
+
   // Peso da pasta na ordem por relevância: hierarquia do tipo de norma e, no empate, a esfera.
   var TIPO_ALTO = /^(constituicao$|lei-organica|leis-|emendas-|decretos-lei|medidas-provisorias|plano-diretor|codigo)/;
   var TIPO_MEDIO = /^(decretos$|decretos-legislativos|resolucoes|sumulas|regulamentos)/;
@@ -888,198 +2113,379 @@
     return new RegExp('(^|[^a-z0-9])(' + partes.join('|') + ')(?![a-z0-9])', 'g');
   }
 
-  var ATALHOS = {
-    cf: ['Constituição Federal', '#/d/constituicao.md'], constituicao: ['Constituição Federal', '#/d/constituicao.md'],
-    cdc: ['Código de Defesa do Consumidor (Lei 8.078/1990)', 'lei 8.078/1990'],
-    clt: ['Consolidação das Leis do Trabalho (Decreto-Lei 5.452/1943)', 'decreto-lei 5.452/1943'],
-    ctn: ['Código Tributário Nacional (Lei 5.172/1966)', 'lei 5.172/1966'],
-    cc: ['Código Civil (Lei 10.406/2002)', 'lei 10.406/2002'], cpc: ['Código de Processo Civil (Lei 13.105/2015)', 'lei 13.105/2015'],
-    cp: ['Código Penal (Decreto-Lei 2.848/1940)', 'decreto-lei 2.848/1940'],
-    cpp: ['Código de Processo Penal (Decreto-Lei 3.689/1941)', 'decreto-lei 3.689/1941'],
-    eca: ['Estatuto da Criança e do Adolescente (Lei 8.069/1990)', 'lei 8.069/1990'],
-    lgpd: ['Lei Geral de Proteção de Dados (Lei 13.709/2018)', 'lei 13.709/2018'],
-    lai: ['Lei de Acesso à Informação (Lei 12.527/2011)', 'lei 12.527/2011'],
-    lrf: ['Lei de Responsabilidade Fiscal (LC 101/2000)', 'lei complementar 101/2000'],
-    ctb: ['Código de Trânsito Brasileiro (Lei 9.503/1997)', 'lei 9.503/1997']
-  };
-
-  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', acervo: 'Ordem do acervo' };
-
-  function telaBusca(params, minha) {
-    var consulta = params.get('q') || '';
-    var escopoCaminho = params.get('em') || '';
-    var ordem = ORDENS_BUSCA[params.get('ordem')] ? params.get('ordem') : 'relevancia';
-    var pagina = Math.max(0, parseInt(params.get('pag') || '0', 10) || 0);
-    var escopo = porCaminho.get(escopoCaminho) || arvore;
-    document.getElementById('q-topo').value = consulta;
-    definirTitulo('Busca: ' + consulta);
-
-    var cabeca = [trilha(null, 'Busca'), el('h1', null, consulta ? 'Resultados para “' + consulta + '”' : 'Busca')];
-    var corpo = el('section', { 'aria-label': 'Resultados' }, carregando('Buscando…'));
-    trocar(app, cabeca.concat([formBusca('busca-grande', consulta, escopo === arvore ? '' : escopo.caminho, 'Refinar a busca'), corpo]));
-
-    var itens = analisarConsulta(consulta);
-    var chaveAtalho = normalizar(consulta).replace(/[^a-z]/g, '');
-    var atalho = ATALHOS[chaveAtalho];
-    var caixaAtalho = atalho ? el('div', { class: 'aviso info' }, 'Procurando a norma? ',
-      el('a', { href: atalho[1][0] === '#' ? atalho[1] : '#/busca?q=' + encodeURIComponent(atalho[1]) }, atalho[0])) : null;
-    if (!itens.length) {
-      trocar(corpo, caixaAtalho || '', el('div', { class: 'aviso' }, consulta ? 'A consulta só tem palavras comuns demais para buscar (de, a, o, que…). Acrescente um termo mais específico.' : 'Digite um número, um ano ou palavras da ementa.'), dicas());
-      return;
-    }
-    if (estado.busca.versao_termos !== VERSAO_TERMOS) {
-      trocar(corpo, el('div', { class: 'aviso perigo' }, 'O índice publicado é de outra versão desta página. Recarregue a página (Ctrl+Shift+R).'));
-      return;
-    }
-    var chave = consulta + '\u0000' + escopo.caminho + '\u0000' + ordem;
-    var pronto = ultimaBusca && ultimaBusca.chave === chave ? Promise.resolve(ultimaBusca) :
-      buscarIds(itens).then(function (r) {
-        var noEscopo = escopo === arvore ? r : recorte(r, escopo);
-        ultimaBusca = { chave: chave, itens: itens, total: noEscopo, ordenados: ordenar(noEscopo, ordem) };
-        return ultimaBusca;
-      });
-    pronto.then(function (b) {
-      if (minha !== rota) return;
-      mostrarResultados(corpo, b, consulta, escopo, ordem, pagina, minha, caixaAtalho);
-    }).catch(function (e) {
-      talvezVersaoNova(e);
-      if (minha === rota) erro(corpo, 'A busca falhou.', e, function () { telaBusca(params, rota); });
-    });
-  }
+  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', acervo: 'Pasta do acervo' };
 
   function linkBusca(consulta, escopo, ordem, pagina) {
     return '#/busca?q=' + encodeURIComponent(consulta) + (escopo && escopo !== arvore ? '&em=' + encodeURIComponent(escopo.caminho) : '') +
       (ordem && ordem !== 'relevancia' ? '&ordem=' + ordem : '') + (pagina ? '&pag=' + pagina : '');
   }
 
-  function facetas(b, escopo, consulta, ordem) {
-    var lista = [];
-    if (escopo.q) {
-      var proprios = limiteInferior(b.total.ids, escopo.i + escopo.q) - limiteInferior(b.total.ids, escopo.i);
-      if (proprios && escopo !== arvore) lista.push([escopo, proprios, 'nesta pasta']);
-      if (proprios && escopo === arvore) lista.push([null, proprios, 'Constituição Federal']);
-    }
-    (escopo.s || []).forEach(function (f) {
-      var n = limiteInferior(b.total.ids, f.i + f.t) - limiteInferior(b.total.ids, f.i);
-      if (n) lista.push([f, n, rotulo(f)]);
-    });
-    if (lista.length < 2) return null;
-    var anos = lista.every(function (x) { return x[0] && /^\d{4}$/.test(x[0].n); });
-    lista.sort(anos ? function (x, y) { return Number(y[0].n) - Number(x[0].n); } : function (x, y) { return y[1] - x[1]; });
-    var visiveis = lista.slice(0, 24);
-    return el('div', { class: 'facetas', 'aria-label': 'Refinar por pasta' }, visiveis.map(function (x) {
-      var href = x[0] === null ? '#/d/constituicao.md' : linkBusca(consulta, x[0], ordem, 0);
-      return el('a', { class: 'faceta', href: href }, x[2], el('span', null, numeroBR(x[1])));
-    }), lista.length > visiveis.length ? el('span', { class: 'suave' }, '+' + (lista.length - visiveis.length) + ' pastas') : null);
-  }
+  function telaBusca(params, minha) {
+    var consulta = (params.get('q') || '').trim();
+    var ordem = ORDENS_BUSCA[params.get('ordem')] ? params.get('ordem') : 'relevancia';
+    var pagina = Math.max(0, parseInt(params.get('pag') || '0', 10) || 0);
+    var escopo = porCaminho.get(params.get('em') || '') || arvore;
+    var noEscopo = escopo !== arvore;
+    var ondeBusca = noEscopo ? 'Buscar em ' + tituloDaPasta(escopo) : 'Buscar no acervo';
+    contexto = noEscopo ? escopo : null;
+    campoTopo.value = consulta;
+    definirTitulo(consulta ? 'Busca: ' + consulta : ondeBusca);
 
-  function mostrarResultados(alvo, b, consulta, escopo, ordem, pagina, minha, caixaAtalho) {
-    var total = b.ordenados.length;
-    var semTermo = b.itens.filter(function (it) { return !it.encontrados || !it.encontrados.length; });
-    var re = regexDestaque(b.itens);
-    var seletor = el('select', { 'aria-label': 'Ordem dos resultados', onchange: function () { location.hash = linkBusca(consulta, escopo, seletor.value, 0); } },
-      Object.keys(ORDENS_BUSCA).map(function (k) { return el('option', { value: k }, ORDENS_BUSCA[k]); }));
-    seletor.value = ordem;
-    var resumo = el('div', { class: 'resumo-busca' },
-      el('strong', null, total ? plural(total, 'norma', 'normas') : 'Nenhuma norma'),
-      escopo !== arvore ? el('span', { class: 'escopo' }, 'em ' + nomeDaPasta(escopo),
-        el('a', { href: linkBusca(consulta, arvore, ordem, 0), title: 'Buscar no acervo inteiro', 'aria-label': 'Buscar no acervo inteiro' }, '×')) : null,
-      total > 1 ? seletor : null);
-    var partes = [caixaAtalho, resumo];
-    if (semTermo.length) {
-      partes.push(el('div', { class: 'aviso' }, 'Nenhuma norma tem ' + (semTermo.length > 1 ? 'os termos ' : 'o termo ') +
-        semTermo.map(function (it) { return '“' + it.termo + (it.prefixo ? '*' : '') + '”'; }).join(', ') +
-        ' no título ou na ementa.'));
-    }
-    b.itens.forEach(function (it) {
-      if (it.truncado) partes.push(el('div', { class: 'aviso info' }, '“' + it.termo + '*” casa com muitas palavras: a busca usou as ' + MAX_EXPANSAO + ' mais frequentes. Use um prefixo mais longo.'));
-    });
-    if (!total) {
-      partes.push(dicas());
-      trocar(alvo, partes.filter(Boolean));
+    var corpo = el('div', { class: 'busca-corpo' });
+    trocar(app,
+      trilha(noEscopo ? escopo : null, 'Busca'),
+      el('header', { class: 'cabeca' },
+        el('h1', null, consulta ? 'Resultados para “' + consulta + '”' : ondeBusca),
+        criarBusca({ rotulo: ondeBusca + ' por número, ano ou palavras da ementa', valor: consulta, fixo: noEscopo ? escopo : null, dica: noEscopo ? ondeBusca : null }),
+        noEscopo ? el('p', { class: 'escopo-linha' }, icone('pasta'), el('span', null, 'Só em ', el('strong', null, nomeDaPasta(escopo))),
+          el('a', { href: consulta ? linkBusca(consulta, arvore, ordem, 0) : '#/busca' }, 'Buscar no acervo inteiro')) : null),
+      corpo);
+
+    var itens = analisarConsulta(consulta);
+    var melhor = consulta ? apelidos.get(semPontuacao(consulta)) : null;
+    var cartao = melhor ? el('a', { class: 'melhor', href: '#/d/' + codificar(melhor.caminho) },
+      el('span', { class: 'melhor-rotulo' }, 'Talvez você procure'), el('strong', null, melhor.nome), el('span', { class: 'melhor-ref' }, melhor.ref), icone('seta-dir')) : null;
+    if (!itens.length) {
+      if (!consulta) proximoFoco = '.busca-grande input';
+      trocar(corpo, cartao,
+        consulta ? aviso('', 'A consulta só tem palavras comuns demais para buscar (de, a, o, que…). Acrescente um termo mais específico.') : null, dicas());
+      telaPronta(minha);
       return;
     }
-    partes.push(facetas(b, escopo, consulta, ordem));
-    var ul = el('ul', { class: 'normas' }, carregando('Carregando os resultados…'));
-    var nav = el('div', { class: 'mais' });
-    partes.push(ul, nav);
-    trocar(alvo, partes.filter(Boolean));
-
-    var ini = Math.min(pagina * POR_PAGINA, Math.max(0, total - 1));
-    var ids = Array.prototype.slice.call(b.ordenados.subarray(ini, ini + POR_PAGINA));
-    var pastas = new Map();
-    ids.forEach(function (id) { var f = folhaDe(id); if (f && !pastas.has(f.caminho)) pastas.set(f.caminho, f); });
-    var pedidos = Array.from(pastas.values()).map(function (f) {
-      return obterJSON(arquivoPasta(f.caminho)).then(function (d) { return [f.caminho, d]; });
-    });
-    Promise.all(pedidos).then(function (r) {
-      if (minha !== rota) return;
-      var dados = new Map(r);
-      trocar(ul);
-      ids.forEach(function (id) {
-        var f = folhaDe(id), d = f && dados.get(f.caminho);
-        var doc = d && d.docs[id - f.i];
-        if (doc) ul.appendChild(itemNorma(f.caminho, doc, d, re, f));
+    if (estado.busca.versao_termos !== VERSAO_TERMOS) {
+      trocar(corpo, aviso('perigo', 'O índice publicado é de outra versão desta página. Recarregue a página (Ctrl+Shift+R).'));
+      telaPronta(minha);
+      return;
+    }
+    trocar(corpo, esqueleto('Buscando…', 4));
+    cabecaPronta(minha);
+    var pronto = ultimaBusca && ultimaBusca.consulta === consulta ? Promise.resolve(ultimaBusca) :
+      buscarIds(itens).then(function (r) {
+        ultimaBusca = { consulta: consulta, itens: itens, geral: r, ordens: new Map() };
+        return ultimaBusca;
       });
-      var paginas = Math.ceil(total / POR_PAGINA);
-      trocar(nav, 
-        pagina > 0 ? el('a', { class: 'botao', href: linkBusca(consulta, escopo, ordem, pagina - 1) }, '← Anteriores') : null,
-        el('span', null, 'Página ' + numeroBR(pagina + 1) + ' de ' + numeroBR(paginas)),
-        pagina + 1 < paginas ? el('a', { class: 'botao', href: linkBusca(consulta, escopo, ordem, pagina + 1) }, 'Próximos →') : null);
+    pronto.then(function (b) {
+      if (minha === rota) mostrarResultados(corpo, b, consulta, escopo, ordem, pagina, minha, cartao);
     }).catch(function (e) {
       talvezVersaoNova(e);
-      if (minha === rota) erro(ul, 'Não foi possível carregar os resultados.', e);
+      if (minha !== rota) return;
+      erro(corpo, 'A busca falhou.', e, function () { telaBusca(params, minha); });
+      telaPronta(minha);
+    });
+  }
+
+  // "Onde": do acervo inteiro até a pasta da busca e, abaixo dela, as subpastas que têm resultado.
+  // Um clique estreita ou alarga a busca; em tela estreita a lista abre pelo botão.
+  function refinar(b, escopo, consulta, ordem) {
+    var cadeia = [], linhas = [], filhos = [], escondidos = [];
+    for (var n = escopo; n; n = n.pai) cadeia.unshift(n);
+    function linha(nome, quantas, no, nivel) {
+      return el('li', { class: 'nivel-' + Math.min(nivel, 5) }, el('a', { href: linkBusca(consulta, no, ordem, 0), 'aria-current': no === escopo ? 'true' : null },
+        el('span', null, nome), el('span', { class: 'num' }, numeroBR(quantas), el('span', { class: 'visualmente-oculto' }, quantas === 1 ? ' norma' : ' normas'))));
+    }
+    cadeia.forEach(function (no, nivel) {
+      linhas.push(linha(no === arvore ? 'Todo o acervo' : rotulo(no), no === arvore ? b.geral.ids.length : contarEm(b.geral, no), no, nivel));
+    });
+    (escopo.s || []).forEach(function (f) {
+      var quantas = contarEm(b.geral, f);
+      if (quantas) filhos.push([f, quantas]);
+    });
+    var soAnos = filhos.length > 0 && filhos.every(function (x) { return ehAno(x[0]); });
+    filhos.sort(soAnos ? function (x, y) { return Number(y[0].n) - Number(x[0].n); } :
+      function (x, y) { return y[1] - x[1] || colacao.compare(rotulo(x[0]), rotulo(y[0])); });
+    filhos.forEach(function (x, k) {
+      var li = linha(rotulo(x[0]), x[1], x[0], cadeia.length);
+      if (k >= 10) { li.hidden = true; escondidos.push(li); }
+      linhas.push(li);
+    });
+    var mais = escondidos.length ? el('button', { class: 'botao fantasma', type: 'button', onclick: function () {
+      escondidos.forEach(function (li) { li.hidden = false; });
+      mais.remove();
+      escondidos[0].querySelector('a').focus();
+    } }, 'Mostrar mais ' + numeroBR(escondidos.length)) : null;
+    var alternar = el('button', { class: 'botao refinar-alternar', type: 'button', 'aria-expanded': 'false', onclick: function () {
+      var abrir = alternar.getAttribute('aria-expanded') !== 'true';
+      alternar.setAttribute('aria-expanded', String(abrir));
+      caixa.classList.toggle('aberta', abrir);
+    } }, icone('pasta'), 'Filtrar por pasta', icone('chevron'));
+    var caixa = el('nav', { class: 'refinar', 'aria-label': 'Filtrar os resultados por pasta' },
+      el('h2', { class: 'lateral-titulo' }, 'Onde'), alternar, el('div', { class: 'refinar-corpo' }, el('ul', null, linhas), mais));
+    return caixa;
+  }
+
+  function paginacao(pagina, paginas, href) {
+    if (paginas < 2) return null;
+    var mostrar = [0, paginas - 1, pagina - 1, pagina, pagina + 1];
+    if (pagina < 2) mostrar.push(2, 3);
+    if (pagina > paginas - 3) mostrar.push(paginas - 3, paginas - 4);
+    mostrar = mostrar.filter(function (p, k) { return p >= 0 && p < paginas && mostrar.indexOf(p) === k; }).sort(function (a, b) { return a - b; });
+    var numeros = [];
+    mostrar.forEach(function (p, k) {
+      if (k && p > mostrar[k - 1] + 1) numeros.push(el('li', { class: 'lacuna', 'aria-hidden': 'true' }, '…'));
+      numeros.push(el('li', null, el('a', { href: href(p), 'aria-label': 'Página ' + (p + 1), 'aria-current': p === pagina ? 'page' : null }, numeroBR(p + 1))));
+    });
+    return el('nav', { class: 'paginas', 'aria-label': 'Páginas de resultados' },
+      pagina > 0 ? el('a', { class: 'botao', rel: 'prev', href: href(pagina - 1) }, icone('seta-esq'), 'Anterior') : null,
+      el('ol', null, numeros),
+      el('span', { class: 'paginas-texto' }, 'Página ' + numeroBR(pagina + 1) + ' de ' + numeroBR(paginas)),
+      pagina + 1 < paginas ? el('a', { class: 'botao', rel: 'next', href: href(pagina + 1) }, 'Próxima', icone('seta-dir')) : null);
+  }
+
+  // sem resultado: diz o que faltou e oferece saídas (alargar a busca, tirar ou encurtar um termo)
+  function semResultados(b, consulta, escopo, ordem) {
+    var noAcervo = b.geral.ids.length, acoes = [];
+    var faltam = b.itens.filter(function (it) { return !it.encontrados || !it.encontrados.length; });
+    var palavras = consulta.split(/\s+/);
+    var tem = function (palavra, it) { return analisarConsulta(palavra).some(function (x) { return x.termo === it.termo; }); };
+    if (escopo !== arvore && noAcervo) {
+      acoes.push(el('a', { class: 'botao primario', href: linkBusca(consulta, arvore, ordem, 0) }, 'Buscar no acervo inteiro (' + plural(noAcervo, 'norma', 'normas') + ')'));
+    }
+    faltam.slice(0, 2).forEach(function (it) {
+      var resto = palavras.filter(function (p) { return !tem(p, it); }).join(' ');
+      if (resto !== consulta && analisarConsulta(resto).length) {
+        acoes.push(el('a', { class: 'botao', href: linkBusca(resto, escopo, ordem, 0) }, 'Buscar sem “' + it.termo + '”'));
+      }
+      if (!it.prefixo && /^[a-z]{6,}$/.test(it.termo)) {
+        var comeco = it.termo.slice(0, it.termo.length - 2);
+        var nova = palavras.map(function (p) { return tem(p, it) ? comeco + '*' : p; }).join(' ');
+        acoes.push(el('a', { class: 'botao', href: linkBusca(nova, escopo, ordem, 0) }, 'Buscar palavras que começam com “' + comeco + '”'));
+      }
+    });
+    var explicacao = faltam.length ?
+      'Nenhuma norma tem ' + (faltam.length > 1 ? 'os termos ' : 'o termo ') +
+        faltam.map(function (it) { return '“' + it.termo + (it.prefixo ? '*' : '') + '”'; }).join(', ') + ' no título ou na ementa.' :
+      escopo !== arvore ? 'Nenhuma norma de ' + nomeDaPasta(escopo) + ' tem todos esses termos no título ou na ementa.' :
+        'Nenhuma norma tem todos esses termos juntos no título ou na ementa.';
+    return el('div', { class: 'vazio grande' }, el('h2', null, 'Nenhuma norma encontrada'), el('p', null, explicacao),
+      acoes.length ? el('p', { class: 'acoes-vazio' }, acoes) : null);
+  }
+
+  function mostrarResultados(alvo, b, consulta, escopo, ordem, pagina, minha, cartao) {
+    var noEscopo = escopo !== arvore;
+    var r = noEscopo ? recorte(b.geral, escopo) : b.geral;
+    var total = r.ids.length, avisos = [];
+    b.itens.forEach(function (it) {
+      if (it.truncado) {
+        avisos.push(aviso('info', '“' + it.termo + '*” casa com muitas palavras: a busca usou as ' + MAX_EXPANSAO +
+          ' mais frequentes. Um começo de palavra mais longo dá um resultado mais exato.'));
+      }
+    });
+    if (!total) {
+      trocar(alvo, cartao, semResultados(b, consulta, escopo, ordem), avisos, dicas());
+      anunciar('Nenhuma norma encontrada.');
+      telaPronta(minha);
+      return;
+    }
+    var paginas = Math.ceil(total / POR_PAGINA);
+    if (pagina >= paginas) pagina = paginas - 1;
+    if (pagina) definirTitulo('Busca: ' + consulta + ' (página ' + numeroBR(pagina + 1) + ' de ' + numeroBR(paginas) + ')');
+    var chave = escopo.caminho + '\u0000' + ordem, ordenados = b.ordens.get(chave);
+    if (!ordenados) {
+      ordenados = ordenar(r, ordem);
+      if (b.ordens.size >= 4) b.ordens.delete(b.ordens.keys().next().value);
+      b.ordens.set(chave, ordenados);
+    }
+    var seletor = el('select', { id: 'ordem-busca', onchange: function () {
+      proximoFoco = '#ordem-busca';  // a tela é refeita: o foco volta para cá
+      location.hash = linkBusca(consulta, escopo, seletor.value, 0);
+    } }, Object.keys(ORDENS_BUSCA).map(function (k) { return el('option', { value: k }, ORDENS_BUSCA[k]); }));
+    seletor.value = ordem;
+    var lista = el('div', null, esqueleto('Carregando os resultados…', 4));
+    var re = regexDestaque(b.itens);
+    trocar(alvo, cartao,
+      el('div', { class: 'busca-grade' },
+        refinar(b, escopo, consulta, ordem),
+        el('section', { class: 'resultados', 'aria-label': 'Resultados' },
+          el('div', { class: 'ferramentas' },
+            el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas', noEscopo ? ' em ' + nomeDaPasta(escopo) : ''),
+            total > 1 ? el('div', { class: 'rotulado em-linha' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null),
+          avisos, lista)));
+
+    var ids = Array.prototype.slice.call(ordenados.subarray(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA));
+    var pastas = new Map();
+    ids.forEach(function (id) { var f = folhaDe(id); if (f && !pastas.has(f.caminho)) pastas.set(f.caminho, f); });
+    Promise.all(Array.from(pastas.values()).map(function (f) {
+      return obterJSON(arquivoPasta(f.caminho)).then(function (d) { return [f.caminho, d]; });
+    })).then(function (pares) {
+      if (minha !== rota) return;
+      var dados = new Map(pares), ul = el('ul', { class: 'normas' }), comSelo = false;
+      ids.forEach(function (id) {
+        var f = folhaDe(id), d = f && dados.get(f.caminho), doc = d && d.docs[id - f.i];
+        if (!doc) return;
+        if (doc[6] & (SEM_VIGOR | OCR | PENDENTE)) comSelo = true;
+        ul.appendChild(itemNorma(f.caminho, doc, id - f.i, d, re, f));
+      });
+      trocar(lista, comSelo ? legendaSelos() : null, ul,
+        paginacao(pagina, paginas, function (p) { return linkBusca(consulta, escopo, ordem, p); }));
+      anunciar(plural(total, 'norma encontrada', 'normas encontradas') + (paginas > 1 ? '. Página ' + (pagina + 1) + ' de ' + numeroBR(paginas) + '.' : '.'));
+      telaPronta(minha);
+    }).catch(function (e) {
+      talvezVersaoNova(e);
+      if (minha !== rota) return;
+      erro(lista, 'Não foi possível carregar os resultados.', e, function () { mostrarResultados(alvo, b, consulta, escopo, ordem, pagina, minha, cartao); });
+      telaPronta(minha);
     });
   }
 
   function dicas() {
+    var exemplo = function (consulta) { return el('a', { href: '#/busca?q=' + encodeURIComponent(consulta) }, el('code', null, consulta)); };
     return el('div', { class: 'dicas' },
-      el('p', null, 'A busca procura no título e na ementa (ou, sem ementa, no começo do texto). Todas as palavras precisam aparecer; acentos e maiúsculas não contam, e o plural mais comum também casa.'),
-      el('p', null, 'Exemplos: ', el('code', null, 'Lei 8.078/1990'), ', ', el('code', null, 'decreto 4599 1975'), ', ',
-        el('code', null, 'licit*'), ' (começo de palavra), ', el('code', null, 'ICMS substituição tributária'), '.'));
+      el('h2', null, 'Como a busca funciona'),
+      el('ul', null,
+        el('li', null, 'Procura no título e na ementa de cada norma (sem ementa, no começo do texto).'),
+        el('li', null, 'Todas as palavras precisam aparecer. Acentos e maiúsculas não contam, e o plural mais comum também casa.'),
+        el('li', null, 'Tipo, número e ano juntos acham uma norma: ', exemplo('Lei 8.078/1990'), ' ou ', exemplo('decreto 4599 1975'), '.'),
+        el('li', null, 'O asterisco busca o começo da palavra: ', exemplo('licit*'), ' acha licitação, licitações e licitatório.')));
   }
 
   // ---------------------------------------------------------------- rotas
 
-  function naoEncontrado(mensagem) {
-    definirTitulo('Não encontrado');
-    trocar(app, trilha(null, 'Não encontrado'), el('h1', null, 'Não encontrado'),
-      el('p', null, mensagem || 'Este endereço não corresponde a nada no acervo.'), el('p', null, el('a', { href: '#/' }, 'Voltar ao início')));
+  function naoEncontrado(mensagem, minha) {
+    definirTitulo('Página não encontrada');
+    trocar(app, trilha(null, 'Não encontrada'),
+      el('div', { class: 'vazio grande' }, el('h1', null, 'Página não encontrada'),
+        el('p', null, mensagem || 'Este endereço não corresponde a nada no acervo.'),
+        el('p', { class: 'acoes-vazio' }, el('a', { class: 'botao primario', href: '#/' }, 'Ir para o início'), el('a', { class: 'botao', href: '#/busca' }, 'Buscar no acervo'))));
+    telaPronta(minha);
   }
 
   function rotear() {
     var h = location.hash.replace(/^#/, '') || '/';
+    if (h[0] !== '/') {  // âncora comum (#conteudo), não uma rota: a tela fica como está
+      if (rota) return;
+      h = '/';
+    }
     var q = '', i = h.indexOf('?');
     if (i >= 0) { q = h.slice(i + 1); h = h.slice(0, i); }
     var params = new URLSearchParams(q);
+    // outro artigo ou outra seção da norma que já está na tela: só rola até lá
+    if (h.indexOf('/d/') === 0 && docAberto && docAberto.pronto && docAberto.caminho === decodificar(h.slice(3))) {
+      if (nav.restaurar) window.scrollTo(0, nav.restaurar.y); else docAberto.irPara(params, true);
+      return;
+    }
     var minha = ++rota;
-    document.body.classList.toggle('inicio', h === '/' || h === '');
-    if (h !== '/busca') document.getElementById('q-topo').value = '';
-    if (h === '/' || h === '') telaInicio();
+    limpezas.splice(0).forEach(function (desfazer) { desfazer(); });
+    telaAtual = null;
+    contexto = null;
+    docAberto = null;
+    fecharFolhas();
+    document.body.classList.remove('busca-na-pagina', 'rolou', 'busca-aberta');
+    document.body.classList.toggle('inicio', h === '/');
+    if (h !== '/busca') campoTopo.value = '';
+    if (h === '/') telaInicio(minha);
     else if (h.indexOf('/p/') === 0) telaPasta(decodificar(h.slice(3)).replace(/\/+$/, ''), params, minha);
     else if (h.indexOf('/d/') === 0) telaDocumento(decodificar(h.slice(3)), params, minha);
     else if (h === '/busca') telaBusca(params, minha);
-    else naoEncontrado();
-    if (!params.get('art')) window.scrollTo(0, 0);
+    else naoEncontrado(null, minha);
+    if (!nav.restaurar && !(h.indexOf('/d/') === 0 && (params.get('art') || params.get('sec')))) window.scrollTo(0, 0);
   }
 
   function rodape() {
-    var p = document.getElementById('rodape-acervo');
-    var commit = estado.commit.slice(0, 7);
-    trocar(p, 'Acervo de ' + dataBR(estado.data_commit.slice(0, 10)) + ' (commit ',
-      el('a', { href: 'https://github.com/' + estado.repo + '/commit/' + estado.commit }, commit),
-      '), ' + plural(estado.total, 'norma', 'normas') + '. O catálogo é refeito a cada atualização do repositório. Código e dados: ',
+    trocar(document.getElementById('rodape-acervo'),
+      'Acervo de ' + dataBR(estado.data_commit.slice(0, 10)) + ', com ' + plural(estado.total, 'norma', 'normas') + ' (commit ',
+      el('a', { href: 'https://github.com/' + estado.repo + '/commit/' + estado.commit }, estado.commit.slice(0, 7)),
+      '). O catálogo é refeito a cada atualização do repositório. Código e dados: ',
       el('a', { href: 'https://github.com/' + estado.repo }, 'github.com/' + estado.repo), '.');
   }
 
+  // ---------------------------------------------------------------- topo: busca, tema e atalho
+
+  var botaoBusca = document.getElementById('abrir-busca');
+  var botaoTema = document.getElementById('alternar-tema');
+  var botaoAtalho = document.getElementById('alternar-atalho');
+  var sistemaEscuro = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  // leva ao campo de busca que está à vista: o da página ou o do topo (que, em tela estreita,
+  // abre por cima do cabeçalho)
+  function abrirBuscaDoTopo() {
+    var naPagina = document.querySelector('.busca-grande input');
+    if (naPagina && !document.body.classList.contains('rolou')) { naPagina.focus(); return; }
+    if (botaoBusca.offsetParent) document.body.classList.add('busca-aberta');
+    campoTopo.focus();
+  }
+
+  function fecharBuscaDoTopo() {
+    if (!document.body.classList.contains('busca-aberta')) return;
+    document.body.classList.remove('busca-aberta');
+    botaoBusca.focus();
+  }
+
+  function temaDoSistema() { return sistemaEscuro && sistemaEscuro.matches ? 'escuro' : 'claro'; }
+
+  function temaGuardado() { var t = ler('tema', null); return t === 'claro' || t === 'escuro' ? t : null; }
+
+  // o index.html já aplicou o tema antes de desenhar a página; aqui ficam o botão e as cores do navegador
+  function aplicarTema(tema) {
+    document.documentElement.setAttribute('data-tema', tema);
+    var cor = document.querySelector('meta[name="theme-color"]'), esquema = document.querySelector('meta[name="color-scheme"]');
+    if (cor) cor.setAttribute('content', tema === 'escuro' ? '#0b1512' : '#0b5d45');
+    if (esquema) esquema.setAttribute('content', tema === 'escuro' ? 'dark' : 'light');
+    botaoTema.setAttribute('aria-label', tema === 'escuro' ? 'Mudar para o tema claro' : 'Mudar para o tema escuro');
+    botaoTema.setAttribute('title', tema === 'escuro' ? 'Tema claro' : 'Tema escuro');
+  }
+
+  function atalhoLigado() { return ler('atalho', true) !== false; }
+
+  function mostrarAtalho() {
+    var ligado = atalhoLigado();
+    document.body.classList.toggle('sem-atalho', !ligado);
+    botaoAtalho.textContent = ligado ? 'Desligar o atalho' : 'Ligar o atalho';
+  }
+
+  function ligarTopo() {
+    ligarBusca(document.getElementById('busca-topo'), { pasta: function () { return contexto; }, aoSair: fecharBuscaDoTopo });
+    botaoBusca.addEventListener('click', abrirBuscaDoTopo);
+    document.querySelector('.busca-fechar').addEventListener('click', fecharBuscaDoTopo);
+
+    botaoTema.addEventListener('click', function () {
+      var novo = document.documentElement.getAttribute('data-tema') === 'escuro' ? 'claro' : 'escuro';
+      gravar('tema', novo === temaDoSistema() ? null : novo);  // igual ao do sistema: volta a segui-lo
+      aplicarTema(novo);
+      anunciar(novo === 'escuro' ? 'Tema escuro ligado.' : 'Tema claro ligado.');
+    });
+    var aoMudarSistema = function () { if (!temaGuardado()) aplicarTema(temaDoSistema()); };
+    if (sistemaEscuro && sistemaEscuro.addEventListener) sistemaEscuro.addEventListener('change', aoMudarSistema);
+    else if (sistemaEscuro && sistemaEscuro.addListener) sistemaEscuro.addListener(aoMudarSistema);
+    aplicarTema(temaGuardado() || temaDoSistema());
+
+    botaoAtalho.addEventListener('click', function () {
+      gravar('atalho', atalhoLigado() ? false : null);
+      mostrarAtalho();
+      anunciar(atalhoLigado() ? 'Atalho ligado: a tecla barra leva à busca.' : 'Atalho desligado.');
+    });
+    mostrarAtalho();
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key !== '/' || ev.ctrlKey || ev.metaKey || ev.altKey || ev.defaultPrevented) return;
+      var t = ev.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (document.querySelector('dialog[open]') || !atalhoLigado()) return;
+      ev.preventDefault();
+      abrirBuscaDoTopo();
+    });
+
+    // "Pular para o conteúdo" leva o foco ao <main> sem mexer no hash, que aqui é a rota
+    document.querySelector('.pular').addEventListener('click', function (ev) {
+      var conteudo = document.getElementById('conteudo');
+      ev.preventDefault();
+      conteudo.focus();
+      conteudo.scrollIntoView();
+    });
+    // a marca leva ao início; já no início, volta ao alto da página
+    document.querySelector('.marca').addEventListener('click', function () {
+      if ((location.hash.replace(/^#/, '') || '/') === '/') window.scrollTo(0, 0);
+    });
+  }
+
+  var ligado = false;
+
   function iniciar() {
     if (location.protocol === 'file:') {
-      trocar(app, el('div', { class: 'aviso' },
+      trocar(app, aviso('', [
         el('p', null, el('strong', null, 'Abra esta página por um servidor HTTP.'), ' Aberta direto do disco (file://), o navegador bloqueia a leitura do catálogo.'),
-        el('p', null, 'Na pasta do site: ', el('code', null, 'python3 -m http.server 8000'), ' e abra ', el('code', null, 'http://localhost:8000/'), '.')));
+        el('p', null, 'Na pasta do site: ', el('code', null, 'python3 -m http.server 8000'), ' e abra ', el('code', null, 'http://localhost:8000/'), '.')]));
       return;
     }
-    trocar(app, carregando('Carregando o acervo…'));
+    trocar(app, esqueleto('Carregando o acervo…', 3));
     obterJSON('dados/atual.json', true).then(function (atual) {
       base = 'dados/' + atual.versao + '/';
       return Promise.all([obterJSON(base + 'estado.json'), obterJSON(base + 'arvore.json')]);
@@ -1087,27 +2493,22 @@
       estado = r[0];
       arvore = r[1];
       stop = new Set(estado.busca.stop);
+      folhas = [];
+      porCaminho.clear();
       indexarArvore();
+      prepararCodigos();
       rodape();
-      window.addEventListener('hashchange', rotear);
+      if (!ligado) {
+        ligado = true;
+        prepararHistorico();
+        window.addEventListener('hashchange', aoMudarHash);
+      }
       rotear();
     }).catch(function (e) {
       erro(app, 'Não foi possível carregar o catálogo do acervo.', e, iniciar);
     });
   }
 
-  document.getElementById('busca-topo').addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    irParaBusca(document.getElementById('q-topo').value, '');
-  });
-  document.addEventListener('keydown', function (ev) {
-    if (ev.key !== '/' || ev.ctrlKey || ev.metaKey || ev.altKey) return;
-    var t = ev.target;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
-    var campo = document.querySelector('.busca-grande input') || document.getElementById('q-topo');
-    ev.preventDefault();
-    campo.focus();
-  });
-
+  ligarTopo();
   iniciar();
 })();
