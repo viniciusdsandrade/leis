@@ -156,19 +156,19 @@ ATENÇÃO! O cadastro das pessoas que se encontram em serviços de acolhimento c
 
 2.10.3. A Instrução Normativa SAGICAD/MDS nº 20, de 21 de janeiro de 2026, define que não será exigido o cadastro domiciliar para inclusão ou atualização cadastral das famílias de requerentes ou beneficiários do BPC nas seguintes situações:
 
- o domicílio se encontrar em área de violência;
+• o domicílio se encontrar em área de violência;
 
- o domicílio se encontrar em localidade de difícil acesso;
+• o domicílio se encontrar em localidade de difícil acesso;
 
- o município estiver sofrendo alguma situação de calamidade, emergência ou desastre;
+• o município estiver sofrendo alguma situação de calamidade, emergência ou desastre;
 
- família incluída em programa de proteção ou medida protetiva;
+• família incluída em programa de proteção ou medida protetiva;
 
- família em situação de rua; famílias indígenas;
+• família em situação de rua; famílias indígenas;
 
- famílias quilombolas;
+• famílias quilombolas;
 
- família residente em domicílios coletivos, estabelecimento ou instituição que tem a relação entre seus habitantes restrita a normas de subordinação administrativa.
+• família residente em domicílios coletivos, estabelecimento ou instituição que tem a relação entre seus habitantes restrita a normas de subordinação administrativa.
 
 2.10.4. Portanto, mesmo no caso de famílias unipessoais de requerentes ou beneficiários do BPC, as famílias que atendam a pelo menos uma das características acima, devidamente registradas no Cadastro Único, não precisam ter seu cadastro incluído ou atualizado em domicílio. Em todos os demais casos, o cadastro da família unipessoal deverá ser feito em domicílio.
 

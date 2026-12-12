@@ -13,7 +13,7 @@ data_publicacao: "2022-02-18"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/792"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_202201171651e88997907d415a63218d4511517318c6.pdf"
 sha256_fonte: "079a458d1a67cee32b0fafe9efc7d7ef67fe3d504eb064fad592a484b54c5a5c"
-sha256_texto: "843edc7f38f3a6002df6ab6a11d5b4a52e8e3b07b1c7eb84e217a760ba30bbb6"
+sha256_texto: "30cf77af6934ffcf6ada744340760f4dcfe4bbc690cf71377a70059be0c761af"
 baixado_em: "2026-11-19"
 ---
 
@@ -29,7 +29,7 @@ D E C R E T A:
 
 **Art. 1º** O Conselho Municipal dos Direitos da Criança e do Adolescente, órgão deliberativo e controlador da política de atendimento, vinculado administrativamente na Secretaria Municipal de Assistência Social, criado na forma do artigo 6º da Lei Municipal nº 3.382/2010, considerando o processo eleitoral realizado pelo CMDCA, para a eleição dos representantes da sociedade civil no Conselho Municipal dos Direitos da Criança e do Adolescente, passa a ser integrado pelos seguintes membros:
 
- 08 (oito) representantes do Poder Público Municipal:
+• 08 (oito) representantes do Poder Público Municipal:
 
 1 - Secretaria Municipal de Educação
 
@@ -71,7 +71,7 @@ Suplente: Genilda Rios Mascarenhas
 
 Suplente: Elenice Maria Biotto
 
- 08 (oito) representantes da Sociedade Civil, entre Entidades de atendimento que executam programas, projetos e serviços destinados às crianças, adolescentes e/ou famílias e
+• 08 (oito) representantes da Sociedade Civil, entre Entidades de atendimento que executam programas, projetos e serviços destinados às crianças, adolescentes e/ou famílias e
 
 Representantes Legais dos usuários dos programas, projetos e serviços destinados às crianças e adolescentes.
 

@@ -3130,7 +3130,7 @@ d) Balsas salva-vidas lançadas por meio de turcos
 
 I) Além das prescrições acima, uma balsa salva-vidas destinada a ser utilizada com um equipamento de lançamento homologado deverá:
 
-\- quando estiver carregada, com toda a sua lotação de pessoas e toda a sua dotação de equipamentos, ser capaz de resistir a um impacto lateral contra o costado do navio, com uma velocidade não inferior a 3,5 m/s e, também, a uma queda nágua de uma altura não inferior a 3 metros, sem sofrer danos que afetem o seu funcionamento;
+\- quando estiver carregada, com toda a sua lotação de pessoas e toda a sua dotação de equipamentos, ser capaz de resistir a um impacto lateral contra o costado do navio, com uma velocidade não inferior a 3,5 m/s e, também, a uma queda n'água de uma altura não inferior a 3 metros, sem sofrer danos que afetem o seu funcionamento;
 
 \- ser dotada de meios que permitam trazer a balsa salva-vidas a contrabordo, junto ao convés de embarque, e mantê-la presa de modo seguro durante o embarque.
 
@@ -3570,7 +3570,7 @@ I) Todas as embarcações salva-vidas, exceto as de queda livre, deverão ser do
 
 II) Todas as embarcações salva-vidas deverão ser dotadas de um leme e de uma cana do leme. Quando houver uma roda do leme, ou outro mecanismo remoto de governo, a cana do leme deverá ser capaz de controlar o leme em caso de falha do mecanismo de governo. O leme deverá ficar permanentemente calado na embarcação. A cana do leme deverá ficar permanentemente instalada na madre do leme, ou ficar presa à ela; entretanto, se a embarcação salva-vidas for dotada de um mecanismo remoto de governo, a cana do leme poderá ser removível e ficar seguramente estivada próximo à madre do leme. O leme e a cana do leme deverão ser dispostos de modo a não serem danificados pela operação do mecanismo de liberação, ou do hélice.
 
-II) Exceto nas proximidades do leme e do hélice, deverão haver apoios adequados para as mãos ou uma linha salva-vidas flutuante, que deverá ser presa ao redor do lado externo da embarcação salva-vidas, acima da linha dágua e ao alcance das pessoas que estiverem na água.
+II) Exceto nas proximidades do leme e do hélice, deverão haver apoios adequados para as mãos ou uma linha salva-vidas flutuante, que deverá ser presa ao redor do lado externo da embarcação salva-vidas, acima da linha d'água e ao alcance das pessoas que estiverem na água.
 
 IV) As embarcações salva-vidas que não forem auto-adriçáveis deverão ser dotadas de apoios adequados para as mãos presos ao casco de modo que, quando a embarcação estiver emborcada as pessoas possam se agarrar a eles. Os apoios para as mãos deverão ser fixados à embarcação salva-vidas de tal modo que, quando sujeitos a um impacto suficiente para desprendê-los da embarcação, não causem danos a ela.
 
@@ -4038,7 +4038,7 @@ II) Uma embarcação de salvamento inflável deverá ser fabricada de modo que, 
 
 \- tenha uma resistência e uma rigidez suficientes para permitir que seja arriada e recolhida com toda a sua lotação de pessoas e toda a sua dotação de equipamentos;
 
-\- tenha uma resistência suficiente para suportar uma carga equivalente a quatro vezes a massa de toda a sua lotação de pessoas e toda a sua dotação de equipamentos, a uma temperatura ambiente de 20º C  3º C, com todas as válvulas de escape inoperantes;
+\- tenha uma resistência suficiente para suportar uma carga equivalente a quatro vezes a massa de toda a sua lotação de pessoas e toda a sua dotação de equipamentos, a uma temperatura ambiente de 20º C ± 3º C, com todas as válvulas de escape inoperantes;
 
 \- tenha uma resistência suficiente para suportar uma carga equivalente a 1,1 vez a massa de toda a sua lotação de pessoas e toda a sua dotação de equipamentos, a uma temperatura ambiente de - 30º C, com todas as válvulas de escape em funcionamento.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143661
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143661/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143661"
-sha256_texto: "8e71abb062bfcf74fa77c08a7063b7ee5a1451e86c4d46ac8f8f89bf9eac4321"
+sha256_texto: "e0d882e32888d9ba011453e00d9374e3272cdbae03918d21e7cb0ebf6b085697"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98070, de 27 de março de 2025
@@ -41,7 +41,7 @@ recheado com queijo minas e presunto (20% em peso), para o consumo humano após 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

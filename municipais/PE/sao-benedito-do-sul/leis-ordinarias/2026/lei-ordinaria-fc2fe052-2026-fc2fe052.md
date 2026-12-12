@@ -1,5 +1,5 @@
 ---
-titulo: "LEI N 763/2026 DE 02 DE MARÇO DE 2026"
+titulo: "LEI N° 763/2026 DE 02 DE MARÇO DE 2026"
 uf: "PE"
 municipio: "SÃO BENEDITO DO SUL"
 tipo: "Lei Ordinária"
@@ -14,9 +14,9 @@ codigo_identificador: "FC2FE052"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115761_2026-03-03_709ee764050ca3101659e25f77a7964e.pdf"
 baixado_em: 2026-10-15
 ---
-# LEI N 763/2026 DE 02 DE MARÇO DE 2026
+# LEI N° 763/2026 DE 02 DE MARÇO DE 2026
 
-LEI N 763/2026 DE 02 DE MARÇO DE 2026
+LEI N° 763/2026 DE 02 DE MARÇO DE 2026
 Alterada a redação dos arts. 30 e 34 da Lei Municipal
 nº 415/2005 e da outras providências.
 JOSÉ RINALDO DE FIGUEREDO LOPES, Prefeito do

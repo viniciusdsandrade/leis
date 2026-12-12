@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148246
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148246/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148246"
-sha256_texto: "7ace57120af15b90d0a5d01b5c2cc8f5c5712612b8ea562cb7e8ff608732e1f5"
+sha256_texto: "5dd28f75c7429205b5efda7f8929eb280e7349ab0ee8e73df0921dd5f17cc989"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98394, de 3 de dezembro de 2025
@@ -40,7 +40,7 @@ Assunto: Classificação de Mercadorias Código NCM: 8716.90.90 Mercadoria: Rod�
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

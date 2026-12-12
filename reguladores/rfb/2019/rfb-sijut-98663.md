@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/98663/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/98663/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "98663"
-sha256_texto: "3c0bbb07eb7d54a17677608d702b77d840ee472e2c0966eef5c6975c8bcca09e"
+sha256_texto: "9724d9933f5fe34fed3311a8af386860a37ad7b4a2bbd1b5050f2ed499c92959"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 5, de 11 de fevereiro de 2019
@@ -25,7 +25,7 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO II, no uso 
 
 **Art. 1º** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) a pessoa jurídica Mix Lavanderia Industrial Eireli, inscrita no CNPJ sob o nº 11.001.655/0001-09.
 
-**Art. 2º** Os efeitos da exclusão dar-se-ão a partir do dia 1. de Janeiro de 2015, conforme disposto no art. 29, Incisos II, VIII e IX, e parágrafo primeiro, da Lei Complementar nº 123/2006.
+**Art. 2º** Os efeitos da exclusão dar-se-ão a partir do dia 1.° de Janeiro de 2015, conforme disposto no art. 29, Incisos II, VIII e IX, e parágrafo primeiro, da Lei Complementar nº 123/2006.
 
 **Art. 3º** A pessoa jurídica poderá apresentar, no prazo de 30 (trinta) dias contados da data da ciência deste ADE, manifestação de inconformidade dirigida ao Delegado da Receita Federal do Brasil de Julgamento, protocolada na unidade da Secretaria da Receita Federal do Brasil de sua jurisdição, conforme disposto no art. 39 da Lei Complementar nº 123 de 2006, e nos termos do Decreto nº 70.235 de 6 de março de 1972 - Processo Administrativo Fiscal (PAF).
 

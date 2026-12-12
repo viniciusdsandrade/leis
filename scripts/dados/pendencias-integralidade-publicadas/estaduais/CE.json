@@ -2135,7 +2135,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2006/lei-13778-2006-id4609.md",
-      "sha256_md": "45d38693981c63828f877cd5d7f00d2247a33967e48e0f186928e1022628b889",
+      "sha256_md": "954fe4677f052a3449cb619f3046773d4b9f14d72ada671ea31e2159a21651de",
       "estado": "texto_cortado_na_fonte",
       "motivo": "A página da fonte corta o texto do ato antes do fim; o resto só está no arquivo anexo a ela, quando há, sem transcrição.",
       "evidencia": {

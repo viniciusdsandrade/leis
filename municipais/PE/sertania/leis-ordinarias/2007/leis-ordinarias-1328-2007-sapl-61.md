@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/61"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2007/61/lo-1328-2007_9435.pdf"
 sha256_fonte: "266b73a12e1fc5f7da7c6347ef26523d20ecee693c37a84566e5e95c4ef7cfe7"
-sha256_texto: "738c0b52d92b3c1de5234e922919ad7bcc1f4e7d5e66a0ac8e7df99947bc2290"
+sha256_texto: "6a2fcd62ccfe899c3b16a38502e2b1cbb247e68ee61e77285bbc8f463722666b"
 baixado_em: "2026-10-16"
 ---
 
@@ -39,7 +39,7 @@ c) Maior tempo em atividades de magistério no município;
 
 d) Maior tempo de serviço no quadro funcional do município;
 
-e) Menor número de dias de afastamentos do trabalho, em razão de licenças:  para tratamento de saúde;  por motivo de doença em pessoa da família;  para desempenho de atividade política;  para desempenho de mandato classista;  para desempenho de mandato eletivo  para tratar de interesse particular;
+e) Menor número de dias de afastamentos do trabalho, em razão de licenças: ➢ para tratamento de saúde; ➢ por motivo de doença em pessoa da família; ➢ para desempenho de atividade política; ➢ para desempenho de mandato classista; ➢ para desempenho de mandato eletivo ➢ para tratar de interesse particular;
 
 f) Maior tempo de serviço público;
 

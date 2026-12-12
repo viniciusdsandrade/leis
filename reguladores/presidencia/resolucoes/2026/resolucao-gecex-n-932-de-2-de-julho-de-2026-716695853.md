@@ -3356,7 +3356,7 @@ Equipamentos oftalmológicos com capacidade de realizar a tonometria com potênc
 
 237
 
-Refratores digitais para exames de refração controlados por um monitor de visualização &quot;touchscreen&quot; com capacidade de medição esférica (SPH), faixa de medição de -29.00  +26.75D (geral); -19.00 ~ +16.75D (cilindro cruzado ou prisma), medição cilíndrica (CYL) faixa de medição de -8,75D~+8,75D.
+Refratores digitais para exames de refração controlados por um monitor de visualização &quot;touchscreen&quot; com capacidade de medição esférica (SPH), faixa de medição de -29.00 ~ +26.75D (geral); -19.00 ~ +16.75D (cilindro cruzado ou prisma), medição cilíndrica (CYL) faixa de medição de -8,75D~+8,75D.
 
 30/06/2028
 

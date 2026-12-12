@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jarinu.sp.leg.br/norma/483"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2026/483/lo_2433_2026.pdf"
 sha256_fonte: "a76fced21e4e61dd7843caaed707f46fbbf57954966208573dc9c26b9ba1e9b1"
-sha256_texto: "fba055cf745b7ba8423d4770eeb5035e857e594d8dc68cbe8a9d84da894e6e1d"
+sha256_texto: "985824421b3d2e1415c7d0fb35db4cf4e4f12c8604523f975635960a8e915e10"
 baixado_em: "2026-11-17"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 2.433 DE 04 DE FEVEREIRO DE 2026
 
 Dispõe sobre abertura de Crédito Especial por Excesso de Arrecadação
 
-DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei: 
+DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito especial suplementar no valor de R$ 3.185.000,00 (três milhões, cento e oitenta e cinco e mil reais), conforme descrição abaixo.
 

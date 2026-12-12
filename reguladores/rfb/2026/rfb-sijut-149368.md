@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149368
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149368/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149368"
-sha256_texto: "dbb1769d13d49805a7b7b36a72fe1defdf4a099b58d0bc8bc322f6e20c2709e2"
+sha256_texto: "66bb80c49cd978884682dd28b2045e1b6b6bf98a06b1c05e9ceed2ead86b0fb7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98025, de 3 de fevereiro de 2026
@@ -41,7 +41,7 @@ farinha de trigo integral, margarina com sal, banha suína, iogurte natural desn
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

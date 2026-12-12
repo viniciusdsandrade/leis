@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Estabelece a Lei Orgân
 fonte: "https://sapl.saomigueldoiguacu.pr.leg.br/norma/4"
 fonte_texto: "https://sapl.saomigueldoiguacu.pr.leg.br/media/sapl/public/normajuridica/2010/4/lei_organica_municipal.pdf"
 sha256_fonte: "c0991a9abf47820144f176a59878a8d50392d8db14082d4d8474b59dd8bdc085"
-sha256_texto: "2215b74e64a801436403d7184d8d5e0a66ec3bfe10169cc4420e53144d1b72ef"
+sha256_texto: "e7eecee8be75a9f12b5036ef0dac194d681bbd15e711d2cc41ea8b791589592c"
 baixado_em: "2026-10-15"
 ---
 
@@ -1066,7 +1066,7 @@ Lei de iniciativa de Câmara Municipal, em uma legislatura para vigorar na subse
 
 **§ 1º** Ao prestar compromisso, a cada início de ano e ao deixar o cargo, o Prefeito apresentará declaração dos seus bens à Câmara Municipal.
 
-**§ 2º** Na Sessão Especial de Posse, perante a Câmara, o Prefeito prestará o seguinte compromisso: PROMETO DEFENDER E CUMPRIR A CONSTITUIÇÃO DA REPUBLICA FEDERATIVA DO BRASIL, A CONSTITUIÇÃO DO ESTADO DO PARANÁ E A LEI ORGÂNICA
+**§ 2º** Na Sessão Especial de Posse, perante a Câmara, o Prefeito prestará o seguinte compromisso: "PROMETO DEFENDER E CUMPRIR A CONSTITUIÇÃO DA REPUBLICA FEDERATIVA DO BRASIL, A CONSTITUIÇÃO DO ESTADO DO PARANÁ E A LEI ORGÂNICA
 
 MUNICIPAL, OBSERVAR AS LEIS, PROMOVER O BEM GERAL DO MUNICÍPIO DE SÃO MIGUEL DO IGUAÇU E DESEMPENHAR COM LEALDADE E PATRIOTISMO, AS FUNÇÕES DO MEU CARGO”.
 

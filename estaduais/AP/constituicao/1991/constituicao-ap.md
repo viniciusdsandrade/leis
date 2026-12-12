@@ -5921,7 +5921,7 @@ Altera a redação do inciso IV, acrescenta o
 
 A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a Assembleia Legislativa do Estado do Amapá aprovou e ela promulga a seguinte Emenda à Constituição:
 
-**Art. 1º** Altera a redação do inciso IV, acrescenta o § 1 e transforma o
+**Art. 1º** Altera a redação do inciso IV, acrescenta o § 1° e transforma o
 
 **Parágrafo único** em § 2º, das Disposições Constitucionais Transitórias da Constituição do Estado do Amapá, passando a vigorar com a seguinte redação:
 
@@ -6221,7 +6221,7 @@ A Mesa da Assembleia Legislativa: Fran Júnior – Presidente; Alexandre Torrinh
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 172
 
-EMENDA À CONSTITUIÇÃO Nº 0017, DE 03 DE JULHO DE 2000 Publicada no Diário Oficial do Estado n 2332, de 05.07.00
+EMENDA À CONSTITUIÇÃO Nº 0017, DE 03 DE JULHO DE 2000 Publicada no Diário Oficial do Estado n° 2332, de 05.07.00
 
 Modifica a redação do Art. 43 e acrescenta os §§ 1º e 2º ao mesmo artigo, da Constituição do Estado do Amapá.
 
@@ -6339,7 +6339,7 @@ A Mesa da Assembleia Legislativa: Fran Júnior – Presidente; Jorge Salomão - 
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 178
 
-EMENDA CONSTITUCIONAL Nº 0022, DE 18 DE JANEIRO DE 2001 Publicada no Diário Oficial do Estado n 2465, de 19.01.01
+EMENDA CONSTITUCIONAL Nº 0022, DE 18 DE JANEIRO DE 2001 Publicada no Diário Oficial do Estado n° 2465, de 19.01.01
 
 Modifica o inciso IX do art. 94 e inciso II do
 
@@ -6359,7 +6359,7 @@ IX - Organização administrativa e judiciária do Ministério Público, Procura
 
 II - Organização do Ministério Público, da Procuradoria- Geral do Estado, da Defensoria Pública e da Polícia Militar.”
 
-**Art. 3º** Acrescenta o § 8, com o inciso I, ao artigo 113 da Constituição do Estado do Amapá com a seguinte redação:
+**Art. 3º** Acrescenta o § 8°, com o inciso I, ao artigo 113 da Constituição do Estado do Amapá com a seguinte redação:
 
 “Art. 113. ........................................................
 
@@ -6393,13 +6393,13 @@ Altera o inciso IV do artigo 223 da Constituição do Estado do Amapá.
 
 A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a Assembleia Legislativa do Estado do Amapá aprovou e ela promulga a seguinte Emenda à Constituição:
 
-Art. 1 O inciso IV do Art. 223 da Constituição do Estado do Amapá passa a ter a seguinte redação:
+Art. 1° O inciso IV do Art. 223 da Constituição do Estado do Amapá passa a ter a seguinte redação:
 
 “Art. 223. ....................................
 
 IV – Carteiros, Vigilantes, Policiais Civis, Policiais Militares e Bombeiro Militar em serviço e devidamente uniformizados;”
 
-Art. 2 Esta Emenda Constitucional entre em vigor na data de sua publicação.
+Art. 2° Esta Emenda Constitucional entre em vigor na data de sua publicação.
 
 Macapá - AP, 18 de Janeiro de 2001.
 
@@ -6621,7 +6621,7 @@ A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a As
 
 “Art. 17. Competente aos municípios: ..................................................... “XIV - garantir, com a colaboração técnica e financeira do Estado, gratuidade nos transportes coletivos urbanos aos estudantes dos estabelecimentos de ensino situados nas sedes municipais, na forma estabelecida em lei complementar.”
 
-Art. 2 É acrescido ao art. 283, da Constituição do Estado do Amapá, o seguinte inciso:
+Art. 2° É acrescido ao art. 283, da Constituição do Estado do Amapá, o seguinte inciso:
 
 “Art. 283. É dever do Estado garantir: ...................................................... “XVIII - com a colaboração técnica e financeira do Município, gratuidade nos transportes coletivos urbanos aos estudantes dos estabelecimentos de ensino situados nas sedes municipais, na forma estabelecida em lei complementar.”
 

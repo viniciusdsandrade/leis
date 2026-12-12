@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146823
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146823/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146823"
-sha256_texto: "233e789ddd5a7daab72bc76a16bebdf4bcb4443ea68d8f262b5df0ea15ec1dc4"
+sha256_texto: "55aeac8e04fb2f0f7790317e2a9710631e129cdf815b4c52ee7f649f706eedb8"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98257, de 10 de setembro de 2025
@@ -40,7 +40,7 @@ ensaio, Erlenmeyer, balão volumétrico e hastes. Cada constituinte segue o seu 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 

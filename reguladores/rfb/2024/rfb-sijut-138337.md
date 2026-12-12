@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138337
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138337"
-sha256_texto: "d9cdb513e1d1e7d83c342d656a040e967a5910b1de8828116c315d1985c250ea"
+sha256_texto: "cc48e3dbe9368d9b021d398f221351bf0dd8ae01237c71c4edf6b241097d6958"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 138, de 20 de maio de 2024
@@ -129,7 +129,7 @@ contabilizado como despesa financeira. Assim, se a pessoa jurídica não deduzir
 
 SANTOS, Mateus. A. C. Contabilidade Tributária: Um enfoque nos IFRS e na Legislação do IRPJ. São Paulo: Atlas, 2015. p.385.
 
-pagamento ou crédito a título de JCP não está inserido em conta do patrimônio líquido e, portanto, a dedução exige o registro na contabilidade em conta de despesa. 18. O tratamento contábil, além do que consta no § 3º do art. 29 antes transcrito, encontra previsão expressa no art. 30 da IN SRF n 11, de 1996:
+pagamento ou crédito a título de JCP não está inserido em conta do patrimônio líquido e, portanto, a dedução exige o registro na contabilidade em conta de despesa. 18. O tratamento contábil, além do que consta no § 3º do art. 29 antes transcrito, encontra previsão expressa no art. 30 da IN SRF n° 11, de 1996:
 
 **Art. 30.** O valor dos juros pagos ou creditados pela pessoa jurídica, a título de remuneração do capital próprio, poderá ser imputado ao valor dos dividendos de que trata o art. 202 da Lei nº 6.404, de 15 de dezembro de 1976, sem prejuízo da incidência do imposto de renda na fonte.
 

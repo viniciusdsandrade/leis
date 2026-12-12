@@ -59,9 +59,9 @@ Anexo I.
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 1
 
-**§1°** Caso sejam vericadas alterações na projeção das receitas e despesas primárias decorrentes de alterações da legislação, mudanças na conjuntura econômica, parâmetros macroeconômicos utilizados para a estimativa das receitas e despesas que farão parte do Projeto de Lei Orçamentária, as metas fiscais estabelecidas nesta Lei poderão ser ajustadas, mediante justicativa, por intermédio de lei específica, alterando o Anexo I - Metas Fiscais.
+**§1°** Caso sejam verificadas alterações na projeção das receitas e despesas primárias decorrentes de alterações da legislação, mudanças na conjuntura econômica, parâmetros macroeconômicos utilizados para a estimativa das receitas e despesas que farão parte do Projeto de Lei Orçamentária, as metas fiscais estabelecidas nesta Lei poderão ser ajustadas, mediante justificativa, por intermédio de lei específica, alterando o Anexo I - Metas Fiscais.
 
-**§2°** A alteração decorrente de redução nas estimativas das receitas primárias deverá estar acompanhada de justicativa técnica, memória e metodologia de cálculo, no referido Projeto de Lei.
+**§2°** A alteração decorrente de redução nas estimativas das receitas primárias deverá estar acompanhada de justificativa técnica, memória e metodologia de cálculo, no referido Projeto de Lei.
 
 #### CAPÍTULO III DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
@@ -117,9 +117,9 @@ IV - comparação entre o montante das receitas oriundas de Operações de Créd
 
 V - critérios adotados para a estimativa dos principais itens da receita tributária, alienação de bens e operações de crédito; e
 
-VI - justicação da receita e despesa, particularmente no tocante ao orçamento de capital, conforme artigo 22, inciso I da Lei n° 4.320, de 17 de março de 1964.
+VI - justificação da receita e despesa, particularmente no tocante ao orçamento de capital, conforme artigo 22, inciso I da Lei n° 4.320, de 17 de março de 1964.
 
-**Art. 6°** O Projeto de Lei Orçamentária Anual 2023 será constituído do texto da lei, dos Quadros Orçamentários consolidados, dos Anexos de Orçamento Fiscal e da Seguridade Social, discriminando a receita e a despesa na forma denida nesta Lei.
+**Art. 6°** O Projeto de Lei Orçamentária Anual 2023 será constituído do texto da lei, dos Quadros Orçamentários consolidados, dos Anexos de Orçamento Fiscal e da Seguridade Social, discriminando a receita e a despesa na forma definida nesta Lei.
 
 **Parágrafo único.** Os Quadros Orçamentários a que se refere o caput deste artigo são os seguintes:
 
@@ -145,7 +145,7 @@ X - quadro de detalhamento de dotações;
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 3
 
-XI - demonstrativo analítico da receita classicada por fonte de recursos;
+XI - demonstrativo analítico da receita classificada por fonte de recursos;
 
 XII - demonstrativo da Receita Corrente Líquida para Receita Estimada;
 
@@ -155,11 +155,11 @@ XIV - demonstrativo da aplicação mínima em saúde;
 
 XV - efeito regionalizado da renúncia de receita sobre as receitas e as despesas; e
 
-XVI - demonstrativos especícos das emendas parlamentares (individuais e de bancadas) na
+XVI - demonstrativos específicos das emendas parlamentares (individuais e de bancadas) na
 
 Lei Orçamentária Anual, nas conformidades dos artigos 69 e 70.
 
-**Art. 7°** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado elaborarão suas respectivas propostas orçamentárias para o exercício nanceiro de 2023, tendo como parâmetro para a xação das despesas na Fonte/Destinação 500 - Recursos Ordinários e 501 - Outros Recursos não Vinculados, o valor referente ao seu percentual de participação sobre a receita da mesma fonte de recursos estimada para o exercício de 2023.
+**Art. 7°** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado elaborarão suas respectivas propostas orçamentárias para o exercício financeiro de 2023, tendo como parâmetro para a fixação das despesas na Fonte/Destinação 500 - Recursos Ordinários e 501 - Outros Recursos não Vinculados, o valor referente ao seu percentual de participação sobre a receita da mesma fonte de recursos estimada para o exercício de 2023.
 
 **§ 1°** VETADO.
 
@@ -177,9 +177,9 @@ V - para o Tribunal de Contas: 2,54% (dois inteiros e cinquenta e quatro centés
 
 VI - para a Defensoria Pública: 1,47% (um inteiro e quarenta e sete centésimos por cento).
 
-**§ 3°** Para efeito de apuração dos repasses previstos no § 1° deste artigo, o Poder Executivo informará, até o dia 8 (oito) do mês subsequente, o montante da Receita Realizada, especicado pela Fonte/Destinação 500 - Recursos ordinários realizados e 501 - Outros Recursos não Vinculados, acompanhado dos documentos comprobatórios, ao Tribunal de Contas do Estado, o qual se pronunciará à Secretaria de Finanças - SEFIN e à Secretaria de Planejamento, Orçamento e Gestão - SEPOG, nos termos da Instrução Normativa n° 48/2016/TCE-RO.
+**§ 3°** Para efeito de apuração dos repasses previstos no § 1° deste artigo, o Poder Executivo informará, até o dia 8 (oito) do mês subsequente, o montante da Receita Realizada, especificado pela Fonte/Destinação 500 - Recursos ordinários realizados e 501 - Outros Recursos não Vinculados, acompanhado dos documentos comprobatórios, ao Tribunal de Contas do Estado, o qual se pronunciará à Secretaria de Finanças - SEFIN e à Secretaria de Planejamento, Orçamento e Gestão - SEPOG, nos termos da Instrução Normativa n° 48/2016/TCE-RO.
 
-**§ 4°** Não havendo o cumprimento do § 3° por parte do Poder Executivo, ca o Tribunal de Contas do Estado autorizado a informar os valores dos respectivos repasses, podendo optar por estes, tendo como referência o cronograma de desembolso. Neste caso, eventual diferença no repasse deve ser processada no mês subsequente.
+**§ 4°** Não havendo o cumprimento do § 3° por parte do Poder Executivo, fica o Tribunal de Contas do Estado autorizado a informar os valores dos respectivos repasses, podendo optar por estes, tendo como referência o cronograma de desembolso. Neste caso, eventual diferença no repasse deve ser processada no mês subsequente.
 
 **§ 5°** Além do percentual fixado no inciso VI, será acrescido à dotação orçamentária na LOA o montante de R$ 3.600.000,00 (três milhões e seiscentos mil reais) para cumprimento do Termo de Ajustamento de Gestão entre os Poderes, realizado no dia 17 de agosto de 2021.
 
@@ -207,7 +207,7 @@ IV - mínimo de 12% (doze por cento) da arrecadação dos impostos a que se refe
 
 V - 25% (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino, nos termos do artigo 212 da Constituição Federal.
 
-**Art. 9°** A despesa deve ser discriminada por esfera, órgão, unidade orçamentária, classicação funcional, estrutura programática, grupo de despesa, modalidade de aplicação, fonte de recursos e identificador de uso.
+**Art. 9°** A despesa deve ser discriminada por esfera, órgão, unidade orçamentária, classificação funcional, estrutura programática, grupo de despesa, modalidade de aplicação, fonte de recursos e identificador de uso.
 
 **§ 1°** O grupo Destinação de Recursos, que antecederá o código da especificação das destinações de recursos, será assim definido:
 
@@ -217,7 +217,7 @@ II - Recursos de Exercícios Anteriores - código 2; e
 
 III - Recursos Condicionados - código 9.
 
-**§ 2°** A especicação das fontes/destinações de recursos será denida pelos seguintes códigos:
+**§ 2°** A especificação das fontes/destinações de recursos será definida pelos seguintes códigos:
 
 ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS RECURSOS LIVRES (NÃO VINCULADOS)
 
@@ -389,7 +389,7 @@ OUTRAS VINCULAÇÕES
 
 899 Outros Recursos Vinculados
 
-**§ 3°** O Identicador de Uso - IU destina-se a indicar se os recursos compõem contrapartida estadual de empréstimos, de doações ou se dirigem-se a outras aplicações, constando da Lei Orçamentária de 2023 e dos Créditos Adicionais pelos seguintes dígitos, que irão suceder o código das fontes de recursos:
+**§ 3°** O Identificador de Uso - IU destina-se a indicar se os recursos compõem contrapartida estadual de empréstimos, de doações ou se dirigem-se a outras aplicações, constando da Lei Orçamentária de 2023 e dos Créditos Adicionais pelos seguintes dígitos, que irão suceder o código das fontes de recursos:
 
 I - recursos não destinados à contrapartida - (IU 0);
 
@@ -401,23 +401,23 @@ III- contrapartida de empréstimos - (IU 2).
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 8
 
-**§ 5°** As categorias de programação serão identicadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais, com indicação do produto, da unidade de medida e da meta física, respeitando a especificação constante do Plano Plurianual 2020-2023.
+**§ 5°** As categorias de programação serão identificadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais, com indicação do produto, da unidade de medida e da meta física, respeitando a especificação constante do Plano Plurianual 2020-2023.
 
-**§ 6°** Cada atividade, projeto e operação especial identicará a função e a subfunção às quais se vinculam, respeitadas as codicações da Portaria n° 42, de 14 de abril de 1999, do Ministério da Economia.
+**§ 6°** Cada atividade, projeto e operação especial identificará a função e a subfunção às quais se vinculam, respeitadas as codificações da Portaria n° 42, de 14 de abril de 1999, do Ministério da Economia.
 
-**§ 7°** O Projeto de Lei Orçamentária de 2023 e os Créditos Adicionais não poderão conter modalidade de aplicação “a denir” - 99, ressalvadas a Reserva de Contingência, de que trata o artigo 10,(c) e a Reserva de Regime Próprio de Previdência.
+**§ 7°** O Projeto de Lei Orçamentária de 2023 e os Créditos Adicionais não poderão conter modalidade de aplicação “a definir” - 99, ressalvadas a Reserva de Contingência, de que trata o artigo 10,(c) e a Reserva de Regime Próprio de Previdência.
 
 **§ 8°** A Reserva do Regime Próprio de Previdência Social será alocada na unidade orçamentária fundo previdenciário, capitalizada do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON, e será classificada no Grupo de Natureza de Despesa 9.
 
-**§ 9°** O superavit nanceiro proveniente de reprogramação do saldo nanceiro aberto por Crédito Suplementar e incorporado na execução orçamentária, consoante os mandamentos legais dispostos no § 1°, inciso I do artigo 43 da Lei Federal n° 4.320, de 1964, onde será devidamente identicado no seu Grupo de Destinação de Recursos que antecede o código da especicação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN.
+**§ 9°** O superavit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Suplementar e incorporado na execução orçamentária, consoante os mandamentos legais dispostos no § 1°, inciso I do artigo 43 da Lei Federal n° 4.320, de 1964, onde será devidamente identificado no seu Grupo de Destinação de Recursos que antecede o código da especificação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN.
 
-**Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação especíca, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de, no mínimo, 0,5% (cinco décimos) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2023 e será destinada a atender passivos contingentes, outros riscos e eventos scais imprevistos.
+**Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação específica, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de, no mínimo, 0,5% (cinco décimos) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2023 e será destinada a atender passivos contingentes, outros riscos e eventos fiscais imprevistos.
 
 **§ 1°** A Reserva de Contingência será considerada como despesa primária para fins de apuração do resultado fiscal.
 
 **§ 2°** Os recursos da Reserva de Contingência são destinados ao atendimento de passivos contingentes, de eventos fiscais imprevistos, consoante o artigo 5°, inciso III, alínea “b” da Lei Complementar n° 101, de 2000, e de abertura de Créditos Adicionais, nos termos do Decreto-Lei n° 1.763, de 16 de janeiro de 1980, e do artigo 8° da Portaria Interministerial STN/ SOF n° 163, de 4 de maio de 2001.
 
-**§ 3°** A Reserva de Contingência prevista no caput deste artigo será alocada na unidade orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG e será classicada no Grupo de Natureza de Despesa 9.
+**§ 3°** A Reserva de Contingência prevista no caput deste artigo será alocada na unidade orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG e será classificada no Grupo de Natureza de Despesa 9.
 
 **Art. 11.** A Lei Orçamentária discriminará, em categorias de programações específicas, as dotações destinadas:
 
@@ -439,7 +439,7 @@ Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 9
 
 ##### Seção I Das Diretrizes Gerais
 
-**Art. 12.** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas do Estado - TCE e a Defensoria Pública do Estado - DPE incluirão, no Sistema de Planejamento Governamental - SIPLAG ou outro que venha a substituí-lo, suas respectivas propostas orçamentárias, observadas as diretrizes e os parâmetros estabelecidos nesta Lei, para ns de consolidação do Projeto da Lei Orçamentária 2023, tendo em vista o prazo de entrega, conforme inciso II, do § 3°, do artigo 135 da Constituição Estadual.
+**Art. 12.** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas do Estado - TCE e a Defensoria Pública do Estado - DPE incluirão, no Sistema de Planejamento Governamental - SIPLAG ou outro que venha a substituí-lo, suas respectivas propostas orçamentárias, observadas as diretrizes e os parâmetros estabelecidos nesta Lei, para fins de consolidação do Projeto da Lei Orçamentária 2023, tendo em vista o prazo de entrega, conforme inciso II, do § 3°, do artigo 135 da Constituição Estadual.
 
 **Parágrafo único.** Do prazo para lançamento das informações no sistema:
 
@@ -455,9 +455,9 @@ II - Demais Poderes, no período de 8 a 26 de agosto.
 
 **Art. 14.** O Chefe do Poder Executivo deverá estabelecer, por Decreto, até 30 (trinta) dias após a publicação da LOA 2023, para cada unidade orçamentária, a programação financeira e o cronograma de desembolso.
 
-**§ 1°** No caso de descumprimento da obrigação do recolhimento das obrigações patronais por parte dos Poderes Legislativo e Judiciário, do Ministério Público - MP, do Tribunal de Contas do Estado - TCE e da Defensoria Pública do Estado - DPE, ca assegurada ao Poder Executivo a retenção nanceira no montante correspondente à parcela da obrigação patronal não liquidada, relativa ao Instituto de Previdência dos Servidores do Estado de Rondônia - IPERON, que perdurará até a regularização da pendência.
+**§ 1°** No caso de descumprimento da obrigação do recolhimento das obrigações patronais por parte dos Poderes Legislativo e Judiciário, do Ministério Público - MP, do Tribunal de Contas do Estado - TCE e da Defensoria Pública do Estado - DPE, fica assegurada ao Poder Executivo a retenção financeira no montante correspondente à parcela da obrigação patronal não liquidada, relativa ao Instituto de Previdência dos Servidores do Estado de Rondônia - IPERON, que perdurará até a regularização da pendência.
 
-**§ 2°** Caso se verifique a não obtenção das metas scais de que trata o Demonstrativo 1 do
+**§ 2°** Caso se verifique a não obtenção das metas fiscais de que trata o Demonstrativo 1 do
 
 Anexo I - Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
 
@@ -495,19 +495,19 @@ II - metodologia de cálculo e premissas utilizadas que justifiquem os resultado
 
 **Art. 19.** Na programação da despesa não será permitido:
 
-I - xar despesas sem que estejam denidas as respectivas fontes de recursos e legalmente instituídas nas unidades executoras; e
+I - fixar despesas sem que estejam definidas as respectivas fontes de recursos e legalmente instituídas nas unidades executoras; e
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 11
 
-II - incluir projetos com a mesma nalidade em mais de uma unidade orçamentária, exceto para os casos em que exista competência concorrente estabelecida em lei, em relação ao objeto do projeto, no âmbito do Poder Executivo.
+II - incluir projetos com a mesma finalidade em mais de uma unidade orçamentária, exceto para os casos em que exista competência concorrente estabelecida em lei, em relação ao objeto do projeto, no âmbito do Poder Executivo.
 
-**Art. 20.** Além da observância das prioridades e metas xadas para 2023, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão projetos novos se:
+**Art. 20.** Além da observância das prioridades e metas fixadas para 2023, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão projetos novos se:
 
 I - tiverem sido adequadamente contemplados todos os projetos em andamento;
 
 II - os recursos alocados viabilizarem a conclusão de uma etapa ou a obtenção de uma unidade completa, considerando-se as contrapartidas de que trata o inciso II do caput do artigo 39; e
 
-III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão anual, e tiverem sua viabilidade técnica, econômica e nanceira comprovadas.
+III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão anual, e tiverem sua viabilidade técnica, econômica e financeira comprovadas.
 
 **Parágrafo único.** Não se incluem entre os projetos em andamento de que trata este artigo aqueles cuja execução estiver paralisada em virtude de decisão judicial ou decisão do Tribunal de Contas do Estado ou do Tribunal de Contas da União.
 
@@ -515,19 +515,19 @@ III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão a
 
 ##### Seção IV Das Vedações
 
-**Art. 22.** Na Lei Orçamentária Anual de 2023 ou nos Créditos Adicionais que a modicam, ficam vedados:
+**Art. 22.** Na Lei Orçamentária Anual de 2023 ou nos Créditos Adicionais que a modificam, ficam vedados:
 
 I - pagamento, a qualquer título, a empresas privadas que tenham em seu quadro diretivo servidor público da ativa, empregado de empresa pública ou de sociedade de economia mista; e
 
-II - aquisição de passagens aéreas para servidor ou membro dos Poderes e dos órgãos autônomos as quais não sejam exclusivamente em classe econômica, ressalvados os casos devidamente justicados pelo Chefe do respectivo Poder ou Órgão Autônomo.
+II - aquisição de passagens aéreas para servidor ou membro dos Poderes e dos órgãos autônomos as quais não sejam exclusivamente em classe econômica, ressalvados os casos devidamente justificados pelo Chefe do respectivo Poder ou Órgão Autônomo.
 
 **Art. 23.** É vedada a inclusão, na Lei Orçamentária Anual e em seus Créditos Adicionais, de dotações a título de subvenções sociais, ressalvadas aquelas destinadas à cobertura de despesas de entidades privadas sem fins lucrativos, de atividades de natureza continuada, que preencham uma das seguintes condições:
 
-I - sejam vinculadas a organismos nacionais e internacionais de natureza lantrópica, institucional ou assistencial e com reconhecimento pelo Certificado de Entidade Beneficente de Assistência Social - CEBAS; e
+I - sejam vinculadas a organismos nacionais e internacionais de natureza filantrópica, institucional ou assistencial e com reconhecimento pelo Certificado de Entidade Beneficente de Assistência Social - CEBAS; e
 
 II - atendam ao disposto no artigo 204 da Constituição Federal ou no artigo 61 do Ato das Disposições Constitucionais Transitórias - ADCT.
 
-**Art. 24.** É vedada a inclusão de dotações na Lei Orçamentária e em seus Créditos Adicionais a título de “contribuições” para Entidades Privadas, ressalvadas as sem ns lucrativos e desde que atendam, primordialmente, a uma das seguintes condições:
+**Art. 24.** É vedada a inclusão de dotações na Lei Orçamentária e em seus Créditos Adicionais a título de “contribuições” para Entidades Privadas, ressalvadas as sem fins lucrativos e desde que atendam, primordialmente, a uma das seguintes condições:
 
 I - atendimento direto e gratuito ao público e voltado ao ensino ou representantes de entidades das escolas públicas estaduais e municipais do ensino básico, incluindo as transferências destinadas ao pagamento das despesas com pessoal e outras despesas correntes abrangidas no termo pactuado, bem como dispêndios de capital;
 
@@ -535,7 +535,7 @@ Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 1
 
 II - voltadas a ações de Saúde e de atendimento direto e gratuito ao público;
 
-III - de serviços sociais autônomos, Organizações Sociais, Organizações Sociais de Interesse Público, Organizações de Sociedade Civil e Fundações Privadas, conforme denidos nas Leis n° 13.019, de 2014, n° 9.637, de 1998, n° 9.790, de 1999, e n° 10.406, de 2002;
+III - de serviços sociais autônomos, Organizações Sociais, Organizações Sociais de Interesse Público, Organizações de Sociedade Civil e Fundações Privadas, conforme definidos nas Leis n° 13.019, de 2014, n° 9.637, de 1998, n° 9.790, de 1999, e n° 10.406, de 2002;
 
 IV - de atendimento direto e gratuito ao público e voltadas à atividade cultural, ao esporte e ao lazer; e
 
@@ -545,7 +545,7 @@ V - entidades que desempenham ações voltadas à ressocialização do apenado e
 
 ##### Seção V Das Sentenças Judiciais
 
-**Art. 26.** As despesas com o pagamento de Precatório Judicial devem ser identicadas como operações especiais, ter dotação orçamentária especíca e não podem ser canceladas por meio de Decreto para atender outras finalidades.
+**Art. 26.** As despesas com o pagamento de Precatório Judicial devem ser identificadas como operações especiais, ter dotação orçamentária específica e não podem ser canceladas por meio de Decreto para atender outras finalidades.
 
 **Art. 27.** A dotação orçamentária de Precatórios da Administração Direta constará na Unidade Orçamentária de Recursos sob a Supervisão da SEFIN - RS-SEFIN.
 
@@ -571,19 +571,19 @@ V - aportes ao Regime Próprio Previdência Social do Estado de Rondônia.
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 13
 
-**Art. 29.** O Orçamento Fiscal e o Orçamento da Seguridade Social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação, com suas respectivas dotações, especicando a esfera orçamentária, a fonte de recursos, a categoria econômica, os grupos de despesas e a modalidade de aplicação.
+**Art. 29.** O Orçamento Fiscal e o Orçamento da Seguridade Social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação, com suas respectivas dotações, especificando a esfera orçamentária, a fonte de recursos, a categoria econômica, os grupos de despesas e a modalidade de aplicação.
 
-**Art. 30.** A criação de Autarquias, Fundações e Fundos, no âmbito do Estado, ca condicionada à prévia manifestação e análise técnica quanto à situação orçamentária e financeira pela SEPOG, SEFIN e análise jurídica da PGE.
+**Art. 30.** A criação de Autarquias, Fundações e Fundos, no âmbito do Estado, fica condicionada à prévia manifestação e análise técnica quanto à situação orçamentária e financeira pela SEPOG, SEFIN e análise jurídica da PGE.
 
-**Art. 31.** As transferências de recursos destinados a aporte de capital às empresas em que o Estado detenha a maioria do capital social deverão constar, obrigatoriamente, nas unidades a que estão vinculadas, com codicação especíca para cada unidade recebedora.
+**Art. 31.** As transferências de recursos destinados a aporte de capital às empresas em que o Estado detenha a maioria do capital social deverão constar, obrigatoriamente, nas unidades a que estão vinculadas, com codificação específica para cada unidade recebedora.
 
 ##### Seção VII Do Monitoramento e Avaliação
 
 **Art. 32.** Em observância ao disposto no artigo 165, § 16 Constituição Federal, no inciso I do artigo 51 da Constituição do Estado e no artigo 4° da Lei Complementar n° 101, de 2000, o Poder Executivo instituirá o monitoramento e a avaliação do Plano Plurianual 2020 - 2023, por meio do Sistema de Planejamento Governamental - SIPLAG ou outro que venha a substituí-lo, competindo-lhe estabelecer normas complementares necessárias à implantação, execução e operacionalização do processo de acompanhamento físico e financeiro e de avaliação do PPA.
 
-**Art. 33.** Os órgãos do Poder Executivo, abrangendo seus Fundos, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista, pertencentes aos orçamentos scais e da Seguridade Social, responsáveis por programas e ações, devem manter atualizadas, no Sistema de Planejamento Governamental - SIPLAG ou outro que venha a substituí-lo, as informações referentes às metas de execução física e nanceira das ações sob sua responsabilidade, na forma estabelecida pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
+**Art. 33.** Os órgãos do Poder Executivo, abrangendo seus Fundos, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista, pertencentes aos orçamentos fiscais e da Seguridade Social, responsáveis por programas e ações, devem manter atualizadas, no Sistema de Planejamento Governamental - SIPLAG ou outro que venha a substituí-lo, as informações referentes às metas de execução física e financeira das ações sob sua responsabilidade, na forma estabelecida pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
 
-**Art. 34.** O monitoramento da meta física e nanceira das ações governamentais será realizado por meio de objetos de execução, vinculados às ações de caráter finalístico.
+**Art. 34.** O monitoramento da meta física e financeira das ações governamentais será realizado por meio de objetos de execução, vinculados às ações de caráter finalístico.
 
 **Parágrafo único.** Entende-se por objeto de execução o instrumento de programação do produto da ação do qual resulta um bem ou serviço destinado a um público-alvo, ofertado à sociedade ou ao próprio Estado.
 
@@ -617,29 +617,29 @@ c) consolidação dos principais resultados obtidos em cada projeto e atividade 
 
 **Art. 37.** A destinação de recursos orçamentários, incluindo as Emendas Parlamentares, às entidades privadas sem fins lucrativos deverá observar:
 
-I - a Lei especíca que expressamente dena a destinação de recursos às entidades beneciadas, nos termos das disposições do artigo 26 da Lei Complementar n° 101, de 2000;
+I - a Lei específica que expressamente defina a destinação de recursos às entidades beneficiadas, nos termos das disposições do artigo 26 da Lei Complementar n° 101, de 2000;
 
 II - os dispositivos, no que couber, da Lei n° 13.019, de 31 de julho de 2014, que institui normas gerais para as parcerias entre a Administração Pública e as Organizações da Sociedade Civil;
 
 III - adimplência com os órgãos da Administração Pública estadual e prova de funcionamento regular da entidade com relatórios auditados de sua contabilidade e comprovante do mandato de sua diretoria;
 
-IV - os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualicação de Entidades Privadas sem ns lucrativos, como Organizações Sociais; e
+IV - os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualificação de Entidades Privadas sem fins lucrativos, como Organizações Sociais; e
 
 V - outros requisitos que venham a ser estabelecidos por legislação específica.
 
-**Parágrafo único.** As entidades a que se refere o caput estarão submetidas à scalização do Poder Público, com a nalidade de apurar o cumprimento de metas e objetivos para os quais receberam os recursos.
+**Parágrafo único.** As entidades a que se refere o caput estarão submetidas à fiscalização do Poder Público, com a finalidade de apurar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
-**Art. 38.** Os aportes de recursos orçamentários às Entidades da Administração Indireta do Estado serão baseados nos parâmetros denidos no Plano Plurianual - PPA 2020-2023 e associados a metas e prioridades estabelecidas nesta Lei.
+**Art. 38.** Os aportes de recursos orçamentários às Entidades da Administração Indireta do Estado serão baseados nos parâmetros definidos no Plano Plurianual - PPA 2020-2023 e associados a metas e prioridades estabelecidas nesta Lei.
 
-**Parágrafo único.** A transferência de recursos a Entidades Privadas, respeitado o disposto nesta Lei, terá a sua execução orçamentária classicada em projetos e atividades dos programas relacionados com o objetivo da transferência a ser efetuada.
+**Parágrafo único.** A transferência de recursos a Entidades Privadas, respeitado o disposto nesta Lei, terá a sua execução orçamentária classificada em projetos e atividades dos programas relacionados com o objetivo da transferência a ser efetuada.
 
-**Art. 39.** As transferências voluntárias de recursos do Estado a serem consignadas na Lei Orçamentária e em seus Créditos Adicionais para os municípios, a título de cooperação, auxílios ou assistência nanceira, dependerão da comprovação por parte da unidade beneciada, no ato da assinatura do instrumento original, de que:
+**Art. 39.** As transferências voluntárias de recursos do Estado a serem consignadas na Lei Orçamentária e em seus Créditos Adicionais para os municípios, a título de cooperação, auxílios ou assistência financeira, dependerão da comprovação por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
 
 I - institui, regulamenta e arrecada todos os impostos previstos no artigo 156 da Constituição Federal; e
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 15
 
-II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade nanceira da respectiva unidade beneciada, tendo como limite mínimo:
+II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo:
 
 a) sem contrapartida para municípios com até 25.000 (vinte e cinco mil) habitantes;
 
@@ -647,39 +647,39 @@ b) 5% (cinco por cento) para os municípios de 25.000 (vinte e cinco mil) a 50.0
 
 c) 10% (dez por cento) para os demais.
 
-**§ 1°** Os limites mínimos de contrapartida xados no inciso II deste artigo poderão ser reduzidos quando os recursos transferidos pelo Estado:
+**§ 1°** Os limites mínimos de contrapartida fixados no inciso II deste artigo poderão ser reduzidos quando os recursos transferidos pelo Estado:
 
 I - forem oriundos das doações de Organismos Internacionais, de Governos Estrangeiros e do Fundo para Infraestrutura de Transporte e Habitação - FITHA;
 
 II - destinarem-se a municípios que se encontrem em situação de calamidade pública formalmente reconhecida, durante o período que esta subsistir; e
 
-III - beneciarem os municípios acima de 25.000 (vinte e cinco mil) habitantes, com menor Índice de Desenvolvimento Humano - IDH.
+III - beneficiarem os municípios acima de 25.000 (vinte e cinco mil) habitantes, com menor Índice de Desenvolvimento Humano - IDH.
 
-**§ 2°** A contrapartida poderá ser atendida por meio de recursos nanceiros e de bens ou serviços economicamente mensuráveis e, quando aceita, deverá ser fundamentada e constar do instrumento, cláusula que indique a forma de aferição do valor correspondente e estar devidamente assegurado. Não se aplicam os percentuais de que trata o inciso II do caput deste artigo nos casos de contrapartidas em bens ou serviços.
+**§ 2°** A contrapartida poderá ser atendida por meio de recursos financeiros e de bens ou serviços economicamente mensuráveis e, quando aceita, deverá ser fundamentada e constar do instrumento, cláusula que indique a forma de aferição do valor correspondente e estar devidamente assegurado. Não se aplicam os percentuais de que trata o inciso II do caput deste artigo nos casos de contrapartidas em bens ou serviços.
 
 **§ 3°** Caberá ao órgão transferidor acompanhar a execução das atividades, projetos ou operações especiais, desenvolvidos com os recursos transferidos.
 
-**§ 4°** A vericação das condições previstas nos incisos do caput deste artigo dar-se-á na formalização do instrumento jurídico.
+**§ 4°** A verificação das condições previstas nos incisos do caput deste artigo dar-se-á na formalização do instrumento jurídico.
 
 **§ 5°** As subvenções sociais deverão ser transferidas por meio das unidades orçamentárias que desenvolvam as ações específicas.
 
 **§ 6°** Em caso de crise econômica ou decretação de calamidade pública em âmbito estadual, o Poder Executivo poderá dispensar a contrapartida prevista no inciso II do § 1° deste artigo.
 
-**§ 7°** As despesas administrativas com gerenciamento, assistência técnica e scalização, decorrentes das transferências nanceiras previstas no caput, poderão correr à conta das dotações destinadas às respectivas transferências.
+**§ 7°** As despesas administrativas com gerenciamento, assistência técnica e fiscalização, decorrentes das transferências financeiras previstas no caput, poderão correr à conta das dotações destinadas às respectivas transferências.
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES RELATIVAS À DÍVIDA PÚBLICA ESTADUAL
 
-**Art. 40.** A atualização monetária do principal da dívida mobiliária renanciada do Estado não poderá superar, no exercício de 2023, a variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, disponibilizado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
+**Art. 40.** A atualização monetária do principal da dívida mobiliária refinanciada do Estado não poderá superar, no exercício de 2023, a variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, disponibilizado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
 
 **Art. 41.** A administração da dívida interna e externa contratada e a captação de recursos por órgãos ou entidades da Administração Pública estadual, obedecida a legislação em vigor, limitar-se-ão à necessidade de recursos para atender:
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 16
 
-I - mediante operações ou doações, junto a instituições nanceiras nacionais e internacionais, públicas ou privadas, organismos internacionais e órgãos ou entidades governamentais:
+I - mediante operações ou doações, junto a instituições financeiras nacionais e internacionais, públicas ou privadas, organismos internacionais e órgãos ou entidades governamentais:
 
 a) ao serviço da dívida interna e externa de cada órgão ou entidade; e
 
-b) aos investimentos denidos nas metas e prioridades do Governo do Estado.
+b) aos investimentos definidos nas metas e prioridades do Governo do Estado.
 
 II - mediante alienação de ativos:
 
@@ -687,7 +687,7 @@ a) ao atendimento de (despesas de investimentos); e
 
 b) ao custeio dos benefícios previdenciários do Regime Próprio de Previdência dos Servidores Públicos - RPPS.
 
-**Art. 42.** Na LOA, as despesas com amortizações, juros e demais encargos da dívida serão xadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa.
+**Art. 42.** Na LOA, as despesas com amortizações, juros e demais encargos da dívida serão fixadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa.
 
 #### CAPÍTULO VII DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCARGOS SOCIAIS
 
@@ -725,9 +725,9 @@ IV - às situações de emergência, reconhecidas por ato próprio dos Chefes do
 
 V - às Unidades Prisionais.
 
-**Art. 45.** O Projeto de Lei que trate de acréscimos nas despesas de pessoal não pode conter dispositivo com efeitos nanceiros anteriores ao mês da entrada em vigor da Lei ou da sua plena eficácia.
+**Art. 45.** O Projeto de Lei que trate de acréscimos nas despesas de pessoal não pode conter dispositivo com efeitos financeiros anteriores ao mês da entrada em vigor da Lei ou da sua plena eficácia.
 
-**Art. 46.** O Poder Executivo, por intermédio da Superintendência Estadual de Gestão de Pessoas - SEGEP, publicará, até 31 de dezembro de 2022, tabela com os totais, por níveis, de cargos de provimento efetivo, de provimento em comissão, funções graticadas e funções de conança, demonstrando o quantitativo de cargos de provimento efetivo, vagos e ocupados e o valor total da despesa com pessoal.
+**Art. 46.** O Poder Executivo, por intermédio da Superintendência Estadual de Gestão de Pessoas - SEGEP, publicará, até 31 de dezembro de 2022, tabela com os totais, por níveis, de cargos de provimento efetivo, de provimento em comissão, funções gratificadas e funções de confiança, demonstrando o quantitativo de cargos de provimento efetivo, vagos e ocupados e o valor total da despesa com pessoal.
 
 **Parágrafo único.** Os Poderes Legislativo e Judiciário, assim como o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado, observarão o cumprimento do disposto neste artigo, mediante atos dos dirigentes máximos de cada órgão, destacando-se, inclusive, às unidades orçamentárias vinculadas.
 
@@ -765,7 +765,7 @@ II - que sejam consideradas estratégicas, ou seja, inerentes às competências 
 
 #### CAPÍTULO VIII DA POLÍTICA DE APLICAÇÃO DOS RECURSOS DAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
-**Art. 50.** As agências nanceiras ociais de fomento, respeitadas suas especicidades, analisarão, na concessão de empréstimos e nanciamentos, as seguintes prioridades:
+**Art. 50.** As agências financeiras oficiais de fomento, respeitadas suas especificidades, analisarão, na concessão de empréstimos e financiamentos, as seguintes prioridades:
 
 I - redução das desigualdades entre regiões;
 
@@ -773,7 +773,7 @@ II - defesa e preservação do meio ambiente;
 
 III - atendimento às micro, pequenas e médias empresas; aos mini, pequenos e médios empreendedores e produtores rurais, suas cooperativas e associações;
 
-IV - aceleração do processo de desenvolvimento econômico do Estado, diversicação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
+IV - aceleração do processo de desenvolvimento econômico do Estado, diversificação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
 
 V - projetos de investimentos no setor energético, de infraestrutura, saúde, saneamento
 
@@ -789,11 +789,11 @@ Seção Única Das Disposições Gerais sobre Adequação Orçamentária das Alt
 
 I - revisão das taxas, objetivando sua adequação ao custo dos serviços prestados;
 
-II - modicação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “ Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eciente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
+II - modificação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “ Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eficiente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
 
-III - aperfeiçoamento do sistema de scalização, cobrança e arrecadação dos tributos estaduais, objetivando a simplicação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
+III - aperfeiçoamento do sistema de fiscalização, cobrança e arrecadação dos tributos estaduais, objetivando a simplificação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
 
-IV - acompanhamento e scalização, pelo estado de Rondônia, das compensações e das participações nanceiras previstas na Constituição Federal, oriundas da exploração de recursos hídricos e minerais, inclusive petróleo e gás natural, analisadas as disposições da Lei n° 7.990, de 1989, e da legislação estadual complementar vigente sobre o tema.
+IV - acompanhamento e fiscalização, pelo estado de Rondônia, das compensações e das participações financeiras previstas na Constituição Federal, oriundas da exploração de recursos hídricos e minerais, inclusive petróleo e gás natural, analisadas as disposições da Lei n° 7.990, de 1989, e da legislação estadual complementar vigente sobre o tema.
 
 **Art. 52.** O Projeto de Lei que institua ou majore tributo deve estar acompanhado da estimativa do impacto na arrecadação.
 
@@ -801,7 +801,7 @@ IV - acompanhamento e scalização, pelo estado de Rondônia, das compensaç�
 
 **§ 1°** A concessão de incentivo ou benefício de natureza tributária deve observar o disposto na Lei Complementar n° 61, de 1992, e favorecer os setores produtivos no sentido de fomentar o desenvolvimento econômico da região e a geração de empregos, respeitados os princípios constitucionais do Sistema Tributário Nacional.
 
-**§ 2°** A concessão, prorrogação ou ampliação de incentivos ou benefícios de natureza nanceira ou creditícia deverá observar o disposto na legislação, bem como os atos regulamentares do Poder Executivo.
+**§ 2°** A concessão, prorrogação ou ampliação de incentivos ou benefícios de natureza financeira ou creditícia deverá observar o disposto na legislação, bem como os atos regulamentares do Poder Executivo.
 
 **Art. 54.** O projeto da LOA 2023 será acompanhado do demonstrativo de efeito das isenções, anistias, remissões, dos subsídios e benefícios de natureza financeira, tributária e creditícia sobre as receitas e despesas.
 
@@ -809,7 +809,7 @@ IV - acompanhamento e scalização, pelo estado de Rondônia, das compensaç�
 
 ##### Seção I Da Transparência
 
-**Art. 55.** Para ns de transparência da gestão scal e em observância ao princípio da
+**Art. 55.** Para fins de transparência da gestão fiscal e em observância ao princípio da
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 20
 
@@ -879,7 +879,7 @@ VII - despesas com publicidade institucional; e
 
 VIII - horas-extras.
 
-**§ 2°** Na avaliação do cumprimento das metas bimestrais de arrecadação para a implementação ou não do mecanismo da limitação de empenho e movimentação nanceira, será considerado o resultado nanceiro apurado no Balanço Patrimonial do exercício de 2022, observada a vinculação de recursos.
+**§ 2°** Na avaliação do cumprimento das metas bimestrais de arrecadação para a implementação ou não do mecanismo da limitação de empenho e movimentação financeira, será considerado o resultado financeiro apurado no Balanço Patrimonial do exercício de 2022, observada a vinculação de recursos.
 
 **§ 3°** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e órgãos o montante que corresponder a cada um na limitação de empenho e movimentação financeira, acompanhado de memória de cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
 
@@ -901,19 +901,19 @@ III - as despesas fixas e obrigatórias com pessoal e encargos sociais.
 
 **Art. 59.** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas, obedecendo ao estabelecido no artigo 9°, § 1° da Lei Complementar n° 101, de 2000.
 
-**Art. 60.** Na ocorrência de calamidade pública, reconhecida na forma da Lei, serão dispensadas a obtenção dos resultados scais programados, a limitação de empenho e demais limitações previstas nos termos do artigo 65 da Lei Complementar n° 101, de 2000, enquanto perdurar essa situação.
+**Art. 60.** Na ocorrência de calamidade pública, reconhecida na forma da Lei, serão dispensadas a obtenção dos resultados fiscais programados, a limitação de empenho e demais limitações previstas nos termos do artigo 65 da Lei Complementar n° 101, de 2000, enquanto perdurar essa situação.
 
-**Art. 61.** No caso da limitação de empenhos e movimentação nanceira, constatado o disposto no § 3° do artigo 58, o repasse nanceiro de que trata o caput será reduzido na mesma proporção.
+**Art. 61.** No caso da limitação de empenhos e movimentação financeira, constatado o disposto no § 3° do artigo 58, o repasse financeiro de que trata o caput será reduzido na mesma proporção.
 
 ##### Seção III Da Execução do Orçamento
 
-**Art. 62.** A alocação dos créditos orçamentários deve ser feita diretamente na Unidade Orçamentária responsável pela execução das ações correspondentes, cando vedada a consignação de crédito a título de transferências para Unidades Orçamentárias do orçamento scal e da seguridade social.
+**Art. 62.** A alocação dos créditos orçamentários deve ser feita diretamente na Unidade Orçamentária responsável pela execução das ações correspondentes, ficando vedada a consignação de crédito a título de transferências para Unidades Orçamentárias do orçamento fiscal e da seguridade social.
 
 **§ 1°** O disposto no caput não se aplica à descentralização de créditos orçamentários para a execução de ações de responsabilidade da unidade descentralizadora.
 
 **§ 2°** Os recursos descentralizados devem ser utilizados, obrigatoriamente, na consecução do objeto previsto no programa de trabalho original.
 
-**§ 3°** A descentralização de créditos entre unidades orçamentárias depende de prévia formalização, por meio do termo de cooperação, rmado pelos dirigentes das unidades envolvidas.
+**§ 3°** A descentralização de créditos entre unidades orçamentárias depende de prévia formalização, por meio do termo de cooperação, firmado pelos dirigentes das unidades envolvidas.
 
 **§ 4°** A unidade gestora que recebe os recursos descentralizados não pode alterar qualquer elemento que compõe o programa de trabalho original.
 
@@ -933,11 +933,11 @@ Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 2
 
 **Art. 65.** Os projetos de Lei de Créditos Adicionais apresentados à Assembleia Legislativa do Estado devem obedecer à forma e aos detalhamentos estabelecidos na Lei Orçamentária Anual e no Quadro de Detalhamento da Despesa.
 
-**Art. 66.** O Poder Executivo ca autorizado a transpor, remanejar, transferir, total ou parcialmente; as dotações aprovadas na Lei Orçamentária Anual de 2023 e em seus Créditos Adicionais, mediante Decreto, em decorrência de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e IDUSO.
+**Art. 66.** O Poder Executivo fica autorizado a transpor, remanejar, transferir, total ou parcialmente; as dotações aprovadas na Lei Orçamentária Anual de 2023 e em seus Créditos Adicionais, mediante Decreto, em decorrência de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e IDUSO.
 
-**Parágrafo único.** A transposição, a transferência ou o remanejamento não poderá resultar em alteração dos valores das programações aprovadas na Lei Orçamentária de 2023, ou em Créditos Adicionais, podendo haver, excepcionalmente, adequação da classicação funcional e da estrutura programática.
+**Parágrafo único.** A transposição, a transferência ou o remanejamento não poderá resultar em alteração dos valores das programações aprovadas na Lei Orçamentária de 2023, ou em Créditos Adicionais, podendo haver, excepcionalmente, adequação da classificação funcional e da estrutura programática.
 
-**Art. 67.** O Projeto de Lei Orçamentária de 2023, e de Créditos Adicionais, bem como suas propostas de modicações serão detalhados e apresentados na forma desta Lei e em consonância com as disposições sobre a matéria orçamentária, contidas na Constituição Federal, na Constituição Estadual e no Plano Plurianual 2020/2023, observadas as normas da Lei n° 4.320, de 1964, da Lei Complementar n° 101, de 2000, além das emanadas pelo Poder Executivo de forma complementar.
+**Art. 67.** O Projeto de Lei Orçamentária de 2023, e de Créditos Adicionais, bem como suas propostas de modificações serão detalhados e apresentados na forma desta Lei e em consonância com as disposições sobre a matéria orçamentária, contidas na Constituição Federal, na Constituição Estadual e no Plano Plurianual 2020/2023, observadas as normas da Lei n° 4.320, de 1964, da Lei Complementar n° 101, de 2000, além das emanadas pelo Poder Executivo de forma complementar.
 
 **§ 1°** Os Créditos Adicionais encaminhados pelo Poder Executivo e aprovados pela Assembleia Legislativa serão considerados automaticamente abertos com a sanção e publicação da respectiva Lei, conforme artigo 42 da Lei n° 4.320, de 1964.
 
@@ -949,15 +949,15 @@ anexo com o detalhamento dos atributos qualitativos e quantitativos, especificad
 
 **Art. 68.** As Emendas individuais impositivas serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida, prevista no projeto de lei orçamentária anual encaminhado pelo Poder Executivo.
 
-**§ 1°** É obrigatória a execução orçamentária e nanceira das programações a que se refere o caput, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida.
+**§ 1°** É obrigatória a execução orçamentária e financeira das programações a que se refere o caput, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida.
 
 **§ 2°** Do total de recursos de que trata esse artigo, 50% (cinquenta por cento) serão destinados a ações e serviços públicos de saúde, em atendimento ao caput do artigo 136-A da Constituição Estadual.
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 24
 
-**§ 3°** O controle sobre a execução orçamentária e nanceira das programações do § 1° será feito pela SEPOG e SEFIN.
+**§ 3°** O controle sobre a execução orçamentária e financeira das programações do § 1° será feito pela SEPOG e SEFIN.
 
-**Art. 69.** As Emendas Parlamentares individuais constarão de Anexo especíco da Lei Orçamentária Anual, onde constará no mínimo:
+**Art. 69.** As Emendas Parlamentares individuais constarão de Anexo específico da Lei Orçamentária Anual, onde constará no mínimo:
 
 I - número da Emenda;
 
@@ -969,7 +969,7 @@ IV - beneficiário; e
 
 V - valor da Emenda.
 
-**Art. 70.** É obrigatória a execução orçamentária e nanceira da programação referente às
+**Art. 70.** É obrigatória a execução orçamentária e financeira da programação referente às
 
 Emendas Parlamentares aprovadas dispostas no Anexo da Lei Orçamentária Anual.
 
@@ -981,7 +981,7 @@ Emendas Parlamentares aprovadas dispostas no Anexo da Lei Orçamentária Anual.
 
 **Art. 71.** As Emendas de bancada serão aprovadas no limite de 0,5% (cinco décimos por cento) da receita corrente líquida prevista no projeto de lei orçamentária anual encaminhado pelo Poder Executivo.
 
-**Art. 72.** As Emendas Parlamentares de bancada constarão de Anexo especíco da Lei Orçamentária Anual, onde constará no mínimo:
+**Art. 72.** As Emendas Parlamentares de bancada constarão de Anexo específico da Lei Orçamentária Anual, onde constará no mínimo:
 
 I - número da Emenda;
 
@@ -993,7 +993,7 @@ IV - beneficiário; e
 
 V - valor da Emenda.
 
-**Art. 73.** É obrigatória a execução orçamentária e nanceira da programação referente às
+**Art. 73.** É obrigatória a execução orçamentária e financeira da programação referente às
 
 Emendas de bancada aprovadas, constantes no Anexo da Lei Orçamentária Anual.
 
@@ -1023,27 +1023,27 @@ VI - cópia da carta-consulta referente ao empréstimo ou instrumento similar, n
 
 **Parágrafo único.** Em caso de alterações em condições de leis já aprovadas, devem ser encaminhados apenas os documentos que fundamentem a referida alteração.
 
-**Art. 75.** O Poder Executivo poderá incluir na previsão das receitas recursos à conta de Operações de Crédito Interna e Externa, com a nalidade de manter o equilíbrio orçamentário/nanceiro do Estado, analisados os preceitos legais aplicáveis à matéria a ser contratada.
+**Art. 75.** O Poder Executivo poderá incluir na previsão das receitas recursos à conta de Operações de Crédito Interna e Externa, com a finalidade de manter o equilíbrio orçamentário/financeiro do Estado, analisados os preceitos legais aplicáveis à matéria a ser contratada.
 
 **Parágrafo único.** programação das despesas a serem custeadas com recursos de Operações de Crédito não poderá exceder o montante das despesas de capital fixadas no orçamento.
 
 #### CAPÍTULO XII DAS DISPOSIÇÕES FINAIS
 
-**Art. 76.** A SEPOG publicará em até 30 (trinta) dias após a publicação da Lei de Orçamento e com base nos limites nela xados, o Quadro de Detalhamento de Despesas - QDD, especicando por Projetos e Atividades e Elementos de Despesas.
+**Art. 76.** A SEPOG publicará em até 30 (trinta) dias após a publicação da Lei de Orçamento e com base nos limites nela fixados, o Quadro de Detalhamento de Despesas - QDD, especificando por Projetos e Atividades e Elementos de Despesas.
 
-**Art. 77.** Todas as receitas realizadas pelos Órgãos, Fundos e Entidades integrantes do Orçamento Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classicadas e contabilizadas no Sistema Integrado de Planejamento e Gestão Fiscal - SIGEF, ou outro que venha o substituir, no mês em que ocorrer o respectivo ingresso.
+**Art. 77.** Todas as receitas realizadas pelos Órgãos, Fundos e Entidades integrantes do Orçamento Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classificadas e contabilizadas no Sistema Integrado de Planejamento e Gestão Fiscal - SIGEF, ou outro que venha o substituir, no mês em que ocorrer o respectivo ingresso.
 
-**Art. 78.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suciente disponibilidade de Dotação Orçamentária.
+**Art. 78.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de Dotação Orçamentária.
 
-**Parágrafo único.** A Contabilidade Geral do Estado registrará os atos e fatos relativos à gestão orçamentária-nanceira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput.
+**Parágrafo único.** A Contabilidade Geral do Estado registrará os atos e fatos relativos à gestão orçamentária-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput.
 
-**Art. 79.** Para ns de apreciação da proposta orçamentária, do acompanhamento e da scalização orçamentária a que se refere o § 1° do artigo 135 da Constituição do Estado de Rondônia, será assegurado à Comissão responsável o acesso para consulta ao SIGEF.
+**Art. 79.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o § 1° do artigo 135 da Constituição do Estado de Rondônia, será assegurado à Comissão responsável o acesso para consulta ao SIGEF.
 
 **Parágrafo único.** Para efeito de lançamento das Emendas Parlamentares durante o processo de apreciação da proposta orçamentária, o Poder Executivo também disponibilizará à Comissão que trata o
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 26
 
-caput, o acesso para consulta ao Sistema de Planejamento Governamental – SIPLAG, ou outro que venha a substituí-lo, para ns de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
+caput, o acesso para consulta ao Sistema de Planejamento Governamental – SIPLAG, ou outro que venha a substituí-lo, para fins de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
 
 **Art. 80.** O Projeto da Lei Orçamentária para o exercício financeiro de 2023 poderá conter dispositivos autorizando os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas - TC e a Defensoria Pública do Estado - DPE a abrir Crédito Adicional Suplementar por anulação parcial ou total de despesa até o limite de 20% (vinte por cento) da Dotação Orçamentária do Órgão, na forma do artigo 43 da Lei Federal n° 4.320, de 1964.
 
@@ -1053,11 +1053,11 @@ caput, o acesso para consulta ao Sistema de Planejamento Governamental – SIPLA
 
 **§ 3°** Não incidirão no limite estabelecido no caput deste artigo e na abertura de crédito prevista no § 2°, os créditos orçamentários consignados para folha de pagamento e encargos patronais, os ajustes em nível de elemento de despesa, bem como os destinados às dotações para execução das despesas decorrentes de emendas parlamentares.
 
-**Art. 81.** As Entidades Privadas beneciadas com recursos públicos, a qualquer título, submeter-se-ão à scalização do Poder concedente, com a nalidade de vericar o cumprimento de metas e objetivos para os quais receberam os recursos.
+**Art. 81.** As Entidades Privadas beneficiadas com recursos públicos, a qualquer título, submeter-se-ão à fiscalização do Poder concedente, com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
 **Art. 82.** A alocação dos recursos na Lei Orçamentária Anual, em seus Créditos Adicionais e na respectiva execução, analisadas as demais diretrizes desta Lei e tendo em vista propiciar o controle de custos, o acompanhamento e a avaliação dos resultados das ações de Governo, será feita:
 
-I - por programa e ação orçamentária, com a identicação da classificação orçamentária da despesa pública; e
+I - por programa e ação orçamentária, com a identificação da classificação orçamentária da despesa pública; e
 
 II - diretamente na Unidade Orçamentária, a qual pertence a ação orçamentária correspondente.
 
@@ -1071,13 +1071,13 @@ I - contrariem a Constituição do Estado e a Lei Federal n°4.320 de 1964;
 
 II - destinem recursos do Tesouro Estadual para Empresas Estatais não dependentes; e
 
-III - alterem o orçamento nanceiramente, assim como o valor dos projetos ou das atividades previstas no Plano Plurianual, em observação ao artigo 165 da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03.
+III - alterem o orçamento financeiramente, assim como o valor dos projetos ou das atividades previstas no Plano Plurianual, em observação ao artigo 165 da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03.
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 27
 
 **Parágrafo único.** As proposições legislativas e respectivas emendas que, direta ou indiretamente, importem ou autorizem diminuição de receita ou aumento de despesa do Estado, deverão estar acompanhadas de estimativas desses impactos no exercício em que entrarem em vigor e nos dois subsequentes, conforme dispõe os artigos 14 e 16 da Lei Complementar n° 101, de 2000.
 
-**Art. 86.** São consideradas despesas irrelevantes, para ns do disposto no § 3° do artigo 16 da
+**Art. 86.** São consideradas despesas irrelevantes, para fins do disposto no § 3° do artigo 16 da
 
 Lei Complementar n° 101, de 2000, aquelas cujos valores não ultrapassem os limites constantes do artigo 75, incisos I e II da Lei 14.133 de 1° de abril de 2021.
 

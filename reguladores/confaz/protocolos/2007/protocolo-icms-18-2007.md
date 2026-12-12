@@ -27,7 +27,7 @@ baixado_em: 2026-11-23
 
 **Os Estados do Acre, Alagoas, Amapá, Ceará, Maranhão, Minas Gerais, Pará, Paraíba, Piauí, Rio Grande do Norte, Rondônia e Tocantins**
 
-, neste ato representados pelos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei no-5.172, de 25 de outubro de 1966, e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+, neste ato representados pelos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei no-5.172, de 25 de outubro de 1966, e no art. 9º da Lei Complementar nº  87, de 13 de setembro de 1996, resolvem celebrar o seguinte
 
 P R O T O C O L O
 

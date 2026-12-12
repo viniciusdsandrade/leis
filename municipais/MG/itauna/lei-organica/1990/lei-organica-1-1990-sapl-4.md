@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; LEI ORGÂNICA DO MUNIC�
 fonte: "https://sapl.itauna.mg.leg.br/norma/4"
 fonte_texto: "https://sapl.itauna.mg.leg.br/media/sapl/public/normajuridica/1990/4/lei_organica_atualizada_em_marco_de_2026.pdf"
 sha256_fonte: "3355f9be6968993cae895e777e0b929b40227d9559889496925ee0e91ce5de31"
-sha256_texto: "58ba6f7e5b8a8a9bc91c41af424e7616d2d3c75240f35c9871c509d7c527466c"
+sha256_texto: "165ecb90c0b48aa2c2e0b40e62ab37089624a15a9371463346e11b4789acc7bd"
 baixado_em: "2026-10-15"
 ---
 
@@ -569,7 +569,7 @@ Pág. 14
 
 **§ 2º** - A revisão de que trata o caput deste artigo é vedada aos detentores de mandato eletivo, bem como aos secretários municipais, no primeiro ano de mandato, exceto quando não tiver havido a fixação dos referidos subsídios no último ano da legislatura anterior, para vigorar na legislatura seguinte, nos termos do inciso VI do artigo 64 desta Lei Orgânica e incisos V e VI, do artigo 29 da Constituição Federal.
 
-**§ 3º** - Os projetos de lei que concedem a revisão geral anual para os servidores públicos ativos e inativos e para os agentes políticos deverão ser objetos de proposições distintos.  Art. 37 com redação dada pela Emenda à Lei Orgânica nº 01/2025.
+**§ 3º** - Os projetos de lei que concedem a revisão geral anual para os servidores públicos ativos e inativos e para os agentes políticos deverão ser objetos de proposições distintos. • Art. 37 com redação dada pela Emenda à Lei Orgânica nº 01/2025.
 
 **Art. 38** - A lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração dos servidores públicos, observados, como limites máximos, os valores percebidos como remuneração, em espécie, pelo Prefeito.
 

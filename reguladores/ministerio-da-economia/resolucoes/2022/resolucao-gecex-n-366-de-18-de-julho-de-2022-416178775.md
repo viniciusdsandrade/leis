@@ -197,19 +197,19 @@ O magnésio de forma geral é amplamente utilizado em diversas cadeias, tais com
 
 O magnésio em pó pode ser aplicado, mais especificamente, nos seguintes segmentos industriais:
 
- Dessulfuração - dessulfuração do ferro gusa, processo que consiste na redução do elevado teor de enxofre contido no ferro gusa utilizado na fabricação do aço;
+▪ Dessulfuração - dessulfuração do ferro gusa, processo que consiste na redução do elevado teor de enxofre contido no ferro gusa utilizado na fabricação do aço;
 
- Redutor de Metais - redução de metais como de zircônio, berílio, boro e urânio;
+▪ Redutor de Metais - redução de metais como de zircônio, berílio, boro e urânio;
 
- Químico - produção de compostos orgânicos;
+▪ Químico - produção de compostos orgânicos;
 
- Pirotecnia - Matéria-prima para produtos de artefatos pirotécnicos (fogos de artifício);
+▪ Pirotecnia - Matéria-prima para produtos de artefatos pirotécnicos (fogos de artifício);
 
- Defesa - fabricação de munições, explosivos, sinalizadores, bala traçante;
+▪ Defesa - fabricação de munições, explosivos, sinalizadores, bala traçante;
 
- Solda - fabricação de hastes de soldagem industriais; e
+▪ Solda - fabricação de hastes de soldagem industriais; e
 
- Refratários - fabricação de materiais refratários de alta resistência.
+▪ Refratários - fabricação de materiais refratários de alta resistência.
 
 Apesar do vasto campo de utilização, segundo a petição, a aplicação mais comum do magnésio em pó em todo o mundo é a dessulfuração do ferro gusa na produção do aço.
 

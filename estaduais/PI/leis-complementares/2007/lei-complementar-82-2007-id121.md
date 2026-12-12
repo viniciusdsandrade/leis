@@ -59,15 +59,15 @@ QUADRO DE PESSOAL EFETIVO DA FUNDAÇÃO CENTRO DE PESQUISAS ECONÔMICAS E SOCIAI
 
 GRUPO OCUPACIONAL/CARGO/ESPECIALIDADE QUANT HABILIDADE EXIGIDA
 
-I – GRUPO OCUPACIONAL OPERACIONAL – GOO  Cargo: Agente Operacional de Serviços  Especialidades:
+I – GRUPO OCUPACIONAL OPERACIONAL – GOO ➢ Cargo: Agente Operacional de Serviços ➢ Especialidades:
 
 1 – Auxiliar de Serviços Administrativo 05 1 Ensino Fundamental 2 – Motorista 05 2 Ensino Fundamental com Carteira Nacional de Habilitação
 
-II – GRUPO OCUPACIONAL TÉCNICO – GOT  Cargo: Agente Técnico de Serviços  Especialidades:
+II – GRUPO OCUPACIONAL TÉCNICO – GOT ➢ Cargo: Agente Técnico de Serviços ➢ Especialidades:
 
 1 – Técnico de Apoio Administrativo 02 - Ensino Médio 2 – Técnico em Pesquisa e Estatística 34 - Ensino Médio 3 – Técnico de Tecnologia da Informação 04 - Ensino Médio 4 – Técnico de Administração e Contabilidade 03 - Ensino Médio
 
-III – GRUPO OCUPACIONAL SUPEIOR – GOS  Cargo: Agente Superior de Serviços  Especialidades:
+III – GRUPO OCUPACIONAL SUPEIOR – GOS ➢ Cargo: Agente Superior de Serviços ➢ Especialidades:
 
 1 – Administrador 02 - Curso Sup. em Administração 2 – Analista de Informática 02 - Curso Sup. em Informática 3 – Antropólogo 02 - Curso Sup. em Antropologia 4 – Assistente Social 05 - Curso Sup. em Comunicação Social 5 – Bibliotecário 02 - Curso Sup. em Biblioteconomia 6 – Contador 02 - Curso Sup. em Ciências Contábeis 7 – Demógrafo 05 - Curso Sup. em Demografia 8 – Economista 20 - Curso Sup. em Ciências Econômicas 9 – Estatístico 04 - Curso Sup. em Estatística 10 – Geógrafo 03 - Curso Sup. em L. Plena em Geografia 11 – Historiador 02 - Curso Sup. L. Plena em História 12 – Letras 02 - Curso Sup. L. Plena em Letras/Português 13 – Pedagogo 02 - Curso Sup. em Pedagogia 14 – Sociólogo 05 - Curso Sup. em Sociologia 15 – Turismólogo 02 - Curso Sup. em Turismo
 

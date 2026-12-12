@@ -1778,7 +1778,7 @@ de cargo efetivo e estável, ou, a critério da autoridade competente, considera
 ser apurado, à comissão de três servidores efetivos e estáveis, podendo estes serem
 dispensados de suas atribuições normais até a apresentação do relatório.
 
-§ 1 - O sindicante ou a comissão efetuará, de forma sumária, as
+§ 1° - O sindicante ou a comissão efetuará, de forma sumária, as
 diligências necessárias ao esclarecimento da ocorrência e indicação do responsável,
 apresentando, no prazo máximo de trinta dias, relatório a respeito.
 
@@ -1814,7 +1814,7 @@ Art. 162 - A sindicância disciplinar será cometida a comissão de três
 servidores efetivos e estáveis, podendo estes serem dispensados de duas atribuições
 normais até a apresentação do relatório.
 
-§ 1 - A comissão efetuará, simplificadamente, as diligências necessárias
+§ 1° - A comissão efetuará, simplificadamente, as diligências necessárias
 ao esclarecimento dos fatos, apresentando, no prazo de trinta dias, relatório a respeito,
 podendo, o prazo, ser prorrogado por mais trinta dias, por solicitação da comissão
 processante, com justificação do motivo.
@@ -1850,7 +1850,7 @@ em prazo certo, não superior a dez dias úteis.
 § 2º - De posse do novo relatório e elementos complementares, a
 autoridade decidirá no prazo e nos termos deste artigo.
 
-§ 3 - Aplicam-se supletivamente, no que couber, as normas previstas
+§ 3° - Aplicam-se supletivamente, no que couber, as normas previstas
 nesta lei para o processo administrativo disciplinar.
 
 SEÇÃO V

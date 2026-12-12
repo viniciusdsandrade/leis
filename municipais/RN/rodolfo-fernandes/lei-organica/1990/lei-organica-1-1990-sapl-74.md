@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.rodolfofernandes.rn.leg.br/norma/74"
 fonte_texto: "https://sapl.rodolfofernandes.rn.leg.br/media/sapl/public/normajuridica/1990/74/lei_organica_de_rodolfo_fernandes_-_rn.pdf"
 sha256_fonte: "319d3f4ba8657c9cd600a68305e8defa774be603f83ae3a96bd4bd21d79d499c"
-sha256_texto: "229db15d330563ddc46e7d9fccf5f36ceac133e5e2f4fd038a96dc30fb30c076"
+sha256_texto: "ae12c6097bc85471b1ef08da3c0cc021a586a171a534eec06aacc57e0bc1db9d"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,15 +21,15 @@ ASSEMBLEIA MUNICIPAL CONSTITUINTE
 
 MESA DIRETORA:
 
- Ivan Brasil de Araújo – Presidente  Francisco Freitas Cavalcante – Vice-Presidente  Francisco Gomes de França – Relator  José Honório Cavalcante – Secretário
+• Ivan Brasil de Araújo – Presidente • Francisco Freitas Cavalcante – Vice-Presidente • Francisco Gomes de França – Relator • José Honório Cavalcante – Secretário
 
 COMISSÃO DE ORGANIZAÇÃO DOS PODERES E ADMINISTRAÇÃO PÚBLICA MUNICIPAL:
 
- José Honório Cavalcante – Relator  José Monteiro Martins  Francisco Gomes de Oliveira
+• José Honório Cavalcante – Relator • José Monteiro Martins • Francisco Gomes de Oliveira
 
 COMISSÃO DE ORDEM ECONÔMICA E SOCIAL:
 
- Francisca Vasconcelos de Souza Morais  Antônio Reinaldo Neto  Benigno Ferreira Leal
+• Francisca Vasconcelos de Souza Morais • Antônio Reinaldo Neto • Benigno Ferreira Leal
 
 Assembleia Municipal Constituinte, 31 de março de 1990
 

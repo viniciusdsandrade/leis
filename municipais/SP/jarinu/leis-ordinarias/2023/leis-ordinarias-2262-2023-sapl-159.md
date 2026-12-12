@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/159"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2023/159/lo_2262_2023.pdf"
 sha256_fonte: "cf2f2671af521d15786541d65c47195e1560d7834d5f5be4c9a361adddb27b0a"
-sha256_texto: "b20ebb7f4f377ffcea51ea99df9e5dfb83200ae25aeee8acd9b82f651ffe209c"
+sha256_texto: "e548a7c468e8cc2c2d039b13e4de898e0e658717cec4ba75b4988bffaa44a5da"
 baixado_em: "2026-11-17"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 2262 DE 08 DE DEZEMBRO DE 2023
 
 “Revoga a Lei nº 2.125/2021, que autoriza o Poder Executivo Municipal a conceder subsídio mensal aos serviços públicos de transporte coletivo municipal de Passageiro urbano e rural”.
 
- DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
+  DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
 **Art. 1°.** Fica revogada, na sua totalidade a Lei 2.125 de 25 de agosto de 2021, surtindo seus efeitos até 30 de novembro de 2023.
 

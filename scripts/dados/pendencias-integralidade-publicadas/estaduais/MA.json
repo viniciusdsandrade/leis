@@ -206,6 +206,20 @@
         "regra": "epígrafe com outro número e texto idêntico ao do arquivo daquele número",
         "detectado_por": "scripts/estados/ma.py --datas em 2026-12-03"
       }
+    },
+    {
+      "path": "estaduais/MA/leis-ordinarias/2014/lei-10043-2014.md",
+      "sha256_md": "37a5e01c2ee524eec95ae032a8b75444426830c80dd5a67d174364853e446fb8",
+      "estado": "texto_ilegivel_na_transcricao",
+      "motivo": "No quadro da rede municipal, as células sem valor trazem um símbolo que o PDF da fonte codifica como U+F0FF, sem dizer que desenho é (1.528 vezes). As somas das linhas conferem sem elas.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10043",
+        "regra": "scripts/auditar.py: texto ilegível (caractere de uso privado) no documento publicado",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "caracteres_de_uso_privado": 1528
+        }
+      }
     }
   ]
 }

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6892"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6892/6892_texto_integral.pdf"
 sha256_fonte: "84d72674a57c757d04bf9b44b6069aff5762fa5a78d05d1a53cc6ccc6bc34f6e"
-sha256_texto: "1881e97d1f7ac3740c0a1e69fbd514e50b6b611ebf70efbe22be33d9694954c2"
+sha256_texto: "c5256e182a6376ce060aeedc1b960cfa28d7be3f2271e6831736f94bb9e97353"
 baixado_em: "2026-10-30"
 ---
 
@@ -397,9 +397,9 @@ ANEXO – IX
 
 QUADRO DE CARREIRA FAMÍLIA OCUPACIONAL DE APOIO AS ÁREAS EDUCACIONAL E SOCIAL
 
-CP  Inspetor de Alunos  CI (Alteração para outros cargos) (Ingresso)
+CP → Inspetor de Alunos → CI (Alteração para outros cargos) (Ingresso)
 
-CI  Monitor Infanto Juvenil I (Ingresso) CI Monitor Infanto Juvenil II
+CI → Monitor Infanto Juvenil I (Ingresso) CI Monitor Infanto Juvenil II
 
 CI Administrador de Centro Infantil
 

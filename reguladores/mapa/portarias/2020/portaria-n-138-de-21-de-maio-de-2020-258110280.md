@@ -57,9 +57,9 @@ As simulações do balanço hídrico foram realizadas para períodos decendiais.
 
 Foram adotados os seguintes critérios para o cultivo do girassol em condições de baixo risco climático:
 
-\- ISNA  0,55;
+\- ISNA ≥ 0,55;
 
-\- temperatura média anual entre  19ºC;
+\- temperatura média anual entre ≥ 19ºC;
 
 Foram indicados ao plantio os municípios que apresentaram, pelo menos, 20% de seu território dentro dos critérios adotados.
 

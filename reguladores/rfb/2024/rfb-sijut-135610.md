@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135610
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "135610"
-sha256_texto: "6f9387218829bcfb87367804cd73f20a4d9b1b30ea1796b3e4c39a274f14f8a0"
+sha256_texto: "88035589549658fa9d92819fdec13f1442ed4083eafce1bf29db82917d7c8847"
 baixado_em: "2026-10-16"
 ---
 # Instrução Normativa RFB nº 2171, de 2 de janeiro de 2024
@@ -609,7 +609,7 @@ Coletânea dos Pareceres de Classificação
 
 Fl. 40 - Anexo Único da Instrução Normativa da RFB, nº 2.171, de 2 de janeiro de 2024.
 
-2506.10 1. Quartzo, obtido por trituramento da alasquita. Este mineral é submetido, sem alteração de sua estrutura de -quartzo, a separação mecânica, a tratamento por ácido para eliminar as impurezas e a tratamento térmico destinado a suprimir a umidade residual remanescente após a lavagem e enxaguamento do produto com água.
+2506.10 1. Quartzo, obtido por trituramento da alasquita. Este mineral é submetido, sem alteração de sua estrutura de α-quartzo, a separação mecânica, a tratamento por ácido para eliminar as impurezas e a tratamento térmico destinado a suprimir a umidade residual remanescente após a lavagem e enxaguamento do produto com água.
 
 2523.90 1. Cimentos hidráulicos que consistem em cimento Portland misturado com mais de 5 %, em peso, de outros materiais cimenteiros, tais como pozolana, cinza volante ou calcário.
 
@@ -781,7 +781,7 @@ Ver também o Parecer 2936.29/1.
 
 ou num dos resíduos de lisina na posição 31, 121 ou 134. A massa molecular da parte peguilada pode ser indicada na denominação do produto (DCI) pela adição de um número, por exemplo: peginterferon alfa-2b (12 KD). Este produto é um imunomodulador utilizado em medicina para tratar hepatite C crônica. Aplicação das RGI 1 e 6 (Nota de subposições 1 a) do Capítulo 30).
 
-4. Pegfilgrastim (DCI) (N-(3-hidroxipropil)metionil, fator de estímulo de colônia humana, 1-éter com α-metil- -hidroxipoli(oxietileno)), uma forma de filgrastim (DCI) (um fator de crescimento granulocitário) humano (G-CSF)) de ação prolongada, obtido por fixação covalente de uma única molécula de polietilenoglicol de 20 kDalton sobre o radical metionil N terminal da cadeia peptídica do filgrastim por uma reação denominada aminação redutiva. O pegfilgrastim, tal como o filgrastim, pertence a uma categoria de substâncias que regulam a proliferação e a maturação dos neutrófilos na medula óssea, ajudando desse modo a restabelecer a eficácia do sistema imunológico contra as infecções bacterianas nos casos de neutropenia. Aplicação das RGI 1 e 6 (Nota de subposições 1 a) do Capítulo 30).
+4. Pegfilgrastim (DCI) (N-(3-hidroxipropil)metionil, fator de estímulo de colônia humana, 1-éter com α-metil- ω-hidroxipoli(oxietileno)), uma forma de filgrastim (DCI) (um fator de crescimento granulocitário) humano (G-CSF)) de ação prolongada, obtido por fixação covalente de uma única molécula de polietilenoglicol de 20 kDalton sobre o radical metionil N terminal da cadeia peptídica do filgrastim por uma reação denominada aminação redutiva. O pegfilgrastim, tal como o filgrastim, pertence a uma categoria de substâncias que regulam a proliferação e a maturação dos neutrófilos na medula óssea, ajudando desse modo a restabelecer a eficácia do sistema imunológico contra as infecções bacterianas nos casos de neutropenia. Aplicação das RGI 1 e 6 (Nota de subposições 1 a) do Capítulo 30).
 
 3002.49 1. Produtos à base de culturas de lactobacilos, apresentados a granel, contendo, como excipiente ou suporte, seja carbonato de cálcio e lactose, seja amido e lactose, seja sacarose e polissacarídeos. Estes produtos são utilizados na fabricação de medicamentos ou como aditivo na alimentação de animais para favorecer a digestão e tratar distúrbios intestinais.
 
@@ -2623,15 +2623,15 @@ Fl. 224 - Anexo Único da Instrução Normativa da RFB, nº 2.171, de 2 de janei
 
 8528.52 (continuação) 3. Monitor a cores constituído por um dispositivo de visualização de cristais líquidos de matriz ativa e transistores de camada fina (TFT LCD) de 19 polegadas (48,3 cm), combinado no mesmo invólucro com circuitos de comando, dois conectores USB (Universal Serial Bus) de entrada de sinal, um conector USB de saída de sinal, um conector DVI-D (Digital Visual Interface - apenas para sinais digitais), um conector VGA (Vídeo Graphics Array) e painel de comando frontal (Menu, Menos/Auto, Mais/Entrada, Alimentação). O monitor tem as seguintes características básicas: – Resolução (máx): 1.280 x 1.024 (60 Hz) pixels (entradas analógicas e digitais), distância entre pixels: 0,294 mm; – luminosidade: 250 cd/m2 – relação de contraste de imagem: 1.000:1; – frequência horizontal: 24 - 83 kHz; – frequência de atualização vertical: 50 - 75 Hz.
 
- Conector de energia CA
+❶ Conector de energia CA
 
 Fl. 225 - Anexo Único da Instrução Normativa da RFB, nº 2.171, de 2 de janeiro de 2024.
 
- Conectores USB de entrada de sinal  Conector USB de saída de sinal  Conector DVI-D  Conector VGA
+❷ Conectores USB de entrada de sinal ❸ Conector USB de saída de sinal ❹ Conector DVI-D ❺ Conector VGA
 
 8528.52 (continuação) 4. Monitor a cores constituído por um dispositivo de visualização de cristais líquidos de matriz ativa e transistores de camada fina (TFT LCD) de 20,1 polegadas (51 cm), combinado no mesmo invólucro com circuitos de comando, um conector USB (Universal Serial Bus) de saída de sinal, quatro conectores USB de entrada de sinal, dois conectores DVI-I (Digital Visual Interface - para sinais digitais e analógicos), um conector VGA (Vídeo Graphics Array) e painel de comando frontal (Menu, Menos/Auto, Mais, seleção de entrada, Alimentação). O monitor tem as seguintes características básicas: – Resolução (máx): 1.600 x 1.200 (75 Hz) pixels (entradas analógicas e digitais), distância entre pixels: 0,258 mm; – luminosidade: 300 cd/m2 – relação de contraste de imagem: 1.000:1; – frequência horizontal: 30 - 94 kHz; – frequência de atualização vertical: 48 - 85 Hz. Aplicação das RGI 1 e 6
 
- Dispositivo de fechamento do cabo  Interruptor geral  Conector de energia CA  Conectores DVI-I  Conectores USB de saída de sinal  Conectores USB de entrada de sinal  Conector USB aval (painel lateral)
+❶ Dispositivo de fechamento do cabo ❷ Interruptor geral ❸ Conector de energia CA ❹ Conectores DVI-I ❺ Conectores USB de saída de sinal ❻ Conectores USB de entrada de sinal ❼ Conector USB aval (painel lateral)
 
 8528.52 (continuação)
 
@@ -3035,7 +3035,7 @@ Fl. 268 - Anexo Único da Instrução Normativa da RFB, nº 2.171, de 2 de janei
 
 9006.30 1. Câmera fotográfica apresentada separadamente, própria para ser montada em aparelho de raios X para exame dos pacientes. Constitui-se por três elementos principais: um tubo com tela fluorográfica (radiográfica), uma lente objetiva e um mecanismo bobinador de fita (tape drive). Uma imagem radiográfica dos órgãos do paciente aparece na tela fluorescente e é gravada em um filme fotográfico. Aplicação das RGI (Nota 3 do Capítulo 90) e 6.
 
- Mecanismo bobinador de fita (tape drive)  Lente de objetiva  Tubo com tela fluorográfica (radiográfica).
+❶ Mecanismo bobinador de fita (tape drive) ❷ Lente de objetiva ❸ Tubo com tela fluorográfica (radiográfica).
 
 9006.59 1. Aparelho fototraçador a laser destinado a criar sobre filme ou película fotossensível, a partir de imagens digitais, uma imagem latente de um circuito impresso (que é em seguida empregada na fabricação de circuitos impressos) por meio de um raio laser. Para reproduzir uma imagem, esta é transformada em dados “varridos” por uma máquina automática para processamento de dados ou por um processador de imagens por varredura. Uma vez transformados em dados “varridos”, os dados são divididos em milhões de elementos de imagens dispostos ao longo de uma série de linhas adjacentes regulares, que são totalmente expostos sobre um filme
 

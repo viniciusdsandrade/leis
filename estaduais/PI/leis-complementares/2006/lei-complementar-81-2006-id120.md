@@ -59,15 +59,15 @@ ANEXO ÚNICO QUADRO DE QUADRO DE PESSOAL PESSOAL EFETIVO EFETIVO DA DA FUNDAÇÃ
 
 GRUPOOCUPACIONAL/CARGO/ESPECIALIDADE GRUPO OCUPACIONAL/CARGO/ESPECIALIDADE QUANT QUANT HABILIDADE EXIGIDA HABILIDADE
 
-II––GRUPO GRUPOOCUPACIONAL OCUPACIONALOPERACIONAL OPERACIONAL –– GOO GOO  Cargo: Cargo:Agente AgenteOperacional Operacionalde de Serviços Serviços  Especialidades: Especialidades:
+II––GRUPO GRUPOOCUPACIONAL OCUPACIONALOPERACIONAL OPERACIONAL –– GOO GOO ➢➢ Cargo: Cargo:Agente AgenteOperacional Operacionalde de Serviços Serviços ➢➢ Especialidades: Especialidades:
 
 11––Agente Agentede deManutenção ManutençãoEspecializada Especializada 02 02 Ensino Fundamental Ensino 22––Auxiliar AuxiliardedeServiços Serviçosde devigilância vigilância 23 23 Ensino Fundamental Ensino 33––Auxiliar AuxiliardedeServiços ServiçosGerais Gerais 16 16 Ensino Fundamental Ensino 44––Auxiliar AuxiliardedeServiços ServiçosAdministrativo Administrativo 18 18 Ensino Fundamental Ensino 55––Auxiliar AuxiliardedeProdução ProduçãoArtística Artística ee Cultural Cultural 34 34 Ensino Fundamental Ensino 44––Motorista Motorista 24 24 Ensino Fundamental com Carteira Ensino Nacional de Habilitação Nacional
 
-IIII––GRUPO GRUPOOCUPACIONAL OCUPACIONALTÉCNICOTÉCNICO –– GOT GOT  Cargo: Cargo:Agente AgenteTécnico Técnicode deServiços Serviços  Especialidades: Especialidades:
+IIII––GRUPO GRUPOOCUPACIONAL OCUPACIONALTÉCNICOTÉCNICO –– GOT GOT ➢➢ Cargo: Cargo:Agente AgenteTécnico Técnicode deServiços Serviços ➢➢ Especialidades: Especialidades:
 
 11––Técnico Técnicode deApoio ApoioAdministrativo Administrativo 35 35 Ensino Médio Ensino 22––Técnico Técnicode deComunicação ComunicaçãoeeProdução Produção Cultural Cultural 155 155 Ensino Médio Ensino 33––Técnico Técnicode deManutenção ManutençãoeeProjeto Projeto 03 03 Ensino Médio Ensino 44––Técnico Técnicoda daTecnologia Tecnologiada daInformação Informação 05 05 Ensino Médio Ensino 55––Técnico Técnicode deAdministração AdministraçãoeeContabilidade Contabilidade 02 02 Ensino Ensino Médio, com curso específico na área de Administração específico ou Contabilidade ou Contabilidade
 
-III––GRUPO III GRUPOOCUPACIONAL OCUPACIONALSUPERIOR SUPERIOR –– GOS GOS  Cargo: Cargo:Agente AgenteSuperior Superiorde deServiços Serviços  Especialidades: Especialidades:
+III––GRUPO III GRUPOOCUPACIONAL OCUPACIONALSUPERIOR SUPERIOR –– GOS GOS ➢➢ Cargo: Cargo:Agente AgenteSuperior Superiorde deServiços Serviços ➢➢ Especialidades: Especialidades:
 
 11––Administrador Administrador 02 02 Curso Sup. de Administração Curso 22––Comunicador Comunicador Social Social 78 78 Curso Sup. em Com. Social Curso 33––Contador Contador 02 02 Curso Sup. em Ciências Contábeis Curso
 

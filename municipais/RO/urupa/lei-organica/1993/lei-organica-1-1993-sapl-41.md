@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.urupa.ro.leg.br/norma/41"
 fonte_texto: "https://sapl.urupa.ro.leg.br/media/sapl/public/normajuridica/1993/41/lei_organica_municipio_urupa.pdf"
 sha256_fonte: "8eefc4b3799464420001fd98e4710f301484050f54b2f3b7bc1d22fa3139a87f"
-sha256_texto: "b7127bcd7221f70e8913d1af2de80311c1fe2fb79996239c379e0eeee5b94b06"
+sha256_texto: "ffe819bdf682df029d40c266722c3fb555c3ba36215d940b7ab43785a57e2815"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,9 +29,9 @@ Lei Orgânica do Município de Urupá
 
 ### TÍTULO III – DO GOVERNO MUNICIPAL
 
- CAPÍTULO I – DOS PODERES MUNICIPAIS ................................................. 03
+• CAPÍTULO I – DOS PODERES MUNICIPAIS ................................................. 03
 
- CAPÍTULO II – DO PODER LEGISLATIVO
+• CAPÍTULO II – DO PODER LEGISLATIVO
 
 ##### SEÇÃO I – DA CÂMARA MUNICIPAL ............................................................ 04
 
@@ -61,7 +61,7 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO IX – DAS LEIS ....................................................................................... 16
 
- CAPÍTULO III – DO PODER EXECUTIVO
+• CAPÍTULO III – DO PODER EXECUTIVO
 
 ##### SEÇÃO I – DO PREFEITO E VICE – PREFEITO ............................................. 19
 
@@ -73,15 +73,15 @@ Lei Orgânica do Município de Urupá
 
 ### TÍTULO IV – DA ADMINISTRAÇÃO MUNICIPAL
 
- CAPÍTULO I – DISPOSIÇÕES GERAIS ........................................................... 24
+• CAPÍTULO I – DISPOSIÇÕES GERAIS ........................................................... 24
 
- CAPÍTULO II – DOS ATOS MUNICIPAIS ...................................................... 26
+• CAPÍTULO II – DOS ATOS MUNICIPAIS ...................................................... 26
 
- CAPÍTULO III – DOS ATRIBUTOS MUNICIPAIS ......................................... 28
+• CAPÍTULO III – DOS ATRIBUTOS MUNICIPAIS ......................................... 28
 
- CAPÍTULO IV – DOS PREÇOS PÚBLICOS .................................................... 29
+• CAPÍTULO IV – DOS PREÇOS PÚBLICOS .................................................... 29
 
- CAPÍTULO V – DOS ORÇAMENTOS
+• CAPÍTULO V – DOS ORÇAMENTOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 29
 
@@ -101,19 +101,19 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO VIII – DO CONTROLE INTERNO INTEGRADO .............................. 36
 
- CAPÍTULO VI – DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS ....... 37
+• CAPÍTULO VI – DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS ....... 37
 
- CAPÍTULO VII – DOS DISTRITOS
+• CAPÍTULO VII – DOS DISTRITOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 39
 
- CAPÍTULO VIII – DO PLANEJAMENTO MUNICIPAL
+• CAPÍTULO VIII – DO PLANEJAMENTO MUNICIPAL
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 39
 
 ##### SEÇÃO II – DA COOPERAÇÃO DAS ASSOCIAÇÕES NO PLANEJAMENTO MUNICIPAL ......................................................................... 41
 
- CAPÍTULO IX – DAS POLÍTICAS MUNICIPAIS
+• CAPÍTULO IX – DAS POLÍTICAS MUNICIPAIS
 
 ##### SEÇÃO I – DA POLÍTICA DA SAÚDE ............................................................................ 41
 
@@ -129,7 +129,7 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO VII – DA POLÍTICA DE DESENVOLVIMENTO AGROPECUÁRIO ............. 53
 
- CAPÍTULO X – DOS CONSELHOS
+• CAPÍTULO X – DOS CONSELHOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 55
 

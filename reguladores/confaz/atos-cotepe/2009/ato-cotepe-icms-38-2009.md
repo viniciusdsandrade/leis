@@ -645,9 +645,9 @@ f) Um registro "Registro Pai" pode ocorrer mais de uma vez no arquivo e traz a i
 
 g) Um registro dependente ("Registro Filho") detalha o registro principal e traz a indicação:
 
- "Ocorrência - 1:1", significando que somente deverá haver um único registro Filho para o respectivo registro Pai;
+▪ "Ocorrência - 1:1", significando que somente deverá haver um único registro Filho para o respectivo registro Pai;
 
- "Ocorrência - 1:N" significa que poderá haver vários registros Filhos para o respectivo registro Pai.
+▪ "Ocorrência - 1:N" significa que poderá haver vários registros Filhos para o respectivo registro Pai.
 
 h) A geração do arquivo requer a existência de pelo menos um "Registro Pai" quando houver um "Registro Filho".
 

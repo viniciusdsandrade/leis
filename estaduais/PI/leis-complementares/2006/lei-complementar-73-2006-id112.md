@@ -65,15 +65,15 @@ QUADRO DE PESSOAL EFETIVO DA COORDENADORIA DE COMUNICAÇÃO DO ESTADO DO PIAUÍ 
 
 GRUPO OCUPACIONAL/ QUANT. HABILIDADES EXIGIDA CARGO/ESPECIALIDADE
 
-I - GRUPO OCUPACIONAL OPERACIONAL – GOO  Cargo: Agente Operacional de Serviços  Especialidades:
+I - GRUPO OCUPACIONAL OPERACIONAL – GOO ➢ Cargo: Agente Operacional de Serviços ➢ Especialidades:
 
 1 – Auxiliar de Serviço de Vigilância 03 Ensino Fundamental 2 – Auxiliar de Serviços Gerais 04 Ensino Fundamental 3 – Auxiliar de Serviços Administrativo 03 Ensino Fundamental 4 – Motorista 09 Ensino Fundamental com Carteira Nacional de Habilitação
 
-II – GRUPO OCUPACIONAL TÉCNICO – GOT  Agente: Técnico de Serviços  Especialidades:
+II – GRUPO OCUPACIONAL TÉCNICO – GOT ➢ Agente: Técnico de Serviços ➢ Especialidades:
 
 1 – Técnico de Apoio Administrativo 14 Ensino Médio 2 – Técnico de Comunicação e Produção 30 Ensino Médio Cultural 3 – Técnico de Pesquisa e Estatística 02 Ensino Médio 4 – Técnico de Tecnologia da Informação 02 Ensino Médio 5 – Técnico de Administração e Contabilidade 03 Ensino Médio
 
-III – GRUPO OPERACIONAL SUPERIOR – GOS  Cargo: Agente Superior de Serviços  Especialidades:
+III – GRUPO OPERACIONAL SUPERIOR – GOS ➢ Cargo: Agente Superior de Serviços ➢ Especialidades:
 
 1 – Administrador 02 Curso Sup. de Administração 2 – Analista de Informática 02 Curso Sup. de Informática 3 – Bibliotecário 02 Curso Sup. em Biblioteconomia 4 – Comunicador Social 20 Curso Sup. em Com. Social 5 – Contador 02 Curso Sup. em Ciências Contábeis
 

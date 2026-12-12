@@ -86,7 +86,7 @@ DO RESTABELECIMENTO DO REGISTRO
 
 **Art. 13.** Fica instituído o Cadastro Paulista de Inadimplência Médica, de caráter público, destinado a listar empresas penalizadas por atraso de honorários na forma desta Resolução.
 
-**Art. 14.** Cópias integrais das decisões que confirmarem as sanções impostas nos incisos I e II do Art.4 desta resolução após o trânsito em julgado, serão remetidas através de Ofício à Receita Federal, Ministério Público do Trabalho, Ministério Público Estadual, Tribunal de Contas do Estado de São Paulo e Vigilância Sanitária Municipal, Secretarias Estadual e Municipais de Saúde para apuração de responsabilidades e providências.
+**Art. 14.** Cópias integrais das decisões que confirmarem as sanções impostas nos incisos I e II do Art.4° desta resolução após o trânsito em julgado, serão remetidas através de Ofício à Receita Federal, Ministério Público do Trabalho, Ministério Público Estadual, Tribunal de Contas do Estado de São Paulo e Vigilância Sanitária Municipal, Secretarias Estadual e Municipais de Saúde para apuração de responsabilidades e providências.
 
 #### CAPÍTULO VII — DISPOSIÇÃO FINAL
 

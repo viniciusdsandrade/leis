@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150714
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150714/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150714"
-sha256_texto: "8e76e3c93286e2fcd336c0ca2d4bbe2271553cf49a7322d49cbd5f25a29f236e"
+sha256_texto: "f24e32b7c3d50391a0f317efbbb0e396c7d88c5b19c4fbd8b23258b45f1296cc"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98127, de 15 de abril de 2026
@@ -41,7 +41,7 @@ W, medindo 59,6 cm de largura, 60,5 cm de profundidade e 59,5 cm de altura. Disp
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

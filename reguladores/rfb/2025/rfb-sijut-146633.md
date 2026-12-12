@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146633
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146633/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146633"
-sha256_texto: "a3286f6570fd1f9fdb723bf33820fe83890102d059da034369ab086aa9b0cc8a"
+sha256_texto: "9e5f0b0c27bf6c0e7b6571e601e6e6effcdeebf90def92b8461ac1ef65526304"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98291, de 17 de setembro de 2025
@@ -66,7 +66,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 5.2.14 ESPECTROFOTOMETRIA NO ULTRAVIOLETA, VISÍVEL E INFRAVERMELHO As técnicas espectrofotométricas são fundamentadas na absorção da energia eletromagnética por moléculas, o que depende tanto da concentração quanto de suas estruturas químicas. De acordo com o intervalo de frequência da energia eletromagnética aplicada, a espectrofotometria de absorção pode ser dividida em ultravioleta (UV), visível (VIS) e infravermelho (IV), podendo ser utilizada como técnica de identificação e quantificação de substâncias. RADIAÇÃO ELETROMAGNÉTICA A radiação eletromagnética é uma forma de energia de propagação ondulatória e, geralmente, pode ser subdividida em regiões de comprimento de onda característico. Também pode ser considerada como um fluxo de partículas denominadas fótons (ou quanta). Cada fóton contém determinada energia cuja magnitude é proporcional à frequência e inversamente proporcional ao comprimento de onda. O comprimento de
 
-onda () consiste na distância entre o ponto máximo de duas ondas adjacentes, e é, geralmente, especificado em nanômetros, nm (10-9 m), e em alguns casos em micrômetros, µm (10-6 m). No caso do IV, a radiação eletromagnética pode ser descrita em termos de número de onda e expressa em cm-1. As faixas de comprimento de onda de energia eletromagnética de interesse para a espectrofotometria são as descritas na Tabela 1.
+onda (λ) consiste na distância entre o ponto máximo de duas ondas adjacentes, e é, geralmente, especificado em nanômetros, nm (10-9 m), e em alguns casos em micrômetros, µm (10-6 m). No caso do IV, a radiação eletromagnética pode ser descrita em termos de número de onda e expressa em cm-1. As faixas de comprimento de onda de energia eletromagnética de interesse para a espectrofotometria são as descritas na Tabela 1.
 
 12. O aparelho em questão suporta diversas fontes de luz, com comprimentos de onda que variam entre 390 e 2.940 nm. Ou seja, trata-se de um equipamento que emite raios visíveis e infravermelhos, atendendo aos textos das subposições de primeiro nível 9018.20 (“Aparelhos de raios ultravioleta ou infravermelhos”) e 9018.90 (“Outros instrumentos e aparelhos”). Recorre-se então à Nota 3 da Seção XVI em combinação com a Nota 3 do Capítulo 90, que assim estabelecem:
 

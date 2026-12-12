@@ -207,11 +207,11 @@ IX - se houver relação de dependência econômica, financeira ou tecnológica 
 
 42\. A Hubei Xingfa Chemicals Group Co. Ltd (doravante XFCG) solicitou o enquadramento das seguintes empresas para serem tratadas como um único produtor ou exportador, nos termos do § 10 do art. 14 e do § 9º do art. 28 do Decreto no8.058, de 2013:
 
- Hubei Xingfa Phosphorus Chemical Research Institute Co., Ltd ("XFPC");
+• Hubei Xingfa Phosphorus Chemical Research Institute Co., Ltd ("XFPC");
 
- Xing Fa (Hong Kong) Imp. & Exp. Limited ("XFHK"); e
+• Xing Fa (Hong Kong) Imp. & Exp. Limited ("XFHK"); e
 
- Xingfa Europe Gmbh ("XFEU").
+• Xingfa Europe Gmbh ("XFEU").
 
 43\. O relacionamento foi atestado por meio de documentos comprobatórios e foi considerado nos cálculos apresentados nos itens 5.2.1.2 e 8.3.2.3 deste documento. O conjunto das referidas empresas será doravante denominado grupo Xingfa.
 
@@ -278,15 +278,15 @@ IX - se houver relação de dependência econômica, financeira ou tecnológica 
 
 59\. O pirofosfato ácido de sódio é classificado no*Chemical Abstract Service*- CAS sob o no7758-16-9 e no*International Numbering System*- INS sob o no450i. Seu número de registro no Ministério da Saúde é 6.2198.0035 e seu grau alimentício é estabelecido pelo*Food Chemical Codex*- FCC, que estabelece os seguintes /limites máximos:
 
- Teor: 93,0% - 100,5%;
+• Teor: 93,0% - 100,5%;
 
- Arsênio: 3 mg/kg máx. (ou 3 ppm máx.);
+• Arsênio: 3 mg/kg máx. (ou 3 ppm máx.);
 
- Fluoretos: 0,005% máx. (ou 50 ppm máx.);
+• Fluoretos: 0,005% máx. (ou 50 ppm máx.);
 
- Chumbo: 2 mg/kg máx. (ou 2 ppm máx.);
+• Chumbo: 2 mg/kg máx. (ou 2 ppm máx.);
 
- Substâncias Insolúveis: 1,0% máx.
+• Substâncias Insolúveis: 1,0% máx.
 
 60\. O SAPP é utilizado como fermento químico, estabilizante, regulador de acidez, emulsificante e/ou sequestrante em variados produtos da indústria alimentícia.
 
@@ -1068,11 +1068,11 @@ f) lucro.
 
 224\. Repise-se que, conforme indicado no item 2.6.3.3 deste documento, a Hubei Xingfa Chemicals Group Co. Ltd (XFCG), solicitou o enquadramento das seguintes empresas para serem tratadas como um único produtor ou exportador, nos termos do § 10 do art. 14 e do § 9º do art. 28 do Decreto no8.058, de 2013:
 
- Hubei Xingfa Phosphorus Chemical Research Institute Co., Ltd ("XFPC");
+• Hubei Xingfa Phosphorus Chemical Research Institute Co., Ltd ("XFPC");
 
- Xing Fa (Hong Kong) Imp. & Exp. Limited ("XFHK"); e
+• Xing Fa (Hong Kong) Imp. & Exp. Limited ("XFHK"); e
 
- Xingfa Europe Gmbh ("XFEU").
+• Xingfa Europe Gmbh ("XFEU").
 
 225\. Conforme informado na resposta ao questionário do produtor/exportador do grupo Xingfa, a XFCG adquiriu o produto em análise de sua empresa coligada, Hubei Xingfa Phosphorus Chemical Research Institute Co., Ltd. ("XFPC"), produtora do produto objeto da revisão/produto similar, e posteriormente o revendeu para o mercado interno chinês, para o mercado brasileiro e mercados de terceiros países.
 

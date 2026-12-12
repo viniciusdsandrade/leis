@@ -63,14 +63,14 @@ QUADRO DE PESSOAL EFETIVO DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO ECONÔMICO
 
 GRUPO OCUPACIONAL/CARGO/ESPECIALIDADE QUANT. HABILIDADE EXIGIDA
 
-I – GRUPO OCUPACIONAL OPERACIONAL – GOO  Cargo: Agente Operacional de Serviços  Especialidades:
+I – GRUPO OCUPACIONAL OPERACIONAL – GOO ➢ Cargo: Agente Operacional de Serviços ➢ Especialidades:
 
 1 – Agente de Manutenção Especializada 06 - Ensino Fundamental 2 – Auxiliar de Serviços de Vigilância 25 - Ensino Fundamental 3 – Auxiliar de Serviços Gerais 67 - Ensino Fundamental 4 – Auxiliar de Serviços Administrativo 11 - Ensino Fundamental 5 – Motorista 12 - Ensino Fundamental com Carteira Nacional de Habilitação
 
-II – GRUPO OCUPACIONAL TÉCNICO – GOT  Cargo: Agente Técnico de Serviços  Especialidades:
+II – GRUPO OCUPACIONAL TÉCNICO – GOT ➢ Cargo: Agente Técnico de Serviços ➢ Especialidades:
 
 1 – Auxiliar de Apoio a Educacional 32 - Ensino Médio 2 – Técnico de Apoio Administrativo 124 - Ensino Médio 3 – Técnico de Manutenção e Projeto 07 - Ensino Médio 4 – Técnico da Tecnologia da Informação 08 - Ensino Médio 5 – Técnico de Administração e Contabilidade 156 - Ensino Médio 6 – Técnico de Apoio Assistencial 05 - Ensino Médio 7 – Técnico em Pesquisa e Estatística 03 - Ensino Médio
 
-III – GRUPO OCUPACIONAL SUPERIOR – GOS  Cargo: Agente Superior de Serviços  Especialidades;
+III – GRUPO OCUPACIONAL SUPERIOR – GOS ➢ Cargo: Agente Superior de Serviços ➢ Especialidades;
 
 1 – Administrador 02 - Curso Superior de Administração 2 – Analista de Informática 08 - Curso Sup. em Informática 3 - Assistente Social 06 - Curso Sup. em Serviço Social 4 – Contador 04 - Curso Sup. Ciências Contábeis 5 – Economista 06 - Curso Sup. em C. Econômica 6 – Historiador 02 - Licenciatura Plena em História 7 – Pedagogo 03 - Licenciatura Plena em Pedagogia 8 – Técnico de Comercio Exterior 02 - Curso Superior em Comércio Exte- rior ou outro profissional com Pós- Graduação na área. 9 – Tecnologista 07 - Curso Superior de Engenharia, In- formática ou outras áreas afins de Ciências e Tecnologia Total Geral 496

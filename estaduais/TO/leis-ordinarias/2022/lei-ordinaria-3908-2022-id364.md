@@ -51,13 +51,13 @@ ANEXO I À LEI Nº 3.908, DE 1º DE ABRIL DE 2022.
 
 1) Assistente social; 2) Biólogo em Saúde; 3) Biomédico; 4) Enfermeiro; 5) Farmacêutico; 6) Farmacêutico- bioquímico; 7) Fonoaudiólogo; 8) Nutricionista; 9) Psicólogo; 10) Técnico em Laboratório; 11) Auxiliar em Laboratório; 12) Técnico em Enfermagem; 13) Auxiliar em Enfermagem; 14) Fisioterapeuta; 15) Terapeuta Ocupacional.
 
- nove plantões de 12 horas ou 108 horas laboradas e  dezoito plantões de 6 horas, ou 27 horas de folga  quatro plantões de 24horas e um remunerada plantão de 12 horas.
+- nove plantões de 12 horas ou 108 horas laboradas e - dezoito plantões de 6 horas, ou 27 horas de folga - quatro plantões de 24horas e um remunerada plantão de 12 horas.
 
-Nos meses de trinta dias: 120 horas laboradas e 15  dez plantões de 12 horas ou horas de folga 135 horas 30 horas  vinte plantões de 6 horas, ou remunerada  cinco plantões de 24horas.
+Nos meses de trinta dias: 120 horas laboradas e 15 - dez plantões de 12 horas ou horas de folga 135 horas 30 horas - vinte plantões de 6 horas, ou remunerada - cinco plantões de 24horas.
 
-Nos meses de trinta e um dias:  onze plantões de 12 horas ou 132 horas laboradas e 3  vinte e dois plantões de 6 horas, horas de folga
+Nos meses de trinta e um dias: - onze plantões de 12 horas ou 132 horas laboradas e 3 - vinte e dois plantões de 6 horas, horas de folga
 
-remunerada  cinco plantões de 24horas e um plantão de 12 horas.
+remunerada - cinco plantões de 24horas e um plantão de 12 horas.
 
 ANEXO II À LEI Nº 3.908, DE 1º DE ABRIL DE 2022.
 
@@ -65,10 +65,10 @@ ANEXO II À LEI Nº 3.908, DE 1º DE ABRIL DE 2022.
 
 Regime de Plantão do Técnico em Radiologia.
 
- oito plantões de 12 horas, 96 horas laboradas e ou 12 horas de folga remunerada  quatro plantões de 24 horas
+- oito plantões de 12 horas, 96 horas laboradas e ou 12 horas de folga remunerada - quatro plantões de 24 horas
 
 24 horas Nos meses de trinta e trinta e 108 horas um dias:
 
- nove plantões de 12 horas, 108 horas laboradas
+- nove plantões de 12 horas, 108 horas laboradas
 
- quatro plantões de 24 horas e um plantão de 12 horas.
+- quatro plantões de 24 horas e um plantão de 12 horas.

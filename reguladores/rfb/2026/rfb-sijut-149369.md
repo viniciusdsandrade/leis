@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149369
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149369/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149369"
-sha256_texto: "29b947e75724bf66497e59f3c141e2f46485b7ceacb5773c7353a437c7ec8ff6"
+sha256_texto: "6aca5011215b1632034bcfa5861887cf0762e88abbe6b8fcbd40f69d64418394"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98026, de 3 de fevereiro de 2026
@@ -40,7 +40,7 @@ Dispositivos Legais: RGI 1 e RGI 6 da NCM constante da TEC, aprovada pela Res. G
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

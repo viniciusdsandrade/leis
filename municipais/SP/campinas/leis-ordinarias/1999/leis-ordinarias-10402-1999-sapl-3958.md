@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3958"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3958/3958_texto_integral.pdf"
 sha256_fonte: "faff3784638008e231de9e57d7d43a52dc52fb11710c6dfab426d00d943514f7"
-sha256_texto: "1dd5697a3f199a1c6f763d5f51f35e908862defc0ee52e606c13823b4f142173"
+sha256_texto: "a0b91ae5a4f636390b86ad542c2857bd4d460884982cb81a7224a42d3e49c020"
 baixado_em: "2026-10-30"
 ---
 
@@ -461,13 +461,13 @@ QUADRO DE LEGISLAÇÃO DO ORGÃO/UNIDADE ORÇAMENTÁRIA
 
 Órgão 01: CÂMARA MUNICIPAL
 
-Atribuições  Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a remissão de dividas;  Votar o Plano Plurianual, a Lei de Diretrizes Orçamentárias e o Orçamento Anual, bem como autorizar a abertura de créditos suplementares e especiais;  Deliberar sobre obtenção e concessão de empréstimos e operações de crédito;  Autorizar a concessão de auxílios e subvenções;  Autorizar a concessão de direito real de uso de bens municipais;  Autorizar a concessão administrativa de uso de bens municipais;  Autorizar a alienação de bens municipais;  Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo;  Criar, alterar e extinguir cargos públicos e fixar os respectivo vencimentos, inclusive os dos servidores da câmara;  Aprovar o Plano Diretor de Desenvolvimento Integrado;  Autorizar convênios com entidades publicas ou particulares e consórcios com outros municípios;  Delimitar o perímetro urbano;  Autorizar a alteração da denominação de próprios, vias e logradouros públicos;  Dar posse ao Prefeito, ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afastá-los definitivamente do exercício do cargo;  Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para o afastamento do cargo;  Autorizar o Prefeito, por necessidade de serviço, a ausentar-se do Município por mais de quinze dias;  Criar comissões de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros.
+Atribuições • Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a remissão de dividas; • Votar o Plano Plurianual, a Lei de Diretrizes Orçamentárias e o Orçamento Anual, bem como autorizar a abertura de créditos suplementares e especiais; • Deliberar sobre obtenção e concessão de empréstimos e operações de crédito; • Autorizar a concessão de auxílios e subvenções; • Autorizar a concessão de direito real de uso de bens municipais; • Autorizar a concessão administrativa de uso de bens municipais; • Autorizar a alienação de bens municipais; • Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo; • Criar, alterar e extinguir cargos públicos e fixar os respectivo vencimentos, inclusive os dos servidores da câmara; • Aprovar o Plano Diretor de Desenvolvimento Integrado; • Autorizar convênios com entidades publicas ou particulares e consórcios com outros municípios; • Delimitar o perímetro urbano; • Autorizar a alteração da denominação de próprios, vias e logradouros públicos; • Dar posse ao Prefeito, ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afastá-los definitivamente do exercício do cargo; • Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para o afastamento do cargo; • Autorizar o Prefeito, por necessidade de serviço, a ausentar-se do Município por mais de quinze dias; • Criar comissões de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros.
 
 QUADRO DE LEGISLAÇÃO DO ORGÃO/UNIDADE ORÇAMENTÁRIA
 
 Órgão 01: CÂMARA MUNICIPAL (continuação)
 
- Conceder títulos de cidadão honorário ou qualquer outra honorária ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de , no mínimo, dois terços de seus membros;  Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;  Analisar e julgar as contas do Prefeito e da Mesa.
+• Conceder títulos de cidadão honorário ou qualquer outra honorária ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de , no mínimo, dois terços de seus membros; • Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei; • Analisar e julgar as contas do Prefeito e da Mesa.
 
 Legislação
 
@@ -527,7 +527,7 @@ TOTAL
 
 QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA Órgão 02: GABINETE DO PREFEITO Atribuições
 
- Assessorar administrativamente o Prefeito Municipal através das unidades administrativas que o integram nas atividades próprias do Gabinete;  Coordenar as relações institucionais entre o Poder Executivo Municipal e os demais Poderes Públicos em todas as esferas de governos;  Coordenar as relações político-administrativas com outros municípios e com entidades privadas ou governamentais;  Obter, elaborar e prestar as informações requeridas pela Câmara Municipal;  Promover o atendimento de autoridades e do público em geral;  Formular e implementar, em conjunto com os demais órgãos da administração, a política de informatização dos serviços públicos;  Promover a comunicação social do Governo Municipal;  Manter permanente organização do Sistema Municipal de Defesa Civil promovendo-o dos meios materiais e de pessoal necessários a seus fins.
+• Assessorar administrativamente o Prefeito Municipal através das unidades administrativas que o integram nas atividades próprias do Gabinete; • Coordenar as relações institucionais entre o Poder Executivo Municipal e os demais Poderes Públicos em todas as esferas de governos; • Coordenar as relações político-administrativas com outros municípios e com entidades privadas ou governamentais; • Obter, elaborar e prestar as informações requeridas pela Câmara Municipal; • Promover o atendimento de autoridades e do público em geral; • Formular e implementar, em conjunto com os demais órgãos da administração, a política de informatização dos serviços públicos; • Promover a comunicação social do Governo Municipal; • Manter permanente organização do Sistema Municipal de Defesa Civil promovendo-o dos meios materiais e de pessoal necessários a seus fins.
 
 Legislação
 
@@ -583,7 +583,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTARIA
 
 Órgão 03: SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO
 
-Atribuições  Definir para a Administração Direta, relativas a suprimentos e estocagem de materiais;  Normatizar os Procedimentos de controle e gestão na área de suprimentos;  Administrar o Paço Municipal;  Desenvolver a política de vigilância dos próprios municipais;  Controlar o patrimônio mobiliário;  Definir normas e gerenciar os assuntos referentes a transportes internos;  Promover a auditoria interna de processos licitatórios, bem como contratos deles decorrentes, em consonância com as normas legais em vigor;  Atender às solicitações do Tribunal de Contas do Estado;
+Atribuições • Definir para a Administração Direta, relativas a suprimentos e estocagem de materiais; • Normatizar os Procedimentos de controle e gestão na área de suprimentos; • Administrar o Paço Municipal; • Desenvolver a política de vigilância dos próprios municipais; • Controlar o patrimônio mobiliário; • Definir normas e gerenciar os assuntos referentes a transportes internos; • Promover a auditoria interna de processos licitatórios, bem como contratos deles decorrentes, em consonância com as normas legais em vigor; • Atender às solicitações do Tribunal de Contas do Estado;
 
 Legislação
 
@@ -669,9 +669,9 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA
 
 Órgão 04: SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS E DE CIDADANIA
 
-Atribuições  Realizar a defesa da municipalidade em juízo;  Promover assessoramento e consultoria aos órgãos da Administração Direta, emitindo pareceres e exames de legalidade para interpretação de normas jurídicas;
+Atribuições • Realizar a defesa da municipalidade em juízo; • Promover assessoramento e consultoria aos órgãos da Administração Direta, emitindo pareceres e exames de legalidade para interpretação de normas jurídicas;
 
- Elaborar projetos de lei, mensagens, decretos e razões de veto;  Dirigir comissões de inquérito e sindicância;  Realizar estudos jurídicos institucionais;  Administrar, manter e atualizar a documentação legal da Administração Municipal;  Supervisionar os serviços de proteção ao consumidor;  Realizar atendimento direto aos cidadãos enquanto sujeitos de direito e deveres, promovendo sua orientação e proteção em termos institucionais, nos limites estabelecidos na legislação especificada em vigor;  Promover ações de defesa do consumidor, assistência jurídica básica e de proteção contra as discriminações;  Promover a valorização da dignidade da pessoa humana e desenvolver os valores fundamentais da cidadania.
+• Elaborar projetos de lei, mensagens, decretos e razões de veto; • Dirigir comissões de inquérito e sindicância; • Realizar estudos jurídicos institucionais; • Administrar, manter e atualizar a documentação legal da Administração Municipal; • Supervisionar os serviços de proteção ao consumidor; • Realizar atendimento direto aos cidadãos enquanto sujeitos de direito e deveres, promovendo sua orientação e proteção em termos institucionais, nos limites estabelecidos na legislação especificada em vigor; • Promover ações de defesa do consumidor, assistência jurídica básica e de proteção contra as discriminações; • Promover a valorização da dignidade da pessoa humana e desenvolver os valores fundamentais da cidadania.
 
 Legislação:
 
@@ -731,7 +731,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE DE ORÇAMENTÁRIA
 
 Órgão 05: SECRETARIA MUNICIPAL DE FINANÇAS
 
-Atribuições  Formulação da política tributária;  Controlar e gerenciar a arrecadação orçamentária e extra-orçamentária e os pagamentos devidos pelo tesouro municipal;  Promover cobrança amigável e judicial da Divida Ativa;  Coordenar a elaboração do Plano Plurianual, da lei de Diretrizes Orçamentárias e dos Orçamentos Anuais;  Executar e acompanhar os orçamentos anuais, bem como realizar todos os registros e demonstrativos contábeis;  Emitir e controlar documentos relativos às receitas mobiliárias e imobiliárias;  Definir diretrizes para a captação de recursos junto a terceiros;  Manter contatos nos níveis municipal, estadual e federal em assuntos relacionados com sua área de atuação.
+Atribuições • Formulação da política tributária; • Controlar e gerenciar a arrecadação orçamentária e extra-orçamentária e os pagamentos devidos pelo tesouro municipal; • Promover cobrança amigável e judicial da Divida Ativa; • Coordenar a elaboração do Plano Plurianual, da lei de Diretrizes Orçamentárias e dos Orçamentos Anuais; • Executar e acompanhar os orçamentos anuais, bem como realizar todos os registros e demonstrativos contábeis; • Emitir e controlar documentos relativos às receitas mobiliárias e imobiliárias; • Definir diretrizes para a captação de recursos junto a terceiros; • Manter contatos nos níveis municipal, estadual e federal em assuntos relacionados com sua área de atuação.
 
 Legislação
 
@@ -811,7 +811,7 @@ TOTAL 13.663.34
 
 QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA
 
-Órgão 06: SECRETARIA MUNICIPALDE RECURSOS HUMANOS Atribuições  Formular as políticas de recursos humanos;  Promover e administrar políticas de benefícios;  Desenvolver e aprimorar a estrutura organizacional da Administração Direta e Indireta;  Estabelecer e implementar políticas de desenvolvimento gerencial e capacitação profissional de servidores municipais;  Aperfeiçoar as relações de trabalho e coordenar as relações sindicais.
+Órgão 06: SECRETARIA MUNICIPALDE RECURSOS HUMANOS Atribuições • Formular as políticas de recursos humanos; • Promover e administrar políticas de benefícios; • Desenvolver e aprimorar a estrutura organizacional da Administração Direta e Indireta; • Estabelecer e implementar políticas de desenvolvimento gerencial e capacitação profissional de servidores municipais; • Aperfeiçoar as relações de trabalho e coordenar as relações sindicais.
 
 Legislação Leis: 10.159/99, 10.248/99
 
@@ -903,7 +903,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA
 
 Órgão 07: SECRETARIA MUNICIPAL DE EDUCAÇÃO
 
-Atribuições  Definir a Política Municipal de Educação, em consonância com as diretrizes estabelecidas na legislação municipal, estadual e federal pertinentes.  Assegurar o ensino publico de qualidade e a democratização da educação infantil, do ensino fundamental e supletivo.
+Atribuições • Definir a Política Municipal de Educação, em consonância com as diretrizes estabelecidas na legislação municipal, estadual e federal pertinentes. • Assegurar o ensino publico de qualidade e a democratização da educação infantil, do ensino fundamental e supletivo.
 
 Legislação
 
@@ -1003,7 +1003,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTARIA
 
 Órgão 08: SECRETARIA MUNICIPAL DE SAÚDE
 
-Atribuições  Definir e implementar, em conjunto com outras instâncias previstas em lei, a Política Municipal de Saúde;  Planejar, coordenar e executar de forma centralizada ou descentralizada as ações de saúde, de acordo com as diretrizes do Sistema Único de Saúde  Gerenciar e administrar o Fundo Municipal de Saúde;
+Atribuições • Definir e implementar, em conjunto com outras instâncias previstas em lei, a Política Municipal de Saúde; • Planejar, coordenar e executar de forma centralizada ou descentralizada as ações de saúde, de acordo com as diretrizes do Sistema Único de Saúde • Gerenciar e administrar o Fundo Municipal de Saúde;
 
 Legislação
 
@@ -1093,7 +1093,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA
 
 Atribuições
 
- Planeja, organizar e implementar a Política Municipal de Assistência Social,englobando as ações, atividades e projetos e tendo como diretrizes básicas o processo de descentralização e participação da área de assistência social:  Elaborar, anualmente, o plano Municipal de Assistência Social, com a respectiva programação e orçamentação das atividades e projetos nele inseridos  Cumprir e fazer cumprir as disposições constantes da Lei Orgânica de Assistência Social – LOAS e do estatuto da criança e do Adolescente, no âmbito do município;  Gerir o Fundo Municipal de Assistência Social, executando sua programação orçamentária e financeira, na forma de lei;  Buscar, junto a outras esferas de governo, os entendimentos e meios necessários à aplicação das políticas de assistência social do município;  Dar suporte administrativo e facilitar aos conselhos municipais da área de assistência social o cumprimento de suas finalidades e atribuições;
+• Planeja, organizar e implementar a Política Municipal de Assistência Social,englobando as ações, atividades e projetos e tendo como diretrizes básicas o processo de descentralização e participação da área de assistência social: • Elaborar, anualmente, o plano Municipal de Assistência Social, com a respectiva programação e orçamentação das atividades e projetos nele inseridos • Cumprir e fazer cumprir as disposições constantes da Lei Orgânica de Assistência Social – LOAS e do estatuto da criança e do Adolescente, no âmbito do município; • Gerir o Fundo Municipal de Assistência Social, executando sua programação orçamentária e financeira, na forma de lei; • Buscar, junto a outras esferas de governo, os entendimentos e meios necessários à aplicação das políticas de assistência social do município; • Dar suporte administrativo e facilitar aos conselhos municipais da área de assistência social o cumprimento de suas finalidades e atribuições;
 
 Legislação
 
@@ -1163,9 +1163,9 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTARIA
 
 Atribuições
 
- Atualizar e garantir o comprimento do Código de Obras do Município;  Desenvolver e supervisionar a execução de projetos relativos a obras publicas municipais;
+• Atualizar e garantir o comprimento do Código de Obras do Município; • Desenvolver e supervisionar a execução de projetos relativos a obras publicas municipais;
 
- Acompanhar e fiscalizar obras particulares;  Definir diretrizes para a manutenção da cidade;  Realizar a construção e manutenção dos parques, jardins, áreas verdes e afins;  Definir política de limpeza urbana,administrar a coleta e destinação de resíduos não industriais;  Executar serviços de varrição das vias publicas e limpeza de bocas de lobo canalizações com diâmetro superior a 0,60m;  Dar apoio operacional a outros órgãos da Administração Municipal Direta e Indireta por meio dos serviços realizados em suas oficinas;  Administrar contratos de locação de maquinas e equipamentos pesados, de coleta e remoção de resíduos não industriais e outros relativos a sua área de atuação;  Gerenciar e supervisionar as administrações Regionais e Sub-Pefeituras;
+• Acompanhar e fiscalizar obras particulares; • Definir diretrizes para a manutenção da cidade; • Realizar a construção e manutenção dos parques, jardins, áreas verdes e afins; • Definir política de limpeza urbana,administrar a coleta e destinação de resíduos não industriais; • Executar serviços de varrição das vias publicas e limpeza de bocas de lobo canalizações com diâmetro superior a 0,60m; • Dar apoio operacional a outros órgãos da Administração Municipal Direta e Indireta por meio dos serviços realizados em suas oficinas; • Administrar contratos de locação de maquinas e equipamentos pesados, de coleta e remoção de resíduos não industriais e outros relativos a sua área de atuação; • Gerenciar e supervisionar as administrações Regionais e Sub-Pefeituras;
 
 Legislação
 
@@ -1315,7 +1315,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTARIA
 
 Atribuições
 
- Definir e implementar políticas objetivando democratizar o acesso a bens culturais, esportivos e turísticos do município;  Estabelecer a política de preservação e valorização do Patrimônio Cultural;  Implementar e atualizar banco de dados relativos a área do município;  Planejar os controles de pessoal e de suprimentos;  Divulgar programas, projetos, estatísticas e indicadores culturais, turísticos e relativos a esportes, no âmbito do município:
+• Definir e implementar políticas objetivando democratizar o acesso a bens culturais, esportivos e turísticos do município; • Estabelecer a política de preservação e valorização do Patrimônio Cultural; • Implementar e atualizar banco de dados relativos a área do município; • Planejar os controles de pessoal e de suprimentos; • Divulgar programas, projetos, estatísticas e indicadores culturais, turísticos e relativos a esportes, no âmbito do município:
 
 Legislação Leis: 7721/93, 10248/99
 
@@ -1411,7 +1411,7 @@ QUADRO DE LEGISLAÇÃO DO ÓRGÃO/UNIDADE ORÇAMENTÁRIA
 
 Atribuições
 
- Planejar, gerenciar e operar o sistema de transito e transporte publico do município (este compreendendo os subsistemas de transporte coletivo, transporte geral, viário e circulação), de forma direta ou por intermédio de entidades da Administração Municipal Indireta, objetivando melhorar a qualidade de vida da população;  Viabilizar a política municipal de transito e transportes, fixando prioridades, diretrizes, normas e padrões;  Controlar e fiscalizar os sistemas de transito e transporte publico;  Promover convênios e consócios com instituições diversas, relativas às questões de transito e transporte;
+• Planejar, gerenciar e operar o sistema de transito e transporte publico do município (este compreendendo os subsistemas de transporte coletivo, transporte geral, viário e circulação), de forma direta ou por intermédio de entidades da Administração Municipal Indireta, objetivando melhorar a qualidade de vida da população; • Viabilizar a política municipal de transito e transportes, fixando prioridades, diretrizes, normas e padrões; • Controlar e fiscalizar os sistemas de transito e transporte publico; • Promover convênios e consócios com instituições diversas, relativas às questões de transito e transporte;
 
 Legislação
 

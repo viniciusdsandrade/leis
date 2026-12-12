@@ -1366,7 +1366,7 @@ Durante a verificação*in loco*realizada pelo DECOM, foram identificados proble
 
 272\. No entendimento da indústria doméstica, com base nessas informações, seria possível calcular uma margem de lucro específica da Univar no Canadá, que tenderia a ser mais aderente às operações da Nova Chemicals.
 
-273\. Tal margem foi assim obtida, conforme reportado na manifestação: "(i) parte-se das rubricas disponibilizadas para o "Canada" do Form 10-K e (ii) para as demais rubricas consideradas para o "Income Before Income Taxes" (como depreciação, amortização, receitas e despesas financeiras etc.), pode-se realizar um rateio proporcional à participação das "Net Sales" do Canadá nas "Net Sales" do total da Univar. Com isso, chega-se a uma margem estimada de 8,1 para o Canadá, em contraste com os 6,6 consolidados, conforme disposto abaixo"
+273\. Tal margem foi assim obtida, conforme reportado na manifestação: "(i) parte-se das rubricas disponibilizadas para o "Canada" do Form 10-K e (ii) para as demais rubricas consideradas para o "Income Before Income Taxes" (como depreciação, amortização, receitas e despesas financeiras etc.), pode-se realizar um rateio proporcional à participação das "Net Sales" do Canadá nas "Net Sales" do total da Univar. Com isso, chega-se a uma margem estimada de 8,1% para o Canadá, em contraste com os 6,6% consolidados, conforme disposto abaixo"
 
 274\. Dessa forma, a indústria doméstica sugeriu que fosse utilizada a margem de lucro relacionada à*trading company*de 8,1% em substituição à margem de 6,6%, por ser mais específica a essa origem e, assim, corresponder melhor à melhor informação disponível ao DECOM, mantendo-se inalterados os demais ajustes realizados pelo Departamento.
 

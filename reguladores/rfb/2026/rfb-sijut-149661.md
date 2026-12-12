@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149661
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149661/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149661"
-sha256_texto: "da8b8f6a9de829b9820d47241c163cf10b49d88912b581726210bb6e6c366ab9"
+sha256_texto: "9c8df1342043402677a23a444cd904464c4eb4b6dca9e3d364aeb4e4280a3ca0"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98063, de 26 de fevereiro de 2026
@@ -40,7 +40,7 @@ Assunto: Classificação de Mercadorias Código NCM: 9508.22.90 Mercadoria: Roda
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

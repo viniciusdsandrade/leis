@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/12"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2023/12/b14f55b4-b4ae-41a1-a2b9-5f00ae4ba5e1.pdf"
 sha256_fonte: "9f6e21261f5117e74ffd6d2bd90d2bf9316d274af6ae701c8ddffe4e5324e8dc"
-sha256_texto: "3aa5ee94e31deeb20991df57997a30664e9001744e168c1c63f83d3315a1ac13"
+sha256_texto: "b30d0de507437fab11a4f4366c4017469b30e2c4df6f5cad679fa26bc65d99eb"
 baixado_em: "2026-11-17"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-11-17"
 
 Lei nº 2252 de 08 de Novembro de 2023
 
-Dispõe sobre abertura de Crédito Suplementar por Anulação de Dotação    DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:    Art. 1°. Fica o Poder Executivo autorizado a abrir crédito adicional suplementar no valor de R$ 7.863.569,84 (Sete Milhões, Oitocentos e Sessenta e Três Mil, Quinhentos e Sessenta e Nove Reais e Oitenta e Quatro Centavos), conforme descrição abaixo.  02.01 SECRETARIA MUNICIPAL DE GOVERNO 02.01.02 SECRETARIA E REPARTIÇÕES SUBORDINADAS 31.90.11.00.0000 Vencimentos e Vantagens Fixas – Pessoal Civil (F-14).......................173.129,02 31.90.13.00.0000 Obrigações Patronais (F-3924)...............................................................37.692,90 33.90.49.00.0000 Auxílio Transporte (F-19).........................................................................4.928,00
+Dispõe sobre abertura de Crédito Suplementar por Anulação de Dotação       DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:       Art. 1°. Fica o Poder Executivo autorizado a abrir crédito adicional suplementar no valor de R$ 7.863.569,84 (Sete Milhões, Oitocentos e Sessenta e Três Mil, Quinhentos e Sessenta e Nove Reais e Oitenta e Quatro Centavos), conforme descrição abaixo.   02.01 SECRETARIA MUNICIPAL DE GOVERNO 02.01.02 SECRETARIA E REPARTIÇÕES SUBORDINADAS 31.90.11.00.0000 Vencimentos e Vantagens Fixas – Pessoal Civil (F-14).......................173.129,02 31.90.13.00.0000 Obrigações Patronais (F-3924)...............................................................37.692,90 33.90.49.00.0000 Auxílio Transporte (F-19).........................................................................4.928,00
 
 02.02 SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO GERAL 02.01.01 SECRETARIA E REPARTIÇÕES SUBORDINADAS 31.90.11.00.0000 Vencimentos e Vantagens Fixas – Pessoal Civil (F-24).......................157.055,65 31.90.13.00.0000 Obrigações Patronais (F-25).....................................................................4.307,91 33.90.49.00.0000 Auxílio Transporte (F-30).......................................................................21.563,39
 

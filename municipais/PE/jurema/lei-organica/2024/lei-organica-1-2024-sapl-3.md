@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jurema.pe.leg.br/norma/3"
 fonte_texto: "https://sapl.jurema.pe.leg.br/media/sapl/public/normajuridica/2024/3/lei_organica_2024.pdf"
 sha256_fonte: "6a65819861addcbdee32fc309e57fe2149c0a2c737c7729efb2379b810955691"
-sha256_texto: "fc1674a4541fe630a69889365e20b20cb7579706656244fd109615efce83cb25"
+sha256_texto: "6e5c09dbe8cd8691ade8d4bbfea62b66fa141cb186bd132147ff878d52cc3df5"
 baixado_em: "2026-10-15"
 ---
 
@@ -780,7 +780,7 @@ Da Instalação e do Funcionamento da Legislatura
 
 votação aberta, vedada a reeleição para quaisquer dos cargos.
 
-§1 Inexistindo número legal para a eleição, o Vereador mais votado no último pleito permanecerá na presidência e convocará reuniões diárias, até que seja eleita a Mesa.
+§1° Inexistindo número legal para a eleição, o Vereador mais votado no último pleito permanecerá na presidência e convocará reuniões diárias, até que seja eleita a Mesa.
 
 **§2º** Os membros da Mesa Diretora eleitos na eleição de que trata o caput, tomarão posse imediatamente após a proclamação do resultado.
 

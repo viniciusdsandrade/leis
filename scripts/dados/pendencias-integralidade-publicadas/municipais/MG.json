@@ -340,7 +340,7 @@
     },
     {
       "path": "municipais/MG/belo-horizonte/leis-ordinarias/2005/leis-ordinarias-9037-2005.md",
-      "sha256_md": "db696d92e3c5006ac52696a36497e2c0a3f35780a85241e1d9c54b01e2a14726",
+      "sha256_md": "a6d17d89e9bbed65121b3c6215e01422d7285590e5fedadc583083be51e3783a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz em imagem os mapas dos Anexos IV e VI, da ADE da Bacia da Pampulha: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma. A legenda “Anexo IV alterado pela Lei nº 9.959, de 20/7/2010”, que na fonte fica junto do mapa, está no fim do texto.",
       "evidencia": {

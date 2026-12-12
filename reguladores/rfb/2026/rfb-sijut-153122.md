@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153122
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153122/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153122"
-sha256_texto: "18b937d44a60af4acd0a4386127b3e408acfddee63ca3d75cffa98336bdb5017"
+sha256_texto: "d7871097519cb2b0b0c2bda4f5d8c954fe68d224a215f5d7b3e221d1f5062129"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -165,7 +165,7 @@ O aplicativo pode ser acessado no seguinte endereço: https://www.gov.br/receita
 
 - o contribuinte deverá verificar se os valores informados no ComprovaBet somados aos valores informados por outros agentes operadores de apostas implicam apuração e posterior pagamento do IRPF; para isso, o contribuinte poderá utilizar a aplicação específica disponibilizada pela RFB, com endereço especificado acima; - caso o contribuinte esteja obrigado à apresentação da Declaração de Ajuste Anual - DAA, deverá nela informar o valor dos saldos das contas gráficas do apostador, constantes do ComprovaBet fornecido por cada um dos agentes operadores de apostas, na ficha “Bens e Direitos”. Exemplo: O agente operador SAIONARA possui 3 marcas: Saionara1, Saionara2 e Saionara3. O apostador João ganhou, em 2025, apostando no agente operador SAIONARA: # R$ 20.000,00 em evento real na marca Saionara1; # R$ 10.000,00 em evento virtual na marca Saionara1; # R$ 12.000,00 em evento real na marca Saionara2; O apostador João perdeu, em 2025, apostando no agente operador SAIONARA:
 
-# R$ 4.000,00 em evento virtual na marca Saionara3; O agente operador SAMURAI utiliza como marca o próprio nome “Samurai”. O apostador João ganhou, em 2025, apostando no agente operador SAMURAI: # R$ 30.000,00 em evento real na marca Samurai; O apostador João perdeu, em 2025, apostando no agente operador SAMURAI: # R$ 5.000,00 em evento virtual na marca Samurai; O agente operador SOL NASCENTE utiliza como marca o próprio nome “Sol Nascente”. O apostador João perdeu, em 2025, apostando no agente operador SOL NASCENTE: # R$ 40.000,00 em evento virtual na marca Sol Nascente; Apuração do resultado, separado por natureza de apostas, para cada agente operador:  Resultado de João em SAIONARA: # Soma resultados evento real: R$ 20mil (Saionara1) + R$ 12mil (Saionara2) = R$ 32mil
+# R$ 4.000,00 em evento virtual na marca Saionara3; O agente operador SAMURAI utiliza como marca o próprio nome “Samurai”. O apostador João ganhou, em 2025, apostando no agente operador SAMURAI: # R$ 30.000,00 em evento real na marca Samurai; O apostador João perdeu, em 2025, apostando no agente operador SAMURAI: # R$ 5.000,00 em evento virtual na marca Samurai; O agente operador SOL NASCENTE utiliza como marca o próprio nome “Sol Nascente”. O apostador João perdeu, em 2025, apostando no agente operador SOL NASCENTE: # R$ 40.000,00 em evento virtual na marca Sol Nascente; Apuração do resultado, separado por natureza de apostas, para cada agente operador: ⇨ Resultado de João em SAIONARA: # Soma resultados evento real: R$ 20mil (Saionara1) + R$ 12mil (Saionara2) = R$ 32mil
 
 # Soma resultados evento virtual: R$ 10mil (Saionara1) - R$ 4mil (Saionara3) = R$ 6mil
 
@@ -179,7 +179,7 @@ Saionara3 0,00 -4.000,00
 
 TOTAL por evento 32.000,00 6.000,00
 
- Resultado de Joas em SAMURAI: # Soma resultados evento real: R$ 30mil (Samurai) # Soma resultados evento virtual: perda de R$ 5mil (Samurai)
+⇨ Resultado de Joas em SAMURAI: # Soma resultados evento real: R$ 30mil (Samurai) # Soma resultados evento virtual: perda de R$ 5mil (Samurai)
 
 SAMURAI Eventos Reais (R$) Eventos Virtuais (R$)
 
@@ -187,7 +187,7 @@ Samurai 30.000,00 -5.000,00
 
 TOTAL por evento 30.000,00 -5.000,00
 
- Resultado de João em SOL NASCENTE:
+⇨ Resultado de João em SOL NASCENTE:
 
 # Soma resultados evento real: nulo (não houve apostas) # Soma resultados evento virtual: perda de R$ 40mil (Sol Nascente)
 
@@ -197,7 +197,7 @@ Sol Nascente 0,00 -40.000,00
 
 TOTAL por evento 0,00 -40.000,00
 
-Cálculo do prêmio líquido:  Resultado líquido de João em eventos reais (todos os agentes operadores): R$ 32.000,00 + R$ 30.000,00 = R$ 62.000,00 (ganho)  Resultado líquido de João em eventos virtuais (todos os agentes operadores): R$ 6.000,00 - R$ 5.000,00 -R$ 40.000,00 = - R$ 39.000,00 (perda)
+Cálculo do prêmio líquido: ⇨ Resultado líquido de João em eventos reais (todos os agentes operadores): R$ 32.000,00 + R$ 30.000,00 = R$ 62.000,00 (ganho) ⇨ Resultado líquido de João em eventos virtuais (todos os agentes operadores): R$ 6.000,00 - R$ 5.000,00 -R$ 40.000,00 = - R$ 39.000,00 (perda)
 
 TOTAL dos ag. operadores R$ 62.000,00 - R$ 39.000,00
 

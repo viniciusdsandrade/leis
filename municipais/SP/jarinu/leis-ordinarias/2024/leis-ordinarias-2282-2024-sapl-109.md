@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/109"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2024/109/lo_2282_2024.pdf"
 sha256_fonte: "2ca8a904710ed26f0884d5129a009c956fb60af11651bd1b7ecca52c4c114444"
-sha256_texto: "8b97d0a2fc288d9355b007d3d1a00adf5297fd63bfee4c07571acdf866de6707"
+sha256_texto: "5ef1e9692e173f5659640ec5520acc1d6e6a8e7fdd572b2a8cb337a193084716"
 baixado_em: "2026-11-17"
 ---
 
@@ -23,7 +23,7 @@ LEI N° 2282 DE 04 DE ABRIL DE 2024
 
 "Autoriza a denominação do Espaço Cultural, localizado na Rua 15 de Novembro, 13 - Centro - Jarinu - SP, como Sebastião Soares Ferreira”
 
- DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
+  DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
 **Art. 1º.** Fica autorizada a denominação do Espaço Cultural, localizado na Rua 15 de Novembro, 13 - Centro - Jarinu - SP, como Sebastião Soares Ferreira.
 

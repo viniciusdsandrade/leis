@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140344
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140344"
-sha256_texto: "0e9b7bcd92d44bce439c5adda1f3a427ccb2ff19fd3b3a11caa42d65bd9cff7d"
+sha256_texto: "9a16e1545a11520a2c3ca16508b2c32dbe39d751b46b8bad55478943f49c1cba"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98257, de 27 de agosto de 2024
@@ -38,7 +38,7 @@ Assunto: Classificação de Mercadoria Código NCM: 2105.00.10 Mercadoria: Gelo 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 

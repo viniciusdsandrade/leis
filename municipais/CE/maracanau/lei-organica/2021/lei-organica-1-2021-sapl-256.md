@@ -11,25 +11,25 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.maracanau.ce.leg.br/norma/256"
 fonte_texto: "https://sapl.maracanau.ce.leg.br/media/sapl/public/normajuridica/2021/256/lei_organica_municipal_000_2021_0000001.pdf"
 sha256_fonte: "909e26ceba562d5c3d392eb13d312aefce77a06864737e080a8501fe8fe4922e"
-sha256_texto: "ab9a6a82798f1eccfbd426b47bf4116283ed2239c684e6e43670062649ac1833"
+sha256_texto: "b9a771add34ebdf7e9d08dda99e851d97b609fc0d6bd9472d3a10e984d2e9357"
 baixado_em: "2026-10-15"
 ---
 
 # Lei Orgânica nº 1, de 01 de janeiro de 2021
 
- ÍNDICE
+• ÍNDICE
 
- TÍTULO I - DECLARAÇÃO DE PRINCÍPIOS - DOS PRINCÍPIOS FUNDAMENTAIS.
+• TÍTULO I - DECLARAÇÃO DE PRINCÍPIOS - DOS PRINCÍPIOS FUNDAMENTAIS.
 
- TÍTULO II - DO PODER MUNICIPAL E DE SUA ORGANIZAÇÃO SUPERIOR.  CAPÍTULO I - DISPOSIÇÕES GERAIS.  CAPÍTULO II - DO PODER LEGISLATIVO.  Seção I - Da Câmara Municipal.  Subseção I - Disposições Gerais;  Subseção II - Dos Vereadores;  Subseção III - Da Mesa da Câmara;  Subseção IV - Das Comissões;  Subseção V - Das Sessões Ordinárias;  Subseção VI - Da Sessão Extraordinária.  Seção II - Do Processo Legislativo.  Subseção I - Disposições Gerais;  Subseção II - Das Emendas à Lei Orgânica;  Subseção III - Das Leis.  CAPÍTULO III - DO PODER EXECUTIVO.  Seção I - Do Prefeito e do Vice-Prefeito.  Subseção I - Disposições Gerais;  Subseção II - Da Responsabilidade do Prefeito;  Subseção III - Das Atribuições.  Seção II - Dos Secretários Municipais.  Seção III - Da Procuradoria Geral do Município.  CAPÍTULO IV - DA PARTICIPAÇÃO POPULAR.  Seção I - Disposições Gerais.  Seção II - Das Iniciativas no Governo.  Seção III - Da Fiscalização e Cobrança de Responsabilidades.
+• TÍTULO II - DO PODER MUNICIPAL E DE SUA ORGANIZAÇÃO SUPERIOR. • CAPÍTULO I - DISPOSIÇÕES GERAIS. • CAPÍTULO II - DO PODER LEGISLATIVO. • Seção I - Da Câmara Municipal. • Subseção I - Disposições Gerais; • Subseção II - Dos Vereadores; • Subseção III - Da Mesa da Câmara; • Subseção IV - Das Comissões; • Subseção V - Das Sessões Ordinárias; • Subseção VI - Da Sessão Extraordinária. • Seção II - Do Processo Legislativo. • Subseção I - Disposições Gerais; • Subseção II - Das Emendas à Lei Orgânica; • Subseção III - Das Leis. • CAPÍTULO III - DO PODER EXECUTIVO. • Seção I - Do Prefeito e do Vice-Prefeito. • Subseção I - Disposições Gerais; • Subseção II - Da Responsabilidade do Prefeito; • Subseção III - Das Atribuições. • Seção II - Dos Secretários Municipais. • Seção III - Da Procuradoria Geral do Município. • CAPÍTULO IV - DA PARTICIPAÇÃO POPULAR. • Seção I - Disposições Gerais. • Seção II - Das Iniciativas no Governo. • Seção III - Da Fiscalização e Cobrança de Responsabilidades.
 
- TÍTULO III - DOS MEIOS PARA O EXERCÍCIO DO PODER.  CAPÍTULO I - DAS RECEITAS NÃO TRIBUTÁRIAS.  CAPÍTULO II - DOS TRIBUTOS MUNICIPAIS.  CAPÍTULO III - DA PARTICIPAÇÃO DO MUNICÍPIO NOUTRAS RECEITAS  CAPÍTULO IV - DA UNIDADE FISCAL, DAS TARIFAS E EMOLUMENTOS, E DAS PENALIDADES PECUNIÁRIAS.  CAPÍTULO V - DOS RECURSOS E BENEFÍCIOS INDIRETOS AOS MUNICÍPIOS DO NORDESTE.  CAPÍTULO VI - DAS INDENIZAÇÕES.  CAPÍTULO VII - DA ORGANIZAÇÃO ADMINISTRATIVA.  Seção I - Disposições Gerais.  Seção II - Da Estrutura Organizacional.
+• TÍTULO III - DOS MEIOS PARA O EXERCÍCIO DO PODER. • CAPÍTULO I - DAS RECEITAS NÃO TRIBUTÁRIAS. • CAPÍTULO II - DOS TRIBUTOS MUNICIPAIS. • CAPÍTULO III - DA PARTICIPAÇÃO DO MUNICÍPIO NOUTRAS RECEITAS • CAPÍTULO IV - DA UNIDADE FISCAL, DAS TARIFAS E EMOLUMENTOS, E DAS PENALIDADES PECUNIÁRIAS. • CAPÍTULO V - DOS RECURSOS E BENEFÍCIOS INDIRETOS AOS MUNICÍPIOS DO NORDESTE. • CAPÍTULO VI - DAS INDENIZAÇÕES. • CAPÍTULO VII - DA ORGANIZAÇÃO ADMINISTRATIVA. • Seção I - Disposições Gerais. • Seção II - Da Estrutura Organizacional.
 
- Seção III - Da Administração Direta e Indireta.  Seção IV - Da Administração de Pessoal.  Subseção I - Disposições Gerais;  Subseção II - Dos Servidores Públicos Municipais.  Seção V - Da Administração de Material.  Seção VI - Da Administração Patrimonial e dos Bens Públicos.  Seção VII - Da Administração Financeira.  Seção VIII - Da Administração de Informações.  Subseção I - Disposições Gerais;  Subseção II - Dos Atos Municipais.  CAPÍTULO VIII - DO PLANEJAMENTO E DO ORÇAMENTO.  Seção I - Disposições Gerais.  Seção II - Do Plano Diretor de Desenvolvimento Integrado.  Seção III - Do Orçamento.  Subseção I - Disposições Gerais;  Subseção II - Da Votação do Orçamento e Leis de Despesas.  CAPÍTULO IX - DA DEFINIÇÃO, DO USO E APLICAÇÃO, DA ATUALIZAÇÃO DOS MEIOS.
+• Seção III - Da Administração Direta e Indireta. • Seção IV - Da Administração de Pessoal. • Subseção I - Disposições Gerais; • Subseção II - Dos Servidores Públicos Municipais. • Seção V - Da Administração de Material. • Seção VI - Da Administração Patrimonial e dos Bens Públicos. • Seção VII - Da Administração Financeira. • Seção VIII - Da Administração de Informações. • Subseção I - Disposições Gerais; • Subseção II - Dos Atos Municipais. • CAPÍTULO VIII - DO PLANEJAMENTO E DO ORÇAMENTO. • Seção I - Disposições Gerais. • Seção II - Do Plano Diretor de Desenvolvimento Integrado. • Seção III - Do Orçamento. • Subseção I - Disposições Gerais; • Subseção II - Da Votação do Orçamento e Leis de Despesas. • CAPÍTULO IX - DA DEFINIÇÃO, DO USO E APLICAÇÃO, DA ATUALIZAÇÃO DOS MEIOS.
 
- TÍTULO IV - DAS FUNÇÕES EXECUTIVAS DO GOVERNO MUNICIPAL  CAPÍTULO I - DAS POLÍTICAS DE DESENVOLVIMENTO MUNICIPAL E PRESERVAÇÃO AMBIENTAL.  Seção I - Dos Serviços Municipais e Políticas Públicas.  Seção II - Da Preservação Ambiental e Patrimônio Cultural.  CAPÍTULO II - DOS DIREITOS SOCIAIS E COLETIVOS, E DA AÇÃO SOCIAL.  Seção I - Disposições Gerais.  Seção II - Da Ação Social.  Subseção I - Da Educação Social;  Subseção II - Do Apoio aos Grupos Produtivos;  Subseção III – Da Assistência Devida ao Cidadão e à Família.  CAPÍTULO III - DA JUSTIÇA E DA SEGURANÇA.  CAPÍTULO IV - DO DESENVOLVIMENTO ECONÔMICO E SOCIAL.  CAPÍTULO V - DA EDUCAÇÃO, DA CULTURA E DO LAZER.  Seção I - Disposições Gerais.  Seção II - Da Educação.  Seção III - Da Cultura, dos Desportos e do Lazer.  CAPÍTULO VI - DA SAÚDE.  Seção I - Disposições Gerais.  Seção II - Da Saúde Pública.  CAPÍTULO VII - DOS TRANSPORTES E DAS COMUNICAÇÕES VIÁRIAS.  Seção I - Disposições Gerais.  Seção II – Do Transporte Coletivo.
+• TÍTULO IV - DAS FUNÇÕES EXECUTIVAS DO GOVERNO MUNICIPAL • CAPÍTULO I - DAS POLÍTICAS DE DESENVOLVIMENTO MUNICIPAL E PRESERVAÇÃO AMBIENTAL. • Seção I - Dos Serviços Municipais e Políticas Públicas. • Seção II - Da Preservação Ambiental e Patrimônio Cultural. • CAPÍTULO II - DOS DIREITOS SOCIAIS E COLETIVOS, E DA AÇÃO SOCIAL. • Seção I - Disposições Gerais. • Seção II - Da Ação Social. • Subseção I - Da Educação Social; • Subseção II - Do Apoio aos Grupos Produtivos; • Subseção III – Da Assistência Devida ao Cidadão e à Família. • CAPÍTULO III - DA JUSTIÇA E DA SEGURANÇA. • CAPÍTULO IV - DO DESENVOLVIMENTO ECONÔMICO E SOCIAL. • CAPÍTULO V - DA EDUCAÇÃO, DA CULTURA E DO LAZER. • Seção I - Disposições Gerais. • Seção II - Da Educação. • Seção III - Da Cultura, dos Desportos e do Lazer. • CAPÍTULO VI - DA SAÚDE. • Seção I - Disposições Gerais. • Seção II - Da Saúde Pública. • CAPÍTULO VII - DOS TRANSPORTES E DAS COMUNICAÇÕES VIÁRIAS. • Seção I - Disposições Gerais. • Seção II – Do Transporte Coletivo.
 
- TÍTULO V - DAS DISPOSIÇÕES GERAIS  Atos das Disposições Transitórias.  Constituintes Municipais.
+• TÍTULO V - DAS DISPOSIÇÕES GERAIS • Atos das Disposições Transitórias. • Constituintes Municipais.
 
 PREÂMBULO
 
@@ -2469,35 +2469,35 @@ título quando se submeterem a concursos para fins de efetivação, na forma da 
 
 CONSTITUINTES MUNICIPAIS
 
- Presidente da Mesa Diretora
+• Presidente da Mesa Diretora
 
 Carlos Francisco Ribeiro (PSDB)
 
- Vice-Presidente
+• Vice-Presidente
 
 José Wellington Rodrigues (PSDB)
 
- 1º Secretário
+• 1º Secretário
 
 Nancy Barbosa Vale Avelar Motta (PSDB)
 
- 2º Secretário
+• 2º Secretário
 
 José Maria Alves (PSC)
 
- Presidente da Comissão de Sondagens e Propostas
+• Presidente da Comissão de Sondagens e Propostas
 
 Jorge Antônio Costa Lima (PSDB)
 
- Presidente da Comissão de Sistematização
+• Presidente da Comissão de Sistematização
 
 Francisco Bento de Sousa Neto (PSDB)
 
- Relator da Comissão de Sondagens e Propostas
+• Relator da Comissão de Sondagens e Propostas
 
 Gerson Benedicto Rhein (PMDB)
 
- Relator da Comissão de Sistematização
+• Relator da Comissão de Sistematização
 
 Antônio Sérgio Gomes Beviláqua (PSDB)
 

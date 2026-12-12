@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149951
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149951"
-sha256_texto: "97cfe524ae8ec1fc0df120f144eba3276c3fe1bc7bc9e60c0462423fe674077c"
+sha256_texto: "8138d434493d48c3142cd9246c93da2711b9b86b11abf602b587d43b4fbc2d64"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98079, de 11 de março de 2026
@@ -41,7 +41,7 @@ função air fryer aquecido por resistência elétrica de 3150 W, medindo 59,5 c
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

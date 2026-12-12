@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145557
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145557/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145557"
-sha256_texto: "1db39a429a9a3b366749598242c458b3151d2c5eb1caf0e2357eb92d40a1097a"
+sha256_texto: "f849af207c835c1acabcc98bf4b1c05f9e992f866d0106f991af795ec6159c84"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98179, de 18 de julho de 2025
@@ -40,7 +40,7 @@ embalagens plásticas de 670 g, contendo 22 unidades, denominado comercialmente 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação cinfidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação cinfidencial.
 
 FUNDAMENTOS
 

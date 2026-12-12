@@ -18,7 +18,7 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO No 411, DE 6 DE MAIO DE 2009 Publicada no DOU nº 86, de 08/05/2009, págs. 93-96
 
-Correlação  Complementa a Resolução nº 379/2006.  Resolução alterada pela 474/2016 em seus arts. 6º e 9º e anexos II, III e VII.
+Correlação • Complementa a Resolução nº 379/2006. • Resolução alterada pela 474/2016 em seus arts. 6º e 9º e anexos II, III e VII.
 
 Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.
 

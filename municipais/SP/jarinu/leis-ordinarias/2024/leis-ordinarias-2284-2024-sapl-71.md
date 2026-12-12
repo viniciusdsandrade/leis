@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/71"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2024/71/lo_2284_2024.pdf"
 sha256_fonte: "674e994418ce7e292e7f0f05ebda9ff0c5e5ca337ef0ae8e08e3a70e862850e1"
-sha256_texto: "14e3dd3f8a33f832b609cbbfc787f5e4d561c6e5b6d63ca60950117cbc2014d3"
+sha256_texto: "ae6a0cf876e316cea565036d04d2d788a19c8dc87860a729341f29b41a87dbf7"
 baixado_em: "2026-11-17"
 ---
 
@@ -21,7 +21,7 @@ LEI N° 2284 DE 08 DE ABRIL DE 2024.
 
 “Altera dispositivos da Lei Municipal nº 2.153, de 09 de dezembro de 2021 que dispõe sobre a concessão de vale alimentação aos servidores públicos municipais de Jarinu/SP”.
 
- DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
+  DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
 **Art. 1°.** O “caput” do Artigo 1º da Lei Municipal nº 2.153/2021 passa a vigorar com a seguinte redação:
 

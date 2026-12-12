@@ -14,7 +14,7 @@ data_publicacao: "2022-02-16"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/790"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_2022411516230904b84a03cd1d6bb612538846e256f0.pdf"
 sha256_fonte: "c02b5e4ab893654babcb00547401c701daaa696b390b3ed6e34683bf0ba43934"
-sha256_texto: "1858a55aebbef7a2e04a1d5d5550397993a42cb6eec3beced5d5b52ac20ad0cf"
+sha256_texto: "30a7fc3117f61ca1cfd27979de4ef9d6cca35b1ab28423020fa92501bd0a5ca3"
 baixado_em: "2026-11-19"
 ---
 
@@ -68,49 +68,49 @@ Representantes do Poder Público:
 
 1. Secretaria Municipal de Defesa Social e Mobilidade Urbana:
 
- Representante titular:
+• Representante titular:
 
-Geyson Fernando Moro  Representante suplente:
+Geyson Fernando Moro • Representante suplente:
 
 Catharina Brandão Cecilio
 
 2. Secretaria Municipal de Educação:
 
- Representante titular:
+• Representante titular:
 
-Vaniele Rodrigues Rojo  Representante suplente:
+Vaniele Rodrigues Rojo • Representante suplente:
 
 Claudia de Sousa Jesus
 
 3. Secretaria Municipal de Planejamento Ambiental:
 
- Representante titular:
+• Representante titular:
 
-Maria Aurora Gordeeff  Representante suplente:
+Maria Aurora Gordeeff • Representante suplente:
 
 Vitor Meneghesso
 
 4. Secretaria Municipal de Assistência Social e Cidadania:
 
- Representante titular:
+• Representante titular:
 
-Karine Teixeira Schwanke  Representante suplente:
+Karine Teixeira Schwanke • Representante suplente:
 
 Monica de Almeida Marin Lima
 
 5. Secretaria Municipal de Justiça:
 
- Representante titular:
+• Representante titular:
 
-Dr. Roberto Monteiro Junqueira Lopes  Representante suplente:
+Dr. Roberto Monteiro Junqueira Lopes • Representante suplente:
 
 Alexandre Vieira Kuhn
 
 6. Secretaria Municipal de Desenvolvimento Econômico:
 
- Representante titular:
+• Representante titular:
 
-Tiago de Paula Pereira  Representante suplente:
+Tiago de Paula Pereira • Representante suplente:
 
 Angélica Martins Fernandes Bastos
 
@@ -120,49 +120,49 @@ Representantes da Sociedade Civil:
 
 1. Transporte Individual de Passageiros – Taxistas;
 
- Representante titular:
+• Representante titular:
 
-Rafael Gustavo Calado Farias  Representante suplente:
+Rafael Gustavo Calado Farias • Representante suplente:
 
 Diomar Costa Leandro
 
 2. Transporte Escolar - Escolares;
 
- Representante titular:
+• Representante titular:
 
-Dionildo Tiano Bonfim  Representante suplente:
+Dionildo Tiano Bonfim • Representante suplente:
 
 Vinícius Leandro Bruno dos Santos
 
 3. Transporte Coletivo Urbano atuante no Município;
 
- Representante titular:
+• Representante titular:
 
-Gerson Rossi  Representante suplente:
+Gerson Rossi • Representante suplente:
 
 Antônio Donizeti Turchette
 
 4. Associação Comercial e Industrial de Vinhedo – ACIVI;
 
- Representante titular:
+• Representante titular:
 
-Flamarion Brandão Polga  Representante suplente:
+Flamarion Brandão Polga • Representante suplente:
 
 José Mariano
 
 5. Associação Empresarial de Vinhedo – AEVI;
 
- Representante titular:
+• Representante titular:
 
-Marcos Roberto Capellato  Representante suplente:
+Marcos Roberto Capellato • Representante suplente:
 
 Paulo Sérgio Primo Júnior
 
 6. Associação de Moradores dos Bairros de Vinhedo:
 
- Representante titular:
+• Representante titular:
 
-Wilson Donizeti Paffaro  Representante suplente:
+Wilson Donizeti Paffaro • Representante suplente:
 
 André Luis Gasparini.
 

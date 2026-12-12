@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142038
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142038/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142038"
-sha256_texto: "a5586a5fee95d23011f9c5f91406083898814915de244d5e1b2448767eb3ee88"
+sha256_texto: "1ea07d4014ffb2e9e1d33eedda7eedebb30876e50180121f22d906110522cc31"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98366, de 25 de outubro de 2024
@@ -40,7 +40,7 @@ com medidas aproximadas de 300 m de comprimento, 150 cm de largura, 0,188 cm de 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146721
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146721/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146721"
-sha256_texto: "4a5011ea19c865b6a3f9f99d656d7019a70048f68512e44f6bdf155bd03f1419"
+sha256_texto: "aca536d98080bc21c5ed673b8d77a407b58e6cb5989c720110e75ca400873f62"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 209, de 25 de setembro de 2025
@@ -126,7 +126,7 @@ petróleo (GLP), de derivados de petróleo ou de gás natural, e de querosene de
 
 ● Gasolinas, inclusive gasolina de aviação, óleo diesel, querosene de 0,24 1,00 3,00 0,65 4,89 9060 aviação, GLP (derivado de petróleo ou de gás natural) e demais produtos derivados de petróleo adquiridos de produtores e de importadores por órgãos da administração pública federal, e suas autarquias e fundações; ● Produtos derivados de petróleo (exceto os seguintes produtos: gasolinas distintas da gasolina de aviação, óleo diesel, querosene de aviação e GLP (derivado de petróleo ou de gás natural)) adquiridos de distribuidores e varejistas por órgãos da administração pública federal, e suas autarquias e fundações; [...]
 
- Gasolinas, exceto gasolina de aviação, óleo diesel, querosene de 0,24 1,00 0,00 0,00 1,24 8739 aviação, GLP (derivado de petróleo ou de gás natural) adquiridos de distribuidores e varejistas por órgãos da administração pública federal, e suas autarquias e fundações;
+• Gasolinas, exceto gasolina de aviação, óleo diesel, querosene de 0,24 1,00 0,00 0,00 1,24 8739 aviação, GLP (derivado de petróleo ou de gás natural) adquiridos de distribuidores e varejistas por órgãos da administração pública federal, e suas autarquias e fundações;
 
 [...]
 

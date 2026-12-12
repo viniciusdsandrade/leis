@@ -2715,9 +2715,9 @@ COMISSÃO DE AVALIAÇÃO:
 
 Para plena efetivação do plano caberá a equipe de monitoramento, o acompanhamento permanente das etapas de execução que foram realizadas.
 
- Aferição da meta no início, meio e Plano Estadual fim de cada mandato;  % execução das estratégias início, • METAS 10 ANOS ESTRATÉGIAS GERAIS meio e fim de mandato
+• Aferição da meta no início, meio e Plano Estadual fim de cada mandato; • % execução das estratégias início, • METAS 10 ANOS ESTRATÉGIAS GERAIS meio e fim de mandato
 
-Plano de Ação  Aferição anual ou bianual da meta; • 04 ANOS PPA METAS ESTRATÉGIAS  % execução das estratégias início, ESPECIFICAS meio e fim de mandato  Monitoramento Plano Operacional bimestral/trimestral das entregas dos projetos de cada estratégia. • PROJETO/ENTREGAS
+Plano de Ação • Aferição anual ou bianual da meta; • 04 ANOS PPA METAS ESTRATÉGIAS • % execução das estratégias início, ESPECIFICAS meio e fim de mandato • Monitoramento Plano Operacional bimestral/trimestral das entregas dos projetos de cada estratégia. • PROJETO/ENTREGAS
 
 Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 231
 

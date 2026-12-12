@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143658
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143658"
-sha256_texto: "f3b6c7aca5ee2ad605a5c3453af20876a71ba91cd2947e63ac4f0eb97b155e68"
+sha256_texto: "bc5c1476bebd02f0374b50a3cf172b1efe5acffde8ff86f450883cbb4e50052f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98067, de 27 de março de 2025
@@ -41,7 +41,7 @@ ainda de farinha de trigo, leite, margarina, açúcar, água, sal e fermento sec
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

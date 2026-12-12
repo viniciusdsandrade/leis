@@ -59,12 +59,12 @@ ANEXO ÚNICO
 
 QUADRO DE PESSOAL EFETIVO DA SECRETARIA DE JUSTIÇA E DIREITOS HUMANOS (parte administrativa e técnica da sede) GRUPO QUANT. HABILIDADES EXIGIDA OCUPACIONAL/CARGO/ESPECIALIDADE
 
-I – GRUPO OCUPACIONAL OPERACIONAL – GOO  Cargo: Agente Operacional de Serviços  Especialidades:
+I – GRUPO OCUPACIONAL OPERACIONAL – GOO ➢ Cargo: Agente Operacional de Serviços ➢ Especialidades:
 
 1 – Agente de Manutenção Especializada 03 - Ensino Fundamental 2 – Auxiliar de Serviços Administrativo 16 - Ensino Fundamental 3 – Auxiliar de Serviços Gerais 11 - Ensino Fundamental 4 – Motorista 05 - Ensino Fundamental com Carteira Nacional de Habilitação
 
-II – GRUPO OCUPACIONAL TÉCNICO – GOT  Cargo: Agente Técnico de Serviços  Especialidades: 1 – Técnico de Apoio Administrativo 17 - Ensino Médio 2 – Técnico de Manutenção e Projeto 02 - Ensino Médio 3 – Técnico Agrícola 02 - Ensino Médio 4 – Técnico de Enfermagem 31 - Ensino Médio 5 – Técnico em Pesquisa e Estatística 02 - Ensino Médio 6 – Técnico da Tecnologia da Informação 04 - Ensino Médio
+II – GRUPO OCUPACIONAL TÉCNICO – GOT ➢ Cargo: Agente Técnico de Serviços ➢ Especialidades: 1 – Técnico de Apoio Administrativo 17 - Ensino Médio 2 – Técnico de Manutenção e Projeto 02 - Ensino Médio 3 – Técnico Agrícola 02 - Ensino Médio 4 – Técnico de Enfermagem 31 - Ensino Médio 5 – Técnico em Pesquisa e Estatística 02 - Ensino Médio 6 – Técnico da Tecnologia da Informação 04 - Ensino Médio
 
-III – GRUPO OCUPACIONAL SUPERIOR – GOS  Cargo: Agente Superior de Serviços  Especialidades:
+III – GRUPO OCUPACIONAL SUPERIOR – GOS ➢ Cargo: Agente Superior de Serviços ➢ Especialidades:
 
 1 – Administrador 02 - Curso Superior. em Administração 2– Assistente Social 16 - Curso Superior em Ciências Sociais 3 – Clinico Geral 15 - Curso Sup. em Medicina 4 – Contador 02 - Curso Sup.em C.Contábeis 5 – Dentista 15 - Curso Sup.em Odontologia 6 – Enfermeiro 12 - Curso Sup.em Enfermagem 7 – Farmacêutico 02 - Curso Sup em Farmácia 8 – Ginecologista 02 - Curso Sup em Medicina 9 – Psiquiatra 07 - Curso Sup. em Psiquiatria 10 – Psicólogo 13 - Curso Sup em Psicologia 11 – Nutricionista 02 - Curso Superior Nutrição 12 – Terapeuta Ocupacional 04 - Curso Sup em Terapia TOTAL 185

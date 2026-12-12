@@ -75,84 +75,84 @@ partes:
 
 a) caberá à UNIVERSIDADE:
 
- ceder, gratuitamente, o Museu Itinerante e Interativo de Ciências – MIIC para uma exposição
+• ceder, gratuitamente, o Museu Itinerante e Interativo de Ciências – MIIC para uma exposição
 aberta à comunidade do Município de Nova Prata, no período acima referido;
 
- orientar a montagem e desmontagem da estrutura física do MIIC, através de pessoal por ela
+• orientar a montagem e desmontagem da estrutura física do MIIC, através de pessoal por ela
 designado;
 
- supervisionar e acompanhar as visitas do público visitante, durante o período da exposição;
+• supervisionar e acompanhar as visitas do público visitante, durante o período da exposição;
 
- ministrar as sessões de apresentação do Planetário, durante o período de 01 a 03 de junho de 2007.
+• ministrar as sessões de apresentação do Planetário, durante o período de 01 a 03 de junho de 2007.
 
-
+•
 a.1.) Os materiais que serão disponibilizados pelo MIIC são:
 
 Painéis:
 
- Hipótese sobre o Universo Primitivo,
- Espectro de absorção de luz pela clorofila,
- Fotóssíntese,
- Estrutura dos Vegetais,
- A luminosidade e a distribuição dos seres vivos no sistema marinho,
- A influência da luz no sexo das Tartarugas;
- Termorregulação em Lagartos,
- Efeitos Estufa;
- Ciclo da àgua,
- Balanço de Energia,
- Conservação Fotovoltaica,
- Planta de Dia Longo e Dia Curto;
- A tabela Periódica;
- Luz: O gradiente da Luz e a Distribuição Vertical da Floresta.
+▪ Hipótese sobre o Universo Primitivo,
+▪ Espectro de absorção de luz pela clorofila,
+▪ Fotóssíntese,
+▪ Estrutura dos Vegetais,
+▪ A luminosidade e a distribuição dos seres vivos no sistema marinho,
+▪ A influência da luz no sexo das Tartarugas;
+▪ Termorregulação em Lagartos,
+▪ Efeitos Estufa;
+▪ Ciclo da àgua,
+▪ Balanço de Energia,
+▪ Conservação Fotovoltaica,
+▪ Planta de Dia Longo e Dia Curto;
+▪ A tabela Periódica;
+▪ Luz: O gradiente da Luz e a Distribuição Vertical da Floresta.
 
 Túnel:
 
- Tunel de Lona
- Tela Branca Interna
- Caixa com Rochas Luminescentes
- Caixa de Projeção de Luz
- Holografia
+▪ Tunel de Lona
+▪ Tela Branca Interna
+▪ Caixa com Rochas Luminescentes
+▪ Caixa de Projeção de Luz
+▪ Holografia
 
 Experimentos:
 
- Van der Graff
- Robot com rádio
- Termômetro de radiação com duas casinhas para simulação do efeito Estufa
- Caixa de espelho e luzes
- Lupa
- Luneta simples
- Oficina sobre efeito estufa
+▪ Van der Graff
+▪ Robot com rádio
+▪ Termômetro de radiação com duas casinhas para simulação do efeito Estufa
+▪ Caixa de espelho e luzes
+▪ Lupa
+▪ Luneta simples
+▪ Oficina sobre efeito estufa
 
 b) caberá ao MUNICÍPIO, sem gerar ônus de qualquer espécie à
 UNIVERSIDADE:
 
- responsabilizar-se pelo transporte dos equipamentos e materias em caminhão baú equipado para
+• responsabilizar-se pelo transporte dos equipamentos e materias em caminhão baú equipado para
 materiais frágeis, que deverão ser retirados no dia 30 de maio de 2007 junto ao Museo de Ciências
 Naturais, na Cidade Universitária da UNIVERSIDADE, com retorno previsto para o dia 12 de junho
 de 2007, no mesmo local que foram retirados.
 
- arcar com as despesas de transporte, hospedagem e alimentação da equipe do MIIC, previamente
+• arcar com as despesas de transporte, hospedagem e alimentação da equipe do MIIC, previamente
 ajustadas entre as partes;
- disponibilizar 3 carregadores e 1 eletricista para a montagem no dia 31 de maio de 2007, pela manhã,
+• disponibilizar 3 carregadores e 1 eletricista para a montagem no dia 31 de maio de 2007, pela manhã,
 e desmontagem ao final do evento;
 
- providenciar na limpeza do local da exposição;
- disponibilizar equipe de 3 a 5 voluntários para auxiliarem nas atividades da exposição do MIIC,
+• providenciar na limpeza do local da exposição;
+• disponibilizar equipe de 3 a 5 voluntários para auxiliarem nas atividades da exposição do MIIC,
 sendo de preferência alunos da UNIVERSIDADE. Os mesmos receberão treinamento no dia 31 de
 maio de 2007, durante a montagem dos equipamentos;
 
- arcar com despesas de materiais elétricos para ajustes eventuais, durante a exposição (fios,
+• arcar com despesas de materiais elétricos para ajustes eventuais, durante a exposição (fios,
 tomadas, instalações).
 
- fornecer atestados de participação para os docentes e alunos da UNIVERSIDADE que atuarem
+• fornecer atestados de participação para os docentes e alunos da UNIVERSIDADE que atuarem
 durante a exposição;
 
- registrar a visitação ao evento em “Livro de Presenças”, fornecido pela UNIVERSIDADE;
+• registrar a visitação ao evento em “Livro de Presenças”, fornecido pela UNIVERSIDADE;
 
- aplicar, durante a realização do evento, instrumento de avaliação como objetivo de analisar a
+• aplicar, durante a realização do evento, instrumento de avaliação como objetivo de analisar a
 atuação do MIIC junto à comunidade em geral.
 
- zelar pela guarda e segurança dos equipamentos e materiais cedidos, devendo os mesmos serem entregues ao
+• zelar pela guarda e segurança dos equipamentos e materiais cedidos, devendo os mesmos serem entregues ao
 final do evento nas mesmas condições em que foram retirados. Na hipótese de ocorrer prejuízo ou dano o
 MUNICIPIO deverá ressarci-los à UNIVERSIDADE.
 
