@@ -1,0 +1,60 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "14060",
+  "data": "2010-08-06",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 14.060, de 6 de agosto de 2010",
+  "slug": "decretos-14060-2010",
+  "arquivo_sil": "dec14060-atual.doc",
+  "ementa_sil": "Regulamenta a Lei nº 8.616/03, que \"Contém o Código de Posturas do Município de Belo Horizonte\".",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/14060/2010",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769f142664019f6077e29601a4",
+  "sil_id_doc_da_norma": "2c907f769f142664019f6077e29601a4",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2010/decretos-14060-2010.md",
+  "sha256": "4f01fd9af6e7a8e12c68f1329da857f86a7195428c1c49f8bd1ab7c206c3d514",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-14060-2010.doc",
+  "sha256_fonte": "750ed140509c94545005f14315146f8fa56dacfa606ca014a7aafb7c0713a1b7",
+  "sha256_corpo": "52d29c57ae461aa2d29f366a14d61ef899c01e90510764942f3e8dc5d16a5837",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T04:18:23.956353",
+  "anexos": [
+    {
+      "nome": "dec14060-anexoI-atual.xls",
+      "sil_id_doc_da_norma": "2c907f769e168d57019e1bdb7b64001f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769e168d57019e1bdb7b64001f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14060-anexoi-atual.xls",
+      "sha256_fonte": "cd722994735ba610846181625859a8aae9c53aec2a67c94ba2e7976c8321310e",
+      "bytes": 367104
+    },
+    {
+      "nome": "dec14060-anexoII.doc",
+      "sil_id_doc_da_norma": "2c907f76515d93b1015278a6b8fd0e0f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b1015278a6b8fd0e0f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14060-anexoii.doc",
+      "sha256_fonte": "4a6893dd253175a93dc3e7ae742fd45df1eeb11cbf7e763436eb56b459877697",
+      "bytes": 27648
+    },
+    {
+      "nome": "dec14060-anexoIII.doc",
+      "sil_id_doc_da_norma": "2c907f7655a706300155a733df8c0015",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7655a706300155a733df8c0015",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14060-anexoiii.doc",
+      "sha256_fonte": "548cab6a2022cc1773845e280c02f17ed521948af1b0503709caabe81a9fd974",
+      "bytes": 39936
+    },
+    {
+      "nome": "dec14060-anexoIV.pdf",
+      "sil_id_doc_da_norma": "2c907f768b4220b8018b613c3e05004a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768b4220b8018b613c3e05004a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14060-anexoiv.pdf",
+      "sha256_fonte": "4fc7ed12182926a9053c8a5bca453a6c3f45bc78e5f52e50fe69a3e77aedf98d",
+      "bytes": 797932
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

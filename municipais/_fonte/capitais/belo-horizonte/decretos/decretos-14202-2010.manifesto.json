@@ -1,0 +1,100 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "14202",
+  "data": "2010-11-30",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 14.202, de 30 de novembro de 2010",
+  "slug": "decretos-14202-2010",
+  "arquivo_sil": "dec14202.doc",
+  "ementa_sil": "Declara em situação anormal, caracterizada como Situação de Emergência, as áreas do Município de Belo Horizonte afetadas por enxurradas ou inundações bruscas.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/14202/2010",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1de786e02ff",
+  "sil_id_doc_da_norma": "2c907f762c836d29012ca1de786e02ff",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2010/decretos-14202-2010.md",
+  "sha256": "00ceb487804d2de8267476b1f71a8ac5ebd4046078f8c07f4674cdce26dd7e73",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-14202-2010.doc",
+  "sha256_fonte": "46903a924aa9332e485823dc09232d0e421d1096e3e406a1e8579ebe101c0476",
+  "sha256_corpo": "5167cdf16f127e9815548c754bf3ddb72b6aad7781500c9da6d09af0145ea814",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T03:54:46.929314",
+  "anexos": [
+    {
+      "nome": "dec14202-Anexo I.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1deac0f0301",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1deac0f0301",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-i.pdf",
+      "sha256_fonte": "8068b33eb17aaa30f8f01251beb6879995c5be4a9e769512ef0912695c2be9d5",
+      "bytes": 135078
+    },
+    {
+      "nome": "dec14202-Anexo II.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1dee94b0303",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1dee94b0303",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-ii.pdf",
+      "sha256_fonte": "2d976a01099794f600dafa5dbec111df4cba096719fab59532121c847290e2e9",
+      "bytes": 140840
+    },
+    {
+      "nome": "dec14202-Anexo III.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1df1d870305",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1df1d870305",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-iii.pdf",
+      "sha256_fonte": "2e568cca5bee8e7acc3cba8c5cae247a5d26e4ceae7f035b373fc2df1b679a4f",
+      "bytes": 155140
+    },
+    {
+      "nome": "dec14202-Anexo IV.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e333300307",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e333300307",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-iv.pdf",
+      "sha256_fonte": "1234427df182d8a24f74aa92a7e9c42d0c293645612b88145ecfba982afec815",
+      "bytes": 118151
+    },
+    {
+      "nome": "dec14202-Anexo IX.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e4e3d60311",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e4e3d60311",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-ix.pdf",
+      "sha256_fonte": "67b0c0578f27d0c16eca8a468343f72597f46637794341752564462b0f5f9c6d",
+      "bytes": 1489826
+    },
+    {
+      "nome": "dec14202-Anexo V.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e374d50309",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e374d50309",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-v.pdf",
+      "sha256_fonte": "4d314eb1b7a7fdf63678893d4f3d43e2fd5d24184f03a472c8efc0ec96e95260",
+      "bytes": 1240870
+    },
+    {
+      "nome": "dec14202-Anexo VI.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e3c25d030b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e3c25d030b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-vi.pdf",
+      "sha256_fonte": "f5f73f900e514a6cd452df3c8699e94aa4fb94b9e7fb2bbcfa553ff514489703",
+      "bytes": 2652577
+    },
+    {
+      "nome": "dec14202-Anexo VII.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e3feff030d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e3feff030d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-vii.pdf",
+      "sha256_fonte": "a5302ac199af3163f104b31f09e5b66374a2cab97f0fe1492f2319b41c8ac71e",
+      "bytes": 3545753
+    },
+    {
+      "nome": "dec14202-Anexo VIII.pdf",
+      "sil_id_doc_da_norma": "2c907f762c836d29012ca1e4a9fa030f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012ca1e4a9fa030f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14202-anexo-viii.pdf",
+      "sha256_fonte": "9714396eb10860d91ad2147f962a8f9f49f8d5c19f60f446882b042ec6e45159",
+      "bytes": 1565673
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
