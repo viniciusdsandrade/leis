@@ -11,6 +11,8 @@ São dois casos:
 
 O que fica de fora da tabela continua no texto, e scripts/auditar.py conta como caractere sem leitura. Os códigos abaixo de
 U+F020 são, em geral, o número do glifo numa fonte recortada, e não dizem que letra é: `numeros_de_glifo`.
+
+A caixa de marcar dos formulários (Wingdings 0x7F) chega também sem o 0xF000, como o caractere de controle U+007F: `caixas`.
 """
 import re
 
@@ -27,6 +29,8 @@ SIMBOLOS = {
 }
 DESLOCADO = re.compile("[\uf020-\uf0ff]+(?:[ \xa0]+[\uf020-\uf0ff]+)*")
 PARAGRAFO = re.compile("\uf0a7(?=[ \xa0]?(?:\\d+[ \xa0]?(?:[ºª°\uf0b0]|o\\b)|[ÚúUu]nico\\b))")
+CAIXA = re.compile(r"(?<![^\W_])\x7f|(?<=[A-ZÀ-Ý])\x7f(?=[A-ZÀ-Ý])")
+OUTRO_CONTROLE = re.compile(r"[\x00-\x08\x0e-\x1f\x80-\x9f]")
 LETRA_OU_ALGARISMO = re.compile(r"[^\W_]")
 
 
@@ -67,9 +71,21 @@ def numeros_de_glifo(texto):
     return len(re.findall("[\uf000-\uf01f]", texto))
 
 
+def caixas(texto):
+    """Troca por "☐" o U+007F dos formulários, o que está solto ou entre duas opções ("☐ Sim", "☐PARCIAL☐TOTAL").
+
+    Um só no texto, ou no fim de uma palavra ("JÂNIO\x7f QUADROS"), é sobra de digitação. Com outros caracteres de controle,
+    a fonte não tem mapa, e o U+007F é uma letra qualquer. Nos dois casos ele fica, para scripts/auditar.py contar."""
+    if texto.count("\x7f") < 2 or OUTRO_CONTROLE.search(texto):
+        return texto
+    trocado = CAIXA.sub("☐", texto)
+    return trocado if trocado.count("☐") - texto.count("☐") > 1 else texto
+
+
 def ler(texto, simbolos=None):
     """O texto com os caracteres privados trocados pelos que representam. `simbolos` acrescenta à tabela os códigos que só
     fazem sentido num documento, como a ligadura "fi" de uma fonte recortada."""
+    texto = caixas(texto)
     if not PRIVADO.search(texto):
         return texto
     tabela = {**SIMBOLOS, **(simbolos or {})}

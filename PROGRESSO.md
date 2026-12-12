@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 12/12/2026 19:35:14 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 12/12/2026 19:39:16 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.584.214 documentos · 1.429.387 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
+**1.584.217 documentos · 1.429.389 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 65.182 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 65.179 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -93,16 +93,16 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-895.857 documentos · 759.961 / ~1.991.401 nas séries com meta (38.2%) · 16.059 sem meta
+895.860 documentos · 759.963 / ~1.991.401 nas séries com meta (38.2%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
-100.343 documentos · 94.403 / ~139.853 nas séries com meta (67.5%) · 5.940 sem meta
+100.344 documentos · 94.404 / ~139.853 nas séries com meta (67.5%) · 5.940 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | 🟦 | Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos | 75.827 | 115.238 | `reguladores/rfb` | RFB — Sijut (23 espécies normativas) e Diário Oficial da União |
-| 🟦 | CONFAZ: convênios, protocolos, ajustes SINIEF, despachos e atos COTEPE | 16.932 | 17.815 | `reguladores/confaz` | portal oficial CONFAZ e Diário Oficial da União (in.gov.br) |
+| 🟦 | CONFAZ: convênios, protocolos, ajustes SINIEF, despachos e atos COTEPE | 16.933 | 17.815 | `reguladores/confaz` | portal oficial CONFAZ e Diário Oficial da União (in.gov.br) |
 | 🟦 | Tesouro Nacional: portarias e instruções | 466 | 2.000 | `reguladores/stn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Procuradoria-Geral da Fazenda Nacional | 255 | 1.500 | `reguladores/pgfn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | CARF: súmulas e resoluções | 76 | 300 | `reguladores/carf` | Diário Oficial da União (in.gov.br) |
@@ -126,11 +126,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Infralegal — saúde
 
-51.683 documentos · 28.305 / ~34.400 nas séries com meta (82.3%) · 0 sem meta
+51.684 documentos · 28.305 / ~34.400 nas séries com meta (82.3%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ✅ | ANVISA: RDC, instruções normativas e portarias | 26.243 | 3.100 | `reguladores/anvisa` | Diário Oficial da União (in.gov.br) |
+| ✅ | ANVISA: RDC, instruções normativas e portarias | 26.244 | 3.100 | `reguladores/anvisa` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Ministério da Saúde: portarias GM/MS e consolidadas | 24.394 | 30.000 | `reguladores/ms` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Conselho Nacional de Saúde: resoluções | 211 | 700 | `reguladores/cns` | Diário Oficial da União (in.gov.br) |
 | ✅ | ANS: resoluções normativas | 835 | 600 | `reguladores/ans` | Diário Oficial da União (in.gov.br) |
@@ -280,7 +280,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-464.580 documentos · 459.319 / ~1.519.588 nas séries com meta (30.2%) · 0 sem meta
+464.581 documentos · 459.320 / ~1.519.588 nas séries com meta (30.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -294,7 +294,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Espírito Santo (ES) | 0 | 36.084 | `estaduais/ES/decretos` | Diário Oficial (por matéria) |
 | 🟦 | Goiás (GO) | 16.433 | 26.093 | `estaduais/GO/decretos` | Legisla Goiás, da Casa Civil |
 | 🟦 | Maranhão (MA) | 4 | 43.038 | `estaduais/MA/decretos` | Legisla, da Secretaria de Transparência, e Diário Oficial |
-| 🟦 | Minas Gerais (MG) | 51.901 | 67.578 | `estaduais/MG/decretos`, `estaduais/MG/decretos-nao-numerados` | ALMG (dados abertos) |
+| 🟦 | Minas Gerais (MG) | 51.902 | 67.578 | `estaduais/MG/decretos`, `estaduais/MG/decretos-nao-numerados` | ALMG (dados abertos) |
 | 🟦 | Mato Grosso do Sul (MS) | 15.173 | 16.806 | `estaduais/MS/decretos` | Legislação da Governadoria |
 | ⬜️ | Mato Grosso (MT) | 0 | 20.000 | `estaduais/MT/decretos` | IOMAT (módulo Legislação do Diário Oficial) |
 | 🟦 | Pará (PA) | 13.731 | 40.483 | `estaduais/PA/decretos` | Banco de Leis da ALEPA |

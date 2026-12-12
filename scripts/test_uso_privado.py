@@ -54,6 +54,18 @@ class UsoPrivadoTest(unittest.TestCase):
         self.assertEqual(uso_privado.ler("\uf0a7 10 mudas"), "▪ 10 mudas")
         self.assertEqual(uso_privado.ler("\uf0a7 10 ovos"), "▪ 10 ovos")
 
+    def test_caixas_de_marcar(self):
+        self.assertEqual(uso_privado.ler("<p><strong>\x7f </strong>Sim</p><p>\x7f Não</p>"), "<p><strong>☐ </strong>Sim</p><p>☐ Não</p>")
+        self.assertEqual(uso_privado.ler("Em período: \x7fPARCIAL\x7fTOTAL"), "Em período: ☐PARCIAL☐TOTAL")
+
+    def test_controle_solto_nao_e_caixa(self):
+        for texto in ("JÂNIO\x7f QUADROS", "Odontologia de\x7f Piracicaba. Odontologia de\x7f Piracicaba", "com x \x7f 1.540,800"):
+            self.assertEqual(uso_privado.ler(texto), texto)
+
+    def test_fonte_sem_mapa_nao_tem_caixa(self):
+        texto = "{|}~\x7f\x80 \x7f \x7f\x8a"
+        self.assertEqual(uso_privado.ler(texto), texto)
+
     def test_texto_comum_fica_igual(self):
         self.assertEqual(uso_privado.ler("# Lei\n\nArt. 1º  \n"), "# Lei\n\nArt. 1º  \n")
 
