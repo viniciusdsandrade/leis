@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15841",
+  "data": "2015-01-09",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.841, de 9 de janeiro de 2015",
+  "slug": "decretos-15841-2015",
+  "arquivo_sil": "dec15841.doc",
+  "ementa_sil": "Divulga os componentes das despesas aprovadas para o exercício de 2015.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15841/2015",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764ad012a1014ade0f3ac10010",
+  "sil_id_doc_da_norma": "2c907f764ad012a1014ade0f3ac10010",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2015/decretos-15841-2015.md",
+  "sha256": "4cf7c8a03f258cbdfb5b8d4dbdaf42bce4693bb0b9e373b69e0c67ab57e64261",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15841-2015.doc",
+  "sha256_fonte": "9ed1cddd8051d54e807e81204ba825b75638327d90e1ca829d4dcb20f07efde9",
+  "sha256_corpo": "8a764354f8cb8b5fe7985be67e58dae3929d8e7809c6b5c1cafdce9a2d438a0c",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T23:20:43.531552",
+  "anexos": [
+    {
+      "nome": "dec15841 - anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f764ad012a1014ade0f625f0012",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764ad012a1014ade0f625f0012",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec15841-anexo.pdf",
+      "sha256_fonte": "ac11575329aba20e1978cce68640da0568fee508161f94309b12103938e2ed32",
+      "bytes": 2393402
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

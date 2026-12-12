@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16126",
+  "data": "2015-10-28",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.126, de 28 de outubro de 2015",
+  "slug": "decretos-16126-2015",
+  "arquivo_sil": "dec16126.doc",
+  "ementa_sil": "Altera o Decreto nº 13.847/2010.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16126/2015",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76507b41700150b38650d9042a",
+  "sil_id_doc_da_norma": "2c907f76507b41700150b38650d9042a",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2015/decretos-16126-2015.md",
+  "sha256": "581d1a0a925384ee215ae3f8fa5fb3eae89b420b6f87532c142a834586b4db2c",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16126-2015.doc",
+  "sha256_fonte": "70434076265cc80df544536536119679e311e5a2b4f7fdd5fc0d057a7a2e0eec",
+  "sha256_corpo": "49b2eb62be9ef70cc9e0bb186f5e14c828d09785774e8f4f550c7a882f669a40",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T22:29:47.968477",
+  "anexos": [
+    {
+      "nome": "anexo I.pdf",
+      "sil_id_doc_da_norma": "2c907f76507b41700150b39b721d043a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76507b41700150b39b721d043a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/anexo-i.pdf",
+      "sha256_fonte": "dbfd7d20879672d665260651f528ee9ad9a6fcaf9f9bc275ac54b91e3726ef6e",
+      "bytes": 56438
+    },
+    {
+      "nome": "anexo II.pdf",
+      "sil_id_doc_da_norma": "2c907f76507b41700150b39bb107043c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76507b41700150b39bb107043c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/anexo-ii.pdf",
+      "sha256_fonte": "b0944266e87ce5ab0472176436e13acfb5babb3f408f7a7ea855be0294c6f656",
+      "bytes": 38156
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
