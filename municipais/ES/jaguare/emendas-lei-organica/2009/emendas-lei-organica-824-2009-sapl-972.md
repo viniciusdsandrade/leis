@@ -7,17 +7,17 @@ data: "2009-06-17"
 municipio: "Jaguaré"
 uf: "ES"
 codigo_ibge: "3203056"
-versao_texto: "texto integral anexado no SAPL municipal; "
+versao_texto: "texto integral anexado no SAPL municipal; parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho"
 fonte: "https://sapl.jaguare.es.leg.br/norma/972"
 fonte_texto: "https://sapl.jaguare.es.leg.br/media/sapl/public/normajuridica/2009/972/lei_no_824.2009.pdf"
 sha256_fonte: "f1bd635d72595191b0ee97a2f6285d3977a7dc4a0deec026bd83c83b1994b7a9"
-sha256_texto: "e91673e6a39690faf0a1cfddefdbd14e8039b8c2c3fb8840c204dfd969f5b3a8"
+sha256_texto: "757d756b1f830d55ba6e956195150ddb65403b13dc241a736c125de046912b9c"
 baixado_em: "2026-10-15"
 ---
 
 # Emenda a Lei Orgânica nº 824, de 17 de junho de 2009
 
-    W,        
+Prefeitura Municipal de Jaguaré Estado do Espírito Santo
 
 LEI Nº 824, de 17 de Junho de 2009.
 
@@ -42,4 +42,3 @@ Registrado e Publicado na Secretaria de Gabinete desta Prefeitura, na data supra
 Pedro Jadir Bonna Secretário de Gabinete
 
 Avenida Nove de Agosto, 2326 - Centro - Jaguaré-ES - CEP 29950.000 - CNPJ 27.744.184/0001-50 - Telefax 0XX-27-3769.2900.
-

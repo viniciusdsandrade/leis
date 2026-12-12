@@ -5,7 +5,7 @@ tipo: "Lei Complementar"
 numero: "262"
 data: 2022-03-30
 ementa: "<vlibraswidget>\"INSTITUI A MICRORREGIÃO DE ÁGUA E ESGOTO DO PIAUÍ- MRAE- E SUA RESPECTIVA ESTRUTURA DE GOVERNANÇA, ALTERA A LEI COMPLEMENTAR Nº 246, DE 30 DE DEZEMBRO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS\".</vlibraswidget>"
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho; as páginas em duas colunas foram lidas coluna a coluna"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/5185"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5185/doe_202306.06.pmd.pdf"
@@ -15,168 +15,278 @@ baixado_em: 2026-10-13
 
 DiárioDO GOVERNO Oficial ESTADO
 
-Diário Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109 Oficial 1
+Diário Oficial Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
 
 ANO XCII - 133º DA REPÚBLICA Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
 
-LEIS E DECRETOS Seção II Das funções públicas de interesse comum /(,&203/(0(17$51'('(0$5d2'( 
+LEIS E DECRETOS
+
+LEI COMPLEMENTAR Nº 262, DE 30 DE MARÇO DE 2022\*
+
+Institui a Microrregião de Água e Esgoto do Piauí - MRAE e sua respectiva estrutura de governança, altera a Lei Complementar nº 246, de 30 de dezembro de 2019.
+
+A GOVERNADORA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
+
+#### CAPÍTULO I DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+
+**Art. 1º** Esta Lei Complementar tem por objeto a instituição da Microrregião de Água e Esgoto do Piauí - MRAE e sua respectiva estrutura de governança.
+
+**Parágrafo único.** O disposto nesta Lei Complementar aplica-se ao Estado do Piauí, aos Municípios que integram a MRAE, ou com ela conveniados, e às pessoas físicas ou jurídicas, de direito público ou privado, que com elas se relacionem, no que concerne às funções públicas de interesse comum previstas no art. 3º.
+
+#### CAPÍTULO II DA MICRORREGIÃO DE ÁGUA E ESGOTO - MRAE
+
+##### Seção I Da instituição
+
+**Art. 2º** Fica a Microrregião de Água e Esgoto do Piauí – MRAE constituída pelo Estado do Piauí e por todos os municípios piauienses.
+
+**§ 1º** A criação da autarquia microrregional mencionada no caput opera-se pela transformação da Microrregião de Saneamento Básico do Vale do Rio Guaribas, com ampliação dos Municípios que a integram, bem como com a alteração de sua denominação para Microrregião de Água e Esgoto do Piauí – MRAE.
+
+**§ 2º** A MRAE possui natureza jurídica de autarquia intergovernamental de regime especial, com caráter deliberativo e normativo, e personalidade jurídica de Direito Público.
+
+**§ 3º** A autarquia microrregional não possui estrutura administrativa ou orçamentária própria e exercerá sua atividade por meio derivado, mediante o auxílio da estrutura administrativa e orçamentária dos entes da Federação que a integram ou com ela conveniados.
+
+**§ 4º** Integrarão a Microrregião os Municípios originados da incorporação, fusão ou desmembramento dos Municípios que já a integram.
+
+##### Seção II Das funções públicas de interesse comum
 
 **Art. 3º** São funções públicas de interesse comum da MRAE o planejamento, a regulação, a fiscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água, de esgotamento sanitário e de manejo de águas pluviais urbanas.
 
 **Parágrafo único.** No exercício das funções públicas de interesse comum mencionadas no caput, a Microrregião deve assegurar:
 
-I - a manutenção e a instituição de mecanismos que garantam o atendimento da população dos Municípios com menores indicadores de renda, especialmente pelo serviço Institui a Microrregião de Água e Esgoto do Piauí público de esgotamento sanitário; - MRAE e sua respectiva estrutura de governança, II - o cumprimento das metas de universalização previstas na legislação federal; e altera a Lei Complementar nº 246, de 30 de III - tanto quanto possível, política de subsídios mediante a manutenção de tarifa dezembro de 2019. uniforme para todos os Municípios que atualmente a praticam.
+I - a manutenção e a instituição de mecanismos que garantam o atendimento da população dos Municípios com menores indicadores de renda, especialmente pelo serviço público de esgotamento sanitário;
 
-##### Seção III
+II - o cumprimento das metas de universalização previstas na legislação federal; e
 
-A GOVERNADORA DO ESTADO DO PIAUÍ, Faço saber que o Poder Das finalidades Legislativo decreta e eu sanciono a seguinte Lei Complementar:
+III - tanto quanto possível, política de subsídios mediante a manutenção de tarifa uniforme para todos os Municípios que atualmente a praticam.
 
-CAPÍTULO I Art. 4º A MRAE tem por finalidade exercer as competências relativas à integração da DO OBJETO E DO ÂMBITO DE APLICAÇÃO organização, do planejamento e da execução de funções públicas previstas no artigo 3º em relação aos Municípios que a integram e a ela conveniados, dentre elas:
+##### Seção III Das finalidades
 
-**Art. 1º** Esta Lei Complementar tem por objeto a instituição da Microrregião de Água I - aprovar objetivos, metas e prioridades de interesse regional, compatibilizando-os e Esgoto do Piauí - MRAE e sua respectiva estrutura de governança. com os objetivos do Estado e dos Municípios, bem como fiscalizar e avaliar sua execução;
+**Art. 4º** A MRAE tem por finalidade exercer as competências relativas à integração da organização, do planejamento e da execução de funções públicas previstas no artigo 3º em relação aos Municípios que a integram e a ela conveniados, dentre elas:
 
-**Parágrafo único.** O disposto nesta Lei Complementar aplica-se ao Estado do Piauí, aos II - apreciar planos, programas e projetos, públicos ou privados, relativos à Municípios que integram a MRAE, ou com ela conveniados, e às pessoas físicas ou jurídicas, realização de obras, empreendimentos e atividades que tenham impacto no território de direito público ou privado, que com elas se relacionem, no que concerne às funções públicas microrregional; de interesse comum previstas no art. 3º. III - aprovar e encaminhar, em tempo útil, propostas para planos plurianuais, leis de diretrizes orçamentárias e leis orçamentárias anuais do Estado do Piauí ou da União;
+I - aprovar objetivos, metas e prioridades de interesse regional, compatibilizando-os com os objetivos do Estado e dos Municípios, bem como fiscalizar e avaliar sua execução;
 
-CAPÍTULO II IV - comunicar aos órgãos ou entidades federais que atuem no território da DA MICRORREGIÃO DE ÁGUA E ESGOTO - MRAE Microrregião as deliberações acerca dos planos relacionados com os serviços, por eles realizados.
+II - apreciar planos, programas e projetos, públicos ou privados, relativos à realização de obras, empreendimentos e atividades que tenham impacto no território microrregional;
 
-Seção I Parágrafo único. A prestação de serviços públicos de abastecimento de água e de Da instituição esgotamento sanitário deve observar plano elaborado pela Microrregião para o conjunto de municípios atendidos, podendo haver plano para apenas uma parte do território
+III - aprovar e encaminhar, em tempo útil, propostas para planos plurianuais, leis de diretrizes orçamentárias e leis orçamentárias anuais do Estado do Piauí ou da União;
 
-**Art. 2º** Fica a Microrregião de Água e Esgoto do Piauí  MRAE constituída pelo microrregional. Estado do Piauí e por todos os municípios piauienses.
+IV - comunicar aos órgãos ou entidades federais que atuem no território da Microrregião as deliberações acerca dos planos relacionados com os serviços, por eles realizados.
 
-**§ 1º** A criação da autarquia microrregional mencionada no caput opera-se pela transformação da Microrregião de Saneamento Básico do Vale do Rio Guaribas, com ampliação dos Municípios que a integram, bem como com a alteração de sua denominação para CAPÍTULO III Microrregião de Água e Esgoto do Piauí  MRAE. DA GOVERNANÇA
+**Parágrafo único.** A prestação de serviços públicos de abastecimento de água e de esgotamento sanitário deve observar plano elaborado pela Microrregião para o conjunto de municípios atendidos, podendo haver plano para apenas uma parte do território microrregional.
 
-**§ 2º** A MRAE possui natureza jurídica de autarquia intergovernamental de regime especial, com caráter deliberativo e normativo, e personalidade jurídica de Direito Público. Seção I
+#### CAPÍTULO III DA GOVERNANÇA
 
-**§ 3º** A autarquia microrregional não possui estrutura administrativa ou orçamentária Da Estrutura de Governança própria e exercerá sua atividade por meio derivado, mediante o auxílio da estrutura administrativa e orçamentária dos entes da Federação que a integram ou com ela conveniados. Art. 5º Integram a estrutura de governança da autarquia microrregional:
+##### Seção I Da Estrutura de Governança
 
-**§ 4º** Integrarão a Microrregião os Municípios originados da incorporação, fusão ou I - o Colegiado Microrregional, composto por um representante de cada Município desmembramento dos Municípios que já a integram. queintegra a MRAE ou com ela conveniada e por um representante do Estado do Piauí;
+**Art. 5º** Integram a estrutura de governança da autarquia microrregional:
 
-2 Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+I - o Colegiado Microrregional, composto por um representante de cada Município queintegra a MRAE ou com ela conveniada e por um representante do Estado do Piauí;
 
-II - o Comitê Técnico, composto por oito representante dos Municípios, eleitos Subseção II pelo Colegiado Microrregional, e por três representantes do Estado, designados pelo Das atribuições Governador;
+II - o Comitê Técnico, composto por oito representante dos Municípios, eleitos pelo Colegiado Microrregional, e por três representantes do Estado, designados pelo Governador;
 
-III - o Conselho Participativo, composto por representantes da sociedade civil, Art. 7º São atribuições do Colegiado Microrregional: sendo: I - instituir diretrizes sobre o planejamento, a organização e a execução de funções
+III - o Conselho Participativo, composto por representantes da sociedade civil, sendo:
 
-a) cinco escolhidos pela Assembleia Legislativa; e públicas de interesse comum, a ser observadas pelas administrações direta e indireta da própria
+a) cinco escolhidos pela Assembleia Legislativa; e
 
-b) seis eleitos pelo Colegiado Microrregional; autarquia microrregional ou de entes Federação integrantes da Microrregião ou com ela
+b) seis eleitos pelo Colegiado Microrregional;
 
-IV - o Secretário-Geral, eleito na forma do § 2º do art. 12. conveniados;
+IV - o Secretário-Geral, eleito na forma do § 2º do art. 12.
 
-**Parágrafo único.** O Regimento Interno da MRAE disporá, dentre outras matérias, II - deliberar sobre assuntos de interesse regional, em matérias de maior relevância, sobre: nos termos do Regimento Interno;
+**Parágrafo único.** O Regimento Interno da MRAE disporá, dentre outras matérias, sobre:
 
-I - o funcionamento dos órgãos mencionados nos incisos do caput; III - especificar os serviços públicos de interesse comum, bem como, quando for o II  a forma de eleição dos membros do Comitê Técnico e do Conselho Participativo, caso, as correspondentes etapas ou fases e seus respectivos responsáveis, inclusive quanto à observando-se, quanto a este último, tanto quanto possível, o disposto no art. 47 da Lei federal unificação de sua prestação; nº 11.445, de 5 de janeiro de 2007; IV - aprovar os planos microrregionais e, quando couber, os planos intermunicipais ou
+I - o funcionamento dos órgãos mencionados nos incisos do caput; II – a forma de eleição dos membros do Comitê Técnico e do Conselho Participativo, observando-se, quanto a este último, tanto quanto possível, o disposto no art. 47 da Lei federal nº 11.445, de 5 de janeiro de 2007;
 
-III - a criação e funcionamento das câmaras temáticas ou subáreas microrregionais, ou locais; de outros órgãos, permanentes ou temporários. V  definir a entidade reguladora responsável pelas atividades de regulação e de
+III - a criação e funcionamento das câmaras temáticas ou subáreas microrregionais, ou de outros órgãos, permanentes ou temporários.
 
-##### Seção II fiscalização dos serviços públicos que integram funções públicas de interesse comum Do Colegiado Microrregional mencionadas no art. 3º;
+##### Seção II Do Colegiado Microrregional
 
-Subseção I VI - propor critérios de compensação financeira aos Municípios da Microrregião Da composição e do funcionamento que suportem ônus decorrentes da execução de funções ou serviços públicos de interesse comum; VII  contratar a prestação dos serviços públicos de abastecimento de água ou de
+###### Subseção I Da composição e do funcionamento
 
-**Art. 6º** O Colegiado Microrregional é a instância máxima da entidade esgotamento sanitário, ou autorizar Município a prestar isoladamente esses serviços públicos, intergovernamental e deliberará com a presença de representantes de entes da Federação que, ou atividade dele integrante, mediante a criação de órgão ou entidade ou a celebração de somados, detenham pelo menos mais da metade do número total de votos do Colegiado, sendo contrato de concessão ou de ajuste vinculado à gestão associada de serviços públicos; que: VIII  autorizar a alienação de participações societárias, ocasione ou não a mudança I  o Estado do Piauí terá número de votos equivalente a 40% (quarenta por cento) de controle; do número total de votos; e IX - autorizar Município integrante da Microrregião a participar, como convenente,
+**Art. 6º** O Colegiado Microrregional é a instância máxima da entidade intergovernamental e deliberará com a presença de representantes de entes da Federação que, somados, detenham pelo menos mais da metade do número total de votos do Colegiado, sendo que: I – o Estado do Piauí terá número de votos equivalente a 40% (quarenta por cento) do número total de votos; e
 
-II - cada Município terá, dentre os 60% (sessenta por cento) de votos restantes, de estruturas de prestação regionalizada de serviços públicos de abastecimento de água e de númerode votos proporcional à sua população. esgotamento sanitário de Estado limítrofe;
+II - cada Município terá, dentre os 60% (sessenta por cento) de votos restantes, númerode votos proporcional à sua população.
 
-**§ 1º** Cada Município terá direito a pelo menos um voto no Colegiado Microrregional X - elaborar e alterar o Regimento Interno da Entidade Microrregional;
+**§ 1º** Cada Município terá direito a pelo menos um voto no Colegiado Microrregional
 
-**§ 2º** É defeso que Município detenha votos em número superior a 10% (dez por cento) XI - eleger e destituir o Secretário-Geral; do total de votos que o conjunto de Municípios detenha no Colegiado Microrregional. XII - autorizar a prestação de serviços públicos de saneamento básico em áreas rurais,
+**§ 2º** É defeso que Município detenha votos em número superior a 10% (dez por cento) do total de votos que o conjunto de Municípios detenha no Colegiado Microrregional.
 
-**§ 3º** As deliberações exigirão número de votos superior à metade do total de votos do ou a elas assemelhadas, por entidade sem fins lucrativos; Colegiado Microrregional, com exceção das matérias dos incisos VII a X do caput do art. 7º, XIII - apreciar as minutas de edital de licitação ou de contrato, previamente a cujas deliberações exigem número de votos equivalente a 3/5 (três quintos) do total de votos do processo licitatório para delegação da prestação de serviço público de abastecimento de água Colegiado Microrregional. ou de esgotamento sanitário, ou de atividade dele integrante.
+**§ 3º** As deliberações exigirão número de votos superior à metade do total de votos do Colegiado Microrregional, com exceção das matérias dos incisos VII a X do caput do art. 7º, cujas deliberações exigem número de votos equivalente a 3/5 (três quintos) do total de votos do Colegiado Microrregional.
 
-**§ 4º** Na hipótese do inciso VIII do caput do art. 7º, o voto favorável à alienação do § 1º No caso da unificação dos serviços prevista no inciso III do caput, e de atos, controle somente será eficaz caso haja prévia comprovação de o ente da Federação votante: contratos ou instrumentos congêneres que tenham por objeto a delegação da prestação de
+**§ 4º** Na hipótese do inciso VIII do caput do art. 7º, o voto favorável à alienação do controle somente será eficaz caso haja prévia comprovação de o ente da Federação votante:
 
-I - possuir prévia autorização legislativa específica, editada a menos de doze meses; serviços públicos, subscreverá os instrumentos o Secretário-Geral, podendo a Microrregião, na II  quando couber, atender a outros requisitos previstos em sua Lei Orgânica ou na fase de modelagem ou licitação, contar com o apoio de órgãos ou entidades que integram a Constituição Estadual. administração de ente federado integrado ou conveniado à MRAE.
+I - possuir prévia autorização legislativa específica, editada a menos de doze meses; II – quando couber, atender a outros requisitos previstos em sua Lei Orgânica ou na Constituição Estadual.
 
-**§ 5º** O Regimento Interno pode prever outras hipóteses de quórum qualificado. § 2º Não se concederá a autorização prevista no inciso VII do caput no caso de projetos
+**§ 5º** O Regimento Interno pode prever outras hipóteses de quórum qualificado.
 
-**§ 6º** Presidirá o Colegiado Microrregional o Governador do Estado ou, na sua ausência que: ou impedimento, o Diretor-Geral do Instituto de Águas e Esgotos do Piauí - IAEPI, que passará I - prevejam ônus pela outorga da concessão ou outra forma de pagamento pelo direito a compor automaticamente o Colegiado Microrregional, representando o Estado. de prestar os serviços públicos;
+**§ 6º** Presidirá o Colegiado Microrregional o Governador do Estado ou, na sua ausência ou impedimento, o Diretor-Geral do Instituto de Águas e Esgotos do Piauí - IAEPI, que passará a compor automaticamente o Colegiado Microrregional, representando o Estado.
 
-Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+###### Subseção II Das atribuições
 
-II - não prevejam pagamento prévio de indenização ao anterior prestador dos serviços III - a possibilidade de representação por discordância e de comparecimento à reunião e transferências ou pagamentos de forma a assegurar a manutenção do equilíbrio econômico- do Conselho Participativo e do Comitê Técnico para sustentação; financeiro da prestação dos serviços públicos mediante subsídios cruzados; e IV - o uso de audiências e de consultas públicas como forma de se assegurar o
+**Art. 7º** São atribuições do Colegiado Microrregional:
 
-III - cujo modelo contratual seja considerado prejudicial à modicidade tarifária ou à pluralismo e a transparência. universalização de acesso aos serviços públicos de abastecimento de água e de esgotamento Parágrafo único. O acesso mencionado no inciso II do caput não poderá prejudicar sanitário. sigilo ou acesso restrito a informações em razão de disposição legal ou regulamentar.
+I - instituir diretrizes sobre o planejamento, a organização e a execução de funções públicas de interesse comum, a ser observadas pelas administrações direta e indireta da própria autarquia microrregional ou de entes Federação integrantes da Microrregião ou com ela conveniados;
 
-**§ 3º** Resolução do Colegiado Microrregional definirá a forma da gestão administrativa da Microrregião, podendo, por prazo certo, delegar o exercício de atribuições ou a execução de Art. 11. A autarquia microrregional convocará audiências públicas sempre que a determinadas tarefas para órgãos ou entidades que integram a estrutura administrativa do Estado relevância da matéria exigir para: do Piauí ou de Municípios que integram a Microrregião ou com ela conveniados. I - expor suas deliberações;
+II - deliberar sobre assuntos de interesse regional, em matérias de maior relevância, nos termos do Regimento Interno;
 
-**§ 4º** A unificação dos serviços, em Municípios que possuem entidade ou órgão II - debater os estudos e planos em desenvolvimento; prestador de serviços públicos de abastecimento de água ou de esgotamento sanitário há pelo III - prestar contas de sua gestão e resultados. menos dez anos dependerá da aquiescência expressa do Município, por meio de manifestação inequívoca de seu representante no Colegiado Microrregional, autorizada por lei municipal. Seção V Do Secretário-Geral
+III - especificar os serviços públicos de interesse comum, bem como, quando for o caso, as correspondentes etapas ou fases e seus respectivos responsáveis, inclusive quanto à unificação de sua prestação;
 
-##### Seção III Do Comitê Técnico Art. 12. O Secretário-Geral é o representante legal da entidade intergovernamental, cumprindo-lhe dar execução às deliberações do Colegiado Microrregional.
+IV - aprovar os planos microrregionais e, quando couber, os planos intermunicipais ou locais; V – definir a entidade reguladora responsável pelas atividades de regulação e de fiscalização dos serviços públicos que integram funções públicas de interesse comum mencionadas no art. 3º;
 
-**Art. 8º** O Comitê Técnico tem por finalidade: § 1º O Secretário-Geral participa, sem voto, de todas as reuniões do Colegiado
+VI - propor critérios de compensação financeira aos Municípios da Microrregião que suportem ônus decorrentes da execução de funções ou serviços públicos de interesse comum; VII – contratar a prestação dos serviços públicos de abastecimento de água ou de esgotamento sanitário, ou autorizar Município a prestar isoladamente esses serviços públicos, ou atividade dele integrante, mediante a criação de órgão ou entidade ou a celebração de contrato de concessão ou de ajuste vinculado à gestão associada de serviços públicos; VIII – autorizar a alienação de participações societárias, ocasione ou não a mudança de controle;
 
-I - apreciar previamente as matérias que integram a pauta das reuniões do Microrregional, sendo responsável pelo registro e publicidade de suas atas. ColegiadoMicrorregional, providenciando estudos técnicos que a fundamentem; § 2º O Secretário-Geral será eleito pelo Colegiado Microrregional dentre os membros
+IX - autorizar Município integrante da Microrregião a participar, como convenente, de estruturas de prestação regionalizada de serviços públicos de abastecimento de água e de esgotamento sanitário de Estado limítrofe;
 
-II - assegurar, nos assuntos relevantes, a prévia manifestação do Conselho do Comitê Técnico, sendo exonerável ad nutum, a juízo da maioria de votos do Colegiado. Participativo. § 3º Vago o cargo de Secretário-Geral, ou impedido o seu titular, exercerá
+X - elaborar e alterar o Regimento Interno da Entidade Microrregional;
 
-**§ 1º** O Comitê Técnico poderá criar câmaras temáticas para análise de questões interinamente as suas funções o Diretor de Sustentabilidade e Programas Especiais do IAEPI específicas, nas quais poderá haver a participação de técnicos de entidades públicas ou privadas. (Instituto de Águas e Esgotos do Piauí).
+XI - eleger e destituir o Secretário-Geral;
+
+XII - autorizar a prestação de serviços públicos de saneamento básico em áreas rurais, ou a elas assemelhadas, por entidade sem fins lucrativos;
+
+XIII - apreciar as minutas de edital de licitação ou de contrato, previamente a processo licitatório para delegação da prestação de serviço público de abastecimento de água ou de esgotamento sanitário, ou de atividade dele integrante.
+
+**§ 1º** No caso da unificação dos serviços prevista no inciso III do caput, e de atos, contratos ou instrumentos congêneres que tenham por objeto a delegação da prestação de serviços públicos, subscreverá os instrumentos o Secretário-Geral, podendo a Microrregião, na fase de modelagem ou licitação, contar com o apoio de órgãos ou entidades que integram a administração de ente federado integrado ou conveniado à MRAE.
+
+**§ 2º** Não se concederá a autorização prevista no inciso VII do caput no caso de projetos que:
+
+I - prevejam ônus pela outorga da concessão ou outra forma de pagamento pelo direito de prestar os serviços públicos;
+
+II - não prevejam pagamento prévio de indenização ao anterior prestador dos serviços e transferências ou pagamentos de forma a assegurar a manutenção do equilíbrio econômico- financeiro da prestação dos serviços públicos mediante subsídios cruzados; e
+
+III - cujo modelo contratual seja considerado prejudicial à modicidade tarifária ou à universalização de acesso aos serviços públicos de abastecimento de água e de esgotamento sanitário.
+
+**§ 3º** Resolução do Colegiado Microrregional definirá a forma da gestão administrativa da Microrregião, podendo, por prazo certo, delegar o exercício de atribuições ou a execução de determinadas tarefas para órgãos ou entidades que integram a estrutura administrativa do Estado do Piauí ou de Municípios que integram a Microrregião ou com ela conveniados.
+
+**§ 4º** A unificação dos serviços, em Municípios que possuem entidade ou órgão prestador de serviços públicos de abastecimento de água ou de esgotamento sanitário há pelo menos dez anos dependerá da aquiescência expressa do Município, por meio de manifestação inequívoca de seu representante no Colegiado Microrregional, autorizada por lei municipal.
+
+##### Seção III Do Comitê Técnico
+
+**Art. 8º** O Comitê Técnico tem por finalidade:
+
+I - apreciar previamente as matérias que integram a pauta das reuniões do ColegiadoMicrorregional, providenciando estudos técnicos que a fundamentem;
+
+II - assegurar, nos assuntos relevantes, a prévia manifestação do Conselho Participativo.
+
+**§ 1º** O Comitê Técnico poderá criar câmaras temáticas para análise de questões específicas, nas quais poderá haver a participação de técnicos de entidades públicas ou privadas.
 
 **§ 2º** O Secretário Geral é o presidente do Comitê.
 
-#### CAPÍTULO IV
+##### Seção IV Do Conselho Participativo e do controle social
 
-##### Seção IV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS Do Conselho Participativo e do controle social
+**Art. 9º** São atribuições do Conselho Participativo:
 
-**Art. 13.** Fica o Chefe do Poder Executivo estadual autorizado a celebrar convênio de
+I - elaborar propostas para apreciação das demais instâncias da entidade microrregional;
 
-**Art. 9º** São atribuições do Conselho Participativo: cooperação entre entes federados para que os Municípios piauienses possam se conveniar com
+II - apreciar matérias relevantes previamente à deliberação do Colegiado Microrregional, em especial às referentes ao planejamento, à escolha do regulador e à prestação dos serviços públicos de saneamento básico;
 
-I - elaborar propostas para apreciação das demais instâncias da entidade microrregiões instituídas por Estados limítrofes, ou que Municípios de Estados limítrofes microrregional; possam se conveniar com a MRAE.
+III - propor a constituição de Grupos de Trabalho para a análise e debate de temas específicos;
 
-II - apreciar matérias relevantes previamente à deliberação do Colegiado Microrregional, em especial às referentes ao planejamento, à escolha do regulador e à Art. 14. Fica o Poder Executivo estadual autorizado a: prestação dos serviços públicos de saneamento básico; I  modificar a natureza das ações e de outras participações societárias que possua
+IV - convocar audiências e consultas públicas sobre matérias sob sua apreciação;
 
-III - propor a constituição de Grupos de Trabalho para a análise e debate de temas o Estado do Piauí, diretamente ou por meio de entidades da Administração Indireta, na específicos; Agespisa - Águas e Esgotos do Piauí S.A.;
+V - escolher por maioria simples um de seus membros para coordená-lo.
 
-IV - convocar audiências e consultas públicas sobre matérias sob sua apreciação; II - a alienar para a MRAE, de forma gratuita ou onerosa, as ações e participações
+**Art. 10.** A MRAE estabelecerá em seu Regimento Interno os procedimentos adequados à participação popular, observados as seguintes regras:
 
-V - escolher por maioria simples um de seus membros para coordená-lo. societárias mencionadas no inciso I, inclusive o controle da Agespisa ou de qualquer das suas subsidiárias.
+I - a divulgação dos planos, programas, projetos e propostas, com antecedência mínima de 15 (quinze) dias;
 
-**Art. 10.** A MRAE estabelecerá em seu Regimento Interno os procedimentos adequados Parágrafo único. Havendo a mudança do controle acionário prevista no inciso II do à participação popular, observados as seguintes regras: caput, fica a Agespisa autorizada a se associar à Assemae  Associação Nacional dos
+II - o acesso de qualquer do povo, sem a necessidade de demonstração de interesse, aos estudos de viabilidade técnica, econômica, financeira e ambiental;
 
-I - a divulgação dos planos, programas, projetos e propostas, com antecedência mínima Prestadores Municipais de Saneamento. de 15 (quinze) dias;
+III - a possibilidade de representação por discordância e de comparecimento à reunião do Conselho Participativo e do Comitê Técnico para sustentação;
 
-II - o acesso de qualquer do povo, sem a necessidade de demonstração de interesse, aos Art. 15. A entidade microrregional pode ser designada como local de lotação e estudos de viabilidade técnica, econômica, financeira e ambiental; exercício de servidores estaduais, inclusive de suas entidades da Administração Indireta, de
+IV - o uso de audiências e de consultas públicas como forma de se assegurar o pluralismo e a transparência.
 
-4 Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+**Parágrafo único.** O acesso mencionado no inciso II do caput não poderá prejudicar sigilo ou acesso restrito a informações em razão de disposição legal ou regulamentar.
 
-direito público ou privado, sem prejuízo de remuneração e demais vantagens aos servidores Art. 33. Os Municípios, de forma isolada ou, no que couber, quando integrados a uma designados. das autarquias interfederativas previstas no § 3º do art. 25 da Constituição Federal, de forma colegiada, deverão:
+**Art. 11.** A autarquia microrregional convocará audiências públicas sempre que a relevância da matéria exigir para:
 
-**Art. 16.** Os serviços públicos de abastecimento de água, de manejo de águas pluviais ..................................................................................................................(NR) urbanas e de esgotamento sanitário deixam de ser função pública de interesse comum das regiões metropolitanas, aglomerações urbanas e microrregiões antes existentes no Estado do Piauí. Art. 23. Enquanto não for instalado o Comitê Técnico, a Diretoria de Sustentabilidade e Programas Especiais do Instituto de Águas e Esgotos do Piauí  IAEPI, assumirá a função de
+I - expor suas deliberações;
 
-**Art. 17.** Até que seja editada a resolução prevista no § 3º do art. 7º, as funções de Secretário Geral e acumulará as suas funções; e até que seja constituído o Conselho secretaria e suporte administrativo da Microrregião serão desempenhadas, de forma gratuita, Participativo, o Comitê Técnico acumulará as suas funções. pelo Instituto de Águas e Esgotos do Piauí  IAEPI.
+II - debater os estudos e planos em desenvolvimento;
 
-**Art. 24.** Ficam revogados os seguintes dispositivos da Lei Complementar nº 246, de
+III - prestar contas de sua gestão e resultados.
 
-**Art. 18.** Enquanto não houver disposição em contrário do Colegiado Microrregional, 30 de dezembro de 2019: as funções de regulação e de fiscalização dos serviços públicos de abastecimento de água e de I - o parágrafo único do art. 31; esgotamento sanitário serão desempenhadas pela Agência Reguladora dos Serviços Públicos II - o art. 34; Delegados do Estado do Piauí  Agrespi nos Municípios em que, nos doze meses anteriores à III - o art. 43; vigência desta Lei Complementar, não se tenha atribuído o exercício dessas funções para outra
+##### Seção V Do Secretário-Geral
 
-IV - o inciso III do caput do art. 54; e entidade de regulação.
+**Art. 12.** O Secretário-Geral é o representante legal da entidade intergovernamental, cumprindo-lhe dar execução às deliberações do Colegiado Microrregional.
 
-V - os arts. 63 a 76.
+**§ 1º** O Secretário-Geral participa, sem voto, de todas as reuniões do Colegiado Microrregional, sendo responsável pelo registro e publicidade de suas atas.
 
-**Art. 19.** O Governador, por meio de decreto, editará o Regimento Interno provisório Parágrafo único. Com a revogação prevista no caput, ficam extintas as autarquias da MRAE. microrregionais antes criadas, com exceção da Microrregião de Saneamento Básico do Vale do
+**§ 2º** O Secretário-Geral será eleito pelo Colegiado Microrregional dentre os membros do Comitê Técnico, sendo exonerável ad nutum, a juízo da maioria de votos do Colegiado.
 
-**Parágrafo único.** O Regimento Interno provisório deve dispor sobre a convocação, a Rio Guaribas, transformada na Microrregião de Água e Esgoto do Piauí  MRAE nos termos instalação e o funcionamento do Colegiado Microrregional, inclusive os procedimentos para do art. 2º, § 1º. aelaboração de seu primeiro Regimento Interno.
+**§ 3º** Vago o cargo de Secretário-Geral, ou impedido o seu titular, exercerá interinamente as suas funções o Diretor de Sustentabilidade e Programas Especiais do IAEPI (Instituto de Águas e Esgotos do Piauí).
 
-**Art. 25.** Esta Lei Complementar entra em vigor na data de sua publicação.
+#### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 20.** Os planos referentes aos serviços públicos de abastecimento de água, de esgotamento sanitário ou de manejo de águas pluviais urbanas, editados pelos Municípios antes PALÁCIO DE KARNAK, em Teresina (PI), 30 de março de 2022. da vigência desta Lei Complementar, permanecerão em vigor enquanto não contrariem resoluções do Colegiado Microrregional.
+**Art. 13.** Fica o Chefe do Poder Executivo estadual autorizado a celebrar convênio de cooperação entre entes federados para que os Municípios piauienses possam se conveniar com microrregiões instituídas por Estados limítrofes, ou que Municípios de Estados limítrofes possam se conveniar com a MRAE.
 
-**Art. 21.** As microrregiões de água e esgoto criadas por esta Lei Complementar, para os fins do art. 15 da Lei federal nº 14.026, de 15 de julho de 2020, equiparam-se às unidades regionais de saneamento. José Wellington Barroso de Araújo Dias Governador do Estado do Piauí
+**Art. 14.** Fica o Poder Executivo estadual autorizado a: I – modificar a natureza das ações e de outras participações societárias que possua o Estado do Piauí, diretamente ou por meio de entidades da Administração Indireta, na Agespisa - Águas e Esgotos do Piauí S.A.;
+
+II - a alienar para a MRAE, de forma gratuita ou onerosa, as ações e participações societárias mencionadas no inciso I, inclusive o controle da Agespisa ou de qualquer das suas subsidiárias.
+
+**Parágrafo único.** Havendo a mudança do controle acionário prevista no inciso II do caput, fica a Agespisa autorizada a se associar à Assemae – Associação Nacional dos Prestadores Municipais de Saneamento.
+
+**Art. 15.** A entidade microrregional pode ser designada como local de lotação e exercício de servidores estaduais, inclusive de suas entidades da Administração Indireta, de
+
+direito público ou privado, sem prejuízo de remuneração e demais vantagens aos servidores designados.
+
+**Art. 16.** Os serviços públicos de abastecimento de água, de manejo de águas pluviais urbanas e de esgotamento sanitário deixam de ser função pública de interesse comum das regiões metropolitanas, aglomerações urbanas e microrregiões antes existentes no Estado do Piauí.
+
+**Art. 17.** Até que seja editada a resolução prevista no § 3º do art. 7º, as funções de secretaria e suporte administrativo da Microrregião serão desempenhadas, de forma gratuita, pelo Instituto de Águas e Esgotos do Piauí – IAEPI.
+
+**Art. 18.** Enquanto não houver disposição em contrário do Colegiado Microrregional, as funções de regulação e de fiscalização dos serviços públicos de abastecimento de água e de esgotamento sanitário serão desempenhadas pela Agência Reguladora dos Serviços Públicos Delegados do Estado do Piauí – Agrespi nos Municípios em que, nos doze meses anteriores à vigência desta Lei Complementar, não se tenha atribuído o exercício dessas funções para outra entidade de regulação.
+
+**Art. 19.** O Governador, por meio de decreto, editará o Regimento Interno provisório da MRAE.
+
+**Parágrafo único.** O Regimento Interno provisório deve dispor sobre a convocação, a instalação e o funcionamento do Colegiado Microrregional, inclusive os procedimentos para aelaboração de seu primeiro Regimento Interno.
+
+**Art. 20.** Os planos referentes aos serviços públicos de abastecimento de água, de esgotamento sanitário ou de manejo de águas pluviais urbanas, editados pelos Municípios antes da vigência desta Lei Complementar, permanecerão em vigor enquanto não contrariem resoluções do Colegiado Microrregional.
+
+**Art. 21.** As microrregiões de água e esgoto criadas por esta Lei Complementar, para os fins do art. 15 da Lei federal nº 14.026, de 15 de julho de 2020, equiparam-se às unidades regionais de saneamento.
 
 **Art. 22.** A Lei Complementar nº 246, de 30 de dezembro de 2019, passa a vigorar com a seguinte redação:
 
-Art. 4º......................................................................................................... Osmar Ribeiro de Almeida Júnior .................................................................................................................... Secretário de Governo
+“Art. 4º......................................................................................................... ....................................................................................................................
 
-**Parágrafo único.** Os titulares poderão delegar o exercício da regulação de qualquer dos serviços públicos de saneamento básico, de forma isolada ou, quando integrados a uma das autarquias interfederativas previstas no § 3º do art. 25 da Constituição Federal, sempre de forma colegiada. (NR) \*Republicação por incorreção. Publicação anterior DOE nº 62, de 30 de março de 2022.
+**Parágrafo único.** Os titulares poderão delegar o exercício da regulação de qualquer dos serviços públicos de saneamento básico, de forma isolada ou, quando integrados a uma das autarquias interfederativas previstas no § 3º do art. 25 da Constituição Federal, sempre de forma colegiada.” (NR)
 
-Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+“Art. 33. Os Municípios, de forma isolada ou, no que couber, quando integrados a uma das autarquias interfederativas previstas no § 3º do art. 25 da Constituição Federal, de forma colegiada, deverão: ..................................................................................................................”(NR)
 
-ANEXO ÚNICO BOQUEIRÃO DO PIAUÍ BRASILEIRA (Municípios que compõem a MRAE - Piauí) BREJO DO PIAUÍ BURITI DOS LOPES BURITI DOS MONTES Município CABECEIRAS DO PIAUÍ CAJAZEIRAS DO PIAUÍ ACAUÃ CAJUEIRO DA PRAIA AGRICOLÂNDIA CALDEIRÃO GRANDE DO PIAUÍ ÁGUA BRANCA ALAGOINHA DO PIAUÍ CAMPINAS DO PIAUÍ ALEGRETE DO PIAUÍ CAMPO ALEGRE DO FIDALGO ALTO LONGÁ CAMPO GRANDE DO PIAUÍ ALTOS CAMPO LARGO DO PIAUÍ ALVORADA DO GURGUEIA CAMPO MAIOR AMARANTE CANAVIEIRA ANGICAL DO PIAUÍ CANTO DO BURITI ANÍSIO ABREU CAPITÃO DE CAMPOS ANTÔNIO ALMEIDA CAPITÃO GERVÁSIO OLIVEIRA AROAZES CARACOL AROEIRAS DO ITAIM CARAÚBAS DO PIAUÍ ARRAIAL CARIDADE DO PIAUÍ ASSUNÇÃO DO PIAUÍ CASTELO DO PIAUÍ AVELINO LOPES CAXINGÓ BAIXA GRANDE DO RIBEIRO COCAL BARRA D'ALCÂNTARA COCAL DE TELHA BARRAS COCAL DOS ALVES BARREIRAS DO PIAUÍ COIVARAS BARRO DURO COLÔNIA DO GURGUÉIA BATALHA COLÔNIA DO PIAUÍ BELA VISTA DO PIAUÍ CONCEIÇÃO DO CANINDÉ BELÉM DO PIAUÍ CORONEL JOSÉ DIAS BENEDITINOS CORRENTE BERTOLÍNIA CRISTALÂNDIA DO PIAUÍ BETÂNIA DO PIAUÍ CRISTINO CASTRO BOA HORA CURIMATÁ BOCAÍNA CURRAIS BOM JESUS CURRAL NOVO DO PIAUÍ BOM PRINCÍPIO DO PIAUÍ CURRALINHOS BONFIM DO PIAUÍ DEMERVAL LOBÃO
+**Art. 23.** Enquanto não for instalado o Comitê Técnico, a Diretoria de Sustentabilidade e Programas Especiais do Instituto de Águas e Esgotos do Piauí – IAEPI, assumirá a função de Secretário Geral e acumulará as suas funções; e até que seja constituído o Conselho Participativo, o Comitê Técnico acumulará as suas funções.
 
-6 Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+**Art. 24.** Ficam revogados os seguintes dispositivos da Lei Complementar nº 246, de 30 de dezembro de 2019:
 
-DIRCEU ARCOVERDE LAGOA ALEGRE DOM EXPEDIDO LOPES LAGOA DE SÃO FRANCISCO DOM INOCÊNCIO LAGOA DO BARRO DO PIAUÍ DOMINGOS MOURÃO LAGOA DO PIAUÍ ELESBÃO VELOSO LAGOA DO SÍTIO ELISEU MARTINS LAGOINHA DO PIAUÍ ESPERANTINA LANDRI SALES FARTURA DO PIAUÍ LUÍS CORREIA FLORES DO PIAUÍ LUZILÂNDIA FLORESTA DO PIAUÍ MADEIRO FLORIANO MANOEL EMÍDIO FRANCINÓPOLIS MARCOLÂNDIA FRANCISCO AYRES MARCOS PARENTE FRANCISCO MACEDO MASSAPÊ DO PIAUÍ FRANCISCO SANTOS MATIAS OLIMPIO FRONTEIRAS MIGUEL ALVES GERMINIANO MIGUEL LEÃO GILBUÉS MILTON BRANDÃO GUADALUPE MONSENHOR GIL GUARIBAS MONSENHOR HIPÓLITO HUGO NAPOLEÃO MONTE ALEGRE DO PIAUÍ ILHA GRANDE MORRO CABEÇA DO TEMPO INHUMA MORRO DO CHAPÉU DO PIAUÍ IPIRANGA DO PIAUÍ MURICI DOS PORTELAS ISAÍAS COELHO NAZARÉ DO PIAUÍ ITAINÓPOLIS NAZÁRIA ITAUEIRA NOSSA SENHORA DE NAZARÉ JACOBINA DO PIAUÍ NOSSA SENHORA DOS REMÉDIOS JAICÓS NOVA SANTA RITA JARDIM DO MULATO NOVO ORIENTE DO PIAUÍ JATOBÁ DO PIAUÍ NOVO SANTO ANTÔNIO JERUMENHA OEIRAS JOÃO COSTA OLHO D'ÁGUA DO PIAUÍ JOAQUIM PIRES PADRE MARCOS JOCA MARQUES PAES LANDIM JOSÉ DE FREITAS PAJEÚ DO PIAUÍ JUAZEIRO DO PIAUÍ PALMEIRA DO PIAUÍ JULIO BORGES PALMEIRAIS JUREMA PAQUETÁ
+I - o parágrafo único do art. 31;
 
-Teresina(PI) - Segunda-feira, 6 de junho de 2022 • Nº 109
+II - o art. 34;
 
-PARNAGUÁ SÃO JOÃO DO PIAUÍ PARNAÍBA SÃO JOÃO DA CANABRAVA PASSAGEM FRANCA DO PIAUÍ SÃO JOÃO DA FRONTEIRA PATOS DO PIAUÍ SÃO JOÃO DA SERRA PAU D'ARCO DO PIAUÍ SÃO JOÃO DA VARJOTA PAULISTANA SÃO JOÃO DO ARRAIAL PAVUSSU SÃO JOSÉ DO PIAUÍ PEDRO II SÃO JOSÉ DO DIVINO PEDRO LAURENTINO PICOS SÃO JOSÉ DO PEIXE PIMENTEIRAS SÃO JULIÃO PIO IX SÃO LOURENÇO DO PIAUÍ PIRACURUCA SÃO LUÍS DO PIAUÍ PIRIPIRI SÃO MIGUEL DA BAIXA GRANDE PORTO SÃO MIGUEL DO FIDALGO PORTO ALEGRE DO PIAUÍ SÃO MIGUEL DO TAPUIO PRATA DO PIAUÍ SÃO PEDRO DO PIAUÍ QUEIMADA NOVA SÃO RAIMUNDO NONATO REDENÇÃO DO GURGUÉIA SEBASTIÃO BARROS REGENERAÇÃO SEBASTIÃO LEAL RIACHO FRIO SIGEFREDO PACHECO RIBEIRA DO PIAUÍ RIBEIRO GONÇALVES SIMÕES RIO GRANDE DO PIAUÍ SIMPLÍCIO MENDES SANTA CRUZ DO PIAUÍ SOCORRO DO PIAUÍ SANTA CRUZ DOS MILAGRES SUSSUAPARA SANTA FILOMENA TAMBORIL DO PIAUÍ SANTA LUZ TANQUE DO PIAUÍ SANTA ROSA DO PIAUÍ TERESINA SANTANA DO PIAUÍ UNIÃO SANTO ANTONIO DE LISBOA URUÇUÍ SANTO ANTÔNIO DOS MILAGRES VALENÇA DO PIAUÍ SANTO INÁCIO DO PIAUÍ VÁRZEA BRANCA SÃO BRÁZ DO PIAUÍ VÁRZEA GRANDE SÃO FÉLIX DO PIAUÍ SÃO FRANCISCO DE ASSIS DO PIAUÍ VERA MENDES SÃO FRANCISCO DO PIAUÍ VILA NOVA DO PIAUÍ SÃO GONÇALO DO PIAUÍ WALL FERRAZ SÃO GONÇALO DO GURGUÉIA 224 Municípios
+III - o art. 43;
+
+IV - o inciso III do caput do art. 54; e
+
+V - os arts. 63 a 76.
+
+**Parágrafo único.** Com a revogação prevista no caput, ficam extintas as autarquias microrregionais antes criadas, com exceção da Microrregião de Saneamento Básico do Vale do Rio Guaribas, transformada na Microrregião de Água e Esgoto do Piauí – MRAE nos termos do art. 2º, § 1º.
+
+**Art. 25.** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+PALÁCIO DE KARNAK, em Teresina (PI), 30 de março de 2022.
+
+José Wellington Barroso de Araújo Dias Governador do Estado do Piauí
+
+Osmar Ribeiro de Almeida Júnior Secretário de Governo
+
+\*Republicação por incorreção. Publicação anterior DOE nº 62, de 30 de março de 2022.
+
+ANEXO ÚNICO BOQUEIRÃO DO PIAUÍ BRASILEIRA (Municípios que compõem a MRAE - Piauí) BREJO DO PIAUÍ
+
+Município
+
+ACAUÃ AGRICOLÂNDIA ÁGUA BRANCA ALAGOINHA DO PIAUÍ ALEGRETE DO PIAUÍ ALTO LONGÁ ALTOS ALVORADA DO GURGUEIA AMARANTE ANGICAL DO PIAUÍ ANÍSIO ABREU ANTÔNIO ALMEIDA AROAZES AROEIRAS DO ITAIM ARRAIAL ASSUNÇÃO DO PIAUÍ AVELINO LOPES BAIXA GRANDE DO RIBEIRO BARRA D'ALCÂNTARA BARRAS BARREIRAS DO PIAUÍ BARRO DURO BATALHA BELA VISTA DO PIAUÍ BELÉM DO PIAUÍ BENEDITINOS BERTOLÍNIA BETÂNIA DO PIAUÍ BOA HORA BOCAÍNA BOM JESUS BOM PRINCÍPIO DO PIAUÍ BONFIM DO PIAUÍ
+
+BURITI DOS LOPES BURITI DOS MONTES CABECEIRAS DO PIAUÍ CAJAZEIRAS DO PIAUÍ CAJUEIRO DA PRAIA CALDEIRÃO GRANDE DO PIAUÍ CAMPINAS DO PIAUÍ CAMPO ALEGRE DO FIDALGO CAMPO GRANDE DO PIAUÍ CAMPO LARGO DO PIAUÍ CAMPO MAIOR CANAVIEIRA CANTO DO BURITI CAPITÃO DE CAMPOS CAPITÃO GERVÁSIO OLIVEIRA CARACOL CARAÚBAS DO PIAUÍ CARIDADE DO PIAUÍ CASTELO DO PIAUÍ CAXINGÓ COCAL COCAL DE TELHA COCAL DOS ALVES COIVARAS COLÔNIA DO GURGUÉIA COLÔNIA DO PIAUÍ CONCEIÇÃO DO CANINDÉ CORONEL JOSÉ DIAS CORRENTE CRISTALÂNDIA DO PIAUÍ CRISTINO CASTRO CURIMATÁ CURRAIS CURRAL NOVO DO PIAUÍ CURRALINHOS DEMERVAL LOBÃO
+
+DIRCEU ARCOVERDE DOM EXPEDIDO LOPES DOM INOCÊNCIO DOMINGOS MOURÃO ELESBÃO VELOSO ELISEU MARTINS ESPERANTINA FARTURA DO PIAUÍ FLORES DO PIAUÍ FLORESTA DO PIAUÍ FLORIANO FRANCINÓPOLIS FRANCISCO AYRES FRANCISCO MACEDO FRANCISCO SANTOS FRONTEIRAS GERMINIANO GILBUÉS GUADALUPE GUARIBAS HUGO NAPOLEÃO ILHA GRANDE INHUMA IPIRANGA DO PIAUÍ ISAÍAS COELHO ITAINÓPOLIS ITAUEIRA JACOBINA DO PIAUÍ JAICÓS JARDIM DO MULATO JATOBÁ DO PIAUÍ JERUMENHA JOÃO COSTA JOAQUIM PIRES JOCA MARQUES JOSÉ DE FREITAS JUAZEIRO DO PIAUÍ JULIO BORGES JUREMA
+
+LAGOA ALEGRE LAGOA DE SÃO FRANCISCO LAGOA DO BARRO DO PIAUÍ LAGOA DO PIAUÍ LAGOA DO SÍTIO LAGOINHA DO PIAUÍ LANDRI SALES LUÍS CORREIA LUZILÂNDIA MADEIRO MANOEL EMÍDIO MARCOLÂNDIA MARCOS PARENTE MASSAPÊ DO PIAUÍ MATIAS OLIMPIO MIGUEL ALVES MIGUEL LEÃO MILTON BRANDÃO MONSENHOR GIL MONSENHOR HIPÓLITO MONTE ALEGRE DO PIAUÍ MORRO CABEÇA DO TEMPO MORRO DO CHAPÉU DO PIAUÍ MURICI DOS PORTELAS NAZARÉ DO PIAUÍ NAZÁRIA NOSSA SENHORA DE NAZARÉ NOSSA SENHORA DOS REMÉDIOS NOVA SANTA RITA NOVO ORIENTE DO PIAUÍ NOVO SANTO ANTÔNIO OEIRAS OLHO D'ÁGUA DO PIAUÍ PADRE MARCOS PAES LANDIM PAJEÚ DO PIAUÍ PALMEIRA DO PIAUÍ PALMEIRAIS PAQUETÁ
+
+PARNAGUÁ PARNAÍBA PASSAGEM FRANCA DO PIAUÍ PATOS DO PIAUÍ PAU D'ARCO DO PIAUÍ PAULISTANA PAVUSSU PEDRO II PEDRO LAURENTINO PICOS PIMENTEIRAS PIO IX PIRACURUCA PIRIPIRI PORTO PORTO ALEGRE DO PIAUÍ PRATA DO PIAUÍ QUEIMADA NOVA REDENÇÃO DO GURGUÉIA REGENERAÇÃO RIACHO FRIO RIBEIRA DO PIAUÍ RIBEIRO GONÇALVES RIO GRANDE DO PIAUÍ SANTA CRUZ DO PIAUÍ SANTA CRUZ DOS MILAGRES SANTA FILOMENA SANTA LUZ SANTA ROSA DO PIAUÍ SANTANA DO PIAUÍ SANTO ANTONIO DE LISBOA SANTO ANTÔNIO DOS MILAGRES SANTO INÁCIO DO PIAUÍ SÃO BRÁZ DO PIAUÍ SÃO FÉLIX DO PIAUÍ SÃO FRANCISCO DE ASSIS DO PIAUÍ SÃO FRANCISCO DO PIAUÍ SÃO GONÇALO DO PIAUÍ SÃO GONÇALO DO GURGUÉIA
+
+SÃO JOÃO DO PIAUÍ SÃO JOÃO DA CANABRAVA SÃO JOÃO DA FRONTEIRA SÃO JOÃO DA SERRA SÃO JOÃO DA VARJOTA SÃO JOÃO DO ARRAIAL SÃO JOSÉ DO PIAUÍ SÃO JOSÉ DO DIVINO SÃO JOSÉ DO PEIXE SÃO JULIÃO SÃO LOURENÇO DO PIAUÍ SÃO LUÍS DO PIAUÍ SÃO MIGUEL DA BAIXA GRANDE SÃO MIGUEL DO FIDALGO SÃO MIGUEL DO TAPUIO SÃO PEDRO DO PIAUÍ SÃO RAIMUNDO NONATO SEBASTIÃO BARROS SEBASTIÃO LEAL SIGEFREDO PACHECO SIMÕES SIMPLÍCIO MENDES SOCORRO DO PIAUÍ SUSSUAPARA TAMBORIL DO PIAUÍ TANQUE DO PIAUÍ TERESINA UNIÃO URUÇUÍ VALENÇA DO PIAUÍ VÁRZEA BRANCA VÁRZEA GRANDE VERA MENDES VILA NOVA DO PIAUÍ WALL FERRAZ 224 Municípios

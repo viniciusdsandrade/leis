@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "5744"
 data: 2024-03-21
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 347.722,53, em favor da unidade orçamentária Recursos Sob a Supervisão da SEFIN- RS-SEFIN”."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho"
 publicacao: "D.O.E. nº 53"
 fonte: "https://sapl.al.ro.leg.br/norma/11960"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/11960/l5744.pdf"
@@ -13,36 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.744, de 21 de março de 2024
 
-ÿ 82 ÿ21$ )ÿ!ÿ4\*!ÿ!"ÿ5(!E( ÿ(wÿ0 8\*+(&) -.6ÿx0x &)$-.6ÿx0x
+Diário Oficial do Estado de Rondônia nº 53 Disponibilização: 21/03/2024 Publicação: 21/03/2024
 
-123456782597ÿÿ7 7ÿ939ÿÿ 49ÿ6ÿÿ84ÿÿ84ÿ752ÿ84ÿ 7 ! "$$ !( -)ÿÿ.ÿ\*ÿ+'!)ÿ""," ÿ4# ( "$ÿ+%ÿÿÿ"#&$ "\*ÿ\*$ÿ'!!"
+GOVERNADORIA - CASA CIVIL
 
-1%+" ÿ%! \*ÿ.(ÿ!! ÿ!"43 ÿÿ%96ÿ - )," ÿ!("2ÿ5/ ÿ5 4396 ÿ5" ÿ0$\*\*ÿ0ÿ&",ÿ
+LEI N° 5.744, DE 21 DE MARÇO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 347.722,53, em favor da unidade orçamentária Recursos Sob a Supervisão da SEFIN - RS-SEFIN.
 
-2ÿ1234567825ÿ82ÿ4 4782ÿ84ÿ526856976 3-ÿ\*&"ÿ7"ÿÿ7\*\*",&)" ÿ"8\*)%ÿ!"$"ÿ"ÿ"ÿ\*($(ÿÿ\*"8("ÿ"6
+O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-7ÿÿÿ3$ÿÿ!"ÿ4#"$%ÿ !ÿÿ& ÿ$'!ÿ!$()ÿ\*+)","( ÿ+ÿ"#$"\*\* !"ÿ "$!-.ÿ'ÿÿ%)ÿ!"ÿ5/ÿ00ÿ9""(\*ÿ"ÿ7 "(ÿ"ÿ\*""ÿ,)ÿ\*""$"(\*ÿ"ÿ%("ÿ"ÿ!\*ÿ" \* "ÿ$(7"(ÿ"ÿ:\*ÿ$"(%\*;ÿ",ÿ1%ÿ!ÿ(!!"ÿ-,"(2 ÿ5"$\*\*ÿ&ÿÿ+"%\*.ÿ!ÿ4396ÿÿ5 4396ÿ+ ÿ! ÿ$&" ÿ-,"(2 ÿ<ÿ!"\*+"\*ÿ$ "("ÿ(ÿ+"\*"("ÿ"#"$=$
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 347.722,53 (trezentos e quarenta e sete mil setecentos e vinte e dois reais e cinquenta e três centavos), em favor da unidade orçamentária Recursos Sob a Supervisão da SEFIN - RS- SEFIN, para dar cobertura orçamentária à despesa corrente, no presente exercício.
 
-28 1ÿ>($ÿÿ2ÿ"$\*ÿ("$"\*\*2 ÿ<ÿ"#"$-.ÿ!ÿ!\*+\*ÿ(ÿ?@ABCÿ!"$ "2ÿ!"ÿ"#$"\*\* !"ÿ "$!-.ÿ(!$!ÿ(ÿ7("#ÿ99ÿ"ÿ(ÿ%)ÿ"\*+"$1$!
+**Parágrafo único.** O recurso necessário à execução do disposto no caput decorrerá de excesso de arrecadação, indicado no Anexo II e no valor especificado.
 
-7ÿÿÿ4\*ÿ"ÿ"( ÿ",ÿ%8ÿ(ÿ!ÿ!"ÿ\*ÿ+&)$-.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-)2$ÿ!ÿ1%"(ÿ!ÿ4\*!ÿ!"ÿ5(!E( ÿ",ÿÿ!"ÿ, -ÿ!"ÿÿ0Fÿ!ÿ5"+>&)$
+Palácio do Governo do Estado de Rondônia, em 21 de março de 2024, 136° da República.
 
-GHIJKLÿMKLNÿIKJOHÿPKLÿLHQRKL 1%"(!
+MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-HQSTKÿU
+## ANEXO I
 
-JINPURKÿHPUJUKQHVÿLWXVSGSQRHIÿXKIÿSTJSLLKÿPSÿHIISJHPHYZKÿÿLWXVSGSQRH e\_fCa J[\]^\_ S`Aa?]b]?@cd\_ Pa`Aa`@ \a h@i\_g Ia?Bg`\_ ISJWILKLÿLKjÿH ÿ LWXSIhULHKÿPHÿLSeUQÿkÿILk ÿ ÿ lmnonppqrl LSeUQ ssF0 7717464 41t575ÿ54 t5 2 ÿ757 00u  00 2ÿ82ÿ7 4 RKRHV Ivÿlmnonppqrl
+CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso RECURSOS SOB A SUPERVISAO DA SEFIN - RS- 347.722,53 SEFIN ASSEGURAR RECURSOS PARA 14.002.28.846.0000.0130 339047 1.711.0 347.722,53 PAGAMENTO DO PASEP TOTAL R$ 347.722,53
 
-HQSTKÿUU
+## ANEXO II
 
-JINPURKÿXKIÿSTJSLLKÿPSÿHIISJHPHYZKÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿSTJSLLK
+CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
-012345 678933 5 385 59ÿ29  5 975 !"#$% &"'(!ÿ\*+ (,!- (!   .%'\* %"%ÿ.!ÿ/%( ! 77 89755:8 '\*01/%0%"! ÿ"2ÿ3455ÿ6 1 ("'(1!/ ;<= >?@ABACCDE?
+Fonte de Código Especificação Tipo Valor Recurso TRANSFERÊNCIA OBRIGATÓRIA DECORRENTE DA LEI 17195801 A 1.711.0 347.722,53 COMPLEMENTAR N° 176/2020 - PRINCIPAL TOTAL R$347.722,53
 
-FGHIJKLMGÿOPPQLORGÿKSKMTGLQHOJKLMKÿUGTÿVWXYZ[ÿ]Z[^ÿ\_ZY`WÿaZ[ÿbWcdZ[eÿfZghXcWaZXeÿKJ ijklmkilineÿoPÿjmpjjeÿHGLqGTJKÿrGTsTQGÿGtHQOSÿRKÿuTOPvSQOeÿHGJÿqILROJKLMGÿLGÿOTwxGÿjyÿHOUIMÿKÿPKIP zzÿj{ÿKÿi{eÿRGÿFKHTKMGÿL{ÿij|}~neÿRKÿÿTQSÿRKÿilj}|
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/03/2024, às 13:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-ÿOIMKLwHQRORKÿRKPMKÿRGHIJKLMGÿUGRKÿPKTÿHGLqKTQROÿLGÿPQMKÿUGTMOSÿRGÿeÿQLqGTJOLRGÿGÿHRQxG KTQtHORGTÿÿKÿGÿHRQxGÿÿ|
+A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047017790 e o código CRC A8B3393F.
 
-\_hhXcYWÿOPGÿTKPUGLROÿKPMOÿKQeÿQLRQHOTÿKUTKPPOJKLMKÿGÿTGHKPPGÿL{ÿllm|llliylkilinmn ÿL{ÿlln}lj}}~l
+Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000280/2024-34 SEI nº 0047017790

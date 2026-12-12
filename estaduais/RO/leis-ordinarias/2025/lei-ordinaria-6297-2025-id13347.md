@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "6297"
 data: 2025-12-12
 ementa: "Institui a Política de Saúde e Segurança no Trabalho dos servidores públicos civis da Administração Pública Direta, Autarquias e das Fundações Públicas do Poder Executivo do Estado de Rondônia."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho"
 publicacao: "D.O.ALE nº 232"
 fonte: "https://sapl.al.ro.leg.br/norma/13347"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13347/l6297_1.pdf"
@@ -13,18 +13,250 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.297, de 12 de dezembro de 2025
 
-@ABCD98EÿGAÿE:H8HÿEHÿ:BH9AIIHÿJA@8IJEK8LH MNOÿQRÿSTUVWÿXNÿYUÿXNÿXNZN[\]^ÿXNÿU\_U`T Oÿabcdcedÿfÿghijcdkfÿlmÿnfolmÿmÿnmpeqfarfÿahÿsqftfiuhÿlhbÿbmqvdlhqmbÿ wotidkhbÿkdvdbÿlfÿxlydadbcqfrzhÿgotidkfÿXdqmcf{ÿxecfq|edfbÿmÿ}ealfr~mbÿ gotidkfbÿlhÿghlmqÿNmkecdvhÿlhÿNbcflhÿlmÿ]haladfTÿ ÿ   ÿÿ  ÿ ÿÿÿ ÿÿ }frhÿbftmqÿ|emÿfÿxbbmytimdfÿMmpdbifcdvfÿlhÿNbcflhÿlmÿ]haladfÿlmkqmche{ÿmÿme{ÿahbÿcmqyhbÿlhbÿÿRÿmÿÿÿWRÿ lhÿfqcdphÿUÿlfÿhabcdcedrzhÿNbcflefi{ÿwqhyeiphÿfÿbmpedacmÿMmd xgsM^ÿO XxnÿXOng^nONnÿg]NMO[OQx]Nn ÿ ÿ ¡¢£¢¤£ÿ¥ÿ¦§¢£¨ÿ¥ÿ©¥ÿÿª¤« ÿÿ«¬¦­ÿ¥¡ÿ«®£¥«¡ÿ©¬¦£¨¡ÿ¥ÿ¡¢¥ÿ¥ÿ  ¥¯ £ xqcTÿYRÿÿ}dkfÿdabcdcejlfÿfÿghijcdkfÿlmÿnfolmÿmÿnmpeqfarfÿahÿsqftfiuhÿlhbÿbmqvdlhqmbÿwotidkhbÿkdvdbÿlfÿxlydadbcqfrzhÿ gotidkfÿXdqmcf{ÿxecfq|edfbÿmÿ}ealfr~mbÿgotidkfbÿlhÿghlmqÿNmkecdvhÿlhÿNbcflhÿlmÿ]haladf xqcTÿURÿÿxÿghijcdkfÿlmÿnfolmÿmÿnmpeqfarfÿahÿsqftfiuhÿbmq°ÿdabcdcejlfÿmyÿÿ±cq²b³ÿmdhb Oÿ́ÿwqhyhrzh{ÿwqmvmarzh{ÿwqhcmrzhÿmÿvdpdiµakdfÿmyÿbfolm{ÿkhyÿfr~mbÿwfqfÿdacmqvdqÿahÿwqhkmbbhÿlmÿflhmkdymachÿlhÿ bmqvdlhq{ÿcfachÿahÿfbwmkchÿdaldvdlefi{ÿ|efachÿafbÿqmifr~mbÿkhimcdvfbÿahÿfytdmacmÿlmÿcqftfiuh¶ OOÿ´ÿfkhywfaufymachÿlhbÿbmqvdlhqmbÿafÿqmkewmqfrzhÿlmÿbefÿbfolm{ÿahÿqmchqahÿfhÿcqftfiuhÿmÿmyÿbdcefr~mbÿlmÿ kha·ÿdchbÿafbÿqmifr~mbÿlmÿcqftfiuhÿmÿfÿ̧ab¶ OOOÿ́ÿfvfidfrzhÿhkewfkdhafiÿlmÿbfolmÿlhÿbmqvdlhqÿwfqfÿhÿmmqkjkdhÿlmÿbefbÿfcdvdlflmbÿifthqfdbÿmÿwfqfÿqmkhaumkmqÿhbÿ fkdlmacmbÿmÿfpqfvhbÿqmifkdhaflhbÿfhÿcqftfiuhTÿ ÿ ¡ÿ¬¹¢£®¡ xqcTÿRÿÿxÿghijcdkfÿlmÿnfolmÿmÿnmpeqfarfÿahÿsqftfiuhÿlhbÿnmqvdlhqmbÿgotidkhbÿdvdbÿlfÿxlydadbcqfrzhÿXdqmcf{ÿ xecfq|edfbÿmÿ}ealfr~mbÿgotidkfbÿlhÿNbcflhÿlmÿ]haladfcmyÿkhyhÿhtºmcdvhb Oÿ´ÿlmbmavhivmqÿmÿhwmqfkdhafid»fqÿeyÿbdbcmyfÿlmÿpmbczhÿlmÿbfolmÿmÿbmpeqfarfÿahÿcqftfiuh{ÿvdbfalhÿqmle»dqÿheÿ midydafqÿhbÿqdbkhbÿfhbÿ|efdbÿhbÿbmqvdlhqmbÿlhÿmbcflhÿlmÿ]haladfÿwhbbfyÿmbcfqÿmwhbchbÿ|efalhÿlfÿqmfid»frzhÿlmÿbefbÿ fcdvdlflmb¶ OOÿ´ÿdywimymacfq{ÿyfacmqÿmÿymiuhqfqÿkhacdaefymacmÿfÿpmbczhÿlmÿbfolmÿmÿbmpeqfarfÿahÿcqftfiuh¶ OOOÿ́ÿdywimymacfqÿmÿyhadchqfqÿdaldkflhqmbÿlmÿbfolmÿmÿbmpeqfarfÿwfqfÿbetbdldfqÿfr~mbÿwqmvmacdvfbÿqmifkdhaflfbÿfhbÿ fkdlmacmbÿmÿflhmkdymachb¶ $%&& '()\*+),-,./.\*0ÿ,+)\*23,./.\*ÿ\*ÿ,+)\*345\*3/6,./.\*ÿ789:;<'=>? 06ÿ18945ÿ773 !3"#70!7
+GERÊNCIA DE APOIO AO PROCESSO LEGISLATIVO
 
-ABÿDÿEFGHIJKLMÿLÿLNEFOPÿEÿPÿQPIRMPIEGHIESGPÿNPÿEFGLNPÿNEÿTPSNUSHLÿSLÿLNPVOPÿNEÿLVWEFÿNEÿIEKXPMHLFÿNLFÿ QPSNHVWEFÿNEÿGMLYLKXPÿEÿNLÿFLZNEÿNPFÿFEM[HNPMEF\ BÿDÿ[HLYHKH]LMÿEÿHIRKEIESGLMÿPÿQPS^JSGPÿNEÿLVWEFÿNEÿFLZNEÿEÿFE\_JMLSVLÿSPÿGMLYLKXP\ BAÿDÿQPSGMHYJHMÿRLMLÿLÿRMPIPVOP`ÿRME[ESVOP`ÿRMPGEVOP`ÿMEQJREMLVOPÿEÿMELYHKHGLVOPÿabFHQL`ÿRFHQPKc\_HQL`ÿFPQHLKÿEÿ RMPdÿFFHPSLKÿNPFÿFEM[HNPMEF\ÿE BAAÿDÿNEdÿSHMÿPFÿRLMeIEGMPFÿRLMLÿQPIRPFHVOPÿNLFÿEfJHREFÿIJKGHRMPdÿFFHPSLHFÿNEÿFLZNEÿEÿFE\_JMLSVLÿSPÿGMLYLKXPgÿ hijklmnoÿAA piqÿhorjsltuhAiqÿpoqÿjopsTsqÿsÿvTwxoq`ÿimliTymAiqÿsÿzmupi{|sq iMGgÿ}~ÿÿhPIREGEÿÿqJREMHSGESNSQHLÿsFGLNJLKÿNEÿwEFGOPÿNEÿjEFFPLFÿDÿqE\_ERÿMELKH]LMÿEFGJNPF`ÿSPMILGH]LMÿEÿRMPRPMÿ NHMEGMH]EF`ÿYEIÿQPIPÿRKLSE^LM̀ÿIPSHGPMLMÿEÿL[LKHLMÿLFÿLVWEFÿEIÿILGMHLÿNEÿFLZNEÿEÿFE\_JMLSVLÿSPÿGMLYLKXPÿNPFÿFEM[HNPMEFÿ LGH[PFÿNPÿjPNEMÿsEQJGH[PÿNPÿEFGLNPÿNEÿTPSNUSHLgÿ iMGgÿ~ÿÿoFÿFEQMEGMHPF`ÿRMEFHNESGEFÿPJÿNHMH\_ESGEFÿNPFÿcM\_OPF`ÿHSQKJHSNPÿFJLFÿLJGLMfJHLFÿEÿaJSNLVWEFÿRZYKHQLF`ÿFOPÿ RLMGbQHREFÿNLÿjPKbGHQLÿNEÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿNPFÿFEM[HNPMEF`ÿQPIREGHSNPDKXEFÿ AÿDÿEaEGH[LMÿLFÿLGH[HNLNEFÿNEÿEEQJVOPÿEÿPREMLQHPSLKH]LVOPÿNLFÿLVWEFÿNEÿFLZNEÿEÿFE\_JMLSVLÿSPÿGMLYLKXP`ÿSPMILGH]LNLFÿ REKLÿhPPMNESLVOPÿwEMLKÿEIÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿDÿhwqql`ÿEÿNEILHFÿLGMHYJHVWEFÿLdÿSFÿRME[HFGLFÿSLÿKE\_HFKLVOP\ ÿÿ AAÿDÿQJIRMHMÿEÿaL]EMÿQJIRMHMÿLFÿNHFRPFHVWEFÿGQSHQLFÿEÿME\_JKLIESGLMEFÿFPYMEÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿEIÿ [H\_PM\ AAAÿDÿRMPIP[EMÿLÿHSFGLKLVOPÿNLÿhPPMNESLVOPÿNEÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿÿhqqlÿPJÿuZQKEPÿEIÿqLZNEÿEÿ qE\_JMLSVLÿSPÿlMLYLKXPÿDÿuqql`ÿQPSaPMIEÿNHFRPFHVOPÿNPÿrLSJLKÿNEÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿNPFÿFEM[HNPMEF\ ABÿDÿEaEGH[LMÿLFÿLGH[HNLNEFÿNEÿPREMLQHPSLKH]LVOPÿNLFÿLVWEFÿNEÿFLZNEÿEÿFE\_JMLSVLÿSPÿGMLYLKXPÿSPMILGH]LNLFÿREKLÿ qE\_ERÿEÿGLIYIÿLFÿNEILHFÿLGMHYJHVWEFÿRME[HFGLFÿSEFGLÿKE\_HFKLVOP\ÿE BÿDÿNHIESFHPSLMÿEÿQPSFGHGJHMÿLÿEfJHREÿIJKGHRMPdÿFFHPSLK̀ÿQPIÿ[HFGLFÿLÿLGESNEMÿPFÿMEfJHFHGPFÿNEFGLÿnEHÿEÿQPSaPMIEÿ NHFRPFHVWEFÿNPÿrLSJLKÿNEÿqLZNEÿEÿqE\_JMLSVLÿSPÿlMLYLKXPÿNPFÿFEM[HNPMEFQH[HFÿNPÿjPNEMÿsEQJGH[P`ÿFJLFÿLJGLMfJHLFÿEÿ aJSNLVWEFÿRZYKHQLFgÿ iMGgÿ~ÿÿiÿIPNLKHNLNEÿNEÿQPSGMLGLVOPÿNLÿEfJHREÿIJKGHNHFQHRKHSLMÿNE[EÿFEMÿEaEGH[LNLÿLÿQMHGMHPÿNPÿPMNESLNPMÿNEÿ NEFREFLFÿNLÿJSHNLNEgÿ hijklmnoÿAAA piÿwsqlxoÿpsÿqipsÿsÿqswmTiu{iÿuoÿlTiinoÿDÿwqql iMGgÿ~ÿÿhPIREGEÿÿqJREMHSGESNSQHLÿsFGLNJLKÿNEÿwEFGOPÿNEÿjEFFPLFÿDÿqE\_ERÿEÿLPFÿFEQMEGMHPF`ÿRMEFHNESGEFÿ PJÿNHMH\_ESGEFÿNPFÿcM\_OPF`ÿLJGLMfJHLFÿEÿaJSNLVWEFÿRZYKHQLF`ÿNEFQMHGLF`ÿMEFREQGH[LIESGE`ÿSPFÿLMGH\_PFÿ}~ÿEÿ~`ÿLNPGLMÿ EFGMLG\_HLFÿEÿRMGHQLFÿLNIHSHFGMLGH[LF`ÿ[HFLSNPÿ AÿDÿIPSHGPMLMÿEÿHSGEM[HM̀ÿHSHSGEMMJRGLIESGE`ÿQPSNHVWEFÿFLKJYMEFÿNEÿGMLYLKXP`ÿQPIÿPÿPY^EGH[PÿNEÿEKHIHSLMÿPJÿSEJGMLKH]LMÿ PÿHIRLQGPÿNPFÿMHFQPFÿFPYMEÿLÿFLZNE\
+LEI Nº 6.297 DE 12 DE DEZEMBRO DE 2025.
 
-AAÿCÿDEFGHIJIÿJKÿLHMNOPQEKÿNEÿKJRNEÿEÿKESTIJMPJÿMHKÿJDUOEMVEKÿNEÿVIJUJFGHW AAAÿCÿIENTXOIÿHÿJUKEMVEYKDHÿMHÿKEIZOPHÿ[RUFOLHW A\ÿCÿ[IEZEMOIÿJLONEMVEK]ÿNHEMPJKÿEÿJSIJZHKÿIEFJLOHMJNHKÿJHÿKEIZOPHÿ[RUFOLHWÿE \ÿCÿHIOEMVJIÿEÿIELHDEMNJIÿHÿTKHÿNHKÿE^TO[JDEMVHKÿNEÿ[IHVEP\_HÿOMNOZONTJFÿEÿLHFEVOZJ]ÿNEÿJLHINHÿLHDÿHKÿIOKLHKÿ HLT[JLOHMJOK`ÿ aIV`ÿbcÿÿaÿdEKV\_HÿNJÿeJRNEÿEÿeESTIJMPJÿMHÿfIJUJFGHÿCÿdeefÿVEDÿHÿHUgEVOZHÿNEÿ[IEKEIZJIÿJÿKJRNEÿEÿJÿOMVESIONJNEÿ NHKÿKEIZONHIEK]ÿDENOJMVEÿJÿJMVELO[JP\_H]ÿHÿIELHMGELODEMVH]ÿJÿJZJFOJP\_HÿEÿHÿLHMVIHFEÿNJÿHLHIIhMLOJÿNEÿIOKLHKÿJDUOEMVJOKÿ EiOKVEMVEKÿHTÿ^TEÿZEMGJÿJÿEiOKVOIÿMHKÿJDUOEMVEKÿNEÿVIJUJFGH` aIV`ÿjcÿÿaÿdeefÿVEDÿLHDHÿOMKVITDEMVHKk AÿCÿKOKVEDJÿOMlHIDJVOXJNHÿNEÿSEKV\_HÿNEÿ[EKKHJKÿIElEIEMVEÿJHKÿIEKTFVJNHKÿNEÿ[EIYLOJÿDmNOLJÿHnÿLOJFÿEÿoÿKOVTJP\_HÿNEÿ KJRNEÿEDÿSEIJFÿNHKÿKEIZONHIEKW AAÿCÿ[FJMHÿJMTJFÿNEÿVIJUJFGHÿNJKÿE^TO[EKÿDTFVO[IHnÿKKOHMJOKÿEK[ELOJFOXJNJKÿMHKÿpIS\_HKÿEÿqHNEIEKÿNHÿrKVJNHÿNEÿ sHMNtMOJW AAAÿCÿIEFJVpIOHÿJMTJFÿNEÿDHMOVHIJDEMVHÿNJKÿJPQEKÿEDÿKJRNEÿEÿKESTIJMPJÿMHÿVIJUJFGHWÿE A\ÿCÿUJMLHÿNEÿNJNHKÿOMlHIDJVOXJNHÿIEFJLOHMJMNHÿoKÿLJTKJKÿNEÿJNHELODEMVHÿNHKÿKEIZONHIEK`ÿÿ uaqvfwxyÿA\ zaÿrefswfwsaÿzaÿdref{yÿzrÿea|zrÿrÿerdwsa}~aÿ}yÿfsaaxy aIV`ÿ`ÿÿaÿdeefÿ[HKKTOÿJÿKESTOMVEÿEKVITVTIJk AÿCÿuHHINEMJP\_HÿdEIJFÿEDÿeJRNEÿEÿeESTIJMPJÿMHÿVIJUJFGHÿCÿudeefWÿE ÿÿ AAÿCÿuHHINEMJP\_HÿNEÿeJRNEÿEÿeESTIJMPJÿMHÿfIJUJFGHÿCÿueefÿHTÿ}RLFEHÿEDÿeESTIJMPJÿMHÿfIJUJFGHÿCÿ}eef`  ÿ ÿ  aIV`ÿ`ÿÿuHD[EVEÿJHÿqHNEIÿriELTVOZHÿOMKVOVTOIÿJÿueefÿHTÿ}eefÿ[HIÿE^TO[EÿDTFVO[IHnÿKKOHMJFÿEK[ELOJFOXJNJ` aIV`ÿ`ÿÿaKÿHIOEMVJPQEKÿVmLMOLJKÿ[JIJÿIEJFOXJP\_HÿNHKÿKEIZOPHKÿEDÿKJRNEÿEÿKESTIJMPJÿNEZEI\_HÿKEIÿJNHVJNJKÿ LHMlHIDEÿHÿJMTJFÿNEÿeJRNEÿEÿeESTIJMPJÿMHÿfIJUJFGHÿNHKÿeEIZONHIEKÿqRUFOLHKÿrKVJNTJOK`ÿ
+Institui a Política de Saúde e Segurança no Trabalho dos servidores públicos civis da Administração Pública Direta, Autarquias e Fundações Públicas do Poder Executivo do Estado de Rondônia.
 
-@ABCDÿFF GHÿIDDJKALHBCDÿMAJHNÿAOÿ@HPKAÿAÿ@AQRJHLBHÿKDÿSJHTHNUDÿVÿIM@@S WXYZÿ\]Zÿÿ^\_`abYbÿcÿdbebafÿa\_Xÿ`bg\_ÿhiÿ^\_\_Xhbjikl\_ÿmbXinÿb`ÿdiohbÿbÿdbepXijkiÿh\_ÿqXirins\_ÿtÿ^mddqu vÿtÿj\_X`iYgwiXfÿanijbxiXfÿy\_jYX\_niXfÿ\_XeijgwiXfÿzpabX{gzg\_jiXfÿ`\_jgY\_XiXfÿi{ingiXÿbÿiphgYiXÿizÿik|bzÿhbÿdiohbÿbÿ dbepXijkiÿj\_ÿqXirins\_ÿj\_ÿ}\_hbXÿ~bypYg{\_ vvÿtÿ`\_jgY\_XiXÿ\_zÿgjhgyih\_XbzÿhbÿziohbÿbÿzbepXijkiÿh\_zÿzbX{gh\_Xbzÿj\_ÿzgzYb`iÿgj\_X`iYgwih\_ÿ\_pÿrijy\_ÿhbÿhih\_zÿ \_Xjbygh\_ÿabniÿdpabXgjYbjhjygiÿ~zYihpinÿhbÿqbyj\_n\_egiÿhÿiÿvj\_X`ikl\_ÿbÿ^\_`pjgyikl\_ÿtÿd~qv^ vvvÿtÿ\_`bjYiXÿiÿyiaiygYikl\_ÿh\_zÿ̀b`rX\_zÿhizÿ^ddqÿbÿddqfÿy\_jYXgrpgjh\_ÿaiXiÿpbÿinyijyb`ÿ\_zÿ\_rxbYg{\_zÿaX\_a\_zY\_z vÿtÿaX\_`\_{bXÿiÿiXYgypnikl\_ÿbjYXbÿ\_zÿXel\_zÿh\_ÿ}\_hbXÿ~bypYg{\_fÿzpizÿipYiXpgizÿbÿpjhik|bzÿaorngyizfÿ{gzijh\_ÿi\_ÿ ingjsi`bjY\_ÿhizÿik|bzÿbÿYX\_yizÿhbÿbabXgjygiz ÿtÿbzYirbnbybXÿaiXybXgizÿbjYXbÿizÿhg{bXzizÿbzbXizÿh\_ÿa\_hbXÿaorngy\_ÿbÿiÿgjgygiYg{iÿaXg{ihifÿhbÿ`\_h\_ÿiÿaX\_`\_{bXÿ ik|bzÿhbÿ{in\_Xgwikl\_ÿbÿ`bns\_Xgiÿj\_zÿXbzpnYih\_z vÿtÿbnir\_XiXÿbÿiYpingwiXÿ\_ÿijpinÿhbÿdiohbÿbÿdbepXijkiÿj\_ÿqXirins\_ÿh\_zÿdbX{gh\_Xbzÿ}orngy\_zÿ~zYihpigzfÿrb`ÿy\_`\_ÿ zpabX{gzg\_jiXÿ\_ÿyp`aXg̀bjY\_ÿhizÿj\_X`iz vvÿtÿbnir\_XiXÿniph\_zÿYyjgy\_zÿbÿaX\_eXi`izÿhbÿziohbÿbÿzbepXijkiÿj\_ÿYXirins\_ÿaiXiÿ\_zÿXel\_zÿh\_ÿ}\_hbXÿ~bypYg{\_fÿ zpizÿipYiXpgizÿbÿpjhik|bzÿaorngyizÿpbÿjl\_ÿzbÿbjpihXb`ÿj\_ÿhg̀bjzg\_ji`bjY\_ÿ`jg̀\_ÿaiXiÿy\_`a\_zgkl\_ÿhbÿp`iÿ ^ddqÿbÿddqfÿy\_j\_X`bÿbzabygÿyih\_ÿj\_ÿijpinÿhbÿdiohbÿbÿdbepXijkiÿj\_ÿqXirins\_ vvvÿtÿipgngiXÿjiÿbbypkl\_ÿhiÿ^ddqÿbÿhbÿpigzpbXÿ\_pYX\_zÿaX\_xbY\_zÿ\_pÿaX\_eXi`izÿy\_`anb`bjYiXbzÿ\_pÿXbniyg\_jih\_zfÿ y\_`ÿ{gzYizÿiÿXbhpwgXÿ\_pÿbng̀gjiXÿ\_zÿXgzy\_zÿbgzYbjYbzÿcÿziohbÿbÿcÿzbepXijkiÿh\_ÿzbX{gh\_Xÿaorngy\_ÿb vÿtÿiÿdbebaÿXbingwiXÿiÿÿzyingwikl\_ÿbÿ`\_jgY\_Xi`bjY\_ÿhizÿik|bzÿb`ÿziohbÿbÿzbepXijkiÿXbingwihizÿabniÿ^ddqÿbÿ ddqÿh\_zÿXel\_zÿh\_ÿ}\_hbXÿ~bypYg{\_fÿzpizÿipYiXpgizÿbÿpjhik|bzÿaorngyizfÿa\_Xÿ`bg\_ÿhiÿ^mddqZ WXYZÿ\ZÿÿWÿ^mddqÿzbXÿy\_`a\_zYiÿa\_XÿzbX{gh\_Xbzÿy\_`ÿyiaiyghihbÿYyjgyiÿy\_`aX\_{ihiÿjizÿXbizÿhbÿziohbÿbÿ zbepXijkiÿj\_ÿYXirins\_fÿy\_`aXbbjhbjh\_ÿp`ÿy\_jxpjY\_ÿhbÿiYg{ghihbzÿ`pnYgaX\_ÿzzg\_jigzZÿ @ABCDÿFFF GHÿIDDJKALHBCDÿKAÿ@HPKAÿAÿ@AQRJHLBHÿLDÿSJHTHNUDÿVÿI@@SÿAÿPNADÿKAÿ@HPKAÿAÿ@AQRJHLBHÿLDÿSJHTHNUDÿVÿ @@S WXYZÿ\Zÿÿ^\_`abYbÿcÿ^ddqÿ\_pÿddqÿhbÿzpizÿXbzabyYg{izÿpjghihbzu vÿtÿyp`aXgXÿbÿiwbXÿyp`aXgXÿizÿhgza\_zgk|bzÿnbeigzÿbÿXbepni`bjYiXbzÿz\_rXbÿiÿziohbÿbÿzbepXijkiÿj\_ÿYXirins\_ vvÿtÿXbingwiXÿizÿik|bzÿbÿaX\_eXi`izÿaX\_a\_zY\_zÿabniÿ}\_nYgyiÿhbÿdiohbÿbÿdbepXijkiÿj\_ÿqXirins\_ vvvÿtÿaX\_{ghbjygiXÿ̀bns\_Xgizÿj\_ÿi`rgbjYbÿhbÿYXirins\_ÿaiXiÿbng̀gjiXÿ\_pÿjbpYXingwiXÿXgzy\_zÿpbÿa\_zzi`ÿyipziXÿhij\_zÿ cÿziohbÿh\_zÿzbX{gh\_Xbzfÿy\_j\_X`bÿ\_XgbjYik|bzÿaXb{gzYizÿjbzYiÿbg $%&% '()\*+),-,./.\*0ÿ,+)\*23,./.\*ÿ\*ÿ,+)\*345\*3/6,./.\*ÿ789:;<'=>? 06ÿ18945ÿ773 !3"#70!7
+O PRESISDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
-ABÿDÿEFGHEIÿJKFLFEMÿNEIEÿNIGJGOPGQÿNIGHKOPGÿKÿERGJNESTEJKSHGÿUÿMEVFKÿKÿUÿMKWXIESOEÿFGMÿMKIYLFGIKMZ BÿDÿ[E\KIÿRXJNILIÿEÿ]G^\_HLREÿFKÿ`EVFKÿ`KWXIESOEÿSGÿaIEbE^TGÿFGÿcMHEFGÿFKÿdGSFeSLEÿKÿEÿ^KWLM^EOPGÿSERLGSE^ÿKÿ LSHKISERLGSE^QÿSGÿfXKÿRGXbKIZ BAÿDÿNIGJGYKIÿKYKSHGMÿLS[GIJEHLYGMÿKÿKFXREHLYGMÿMGbIKÿMEVFKÿKÿMKWXIESOEÿSGÿHIEbE^TGZ BAAÿDÿRXJNILIÿGMÿNIGRKFLJKSHGMÿNIKYLMHGMÿKÿIKWX^EJKSHEFGMÿSKMHEÿ]G^\_HLREÿKJÿREMGÿFKÿERLFKSHKÿGXÿFGKSOEÿ IK^ERLGSEFEÿEGÿHIEbE^TGÿFGÿMKIYLFGIZ BAAAÿDÿKJLHLIÿ^EXFGMQÿNEIKRKIKMÿKÿIK^EHgILGMÿFGMÿEJbLKSHKMÿKÿNIGRKMMGMÿFKÿHIEbE^TGQÿRGJÿGbhKHLYGÿFKÿKMHEbK^KRKIÿGÿ SKiGÿREXME^ÿFGMÿERLFKSHKMÿKÿFGKSOEMÿIK^ERLGSEFEMÿEGÿHIEbE^TGZÿK AjÿDÿK^EbGIEIÿNIGWIEJEMÿFKÿMEVFKÿKÿMKWXIESOEÿFGÿHIEbE^TGQÿFKÿERGIFGÿRGJÿEMÿSKRKMMLFEFKMÿFEÿXSLFEFKkÿ lIHkÿmnkÿÿlÿo``aÿGXÿp``aÿSGMÿgIWPGMÿFGÿ]GFKIÿciKRXHLYGÿFGÿKMHEFGÿFKÿdGSFeSLEÿMKIqÿRGJNGMHEÿNGIÿMKIYLFGIKMÿfXKÿ NGMMXEJÿRENERLFEFKÿHrRSLREÿRGJNIGYEFEÿSEMÿqIKEMÿFKÿMEVFKÿKÿMKWXIESOEÿSGÿHIEbE^TGQÿRGJNIKKSFKSFGÿXJÿRGShXSHGÿFKÿ EHLYLFEFKMÿJX^HLNIGsÿMMLGSELMkÿ lIHkÿmtkÿÿuÿFLJKSMLGSEJKSHGÿFGMÿNIGsÿMMLGSELMÿfXKÿLIPGÿRGJNGIÿEÿo``aÿGXÿp``aÿMKIqÿFKsÿSLFGÿSGÿvESXE^ÿFKÿ̀EVFKÿ Kÿ`KWXIESOEÿSGÿHIEbE^TGÿFGMÿMKIYLFGIKMÿ]Vb^LRGMÿcMHEFXELMkÿ ol]waxyuÿB zlÿ{c`a|uÿzcÿ`l}zcÿcÿ`c{xdlp~lÿpuÿadllyu lIHkÿmkÿÿlÿo{``aÿMKIqÿRGSMHLHX\_FEQÿGbILWEHGILEJKSHKQÿNGI AÿDÿ]IGWIEJEÿFKÿ{KIKSRLEJKSHGÿFKÿdLMRGMÿDÿ]{dZ AAÿDÿ]IGWIEJEÿFKÿoGSHIG^KÿvrFLRGÿFKÿ`EVFKÿuRXNERLGSE^ÿDÿ]ov`uZ AAAÿDÿlSq^LMKÿcIWGSeJLREÿFGÿaIEbE^TGÿDÿlcaZ ABÿDÿyEXFGÿarRSLRGÿFEMÿoGSFLOKMÿlJbLKSHELMÿFGÿaIEbE^TGÿDÿyaolaZ BÿDÿyEXFGÿarRSLRGÿFKÿASME^XbILFEFKÿKÿ]KILRX^GMLFEFKÿDÿyaA] BAÿDÿ]IGWIEJEÿFKÿ]IKYKSOPGÿKÿlHKSFLJKSHGÿEÿcJKIWSRLEÿDÿ]]lc lIHkÿm kÿÿlÿK^EbGIEOPGÿFGMÿNIGWIEJEMÿKÿ^EXFGMÿMPGÿFKÿREIqHKIÿGbILWEHgILGÿKÿFKÿ[GIJEÿRGSHLSXEFEQÿGMÿfXELMÿ SKRKMMLHEJÿFKÿEHXE^L\EOPGÿMKJNIKÿfXKÿTGXYKIÿE^HKIEOPGÿFGÿEJbLKSHKÿFKÿHIEbE^TGÿGXÿKiR^XMPGLSR^XMPGÿFKÿKMHIXHXIEQÿ KfXLNEJKSHGMQÿJqfXLSEMQÿNIGRKMMGMÿGXÿJPGÿFKÿGbIEkÿ
+Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3º e § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-ABCDEFGHÿJK LHÿCMHNMBOBÿLPÿAHQEMHGPÿORLKAHÿLPÿSBTLPÿHAFCBAKHQBGÿUÿCAOSH BVWXÿYZXÿÿHÿ[V\]V^\_^ÿ`aÿA\bWV\caÿOd`ef\ÿ`aÿS^g`aÿHfh[^fe\b^cÿiÿCAOSHÿjaVkÿf\bjWeWhl̀\ÿ[ac\ÿf\bmhbW\ÿ`aÿ [V\]V^\_^jÿ\_hcWèejfe[ceb^VajÿaÿebWa]V^`\jÿ̀aÿj^g`anÿohaÿWa\_ÿ[\Vÿ\pmaWeq\ÿ\ÿf\brafe\_abW\nÿ\ÿ\_\beW\V^\_abW\nÿ^ÿ[Vaqabst\nÿ ^ÿ\VeabW^st\ÿaÿ^ÿ[V\\_\st\ÿ`aÿ^suajÿ`aÿj^g`aÿaÿoh^cè^`aÿ`aÿqè^ÿ`\jÿjaVqè\VajX BVWXÿYvXÿÿHÿCAOSHnÿ^ÿfVeWdVe\ÿ`\ÿ\_d`ef\ÿf\\V`ab^`\VnÿjaVkÿf\\_[ca\_abW^`\ÿ[ac\jÿ`a\_^ejÿ[V\]V^\_^jw KÿiÿCV\]V^\_^ÿ`aÿS^g`aÿOabW^cx KKÿiÿCV\]V^\_^ÿ`aÿBf\cre\_abW\ÿ^\ÿSaVqè\Vx KKKÿiÿCV\]V^\_^ÿ`aÿKbjaVst\ÿ`\ÿSaVqè\VÿC\VW^`\Vÿ`aÿLayÿfezbfe^ÿaÿMaebjaVst\ÿ`\ÿSaVqè\Vÿa\_ÿCV\fajj\ÿ`aÿ Va^peceW^st\{Va^`^[W^st\ÿ`aÿ|hbst\xÿa KJÿiÿCV\]V^\_^ÿ`aÿS^g`aÿ}\b\^h`e\c~]ef^X BVWXÿYYXÿÿE\`\ÿjaVqè\Vÿ[gpcef\ÿ`aqaVkÿjaVÿjhp\_aWè\ÿ^ÿa^\_ajÿ\_d`ef\jÿ[aVe~`ef\jnÿf\b|\V\_aÿ`aWaV\_eb^`\ÿb\ÿ CAOSHÿ`^ÿhbè^`aXÿ C^Vk]V^|\ÿgbef\XÿÿQ\jÿf^j\jÿa\_ÿohaÿ\ÿjaVqè\Vÿjaÿ\[hjaVÿ^ÿVa^ce^Vÿ\jÿa^\_ajnÿ^ÿVafhj^ÿ`aqaVkÿjaVÿ[\Vÿacaÿ f\bje]b^`^ÿ|\V\_^c\_abWaÿ\hÿVa`hè^ÿ^ÿWaV\_\nÿ[^V^ÿ[V\qèzbfe^jÿ^`\_ebejWV^Weq^jXÿ ABCDEFGHÿJKK LBSÿLKMPEMKPS BVWXÿYXÿÿBjÿ^suajÿ`aÿj^g`aÿaÿja]hV^bs^ÿb\ÿWV^p^cr\ÿjaVt\ÿaafhW^`^jÿa\_ÿf\b|\V\_è^`aÿf\\_w Kÿiÿ\ÿO^bh^cÿ`aÿS^g`aÿaÿSa]hV^bs^ÿb\ÿEV^p^cr\ÿ`\jÿSaVqè\VajÿCgpcef\jÿPjW^`h^ejx KKÿiÿ^jÿb\V\_^jÿVa]hc^\_abW^`\V^jÿ`\ÿOebejWdVe\ÿ`\ÿEV^p^cr\ÿaÿP\_[Va]\nÿoh^b`\ÿ`ajfVeW^jÿb\ÿO^bh^cÿ`aÿS^g`aÿaÿ Sa]hV^bs^ÿ`\ÿEV^p^cr\ÿ`\jÿSaVqè\VajÿCgpcef\jÿPjW^`h^ejxÿa KKKÿiÿ^ÿqe]ecbfe^ÿ̀^ÿj^g`aÿ̀\ÿjaVqè\Vnÿ^ÿ[^VWeVÿ̀^ÿ^bkcejaÿ̀\jÿ̀^`\jÿa[èa\_e\c~]ef\jÿaÿ̀^jÿf\b`esuajÿ̀\ÿ^\_peabWaÿ `aÿWV^p^cr\Xÿ
+#### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-ABCDEFGHÿJKK LBSÿAHQLK PSÿKQSBGFMPSÿPÿCPMKNHSBS BVWXÿYXÿÿBÿ^Weqè^`aÿjaVkÿf\\_[V\q^`^ÿebj^chpVaÿ\hÿ[aVe]\j^ÿ\_a`e^bWaÿc^h`\ÿWdfbef\ÿ[aVefe^cÿ`\ÿ^\_peabWaÿ\hÿ ^Weqè^`aÿ`aÿWV^p^cr\nÿ\pjaVq^`^jÿ^jÿf\b`esuajÿ[VaqejW^jÿb^jÿb\V\_^jÿVa]hc^\_abW^`\V^jÿ`\ÿOebejWdVe\ÿ`\ÿEV^p^cr\ÿaÿ P\_[Va]\ÿaÿ\jÿ`ej[\jeWeq\jÿ`ajW^ÿGaeXÿ BVWXÿYXÿÿA\\_[aWaÿÿaohe[aÿ\_hcWèejfe[ceb^Vÿ`^jÿhbè^`ajÿ^ÿac^p\V^st\ÿaÿ^Wh^ce^st\ÿ`\jÿc^h`\jÿ[^V^ÿ\ÿa|aWeq\ÿ
+##### Seção I Da Instituição da Política de Saúde e Segurança no Trabalho dos Servidores Públicos do Estado de Rondônia
 
-ABCDEDCÿGHEIJEKÿLMBIGKÿBKÿBNJEJKIBOÿNDPJNKÿBKÿQDCPJNKCÿEKRACKPBNBRDIGDÿDSAKQGKÿBKQÿCJQEKQTÿ UVWXYZ[\ÿ]^ \_Vÿ`[Va\bVcd\ÿ\_\ÿW`be][ÿWb\e]ff]\gbhe]U\ÿWb`i]\_`jU]hb]\ÿkÿWWW VCGTÿlmTÿÿWBCBÿnÿIQÿNDÿCDoJQGCKÿNBÿDSAKQJpqKÿBÿBoDIGDQÿIKEJPKQrÿKÿWDCnÿOÿWCKnÿQQJKoCsnÿEKÿWCDPJNDIEJsCJKÿkÿWWWÿHÿKÿ NKEMRDIGKÿtJQGuCJEKÿOBvKCBOÿNKÿQDCPJNKCT VCGTÿlwTÿÿ\ÿACDDIEtJRDIGKÿNKÿWWWÿQDCsÿCDBOJxBNKÿADOBÿDLMJADÿRMOGJNJQEJAOJIBCÿDRÿEBNBÿMIJNBNDÿDRACDoBNKCBrÿEKRÿ vBQDÿIKy ]ÿkÿWCKoCBRBÿNDÿgDCDIEJBRDIGKÿNDÿkÿWgbz ]]ÿkÿWCKoCBRBÿNDÿUKIGCKODÿ{HNJEKÿNDÿfB|NDÿ\EMABEJKIBOÿkÿWU{f\z ]]]ÿkÿ[BMNKÿYHEIJEKÿNDÿUKINJp}DQÿVRvJDIGBJQÿNKÿYCBvBOtKÿkÿ[YUVYzÿD ]iÿkÿUKRMIJEBpqKÿNDÿVEJNDIGDÿNKÿYCBvBOtKÿkÿUVYT VCGTÿl~Tÿÿÿ\ÿDIoDItDJCKÿNDÿQDoMCBIpBÿNKÿGCBvBOtKÿDÿRHNJEKÿNKÿGCBvBOtKÿQqKÿKQÿACKnÿQQJKIBJQÿGHEIJEKQÿCDQAKIQsPDJQÿ ADOKÿACDDIEtJRDIGKÿDÿBQQJIBGMCBÿNKQÿCDoJQGCKQÿBRvJDIGBJQÿDÿRKIJGKCBpqKÿvJKOuoJEBT UVWXYZ[\ÿ^ \_Vÿi]Va][]\_V\_`ÿ\bcV{`jYhb]Vÿ`ÿe]jVjU`]bV VCGTÿlTÿÿUKRADGDÿÿBNRJIJQGCBpqKÿA|vOJEBÿDQGBNMBOÿPJBvJOJxBCÿKQÿRDJKQÿDÿCDEMCQKQÿIDEDQQsCJKQÿABCBÿoBCBIGJCÿBÿ JRAOBIGBpqKÿDÿJRAODRDIGBpqKÿNBQÿBp}DQÿNDÿPJoJOIEJBÿDÿACKRKpqKÿÿQB|NDÿDÿÿQDoMCBIpBÿIKÿGCBvBOtKrÿEKRÿCDEMCQKQÿ ACuACJKQrÿAKCÿRDJKÿNDÿWOBIKÿWOMCJBIMBOrÿ[DJÿNDÿ\_JCDGCJxDQÿ\CpBRDIGsCJBQÿDÿ[DJÿ\CpBRDIGsCJBÿVIMBOTÿ UVWXYZ[\ÿ^] \_Vfÿ\_]fW\f]c`fÿe]jV]f VCGTÿTÿÿWBCBÿBÿMIJnÿEBpqKÿDÿBÿABNCKIJxBpqKÿNKQÿACKEDNJRDIGKQÿBÿQDCDRÿJRAODRDIGBNKQrÿKQÿBGKQÿIKCRBGJPKQÿDÿ EKRAODRDIGBCDQÿLMDÿQDÿnÿxDCDRÿIDEDQQsCJKQrÿJIEOMQJPDÿKÿ{BIMBOÿNDÿfB|NDÿDÿfDoMCBIpBÿIKÿYCBvBOtKÿNKQÿfDCPJNKCDQÿ W|vOJEKQÿ`QGBNMBJQrÿNDPDCqKÿQDCÿDOBvKCBNKQÿADOBÿfDoDArÿAKCÿRDJKÿNBÿUgffYTÿ VCGTÿ Tÿÿ`QGBÿ[DJÿDIGCBÿDRÿPJoKCÿIKÿACBxKÿNDÿÿIKPDIGBÿNJBQÿNJBQÿBAuQÿBÿQMBÿAMvOJEBpqKTÿ Vff`{a[`]Vÿ[`g]f[VY]iVrÿÿNDÿNDxDRvCKÿNDÿllT ÿÿ ÿÿ
+**Art. 1º** Fica instituída a Política de Saúde e Segurança no Trabalho dos servidores públicos civis da Administração Pública Direta, Autarquias e Fundações Públicas do Poder Executivo do Estado de Rondônia
+
+**Art. 2º** A Política de Saúde e Segurança no Trabalho será instituída em 3 (três) eixos:
+
+I - promoção, prevenção, proteção e vigilância em saúde, com ações para intervir no processo de adoecimento do servidor, tanto no aspecto individual, quanto nas relações coletivas no ambiente de trabalho;
+
+II - acompanhamento dos servidores na recuperação de sua saúde, no retorno ao trabalho e em situações de conflitos nas relações de trabalho e afins;
+
+III - avaliação ocupacional de saúde do servidor para o exercício de suas atividades laborais e para reconhecer os acidentes e agravos relacionados ao trabalho.
+
+##### Seção II Dos Objetivos
+
+**Art. 3º** A Política de Saúde e Segurança no Trabalho dos Servidores Públicos Civis da Administração Direta, Autarquias e Fundações Públicas do Estado de Rondônia tem como objetivos:
+
+I - desenvolver e operacionalizar um sistema de gestão de saúde e segurança no trabalho, visando reduzir ou eliminar os riscos aos quais os servidores do estado de Rondônia possam estar expostos quando da realização de suas atividades;
+
+II - implementar, manter e melhorar continuamente a gestão de saúde e segurança no trabalho;
+
+III - implementar e monitorar indicadores de saúde e segurança para subsidiar ações preventivas relacionadas aos acidentes e adoecimentos;
+
+6188 Autenticidade, integridade e interoperalidade -ICP BRASIL VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/
+
+IV - estimular a adesão e o comprometimento do estado de Rondônia na adoção de ações de melhorias das condições de trabalho e da saúde dos servidores;
+
+V - viabilizar e implementar o conjunto de ações de saúde e segurança no trabalho;
+
+VI - contribuir para a promoção, prevenção, proteção, recuperação e reabilitação física, psicológica, social e profissional dos servidores; e
+
+VII - definir os parâmetros para composição das equipes multiprofissionais de saúde e segurança no trabalho.
+
+#### CAPÍTULO II DAS COMPETÊNCIAS DOS PODERES E ÓRGÃOS, AUTARQUIAS E FUNDAÇÕES
+
+**Art. 4º** Compete à Superintendência Estadual de Gestão de Pessoas - Segep realizar estudos, normatizar e propor diretrizes, bem como planejar, monitorar e avaliar as ações em matéria de saúde e segurança no trabalho dos servidores ativos do Poder Executivo do estado de Rondônia.
+
+**Art. 5º** Os secretários, presidentes ou dirigentes dos órgãos, incluindo suas autarquias e fundações públicas, são partícipes da Política de Saúde e Segurança no Trabalho dos servidores, competindo-lhes:
+
+I - efetivar as atividades de execução e operacionalização das ações de saúde e segurança no trabalho, normatizadas pela Coordenação Geral em Saúde e Segurança no Trabalho - CGSST, e demais atribuições afins previstas na legislação;
+
+II - cumprir e fazer cumprir as disposições técnicas e regulamentares sobre Saúde e Segurança no Trabalho em vigor;
+
+III - promover a instalação da Coordenação de Saúde e Segurança no Trabalho – CSST ou Núcleo em Saúde e Segurança no Trabalho - NSST, conforme disposição do Manual de Saúde e Segurança no Trabalho dos servidores;
+
+IV - efetivar as atividades de operacionalização das ações de saúde e segurança no trabalho normatizadas pela Segep e também as demais atribuições previstas nesta legislação; e
+
+V - dimensionar e constituir a equipe multiprofissional, com vistas a atender os requisitos desta Lei e conforme disposições do Manual de Saúde e Segurança no Trabalho dos servidores civis do Poder Executivo, suas autarquias e fundações públicas.
+
+**Art. 6º** A modalidade de contratação da equipe multidisciplinar deve ser efetivada a critério do ordenador de despesas da unidade.
+
+#### CAPÍTULO III DA GESTÃO DE SAÚDE E SEGURANÇA NO TRABALHO - GSST
+
+**Art. 7º** Compete à Superintendência Estadual de Gestão de Pessoas - Segep e aos secretários, presidentes ou dirigentes dos órgãos, autarquias e fundações públicas, descritas, respectivamente, nos artigos 4º e 5º, adotar estratégias e práticas administrativas, visando:
+
+I - monitorar e intervir, ininterruptamente, condições salubres de trabalho, com o objetivo de eliminar ou neutralizar o impacto dos riscos sobre a saúde;
+
+6189
+
+II - melhorar as condições de saúde e segurança nos ambientes de trabalho;
+
+III - reduzir o absenteísmo no serviço público;
+
+IV - prevenir acidentes, doenças e agravos relacionados ao serviço público; e
+
+V - orientar e recomendar o uso dos equipamentos de proteção individual e coletiva, de acordo com os riscos ocupacionais.
+
+**Art. 8º** A Gestão da Saúde e Segurança no Trabalho - GSST tem o objetivo de preservar a saúde e a integridade dos servidores, mediante a antecipação, o reconhecimento, a avaliação e o controle da ocorrência de riscos ambientais existentes ou que venha a existir nos ambientes de trabalho.
+
+**Art. 9º** A GSST tem como instrumentos:
+
+I - sistema informatizado de gestão de pessoas referente aos resultados de perícia médica oficial e à situação de saúde em geral dos servidores;
+
+II - plano anual de trabalho das equipes multiprofissionais especializadas nos órgãos e Poderes do Estado de Rondônia;
+
+III - relatório anual de monitoramento das ações em saúde e segurança no trabalho; e
+
+IV - banco de dados informatizado relacionando às causas de adoecimento dos servidores.
+
+#### CAPÍTULO IV DA ESTRUTURA DA GESTÃO DE SAÚDE E SEGURANÇA NO TRABALHO
+
+**Art. 10.** A GSST possui a seguinte estrutura:
+
+I - Coordenação Geral em Saúde e Segurança no trabalho - CGSST; e
+
+II - Coordenação de Saúde e Segurança no Trabalho - CSST ou Núcleo em Segurança no Trabalho - NSST.
+
+##### Seção I Da implantação
+
+**Art. 11.** Compete ao Poder Executivo instituir a CSST ou NSST por equipe multiprofissional especializada.
+
+**Art. 12.** As orientações técnicas para realização dos serviços em saúde e segurança deverão ser adotadas conforme o Manual de Saúde e Segurança no Trabalho dos Servidores Públicos Estaduais.
+
+6190
+
+##### Seção II Da Coordenação Geral em Saúde e Segurança do Trabalho - CGSST
+
+**Art. 13.** Compete à Segep, por meio da Coordenação Geral em Saúde e Segurança do Trabalho - CGSST:
+
+I - normatizar, planejar, controlar, organizar, supervisionar, monitorar, avaliar e auditar as ações de Saúde e Segurança no Trabalho no Poder Executivo;
+
+II - monitorar os indicadores de saúde e segurança dos servidores no sistema informatizado ou banco de dados fornecido pela Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC;
+
+III - fomentar a capacitação dos membros das CSST e NSST, contribuindo para que alcancem os objetivos propostos;
+
+IV - promover a articulação entre os órgãos do Poder Executivo, suas autarquias e fundações públicas, visando ao alinhamento das ações e trocas de experiências;
+
+V - estabelecer parcerias entre as diversas esferas do poder público e a iniciativa privada, de modo a promover ações de valorização e melhoria nos resultados;
+
+VI - elaborar e atualizar o Manual de Saúde e Segurança no Trabalho dos Servidores Públicos Estaduais, bem como supervisionar o cumprimento das normas;
+
+VII - elaborar laudos técnicos e programas de saúde e segurança no trabalho para os órgãos do Poder Executivo, suas autarquias e fundações públicas que não se enquadrem no dimensionamento mínimo para composição de uma CSST e NSST, conforme especificado no Manual de Saúde e Segurança no Trabalho;
+
+VIII - auxiliar na execução da CSST e de quaisquer outros projetos ou programas complementares ou relacionados, com vistas a reduzir ou eliminar os riscos existentes à saúde e à segurança do servidor público; e
+
+IX - a Segep realizará a fiscalização e monitoramento das ações em saúde e segurança realizadas pela CSST e NSST dos órgãos do Poder Executivo, suas autarquias e fundações públicas, por meio da CGSST.
+
+**Art. 14.** A CGSST será composta por servidores com capacidade técnica comprovada nas áreas de saúde e segurança no trabalho, compreendendo um conjunto de atividades multiprofissionais.
+
+##### Seção III Da Coordenação de Saúde e Segurança no Trabalho - CSST e Núcleo de Saúde e Segurança no Trabalho - NSST
+
+**Art. 15.** Compete à CSST ou NSST de suas respectivas unidades:
+
+I - cumprir e fazer cumprir as disposições legais e regulamentares sobre a saúde e segurança no trabalho;
+
+II - realizar as ações e programas propostos pela Política de Saúde e Segurança no Trabalho;
+
+III - providenciar melhorias no ambiente de trabalho para eliminar ou neutralizar riscos que possam causar danos à saúde dos servidores, conforme orientações previstas nesta Lei;
+
+6191
+
+IV - adotar medidas para promoção, proteção e acompanhamento à saúde e à segurança dos servidores;
+
+V - fazer cumprir a Política de Saúde Segurança no Trabalho do Estado de Rondônia e a legislação nacional e internacional, no que couber;
+
+VI - promover eventos informativos e educativos sobre saúde e segurança no trabalho;
+
+VII - cumprir os procedimentos previstos e regulamentados nesta Política em caso de acidente ou doença relacionada ao trabalho do servidor;
+
+VIII - emitir laudos, pareceres e relatórios dos ambientes e processos de trabalho, com objetivo de estabelecer o nexo causal dos acidentes e doenças relacionadas ao trabalho; e
+
+IX - elaborar programas de saúde e segurança do trabalho, de acordo com as necessidades da unidade.
+
+**Art. 16.** A CSST ou NSST nos órgãos do Poder Executivo do estado de Rondônia será composta por servidores que possuam capacidade técnica comprovada nas áreas de saúde e segurança no trabalho, compreendendo um conjunto de atividades multiprofissionais.
+
+**Art. 17.** O dimensionamento dos profissionais que irão compor a CSST ou NSST será definido no Manual de Saúde e Segurança no trabalho dos servidores Públicos Estaduais.
+
+#### CAPÍTULO V DA GESTÃO DE SAÚDE E SEGURANÇA NO TRABALHO
+
+**Art. 18.** A CGSST será constituída, obrigatoriamente, por:
+
+I - Programa de Gerenciamento de Riscos - PGR;
+
+II - Programa de Controle Médico de Saúde Ocupacional - PCMSO;
+
+III - Análise Ergonômica do Trabalho - AET;
+
+IV - Laudo Técnico das Condições Ambientais do Trabalho - LTCAT;
+
+V - Laudo Técnico de Insalubridade e Periculosidade - LTIP
+
+VI - Programa de Prevenção e Atendimento a Emergência - PPAE
+
+**Art. 19.** A elaboração dos programas e laudos são de caráter obrigatório e de forma continuada, os quais necessitam de atualização sempre que houver alteração do ambiente de trabalho ou exclusão/inclusão de estrutura, equipamentos, máquinas, processos ou mão de obra.
+
+6192
+
+#### CAPÍTULO VI DO PROGRAMA DE CONTROLE MÉDICO DE SAÚDE OCUPACIONAL – PCMSO
+
+**Art. 20.** O programa de Controle Médico de Saúde Ocupacional - PCMSO será constituído pelo conjunto de programas multidisciplinares e integrados de saúde, que tem por objetivo o conhecimento, o monitoramento, a prevenção, a orientação e a promoção de ações de saúde e qualidade de vida dos servidores.
+
+**Art. 21.** O PCMSO, a critério do médico coordenador, será complementado pelos demais programas:
+
+I - Programa de Saúde Mental;
+
+II - Programa de Acolhimento ao Servidor;
+
+III - Programa de Inserção do Servidor Portador de Deficiência e Reinserção do Servidor em Processo de reabilitação/readaptação de função; e
+
+IV - Programa de Saúde Fonoaudiológica.
+
+**Art. 22.** Todo servidor público deverá ser submetido a exames médicos periódicos, conforme determinado no PCMSO da unidade.
+
+**Parágrafo único.** Nos casos em que o servidor se opuser a realizar os exames, a recusa deverá ser por ele consignada formalmente ou reduzida a termo, para providências administrativas.
+
+#### CAPÍTULO VII DAS DIRETRIZES
+
+**Art. 23.** As ações de saúde e segurança no trabalho serão executadas em conformidade com:
+
+I - o Manual de Saúde e Segurança no Trabalho dos Servidores Públicos Estaduais;
+
+II - as normas regulamentadoras do Ministério do Trabalho e Emprego, quando descritas no Manual de Saúde e Segurança do Trabalho dos Servidores Públicos Estaduais; e
+
+III - a vigilância da saúde do servidor, a partir da análise dos dados epidemiológicos e das condições do ambiente de trabalho.
+
+#### CAPÍTULO VII DAS CONDIÇÕES INSALUBRES E PERIGOSAS
+
+**Art. 24.** A atividade será comprovada insalubre ou perigosa mediante laudo técnico pericial do ambiente ou atividade de trabalho, observadas as condições previstas nas normas regulamentadoras do Ministério do Trabalho e Emprego e os dispositivos desta Lei.
+
+**Art. 25.** Compete à equipe multidisciplinar das unidades a elaboração e atualização dos laudos para o efetivo
+
+6193
+
+parecer técnico quanto ao adicional devido ao servidor comprovadamente exposto aos riscos.
+
+#### CAPÍTULO IX DA ELABORAÇÃO DO PERFIL PROFISSIOGRÁFICO PREVIDENCIÁRIO - PPP
+
+**Art. 26.** Para fins de registro da exposição a agentes nocivos, o Perfil Profissiográfico Previdenciário - PPP é o documento histórico laboral do servidor.
+
+**Art. 27.** O preenchimento do PPP será realizado pela equipe multidisciplinar em cada unidade empregadora, com base no:
+
+I - Programa de Gerenciamento de - PGR;
+
+II - Programa de Controle Médico de Saúde Ocupacional - PCMSO;
+
+III - Laudo Técnico de Condições Ambientais do Trabalho - LTCAT; e
+
+IV - Comunicação de Acidente do Trabalho - CAT.
+
+**Art. 28.** O engenheiro de segurança do trabalho e médico do trabalho são os profissionais técnicos responsáveis pelo preenchimento e assinatura dos registros ambientais e monitoração biológica.
+
+#### CAPÍTULO X DA VIABILIDADE ORÇAMENTÁRIA E FINANCEIRA
+
+**Art. 29.** Compete à administração pública estadual viabilizar os meios e recursos necessários para garantir a implantação e implementação das ações de vigilância e promoção à saúde e à segurança no trabalho, com recursos próprios, por meio de Plano Plurianual, Lei de Diretrizes Orçamentárias e Lei Orçamentária Anual.
+
+#### CAPÍTULO XI DAS DISPOSIÇÕES FINAIS
+
+**Art. 30.** Para a unificação e a padronização dos procedimentos a serem implementados, os atos normativos e complementares que se fizerem necessários, inclusive o Manual de Saúde e Segurança no Trabalho dos Servidores Públicos Estaduais, deverão ser elaborados pela Segep, por meio da CGSST.
+
+**Art. 31.** Esta Lei entra em vigor no prazo de 90 (noventa dias) dias após a sua publicação.
+
+ASSEMBLEIA LEGISLATIVA, 15 de dezembro de 2025.
+
+Deputado ALEX REDANO Presidente – ALE/RO
+
+6194
