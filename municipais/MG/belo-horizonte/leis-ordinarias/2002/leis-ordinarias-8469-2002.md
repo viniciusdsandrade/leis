@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei8469.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/8469/2002"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761b9d90a7011be5c3cae80814"
 sha256_fonte: "0dd85477dbc622bef1d10f253b37982457115ae9120523d086e8ba6c7eed9003"
-sha256_texto: "e7abfb4fb9c2e3e27d0f8cb0b3285b302990909458f696aa2c03387c3856a1fc"
+sha256_texto: "14be006013df708ea11450e72c0e12a10439cd3a879f0c85f4303eea72824cf5"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -127,39 +127,39 @@ VI - remanejar os créditos orçamentários consignados entre as unidades admini
 
 I - em relação às receitas correntes, às receitas de capital e à receita total sintéticas serão especificados os valores :
 
-da previsão anual: inicial e atualizada;
+a) da previsão anual: inicial e atualizada;
 
-no bimestre: da receita prevista e da realizada, incluindo-se o percentual desta sobre a previsão anual atualizada e sobre a receita prevista no bimestre;
+b) no bimestre: da receita prevista e da realizada, incluindo-se o percentual desta sobre a previsão anual atualizada e sobre a receita prevista no bimestre;
 
-até o bimestre: da receita prevista e da realizada, incluindo-se percentual desta sobre a previsão anual atualizada e sobre a receita prevista até o bimestre;
+c) até o bimestre: da receita prevista e da realizada, incluindo-se percentual desta sobre a previsão anual atualizada e sobre a receita prevista até o bimestre;
 
-a realizar, incluindo-se o percentual desta sobre a previsão anual atualizada;
+d) a realizar, incluindo-se o percentual desta sobre a previsão anual atualizada;
 
 II - em relação à despesa, especificar por unidade administrativa os gastos com:
 
-pessoal e encargos sociais;
+a) pessoal e encargos sociais;
 
-juros e encargos da dívida interna;
+b) juros e encargos da dívida interna;
 
-juros e encargos da dívida externa;
+c) juros e encargos da dívida externa;
 
-orçamento participativo;
+d) orçamento participativo;
 
-inativos e pensionistas a cargo do Município;
+e) inativos e pensionistas a cargo do Município;
 
-despesa de capital;
+f) despesa de capital;
 
-aplicações de entidades e órgãos autônomos;
+g) aplicações de entidades e órgãos autônomos;
 
-outras despesas correntes;
+h) outras despesas correntes;
 
 III - com relação às despesas correntes, às despesas de capital, à reserva de contingência e à despesa total, por unidade administrativa, além do disposto no inciso II, serão especificados:
 
-a dotação orçamentária: inicial, os créditos adicionais, anulações e total (inicial menos anulações mais créditos adicionais);
+a) a dotação orçamentária: inicial, os créditos adicionais, anulações e total (inicial menos anulações mais créditos adicionais);
 
-a execução orçamentária: valor empenhado (no bimestre e até o bimestre), valor pago (no bimestre e até o bimestre);
+b) a execução orçamentária: valor empenhado (no bimestre e até o bimestre), valor pago (no bimestre e até o bimestre);
 
-os saldos no bimestre: de empenho (valor empenhado até o bimestre menos valor pago até o bimestre) e de dotação (total da dotação orçamentária menos valor empenhado até o bimestre).
+c) os saldos no bimestre: de empenho (valor empenhado até o bimestre menos valor pago até o bimestre) e de dotação (total da dotação orçamentária menos valor empenhado até o bimestre).
 
 **Art. 12** - Integra esta Lei anexo que contém Quadro de Detalhamento de Despesas com o qual o Executivo compatibilizará os demais quadros da proposta orçamentária.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9432.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9432/2007"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761d48b054011d6786ad8201b3"
 sha256_fonte: "91176eeac8f4a05c68e947b27e275f2404ba056c52541685bed229f643d88246"
-sha256_texto: "180dee4c305a9441a56e32706c5aa99c2c8d50daf8c7921b154f1ebf7f5ee16e"
+sha256_texto: "d9bb2c5675462a27ccaa9ca44d424f04f0732d09226f2eac1b079b408e6e0b24"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -759,11 +759,11 @@ V - PLANO DE CUSTEIO
 
 Para o cálculo do custeio previdenciário, foram adotados os seguintes regimes de financiamento:
 
-aposentadorias (por idade, tempo de contribuição e compulsória) e reversão: Regime de Capitalização - método Idade de Entrada Normal - IEN -; nesse método, o custo previdenciário é nivelado em percentual do salário, sendo o período contributivo correspondente ao período que vai da data de admissão no serviço público até a data de entrada em gozo de benefício;
+\- aposentadorias (por idade, tempo de contribuição e compulsória) e reversão: Regime de Capitalização - método Idade de Entrada Normal - IEN -; nesse método, o custo previdenciário é nivelado em percentual do salário, sendo o período contributivo correspondente ao período que vai da data de admissão no serviço público até a data de entrada em gozo de benefício;
 
-pensão de ativos e aposentadoria por invalidez: Regime de Repartição de Capitais de Cobertura - RCC -; nesse regime, as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas futuras dos benefícios que se iniciaram nesse mesmo período;
+\- pensão de ativos e aposentadoria por invalidez: Regime de Repartição de Capitais de Cobertura - RCC -; nesse regime, as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas futuras dos benefícios que se iniciaram nesse mesmo período;
 
-auxílios: Regime de Repartição Simples - RS -; nesse regime, também conhecido como “regime de caixa”, as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas nesse mesmo período.
+\- auxílios: Regime de Repartição Simples - RS -; nesse regime, também conhecido como “regime de caixa”, as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas nesse mesmo período.
 
 Cumpre ressaltar que as alíquotas praticadas atualmente estão em conformidade com a legislação previdenciária, que prevê limites para as contribuições do ente e dos servidores. Assim, atendendo ao disposto no art. 1º da Emenda Constitucional Federal nº 41/03, a contribuição praticada pelo Governo Municipal atende ao requisito de ser superior ao valor da contribuição do servidor e não superior ao dobro dessa contribuição.
 

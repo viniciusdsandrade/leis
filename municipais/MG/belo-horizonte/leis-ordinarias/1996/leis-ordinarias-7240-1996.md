@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7240.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7240/1996"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c9ec5b6011cb4e4ce5d0339"
 sha256_fonte: "1f0bf1c00eb697715b7f36a79a228e548b422a1eae7bb08470edcaee3b68dc91"
-sha256_texto: "ca5ff9edb15ed5c04457070146d304b8a55a33d42a9f640f4e4a7e9240a28046"
+sha256_texto: "f57e588ea28649f93a1fb87654c8e63998e7b48d7d6e85c823b195fd0784b897"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -969,89 +969,89 @@ CONTINUAÇÃO DA LEI 7.240
 
 200) R$ 6.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº.2500.16915751.230, Natureza de Despesa 4110, Esfera F, Fonte 4.0), destinados à pavimentação do Beco Olaria, da Rua Dr.Benedito Xavier ao seu final, no Bairro Aarão Reis. Extensão aproximada: 100 (cem) metros.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VEIAS PÙBLICAS ( Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados à pavimentação asfáltica da Rua Capaíba, esquina com Rua Isabek Gusmão, no Bairro monte azul.
+201) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VEIAS PÙBLICAS ( Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados à pavimentação asfáltica da Rua Capaíba, esquina com Rua Isabek Gusmão, no Bairro monte azul.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico na Rua Cel. José Soares, no Bairro Alípio de Melo.
+202) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico na Rua Cel. José Soares, no Bairro Alípio de Melo.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBILCAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados à construção de uma boca-de-lobo no início da Rua Silvia Alvarenge, no Bairro São Geraldo.
+203) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBILCAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados à construção de uma boca-de-lobo no início da Rua Silvia Alvarenge, no Bairro São Geraldo.
 
-R$ 750,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma boca-de-lobo na Rua Almada, no Bairro Pindorama.
+204) R$ 750,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma boca-de-lobo na Rua Almada, no Bairro Pindorama.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de redutores de velocidade na Avenida Américo Vespúcio, no Bairro Nova Cachoeirinha.
+205) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de redutores de velocidade na Avenida Américo Vespúcio, no Bairro Nova Cachoeirinha.
 
-R$ 1.000.00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÙBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfálticas da Rua Bauru, no trecho entre as ruas Américo Gianetti e Saí, no Bairro de Graça.
+206) R$ 1.000.00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÙBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfálticas da Rua Bauru, no trecho entre as ruas Américo Gianetti e Saí, no Bairro de Graça.
 
-1.00,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fontes 4.0), destinados á pavimentação asfáltica da Rua São Benedito, entre as Ruas Franco Leocádio e do Lago, no Bairro São Marcos.
+207) 1.00,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fontes 4.0), destinados á pavimentação asfáltica da Rua São Benedito, entre as Ruas Franco Leocádio e do Lago, no Bairro São Marcos.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera,F Fonte 4.0), destinados á desobstrução da rede pluvial em frente ao número 72 da Rua Santa Luzia, no Bairro Santa Efigênia.
+208) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÂO DE VIAS PÙBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera,F Fonte 4.0), destinados á desobstrução da rede pluvial em frente ao número 72 da Rua Santa Luzia, no Bairro Santa Efigênia.
 
-R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao calçamento da Rua Bertópolis, no Bairro Providência.
+209) R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao calçamento da Rua Bertópolis, no Bairro Providência.
 
-R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Adélia Hibert Teixeira, no Bairro Teixeira Dias.
+210) R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Adélia Hibert Teixeira, no Bairro Teixeira Dias.
 
-R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação dos 50(cinqüenta) metros finais da Rua Amadeu Quáglia, no Bairro São Cristóvão.
+211) R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação dos 50(cinqüenta) metros finais da Rua Amadeu Quáglia, no Bairro São Cristóvão.
 
-R$ 1.000,00 para IMPLATANTÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Armindo Gonçalves Ferreira, entre as ruas Geralda Gonçalves do Nascimento e Damião Araújo, no Bairro Vitória.
+212) R$ 1.000,00 para IMPLATANTÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Armindo Gonçalves Ferreira, entre as ruas Geralda Gonçalves do Nascimento e Damião Araújo, no Bairro Vitória.
 
-R$ 1.000,00 para IMPLATAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao asfaltamentos da Rua Padre Raul e adjacências, no Bairro Dom Bosco.
+213) R$ 1.000,00 para IMPLATAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao asfaltamentos da Rua Padre Raul e adjacências, no Bairro Dom Bosco.
 
-R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Alameda Diogo Gulberto de Souza, entre a Avenida Perimetral e a futura Avenida Tereza Cristina, no Bairro Santa Cecília. Extensão aproximada: 120 (cento e vinte) metros.
+214) R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Alameda Diogo Gulberto de Souza, entre a Avenida Perimetral e a futura Avenida Tereza Cristina, no Bairro Santa Cecília. Extensão aproximada: 120 (cento e vinte) metros.
 
-R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÃO DE VIASPÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma galeria pluvial na Rua José Bento de Moura, no Bairro Jardim Guanabara.
+215) R$ 1.000,00 para IMPLANTAÇÂO E PAVIMENTAÇÃO DE VIASPÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma galeria pluvial na Rua José Bento de Moura, no Bairro Jardim Guanabara.
 
-R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao asfaltamentos da Rua L, entre as ruas Beatriz Ranieri Rodrigues de Miranda e Alexandrino de Oliveira, no Bairro Fernão Dias.
+216) R$ 1.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao asfaltamentos da Rua L, entre as ruas Beatriz Ranieri Rodrigues de Miranda e Alexandrino de Oliveira, no Bairro Fernão Dias.
 
-R$ 1.500,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código nº 3002.1695751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de redutores de velocidade no cruzamento das João de Paulo estrela e Maria de Glória Coimbra, no Bairo Jacqueline.
+217) R$ 1.500,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código nº 3002.1695751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de redutores de velocidade no cruzamento das João de Paulo estrela e Maria de Glória Coimbra, no Bairo Jacqueline.
 
-R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á abertura da Rua Eduardo Prado no trecho compreendido entra as ruas Daniel de Carvalho e Benjamim Jacob, no Bairro Gutierrez.
+218) R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á abertura da Rua Eduardo Prado no trecho compreendido entra as ruas Daniel de Carvalho e Benjamim Jacob, no Bairro Gutierrez.
 
-R$ 5.000,00 para CONTENÇÃO DE EROSÃO (Código Nº 2100.16914551.238, Natureza de Despesa 4110, Esfera F, Fonte 4.0), destinados á proteção das encostas da Serra do Curral, nos bairros Mangabeiras, Comiteco e Belvedere.
+219) R$ 5.000,00 para CONTENÇÃO DE EROSÃO (Código Nº 2100.16914551.238, Natureza de Despesa 4110, Esfera F, Fonte 4.0), destinados á proteção das encostas da Serra do Curral, nos bairros Mangabeiras, Comiteco e Belvedere.
 
-R$ 5.000,00 para DRENAGEM E TRATAMENTO DE FUNDOS DE VALE (Código Nº 3002.13764481.203, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção das galerias de águas pluviais e á pavimentação da Avenida Sebastião de Brito, no Bairro Dona Clara.
+220) R$ 5.000,00 para DRENAGEM E TRATAMENTO DE FUNDOS DE VALE (Código Nº 3002.13764481.203, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção das galerias de águas pluviais e á pavimentação da Avenida Sebastião de Brito, no Bairro Dona Clara.
 
-R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao cercamento de uma are da Função Carlos Chagas, no Bairro Santa Inês.
+221) R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao cercamento de uma are da Função Carlos Chagas, no Bairro Santa Inês.
 
-R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16315751.230, natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á abertura da Rua Copémico Pinto Coelho, Álvaro Sales, no Bairro Santo Antônio.
+222) R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16315751.230, natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á abertura da Rua Copémico Pinto Coelho, Álvaro Sales, no Bairro Santo Antônio.
 
-R$ 5.000,00 para TRANPOSIÇÕES VIÁRIAS URBANAS (Código Nº 3002.16915751.205, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma passarela sobre o córrego da Avenida João Paulo I, no Bairro Alípio de Melo.
+223) R$ 5.000,00 para TRANPOSIÇÕES VIÁRIAS URBANAS (Código Nº 3002.16915751.205, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á construção de uma passarela sobre o córrego da Avenida João Paulo I, no Bairro Alípio de Melo.
 
-R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua José Soares do Amaral, no Bairro das Chácaras.
+224) R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua José Soares do Amaral, no Bairro das Chácaras.
 
-R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimetação asfáltica da Rua Iraci. Em toda a sua extensão, no Bairro Ouro Verde.
+225) R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimetação asfáltica da Rua Iraci. Em toda a sua extensão, no Bairro Ouro Verde.
 
-R$ 8.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VAIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Itanhaem, entre as ruas Altinópolis e Tiradentes, no Bairro Ouro Verde.
+226) R$ 8.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VAIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Itanhaem, entre as ruas Altinópolis e Tiradentes, no Bairro Ouro Verde.
 
-R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO E VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Dois, da Rua Engenheiro Teófilo Ribeiro até o Córrego do Capão, no Bairro Ouro Verde.
+227) R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO E VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Dois, da Rua Engenheiro Teófilo Ribeiro até o Córrego do Capão, no Bairro Ouro Verde.
 
-R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751,230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Ribeirão Preto a partir da Rua Tiradentes á parte pavimentada, no Bairro Ouro Verde.
+228) R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751,230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Ribeirão Preto a partir da Rua Tiradentes á parte pavimentada, no Bairro Ouro Verde.
 
-R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 300216915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Ribeirão Preto da Rua Tiradentes á parte pavimentada, no Bairro Ouro Verde.
+229) R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 300216915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Ribeirão Preto da Rua Tiradentes á parte pavimentada, no Bairro Ouro Verde.
 
-R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza e Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Antuérpia, no Bairro Europa.
+230) R$ 9.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza e Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Antuérpia, no Bairro Europa.
 
-R$ 9.000,00 para IMPALNTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Bruxelas, no Bairro Europa (Venda Nova).
+231) R$ 9.000,00 para IMPALNTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Bruxelas, no Bairro Europa (Venda Nova).
 
-R$ 7.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da Rua Crispim Jacques, no Bairro Vista Alegre.
+232) R$ 7.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da Rua Crispim Jacques, no Bairro Vista Alegre.
 
-R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico do Beco Betânia, no Bairro Betânia.
+233) R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico do Beco Betânia, no Bairro Betânia.
 
-R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da Rua Virgem da Lapa, no Bairro Vista Alegre.
+234) R$ 5.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da Rua Virgem da Lapa, no Bairro Vista Alegre.
 
-R$ 8.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da rua Dido, no Bairro Glória.
+235) R$ 8.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados ao recapeamento asfáltico da rua Dido, no Bairro Glória.
 
-R$ 6.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados ao recapeamento asfáltico da Rua Régia, no Bairro Vista Alegre.
+236) R$ 6.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados ao recapeamento asfáltico da Rua Régia, no Bairro Vista Alegre.
 
 XVIII- EBCARCOS GERAIS DO MUNICÍPIO – SMAD:
 
-OS ENCARCOS COM GESTÃO ADMINISTRATIVA E PATRMONIAL (Código Nº 3003.03070212.124, Natureza de Despesa 3132, Esfera F, Fonte 3.0):
+A) OS ENCARCOS COM GESTÃO ADMINISTRATIVA E PATRMONIAL (Código Nº 3003.03070212.124, Natureza de Despesa 3132, Esfera F, Fonte 3.0):
 
-R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Coriolano Baroni de Castro, no Bairro das Chácaras.
+1) R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Coriolano Baroni de Castro, no Bairro das Chácaras.
 
-R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Professora Rosinha Cendon, no Bairro das Chácaras.
+2) R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Códigos Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Professora Rosinha Cendon, no Bairro das Chácaras.
 
-R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Elza Rocha Dias, no Bairro das Chácaras.
+3) R$ 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0), destinados á pavimentação asfáltica da Rua Elza Rocha Dias, no Bairro das Chácaras.
 
-R4 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Professor Josias Farias, no Bairro das Chácaras.
+4) R4 10.000,00 para IMPLANTAÇÃO E PAVIMENTAÇÃO DE VIAS PÚBLICAS (Código Nº 3002.16915751.230, Natureza de Despesa 4311, Esfera F, Fonte 4.0) destinados á pavimentação asfáltica da Rua Professor Josias Farias, no Bairro das Chácaras.
 
 Art.13- Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.
 

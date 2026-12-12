@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.franciscobeltrao.pr.leg.br/norma/174"
 fonte_texto: "https://sapl.franciscobeltrao.pr.leg.br/media/sapl/public/normajuridica/2021/174/ord-4798-2021-francisco_beltrao-pr.doc"
 sha256_fonte: "35283bf856664ca6bf8a2b66a7a52a7e2928d3edd686740da57015be8ac7bb33"
-sha256_texto: "bbec49b6c9bec448e016151f80732085a62f3b7ca7b06479ba161e169a7c7ee6"
+sha256_texto: "c3ba9d803065ac3501a810f85f9bf6a78aac067fe2b01fcbc6821b33a52a32ed"
 baixado_em: "2026-10-15"
 ---
 
@@ -90,12 +90,4 @@ Francisco Beltrão, Estado do Paraná, 16 de abril de 2021.
 CLEBER FONTANA
 
 PREFEITO MUNICIPAL
-
-*MUNICÍPIO DE FRANCISCO BELTRÃO*
-
-*Estado do Paraná*
-
-Rua Octaviano Teixeira dos Santos, 1000 - Fone: (46) 3520-2121 - CNPJ: 77.816.510/0001-66 - CEP: 85.601-030
-
-E-mail: fbeltrao@franciscobeltrão.com.br - webpage: www.franciscobeltrao.com.br
 

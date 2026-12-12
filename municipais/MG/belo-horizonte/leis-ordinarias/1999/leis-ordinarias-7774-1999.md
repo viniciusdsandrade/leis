@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7774-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7774/1999"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762209f39701222c07b55101c5"
 sha256_fonte: "9d469f572dc7e8afa526243ab5643d0fdecfbdcfe6c7a3cc8c2c6957f71bc87b"
-sha256_texto: "407a9a7b801ad2b78a06bed61d3fc768181ab9de135ece523fc1ffe736f82c58"
+sha256_texto: "f73500c255f5e1de86483dbec9836ff465df5ec5d009f030431e174bc00d2181"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -77,85 +77,85 @@ Assistente – 01
 
 I - Ações de Básica Complexidade:
 
-censo e mapeamento de todos os estabelecimentos e locais passíveis de atuação da Vigilância Sanitária Municipal;
+a) censo e mapeamento de todos os estabelecimentos e locais passíveis de atuação da Vigilância Sanitária Municipal;
 
-atendimento ao público, com o fim de orientar e informar quanto à documentação, andamento de processos administrativos e outras informações técnico-administrativas e legais;
+b) atendimento ao público, com o fim de orientar e informar quanto à documentação, andamento de processos administrativos e outras informações técnico-administrativas e legais;
 
-recebimento, triagem e encaminhamento de denúncias alusivas à área de Vigilância Sanitária Municipal;
+c) recebimento, triagem e encaminhamento de denúncias alusivas à área de Vigilância Sanitária Municipal;
 
-inspeção sanitária:
+d) inspeção sanitária:
 
-de estabelecimento que comercializa gêneros alimentícios e que manipula alimentos;
+1) de estabelecimento que comercializa gêneros alimentícios e que manipula alimentos;
 
-de estabelecimentos de serviços, tais como: barbearia, salão de beleza, casa de banho e sauna, pedicuro, manicure e congêneres, estabelecimentos esportivos e de recreação (ginástica, cultura física e natação);
+2) de estabelecimentos de serviços, tais como: barbearia, salão de beleza, casa de banho e sauna, pedicuro, manicure e congêneres, estabelecimentos esportivos e de recreação (ginástica, cultura física e natação);
 
-de matadouro e criadouro de animais na zona urbana;
+3) de matadouro e criadouro de animais na zona urbana;
 
-de local considerado crítico e de risco para o controle de vetores de interesse epidemiológico;
+4) de local considerado crítico e de risco para o controle de vetores de interesse epidemiológico;
 
-de sistema individual de abastecimento de água, disposição de esgoto e resíduos sólidos;
+5) de sistema individual de abastecimento de água, disposição de esgoto e resíduos sólidos;
 
-em habitação unifamiliar e multifamiliar, isolada, agrupada ou geminada, quando necessário;
+6) em habitação unifamiliar e multifamiliar, isolada, agrupada ou geminada, quando necessário;
 
-mediante realização de provas rápidas fisico-químicas ao nível de campo, quando em atendimento a denúncias e/ou inspeções, tais como: cloro residual, ph, temperatura e exames organolépticos;
+7) mediante realização de provas rápidas fisico-químicas ao nível de campo, quando em atendimento a denúncias e/ou inspeções, tais como: cloro residual, ph, temperatura e exames organolépticos;
 
 II - Ações de Média Complexidade:
 
-investigação de surtos de infecção tóxica alimentar;
+a) investigação de surtos de infecção tóxica alimentar;
 
-inspeção sanitária para fins de liberação de Alvará de Autorização Sanitária, fiscalização de rotina e denúncias dos seguintes estabelecimentos:
+b) inspeção sanitária para fins de liberação de Alvará de Autorização Sanitária, fiscalização de rotina e denúncias dos seguintes estabelecimentos:
 
-escola, creche, asilo e similares;
+1) escola, creche, asilo e similares;
 
-estabelecimento farmacêutico e similares que comercializam, dispensam e manipulam produtos medicamentosos, acabados ou não;
+2) estabelecimento farmacêutico e similares que comercializam, dispensam e manipulam produtos medicamentosos, acabados ou não;
 
-estabelecimento que comercializa ou distribui cosmético, perfume, produto de higiene, saneante doméstico e similares, produto veterinário e agrotóxico;
+3) estabelecimento que comercializa ou distribui cosmético, perfume, produto de higiene, saneante doméstico e similares, produto veterinário e agrotóxico;
 
-clínica e consultório veterinário;
+4) clínica e consultório veterinário;
 
-consultório médico;
+5) consultório médico;
 
-consultório odontológico;
+6) consultório odontológico;
 
-clínica, policlínica, hospital e centro de saúde;
+7) clínica, policlínica, hospital e centro de saúde;
 
-casa de repouso;
+8) casa de repouso;
 
-unidade básica de saúde;
+9) unidade básica de saúde;
 
-serviço ambulatorial e de assistência médica que presta atendimento, até o nível básico, à saúde;
+10) serviço ambulatorial e de assistência médica que presta atendimento, até o nível básico, à saúde;
 
-laboratório de análise clínica com exames de rotina;
+11) laboratório de análise clínica com exames de rotina;
 
-óptica;
+12) óptica;
 
-veículo de transporte de alimento para consumo humano;
+13) veículo de transporte de alimento para consumo humano;
 
-lavanderia;
+14) lavanderia;
 
-cozinha industrial;
+15) cozinha industrial;
 
-restaurante;
+16) restaurante;
 
-cinema, teatro, casa de espetáculo e similares;
+17) cinema, teatro, casa de espetáculo e similares;
 
-bar, lanchonete e similares;
+18) bar, lanchonete e similares;
 
-cemitério, velório e necrotério;
+19) cemitério, velório e necrotério;
 
-padaria, confeitaria e bufê;
+20) padaria, confeitaria e bufê;
 
-sorveteria;
+21) sorveteria;
 
-distribuidora de alimento, droga, medicamento e insumo farmacêutico;
+22) distribuidora de alimento, droga, medicamento e insumo farmacêutico;
 
 III - Ações de Alta Complexidade:
 
-investigação de reação adversa e de surto de doença veiculada por produto de interesse da saúde;
+a) investigação de reação adversa e de surto de doença veiculada por produto de interesse da saúde;
 
-investigação de infecção hospitalar;
+b) investigação de infecção hospitalar;
 
-ações integradas com a área de epidemiologia, saúde mental, supervisão hospitalar, planejamento estratégico, e outras de interesse da saúde, mediante determinação do Secretário Municipal de Saúde.
+c) ações integradas com a área de epidemiologia, saúde mental, supervisão hospitalar, planejamento estratégico, e outras de interesse da saúde, mediante determinação do Secretário Municipal de Saúde.
 
 **§ 1º** - Os serviços de vigilância sanitária das administrações regionais executarão planos, programas e normas definidos pela Secretaria Municipal de Saúde, por meio do Serviço de Vigilância Sanitária Municipal, nos termos desta Lei.
 

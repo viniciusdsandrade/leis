@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei2834.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/2834/1977"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7619968b1a011aa74f72bb34e7"
 sha256_fonte: "92a33f72c824e40a2f59b3bf23eceff6637e75024476cdd91e83c360b4a8bc55"
-sha256_texto: "7a11dd6e7b11d7dc87bb026b87c3e4e89275efec97ac3e030138be6cab11113b"
+sha256_texto: "1aeae3172773784c607c620f78f41381780c06daa4e25dbb6a9ce473916db85c"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -197,9 +197,9 @@ Parágrafo Único - As despesas dos órgãos da Administração Indireta do Muni
 
 **Art. 4º** - Integram o Orçamento, na forma do § 1°, do artigo 2°, da Lei Federal n° 4320, de 17 de março de 1964, os anexos:
 
-Sumário Geral das Receitas por Fontes e das Despesas por Funções;
+a) Sumário Geral das Receitas por Fontes e das Despesas por Funções;
 
-b) Demonstração da Receita e Despesa, segundo as Categorias Econômicas;
+b) b) Demonstração da Receita e Despesa, segundo as Categorias Econômicas;
 
 c) Discriminação da Receita por Fontes e respectiva legislação;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei122-1949-atual.doc); pr
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/122/1949"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7652ac75830152cfc0b7d0008c"
 sha256_fonte: "7ef5b991717c13bce1116c30aa4bb1489469cb05534ee42dd888020525fabc6e"
-sha256_texto: "abdef31d4f5a7facc85681b93db03d7fca029d329a49ced4f62867ddcaa27083"
+sha256_texto: "d3505aefec2e8b7f479e4891b7e7482e4734838ce07d17bd7afe56e452b387a7"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -2549,9 +2549,9 @@ Cr$ Cr$ Cr$
 
 DESPESAS DIVERSAS
 
-8-89-4 Locação de imóveis 24.000,00
+3-3-5 8-89-4 Locação de imóveis 24.000,00
 
-Locação de veículos 30.000,00 54.000,00
+3-3-6 Locação de veículos 30.000,00 54.000,00
 
 \_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_
 
@@ -3305,7 +3305,7 @@ Cr$ Cr$ Cr$
 
 \_\_\_\_\_\_\_\_\_\_\_
 
-8-33-1 PESSOAL VARIAVEL
+1-2-3 8-33-1 PESSOAL VARIAVEL
 
 Extranumerários 77.760,00
 
@@ -3857,15 +3857,15 @@ hidrômetros e meios fios 140.000,00 140.000,00 0,15
 
 ções e restituições 45.000,00 45.000,00 0,04
 
-Quota para divulgação
+6-16-0 Quota para divulgação
 
 s/serviços contratados 80.000,00 80.000,00 0,08
 
-Quota para fiscalização de
+6-16-0 Quota para fiscalização de
 
 projetos e serviços contratados 80.000,00 80.000,00
 
-Quota para fiscalização de
+6-16-0 Quota para fiscalização de
 
 contratos diversos 60.000,00 60.000,00 0,05
 

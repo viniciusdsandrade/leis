@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10522-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10522/2012"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d70190a6a8d1b70086"
 sha256_fonte: "0c8b198ca4a3e0130ce2e2f5e3e0b982b0a32986691324b26629ee386b7776d5"
-sha256_texto: "4f9bb5d8828790432489ea83b46711c292f6049a2fe5b0e71d2222529e86baf2"
+sha256_texto: "9bf3ec41cc76579e6efb6076e7f0c70188088d6bf5ee70941f9708d49313b175"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -381,7 +381,7 @@ Para efeitos desta lei, são adotadas as seguintes definições:
 
 (informações mínimas essenciais, que podem estar incluídas nos formulários próprios dos transportadores)
 
-<table>   <tbody>     <tr>       <td>         <p>IDENTIFICAÇÃO DO TRANSPORTADOR</p>         <p>Nome ou Razão Social: Tel: </p>         <p>Endereço: Cadastro Municipal: </p>         <p>Nome do condutor: Placa do veículo:</p>       </td>     </tr>   </tbody> </table>
+<table>   <tbody>     <tr>       <td>         <p>• IDENTIFICAÇÃO DO TRANSPORTADOR</p>         <p>• Nome ou Razão Social: Tel: </p>         <p>• Endereço: Cadastro Municipal: </p>         <p>• Nome do condutor: Placa do veículo:</p>       </td>     </tr>   </tbody> </table>
 
 <table>   <tbody>     <tr>       <td>         <p>2. IDENTIFICAÇÃO DO GERADOR</p>         <p>Nome ou Razão Social: Tel: </p>         <p>Endereço: CPF ou CNPJ:</p>         <p>2.1 ENDEREÇO DA RETIRADA</p>         <p>Rua/Av:: Bairro: Município: </p>       </td>     </tr>   </tbody> </table>
 

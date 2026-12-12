@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6929.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6929/1995"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c9ec5b6011cfcd476390bc0"
 sha256_fonte: "91d0f8f2c00308560db6a87cefb81dbed6e32072dc5a6e49470be95e3aefcbbb"
-sha256_texto: "8f2612c35be7229d7965dcfec1248b46a181ffc489dea52db1b77b97ea2d9b03"
+sha256_texto: "e88650afaa6ec762f7f86ed7e875493a2d8d0c9e0293e8a24f6331ed871196c0"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -461,13 +461,13 @@ AÇÕES PEDAGÓGICAS:
 
 METAS: 1995 1996
 
-Ampliação do atendimento de alunos com deficiência
+1) Ampliação do atendimento de alunos com deficiência
 
 ou portadores de necessidades especiais em
 
 escolas da rede municipal: 134 200
 
-Ampliação do número de atendimentos a alunos
+2) Ampliação do número de atendimentos a alunos
 
 com deficiência, através de mecanismos de parceria: 250 250
 
@@ -501,7 +501,7 @@ AÇÕES PEDAGÓGICAS:
 
 METAS: 1995 1996
 
-Ampliação da oferta de cursos de formação técnico-profissional
+1) Ampliação da oferta de cursos de formação técnico-profissional
 
 em escolas da rede: 2 2
 
@@ -739,7 +739,7 @@ No Quadro 22, as metas de construção, ampliação e reforma são traduzidas em
 
 **META: ESCOLAS A SEREM CONSTRUÍDAS EM 1994//95 JÁ PROGRAMADAS**
 
-<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Nº DE ESCOLAS</strong></p>       </td>       <td>         <p><strong>Nº DE SALAS</strong></p>       </td>       <td>         <p><strong>ALUNOS BENEF.</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Construções previstas no Orçamento Participativo de 1994 e que serão concluídas em 1995</strong></p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>88</p>       </td>       <td>         <p>5.280</p>       </td>     </tr>     <tr>       <td>         <p><strong>Escolas de Ensino Fundamental previstas no PTA 94/95</strong></p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>76</p>       </td>       <td>         <p>4.560</p>       </td>     </tr>     <tr>       <td>         <p><strong>Escolas de Educação Infantil previstas no PTA 94/95</strong></p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>17</p>       </td>       <td>         <p>850</p>       </td>     </tr>     <tr>       <td>         <p><strong>Escolas de Educação Especial previstas no PTA 94/95</strong></p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>16</p>       </td>       <td>         <p>300</p>       </td>     </tr>     <tr>       <td>         <p><strong>TOTAIS</strong></p>       </td>       <td>         <p><strong>13</strong></p>       </td>       <td>         <p><strong>197</strong></p>       </td>       <td>         <p><strong>10.990</strong></p>       </td>     </tr>   </tbody> </table>
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Nº DE ESCOLAS</strong></p>       </td>       <td>         <p><strong>Nº DE SALAS</strong></p>       </td>       <td>         <p><strong>ALUNOS BENEF.</strong></p>       </td>     </tr>     <tr>       <td>         <p>1. <strong>Construções previstas no Orçamento Participativo de 1994 e que serão concluídas em 1995</strong></p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>88</p>       </td>       <td>         <p>5.280</p>       </td>     </tr>     <tr>       <td>         <p>2. <strong>Escolas de Ensino Fundamental previstas no PTA 94/95</strong></p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>76</p>       </td>       <td>         <p>4.560</p>       </td>     </tr>     <tr>       <td>         <p>3. <strong>Escolas de Educação Infantil previstas no PTA 94/95</strong></p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>17</p>       </td>       <td>         <p>850</p>       </td>     </tr>     <tr>       <td>         <p>4. <strong>Escolas de Educação Especial previstas no PTA 94/95</strong></p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>16</p>       </td>       <td>         <p>300</p>       </td>     </tr>     <tr>       <td>         <p><strong>TOTAIS</strong></p>       </td>       <td>         <p><strong>13</strong></p>       </td>       <td>         <p><strong>197</strong></p>       </td>       <td>         <p><strong>10.990</strong></p>       </td>     </tr>   </tbody> </table>
 
 **QUADRO 20**
 
@@ -777,7 +777,7 @@ Obs.: Valores em Reais.
 
 **EXPANSÃO DO QUADRO DE MAGISTÉRIO**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong></p>       </td>       <td>         <p><strong>1994</strong></p>       </td>       <td>         <p><strong>1995</strong></p>       </td>       <td>         <p><strong>1996</strong></p>       </td>       <td>         <p><strong>1997</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES NECESSÁRIOS EM SALA DE AULA</strong></p>       </td>       <td>         <p>6.507</p>       </td>       <td>         <p>9.152</p>       </td>       <td>         <p>9.496</p>       </td>       <td>         <p>9.655</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES ATUAIS</strong></p>       </td>       <td>         <p>8.807</p>       </td>       <td>         <p>9.517</p>       </td>       <td>         <p>10.012</p>       </td>       <td>         <p>10.507</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES LOTADOS CAPE, SMED, AR</strong></p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES AFASTADOS POR LAUDOS, À DISPOSIÇÃO, LEI 5.016</strong></p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES DISPONÍVEIS PARA SALAS</strong></p>       </td>       <td>         <p>8.142</p>       </td>       <td>         <p>8.852</p>       </td>       <td>         <p>9.347</p>       </td>       <td>         <p>9.842</p>       </td>     </tr>     <tr>       <td>         <p><strong>DÉFICIT COBERTO POR DOBRA</strong></p>       </td>       <td>         <p>665</p>       </td>       <td>         <p>300</p>       </td>       <td>         <p>150</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES A SEREM ADMITIDOS:</strong></p>         <p><strong>PARA COBRIR PARTE DAS DOBRAS</strong></p>         <p><strong>PARA AMPLIAÇÃO DAS MATRÍCULAS</strong></p>         <p><strong>NOVOS PROFESSORES</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>365</p>         <p>345</p>         <p>710</p>       </td>       <td>         <p><br></p>         <p>150</p>         <p>345</p>         <p>495</p>       </td>       <td>         <p><br></p>         <p>150</p>         <p>345</p>         <p>495</p>       </td>     </tr>   </tbody> </table>
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong></p>       </td>       <td>         <p><strong>1994</strong></p>       </td>       <td>         <p><strong>1995</strong></p>       </td>       <td>         <p><strong>1996</strong></p>       </td>       <td>         <p><strong>1997</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES NECESSÁRIOS EM SALA DE AULA</strong></p>       </td>       <td>         <p>6.507</p>       </td>       <td>         <p>9.152</p>       </td>       <td>         <p>9.496</p>       </td>       <td>         <p>9.655</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES ATUAIS</strong></p>       </td>       <td>         <p>8.807</p>       </td>       <td>         <p>9.517</p>       </td>       <td>         <p>10.012</p>       </td>       <td>         <p>10.507</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES LOTADOS CAPE, SMED, AR</strong></p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>       <td>         <p>145</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES AFASTADOS POR LAUDOS, À DISPOSIÇÃO, LEI 5.016</strong></p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>       <td>         <p>520</p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES DISPONÍVEIS PARA SALAS</strong></p>       </td>       <td>         <p>8.142</p>       </td>       <td>         <p>8.852</p>       </td>       <td>         <p>9.347</p>       </td>       <td>         <p>9.842</p>       </td>     </tr>     <tr>       <td>         <p><strong>DÉFICIT COBERTO POR DOBRA</strong></p>       </td>       <td>         <p>665</p>       </td>       <td>         <p>300</p>       </td>       <td>         <p>150</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>PROFESSORES A SEREM ADMITIDOS:</strong></p>         <p>- <strong>PARA COBRIR PARTE DAS DOBRAS</strong></p>         <p>- <strong>PARA AMPLIAÇÃO DAS MATRÍCULAS</strong></p>         <p><strong>NOVOS PROFESSORES</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>365</p>         <p>345</p>         <p>710</p>       </td>       <td>         <p><br></p>         <p>150</p>         <p>345</p>         <p>495</p>       </td>       <td>         <p><br></p>         <p>150</p>         <p>345</p>         <p>495</p>       </td>     </tr>   </tbody> </table>
 
 **QUADRO 25**
 

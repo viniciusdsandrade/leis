@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei802-atual.doc); promulg
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/802/1959"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76270554c301270ade6f1c00a0"
 sha256_fonte: "3028c236812d93f0d9632249692cfe2dad73da05dd9617ef9abe131ddfceebdf"
-sha256_texto: "d3d3423503efc960347d40807ffbf51f22d124327c9ad602b41feafe20d30121"
+sha256_texto: "49199a7010012fe1995e88a1032272c4d4ca0427fb0a379641da9cf83014f550"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -1873,7 +1873,7 @@ ordem
 
 Engenharia, de Laboratório e de Laboratórioe de Artigos Ortopédicos. 1%
 
-APARELHOS Elétricos de uso doméstico (Rádio, Geladeira,
+3\. APARELHOS Elétricos de uso doméstico (Rádio, Geladeira,
 
 Enceradeira, Televisão, Máquina de lavar roupa, Congêneres e Móveis 1%
 
@@ -2728,7 +2728,7 @@ ou fato administrativo 150,00
 
 IV – BUSCAS
 
-havendo indicação do ano:
+a) havendo indicação do ano:
 
 1 – Até 1 ano, por ano 12,00
 
@@ -2840,7 +2840,7 @@ NOTA: A taxa será arrecada juntamente com o impôsto de Indústria e Profissõe
 
 XI – TAXA DE MATRÍCULA E VACINAÇÃO DE CÃES
 
-Matrícula por unidade, inclusive chapa e numeração:
+a) Matrícula por unidade, inclusive chapa e numeração:
 
 1 – Na repartição 80,00
 
@@ -2896,7 +2896,7 @@ TAXA DE ALINHAMENTOS E NIVELAMENTO
 
 As taxas se alinhamento e Nivelamento serão cobradas quando do recebimento do projeto na Prefeitura, da seguinte maneira:
 
-Alinhamento para Fechos ou Prédios
+a) Alinhamento para Fechos ou Prédios
 
 Cr$
 
@@ -2924,11 +2924,11 @@ As taxas de exame e verificação de plantas de prédios, inclusive de acréscim
 
 Cr$
 
-construção ate 60 metros quadrados
+a) construção ate 60 metros quadrados
 
 Taxa mínima 200,00
 
-Pelo que exceder de 60 metros quadrados, por metro
+b) Pelo que exceder de 60 metros quadrados, por metro
 
 quadrado – mais 5,00
 
@@ -3004,7 +3004,7 @@ e) As perpetuidades referentes a outro Cemitério que não p do Bonfim, terão u
 
 SEPULTURA OU CARNEIROS COM FRENTE PARA AS RUAS OU PRAÇAS INTERNAS
 
-Todos os atos ou serviços em sepultura ou carneiros situados nos locais acima, principalmente inhumação, exumação, reforma de prazo ou perpetuidade, terão um acréscimo de 20% (vinte por cento)
+a) Todos os atos ou serviços em sepultura ou carneiros situados nos locais acima, principalmente inhumação, exumação, reforma de prazo ou perpetuidade, terão um acréscimo de 20% (vinte por cento)
 
 DAS TRANFERÊNCIAS
 
@@ -3032,7 +3032,7 @@ Numeração de Sepultura ou Carneiro 100,00
 
 TRANFERÊNCIA DE PROPRIEDADE DE SEPULTURAS OU CARNIROS
 
-Qualquer transferências = 10% do valor da sepultura ou carneiro.
+a) Qualquer transferências = 10% do valor da sepultura ou carneiro.
 
 PRAZOS DE PAGAMENTOS
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11224-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11224/2020"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689207b8f018930db99f8019e"
 sha256_fonte: "9c1dd7ae1a80333f7420cdb966b2d48f8438d783b40c9294db0cb75a35c57e88"
-sha256_texto: "79a1fc13752cda2a3d31c20d1cd7119487b8145f54c014fd24aadbf7b7a60e3c"
+sha256_texto: "0fdf6c97737933bff9f2de84433763642ab2c573f74ee30d36f2f32733f00692"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -965,115 +965,115 @@ ATRIBUIÇÕES ESPECÍFICAS, ENTRE OUTRAS CORRELATAS, A SEREM ESTABELECIDAS POR A
 
 PARA A ÁREA DE ADMINISTRAÇÃO:
 
-emitir pareceres, relatórios, arbitragens e laudos em que se exija a aplicação de conhecimentos inerentes ao campo da Administração;
+• emitir pareceres, relatórios, arbitragens e laudos em que se exija a aplicação de conhecimentos inerentes ao campo da Administração;
 
-analisar processos e interpretar dados;
+• analisar processos e interpretar dados;
 
-elaborar programas de atividades para as diversas unidades do HOB;
+• elaborar programas de atividades para as diversas unidades do HOB;
 
-promover a integração entre os diversos órgãos e atuar junto às unidades do HOB;
+• promover a integração entre os diversos órgãos e atuar junto às unidades do HOB;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA DE COMUNICAÇÃO:
 
-orientar as relações entre o HOB e os veículos de comunicação externos;
+• orientar as relações entre o HOB e os veículos de comunicação externos;
 
-organizar e produzir os meios de comunicação internos;
+• organizar e produzir os meios de comunicação internos;
 
-coletar e encaminhar sugestões ou reclamações de usuários e servidores para as respectivas unidades;
+• coletar e encaminhar sugestões ou reclamações de usuários e servidores para as respectivas unidades;
 
-organizar cerimoniais e apoiar eventos internos;
+• organizar cerimoniais e apoiar eventos internos;
 
-propor redação e orientar resposta nas correspondências oficiais;
+• propor redação e orientar resposta nas correspondências oficiais;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA CONTÁBIL:
 
-efetuar os registros contábeis das transações patrimoniais e orçamentárias do HOB;
+• efetuar os registros contábeis das transações patrimoniais e orçamentárias do HOB;
 
-preparar e analisar balancetes, balanços, lançamentos de correção e outros demonstrativos contábeis, de acordo com a legislação pertinente;
+• preparar e analisar balancetes, balanços, lançamentos de correção e outros demonstrativos contábeis, de acordo com a legislação pertinente;
 
-examinar as prestações de contas de adiantamentos e suprimentos;
+• examinar as prestações de contas de adiantamentos e suprimentos;
 
-manter atualizado o Plano de Contas do Hospital;
+• manter atualizado o Plano de Contas do Hospital;
 
-providenciar a contabilização de documentos, orientando seu processamento;
+• providenciar a contabilização de documentos, orientando seu processamento;
 
-organizar e providenciar os registros e documentos contábeis perante os órgãos oficiais;
+• organizar e providenciar os registros e documentos contábeis perante os órgãos oficiais;
 
-examinar e emitir pareceres;
+• examinar e emitir pareceres;
 
-planejar e controlar o desenvolvimento do serviço contábil do HOB;
+• planejar e controlar o desenvolvimento do serviço contábil do HOB;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA DE ESTATÍSTICA:
 
-planejar, desenvolver, orientar e executar trabalhos de coleta, análise e interpretação de dados;
+• planejar, desenvolver, orientar e executar trabalhos de coleta, análise e interpretação de dados;
 
-proceder à análise de dados e orientar essa análise;
+• proceder à análise de dados e orientar essa análise;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 PARA A ÁREA DE FINANÇAS:
 
-conferir, controlar e executar o movimento financeiro do HOB;
+• conferir, controlar e executar o movimento financeiro do HOB;
 
-controlar a execução orçamentária anual;
+• controlar a execução orçamentária anual;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 PARA A ÁREA JURÍDICA:
 
-acompanhar processos judiciais e administrativos de interesse do HOB, promovendo todos os atos necessários à defesa da instituição;
+• acompanhar processos judiciais e administrativos de interesse do HOB, promovendo todos os atos necessários à defesa da instituição;
 
-elaborar minutas de contratos, convênios e editais;
+• elaborar minutas de contratos, convênios e editais;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 PARA A ÁREA DE RECURSOS HUMANOS:
 
-elaborar, planejar e acompanhar os projetos de gestão com pessoas e desenvolvimento organizacional;
+• elaborar, planejar e acompanhar os projetos de gestão com pessoas e desenvolvimento organizacional;
 
-desenvolver programa de acompanhamento funcional;
+• desenvolver programa de acompanhamento funcional;
 
-participar da elaboração do programa de Avaliação de Desempenho;
+• participar da elaboração do programa de Avaliação de Desempenho;
 
-ministrar treinamentos e participar do planejamento e acompanhamento dos programas de educação continuada;
+• ministrar treinamentos e participar do planejamento e acompanhamento dos programas de educação continuada;
 
-desenvolver programa de estágio e participar da promoção do ensino e da pesquisa;
+• desenvolver programa de estágio e participar da promoção do ensino e da pesquisa;
 
-participar no processo de recrutamento e seleção de pessoal;
+• participar no processo de recrutamento e seleção de pessoal;
 
-realizar diagnóstico organizacional;
+• realizar diagnóstico organizacional;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 PARA A ÁREA DE SEGURANÇA DO TRABALHO - RÁDIO-PROTEÇÃO:
 
-coordenar o monitoramento das fontes radioativas;
+• coordenar o monitoramento das fontes radioativas;
 
-elaborar plano de emergência para controle de fontes radioativas;
+• elaborar plano de emergência para controle de fontes radioativas;
 
-coordenar e controlar as dosimetrias recebidas pelos profissionais da área com incidência de radiação;
+• coordenar e controlar as dosimetrias recebidas pelos profissionais da área com incidência de radiação;
 
-elaborar os programas de atividades para a área de Radiologia e as diretrizes e políticas definidas pela superintendência e diretorias;
+• elaborar os programas de atividades para a área de Radiologia e as diretrizes e políticas definidas pela superintendência e diretorias;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA DE SISTEMAS:
 
-prestar suporte aos programas e equipamentos de informática, desenvolvendo e implementando as soluções necessárias ao ideal funcionamento e manutenção;
+• prestar suporte aos programas e equipamentos de informática, desenvolvendo e implementando as soluções necessárias ao ideal funcionamento e manutenção;
 
-ministrar cursos e treinamentos para os empregados públicos do HOB;
+• ministrar cursos e treinamentos para os empregados públicos do HOB;
 
-coordenar a implantação de grandes sistemas de informática nas unidades do HOB, para facilitar os processos decisórios;
+• coordenar a implantação de grandes sistemas de informática nas unidades do HOB, para facilitar os processos decisórios;
 
-participar nos processos de aquisição de serviços e equipamentos de informática;
+• participar nos processos de aquisição de serviços e equipamentos de informática;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 [...]
 
@@ -1093,43 +1093,43 @@ ATRIBUIÇÕES ESPECÍFICAS, ENTRE OUTRAS CORRELATAS, A SEREM ESTABELECIDAS POR A
 
 PARA A ÁREA DE ATUAÇÃO - ENGENHARIA CIVIL:
 
-elaborar e executar projetos para construção e reforma das instalações do HOB;
+• elaborar e executar projetos para construção e reforma das instalações do HOB;
 
-acompanhar o andamento de obras;
+• acompanhar o andamento de obras;
 
-informar processos, elaborar pareceres e relatórios;
+• informar processos, elaborar pareceres e relatórios;
 
-organizar e manter atualizado o acervo de plantas das instalações do HOB;
+• organizar e manter atualizado o acervo de plantas das instalações do HOB;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA DE ATUAÇÃO - ENGENHARIA CLÍNICA:
 
-projetar, calcular, orçar, dirigir, especificar e fiscalizar as obras de manutenção e expansão do HOB;
+• projetar, calcular, orçar, dirigir, especificar e fiscalizar as obras de manutenção e expansão do HOB;
 
-realizar vistorias, elaborar laudos de avaliação de imóveis e emitir pareceres;
+• realizar vistorias, elaborar laudos de avaliação de imóveis e emitir pareceres;
 
-prestar assistência às obras em execução no tocante à mão de obra e ao fornecimento do material;
+• prestar assistência às obras em execução no tocante à mão de obra e ao fornecimento do material;
 
-fazer contatos com fornecedores sobre orçamento, preços e prazos de entrega;
+• fazer contatos com fornecedores sobre orçamento, preços e prazos de entrega;
 
-elaborar estimativas de custos;
+• elaborar estimativas de custos;
 
-manter sob estrito controle o funcionamento das instalações elétricas e hidráulicas, visando preservar a segurança do prédio do HOB;
+• manter sob estrito controle o funcionamento das instalações elétricas e hidráulicas, visando preservar a segurança do prédio do HOB;
 
-orientar a comissão de licitação na elaboração de editais para a aquisição de equipamentos e contratação de serviços externos, analisando as cláusulas, especificações e garantias para resguardar os direitos do HOB;
+• orientar a comissão de licitação na elaboração de editais para a aquisição de equipamentos e contratação de serviços externos, analisando as cláusulas, especificações e garantias para resguardar os direitos do HOB;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 PARA A ÁREA DE ATUAÇÃO - ENGENHARIA DE SEGURANÇA DO TRABALHO:
 
-elaborar e executar projetos e serviços referentes à segurança do trabalho;
+• elaborar e executar projetos e serviços referentes à segurança do trabalho;
 
-vistoriar, avaliar, realizar perícias, arbitrar, emitir parecer, laudos técnicos e indicar medidas preventivas, corretivas e de controle de riscos físicos, químicos e biológicos;
+• vistoriar, avaliar, realizar perícias, arbitrar, emitir parecer, laudos técnicos e indicar medidas preventivas, corretivas e de controle de riscos físicos, químicos e biológicos;
 
-elaborar e ministrar treinamentos específicos de Segurança do Trabalho;
+• elaborar e ministrar treinamentos específicos de Segurança do Trabalho;
 
-informar processos, elaborar pareceres e relatórios.
+• informar processos, elaborar pareceres e relatórios.
 
 XV. TÍTULO DO CARGO/EMPREGO PÚBLICO: ARQUITETO
 
@@ -1139,15 +1139,15 @@ HABILITAÇÃO: Curso superior completo de Arquitetura e Habilitação Legal para
 
 ATRIBUIÇÕES ESPECÍFICAS, ENTRE OUTRAS CORRELATAS, A SEREM ESTABELECIDAS POR ATO DO SUPERINTENDENTE:
 
-elaborar e executar projetos para construção e reforma das instalações do HOB;
+• elaborar e executar projetos para construção e reforma das instalações do HOB;
 
-acompanhar o andamento de obras;
+• acompanhar o andamento de obras;
 
-informar processos, elaborar pareceres e relatórios;
+• informar processos, elaborar pareceres e relatórios;
 
-organizar e manter atualizado o acervo de plantas das instalações do HOB;
+• organizar e manter atualizado o acervo de plantas das instalações do HOB;
 
-responder tecnicamente pelo trabalho perante o conselho profissional da classe.
+• responder tecnicamente pelo trabalho perante o conselho profissional da classe.
 
 ## ANEXO XVII — “ANEXO III
 

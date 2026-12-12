@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.carmodamata.mg.leg.br/norma/9"
 fonte_texto: "https://sapl.carmodamata.mg.leg.br/media/sapl/public/normajuridica/2003/9/elom_01.docx"
 sha256_fonte: "17610d19fb79fac8dc3e86b9485088c3f3e900e7dbe6826194785d9a0f284e4b"
-sha256_texto: "72bf97f25562144259fbdde5e43a0e6bd740393342220060a09db5514160338e"
+sha256_texto: "dabe6b97b9ef0c77ab47465d0b0530cd3f362615734f3349c1859a62e04fefaf"
 baixado_em: "2026-10-15"
 ---
 
@@ -67,7 +67,7 @@ II - ..... (omissis)
 
 .....VI – (omissis)
 
-Atualização periódica dos profissionais da educação;”
+a) Atualização periódica dos profissionais da educação;”
 
 **Art. 9º** Esta Emenda a Lei Orgânica entra em vigor na data de sua publicação.
 
