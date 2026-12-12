@@ -144,6 +144,16 @@ class ImagemEObjetoWordTest(unittest.TestCase):
         # no timbre, o brasão colado do Paint passa
         self.assertIsNone(self.motivo("\x13 EMBED PBrush \x14\x01\x15\rESTADO DE ALAGOAS\r" + EPIGRAFE))
 
+    def test_vinculo_com_o_resultado_em_texto_nao_retem(self):
+        """As tabelas do Decreto 17.239/2019 de Belo Horizonte, coladas do Excel com vínculo, estão em texto."""
+        vinculo = '\x13 LINK Excel.Sheet.12 "C:\\\\a.xlsx" Planilha1!L2C1:L28C4 \\a \\f 4 \\h \x14'
+        self.assertIsNone(self.motivo(EPIGRAFE + vinculo + "\rFCA-1\x07LIMITADO\x070\x07\x07\x15\r"))
+        self.assertIsNone(self.motivo(EPIGRAFE + vinculo + '\x13 HYPERLINK "http://a" \x14FCA-1\x15\x07\x07\x15\r'))
+        self.assertEqual(self.motivo(EPIGRAFE + vinculo + "\x01\x15\r"), IMAGEM.format("1 em linha; LINK Excel.Sheet.12"))
+        self.assertEqual(self.motivo(EPIGRAFE + vinculo + '\x13 HYPERLINK "http://a" \x14 \x15\x15\r'),
+                         IMAGEM.format("LINK Excel.Sheet.12"))
+        self.assertEqual(self.motivo(EPIGRAFE + vinculo[:-1] + "\x15\r"), IMAGEM.format("LINK Excel.Sheet.12"))
+
     def test_dado_de_hyperlink_e_campo_de_texto_passam(self):
         # dentro da instrução, o 0x01 é o dado do campo, e não imagem
         self.assertIsNone(self.motivo(EPIGRAFE + 'Lei nº \x13 HYPERLINK "https://exemplo.leg.br/6939" \x01\x146.939\x15\r'))

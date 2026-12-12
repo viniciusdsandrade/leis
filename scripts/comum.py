@@ -1354,6 +1354,19 @@ def _motivo_imagem_word(bruto, fluxos, marcadas=False):
     return None
 
 
+def _resultado_em_texto(texto, separador):
+    """O resultado do campo, a partir do \\x14 na posição `separador` até o \\x15 dele, tem letra ou algarismo?"""
+    if texto[separador:separador + 1] != SEPARADOR_CAMPO_WORD:
+        return False
+    fundo = 1
+    for m in re.finditer("[\x13\x15]", texto[separador:]):
+        fundo += 1 if m.group() == INICIO_CAMPO_WORD else -1
+        if not fundo:
+            resultado = texto[separador + 1:separador + m.start()]
+            return bool(re.search(r"[^\W_]", re.sub("\x13[^\x13\x14\x15]*\x14?", "", resultado)))
+    return False
+
+
 def _imagens_do_word(bruto, fluxos):
     """([posições das imagens e dos objetos em linha], {campos de objeto}, {posição do desenho: tipo}) do que conta em
     _motivo_imagem_word, com as posições no texto de texto_do_word; None quando o texto não se lê do binário."""
@@ -1377,6 +1390,8 @@ def _imagens_do_word(bruto, fluxos):
     campos = set()
     for m in re.finditer("\x13([^\x13\x14\x15]*)", texto):
         campo = CAMPO_DE_OBJETO_WORD.match(re.sub(r"[\x00-\x1f]", " ", m.group(1)))
+        if campo and campo.group(1).upper() in ("LINK", "DDE", "DDEAUTO") and _resultado_em_texto(texto, m.end()):
+            continue  # a célula ou o trecho vinculado a outro arquivo, que o Word guarda em texto e o textutil traz
         if campo and conta(m.start()):
             campos.add(" ".join(parte for parte in (campo.group(1).upper(), campo.group(2)) if parte))
     desenhos = _desenhos_do_word(fluxos)
