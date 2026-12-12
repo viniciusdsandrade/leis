@@ -27,6 +27,7 @@ from html2md import HEADINGS, LABEL, convert
 import numeracao_word
 import planilha_word
 import tabelas_word
+import uso_privado
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
 DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
@@ -1913,7 +1914,7 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
     (NUMERO_SO, o valor ou o código de uma célula de tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai
     na primeira ou na última linha da página: no meio dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603
     / 28 / DE Dezembro DE 1990")."""
-    paginas = [p.split("\n") for p in texto.split("\f")]
+    paginas = [p.split("\n") for p in uso_privado.ler(texto).split("\f")]
     correntes = cabecalhos_e_rodapes(paginas, topo, pe, manter_numeros)
     linhas, vistas = [], set()
     for np, p in enumerate(paginas):

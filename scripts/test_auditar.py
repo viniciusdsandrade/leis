@@ -29,11 +29,14 @@ class TextoIlegivelTest(unittest.TestCase):
 
     def test_poucos_caracteres_so_avisam(self):
         erros, avisos = self.erros("Art. 1º jus\x02tificado " * 19)
-        self.assertEqual((erros, avisos), ([], ["caractere de controle ou U+FFFD"]))
+        self.assertEqual((erros, avisos), ([], ["caractere de controle, de uso privado ou U+FFFD"]))
 
     def test_glifo_sem_letra_e_acento_perdido_sao_erro(self):
         self.assertEqual(self.erros("\x03&$03,1$6 " * 20)[0], [auditar.ILEGIVEL])
         self.assertEqual(self.erros("Constitui��o " * 10)[0], [auditar.ILEGIVEL])
+
+    def test_letra_na_area_de_uso_privado_e_erro(self):
+        self.assertEqual(self.erros("\uf041\uf06e\uf06f " * 10)[0], [auditar.ILEGIVEL])
 
     def test_so_o_documento_registrado_passa(self):
         with tempfile.TemporaryDirectory() as tmp:
