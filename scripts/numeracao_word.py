@@ -9,14 +9,15 @@ As estruturas são as do MS-DOC (PlfLst, PlfLfo, STSH e PapxFkp) e do ECMA-376 (
 import bisect
 import collections
 import io
+import itertools
 import re
 import struct
 import xml.etree.ElementTree as ET
 import zipfile
 
-# o texto do parágrafo, sem a marca que o fecha; o número da lista, ou "" no parágrafo sem número; e se ele está numa
-# célula de tabela
-Paragrafo = collections.namedtuple("Paragrafo", "texto numero celula", defaults=(False,))
+# o texto do parágrafo, sem a marca que o fecha; o número da lista, ou "" no parágrafo sem número; se ele está numa
+# célula de tabela; e, no .doc, a posição dele em paragrafos_crus
+Paragrafo = collections.namedtuple("Paragrafo", "texto numero celula ordem", defaults=(False, None))
 # Um nível da lista: o número inicial; o formato (o nfc do MS-DOC); o texto, em que os caracteres de 0 a 8 são o lugar
 # do número de cada nível; `legal`, que põe em algarismos os números dos níveis de cima; e `reinicio`, quantos dos
 # níveis de cima, a partir do primeiro, fazem este recomeçar
@@ -103,16 +104,23 @@ class Contagem:
 # ---- .doc do Word 97 em diante
 
 # o par do FIB com a posição e o tamanho de cada estrutura no fluxo de tabela
-_STSH, _PLCF_SED, _PLCF_BTE_PAPX, _PLF_LST, _PLF_LFO = 1, 6, 13, 73, 74
+_STSH, _PLCF_SED, _PLCF_BTE_CHPX, _PLCF_BTE_PAPX, _PLF_LST, _PLF_LFO = 1, 6, 12, 13, 73, 74
 # as propriedades do parágrafo: a lista (o número do LFO) e o nível; se ele está em tabela; e se é a marca de fim de
 # linha de tabela, da de fora ou da que está dentro de uma célula
 _SPRM_LISTA, _SPRM_NIVEL, _SPRM_EM_TABELA = 0x460B, 0x260A, 0x2416
 _SPRM_FIM_DE_LINHA, _SPRM_FIM_DE_LINHA_INTERNA = 0x2417, 0x244C
+# as propriedades que não cabem no lugar delas ficam no fluxo Data, e aqui só vem a posição lá
+_SPRM_NO_FLUXO_DATA = 0x6646
+# a linha de tabela: as fronteiras das colunas e as marcas das células; e nelas, as da mescla vertical (a célula que
+# continua a de cima e a primeira)
+_SPRM_DEFINICAO_DA_LINHA, MESCLA_CONTINUADA, MESCLA_VERTICAL = 0xD608, 0x20, 0x60
+# a letra que o Word esconde; e os valores da propriedade de letra ligada: sim, e o contrário do estilo, que não a traz
+_SPRM_OCULTO, _LIGADA = 0x083C, (b"\x01", b"\x81")
 # os bytes do operando pelos três bits altos do código; o 6 é variável
 _TAMANHO_DO_OPERANDO = {0: 1, 1: 1, 2: 2, 3: 4, 4: 2, 5: 2, 7: 3}
 
 
-def _propriedades(grpprl):
+def propriedades(grpprl):
     """(código, operando) de cada propriedade (Prl) do grpprl."""
     i = 0
     while i + 2 < len(grpprl):
@@ -132,7 +140,7 @@ def _propriedades(grpprl):
 
 def _lista_e_nivel(grpprl, lista=0, nivel=0):
     """(lista, nível) do grpprl, a partir dos herdados. A lista é o número do LFO, a partir de 1; 0 é nenhuma."""
-    for codigo, operando in _propriedades(grpprl):
+    for codigo, operando in propriedades(grpprl):
         if codigo == _SPRM_LISTA:
             lista = struct.unpack("<H", operando)[0]
             # 0xF801 tira o parágrafo da lista do estilo; daí para cima é o LFO com o recuo do próprio parágrafo
@@ -243,33 +251,92 @@ def _trechos_com_propriedades(doc):
     return sorted(trechos, key=lambda trecho: trecho[:2])
 
 
+def sem_texto_oculto(doc, texto):
+    """`texto`, o de comum.texto_do_word, com "\0" no lugar de cada caractere que a formatação do documento esconde
+    (sprmCFVanish). O Word não o mostra, e o textutil o omite: a relação de bens da Lei 1.533/2004 do Acre esconde
+    linhas inteiras da tabela. As marcas de parágrafo e de célula escondidas ficam."""
+    trechos = []
+    plc = _estrutura(doc, _PLCF_BTE_CHPX)
+    quantas = (len(plc) - 4) // 8
+    for k in range(quantas):
+        pagina = struct.unpack_from("<I", plc, 4 * (quantas + 1) + 4 * k)[0] & 0x3FFFFF
+        fkp = doc.wd[512 * pagina:512 * (pagina + 1)]
+        quantos = fkp[511]
+        posicoes = struct.unpack_from(f"<{quantos + 1}I", fkp)
+        for j in range(quantos):
+            i = 2 * fkp[4 * (quantos + 1) + j]
+            if i and dict(propriedades(fkp[i + 1:i + 1 + fkp[i]])).get(_SPRM_OCULTO) in _LIGADA:
+                trechos.append((posicoes[j], posicoes[j + 1]))
+    if not trechos:
+        return texto
+    trechos.sort()
+    fins = [fim for _, fim in trechos]
+    unidades = [u for c in texto for u in ((c,) if c <= "\uffff" else (c, ""))]
+    for primeiro, limite, fc, largura in doc.pecas:
+        limite = min(limite, len(unidades))  # as peças seguem pelos cabeçalhos e notas, e `texto` é só o principal
+        acaba = fc + (limite - primeiro) * largura
+        for de, ate in itertools.takewhile(lambda t: t[0] < acaba, trechos[bisect.bisect_right(fins, fc):]):
+            for k in range(primeiro + (max(de, fc) - fc) // largura, primeiro + (min(ate, acaba) - fc) // largura):
+                if unidades[k] not in ("\r", "\x07", "\x0c"):
+                    unidades[k] = "\0"
+    return "".join(unidades)
+
+
+def paragrafos_crus(doc, texto):
+    """[(texto, marca, estilo, grpprl)] do documento principal do .doc, na ordem: cada parágrafo com a marca que o
+    fecha, "\\r", "\\x07" (o fim da célula ou da linha de tabela) ou "\\x0c" (o fim da seção). `doc` é o DocumentoWord
+    de comum; `texto`, o de comum.texto_do_word ou outro do mesmo tamanho, em que o chamador cobre o que não quer de volta (as
+    instruções de campo)."""
+    trechos = _trechos_com_propriedades(doc)
+    sed = _estrutura(doc, _PLCF_SED)
+    # o 0x0C fecha o parágrafo no fim da seção; no meio dele, é quebra de página
+    secoes = set(struct.unpack_from(f"<{(len(sed) - 4) // 16 + 1}I", sed)) if sed else set()
+    pecas = [peca[0] for peca in doc.pecas]
+    comecos = [trecho[0] for trecho in trechos]
+    # a posição no documento conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
+    unidades = [u for c in texto for u in ((c,) if c <= "\uffff" else (c, ""))]
+    paragrafos, inicio = [], 0
+    for i, c in enumerate(unidades):
+        if c not in ("\r", "\x07") and not (c == "\x0c" and i + 1 in secoes):
+            continue
+        # as propriedades do parágrafo são as da marca que o fecha
+        cp, _, fc, largura = doc.pecas[bisect.bisect_right(pecas, i) - 1]
+        fc += (i - cp) * largura
+        trecho = trechos[max(0, bisect.bisect_right(comecos, fc) - 1)] if trechos else (0, 0, 0, b"")
+        estilo, grpprl = trecho[2:] if trecho[0] <= fc < trecho[1] else (0, b"")
+        for codigo, operando in propriedades(grpprl):
+            if codigo == _SPRM_NO_FLUXO_DATA:
+                posicao = struct.unpack("<I", operando)[0]
+                grpprl = doc.dados[posicao + 2:posicao + 2 + struct.unpack_from("<H", doc.dados, posicao)[0]]
+                break
+        paragrafos.append(("".join(unidades[inicio:i]), c, estilo, grpprl))
+        inicio = i + 1
+    return paragrafos
+
+
+def definicao_da_linha(grpprl):
+    """([posição de cada fronteira de coluna], [marcas do TC80 de cada célula]) da linha de tabela, das propriedades da
+    marca do fim dela (sprmTDefTable); ([], []) sem elas."""
+    for codigo, operando in propriedades(grpprl):
+        if codigo == _SPRM_DEFINICAO_DA_LINHA:
+            colunas = operando[2]
+            celulas = operando[3 + 2 * (colunas + 1):]
+            return (list(struct.unpack_from(f"<{colunas + 1}h", operando, 3)),
+                    [struct.unpack_from("<H", celulas, 20 * k)[0] if 20 * k + 2 <= len(celulas) else 0
+                     for k in range(colunas)])
+    return [], []
+
+
 def paragrafos_do_doc(doc, texto):
     """[Paragrafo] do documento principal do .doc, na ordem, sem as marcas de fim de linha de tabela; vazio no documento
-    sem lista. `doc` é o DocumentoWord de comum; `texto`, o de comum.texto_do_word ou outro do mesmo tamanho, em que o
-    chamador cobre o que não quer de volta (as instruções de campo)."""
+    sem lista. `doc` e `texto` são os de paragrafos_crus."""
     if not _estrutura(doc, _PLF_LFO):
         return []
     try:
         listas, lfos = _listas_do_doc(doc)
-        estilos, trechos = _estilos(doc), _trechos_com_propriedades(doc)
-        sed = _estrutura(doc, _PLCF_SED)
-        # o 0x0C fecha o parágrafo no fim da seção; no meio dele, é quebra de página
-        secoes = set(struct.unpack_from(f"<{(len(sed) - 4) // 16 + 1}I", sed)) if sed else set()
-        pecas = [peca[0] for peca in doc.pecas]
-        comecos = [trecho[0] for trecho in trechos]
-        # a posição no documento conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
-        unidades = [u for c in texto for u in ((c,) if c <= "\uffff" else (c, ""))]
-        paragrafos, contagem, inicio = [], Contagem(), 0
-        for i, c in enumerate(unidades):
-            if c not in ("\r", "\x07") and not (c == "\x0c" and i + 1 in secoes):
-                continue
-            # as propriedades do parágrafo são as da marca que o fecha
-            cp, _, fc, largura = doc.pecas[bisect.bisect_right(pecas, i) - 1]
-            fc += (i - cp) * largura
-            trecho = trechos[max(0, bisect.bisect_right(comecos, fc) - 1)]
-            _, fim, estilo, grpprl = trecho if trecho[0] <= fc < trecho[1] else (0, 0, 0, b"")
-            conteudo, inicio = "".join(unidades[inicio:i]), i + 1
-            marcas = {codigo for codigo, operando in _propriedades(grpprl) if operando == b"\x01"}
+        estilos, paragrafos, contagem = _estilos(doc), [], Contagem()
+        for ordem, (conteudo, _, estilo, grpprl) in enumerate(paragrafos_crus(doc, texto)):
+            marcas = {codigo for codigo, operando in propriedades(grpprl) if operando == b"\x01"}
             if marcas & {_SPRM_FIM_DE_LINHA, _SPRM_FIM_DE_LINHA_INTERNA}:
                 continue
             lfo, ilvl = _lista_e_nivel(grpprl, *estilos.get(estilo, (0, 0)))
@@ -278,7 +345,7 @@ def paragrafos_do_doc(doc, texto):
                 lista, trocados, inicios = lfos[lfo - 1]
                 niveis = [trocados.get(k, nivel) for k, nivel in enumerate(listas[lista])]
                 numero = contagem.numero(lista, lfo, ilvl, niveis, inicios)
-            paragrafos.append(Paragrafo(conteudo, numero, _SPRM_EM_TABELA in marcas))
+            paragrafos.append(Paragrafo(conteudo, numero, _SPRM_EM_TABELA in marcas, ordem))
         return paragrafos
     except (struct.error, IndexError, UnicodeDecodeError):
         raise NumeracaoIlegivel("numeração automática do Word ilegível no .doc; conferir o documento") from None

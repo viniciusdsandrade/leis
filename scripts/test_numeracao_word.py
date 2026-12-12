@@ -100,9 +100,10 @@ def estilo(nome, base, grpprl, numero=0):
     return struct.pack("<H", len(std)) + std + b"\0" * (len(std) % 2)
 
 
-def doc_com_listas(paragrafos, listas, lfos, estilos=(), secoes=None):
+def doc_com_listas(paragrafos, listas=None, lfos=(), estilos=(), secoes=None, ocultos=()):
     """.doc com os `paragrafos` (texto com a marca que o fecha, estilo, grpprl), as `listas` {lsid: [LVL]} e os `lfos`
-    [(lsid, [(nível, número inicial ou None, LVL ou None)])]."""
+    [(lsid, [(nível, número inicial ou None, LVL ou None)])]. `ocultos`, [(início, fim)], são as letras que o Word esconde."""
+    listas = listas or {}
     texto = "".join(p[0] for p in paragrafos)
     posicoes, dados, onde, fim = [0x400], b"", [], 510
     for conteudo, numero, grpprl in paragrafos:
@@ -131,6 +132,15 @@ def doc_com_listas(paragrafos, listas, lfos, estilos=(), secoes=None):
               13: struct.pack("<3I", posicoes[0], posicoes[-1], 8)}
     if secoes:
         tabela[6] = struct.pack(f"<{len(secoes)}I", *secoes) + b"\0" * 12 * (len(secoes) - 1)
+    if ocultos:  # a página das propriedades de letra, com os trechos ocultos e os outros
+        cortes = sorted({0, len(texto), *(i for faixa in ocultos for i in faixa)})
+        chpx = b"\x03" + sprm(0x083C, b"\x01")
+        pagina = struct.pack(f"<{len(cortes)}I", *(0x400 + i for i in cortes)) + bytes(
+            255 - 2 if any(de <= i < ate for de, ate in ocultos) else 0 for i in cortes[:-1])
+        fkp += pagina.ljust(506, b"\0") + chpx + b"\0" + bytes([len(cortes) - 1])
+        tabela[12] = struct.pack("<3I", posicoes[0], posicoes[-1], 9)
+    if not lfos:
+        del tabela[74]
     return doc_word((texto, True), na_tabela=tabela, paginas=fkp)
 
 
@@ -179,8 +189,8 @@ class NumeracaoDoDocTest(unittest.TestCase):
         doc, texto = _abrir_doc_word(bruto)[0], texto_do_word(bruto)[0]
         # a marca de fim de linha da tabela não é parágrafo; o 0x0C só fecha o parágrafo no fim da seção
         self.assertEqual(paragrafos_do_doc(doc, texto), [
-            Paragrafo("", "1.", True), Paragrafo("REFLETORES", "", True), Paragrafo("um\x0cdois", "2."),
-            Paragrafo("três", "3."), Paragrafo("quatro", "4.")])
+            Paragrafo("", "1.", True, 0), Paragrafo("REFLETORES", "", True, 1), Paragrafo("um\x0cdois", "2.", False, 3),
+            Paragrafo("três", "3.", False, 4), Paragrafo("quatro", "4.", False, 5)])
 
     def test_propriedade_de_tamanho_variavel_antes_da_lista(self):
         tabulacoes = sprm(0xC60D, bytes([5, 0, 1]) + struct.pack("<h", 720) + b"\0")

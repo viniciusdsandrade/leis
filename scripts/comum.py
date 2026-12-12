@@ -25,6 +25,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from html2md import HEADINGS, LABEL, convert
 import numeracao_word
+import tabelas_word
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
 DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
@@ -491,8 +492,8 @@ _PARTE_CAIXAS_DE_TEXTO = 6
 
 
 def _fluxos_do_word(bruto):
-    """{nome: bytes} dos fluxos WordDocument, 0Table e 1Table na raiz do arquivo OLE; None quando não há WordDocument
-    ou a estrutura não fecha (cabeçalho, DIFAT, FAT, diretório e mini fluxo do MS-CFB)."""
+    """{nome: bytes} dos fluxos WordDocument, 0Table, 1Table e Data na raiz do arquivo OLE; None quando não há
+    WordDocument ou a estrutura não fecha (cabeçalho, DIFAT, FAT, diretório e mini fluxo do MS-CFB)."""
     try:
         if bruto[:8] != b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
             return None
@@ -546,7 +547,7 @@ def _fluxos_do_word(bruto):
         if "WordDocument" not in da_raiz:
             return None
         fluxos, mini, minifat = {}, None, None
-        for nome in ("WordDocument", "0Table", "1Table"):
+        for nome in ("WordDocument", "0Table", "1Table", "Data"):
             if nome not in da_raiz:
                 continue
             inicio, tamanho = da_raiz[nome][5:7]
@@ -566,8 +567,9 @@ def _fluxos_do_word(bruto):
 
 
 # o .doc aberto: os fluxos WordDocument e de tabela; (posição, tamanho) de cada estrutura no de tabela, na ordem do FIB;
-# as peças do texto, (primeiro caractere, fim, posição no WordDocument, bytes por caractere); e o tamanho de cada parte
-DocumentoWord = collections.namedtuple("DocumentoWord", "wd tabela estruturas pecas tamanhos")
+# as peças do texto, (primeiro caractere, fim, posição no WordDocument, bytes por caractere); o tamanho de cada parte; e
+# o fluxo Data, das imagens e das propriedades grandes
+DocumentoWord = collections.namedtuple("DocumentoWord", "wd tabela estruturas pecas tamanhos dados")
 
 
 def _abrir_doc_word(bruto):
@@ -610,7 +612,7 @@ def _abrir_doc_word(bruto):
             pecas.append((cps[k], cps[k + 1], fc // 2 if comprimida else fc, 1 if comprimida else 2))
     except (struct.error, IndexError):
         return None, "FIB ou tabela de peças do Word ilegível"
-    return DocumentoWord(wd, tabela, estruturas, pecas, tamanhos), None
+    return DocumentoWord(wd, tabela, estruturas, pecas, tamanhos, fluxos.get("Data", b"")), None
 
 
 def texto_do_word(bruto, parte=0):
@@ -780,6 +782,206 @@ def _prefixo_comum(a, b):
     return next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
 
 
+def _letras_comparaveis(texto):
+    """As letras do texto do Word como _letra_comparavel as dá, sem o "|", que no HTML pode ser o separador de
+    separar_celulas_word."""
+    return "".join(_letra_comparavel(c) for c in texto if _conta_como_letra(c) and c != "|")
+
+
+def _formatos_abertos(pedacos):
+    """As tags de formatação que os `pedacos` abrem e não fecham, na ordem."""
+    abertas = []
+    for pedaco in pedacos:
+        tag = re.match(r"<(/?)(\w+)", pedaco)
+        if tag and not _TAG_DE_BLOCO.match(pedaco):
+            if not tag.group(1):
+                abertas.append((tag.group(2).lower(), pedaco))
+            elif any(nome == tag.group(2).lower() for nome, _ in abertas):
+                del abertas[max(k for k, (nome, _) in enumerate(abertas) if nome == tag.group(2).lower())]
+    return abertas
+
+
+def _faixa_da_tabela(pedacos, abertura, donos, p, fim):
+    """(início, fim, antes, formatos, depois) dos pedaços do HTML que a tabela das letras de `p` a `fim` ocupa: do
+    <table>, ou do <p> em que o textutil a colou, até o </table>, mesmo o que sobra sem abertura, ou até o </p>. Quando
+    ele colou a tabela também no parágrafo de antes ou no de depois, a faixa acaba no texto dela; `antes` fecha o
+    parágrafo de antes, e `depois` abre o seguinte. None quando a tabela do HTML tem texto de fora em outro parágrafo. `formatos`
+    são as tags de formatação que o parágrafo de antes deixa abertas na tabela."""
+    primeira, ultima = donos[p], donos[fim - 1]
+    anterior, seguinte = donos[p - 1] if p else -1, donos[fim] if fim < len(donos) else len(pedacos)
+    paragrafo = re.compile(r"<(?:p|li|h[1-6])\b", re.I)
+    inicio, antes, formatos, depois = abertura[primeira], "", [], ""
+    if inicio is None:
+        inicio = next((k for k in range(primeira, -1, -1) if paragrafo.match(pedacos[k])), -1)
+    if inicio <= anterior:
+        bloco = re.compile(r"</?(?:p|li|h[1-6]|td|tr|table)\b", re.I)
+        if inicio < 0 or any(bloco.match(pedaco) for pedaco in pedacos[anterior:primeira]):
+            return None
+        aberto = max(k for k in range(anterior) if paragrafo.match(pedacos[k]))
+        if abertura[aberto] is not None:
+            return None
+        abertos = _formatos_abertos(pedacos[aberto:anterior + 1])
+        antes, formatos = "".join(f"</{nome}>" for nome, _ in reversed(abertos)) + "</p>\n", [tag for _, tag in abertos]
+        inicio = anterior + 1
+    final, aberta = None, abertura[ultima] is not None
+    for k in range(ultima + 1, seguinte):
+        tag = re.match(r"<(/?)(table|td|tr|p|li|h[1-6])\b", pedacos[k], re.I)
+        if not tag:
+            continue
+        fecha, nome = tag.group(1), tag.group(2).lower()
+        if nome == "table" and fecha:
+            return inicio, k + 1, antes, formatos, depois
+        if nome in ("td", "tr"):
+            aberta = True  # célula sem tabela aberta: falta o </table>
+        elif fecha and final is None:
+            final = k + 1
+        elif nome == "table":
+            break
+    if aberta:
+        return None
+    if final is None and seguinte < len(pedacos):
+        aberto = max((k for k in range(ultima) if paragrafo.match(pedacos[k])), default=None)
+        if aberto is None:
+            return None
+        # sai o que há entre as letras além das tags: espaços e o separador de separar_celulas_word
+        final = seguinte
+        depois = pedacos[aberto] + "".join(tag for _, tag in _formatos_abertos(pedacos[aberto:seguinte]))
+    return (inicio, final, antes, formatos, depois) if final else None
+
+
+def _tabela_em_html(tabela, pedacos):
+    """O HTML da Tabela de tabelas_word, com o texto e a formatação dos `pedacos` que o textutil deu dela. As letras de
+    uns e da outra são as mesmas, na mesma ordem."""
+    paragrafos = [p for linha in tabela.linhas for celula in linha for p in celula.paragrafos]
+    corridas, formatos = [[] for _ in paragrafos], []
+    faltam, atual = [len(_letras_comparaveis(p)) for p in paragrafos], 0
+    for k, pedaco in enumerate(pedacos):
+        if len(pedaco) > 1 and pedaco[0] == "<":
+            nome = re.match(r"</?(\w*)", pedaco).group(1).lower()
+            if nome == "br":
+                if corridas[atual] and faltam[atual]:
+                    corridas[atual].append((formatos, "<br>", False))
+            elif _TAG_DE_BLOCO.match(pedaco):
+                continue
+            elif pedaco[1] != "/":
+                formatos = [*formatos, (k, nome, pedaco)]
+            elif any(f[1] == nome for f in formatos):
+                ultimo = max(j for j, f in enumerate(formatos) if f[1] == nome)
+                formatos = formatos[:ultimo] + formatos[ultimo + 1:]
+        elif pedaco == "|":
+            # a barra entre as letras de um parágrafo é dele; a das pontas é o separador de separar_celulas_word
+            if faltam[atual] and corridas[atual]:
+                corridas[atual].append((formatos, pedaco, True))
+        else:
+            if not any(_conta_como_letra(c) for c in _html.unescape(pedaco)):
+                corridas[atual].append((formatos, pedaco, False))
+                continue
+            while not faltam[atual]:
+                atual += 1
+            corridas[atual].append((formatos, pedaco, True))
+            faltam[atual] -= 1
+
+    def com_formatos(corrida):
+        """O texto do parágrafo, sem os espaços e as quebras das pontas."""
+        cheias = [j for j, (_, _, letra) in enumerate(corrida) if letra]
+        saida, abertos = "", []
+        for formato, pedaco, _ in corrida[cheias[0]:cheias[-1] + 1] if cheias else ():
+            iguais = _prefixo_comum(abertos, formato)
+            saida += "".join(f"</{f[1]}>" for f in reversed(abertos[iguais:]))
+            saida += "".join(f[2] for f in formato[iguais:]) + pedaco
+            abertos = formato
+        return saida + "".join(f"</{f[1]}>" for f in reversed(abertos)) or "<br>"
+
+    textos, linhas = iter(map(com_formatos, corridas)), []
+    for linha in tabela.linhas:
+        linhas.append("<tr>\n")
+        for celula in linha:
+            mescla = "".join(f' {nome}="{n}"' for nome, n in (("colspan", celula.colunas), ("rowspan", celula.linhas))
+                             if n > 1)
+            linhas.append(f"<td{mescla}>\n")
+            linhas += [f"  <p>{next(textos)}</p>\n" for _ in celula.paragrafos]
+            linhas.append("</td>\n")
+        linhas.append("</tr>\n")
+    return "<table>\n<tbody>\n" + "".join(linhas) + "</tbody>\n</table>\n"
+
+
+def _ocorrencia_mais_perto(letras, alvo, minimo, esperado):
+    """O começo da ocorrência de `alvo`, a partir de `minimo`, mais perto de `esperado` e a até _FOLGA_CAMPO dele; -1 se
+    não há."""
+    limite = esperado + _FOLGA_CAMPO + len(alvo)
+    melhor = p = letras.find(alvo, max(minimo, esperado - _FOLGA_CAMPO), limite)
+    while p >= 0:
+        if abs(p - esperado) < abs(melhor - esperado):
+            melhor = p
+        p = letras.find(alvo, p + 1, limite) if p < esperado else -1
+    return melhor
+
+
+def refazer_tabelas(html, blocos):
+    """O HTML do textutil com as tabelas que ele desfez remontadas como estão no Word. `blocos` são os parágrafos e as
+    tabelas do documento, de tabelas_word.blocos_do_doc.
+
+    A tabela está desfeita quando alguma letra dela está fora de <table> ou quando duas células ou duas linhas dela
+    estão na mesma célula, na mesma linha ou no mesmo parágrafo do HTML. As letras dizem onde ela está: as dela são
+    procuradas nas do HTML perto do lugar que a ordem do documento lhe dá. O parágrafo vizinho que o textutil colou nela
+    volta a ser parágrafo. Fica como está, com o separador de separar_celulas_word, a tabela que não se acha, a que tem
+    outra dentro, a que tem uma barra na ponta da célula e a que o HTML põe numa mesma <table> com texto de fora."""
+    if not any(isinstance(bloco, tabelas_word.Tabela) for bloco in blocos):
+        return html
+    pedacos = PEDACO_HTML.findall(html)
+    letras, donos = _letras_da_saida(pedacos, True)
+    com_dono = [(c, k) for c, k in zip(letras, donos) if c != "|"]
+    letras, donos = "".join(c for c, _ in com_dono), [k for _, k in com_dono]
+    # de cada pedaço, o <table> aberto mais de fora, se há; e quantas células e linhas tinham acabado antes dele
+    abertura, acabadas, abertas, n = [], [], [], [0, 0]
+    for k, pedaco in enumerate(pedacos):
+        tag = re.match(r"<(/?)(table|td|th|tr)\b", pedaco, re.I)
+        if tag and tag.group(2).lower() == "table":
+            abertas = abertas[:-1] if tag.group(1) else [*abertas, k]
+        elif tag and tag.group(1):
+            n[tag.group(2).lower() == "tr"] += 1
+        abertura.append(abertas[0] if abertas else None)
+        acabadas.append(tuple(n))
+    trocas, desvio, cursor, inicio = [], 0, 0, 0
+    for bloco in blocos:
+        if isinstance(bloco, str):
+            inicio += len(_letras_comparaveis(bloco))
+            continue
+        celulas = [_letras_comparaveis("".join(celula.paragrafos)) for linha in bloco.linhas for celula in linha]
+        da_tabela = "".join(celulas)
+        comeco, inicio = inicio, inicio + len(da_tabela)
+        p = _ocorrencia_mais_perto(letras, da_tabela, cursor, comeco + desvio)
+        if not da_tabela or p < 0:
+            continue
+        fim, desvio = p + len(da_tabela), p - comeco
+        cursor = fim
+        limites, i = [], p  # onde acaba cada célula e cada linha com texto
+        for linha in bloco.linhas:
+            for celula in linha:
+                i += len(_letras_comparaveis("".join(celula.paragrafos)))
+                limites.append((i, 0))
+            limites.append((i, 1))
+        inteira = all(abertura[k] is not None for k in donos[p:fim]) and all(
+            acabadas[donos[i - 1]][qual] < acabadas[donos[i]][qual] for i, qual in limites if p < i < fim)
+        # na ponta do parágrafo, a barra do texto não se distingue da do separador
+        barra = any(p.strip("\0 ")[:1] == "|" or p.strip("\0 ")[-1:] == "|"
+                    for linha in bloco.linhas for celula in linha for p in celula.paragrafos)
+        if inteira or bloco.aninhada or barra:
+            continue
+        faixa = _faixa_da_tabela(pedacos, abertura, donos, p, fim)
+        if not faixa:
+            continue
+        de, ate, antes, formatos, depois = faixa
+        if trocas and de < trocas[-1][1] < ate and antes and trocas[-1][3]:
+            # duas tabelas no mesmo parágrafo: o que há entre elas não é parágrafo nenhum
+            de, antes, trocas[-1][3] = trocas[-1][1], "", ""
+        if not trocas or de >= trocas[-1][1]:
+            trocas.append([de, ate, antes + _tabela_em_html(bloco, formatos + pedacos[de:ate]), depois])
+    for de, ate, novo, depois in reversed(trocas):
+        pedacos[de:ate] = [novo + depois]
+    return "".join(pedacos)
+
+
 def com_numeracao(html, paragrafos):
     """(html, None): o HTML do textutil com o número da lista na frente de cada parágrafo que o tem; (None, motivo)
     quando algum não tem lugar. `paragrafos` são os Paragrafo de numeracao_word, na ordem do documento.
@@ -849,8 +1051,13 @@ def com_numeracao(html, paragrafos):
             # os parágrafos sem texto que o documento e o HTML têm antes dessa letra, um a um
             juntos = range(bisect.bisect_left(inicios, inicios[k]), bisect.bisect_right(inicios, inicios[k]))
             irmaos = [j for j in juntos if j < len(partes) and not partes[j]]
+            do_fim = len(irmaos) - irmaos.index(k)
+            so_celulas = all(outro.celula for outro in paragrafos[k:irmaos[-1] + 2])
             if len(irmaos) == len(vazios[p]):
                 onde, separador = vazios[p][irmaos.index(k)], ""
+            elif so_celulas and do_fim <= len(vazios[p]) and p in blocos and pedacos[blocos[p] - 2] != "|":
+                # a quebra de página entre duas tabelas o HTML não traz, e as células vazias depois dela, sim
+                onde, separador = vazios[p][-do_fim], ""
             elif paragrafo.celula:
                 onde, separador = blocos.get(p), " | "
         if onde is None:
@@ -1284,9 +1491,13 @@ def html_do_doc_word(src):
         return html, motivo
     for inicio, fim in faixas_de_instrucao(texto):
         texto = texto[:inicio] + "\0" * (fim - inicio) + texto[fim:]
+    doc, _ = _abrir_doc_word(bruto)
     try:
-        return com_numeracao(html, numeracao_word.paragrafos_do_doc(_abrir_doc_word(bruto)[0], texto))
-    except numeracao_word.NumeracaoIlegivel as e:
+        texto = numeracao_word.sem_texto_oculto(doc, texto)
+        paragrafos = numeracao_word.paragrafos_do_doc(doc, texto)
+        blocos, omitidos = tabelas_word.blocos_do_doc(doc, texto, {p.ordem for p in paragrafos if p.numero})
+        return com_numeracao(refazer_tabelas(html, blocos), [p for p in paragrafos if p.ordem not in omitidos])
+    except (numeracao_word.NumeracaoIlegivel, tabelas_word.TabelaIlegivel) as e:
         return None, str(e)
 
 
