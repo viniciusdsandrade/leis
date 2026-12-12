@@ -480,17 +480,18 @@ def baixar_binario(rede, url, destino, timeout=300):
     return bruto
 
 
-def ole_doc_para_md(bruto):
+def ole_doc_para_md(bruto, marcar_imagens=False):
     """Converte o .doc OLE oficial (ex.: LOMBH-atual.doc) sem inventar PDF derivado.
 
     No textutil, as instruções de campo do Word saem do texto e as células de tabela que o HTML cola saem separadas
-    por " | " (html_do_doc_word); o documento em que isso não se faz com segurança fica retido."""
+    por " | " (html_do_doc_word); o documento em que isso não se faz com segurança fica retido. Com `marcar_imagens`, a
+    imagem não retém: o texto diz o lugar dela."""
     with tempfile.TemporaryDirectory() as tmp:
         src = os.path.join(tmp, "a.doc")
         with open(src, "wb") as f:
             f.write(bruto)
         if shutil.which("textutil"):
-            html, motivo = html_do_doc_word(src)
+            html, motivo = html_do_doc_word(src, marcar_imagens)
             if motivo:
                 return None, motivo
             corpo = sem_campo_pagina_word(html_para_md(html), bruto)

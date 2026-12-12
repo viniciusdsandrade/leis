@@ -476,7 +476,7 @@ def separar_celulas_word(html, txt):
 
 # o .doc do Word 97 em diante: um arquivo OLE (Compound File Binary) com o fluxo WordDocument, que começa pelo FIB, e o
 # fluxo de tabela (0Table ou 1Table), com a tabela de peças do texto (CLX)
-_OLE_FIM_DE_CADEIA, _OLE_SEM_SETOR = 0xFFFFFFFE, 0xFFFFFFFF
+_OLE_SETOR_DA_FAT, _OLE_FIM_DE_CADEIA, _OLE_SEM_SETOR = 0xFFFFFFFD, 0xFFFFFFFE, 0xFFFFFFFF
 # o texto comprimido do Word tem um byte por caractere, no cp1252; o byte que o cp1252 não define vale o próprio código
 _ANSI_WORD = "".join(chr(b) if b in (0x81, 0x8D, 0x8F, 0x90, 0x9D) else bytes([b]).decode("cp1252") for b in range(256))
 # as marcas de campo no texto do Word: início, separador (a instrução vem antes dele, o resultado depois) e fim
@@ -492,9 +492,10 @@ _CCP_WORD_97, _CCP_WORD_6 = 0x4C, 0x34
 _PARTE_CAIXAS_DE_TEXTO = 6
 
 
-def _fluxos_do_word(bruto):
+def _fluxos_do_word(bruto, setores=None):
     """{nome: bytes} dos fluxos WordDocument, 0Table, 1Table e Data na raiz do arquivo OLE; None quando não há
-    WordDocument ou a estrutura não fecha (cabeçalho, DIFAT, FAT, diretório e mini fluxo do MS-CFB)."""
+    WordDocument ou a estrutura não fecha (cabeçalho, DIFAT, FAT, diretório e mini fluxo do MS-CFB). A lista
+    `setores` recebe a faixa do arquivo, um range, de cada setor do WordDocument, na ordem dele."""
     try:
         if bruto[:8] != b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
             return None
@@ -558,7 +559,10 @@ def _fluxos_do_word(bruto):
                     minifat = [n for s in (cadeia(inicio_minifat, fat) if n_minifat else []) for n in numeros(s)]
                 dados = b"".join(mini[s * 64:(s + 1) * 64] for s in cadeia(inicio, minifat))
             else:
-                dados = b"".join(setor(s) for s in cadeia(inicio, fat))
+                da_cadeia = cadeia(inicio, fat)
+                dados = b"".join(setor(s) for s in da_cadeia)
+                if setores is not None and nome == "WordDocument":
+                    setores += [range((s + 1) * tam, (s + 2) * tam) for s in da_cadeia]
             if len(dados) < tamanho:
                 return None
             fluxos[nome] = dados[:tamanho]
@@ -1084,7 +1088,9 @@ def com_numeracao(html, paragrafos):
     O parágrafo numerado sem texto, como os da coluna "ITEM" das tabelas da Lei 1.715/2006 do Acre, é o <p> vazio de
     mesma ordem entre as letras vizinhas. A linha irregular de tabela, que o textutil cola num parágrafo só, não traz o
     <p> da célula vazia: o número dela vai para a frente do texto seguinte, com o separador ("1. | Não manter o DML no
-    local licenciado | Art. 9º", no Decreto 11.601/2004 de Belo Horizonte)."""
+    local licenciado | Art. 9º", no Decreto 11.601/2004 de Belo Horizonte). Fora de tabela, quando os <p> vazios não são tantos quantos os parágrafos
+    do documento, o número ganha um <p> próprio, antes do texto seguinte: é o título "3." sem texto, acima do "3.1. Plano
+    de custeio 2017", na Lei 11.130/2018 de Belo Horizonte."""
     if not any(p.numero for p in paragrafos):
         return html, None
     pedacos = PEDACO_HTML.findall(html)
@@ -1130,7 +1136,7 @@ def com_numeracao(html, paragrafos):
         bastam = de_depois >= min(4, do_paragrafo) and de_antes + de_depois >= min(8, len(antes) + len(depois))
         return p if bastam else None
 
-    antes_de, desvio, minimo = collections.defaultdict(str), 0, 0
+    antes_de, sozinhos, desvio, minimo = collections.defaultdict(str), collections.defaultdict(str), 0, 0
     for k, paragrafo in enumerate(paragrafos):
         if not paragrafo.numero:
             continue
@@ -1150,12 +1156,17 @@ def com_numeracao(html, paragrafos):
                 onde, separador = vazios[p][-do_fim], ""
             elif paragrafo.celula:
                 onde, separador = blocos.get(p), " | "
+            elif (p in blocos and re.match(r"<p\b", pedacos[blocos[p] - 1], re.I)
+                  and not any(outro.celula for outro in paragrafos[k:irmaos[-1] + 2])):
+                sozinhos[blocos[p] - 1] += f"<p>{_html.escape(paragrafo.numero, quote=False)}</p>\n"
+                continue
         if onde is None:
             return None, (f"número automático do Word ({paragrafo.numero}) sem lugar na saída do textutil; conferir o "
                           "documento")
         antes_de[onde] += paragrafo.numero + separador
         desvio, minimo = p - inicios[k], p + bool(partes[k])
-    return "".join(_html.escape(antes_de.get(k, ""), quote=False) + pedaco for k, pedaco in enumerate(pedacos)), None
+    return "".join(sozinhos.get(k, "") + _html.escape(antes_de.get(k, ""), quote=False) + pedaco
+                   for k, pedaco in enumerate(pedacos)), None
 
 
 # No texto do Word, a imagem ou o objeto em linha (a figura colada, a planilha e a equação embutidas) e o objeto
@@ -1301,7 +1312,7 @@ def _fora_do_timbre(visivel):
     return conta
 
 
-def _motivo_imagem_word(bruto, fluxos):
+def _motivo_imagem_word(bruto, fluxos, marcadas=False):
     """O motivo para reter o .doc do Word 97 em diante cujo texto principal mostra, do título do ato em diante, o
     que o textutil não traz, ou None.
 
@@ -1320,7 +1331,31 @@ def _motivo_imagem_word(bruto, fluxos):
 
     Passa também a assinatura escaneada: a imagem em linha ou a figura ancorada entre o local e a data do fecho e o
     nome de quem assina (_no_fecho), como nas leis de Alagoas de 2017 a 2021, assinadas pelo governador na folha. O
-    grupo de formas, o objeto embutido e a imagem depois do cargo contam."""
+    grupo de formas, o objeto embutido e a imagem depois do cargo contam.
+
+    Com `marcadas`, o documento é o de com_imagens_marcadas: a marca já diz o lugar do objeto, e o campo dele não conta."""
+    achadas = _imagens_do_word(bruto, fluxos)
+    if achadas is None:
+        return None
+    em_linha, campos, desenhos = achadas
+    tipos = collections.Counter(desenhos.values())
+    achados = [f"{quantos} {nome}" for quantos, nome in (
+        (len(em_linha), "em linha"), (tipos["figura"], "em figura ancorada"), (tipos["grupo"], "em grupo de formas"),
+        (tipos[None], "em desenho que o arquivo não descreve")) if quantos]
+    if achados or campos and not marcadas:
+        return ("imagem ou objeto do Word que o textutil não traz ("
+                + "; ".join(parte for parte in (", ".join(achados), ", ".join(sorted(campos))) if parte)
+                + "); conferir o documento")
+    if tipos["texto"]:
+        caixas, _ = texto_do_word(bruto, _PARTE_CAIXAS_DE_TEXTO)
+        if caixas is None or re.search(r"[^\W_]", caixas):
+            return "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+    return None
+
+
+def _imagens_do_word(bruto, fluxos):
+    """([posições das imagens e dos objetos em linha], {campos de objeto}, {posição do desenho: tipo}) do que conta em
+    _motivo_imagem_word, com as posições no texto de texto_do_word; None quando o texto não se lê do binário."""
     texto, _ = texto_do_word(bruto)
     if texto is None:
         return None
@@ -1336,8 +1371,8 @@ def _motivo_imagem_word(bruto, fluxos):
         fim = texto.index(FIM_CAMPO_WORD, inicio) + 1
         texto, visivel = (t[:inicio] + "\0" * (fim - inicio) + t[fim:] for t in (texto, visivel))
 
-    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
-                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
+    em_linha = [m.start() for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                if conta(m.start()) and not _no_fecho(visivel, m.start())]
     campos = set()
     for m in re.finditer("\x13([^\x13\x14\x15]*)", texto):
         campo = CAMPO_DE_OBJETO_WORD.match(re.sub(r"[\x00-\x1f]", " ", m.group(1)))
@@ -1346,22 +1381,108 @@ def _motivo_imagem_word(bruto, fluxos):
     desenhos = _desenhos_do_word(fluxos)
     # a posição do Word conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
     fora_do_plano = [m.start() for m in re.finditer("[\U00010000-\U0010ffff]", texto)]
-    tipos = collections.Counter(tipo for tipo, i in (
-        (desenhos.get(m.start() + bisect.bisect_left(fora_do_plano, m.start())), m.start())
-        for m in re.finditer(DESENHO_WORD, visivel) if conta(m.start()))
-        if not (tipo == "figura" and _no_fecho(visivel, i)))
-    achados = [f"{quantos} {nome}" for quantos, nome in (
-        (em_linha, "em linha"), (tipos["figura"], "em figura ancorada"), (tipos["grupo"], "em grupo de formas"),
-        (tipos[None], "em desenho que o arquivo não descreve")) if quantos]
-    if achados or campos:
-        return ("imagem ou objeto do Word que o textutil não traz ("
-                + "; ".join(parte for parte in (", ".join(achados), ", ".join(sorted(campos))) if parte)
-                + "); conferir o documento")
-    if tipos["texto"]:
-        caixas, _ = texto_do_word(bruto, _PARTE_CAIXAS_DE_TEXTO)
-        if caixas is None or re.search(r"[^\W_]", caixas):
-            return "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
-    return None
+    tipos = {m.start(): desenhos.get(m.start() + bisect.bisect_left(fora_do_plano, m.start()))
+             for m in re.finditer(DESENHO_WORD, visivel) if conta(m.start())}
+    return em_linha, campos, {i: tipo for i, tipo in tipos.items() if not (tipo == "figura" and _no_fecho(visivel, i))}
+
+
+IMAGEM_NAO_TRANSCRITA = "[imagem não transcrita]"
+
+
+# no FIB, os pares das páginas de formatação das letras e dos parágrafos, e o das seções
+_PARES_DAS_PAGINAS_WORD, _PAR_SECOES_WORD = (12, 13), 6
+
+
+def sem_fluxos_de_imagem(bruto):
+    """O .doc que o textutil lê: o próprio `bruto` ou, quando ele é grande demais, uma cópia só com o texto e a
+    formatação; None quando nem a cópia cabe, ou a estrutura não fecha.
+
+    O arquivo OLE com mais de 109 setores de FAT, uns 7 MB, guarda os números dos outros na DIFAT, que o textutil não
+    lê: em vez de falhar, ele dá o arquivo inteiro como texto, "–œ‡°±·" em diante (Leis 620/1957 e 9.680/2008 de Belo
+    Horizonte). O que pesa são as imagens, que o textutil não traz mesmo: ficam no fluxo Data, nos objetos embutidos e,
+    as ancoradas, no fim do WordDocument, depois do texto e das páginas de formatação."""
+    if bruto[:8] != b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" or not any(bruto[0x48:0x4C]):
+        return bruto
+    fluxos, (doc, _) = _fluxos_do_word(bruto), _abrir_doc_word(bruto)
+    if doc is None:
+        return None
+    fim = max(fc + (ate - de) * largura for de, ate, fc, largura in doc.pecas)
+    try:
+        for par in _PARES_DAS_PAGINAS_WORD:  # PlcfBte: n + 1 posições e n números de página de 512 bytes
+            fc, lcb = doc.estruturas[par]
+            n = max(0, (lcb - 4) // 8)
+            paginas = struct.unpack_from(f"<{n}I", doc.tabela, fc + 4 * (n + 1))
+            fim = max([fim, *(512 * ((pagina & 0x3FFFFF) + 1) for pagina in paginas)])
+        fc, lcb = doc.estruturas[_PAR_SECOES_WORD]  # PlcfSed: n + 1 posições e n registros de 12 bytes
+        n = max(0, (lcb - 4) // 16)
+        for k in range(n):
+            sepx = struct.unpack_from("<I", doc.tabela, fc + 4 * (n + 1) + 12 * k + 2)[0]
+            if sepx != 0xFFFFFFFF:
+                fim = max(fim, sepx + 2 + struct.unpack_from("<H", doc.wd, sepx)[0])
+    except (struct.error, IndexError):
+        return None
+    fluxos["WordDocument"] = doc.wd[:fim]
+    fluxos.pop("Data", None)
+    # o diretório no setor 0, cada fluxo em seguida e a FAT no fim. O fluxo menor que 4096 bytes iria para o mini
+    # fluxo; completado com zeros, dispensa-o
+    fat, setores, entradas = [_OLE_FIM_DE_CADEIA], [], []
+    for nome, dados in sorted(fluxos.items()):
+        dados = dados.ljust(4096, b"\0")
+        quantos = -(-len(dados) // 512)
+        entradas.append((nome, 2, len(fat), len(dados)))
+        fat += [*range(len(fat) + 1, len(fat) + quantos), _OLE_FIM_DE_CADEIA]
+        setores.append(dados.ljust(512 * quantos, b"\0"))
+    n_fat = next(n for n in range(1, len(fat)) if 128 * n >= len(fat) + n)
+    if n_fat > 109:
+        return None
+    da_fat = range(len(fat), len(fat) + n_fat)
+    fat += [_OLE_SETOR_DA_FAT] * n_fat
+    fat += [_OLE_SEM_SETOR] * (128 * n_fat - len(fat))
+    diretorio = b""
+    for k, (nome, tipo, inicio, tamanho) in enumerate([("Root Entry", 5, _OLE_FIM_DE_CADEIA, 0), *entradas]):
+        letras = (nome + "\0").encode("utf-16-le")
+        # os irmãos em fila, cada um à direita do anterior, e o primeiro como filho da raiz
+        direita, filho = k + 1 if 0 < k < len(entradas) else _OLE_SEM_SETOR, _OLE_SEM_SETOR if k else 1
+        diretorio += (letras.ljust(64, b"\0") + struct.pack("<HBB3I", len(letras), tipo, 1, _OLE_SEM_SETOR, direita, filho)
+                      + b"\0" * 36 + struct.pack("<IQ", inicio, tamanho))
+    cabecalho = (bruto[:8] + b"\0" * 16 + struct.pack("<5H", 0x3E, 3, 0xFFFE, 9, 6) + b"\0" * 6
+                 + struct.pack("<9I", 0, n_fat, 0, 0, 4096, _OLE_FIM_DE_CADEIA, 0, _OLE_FIM_DE_CADEIA, 0)
+                 + struct.pack("<109I", *da_fat, *[_OLE_SEM_SETOR] * (109 - n_fat)))
+    return cabecalho + diretorio.ljust(512, b"\0") + b"".join(setores) + struct.pack(f"<{len(fat)}I", *fat)
+
+
+def com_imagens_marcadas(bruto):
+    """(bruto, marca): o .doc com um caractere visível, que o texto dele não usa, no lugar de cada imagem, objeto e
+    grupo de formas que conta em _motivo_imagem_word; o .doc como veio e None quando não há nenhum, ou não dá.
+
+    O textutil deixa o caractere no ponto exato em que a imagem aparece, mesmo dentro de uma célula. Só a formatação
+    diz ao Word que ali há uma imagem, e o textutil não a consulta."""
+    setores = []
+    fluxos = _fluxos_do_word(bruto, setores)
+    achadas = _imagens_do_word(bruto, fluxos) if fluxos else None
+    if not achadas or not setores:
+        return bruto, None
+    em_linha, _, desenhos = achadas
+    lugares = em_linha + [i for i, tipo in desenhos.items() if tipo in ("figura", "grupo", None)]
+    texto, (doc, _) = texto_do_word(bruto)[0], _abrir_doc_word(bruto)
+    marca = next((c for c in "¤¦¬¶¿" if c not in texto), None)
+    if not lugares or not marca:
+        return bruto, None
+    novo = bytearray(bruto)
+    for i in lugares:
+        cp = len(texto[:i].encode("utf-16-le")) // 2
+        primeiro, _, fc, largura = next(peca for peca in doc.pecas if peca[0] <= cp < peca[1])
+        fc += (cp - primeiro) * largura
+        for k, byte in enumerate(marca.encode("latin-1" if largura == 1 else "utf-16-le"), fc):
+            setor = setores[k // len(setores[0])]
+            novo[setor[k % len(setor)]] = byte
+    return bytes(novo), marca
+
+
+def _imagens_por_extenso(html, marca):
+    """O HTML com IMAGEM_NAO_TRANSCRITA no lugar da `marca` de com_imagens_marcadas, separada do texto vizinho."""
+    html = re.sub(rf"(?<=[^\s>]){marca}", " " + marca, html)
+    return re.sub(rf"{marca}(?=[^\s<])", marca + " ", html).replace(marca, IMAGEM_NAO_TRANSCRITA)
 
 
 # no document.xml do .docx: o parágrafo, o texto, a quebra e o que o textutil não traz (a imagem, o objeto)
@@ -1540,13 +1661,13 @@ def _motivo_imagem_no_ato(visivel, formato):
     return None
 
 
-def motivo_retencao_word(bruto):
+def motivo_retencao_word(bruto, marcadas=False):
     """O motivo para reter o .doc do Word que o textutil não converte como o Word o mostra, ou None. O textutil põe no
     texto os comentários de revisão ("Verificar a constitucionalidade desse limite.", no fim da Lei Complementar
     154/2005 do Acre) e não traz as notas de rodapé e de fim do Word 6 e 95 (as do Código Tributário de Porto Alegre
     dizem que lei deu a redação de cada artigo e que dispositivo tem a aplicação suspensa). O tamanho de cada parte
     vem do FIB; o OLE que não é do Word passa. Do Word 97 em diante, retém também a imagem, o objeto embutido e a
-    caixa de texto que o texto do ato mostra (_motivo_imagem_word)."""
+    caixa de texto que o texto do ato mostra (_motivo_imagem_word, também para `marcadas`)."""
     fluxos = _fluxos_do_word(bruto)
     wd = fluxos["WordDocument"] if fluxos else b""
     # a assinatura do FIB: 0xA5EC no Word 97 em diante (e em parte do Word 6), 0xA5DC no Word 6 e 95
@@ -1558,21 +1679,33 @@ def motivo_retencao_word(bruto):
         return "comentários de revisão do Word, que o textutil põe no texto; conferir o documento"
     if not word_97 and (notas > 0 or notas_de_fim > 0):
         return "notas de rodapé ou de fim do Word 6 ou 95, que o textutil não traz; conferir o documento"
-    return _motivo_imagem_word(bruto, fluxos) if word_97 else None
+    return _motivo_imagem_word(bruto, fluxos, marcadas) if word_97 else None
 
 
-def html_do_doc_word(src):
+def html_do_doc_word(src, marcar_imagens=False):
     """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo), com
     as células de tabela coladas separadas (separar_celulas_word), com as tabelas desfeitas remontadas
     (refazer_tabelas), com os números da numeração automática (com_numeracao) e com as planilhas do Excel embutidas
     (planilhas_do_doc). O .doc que não se lê do binário (Word 6 ou 95, criptografado) e o OLE que não é do Word passam sem
     a retirada das instruções e sem os números. O .doc com comentários de revisão, com notas no Word 6 ou 95, ou com
-    imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do textutil (motivo_retencao_word)."""
+    imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do textutil (motivo_retencao_word).
+
+    Com `marcar_imagens`, a imagem e o objeto não retêm: o texto sai com IMAGEM_NAO_TRANSCRITA no lugar de cada um. É
+    para quem registra a pendência do que falta (scripts/dados/pendencias-integralidade-publicadas)."""
     with open(src, "rb") as f:
         bruto = f.read()
-    motivo = motivo_retencao_word(bruto)
+    marca = None
+    if marcar_imagens:
+        bruto, marca = com_imagens_marcadas(bruto)
+    legivel = sem_fluxos_de_imagem(bruto)
+    motivo = motivo_retencao_word(bruto, marcadas=bool(marca))
+    if not motivo and legivel is None:
+        motivo = "documento do Word grande demais para o textutil; conferir o documento"
     if motivo:
         return None, motivo
+    if marca or legivel is not bruto:
+        with open(src, "wb") as f:
+            f.write(legivel)
     html, txt = (subprocess.run(["textutil", "-convert", formato, "-stdout", src], capture_output=True, timeout=300)
                  .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
     texto, _ = texto_do_word(bruto)
@@ -1593,9 +1726,13 @@ def html_do_doc_word(src):
         paragrafos = numeracao_word.paragrafos_do_doc(doc, texto)
         blocos, omitidos = tabelas_word.blocos_do_doc(doc, texto, {p.ordem for p in paragrafos if p.numero})
         html, motivo = com_numeracao(refazer_tabelas(html, blocos), [p for p in paragrafos if p.ordem not in omitidos])
-        return (None, motivo) if motivo else por_planilhas(html, list(planilhas.values()))
     except (numeracao_word.NumeracaoIlegivel, tabelas_word.TabelaIlegivel) as e:
         return None, str(e)
+    if not motivo:
+        html, motivo = por_planilhas(html, list(planilhas.values()))
+    if marca and html is not None:
+        html = _imagens_por_extenso(html, marca)
+    return html, motivo
 
 
 def html_do_docx_ou_rtf(src):

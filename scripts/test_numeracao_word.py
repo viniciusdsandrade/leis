@@ -379,6 +379,12 @@ class NumeroNoHtmlTest(unittest.TestCase):
         self.assertIsNone(saida)
         self.assertIn("número automático do Word (a)) sem lugar", motivo)
 
+    def test_titulo_numerado_sem_texto_fora_de_tabela(self):
+        # Lei 11.130/2018 de Belo Horizonte: o documento tem mais parágrafos vazios que o HTML
+        self.assertEqual(self.por("<p>Pensão por Morte</p>\n<p>Plano de custeio</p>", ("Pensão por Morte", ""),
+                                  ("", ""), ("", "3."), ("Plano de custeio", "3.1."))[0],
+                         "<p>Pensão por Morte</p>\n<p>3.</p>\n<p>3.1. Plano de custeio</p>")
+
     def test_caractere_de_html_no_numero(self):
         self.assertEqual(self.por("<p>texto</p>", ("texto", "<1>"))[0], "<p>&lt;1&gt; texto</p>")
 

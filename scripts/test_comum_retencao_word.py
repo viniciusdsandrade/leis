@@ -4,6 +4,7 @@ em diante, com imagem ou objeto embutido no texto do ato, que ele também não t
 no fim do documento."""
 import io
 import os
+import re
 import struct
 import sys
 import tempfile
@@ -13,9 +14,9 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import (DocWordRetido, documento_para_md, extrair_texto, html_do_doc_word,  # noqa: E402
+from comum import (IMAGEM_NAO_TRANSCRITA, DocWordRetido, com_imagens_marcadas, documento_para_md, extrair_texto, html_do_doc_word,  # noqa: E402
                    motivo_retencao_docx, motivo_retencao_rtf, motivo_retencao_word, sem_copia_das_caixas_docx,
-                   texto_do_rtf, texto_do_word)
+                   sem_fluxos_de_imagem, texto_do_rtf, texto_do_word)
 from test_comum_campos_word import cfb, doc_word, textutil  # noqa: E402
 
 # posições, no FIB, do tamanho das notas de rodapé, dos comentários e das notas de fim
@@ -286,6 +287,93 @@ class HtmlDoDocWordTest(unittest.TestCase):
             with self.subTest():
                 (html, motivo), vezes = self.converter(bruto)
                 self.assertEqual((html, motivo, vezes), (HTML, None, 2))
+
+
+class ImagemMarcadaTest(unittest.TestCase):
+    """com_imagens_marcadas e html_do_doc_word(marcar_imagens=True): o texto diz onde falta cada imagem."""
+    TEXTO = EPIGRAFE + "Art. 1º O modelo é este: \x01\rAnexo I\r\x08\rAnexo II, sobre–modelo\r"
+
+    def test_caractere_no_lugar_da_imagem_em_um_e_em_dois_bytes(self):
+        for inicio in (0, len(EPIGRAFE) + 9):  # tudo em um byte por letra; e o resto, em dois
+            pecas = [(self.TEXTO[:inicio], False), (self.TEXTO[inicio:], True)] if inicio else [(self.TEXTO, True)]
+            for peca in (pecas, [(texto, not um_byte) for texto, um_byte in pecas]):
+                with self.subTest(pecas=[p[1] for p in peca]):
+                    novo, marca = com_imagens_marcadas(doc_word(*peca))
+                    self.assertEqual(marca, "¤")
+                    self.assertEqual(texto_do_word(novo)[0], self.TEXTO.replace("\x01", "¤").replace("\x08", "¤"))
+
+    def test_a_marca_e_um_caractere_que_o_texto_nao_usa(self):
+        novo, marca = com_imagens_marcadas(doc_word((EPIGRAFE + "Multa de ¤ 10 \x01\r", True)))
+        self.assertEqual((marca, texto_do_word(novo)[0]), ("¦", EPIGRAFE + "Multa de ¤ 10 ¦\r"))
+
+    def test_timbre_traco_e_caixa_de_texto_ficam(self):
+        for texto, mais in (("\x01\r" + EPIGRAFE + "Texto.\r", {}),
+                            (EPIGRAFE + "Texto.\r\x08\r", {"na_tabela": desenhos(
+                                [(len(EPIGRAFE) + 7, 1026)], forma(1026, LINHA))})):
+            bruto = doc_word((texto, True), **mais)
+            self.assertEqual(com_imagens_marcadas(bruto), (bruto, None))
+        self.assertEqual(com_imagens_marcadas(b"%PDF-1.4"), (b"%PDF-1.4", None))
+
+    def converter(self, texto, html, **mais):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "a.doc")
+            Path(src).write_bytes(doc_word((texto, True), **mais))
+            with mock.patch("comum.subprocess.run", side_effect=textutil(html, re.sub("<[^>]*>", "", html))):
+                return html_do_doc_word(src, marcar_imagens=True)
+
+    def test_o_texto_diz_o_lugar_da_imagem(self):
+        html, motivo = self.converter(
+            EPIGRAFE + "Conforme\x01o modelo\r\x13EMBED Equation.3 \x14\x01\x15\r\x01\r",
+            f"<p>{EPIGRAFE.strip()}</p>\n<p>Conforme¤o modelo</p>\n<p>EMBED Equation.3 ¤</p>\n<p>¤</p>")
+        marca = IMAGEM_NAO_TRANSCRITA
+        self.assertIsNone(motivo)
+        self.assertEqual(html.split("</p>\n", 1)[1], 
+                         f"<p>Conforme {marca} o modelo</p>\n<p> {marca}</p>\n<p>{marca}</p>")
+
+    def test_caixa_de_texto_e_comentario_continuam_retidos(self):
+        corpo = EPIGRAFE + "Art. 1º \x01\r\x08\r"
+        caixa = desenhos([(corpo.index("\x08"), 1026)], forma(1026, CAIXA_DE_TEXTO, {TEXTO_DA_FORMA: 1}))
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "a.doc")
+            for bruto, trecho in (
+                    (doc_word((corpo + "AT x VT\r", True), ccp=len(corpo), contagens={CAIXAS_DE_TEXTO_97: 8},
+                              na_tabela=caixa), "caixa de texto"),
+                    (doc_word((corpo, True), contagens={COMENTARIOS_97: 9}), "comentários")):
+                Path(src).write_bytes(bruto)
+                html, motivo = html_do_doc_word(src, marcar_imagens=True)
+                self.assertIsNone(html)
+                self.assertIn(trecho, motivo)
+
+
+class ArquivoGrandeTest(unittest.TestCase):
+    """O textutil não lê a DIFAT, que o arquivo OLE de mais de 7 MB tem, e dá o binário como se fosse o texto."""
+    @staticmethod
+    def com_difat(bruto):
+        # um setor de DIFAT no fim do arquivo, sem nenhum setor de FAT a mais
+        setor = (len(bruto) - 512) // 512
+        return (bruto[:0x44] + struct.pack("<II", setor, 1) + bruto[0x4C:]
+                + struct.pack("<128I", *[0xFFFFFFFF] * 127, 0xFFFFFFFE))
+
+    def test_copia_so_com_o_texto(self):
+        pequeno = doc_word((EPIGRAFE + "Art. 1º Texto.\r", True), (EPIGRAFE * 400, False), paginas=b"\x07" * 9000)
+        self.assertIs(sem_fluxos_de_imagem(pequeno), pequeno)
+        grande = self.com_difat(pequeno)
+        copia = sem_fluxos_de_imagem(grande)
+        self.assertEqual(copia[0x44:0x4C], struct.pack("<II", 0xFFFFFFFE, 0))
+        self.assertEqual(texto_do_word(copia), texto_do_word(grande))
+        self.assertNotIn(b"\x07" * 600, copia)  # o que vem depois do texto e das páginas de formatação
+
+    def test_o_textutil_recebe_a_copia(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "a.doc")
+            Path(src).write_bytes(self.com_difat(doc_word(TEXTO)))
+            with mock.patch("comum.subprocess.run", side_effect=textutil(HTML, TXT)):
+                self.assertEqual(html_do_doc_word(src), (HTML, None))
+            self.assertEqual(Path(src).read_bytes()[0x48:0x4C], b"\0" * 4)
+
+    def test_estrutura_que_nao_fecha_retem(self):
+        bruto = self.com_difat(doc_word(TEXTO))[:600]
+        self.assertIsNone(sem_fluxos_de_imagem(bruto))
 
 
 def docx(*paragrafos):
