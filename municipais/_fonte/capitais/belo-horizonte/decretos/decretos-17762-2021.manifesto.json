@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "17762",
+  "data": "2021-11-05",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 17.762, de 5 de novembro de 2021",
+  "slug": "decretos-17762-2021",
+  "arquivo_sil": "dec17762.doc",
+  "ementa_sil": "Estabelece critérios e procedimentos para emissão de diretrizes ambientais complementares para atividades de alto risco ambiental não enquadradas em licenciamento ambiental.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/17762/2021",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768a8a5f52018a934345a50010",
+  "sil_id_doc_da_norma": "2c907f768a8a5f52018a934345a50010",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2021/decretos-17762-2021.md",
+  "sha256": "1a608c31ba5f9c277f5a79c676a9ff1d1e8d790fba93092b3029530f5ab8fb4b",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-17762-2021.doc",
+  "sha256_fonte": "e8424adcc637036f9fce862fac0c0d677f2e8b2500bba908f8f1f3ab471c5b6c",
+  "sha256_corpo": "b46607259319ebba8ef60be7f2de9f27e2714b42bb60f9c311caaa1ea7a9adf7",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T17:54:29.112081",
+  "anexos": [
+    {
+      "nome": "dec17762-anexo-atual.pdf",
+      "sil_id_doc_da_norma": "2c907f768a8a5f52018a934379850012",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768a8a5f52018a934379850012",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec17762-anexo-atual.pdf",
+      "sha256_fonte": "9c5e1a0ec823dfba9f44cff487a1f7948b142a3fb09b4b6908f9efd66873b0c0",
+      "bytes": 781705
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
