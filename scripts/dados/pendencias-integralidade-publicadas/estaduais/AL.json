@@ -19,6 +19,27 @@
           "caracteres_no_corpo": 348868
         }
       }
+    },
+    {
+      "path": "estaduais/AL/leis-ordinarias/2024/lei-ordinaria-9431-2024-id3233.md",
+      "sha256_md": "6a9a1932f588cd569ccedeccb381d50b0626133bce646ec96170f1358cb6ff31",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .docx da fonte traz no corpo do ato uma imagem (o Anexo Único, a tabela do crédito) que o textutil não extrai: o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "fonte": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3233/lei_no_9.431_de_17_de_dezembro_de_2024_-_julia_1.docx",
+        "sha256_fonte": "67c7856a79e8bd333de9b806c991888d50ceceb5ffbe9cf9de8405cc237ad83e",
+        "regra": "scripts/comum.py: motivo_retencao_docx retém o .docx com imagem ou objeto fora do timbre e do fecho",
+        "detectado_por": "nova leitura dos .docx publicados com motivo_retencao_docx, 2026-12-10",
+        "trecho": {
+          "imagens": [
+            {
+              "arquivo": "word/media/image1.png",
+              "bytes": 30008,
+              "sha256": "9ea96b6fd47316b73c938d3a2fb82055478b5d8196bdf1301f888d0b0376bc3e"
+            }
+          ]
+        }
+      }
     }
   ]
 }

@@ -6,6 +6,7 @@ numero: "1050"
 data: 1992-07-10
 ementa: "\"INTRODUZ ALTERAÇÕES NA LEI N. 950, DE 2 DE JULHO DE 1990 E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/486"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1992/486/486_texto_integral.doc"
@@ -61,8 +62,6 @@ baixado_em: 2026-10-13
 | 04 - COORDENADORES REGIONAIS | DAS-1 |
 | 03 - COORDENADORES DE APOIO SOCIAL | DAS-1 |
 | 03 - COORDENADORES DE PROMOÇÕES E EVENTOS | DAS-1 |
-
-SEITE \\\*Arabisch 4
 
 S E C R E T Á R I O
 

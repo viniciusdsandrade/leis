@@ -6,6 +6,7 @@ numero: "851"
 data: 1986-10-23
 ementa: "“CRIA NO ÂMBITO DA SECRETARIA DE PLANEJAMENTO E COORDENAÇÃO DO GOVERNO DO ESTADO DO ACRE O INSTITUTO DE MEIO AMBIENTE DO ACRE - IMAC E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1103"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1986/1103/1103_texto_integral.doc"
@@ -127,8 +128,6 @@ baixado_em: 2026-10-13
 
 **INSTITUTO DE MEIO AMBIENTE DO ESTADO DO ACRE**
 
-SEITE \\\*Arabisch 5
-
 SUPERINTENDÊNCIA
 
 **ASSESSORIA DE PLANEJAMENTO E COORDENAÇÃO**
@@ -168,5 +167,3 @@ SUPERINTENDÊNCIA
 ASSESSORIA JURÍDICA
 
 **COORDENA-DORIA DE UNIDADES DE CONSERVA-ÇÃO (CUC)**
-
-CONTROL Forms.OptionButton.1 \\s

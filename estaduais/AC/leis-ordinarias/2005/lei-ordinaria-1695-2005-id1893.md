@@ -6,6 +6,7 @@ numero: "1695"
 data: 2005-12-21
 ementa: "“CRIA O INSTITUTO ESTADUAL DE DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL DOM MOACIR GRECHI E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1893"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1893/1893_texto_integral.doc"
@@ -251,14 +252,6 @@ confiança necessárias ao funcionamento das unidades descentralizadas de educa�
 | FC – 3 | 1 |
 | FC – 5 | 3 |
 | 17 |  |
-
-PAGE
-
-PAGE 8
-
-PAGE
-
-PAGE 10
 
 DIRETOR-PRESIDENTE
 

@@ -6,6 +6,7 @@ numero: "1224"
 data: 1997-06-10
 ementa: "“CRIA O SISTEMA PENITENCIÁRIO DO ESTADO NO DESDOBRAMENTO DA ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA, CRIA OS CARGOS QUE O INTEGRAM E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/288"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1997/288/288_texto_integral.doc"
@@ -86,8 +87,6 @@ baixado_em: 2026-10-13
 | Chefe da Seção de Reintegração | FG-20 | 3 |
 | Chefe da Seção de Enfermagem | FG-20 | 4 |
 | Motorista Oficial | FG-20 | 2 |
-
-SEITE \\\*Arabisch 1
 
 DIRETOR DO SISTEMA PENITENCIÁRIO
 

@@ -1,0 +1,201 @@
+{
+  "data": "2026-12-12",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/AC/leis-complementares/2003/lei-complementar-116-2003-id1707.md",
+      "sha256_md": "6c1edccd3ef39bfabf3c24a1ef3086867c447c89d2fe3697ee8a354f693ee0e6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1707/1707_texto_integral.doc",
+        "sha256_fonte": "24b88ed85660973c550f4c71a9ba1e2ee60aa61a714ca17248ed98bd4e7e0d9f",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em grupo de formas); conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2003/lei-complementar-124-2003-id1715.md",
+      "sha256_md": "465195b2b4831a1f20cddcf35b8fadb1193eff73cff619896485281ffde6fc8b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1715/1715_texto_integral.doc",
+        "sha256_fonte": "bbcdb4df0da9bec7c3190cef69b7b50ecdea214ceae89e5db6e83d3a3a361e8a",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2006/lei-complementar-159-2006-id1993.md",
+      "sha256_md": "7bb8127beb4f4e2d28a770d148d24d71d22e4dc5e9e5acc6a055b330d71d51f1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o esquema das promotorias por bacia hidrográfica (Quadro 1) em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/1993/1993_texto_integral.doc",
+        "sha256_fonte": "dcc932d94616d3529582446dd141441ef9c522690633d21616a56dc0466c0c1d",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em grupo de formas); conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1967/lei-ordinaria-164-1967-id921.md",
+      "sha256_md": "fa9eabd34e0bcfaaa1bedf34bf6e85ac04dcb6ebb552393c97fd51b78df45249",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1967/921/921_texto_integral.doc",
+        "sha256_fonte": "6a1a4583db405163e3b331083c0a8164b703446ee8cb352d96c830b6dd279a59",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1986/lei-ordinaria-851-1986-id1103.md",
+      "sha256_md": "74cb45fe45e5812bd5e55373ea378e10d7bb9d8fd368ee2580464666b91c7411",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1986/1103/1103_texto_integral.doc",
+        "sha256_fonte": "e1b6b2c2c67182d3173e97acec8a44fb38df4347d09fe547ad0bd4f906123dae",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em figura ancorada); conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1989/lei-ordinaria-930-1989-id649.md",
+      "sha256_md": "ebbbdce9a99a32486b6ad84020a5348ce508ebded32e3314346481b1ae636304",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1989/649/649_texto_integral.doc",
+        "sha256_fonte": "4fea3923bc541ecafb5e4591e675c931280abad089e1cd87a8e9638ef2ce18aa",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1992/lei-ordinaria-1050-1992-id486.md",
+      "sha256_md": "23a06dafb71fc3794ebd278165832e7b56494f9bf9494b4c14ecf2cd75b3be9b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1992/486/486_texto_integral.doc",
+        "sha256_fonte": "131080e0241d76e9778d95dc21646465b004a641791d5e1bf7a8523582b65eeb",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1131-1994-id605.md",
+      "sha256_md": "e34753651949b0a55c421c8787d6d386cd7fe04ba3e7e1dd45c9f16d1236e652",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz os organogramas dos anexos em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1994/605/605_texto_integral.doc",
+        "sha256_fonte": "b3415698b05c4ed5446f0b6d99f4c2b25e0c9a3aede177a9562fc41b3743b8f4",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1132-1994-id606.md",
+      "sha256_md": "38dab9438b0780772f505bc0cf7cc1823a3140f3b5936bbb3e3ce17a7148a15d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz os organogramas dos anexos em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1994/606/606_texto_integral.doc",
+        "sha256_fonte": "edc6517aa9810518e9f0b47b3690450834c43dc813c4852ffd1e1feb6fe5b285",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1146-1994-id620.md",
+      "sha256_md": "e51c1f771dc425f7384aaff1b6c75dd7804cdc7ade6ff2f233f196d18746a8e1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1994/620/620_texto_integral.doc",
+        "sha256_fonte": "50c19527d1ea492f887c905f7289cae8c765c00408c106db9fdf4d29dad777fb",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1997/lei-ordinaria-1222-1997-id286.md",
+      "sha256_md": "e357370f51f7a53ec0419eaf1cd56c16ed3a11a1ea903563b86b0d4a2df771b7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1997/286/286_texto_integral.doc",
+        "sha256_fonte": "4bef96659a1e7df75b87fc827d1b6573409a0ae726f1e64fc3fad395a768ceaa",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/1997/lei-ordinaria-1224-1997-id288.md",
+      "sha256_md": "390f75bf8fc778a53dc9aa9eff7353ac36490da4e33c58f09c0a71ea2c3f5504",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1997/288/288_texto_integral.doc",
+        "sha256_fonte": "7822d5bf7711b2c9c3ab9ed4192120371b0378af0e2551c1603ffc29af977672",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2005/lei-ordinaria-1695-2005-id1893.md",
+      "sha256_md": "036eb46023ebe4f4b59e73823c6df7e209b4ca695c85323632ebc5f254c54b96",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
+      "evidencia": {
+        "fonte": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1893/1893_texto_integral.doc",
+        "sha256_fonte": "ba9945922032fa6bde341c8e1fed7032a9def5e0c06e43342d8dc7057d72ed5f",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com desenho ou caixa de texto no texto do ato",
+        "detectado_por": "nova leitura dos .doc publicados com motivo_retencao_word, 2026-12-12",
+        "trecho": {
+          "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
+        }
+      }
+    }
+  ]
+}
