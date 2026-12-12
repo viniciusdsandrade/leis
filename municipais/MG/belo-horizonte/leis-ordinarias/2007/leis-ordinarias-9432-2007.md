@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9432.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9432/2007"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761d48b054011d6786ad8201b3"
 sha256_fonte: "91176eeac8f4a05c68e947b27e275f2404ba056c52541685bed229f643d88246"
-sha256_texto: "d9bb2c5675462a27ccaa9ca44d424f04f0732d09226f2eac1b079b408e6e0b24"
+sha256_texto: "05cb44668e444088e631f1dcebcfc0d7c2f30ea45f68f3cc7506e116be33987f"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -433,19 +433,9 @@ A avaliação dos valores constantes do Anexo de Metas Fiscais, previstas na Lei
 
 Valores em R$1.000,00
 
-ESPECIFICAÇÃO
+<table> <tbody> <tr> <td>   <p><br></p>   <p>ESPECIFICAÇÃO</p> </td> <td>   <p><br></p>   <p>Metas Previstas na Lei de Diretrizes Orçamentárias -LDO/2006</p> </td> <td>   <p><br></p>   <p>Valores Realizados (1)</p> </td> <td>   <p>Valores Realizados - Relatório de</p>   <p>Gestão Fiscal (2)</p> </td> </tr> <tr> <td>   <p>Receita Fiscal</p> </td> <td>   <p>3.252.232</p> </td> <td>   <p>3.077.514</p> </td> <td>   <p>3.077.514</p> </td> </tr> <tr> <td>   <p>Despesa Fiscal</p> </td> <td>   <p>3.250.062</p> </td> <td>   <p>2.988.027</p> </td> <td>   <p>2.988.027</p> </td> </tr> <tr> <td>   <p>Resultado Primário</p> </td> <td>   <p>2.170</p> </td> <td>   <p>89.488</p> </td> <td>   <p>89.488</p> </td> </tr> <tr> <td>   <p>Resultado Nominal</p> </td> <td>   <p>14.820</p> </td> <td>   <p>54.978</p> </td> <td>   <p>54.978</p> </td> </tr> <tr> <td>   <p>Dívida Consolidada</p> </td> <td>   <p>738.000</p> </td> <td>   <p>688.712</p> </td> <td>   <p>688.712</p> </td> </tr> <tr> <td>   <p>Deduções</p> </td> <td>   <p>(262.120)</p> </td> <td>   <p>(235.149)</p> </td> <td>   <p>-</p> </td> </tr> <tr> <td>   <p>Dívida Consolidada Líquida</p> </td> <td>   <p><br></p>   <p>475.880</p> </td> <td>   <p><br></p>   <p>453.563</p> </td> <td>   <p><br></p>   <p>688.712</p> </td> </tr> </tbody> </table>
 
-Metas Previstas na Lei de Diretrizes Orçamentárias -LDO/2006
-
-Valores Realizados (1) | Valores Realizados - Relatório de
-
-Gestão Fiscal (2) | | Receita Fiscal | 3.252.232 | 3.077.514 | 3.077.514 | | Despesa Fiscal | 3.250.062 | 2.988.027 | 2.988.027 | | Resultado Primário | 2.170 | 89.488 | 89.488 | | Resultado Nominal | 14.820 | 54.978 | 54.978 | | Dívida Consolidada | 738.000 | 688.712 | 688.712 | | Deduções | (262.120) | (235.149) | - | | Dívida Consolidada Líquida
-
-475.880
-
-453.563
-
-688.712 | | (1) Os critérios de cálculo da LDO/2006.
+(1) Os critérios de cálculo da LDO/2006.
 
 (2) Conforme Portaria nº 633, de 30 de agosto de 2006, da Secretaria do Tesouro Nacional - STN.
 
@@ -855,19 +845,7 @@ Quadro-Resumo da Renúncia Fiscal
 
 Total da Renúncia
 
-<table>   <tbody>     <tr>       <td>         <p>Isenções</p>       </td>       <td>         <p>R$28.653.050,00</p>       </td>     </tr>     <tr>       <td>         <p>Remissões</p>       </td>       <td>         <p>R$1.545.000,00</p>       </td>     </tr>   </tbody> </table>
-
-Desconto pelo Pagamento Antecipado de IPTU
-
-R$16.700.000,00
-
-Incentivo Cultural
-
-R$6.000.000,00
-
-Total
-
-R$52.898.050,00
+<table> <tbody> <tr> <td>   <p>Isenções</p> </td> <td>   <p>R$28.653.050,00</p> </td> </tr> <tr> <td>   <p>Remissões</p> </td> <td>   <p>R$1.545.000,00</p> </td> </tr> <tr> <td>   <p>Desconto pelo Pagamento Antecipado de IPTU</p> </td> <td>   <p>R$16.700.000,00</p> </td> </tr> <tr> <td>   <p>Incentivo Cultural</p> </td> <td>   <p>R$6.000.000,00</p> </td> </tr> <tr> <td>   <p>Total</p> </td> <td>   <p>R$52.898.050,00</p> </td> </tr> </tbody> </table>
 
 I.6 - DEMONSTRATIVO DA ESTIMATIVA DA MARGEM DE EXPANSÃO DAS DESPESAS OBRIGATÓRIAS DE CARÁTER CONTINUADO
 

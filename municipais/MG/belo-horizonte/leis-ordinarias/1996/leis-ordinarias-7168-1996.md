@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7168-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7168/1996"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762375dd2201237bb05c9a01d2"
 sha256_fonte: "79bec4cce8c5fa79a9f68fda351e86afbbd6c4a89d210f8677616e263ae5cd43"
-sha256_texto: "538582c59d3b4d570649d1cd54a9025fbf481367191da2347639f74b75181bf2"
+sha256_texto: "61842a4795848e4ce57bf0487f7bfa2556a350dd352d1603b4bdbed630af5697"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -179,15 +179,7 @@ Prefeito de Belo Horizonte
 
 <table>   <tbody>     <tr>       <td>         <p>VENCIMENTOS</p>       </td>     </tr>   </tbody> </table>
 
-Cargos Efetivos | Pisos de Remuneração | Faixa de
-
-Vencimento | Base | A | B | C | D | E | F | G | | Arquiteto I
-
-Engenheiro I | 600,00 | XI | 100,00 | 105,00 | 110,25 | 115,76 | 121,55 | 127,63 | 134,01 | 140,71 | | Arquiteto II
-
-Engenheiro II | 650,00 | XII | 101,83 | 106,93 | 112,27 | 117,89 | 123,78 | 129,97 | 136,47 | 143,29 | | Arquiteto III
-
-Engenheiro III | 704,00 | XIII | 108,61 | 114,04 | 119,74 | 125,73 | 132,01 | 138,61 | 145,54 | 152,82
+<table> <tbody> <tr> <td>   <p>Cargos Efetivos</p> </td> <td>   <p>Pisos de Remuneração</p> </td> <td>   <p>Faixa de</p>   <p>Vencimento</p> </td> <td>   <p>Base</p> </td> <td>   <p>A</p> </td> <td>   <p>B</p> </td> <td>   <p>C</p> </td> <td>   <p>D</p> </td> <td>   <p>E</p> </td> <td>   <p>F</p> </td> <td>   <p>G</p> </td> </tr> <tr> <td>   <p>Arquiteto I</p>   <p>Engenheiro I</p> </td> <td>   <p>600,00</p> </td> <td>   <p>XI</p> </td> <td>   <p>100,00</p> </td> <td>   <p>105,00</p> </td> <td>   <p>110,25</p> </td> <td>   <p>115,76</p> </td> <td>   <p>121,55</p> </td> <td>   <p>127,63</p> </td> <td>   <p>134,01</p> </td> <td>   <p>140,71</p> </td> </tr> <tr> <td>   <p>Arquiteto II</p>   <p>Engenheiro II</p> </td> <td>   <p>650,00</p> </td> <td>   <p>XII</p> </td> <td>   <p>101,83</p> </td> <td>   <p>106,93</p> </td> <td>   <p>112,27</p> </td> <td>   <p>117,89</p> </td> <td>   <p>123,78</p> </td> <td>   <p>129,97</p> </td> <td>   <p>136,47</p> </td> <td>   <p>143,29</p> </td> </tr> <tr> <td>   <p>Arquiteto III</p>   <p>Engenheiro III</p> </td> <td>   <p>704,00</p> </td> <td>   <p>XIII</p> </td> <td>   <p>108,61</p> </td> <td>   <p>114,04</p> </td> <td>   <p>119,74</p> </td> <td>   <p>125,73</p> </td> <td>   <p>132,01</p> </td> <td>   <p>138,61</p> </td> <td>   <p>145,54</p> </td> <td>   <p>152,82</p> </td> </tr> </tbody> </table>
 
 <table>   <tbody>     <tr>       <td>         <p>Valor unitário do ponto para cálculo de gratificação de incentivo técnico R$</p>       </td>       <td>         <p>0,25</p>       </td>     </tr>   </tbody> </table>
 

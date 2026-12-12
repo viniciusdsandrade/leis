@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10252-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10252/2011"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689207b8f018930d935940192"
 sha256_fonte: "ac670af8fe2b7b66234e0c27f44e1d03d2697a7941b55ce87ac63c6f5a0b55f6"
-sha256_texto: "ce655aa20fba402ed29f0ff2d11179303c5b030de3ba82d98e717512349996c1"
+sha256_texto: "f24fe98451f694d20b1617322d3b06dd65af1a8f06b47420160d36f04f4c9b46"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -81,15 +81,7 @@ j) função pública de Gerente de Centro Cultural instituída no art. 136-A da 
 
 “
 
-<table>   <tbody>     <tr>       <td>         <p>CARGOS | NÚMERO DE CARGOS</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>(...) | (...)</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>Técnico Superior de Saúde  | 1400</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>Enfermeiro | 1400</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>(...) | (...)</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGOS</p> </td> <td>   <p>NÚMERO DE CARGOS</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>Técnico Superior de Saúde</p> </td> <td>   <p>1400</p> </td> </tr> <tr> <td>   <p>Enfermeiro</p> </td> <td>   <p>1400</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> </tbody> </table>
 
 ” (NR)
 
@@ -147,23 +139,7 @@ ATRIBUIÇÕES ESPECÍFICAS, ENTRE OUTRAS A SEREM ESTABELECIDAS NO REGULAMENTO DE
 
 A - CARGOS PÚBLICOS EFETIVOS DO HOB / NÚMERO DE VAGAS
 
-<table>   <tbody>     <tr>       <td>         <p>CARGO PÚBLICO EFETIVO | NÚMERO DE VAGAS</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>AGENTE DE ADMINISTRAÇÃO | 140</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>TÉCNICO DE SERVIÇO DE SAÚDE | 906</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>TÉCNICO DE NÍVEL MÉDIO | 42</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>ANALISTA DE POLÍTICAS PÚBLICAS | 40</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>TÉCNICO SUPERIOR DE SAÚDE | 135</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>ENFERMEIRO | 236</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>CIRURGIÃO-DENTISTA | 20</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>MÉDICO | 322</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO PÚBLICO EFETIVO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>AGENTE DE ADMINISTRAÇÃO</p> </td> <td>   <p>140</p> </td> </tr> <tr> <td>   <p>TÉCNICO DE SERVIÇO DE SAÚDE</p> </td> <td>   <p>906</p> </td> </tr> <tr> <td>   <p>TÉCNICO DE NÍVEL MÉDIO</p> </td> <td>   <p>42</p> </td> </tr> <tr> <td>   <p>ANALISTA DE POLÍTICAS PÚBLICAS</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>TÉCNICO SUPERIOR DE SAÚDE</p> </td> <td>   <p>135</p> </td> </tr> <tr> <td>   <p>ENFERMEIRO</p> </td> <td>   <p>236</p> </td> </tr> <tr> <td>   <p>CIRURGIÃO-DENTISTA</p> </td> <td>   <p>20</p> </td> </tr> <tr> <td>   <p>MÉDICO</p> </td> <td>   <p>322</p> </td> </tr> </tbody> </table>
 
 ” (NR)
 
@@ -171,17 +147,7 @@ A - CARGOS PÚBLICOS EFETIVOS DO HOB / NÚMERO DE VAGAS
 
 “B - EMPREGOS PÚBLICOS EFETIVOS DO HOB / NÚMERO DE VAGAS
 
-<table>   <tbody>     <tr>       <td>         <p> EMPREGO PÚBLICO EFETIVO | NÚMERO DE VAGAS</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>(...) | (...)</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>TÉCNICO SUPERIOR DE SAÚDE | 35</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>ENFERMEIRO | 30</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>(...) | (...)</p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p>TOTAL | 981</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p>EMPREGO PÚBLICO EFETIVO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>TÉCNICO SUPERIOR DE SAÚDE</p> </td> <td>   <p>35</p> </td> </tr> <tr> <td>   <p>ENFERMEIRO</p> </td> <td>   <p>30</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p>981</p> </td> </tr> </tbody> </table>
 
 ” (NR)
 
@@ -307,87 +273,15 @@ II - DAM-4 a DAM-9: R$1.191,43 (mil cento e noventa e um reais e quarenta e trê
 
 “ANEXO VI - A
 
-<table>   <tbody>     <tr>       <td>         <p>CARGO / EMPREGO PÚBLICO | JORNADA SEMANAL | SETORES (em R$)</p>       </td>     </tr>   </tbody> </table>
-
-MÉDICO
-
-Modalidade | Descrição | | I | II | III | IV | V | | A | Em cumprimento da jornada semanal entre 07:00 horas das segundas e 19:00 horas das sextas-feiras. | 20 horas ou 24 horas | 1.213,00 | 677,00 | 407,00 | 200,00 | 0,00 | | | | 30 horas | 1.819,50 | 1.015,50 | 610,50 | 300,00 | 0,00 | | | | 40 horas | 2.426,00 | 1.354,00 | 814,00 | 400,00 | 0,00 | | B | Em cumprimento de 50% da jornada semanal entre as 7:00 horas das segundas e 19:00 horas das sextas-feiras, e 50% da jornada semanal entre as 19:00 horas das sextas-feiras e as 07:00 horas das segundas-feiras | 20 horas ou 24 horas | 1.713,00 | 956,50 | 574,00 | 282,00 | 0,00 | | | | 30 horas | 2.569,50 | 1.434,75 | 861,00 | 423,00 | 0,00 | | | | 40 horas | 3.426,00 | 1.913,00 | 1.148,00 | 564,00 | 0,00 | | C | Em cumprimento da jornada semanal entre as 19:00 horas das sextas-feiras e as 07:00 horas das segundas-feiras. | 20 horas ou 24 horas | 2.213,00 | 1.236,00 | 741,00 | 364,00 | 0,00 | | | | 30 horas | 3.319,50 | 1.854,00 | 1.111,50 | 546,00 | 0,00 | | | | 40 horas | 4.426,00 | 2.472,00 | 1.482,00 | 728,00 | 0,00
+<table> <tbody> <tr> <td colspan="2">   <p>CARGO / EMPREGO PÚBLICO</p> </td> <td>   <p>JORNADA SEMANAL</p> </td> <td colspan="5">   <p>SETORES (em R$)</p> </td> </tr> <tr> <td colspan="2">   <p>MÉDICO</p> </td> <td>   <p><br></p> </td> <td colspan="5">   <p><br></p> </td> </tr> <tr> <td>   <p>Modalidade</p> </td> <td>   <p>Descrição</p> </td> <td>   <p><br></p> </td> <td>   <p>I</p> </td> <td>   <p>II</p> </td> <td>   <p>III</p> </td> <td>   <p>IV</p> </td> <td>   <p>V</p> </td> </tr> <tr> <td>   <p>A</p> </td> <td>   <p>Em cumprimento da jornada semanal entre 07:00 horas das segundas e 19:00 horas das sextas-feiras.</p> </td> <td>   <p>20 horas ou 24 horas</p> </td> <td>   <p>1.213,00</p> </td> <td>   <p>677,00</p> </td> <td>   <p>407,00</p> </td> <td>   <p>200,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>30 horas</p> </td> <td>   <p>1.819,50</p> </td> <td>   <p>1.015,50</p> </td> <td>   <p>610,50</p> </td> <td>   <p>300,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>2.426,00</p> </td> <td>   <p>1.354,00</p> </td> <td>   <p>814,00</p> </td> <td>   <p>400,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>B</p> </td> <td>   <p>Em cumprimento de 50% da jornada semanal entre as 7:00 horas das segundas e 19:00 horas das sextas-feiras, e 50% da jornada semanal entre as 19:00 horas das sextas-feiras e as 07:00 horas das segundas-feiras</p> </td> <td>   <p>20 horas ou 24 horas</p> </td> <td>   <p>1.713,00</p> </td> <td>   <p>956,50</p> </td> <td>   <p>574,00</p> </td> <td>   <p>282,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>30 horas</p> </td> <td>   <p>2.569,50</p> </td> <td>   <p>1.434,75</p> </td> <td>   <p>861,00</p> </td> <td>   <p>423,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>3.426,00</p> </td> <td>   <p>1.913,00</p> </td> <td>   <p>1.148,00</p> </td> <td>   <p>564,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>C</p> </td> <td>   <p>Em cumprimento da jornada semanal entre as 19:00 horas das sextas-feiras e as 07:00 horas das segundas-feiras.</p> </td> <td>   <p>20 horas ou 24 horas</p> </td> <td>   <p>2.213,00</p> </td> <td>   <p>1.236,00</p> </td> <td>   <p>741,00</p> </td> <td>   <p>364,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>30 horas</p> </td> <td>   <p>3.319,50</p> </td> <td>   <p>1.854,00</p> </td> <td>   <p>1.111,50</p> </td> <td>   <p>546,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>4.426,00</p> </td> <td>   <p>2.472,00</p> </td> <td>   <p>1.482,00</p> </td> <td>   <p>728,00</p> </td> <td>   <p>0,00</p> </td> </tr> </tbody> </table>
 
 ANEXO VI - B
 
-<table> <tbody> <tr> <td>   <p>CARGO / EMPREGO PÚBLICO EFETIVO | JORNADA SEMANAL | SETORES (EM R$)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>I | II | III | IV | V</p> </td> </tr> </tbody> </table>
-
-TÉCNICO SUPERIOR DE SAÚDE | 20 horas ou
-
-<table> <tbody> <tr> <td>   <p>24 horas | 696,00 | 386,40 | 231,60 | 116,40 | 0,00</p> </td> </tr> </tbody> </table>
-
-30 horas ou
-
-<table> <tbody> <tr> <td>   <p>36 horas | 1.044,00 | 579,60 | 347,40 | 174,60 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 1.392,00 | 772,80 | 463,20 | 232,80 | 0,00</p> </td> </tr> </tbody> </table>
-
-ENFERMEIRO | 20 horas ou
-
-<table> <tbody> <tr> <td>   <p>24 horas | 696,00 | 386,40 | 231,60 | 116,40 | 0,00</p> </td> </tr> </tbody> </table>
-
-30 horas ou 36 horas
-
-<table> <tbody> <tr> <td>   <p>1.044,00 | 579,60 | 347,40 | 174,60 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 1.392,00 | 772,80 | 463,20 | 232,80 | 0,00</p> </td> </tr> </tbody> </table>
-
-CIRURGIÃO-DENTISTA | 20 horas ou
-
-<table> <tbody> <tr> <td>   <p>24 horas | 746,40 | 415,20 | 248,40 | 124,80 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>30 horas | 1.119,60 | 622,80 | 372,60 | 187,20 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 1.492,80 | 830,40 | 496,80 | 249,60 | 0,00</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO / EMPREGO PÚBLICO EFETIVO</p> </td> <td>   <p>JORNADA SEMANAL</p> </td> <td colspan="5">   <p>SETORES (EM R$)</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>I</p> </td> <td>   <p>II</p> </td> <td>   <p>III</p> </td> <td>   <p>IV</p> </td> <td>   <p>V</p> </td> </tr> <tr> <td>   <p>TÉCNICO SUPERIOR DE SAÚDE</p> </td> <td>   <p>20 horas ou</p>   <p>24 horas</p> </td> <td>   <p>696,00</p> </td> <td>   <p>386,40</p> </td> <td>   <p>231,60</p> </td> <td>   <p>116,40</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>30 horas ou</p>   <p>36 horas</p> </td> <td>   <p>1.044,00</p> </td> <td>   <p>579,60</p> </td> <td>   <p>347,40</p> </td> <td>   <p>174,60</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>1.392,00</p> </td> <td>   <p>772,80</p> </td> <td>   <p>463,20</p> </td> <td>   <p>232,80</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>ENFERMEIRO</p> </td> <td>   <p>20 horas ou</p>   <p>24 horas</p> </td> <td>   <p>696,00</p> </td> <td>   <p>386,40</p> </td> <td>   <p>231,60</p> </td> <td>   <p>116,40</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>30 horas ou 36 horas</p>   <p><br></p> </td> <td>   <p>1.044,00</p> </td> <td>   <p>579,60</p> </td> <td>   <p>347,40</p> </td> <td>   <p>174,60</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>1.392,00</p> </td> <td>   <p>772,80</p> </td> <td>   <p>463,20</p> </td> <td>   <p>232,80</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>CIRURGIÃO-DENTISTA</p> </td> <td>   <p>20 horas ou</p>   <p>24 horas</p> </td> <td>   <p>746,40</p> </td> <td>   <p>415,20</p> </td> <td>   <p>248,40</p> </td> <td>   <p>124,80</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>30 horas</p> </td> <td>   <p>1.119,60</p> </td> <td>   <p>622,80</p> </td> <td>   <p>372,60</p> </td> <td>   <p>187,20</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>1.492,80</p> </td> <td>   <p>830,40</p> </td> <td>   <p>496,80</p> </td> <td>   <p>249,60</p> </td> <td>   <p>0,00</p> </td> </tr> </tbody> </table>
 
 ANEXO VI - C
 
-<table> <tbody> <tr> <td>   <p>CARGO / EMPREGO PÚBLICO EFETIVO | JORNADA SEMANAL | SETORES (EM R$)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>I | II | III | IV | V</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>AUXILIAR DE SERVIÇOS | 30 horas | 216,00 | 120,00 | 72,00 | 36,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 288,00 | 160,00 | 96,00 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>AUXILIAR DE ADMINISTRAÇÃO | 30 horas | 216,00 | 120,00 | 72,00 | 36,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 288,00 | 160,00 | 96,00 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>OFICIAL DE SERVIÇOS | 30 horas | 216,00 | 120,00 | 72,00 | 36,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 288,00 | 160,00 | 96,00 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>TELEFONISTA | 30 horas | 216,00 | 120,00 | 72,00 | 36,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 288,00 | 160,00 | 96,00 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>MOTORISTA | 30 horas | 216,00 | 120,00 | 72,00 | 36,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 288,00 | 160,00 | 96,00 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>AGENTE DE SERVIÇOS DE SAÚDE | 30 horas | 289,20 | 162,00 | 94,80 | 48,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 385,60 | 216,00 | 126,40 | 64,00 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>TÉCNICO DE SERVIÇOS DE SAÚDE | 30 horas | 328,80 | 182,40 | 109,20 | 55,20 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 438,40 | 243,20 | 145,60 | 73,60 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>AGENTE DE ADMINISTRAÇÃO | 30 horas | 328,80 | 182,40 | 109,20 | 55,20 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>40 horas | 438,40 | 243,20 | 145,60 | 73,60 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>TÉCNICO DE NÍVEL MÉDIO | 40 horas | 438,40 | 243,20 | 145,60 | 73,60 | 0,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>ANALISTA DE POLÍTICAS PÚBLICAS | 40 horas | 696,00 | 386,40 | 231,60 | 116,40 | 0,00</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO / EMPREGO PÚBLICO EFETIVO</p> </td> <td>   <p>JORNADA SEMANAL</p> </td> <td colspan="5">   <p>SETORES (EM R$)</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>I</p> </td> <td>   <p>II</p> </td> <td>   <p>III</p> </td> <td>   <p>IV</p> </td> <td>   <p>V</p> </td> </tr> <tr> <td>   <p>AUXILIAR DE SERVIÇOS</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>216,00</p> </td> <td>   <p>120,00</p> </td> <td>   <p>72,00</p> </td> <td>   <p>36,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>288,00</p> </td> <td>   <p>160,00</p> </td> <td>   <p>96,00</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>AUXILIAR DE ADMINISTRAÇÃO</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>216,00</p> </td> <td>   <p>120,00</p> </td> <td>   <p>72,00</p> </td> <td>   <p>36,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>288,00</p> </td> <td>   <p>160,00</p> </td> <td>   <p>96,00</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>OFICIAL DE SERVIÇOS</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>216,00</p> </td> <td>   <p>120,00</p> </td> <td>   <p>72,00</p> </td> <td>   <p>36,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>288,00</p> </td> <td>   <p>160,00</p> </td> <td>   <p>96,00</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>TELEFONISTA</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>216,00</p> </td> <td>   <p>120,00</p> </td> <td>   <p>72,00</p> </td> <td>   <p>36,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>288,00</p> </td> <td>   <p>160,00</p> </td> <td>   <p>96,00</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>MOTORISTA</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>216,00</p> </td> <td>   <p>120,00</p> </td> <td>   <p>72,00</p> </td> <td>   <p>36,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>288,00</p> </td> <td>   <p>160,00</p> </td> <td>   <p>96,00</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>AGENTE DE SERVIÇOS DE SAÚDE</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>289,20</p> </td> <td>   <p>162,00</p> </td> <td>   <p>94,80</p> </td> <td>   <p>48,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>385,60</p> </td> <td>   <p>216,00</p> </td> <td>   <p>126,40</p> </td> <td>   <p>64,00</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>TÉCNICO DE SERVIÇOS DE SAÚDE</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>328,80</p> </td> <td>   <p>182,40</p> </td> <td>   <p>109,20</p> </td> <td>   <p>55,20</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>438,40</p> </td> <td>   <p>243,20</p> </td> <td>   <p>145,60</p> </td> <td>   <p>73,60</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>AGENTE DE ADMINISTRAÇÃO</p> </td> <td>   <p>30 horas</p> </td> <td>   <p>328,80</p> </td> <td>   <p>182,40</p> </td> <td>   <p>109,20</p> </td> <td>   <p>55,20</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>40 horas</p> </td> <td>   <p>438,40</p> </td> <td>   <p>243,20</p> </td> <td>   <p>145,60</p> </td> <td>   <p>73,60</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>TÉCNICO DE NÍVEL MÉDIO</p> </td> <td>   <p>40 horas</p> </td> <td>   <p>438,40</p> </td> <td>   <p>243,20</p> </td> <td>   <p>145,60</p> </td> <td>   <p>73,60</p> </td> <td>   <p>0,00</p> </td> </tr> <tr> <td>   <p>ANALISTA DE POLÍTICAS PÚBLICAS</p> </td> <td>   <p>40 horas</p> </td> <td>   <p>696,00</p> </td> <td>   <p>386,40</p> </td> <td>   <p>231,60</p> </td> <td>   <p>116,40</p> </td> <td>   <p>0,00</p> </td> </tr> </tbody> </table>
 
 ” (NR)
 
@@ -437,17 +331,7 @@ II - em cumprimento de regime de plantão de 12 (doze) horas entre as 19:00 hora
 
 **§ 5º** - Os ocupantes dos cargos públicos de Agente de Serviço de Saúde, Técnico de Serviço de Saúde, Técnico Superior de Saúde, Enfermeiro e Cirurgião Dentista, integrantes da Área de Atividades de Saúde da Prefeitura de Belo Horizonte, os ocupantes dos cargos públicos de Técnico Superior de Saúde, Enfermeiro e Cirurgião Dentista integrantes do Plano de Carreira do HOB, bem como os ocupantes dos cargos públicos de Agente de Serviço de Saúde, Técnico de Serviço de Saúde, Técnico Superior de Saúde, Enfermeiro e Cirurgião Dentista vinculados ao Sistema Estadual de Gestão de Saúde e colocados à disposição do Município para o cumprimento de atividades no âmbito do SUS, que exercerem, nos setores de urgência e emergência das unidades de saúde do Município assim definidos no regulamento desta Lei, plantão de 12 (doze) horas excedentes à jornada semanal legalmente prevista para o seu cargo público efetivo, entre as 19:00 horas das sextas-feiras e as 07:00 horas das segundas-feiras e nos feriados, receberão, por plantão prestado, abono pecuniário nos seguintes valores:
 
-<table> <tbody> <tr> <td>   <p>CARGO/EMPREGO PÚBLICO EFETIVO | VALOR DA PARCELA (em R$)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>AGENTE DE SERVIÇO DE SAÚDE | 150,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>TÉCNICO DE SERVIÇO DE SAÚDE | 150,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>TÉCNICO SUPERIOR DE SAÚDE | 320,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>ENFERMEIRO | 320,00</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td>   <p>CIRURGIÃO DENTISTA | 320,00</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO/EMPREGO PÚBLICO EFETIVO</p> </td> <td>   <p>VALOR DA PARCELA (em R$)</p> </td> </tr> <tr> <td>   <p>AGENTE DE SERVIÇO DE SAÚDE</p> </td> <td>   <p>150,00</p> </td> </tr> <tr> <td>   <p>TÉCNICO DE SERVIÇO DE SAÚDE</p> </td> <td>   <p>150,00</p> </td> </tr> <tr> <td>   <p>TÉCNICO SUPERIOR DE SAÚDE</p> </td> <td>   <p>320,00</p> </td> </tr> <tr> <td>   <p>ENFERMEIRO</p> </td> <td>   <p>320,00</p> </td> </tr> <tr> <td>   <p>CIRURGIÃO DENTISTA</p> </td> <td>   <p>320,00</p> </td> </tr> </tbody> </table>
 
 ” (NR)
 
@@ -469,11 +353,9 @@ II - em cumprimento de regime de plantão de 12 (doze) horas entre as 19:00 hora
 
 **Art. 17** - A jornada complementar instituída no art. 5º da Lei nº 6.560/94 e suas alterações, devida aos ocupantes do cargo público efetivo de Educador Infantil, integrante do Plano de Carreira da Área de Atividades de Educação, instituída pela Lei nº 7.235, de 27 de dezembro de 1996, passa a ser paga nas seguintes datas, nos seguintes valores e conforme as seguintes jornadas:
 
-JORNADA COMPLEMENTAR PRESTADA | VALOR EM 1º DE JULHO DE 2011 (EM R$) | VALOR EM 1º DE NOVEMBRO DE 2011 (EM R$) | VALOR EM 1º DE JULHO DE 2012 (EM R$) | VALOR EM 1º DE NOVEMBRO DE 2012 (EM R$) | | DIÁRIA
+<table> <tbody> <tr> <td colspan="2">   <p>JORNADA COMPLEMENTAR PRESTADA</p> </td> <td>   <p>VALOR EM 1º DE JULHO DE 2011 (EM R$)</p> </td> <td>   <p>VALOR EM 1º DE NOVEMBRO DE 2011 (EM R$)</p> </td> <td>   <p>VALOR EM 1º DE JULHO DE 2012 (EM R$)</p> </td> <td>   <p>VALOR EM 1º DE NOVEMBRO DE 2012 (EM R$)</p> </td> </tr> <tr> <td>   <p>DIÁRIA</p> </td> <td>   <p>SEMANAL</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>01h30min</p> </td> <td>   <p>07h30min</p> </td> <td>   <p>336,58</p> </td> <td>   <p>365,16</p> </td> <td>   <p>384,72</p> </td> <td>   <p>404,28</p> </td> </tr> <tr> <td>   <p>04h18min</p> </td> <td>   <p>21h30min</p> </td> <td>   <p>964,84</p> </td> <td>   <p>1.046,76</p> </td> <td>   <p>1.102,83</p> </td> <td>   <p>1.158,91</p> </td> </tr> </tbody> </table>
 
-SEMANAL
-
-01h30min | 07h30min | 336,58 | 365,16 | 384,72 | 404,28 | | 04h18min | 21h30min | 964,84 | 1.046,76 | 1.102,83 | 1.158,91 | | ***Art. 17 revogado pela Lei n° 10.572, de 13/12/2012 (Art. 14)***
+***Art. 17 revogado pela Lei n° 10.572, de 13/12/2012 (Art. 14)***
 
 **Art. 18** - A Gratificação de Incentivo Técnico de Engenharia e Arquitetura - GITEA -, instituída no art. 4º da Lei nº 9.550, de 7 de abril de 2008, destinada à contraprestação remuneratória para o fomento dos serviços desenvolvidos pelos empregados públicos referidos naquele dispositivo no âmbito dos órgãos e das entidades da Administração Direta e Indireta do Poder Executivo, será paga em conformidade com os critérios estabelecidos no regulamento desta Lei, observados os parâmetros de mensuração da Gratificação Individual de Alcance das Metas de Otimização dos Serviços Públicos de Engenharia e Arquitetura - GIAMEA -, instituída no art. 2º do referido diploma legal, observando-se, para tanto, o disposto em seu art. 1º.
 
@@ -517,15 +399,7 @@ IV - possua habilitação legal para o exercício da profissão de Advogado.
 
 “
 
-<table> <tbody> <tr> <td> <p>CARGO PÚBLICO EFETIVO | NÚMERO DE VAGAS</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Técnico Superior de Serviço Público | 53</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Advogado | 2</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO PÚBLICO EFETIVO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>Técnico Superior de Serviço Público</p> </td> <td>   <p>53</p> </td> </tr> <tr> <td>   <p>Advogado</p> </td> <td>   <p>2</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> </tbody> </table>
 
 ”(NR)
 
@@ -563,13 +437,7 @@ FUNDAÇÃO DE PARQUES MUNICIPAIS
 
 CARGOS DE PROVIMENTO EFETIVO
 
-<table> <tbody> <tr> <td> <p>NOME DO CARGO | NÚMERO DE VAGAS</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Advogado | 2</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Técnico de Nível Superior | 29</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>NOME DO CARGO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>Advogado</p> </td> <td>   <p>2</p> </td> </tr> <tr> <td>   <p>Técnico de Nível Superior</p> </td> <td>   <p>29</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> </tbody> </table>
 
 ”(NR)
 
@@ -581,13 +449,7 @@ FUNDAÇÃO MUNICIPAL DE CULTURA
 
 CARGOS DE PROVIMENTO EFETIVO
 
-<table> <tbody> <tr> <td> <p>NOME DO CARGO | NÚMERO DE VAGAS</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Advogado | 3</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Técnico de Nível Superior | 132</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>NOME DO CARGO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>Advogado</p> </td> <td>   <p>3</p> </td> </tr> <tr> <td>   <p>Técnico de Nível Superior</p> </td> <td>   <p>132</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> </tbody> </table>
 
 ”(NR)
 
@@ -615,23 +477,7 @@ CARGOS DE PROVIMENTO EFETIVO
 
 A - EMPREGOS PÚBLICOS EFETIVOS DA SUDECAP / NÚMERO DE VAGAS
 
-<table> <tbody> <tr> <td> <p>EMPREGO PÚBLICO EFETIVO | NÚMERO DE VAGAS</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assistente Administrativo | 96</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Engenheiro | 218</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Arquiteto | 63</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Advogado | 36</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Técnico de Nível Superior | 66</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>TOTAL | 951</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>EMPREGO PÚBLICO EFETIVO</p> </td> <td>   <p>NÚMERO DE VAGAS</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>Assistente Administrativo</p> </td> <td>   <p>96</p> </td> </tr> <tr> <td>   <p>Engenheiro</p> </td> <td>   <p>218</p> </td> </tr> <tr> <td>   <p>Arquiteto</p> </td> <td>   <p>63</p> </td> </tr> <tr> <td>   <p>Advogado</p> </td> <td>   <p>36</p> </td> </tr> <tr> <td>   <p>Técnico de Nível Superior</p> </td> <td>   <p>66</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p>951</p> </td> </tr> </tbody> </table>
 
 ”(NR)
 
@@ -647,53 +493,7 @@ A - EMPREGOS PÚBLICOS EFETIVOS DA SUDECAP / NÚMERO DE VAGAS
 
 QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO E FUNÇÕES PÚBLICAS DE CONFIANÇA DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO E DE CORRELAÇÃO COM OS CARGOS E FUNÇÕES ANTERIORES
 
-CARGO OU FUNÇÃO PÚBLICA PREVISTOS NA LEGISLAÇÃO ANTERIOR | CARGO OU FUNÇÃO PÚBLICA
-
-<table> <tbody> <tr> <td> <p>PREVISTOS NESTA LEI | QUANTIDADE DE VAGAS</p> </td> </tr> </tbody> </table>
-
-(...) | (...) | (...)
-
-<table> <tbody> <tr> <td> <p>GRUPO DE ASSESSORAMENTO</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor II | Assessor II | 104</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor III | Assessor III - C | 40</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor Jurídico II | Assessor Jurídico II | 35</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor Jurídico III | Assessor Jurídico III-A | 2</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor Jurídico III | Assessor Jurídico III-B | 0</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Assessor Jurídico III | Assessor Jurídico III-C | 19</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | Assessor de Contas e Perícia Judicial | 10</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Supervisor de Alimentação Escolar | Supervisor de Alimentação Escolar | 52</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...) | (...)</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>FUNÇÕES GRATIFICADAS</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Gerente de Unidade de Saúde I | Gerente de Unidade de Saúde I | 170</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Gerente de Unidade de Saúde II | Gerente de Unidade de Saúde II | 70</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>Gerente de Unidade de Saúde III | Gerente de Unidade de Saúde III | 40</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | Gerente Adjunto de Unidade de Saúde I | 164</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | Gerente Adjunto de Unidade de Saúde II | 40</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | Gerente Adjunto de Unidade de Saúde III | 25</p> </td> </tr> </tbody> </table>
-
-<table> <tbody> <tr> <td> <p>(...) | (...) | (...)</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>   <p>CARGO OU FUNÇÃO PÚBLICA PREVISTOS NA LEGISLAÇÃO ANTERIOR</p> </td> <td>   <p>CARGO OU FUNÇÃO PÚBLICA</p>   <p>PREVISTOS NESTA LEI</p> </td> <td>   <p>QUANTIDADE DE VAGAS</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p>   <p><br></p> </td> </tr> <tr> <td colspan="3">   <p>GRUPO DE ASSESSORAMENTO</p> </td> </tr> <tr> <td>   <p>Assessor II</p> </td> <td>   <p>Assessor II</p> </td> <td>   <p>104</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>Assessor III</p> </td> <td>   <p>Assessor III - C</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>Assessor Jurídico II</p> </td> <td>   <p>Assessor Jurídico II</p> </td> <td>   <p>35</p> </td> </tr> <tr> <td>   <p>Assessor Jurídico III</p> </td> <td>   <p>Assessor Jurídico III-A</p> </td> <td>   <p>2</p> </td> </tr> <tr> <td>   <p>Assessor Jurídico III</p> </td> <td>   <p>Assessor Jurídico III-B</p> </td> <td>   <p>0</p> </td> </tr> <tr> <td>   <p>Assessor Jurídico III</p> </td> <td>   <p>Assessor Jurídico III-C</p> </td> <td>   <p>19</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>Assessor de Contas e Perícia Judicial</p> </td> <td>   <p>10</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td>   <p>Supervisor de Alimentação Escolar</p> </td> <td>   <p>Supervisor de Alimentação Escolar</p> </td> <td>   <p>52</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> <tr> <td colspan="3">   <p>FUNÇÕES GRATIFICADAS</p> </td> </tr> <tr> <td>   <p>Gerente de Unidade de Saúde I</p> </td> <td>   <p>Gerente de Unidade de Saúde I</p> </td> <td>   <p>170</p> </td> </tr> <tr> <td>   <p>Gerente de Unidade de Saúde II</p> </td> <td>   <p>Gerente de Unidade de Saúde II</p> </td> <td>   <p>70</p> </td> </tr> <tr> <td>   <p>Gerente de Unidade de Saúde III</p> </td> <td>   <p>Gerente de Unidade de Saúde III</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>Gerente Adjunto de Unidade de Saúde I</p> </td> <td>   <p>164</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>Gerente Adjunto de Unidade de Saúde II</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>Gerente Adjunto de Unidade de Saúde III</p> </td> <td>   <p>25</p> </td> </tr> <tr> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> <td>   <p>(...)</p> </td> </tr> </tbody> </table>
 
 ”(NR)
 

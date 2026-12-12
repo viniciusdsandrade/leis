@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9240-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9240/2006"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3aa90a830114"
 sha256_fonte: "b346355a6c187a2de3c1c31daf034904c5405f5128ce5bffb2b06016ed7b2775"
-sha256_texto: "c2f443bd1727246baa2fa782fb49b15c3d774fca9dc8ffe1f2049c93f8b2bb2e"
+sha256_texto: "64542f4033dee670ace201b7ccc9da8e92b76dee18546285ef3f131ebb278242"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -677,7 +677,7 @@ XX - tratar com zelo e urbanidade o cidadão.
 
 ## ANEXO V — TABELA DE VENCIMENTOS-BASE DOS CARGOS DE PROVIMENTO EFETIVO DE PROCURADOR MUNICIPAL DA ÁREA DE ATIVIDADES JURÍDICAS DA PREFEITURA DE BELO HORIZONTE
 
-<table>   <tbody>     <tr>       <td>         <p>CARGO</p>       </td>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="2">   <p>CARGO</p> </td> <td colspan="16">   <p>NÍVEL</p> </td> </tr> <tr> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> <td>   <p>16</p> </td> </tr> <tr> <td>   <p>PROCURADOR MUNICIPAL</p> </td> <td>   <p>14.772,52</p> </td> <td>   <p>15.511,15</p> </td> <td>   <p>16.286,70</p> </td> <td>   <p>17.101,04</p> </td> <td>   <p>17.956,09</p> </td> <td>   <p>18.853,89</p> </td> <td>   <p>19.796,59</p> </td> <td>   <p>20.786,42</p> </td> <td>   <p>21.825,74</p> </td> <td>   <p>22.917,03</p> </td> <td>   <p>24.062,88</p> </td> <td>   <p>25.266,02</p> </td> <td>   <p>26.529,32</p> </td> <td>   <p>27.855,79</p> </td> <td>   <p>29.248,58</p> </td> <td>   <p>30.711,01</p> </td> </tr> </tbody> </table>
 
-1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | PROCURADOR MUNICIPAL | 14.772,52 | 15.511,15 | 16.286,70 | 17.101,04 | 17.956,09 | 18.853,89 | 19.796,59 | 20.786,42 | 21.825,74 | 22.917,03 | 24.062,88 | 25.266,02 | 26.529,32 | 27.855,79 | 29.248,58 | 30.711,01 | | ***Anexo V com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 29 com vigência no art. 124)***
+***Anexo V com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 29 com vigência no art. 124)***
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6205-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6205/1992"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101515e9fb134002b"
 sha256_fonte: "00e0fa2b014bc27a1d912eedd2dd94c11c28f557ef11bedd354f85213c0dd0cd"
-sha256_texto: "a16ba42d0749b66bd368ff2e580779a7951e855ad27d35c39774b9a3da81ddd0"
+sha256_texto: "222f1be8ca57f1d2a2b7052e497646a454a1d8c9b3eeeadd84ba40a85dd55b8d"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -649,67 +649,5 @@ ANEXO V A QUE SE REFERE A LEI N° 6.205
 
 TABELA DE VENCIMENTOS OU SALÁRIOS DOS SERVIDORES DA FISCALIZAÇÃO DE OBRAS, SÁUDE, ATIVIDADES URBANAS E CONTROLE AMBIENTAL
 
-CARGOS | BASE | A | B | C | D | E | F | G | | Inspetor Sanit. Municipal I
-
-Inspetor Munic. de Obras I
-
-Inspetor Munic. De Ativ. Urb. I
-
-Inspetor Mun. De Cont. Amb. I | 288.540,00 | 302.967,00 | 318.115,35 | 334.021,12 | 350.722,17 | 368.258,28 | 386.671,20 | 406.004,76 | | Inspetor Sanit. Municipal II
-
-Inspetor Munic. de Obras II
-
-Inspetor Munic. De Ativ. Urb. II
-
-Inspetor Mun. De Cont. Amb. II | 395.073,00 | 414.826,65 | 435.567,98 | 457.346,38 | 480.213,70 | 504.224,39 | 529.435,61 | 555.907,39 | | Inspetor Sanit. Municipal III
-
-Inspetor Munic. de Obras III
-
-Inspetor Munic. De Ativ. Urb. III
-
-Inspetor Mun. De Cont. Amb. III | 540.938,00 | 567.984,90 | 596.384,15 | 626.203,35 | 657.513,52 | 690.389,20 | 724.908,66 | 761.154,09 | | Inspetor Sanit. Municipal IV
-
-Inspetor Munic. de Obras IV
-
-Inspetor Munic. De Ativ. Urb. IV
-
-Inspetor Mun. De Cont. Amb. IV
-
-Insp. Sanit. Mun. Cl Esp. I
-
-Insp. Mun. Obras Cl Esp. I
-
-Insp. Mun. Ativ. Urb. Cl Esp. I
-
-Insp. Mun. Cont. Amb. Cl Esp. I | 740.658,00 | 777.690,90 | 816.575,45 | 857.404,22 | 900.274,43 | 945.288,15 | 992.552,56 | 1.042.180,18 | | Inspetor Sanit. Municipal V
-
-Inspetor Munic. de Obras V
-
-Inspetor Munic. De Ativ. Urb. V
-
-Inspetor Mun. De Cont. Amb. V
-
-Insp. Sanit. Mun. Cl Esp. II
-
-Insp. Mun. Obras Cl Esp. II
-
-Insp. Mun. Ativ. Urb. Cl Esp. II
-
-Insp. Mun. Cont. Amb. Cl Esp. II | 1.014.117,00 | 1.064.822,85 | 1.118.063,97 | 1.173.967,19 | 1.232.665,55 | 1.294.298,33 | 1.359.013,77 | 1.4426.964,45 | | Inspetor Sanit. Municipal VI
-
-Inspetor Munic. de Obras VI
-
-Inspetor Munic. De Ativ. Urb. VI
-
-Inspetor Mun. De Cont. Amb. VI
-
-Insp. Sanit. Mun. Cl Esp. III
-
-Insp. Mun. Obras Cl Esp. III
-
-Insp. Mun. Ativ. Urb. Cl Esp. III
-
-Insp. Mun. Cont. Amb. Cl Esp. III | 1.388.540,00 | 1.457.967,00 | 1.530.865,35 | 1.607.408.62 | 1.687.779,05 | 1.772.168,00 | 1.860.776,40 | 1.953.815,22 | | VR. DO PONTO UNIT. - REVADIIF
-
-703,82
+<table> <tbody> <tr> <td>   <p>CARGOS</p> </td> <td>   <p>BASE</p> </td> <td>   <p>A</p> </td> <td>   <p>B</p> </td> <td>   <p>C</p> </td> <td>   <p>D</p> </td> <td>   <p>E</p> </td> <td>   <p>F</p> </td> <td>   <p>G</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal I</p>   <p>Inspetor Munic. de Obras I</p>   <p>Inspetor Munic. De Ativ. Urb. I</p>   <p>Inspetor Mun. De Cont. Amb. I</p> </td> <td>   <p>288.540,00</p> </td> <td>   <p>302.967,00</p> </td> <td>   <p>318.115,35</p> </td> <td>   <p>334.021,12</p> </td> <td>   <p>350.722,17</p> </td> <td>   <p>368.258,28</p> </td> <td>   <p>386.671,20</p> </td> <td>   <p>406.004,76</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal II</p>   <p>Inspetor Munic. de Obras II</p>   <p>Inspetor Munic. De Ativ. Urb. II</p>   <p>Inspetor Mun. De Cont. Amb. II</p> </td> <td>   <p>395.073,00</p> </td> <td>   <p>414.826,65</p> </td> <td>   <p>435.567,98</p> </td> <td>   <p>457.346,38</p> </td> <td>   <p>480.213,70</p> </td> <td>   <p>504.224,39</p> </td> <td>   <p>529.435,61</p> </td> <td>   <p>555.907,39</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal III</p>   <p>Inspetor Munic. de Obras III</p>   <p>Inspetor Munic. De Ativ. Urb. III</p>   <p>Inspetor Mun. De Cont. Amb. III</p> </td> <td>   <p>540.938,00</p> </td> <td>   <p>567.984,90</p> </td> <td>   <p>596.384,15</p> </td> <td>   <p>626.203,35</p> </td> <td>   <p>657.513,52</p> </td> <td>   <p>690.389,20</p> </td> <td>   <p>724.908,66</p> </td> <td>   <p>761.154,09</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal IV</p>   <p>Inspetor Munic. de Obras IV</p>   <p>Inspetor Munic. De Ativ. Urb. IV</p>   <p>Inspetor Mun. De Cont. Amb. IV</p>   <p>Insp. Sanit. Mun. Cl Esp. I</p>   <p>Insp. Mun. Obras Cl Esp. I</p>   <p>Insp. Mun. Ativ. Urb. Cl Esp. I</p>   <p>Insp. Mun. Cont. Amb. Cl Esp. I</p> </td> <td>   <p>740.658,00</p> </td> <td>   <p>777.690,90</p> </td> <td>   <p>816.575,45</p> </td> <td>   <p>857.404,22</p> </td> <td>   <p>900.274,43</p> </td> <td>   <p>945.288,15</p> </td> <td>   <p>992.552,56</p> </td> <td>   <p>1.042.180,18</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal V</p>   <p>Inspetor Munic. de Obras V</p>   <p>Inspetor Munic. De Ativ. Urb. V</p>   <p>Inspetor Mun. De Cont. Amb. V</p>   <p>Insp. Sanit. Mun. Cl Esp. II</p>   <p>Insp. Mun. Obras Cl Esp. II</p>   <p>Insp. Mun. Ativ. Urb. Cl Esp. II</p>   <p>Insp. Mun. Cont. Amb. Cl Esp. II</p> </td> <td>   <p>1.014.117,00</p> </td> <td>   <p>1.064.822,85</p> </td> <td>   <p>1.118.063,97</p> </td> <td>   <p>1.173.967,19</p> </td> <td>   <p>1.232.665,55</p> </td> <td>   <p>1.294.298,33</p> </td> <td>   <p>1.359.013,77</p> </td> <td>   <p>1.4426.964,45</p> </td> </tr> <tr> <td>   <p>Inspetor Sanit. Municipal VI</p>   <p>Inspetor Munic. de Obras VI</p>   <p>Inspetor Munic. De Ativ. Urb. VI</p>   <p>Inspetor Mun. De Cont. Amb. VI</p>   <p>Insp. Sanit. Mun. Cl Esp. III</p>   <p>Insp. Mun. Obras Cl Esp. III</p>   <p>Insp. Mun. Ativ. Urb. Cl Esp. III</p>   <p>Insp. Mun. Cont. Amb. Cl Esp. III</p> </td> <td>   <p>1.388.540,00</p> </td> <td>   <p>1.457.967,00</p> </td> <td>   <p>1.530.865,35</p> </td> <td>   <p>1.607.408.62</p> </td> <td>   <p>1.687.779,05</p> </td> <td>   <p>1.772.168,00</p> </td> <td>   <p>1.860.776,40</p> </td> <td>   <p>1.953.815,22</p> </td> </tr> <tr> <td>   <p>VR. DO PONTO UNIT. - REVADIIF</p> </td> <td>   <p>703,82</p> </td> <td colspan="7">   <p><br></p> </td> </tr> </tbody> </table>
 

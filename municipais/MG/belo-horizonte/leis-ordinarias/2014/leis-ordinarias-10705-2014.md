@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10705-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10705/2014"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764335bcfe0143a074dfa50281"
 sha256_fonte: "6b754ba44d0d56cf2db4133c2d2092786afb50fdd7dd347aa6db5067d4a5397a"
-sha256_texto: "01726eb17ccbd979c8c0935c91c221b6d1263cd280f7422ae35cb9b6ed80f649"
+sha256_texto: "1c388a1a5ddcb775155b27be7b6a131749ca90e2a940b2cbc41172ecf5970647"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -85,9 +85,7 @@ II - não poderão ser ocupadas, ressalvadas as edificações destinadas à sua 
 
 **Art. 6º** - As áreas submetidas ao Grau de Proteção 2, conforme delimitação do Anexo Único desta lei, ficam sujeitas aos seguintes parâmetros de parcelamento, ocupação e uso do solo:
 
-<table>   <tbody>     <tr>       <td>         <p> </p>       </td>       <td>         <p>Área mínima dos lotes</p>       </td>       <td>         <p>Coeficiente de Aproveitamento</p>       </td>       <td>         <p>Taxa de Ocupação Máxima</p>       </td>       <td>         <p>Taxa de Permeabilidade Mínima</p>       </td>       <td>         <p>Quota de Terreno por Unidade Habitacional</p>       </td>     </tr>   </tbody> </table>
-
-Básico | Máximo | | | | | Lotes destinados a uso residencial e à implantação de equipamento urbano e comunitário | 1.000 m² | 2,0 | - | 70% | 20% | 25 m² | | Lotes destinados a uso não residencial ou misto | 360 m² | 1,0 | 3,5
+<table> <tbody> <tr> <td rowspan="2">   <p><br></p> </td> <td rowspan="2">   <p>Área mínima dos lotes</p> </td> <td colspan="2">   <p>Coeficiente de Aproveitamento</p> </td> <td rowspan="2">   <p>Taxa de Ocupação Máxima</p> </td> <td rowspan="2">   <p>Taxa de Permeabilidade Mínima</p> </td> <td rowspan="2">   <p>Quota de Terreno por Unidade Habitacional</p> </td> </tr> <tr> <td>   <p>Básico</p> </td> <td>   <p>Máximo</p> </td> </tr> <tr> <td>   <p>Lotes destinados a uso residencial e à implantação de equipamento urbano e comunitário</p> </td> <td>   <p>1.000 m²</p> </td> <td>   <p>2,0</p> </td> <td>   <p>-</p> </td> <td rowspan="2">   <p>70%</p> </td> <td rowspan="2">   <p>20%</p> </td> <td rowspan="2">   <p>25 m²</p> </td> </tr> <tr> <td>   <p>Lotes destinados a uso não residencial ou misto</p> </td> <td>   <p>360 m²</p> </td> <td>   <p>1,0</p> </td> <td>   <p>3,5</p> </td> </tr> </tbody> </table>
 
 **Parágrafo único** - O Coeficiente de Aproveitamento máximo - CAm - previsto no caput deste artigo poderá ser atingido exclusivamente a partir da aplicação da Outorga Onerosa do Direito de Construir - ODC.
 

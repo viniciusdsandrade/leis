@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9725-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9725/2009"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695a58bed0195a8e2396a0009"
 sha256_fonte: "a4577a6aed0be0cddc891ac8174ce40b614e24fa7bdee412599cd115873afacc"
-sha256_texto: "52646d3f0f23ed013824b99757e07ec86a23b6639948e3ab26b9438d56588580"
+sha256_texto: "9347429bfb382f58ab74398fdb766bf2533dad121e7160572917c639f1d8bc5e"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -1367,167 +1367,11 @@ Vistoria - diligência efetuada pelo Poder Público com o objetivo de verificar 
 
 ## ANEXO VII — TABELA DE INFRAÇÕES E PENALIDADES CABÍVEIS
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p>Item</p>       </td>       <td rowspan="2">         <p>Detalhamento da Infração</p>       </td>       <td>         <p>Detalhamento da Penalidade</p>       </td>     </tr>     <tr>       <td>         <p>Multa</p>       </td>       <td>         <p>Embargo</p>       </td>       <td>         <p>Cassação da licença</p>       </td>       <td>         <p>Interdição</p>       </td>       <td>         <p>Demolição</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="3">   <p>Item</p> </td> <td colspan="6" rowspan="2">   <p>Detalhamento da Infração</p> </td> <td colspan="8">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td colspan="3">   <p>Multa</p> </td> <td colspan="2" rowspan="2">   <p>Embargo</p> </td> <td rowspan="2">   <p>Cassação da licença</p> </td> <td rowspan="2">   <p>Interdição</p> </td> <td rowspan="2">   <p>Demolição</p> </td> </tr> <tr> <td>   <p>Descrição</p> </td> <td colspan="2">   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento  notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator (es)</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> </tr> <tr> <td>   <p>01</p> </td> <td>   <p>Lotes e terrenos em condições irregulares de fechamento, conservação, limpeza, drenagem ou roça.</p> </td> <td colspan="2">   <p>Art. 10, <em>caput, e §§ </em>1º ao 10</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>01</p> </td> <td>   <p>Lotes e terrenos em condições irregulares de fechamento.</p> </td> <td colspan="2">   <p>Art. 10, caput, e §§ 1º ao 9º</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td colspan="15">   <p><strong><em>Item 1 do Anexo VII com redação dada pela Lei nº 10.534, de 10/9/2012 (Art. 77)</em></strong></p> </td> </tr> <tr> <td>   <p>02</p> </td> <td>   <p>Executar obra não licenciada ou sem acompanhamento de RT.</p> </td> <td colspan="2">   <p>Art. 8º, II</p>   <p>Art. 11, § 2º</p>   <p><br></p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>G</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Na primeira reincidência</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>03</p> </td> <td>   <p>Não apresentar laudo referente às condições de risco e estabilidade do imóvel</p> </td> <td colspan="2">   <p>Art. 8º, V</p> </td> <td>   <p>NP</p> </td> <td>   <p>1 a 3</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Na hipótese de descumprimento do prazo da notificação</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>04</p> </td> <td>   <p>Execução de qualquer das intervenções previstas no art. 12, em imóvel tombado ou de interesse de preservação, sem licença.</p> </td> <td colspan="2">   <p>Art. 12,</p>   <p>§ 1º</p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Imediato</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>05</p> </td> <td>   <p>Deixar de recompor os danos no logradouro público ou em terreno vizinho, devido a modificações nas condições naturais do terreno.</p> </td> <td colspan="2">   <p>Art. 30, parágrafo único</p> </td> <td>   <p>NP</p> </td> <td>   <p>7</p> </td> <td>   <p>RT ou Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>06</p> </td> <td>   <p>Elemento da estrutura fora dos limites do lote ou terreno</p> </td> <td colspan="2">   <p>Art. 39</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>RT ou Proprietário</p> </td> <td>   <p>Por divisa ou alinhamento invadido</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>Imediato</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>07</p> </td> <td>   <p>Fachadas, paredes aparentes edificadas, marquises e saliências não acabadas.</p> </td> <td colspan="2">   <p>Arts. 41, 42  e 43</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>08</p> </td> <td>   <p>Fachadas, paredes aparentes edificadas, marquises e saliências em desacordo com as normas ou em mau estado de conservação.</p> </td> <td colspan="2">   <p>Arts. 41, 42  e 43</p> </td> <td>   <p>NP</p> </td> <td>   <p>15</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>M</p> </td> <td>   <p>15</p> </td> <td colspan="2">   <p>---</p> </td> <td>   <p>---</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>09</p> </td> <td>   <p>Coberturas executadas de modo a despejar águas em terrenos vizinhos ou logradouros públicos</p> </td> <td colspan="2">   <p>Art. 40</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>10</p> </td> <td>   <p>Ausência de tratamento das estruturas, comprometendo a paisagem urbana</p> </td> <td colspan="2">   <p>Art. 45</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td rowspan="3">   <p>Item</p> </td> <td colspan="6" rowspan="2">   <p>Detalhamento da Infração</p> </td> <td colspan="8">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td colspan="3">   <p>Multa</p> </td> <td colspan="2">   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>Descrição</p> </td> <td colspan="2">   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento  notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> <td colspan="2">   <p>Embargo</p> </td> <td>   <p>Cassação da licença</p> </td> <td>   <p>Interdição</p> </td> <td>   <p>Demolição</p> </td> </tr> <tr> <td rowspan="2">   <p>11</p> </td> <td rowspan="2">   <p>Prestação de informações inverídicas ao Executivo</p> </td> <td colspan="2">   <p>Art. 6º, inciso I</p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>RT</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>GR</p> </td> <td rowspan="2">   <p>--</p> </td> <td colspan="2" rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>--</p> </td> </tr> <tr> <td colspan="2">   <p>Art. 8<sup>o</sup>, inciso I</p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>Proprietário</p> </td> </tr> <tr> <td rowspan="2">   <p>12</p> </td> <td rowspan="2">   <p>Não adoção de medidas de segurança na obra</p> </td> <td colspan="2">   <p>Art. 6<sup>o</sup>, inciso IV</p>   <p>Art. 28</p> </td> <td>   <p>NP</p> </td> <td>   <p>1 a 7</p> </td> <td>   <p>RT</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>GR</p> </td> <td rowspan="2">   <p>1</p> </td> <td colspan="2" rowspan="2">   <p>Na primeira reincidência</p> </td> <td rowspan="2">   <p>Sim</p> </td> <td rowspan="2">   <p>Sim</p> </td> <td rowspan="2">   <p>Sim</p> </td> </tr> <tr> <td colspan="2">   <p>Art.8<sup>o</sup>, inciso III</p>   <p>Art. 30, I</p> </td> <td>   <p>NP</p> </td> <td>   <p>1 a 7</p> </td> <td>   <p>Proprietário</p> </td> </tr> <tr> <td>   <p>13</p> </td> <td>   <p>Ocupar, habitar ou utilizar edificação residencial sem Certidão de Baixa de Construção</p> </td> <td colspan="2">   <p>Art. 31</p> </td> <td>   <p>NP</p> </td> <td>   <p>180</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>M</p> </td> <td>   <p>180</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>14</p> </td> <td>   <p>Ocupar ou utilizar edificação não residencial sem Certidão de Baixa de Construção</p> </td> <td colspan="2">   <p>Art.  31</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>15</p> </td> <td>   <p>Caixa de captação fora dos padrões</p> </td> <td colspan="2">   <p>Art. 71</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>RT ou Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>M</p> </td> <td>   <p>30</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>16</p> </td> <td>   <p>Permitir a execução de obra ou de demolição de edificação sem acompanhamento de RT</p> </td> <td colspan="2">   <p>Art. 8<sup>o</sup>, inciso II</p>   <p>Art. 22</p>   <p>Art. 30, III</p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Imediato</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>17</p> </td> <td>   <p>Impedir a vistoria e fiscalização da obra</p> </td> <td colspan="2">   <p>Art. 8<sup>o</sup>, inciso IV</p> </td> <td>   <p>NP</p> </td> <td>   <p>1</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>G</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Na hipótese de descumprimento do prazo da notificação</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p><strong>--</strong></p> </td> </tr> <tr> <td rowspan="2">   <p>18</p> </td> <td rowspan="2">   <p>Permitir a execução de obra ou intervenção sem licença ou alvará de construção válido.</p> </td> <td colspan="2" rowspan="2">   <p>Art. 11, § 1º, incisos I a V</p>   <p>Art. 18, <em>caput</em></p>   <p><br></p> </td> <td rowspan="2">   <p>NA</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>Proprietário</p> </td> <td>   <p>Serviço em andamento</p> </td> <td>   <p>G</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Imediato</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>Serviço concluído</p> </td> <td>   <p>G</p> </td> <td>   <p>--</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td rowspan="2">   <p>19</p> </td> <td rowspan="2">   <p>Executar obra sem licença ou alvará de construção válido</p> </td> <td colspan="2" rowspan="2">   <p>Art. 6º, II</p>   <p>Art. 11, § 1º, incisos I a V</p>   <p>Art. 18, <em>caput</em></p> </td> <td rowspan="2">   <p>NA</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>RT</p> </td> <td>   <p>Serviço em andamento</p> </td> <td>   <p>G</p> </td> <td>   <p>1</p> </td> <td colspan="2">   <p>Imediato</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>Serviço concluído</p> </td> <td>   <p>G</p> </td> <td>   <p>--</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>20</p> </td> <td>   <p>Canteiro de obra sem placa de identificação ou com placa de identificação incorreta</p> </td> <td colspan="2">   <p>Art. 24</p> </td> <td>   <p>NP</p> </td> <td>   <p>3</p> </td> <td>   <p>RT ou proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>L</p> </td> <td>   <p>3</p> </td> <td colspan="2">   <p>Na hipótese de descumprimento do prazo da notificação</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>21</p> </td> <td>   <p>Canteiro de obra sem cópia do projeto aprovado ou sem cópia do alvará de construção.</p> </td> <td colspan="2">   <p>Art. 25</p> </td> <td>   <p>NP</p> </td> <td>   <p>3</p> </td> <td>   <p>RT</p> </td> <td>   <p>--</p> </td> <td>   <p>L</p> </td> <td>   <p>3</p> </td> <td colspan="2">   <p>Na hipótese de descumprimento do prazo da notificação</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td rowspan="3">   <p>Item</p> </td> <td colspan="6" rowspan="2">   <p>Detalhamento da Infração</p> </td> <td colspan="8">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td colspan="3">   <p>Multa</p> </td> <td rowspan="2">   <p>Embargo</p> </td> <td colspan="2" rowspan="2">   <p>Cassação da licença</p> </td> <td rowspan="2">   <p>Interdição</p> </td> <td rowspan="2">   <p>Demolição</p> </td> </tr> <tr> <td>   <p>Descrição</p> </td> <td colspan="2">   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento  notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator (es)</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> </tr> <tr> <td>   <p>22</p> </td> <td>   <p>Obra paralisada oferecendo risco à segurança da população</p> </td> <td colspan="2">   <p>Art. 36</p> </td> <td>   <p>NP</p> </td> <td>   <p>1 a 7</p> </td> <td>   <p><br></p>   <p>RT ou proprietário, no caso de obra sem RT</p>   <p><br></p> </td> <td>   <p>--</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>--</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td rowspan="2">   <p>23</p> </td> <td rowspan="2">   <p>Obra ou edificação em situação de risco, com perigo para o público ou trabalhador</p> </td> <td colspan="2" rowspan="2">   <p>Art. 6<sup>o</sup>, inciso V</p>   <p>Art. 8º, III</p>   <p><br></p> </td> <td rowspan="2">   <p>NA</p> </td> <td rowspan="2">   <p>--</p> </td> <td rowspan="2">   <p>RT ou proprietário</p> </td> <td>   <p>Obra em andamento</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>Imediato</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>Edificação concluída</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>--</p> </td> <td colspan="2">   <p>--</p> </td> <td>   <p>Imediata</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td>   <p>24</p> </td> <td>   <p>Movimentação de terra (aterro, desaterro e terraplanagem) sem licença</p> </td> <td colspan="2">   <p>Art. 8º, II</p>   <p>Art. 11, § 1º, IV</p>   <p>Art. 29</p>   <p><br></p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>RT ou proprietário</p>   <p><br></p> </td> <td>   <p>Multa acrescida de seu valor base a cada porção de área de terreno movimentado, múltipla de 400m²</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>Imediato</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>--</p> </td> </tr> <tr> <td>   <p>25</p> </td> <td>   <p>Desrespeito ao auto do embargo ou ao auto de interdição</p> </td> <td colspan="2">   <p>Art. 77, § 2<sup>o</sup></p>   <p>Art. 79, § 1<sup>o</sup></p>   <p><br></p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>RT ou proprietário, no caso de obra sem RT</p> </td> <td>   <p><br></p>   <p><br></p>   <p>--</p>   <p><br></p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>--</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td rowspan="3">   <p>26</p> </td> <td rowspan="3">   <p><br></p>   <p>Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente</p> </td> <td colspan="2">   <p>Art. 49</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td rowspan="3">   <p>RT ou proprietário, no caso de obra sem RT</p> </td> <td>   <p>--</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td>   <p>Na primeira reincidência</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td colspan="2">   <p>Art. 78, inciso II</p> </td> <td>   <p>NA</p> </td> <td>   <p>--</p> </td> <td>   <p>Desvirtuamento da licença concedida</p> </td> <td>   <p>GR</p> </td> <td>   <p>1</p> </td> <td>   <p>Imediato</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td colspan="2">   <p>Art. 42, §§ 1º a 3º</p> </td> <td>   <p>NP</p> </td> <td>   <p>15</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>M</p> </td> <td>   <p>15</p> </td> <td>   <p>Na primeira reincidência</p> </td> <td colspan="2">   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> </tr> <tr> <td rowspan="3">   <p>Item</p> </td> <td colspan="6" rowspan="2">   <p>Detalhamento da Infração</p> </td> <td colspan="8">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td colspan="3">   <p>Multa</p> </td> <td rowspan="2">   <p>Embargo</p> </td> <td colspan="2" rowspan="2">   <p>Cassação da licença</p> </td> <td rowspan="2">   <p>Interdição</p> </td> <td rowspan="2">   <p>Demolição</p> </td> </tr> <tr> <td colspan="2">   <p>Descrição</p> </td> <td>   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento  notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator (es)</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> </tr> <tr> <td rowspan="8">   <p>26</p> </td> <td colspan="2" rowspan="8">   <p>Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente</p> </td> <td>   <p>Art. 42, § 4º</p> </td> <td>   <p>NP</p> </td> <td>   <p>15</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>--</p> </td> <td>   <p>L</p> </td> <td>   <p>15</p> </td> <td>   <p>-</p> </td> <td colspan="2">   <p>-</p> </td> <td>   <p>-</p> </td> <td>   <p>-</p> </td> </tr> <tr> <td>   <p>Art. 43</p> </td> <td>   <p>NP</p> </td> <td>   <p>15</p> </td> <td rowspan="7">   <p>RT ou proprietário, no caso de obra sem RT</p> </td> <td>   <p>--</p> </td> <td>   <p>GR</p> </td> <td>   <p>15</p> </td> <td rowspan="7">   <p>Na primeira reincidência</p> </td> <td colspan="2" rowspan="7">   <p>Sim</p> </td> <td rowspan="7">   <p>Sim</p> </td> <td rowspan="7">   <p>Sim</p> </td> </tr> <tr> <td rowspan="4">   <p>Art. 46, Anexos II a V</p>   <p>Art. 52, Anexo V</p>   <p>Art. 55, parágrafo único</p>   <p>Anexos III e V</p>   <p>Art. 60, Anexos III e V</p>   <p><br></p> </td> <td rowspan="4">   <p>NP</p> </td> <td rowspan="4">   <p>30</p> </td> <td>   <p>Desrespeito de, no máximo, 4 de quaisquer das medidas estabelecidas nos Anexos, limitado à diferença de 10% de cada medida</p> </td> <td>   <p>L</p> </td> <td rowspan="4">   <p>30</p> </td> </tr> <tr> <td>   <p>Desrespeito a mais de 4 de quaisquer das medidas estabelecidas nos Anexos, limitado à diferença de 10% de cada medida</p> </td> <td>   <p>M</p> </td> </tr> <tr> <td>   <p>Desrespeito de, no máximo, 4 de quaisquer das medidas estabelecidas nos Anexos, com diferença superior a 10% em qualquer uma delas</p> </td> <td>   <p>G</p> </td> </tr> <tr> <td>   <p>Desrespeito a mais de 4 de quaisquer das medidas estabelecidas nos Anexos, com diferença superior a 10% em qualquer uma delas</p> </td> <td>   <p>GR</p> </td> </tr> <tr> <td>   <p>Art. 46, Anexo VI</p>   <p>Art. 51, Anexo VI</p>   <p>Art. 52, Anexo VI</p>   <p>Art. 55, parágrafo único, Anexo VI</p>   <p>Art. 60, Anexo VI</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Para cada medida do Anexo VI descumprida</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> </tr> <tr> <td>   <p>Art. 48, incisos I a IV</p>   <p><br></p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>M</p> </td> <td>   <p>30</p> </td> </tr> </tbody> </table>
 
-Descrição | Dispositivo Infringido/
+<table> <tbody> <tr> <td rowspan="3">   <p>Item</p> </td> <td colspan="5" rowspan="2">   <p>Detalhamento da Infração</p> </td> <td colspan="7">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td colspan="3">   <p>Multa</p> </td> <td rowspan="2">   <p>Embargo</p> </td> <td rowspan="2">   <p>Cassação da licença</p> </td> <td rowspan="2">   <p>Interdição</p> </td> <td rowspan="2">   <p>Demolição</p> </td> </tr> <tr> <td>   <p>Descrição</p> </td> <td>   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento  notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator (es)</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> </tr> <tr> <td rowspan="8">   <p>26</p> </td> <td rowspan="8">   <p>Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente</p> </td> <td>   <p>Art. 50, §§ 2º a  5º</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td rowspan="8">   <p>RT ou proprietário, no caso de obra sem RT</p> </td> <td>   <p>Por unidade que infringir o dispositivo</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> <td rowspan="8">   <p>Na primeira reincidência</p> </td> <td rowspan="8">   <p>Sim</p> </td> <td rowspan="8">   <p>Sim</p> </td> <td rowspan="8">   <p>Sim</p> </td> </tr> <tr> <td rowspan="4">   <p>Art. 63,<em> caput</em>, §§ 1º e 2º</p>   <p>Art. 64,<em> caput</em>, parágrafo único</p>   <p>Art. 65,<em> caput</em>, incisos I e II</p> </td> <td rowspan="4">   <p>NP</p> </td> <td rowspan="4">   <p>30</p> </td> <td rowspan="3">   <p>Desrespeito do valor de quaisquer dos parâmetros, limitado a até 10% de seu valor</p> </td> <td rowspan="3">   <p>G</p> </td> <td rowspan="4">   <p>30</p> </td> </tr> <tr> </tr> <tr> </tr> <tr> <td>   <p>Desrespeito do valor de quaisquer dos parâmetros, superior a 10% de seu valor</p> </td> <td>   <p>GR</p> </td> </tr> <tr> <td>   <p>Art. 56, <em>caput</em>, § 2º</p>   <p><br></p>   <p>Art. 57, incisos I a IV, parágrafo único</p>   <p><br></p>   <p>Art. 59</p>   <p><br></p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>G</p> </td> <td>   <p>30</p> </td> </tr> <tr> <td>   <p><br></p>   <p>Art. 53, parágrafo único</p>   <p>Art. 61, incisos I a III</p> </td> <td rowspan="2">   <p>NP</p> </td> <td rowspan="2">   <p>30</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td rowspan="2">   <p>G</p> </td> <td rowspan="2">   <p>30</p> </td> </tr> <tr> <td>   <p>Art. 53, <em>caput</em></p> </td> <td>   <p>Por pavimento</p> </td> </tr> </tbody> </table>
 
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator (es) | Detalhamento | Grau | Periodicidade de aplicação
-
-<table>   <tbody>     <tr>       <td>         <p>(dias) |  |  |  |  |  | 01 | Lotes e terrenos em condições irregulares de fechamento, conservação, limpeza, drenagem ou roça. | Art. 10, <em>caput, e §§ </em>1º ao 10 | NP | 30 | Proprietário | Por dispositivo infringido | L | 30 | -- | -- | -- | -- |  | 01 | Lotes e terrenos em condições irregulares de fechamento. | Art. 10, caput, e §§ 1º ao 9º | NP | 30 | Proprietário | Por dispositivo infringido | L | 30 | -- | -- | -- | -- |  | <strong><em>Item 1 do Anexo VII com redação dada pela Lei nº 10.534, de 10/9/2012 (Art. 77)</em></strong></p>       </td>     </tr>   </tbody> </table>
-
-02 | Executar obra não licenciada ou sem acompanhamento de RT. | Art. 8º, II
-
-Art. 11, § 2º
-
-NA | -- | Proprietário | Por dispositivo infringido | G | 1 | Na primeira reincidência | Sim | Sim | Sim | | 03 | Não apresentar laudo referente às condições de risco e estabilidade do imóvel | Art. 8º, V | NP | 1 a 3 | Proprietário | -- | GR | 1 | Na hipótese de descumprimento do prazo da notificação | Sim | Sim | Sim | | 04 | Execução de qualquer das intervenções previstas no art. 12, em imóvel tombado ou de interesse de preservação, sem licença. | Art. 12,
-
-**§ 1º** | NA | -- | Proprietário | -- | GR | 1 | Imediato | -- | Sim | -- | | 05 | Deixar de recompor os danos no logradouro público ou em terreno vizinho, devido a modificações nas condições naturais do terreno. | Art. 30, parágrafo único | NP | 7 | RT ou Proprietário | -- | GR | 1 | -- | -- | -- | -- | | 06 | Elemento da estrutura fora dos limites do lote ou terreno | Art. 39 | NP | 30 | RT ou Proprietário | Por divisa ou alinhamento invadido | G | 30 | Imediato | Sim | Sim | Sim | | 07 | Fachadas, paredes aparentes edificadas, marquises e saliências não acabadas. | Arts. 41, 42 e 43 | NP | 30 | Proprietário | Por dispositivo infringido | L | 30 | -- | -- | -- | -- | | 08 | Fachadas, paredes aparentes edificadas, marquises e saliências em desacordo com as normas ou em mau estado de conservação. | Arts. 41, 42 e 43 | NP | 15 | Proprietário | Por dispositivo infringido | M | 15 | --- | --- | Sim | Sim | | 09 | Coberturas executadas de modo a despejar águas em terrenos vizinhos ou logradouros públicos | Art. 40 | NP | 30 | Proprietário | -- | L | 30 | -- | -- | -- | Sim | | 10 | Ausência de tratamento das estruturas, comprometendo a paisagem urbana | Art. 45 | NP | 30 | Proprietário | -- | G | 30 | -- | -- | -- | -- | | Item
-
-Detalhamento da Infração
-
-Detalhamento da Penalidade
-
-Multa
-
-Descrição | Dispositivo Infringido/
-
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator | Detalhamento | Grau | Periodicidade de aplicação
-
-(dias) | Embargo | Cassação da licença | Interdição | Demolição | | 11 | Prestação de informações inverídicas ao Executivo | Art. 6º, inciso I | NA | -- | RT | -- | GR | -- | -- | -- | -- | -- | | | | Art. 8o, inciso I | NA | -- | Proprietário | | | | | | | | | 12 | Não adoção de medidas de segurança na obra | Art. 6o, inciso IV
-
-**Art. 28** | NP | 1 a 7 | RT | -- | GR | 1 | Na primeira reincidência | Sim | Sim | Sim | | | | Art.8o, inciso III
-
-Art. 30, I | NP | 1 a 7 | Proprietário | | | | | | | | | 13 | Ocupar, habitar ou utilizar edificação residencial sem Certidão de Baixa de Construção | Art. 31 | NP | 180 | Proprietário | -- | M | 180 | -- | -- | Sim | Sim | | 14 | Ocupar ou utilizar edificação não residencial sem Certidão de Baixa de Construção | Art. 31 | NP | 30 | Proprietário | -- | G | 30 | -- | -- | Sim | Sim | | 15 | Caixa de captação fora dos padrões | Art. 71 | NP | 30 | RT ou Proprietário | -- | M | 30 | -- | -- | -- | Sim | | 16 | Permitir a execução de obra ou de demolição de edificação sem acompanhamento de RT | Art. 8o, inciso II
-
-Art. 22
-
-Art. 30, III | NA | -- | Proprietário | Por dispositivo infringido | GR | 1 | Imediato | Sim | Sim | Sim | | 17 | Impedir a vistoria e fiscalização da obra | Art. 8o, inciso IV | NP | 1 | Proprietário | -- | G | 1 | Na hipótese de descumprimento do prazo da notificação | Sim | Sim | -- | | 18 | Permitir a execução de obra ou intervenção sem licença ou alvará de construção válido. | Art. 11, § 1º, incisos I a V
-
-Art. 18, *caput*
-
-NA | -- | Proprietário | Serviço em andamento | G | 1 | Imediato | -- | Sim | Sim | | | | | | | | Serviço concluído | G | -- | -- | -- | Sim | Sim | | 19 | Executar obra sem licença ou alvará de construção válido | Art. 6º, II
-
-Art. 11, § 1º, incisos I a V
-
-Art. 18, *caput* | NA | -- | RT | Serviço em andamento | G | 1 | Imediato | -- | -- | -- | | | | | | | | Serviço concluído | G | -- | -- | -- | -- | -- | | 20 | Canteiro de obra sem placa de identificação ou com placa de identificação incorreta | Art. 24 | NP | 3 | RT ou proprietário | -- | L | 3 | Na hipótese de descumprimento do prazo da notificação | Sim | Sim | -- | | 21 | Canteiro de obra sem cópia do projeto aprovado ou sem cópia do alvará de construção. | Art. 25 | NP | 3 | RT | -- | L | 3 | Na hipótese de descumprimento do prazo da notificação | Sim | Sim | -- | | Item
-
-Detalhamento da Infração
-
-Detalhamento da Penalidade
-
-Multa
-
-Embargo
-
-Cassação da licença
-
-Interdição
-
-Demolição
-
-Descrição | Dispositivo Infringido/
-
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator (es) | Detalhamento | Grau | Periodicidade de aplicação
-
-(dias) | | | | | | 22 | Obra paralisada oferecendo risco à segurança da população | Art. 36 | NP | 1 a 7
-
-RT ou proprietário, no caso de obra sem RT
-
--- | GR | 1 | -- | -- | -- | Sim | | 23 | Obra ou edificação em situação de risco, com perigo para o público ou trabalhador | Art. 6o, inciso V
-
-Art. 8º, III
-
-NA | -- | RT ou proprietário | Obra em andamento | GR | 1 | Imediato | Sim | Sim | Sim | | | | | | | | Edificação concluída | GR | 1 | -- | -- | Imediata | Sim | | 24 | Movimentação de terra (aterro, desaterro e terraplanagem) sem licença | Art. 8º, II
-
-Art. 11, § 1º, IV
-
-Art. 29
-
-NA | -- | RT ou proprietário
-
-Multa acrescida de seu valor base a cada porção de área de terreno movimentado, múltipla de 400m² | GR | 1 | Imediato | Sim | Sim | -- | | 25 | Desrespeito ao auto do embargo ou ao auto de interdição | Art. 77, § 2o
-
-Art. 79, § 1o
-
-NA | -- | RT ou proprietário, no caso de obra sem RT
-
---
-
-GR | 1 | -- | Sim | Sim | Sim | | 26
-
-Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente | Art. 49 | NP | 30 | RT ou proprietário, no caso de obra sem RT | -- | L | 30 | Na primeira reincidência | Sim | Sim | Sim | | | | Art. 78, inciso II | NA | -- | | Desvirtuamento da licença concedida | GR | 1 | Imediato | Sim | Sim | Sim | | | | Art. 42, §§ 1º a 3º | NP | 15 | | Por dispositivo infringido | M | 15 | Na primeira reincidência | Sim | Sim | Sim | | Item
-
-Detalhamento da Infração
-
-Detalhamento da Penalidade
-
-Multa
-
-Embargo
-
-Cassação da licença
-
-Interdição
-
-Demolição
-
-Descrição | Dispositivo Infringido/
-
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator (es) | Detalhamento | Grau | Periodicidade de aplicação
-
-(dias) | | | | | | 26 | Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente | Art. 42, § 4º | NP | 15 | Proprietário | -- | L | 15 | - | - | - | - | | | | Art. 43 | NP | 15 | RT ou proprietário, no caso de obra sem RT | -- | GR | 15 | Na primeira reincidência | Sim | Sim | Sim | | | | Art. 46, Anexos II a V
-
-Art. 52, Anexo V
-
-Art. 55, parágrafo único
-
-Anexos III e V
-
-Art. 60, Anexos III e V
-
-NP | 30 | | Desrespeito de, no máximo, 4 de quaisquer das medidas estabelecidas nos Anexos, limitado à diferença de 10% de cada medida | L | 30 | | | | | | | | | | | | Desrespeito a mais de 4 de quaisquer das medidas estabelecidas nos Anexos, limitado à diferença de 10% de cada medida | M | | | | | | | | | | | | | Desrespeito de, no máximo, 4 de quaisquer das medidas estabelecidas nos Anexos, com diferença superior a 10% em qualquer uma delas | G | | | | | | | | | | | | | Desrespeito a mais de 4 de quaisquer das medidas estabelecidas nos Anexos, com diferença superior a 10% em qualquer uma delas | GR | | | | | | | | | Art. 46, Anexo VI
-
-Art. 51, Anexo VI
-
-Art. 52, Anexo VI
-
-Art. 55, parágrafo único, Anexo VI
-
-Art. 60, Anexo VI | NP | 30 | | Para cada medida do Anexo VI descumprida | G | 30 | | | | | | | | Art. 48, incisos I a IV
-
-NP | 30 | | Por dispositivo infringido | M | 30
-
-<table> <tbody> <tr> <td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Detalhamento da Infração</p> </td> <td> <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td> <p>Multa</p> </td> <td> <p>Embargo</p> </td> <td> <p>Cassação da licença</p> </td> <td> <p>Interdição</p> </td> <td> <p>Demolição</p> </td> </tr> </tbody> </table>
-
-Descrição | Dispositivo Infringido/
-
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator (es) | Detalhamento | Grau | Periodicidade de aplicação
-
-(dias) | | | | | | 26 | Execução de obra em desacordo com o projeto aprovado e/ou com a legislação vigente | Art. 50, §§ 2º a 5º | NP | 30 | RT ou proprietário, no caso de obra sem RT | Por unidade que infringir o dispositivo | G | 30 | Na primeira reincidência | Sim | Sim | Sim | | | | Art. 63, *caput*, §§ 1º e 2º
-
-Art. 64, *caput*, parágrafo único
-
-Art. 65, *caput*, incisos I e II | NP | 30 | | Desrespeito do valor de quaisquer dos parâmetros, limitado a até 10% de seu valor | G | 30 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | Desrespeito do valor de quaisquer dos parâmetros, superior a 10% de seu valor | GR | | | | | | | | | Art. 56, *caput*, § 2º
-
-Art. 57, incisos I a IV, parágrafo único
-
-Art. 59
-
-NP | 30 | | Por dispositivo infringido | G | 30
-
-Art. 53, parágrafo único
-
-Art. 61, incisos I a III | NP | 30 | | Por dispositivo infringido | G | 30 | | | | | | | | Art. 53, *caput* | | | | Por pavimento | | | | | | | | Notas:
+Notas:
 
 NA: Notificação Acessória; NP: Notificação Prévia.
 

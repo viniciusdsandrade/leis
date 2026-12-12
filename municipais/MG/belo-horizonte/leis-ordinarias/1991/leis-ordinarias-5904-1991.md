@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5904-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5904/1991"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765d42518f015da299ada80106"
 sha256_fonte: "1afa50cfff99e2b46869abab973de82b280509ff99b2f4534587f241358e9ebf"
-sha256_texto: "935552c4852be7a09037cd738e940613bcdb939e18fd149ce12199aa1a6d1345"
+sha256_texto: "ff627c32713739eadc850f2036bb3ca612970b428d60801cddfbbbaa0a9cebe0"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -249,117 +249,7 @@ FUNDAÇÃO ZOO-BOTÂNICA DE BELO HORIZONTE
 
 CARGOS/EMPREGOS EFETIVOS
 
-<table>   <tbody>     <tr>       <td>         <p>DENOMINAÇÃO | Nº DE CARGOS | N° DE EMPREGOS</p>       </td>     </tr>   </tbody> </table>
-
-Ajudante Serviço Público
-
-Auxiliar de Administração
-
-Auxiliar Serv. Administ.
-
-Oficial Serv. Público I
-
-Oficial Serv. Público II
-
-Motorista
-
-Tratador de Animais
-
-Agente de Administração I
-
-Agente de Administração II
-
-Agente de Administração III
-
-\*Téc. Nível Médio I
-
-Téc. Nível Médio II
-
-Téc. Nível Médio III
-
-\*\*Téc. Sup. Serv. Público I
-
-Téc. Sup. Serv. Público II
-
-Téc. Sup. Serv. Público III
-
-Jardineiro
-
-***Cargo acrescentado pela Lei nº 6278, de 7/12/1992 (Art. 3º)***
-
-Porteiro-Bilheteiro
-
-***Cargo acrescentado pela Lei nº 6278, de 7/12/1992 (Art. 3º)***
-
---
-
---
-
-01
-
---
-
-01
-
-05
-
---
-
-18
-
-05
-
-03
-
-02
-
-01
-
-01
-
-18
-
-09
-
-04
-
--
-
-\- | 65
-
-01
-
-18
-
-21
-
-04
-
---
-
-29
-
-03
-
-01
-
-03
-
---
-
---
-
---
-
---
-
---
-
---
-
-08
-
-<table>   <tbody>     <tr>       <td>         <p>04</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p>DENOMINAÇÃO</p> </td> <td>   <p>Nº DE CARGOS</p> </td> <td>   <p>N° DE EMPREGOS</p> </td> </tr> <tr> <td>   <p>Ajudante Serviço Público</p>   <p>Auxiliar de Administração</p>   <p>Auxiliar Serv. Administ.</p>   <p>Oficial Serv. Público I</p>   <p>Oficial Serv. Público II</p>   <p>Motorista</p>   <p>Tratador de Animais</p>   <p>Agente de Administração I</p>   <p>Agente de Administração II</p>   <p>Agente de Administração III</p>   <p>*Téc. Nível Médio I</p>   <p>Téc. Nível Médio II</p>   <p>Téc. Nível Médio III</p>   <p>**Téc. Sup. Serv. Público I</p>   <p>Téc. Sup. Serv. Público II</p>   <p>Téc. Sup. Serv. Público III</p>   <p>Jardineiro</p>   <p><strong><em>Cargo acrescentado pela Lei nº 6278, de 7/12/1992 (Art. 3º)</em></strong></p>   <p>Porteiro-Bilheteiro</p>   <p><strong><em>Cargo acrescentado pela Lei nº 6278, de 7/12/1992 (Art. 3º)</em></strong></p>   <p><br></p> </td> <td>   <p>--</p>   <p>--</p>   <p>01</p>   <p>--</p>   <p>01</p>   <p>05</p>   <p>--</p>   <p>18</p>   <p>05</p>   <p>03</p>   <p>02</p>   <p>01</p>   <p>01</p>   <p>18</p>   <p>09</p>   <p>04</p>   <p>-</p>   <p><br></p>   <p><br></p>   <p>-</p> </td> <td>   <p>65</p>   <p>01</p>   <p>18</p>   <p>21</p>   <p>04</p>   <p>--</p>   <p>29</p>   <p>03</p>   <p>01</p>   <p>03</p>   <p>--</p>   <p>--</p>   <p>--</p>   <p>--</p>   <p>--</p>   <p>--</p>   <p>08</p>   <p><br></p>   <p><br></p>   <p>04</p> </td> </tr> </tbody> </table>
 
 <table>   <tbody>     <tr>       <td>         <p>DENOMINAÇÃO</p>       </td>       <td>         <p>Nº DE VAGAS</p>       </td>     </tr>     <tr>       <td>         <p>Técnico  Nível Médio I </p>       </td>       <td>         <p>4</p>       </td>     </tr>     <tr>       <td>         <p>Técnico Superior de Serviço Público I</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>Porteiro-Bilheteiro </p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>Tratador de Animais </p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>Jardineiro </p>       </td>       <td>         <p>3</p>       </td>     </tr>   </tbody> </table>
 

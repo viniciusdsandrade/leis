@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10523-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10523/2012"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e4901942cc9bc9001c8"
 sha256_fonte: "e9660fff6caec420ae390a890031fd5d2a04e717fe799fb6d9cd5472d06ad2de"
-sha256_texto: "cdf61d6ab3871ae36e6762c77a7a7c4841069cbb4bba7ca02c50f1e7bc5385ad"
+sha256_texto: "4c91e6bbcd70a555178e04d086c8cc3f4929e4aa324a701fef63799a0395136e"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -99,9 +99,7 @@ II - 180 (cento e oitenta) para as escolas municipais de educação infantil - E
 
 **Art. 2º** - O ocupante da função pública de Gestor Administrativo e Financeiro Escolar fará jus à Gratificação de Dedicação Exclusiva, cujos valores irão variar conforme a segmentação do estabelecimento de ensino a que se vincular, prevista no art. 3º da Lei nº 9.232, de 24 de julho de 2006, da seguinte forma:
 
-<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>DATA DE PUBLICAÇÃO DESTA LEI</p>       </td>       <td>         <p>1º DE JULHO DE 2012</p>       </td>       <td>         <p>1º DE NOVEMBRO DE 2012</p>       </td>     </tr>   </tbody> </table>
-
-VENCIMENTO-BASE | GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA | VENCIMENTO-BASE | GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA | VENCIMENTO-BASE | GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA | | CLASSE I | 995,28 | 822,54 | 1.030,12 | 851,33 | 1.064,95 | 880,12 | | CLASSE II | 995,28 | 904,80 | 1.030,12 | 932,47 | 1.064,95 | 968,13 | | CLASSE III | 995,28 | 995,28 | 1.030,12 | 1.030,12 | 1.064,95 | 1.064,95 | | CLASSE IV | 995,28 | 1.094,80 | 1.030,12 | 1.133,13 | 1.064,95 | 1.171,44 | | CLASSE V | 995,28 | 1.204,29 | 1.030,12 | 1.246,44 | 1.064,95 | 1.288,58
+<table> <tbody> <tr> <td>   <p><br></p> </td> <td colspan="2">   <p>DATA DE PUBLICAÇÃO DESTA LEI</p> </td> <td colspan="2">   <p>1º DE JULHO DE 2012</p> </td> <td colspan="2">   <p>1º DE NOVEMBRO DE 2012</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>VENCIMENTO-BASE</p> </td> <td>   <p>GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA</p> </td> <td>   <p>VENCIMENTO-BASE</p> </td> <td>   <p>GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA</p> </td> <td>   <p>VENCIMENTO-BASE</p> </td> <td>   <p>GRATIFICAÇÃO DE DEDICAÇÃO EXCLUSIVA</p> </td> </tr> <tr> <td>   <p>CLASSE I</p> </td> <td>   <p>995,28</p> </td> <td>   <p>822,54</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>851,33</p> </td> <td>   <p>1.064,95</p> </td> <td>   <p>880,12</p> </td> </tr> <tr> <td>   <p>CLASSE II</p> </td> <td>   <p>995,28</p> </td> <td>   <p>904,80</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>932,47</p> </td> <td>   <p>1.064,95</p> </td> <td>   <p>968,13</p> </td> </tr> <tr> <td>   <p>CLASSE III</p> </td> <td>   <p>995,28</p> </td> <td>   <p>995,28</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>1.064,95</p> </td> <td>   <p>1.064,95</p> </td> </tr> <tr> <td>   <p>CLASSE IV</p> </td> <td>   <p>995,28</p> </td> <td>   <p>1.094,80</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>1.133,13</p> </td> <td>   <p>1.064,95</p> </td> <td>   <p>1.171,44</p> </td> </tr> <tr> <td>   <p>CLASSE V</p> </td> <td>   <p>995,28</p> </td> <td>   <p>1.204,29</p> </td> <td>   <p>1.030,12</p> </td> <td>   <p>1.246,44</p> </td> <td>   <p>1.064,95</p> </td> <td>   <p>1.288,58</p> </td> </tr> </tbody> </table>
 
 **Parágrafo único** - Aplica-se ao ocupante da função pública de Gestor Administrativo e Financeiro Escolar o disposto nos arts. 122, 122-A e 122-B da Lei nº 8.146, de 29 de dezembro de 2000, com a redação dada pelo art. 23 da Lei nº 8.288, de 28 de dezembro de 2001.
 

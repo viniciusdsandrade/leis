@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5060-ret-atual.doc); pr
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5060/1988"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7650d8c0ce015100ee374c03b3"
 sha256_fonte: "3f363c197d241518fb5943b68d5b751b47d2022fc262641043a6ff2719ff50cf"
-sha256_texto: "798d600e0a91b35bbbb9064eba166279ac6d7c3d2431a86cb670a162c96ae295"
+sha256_texto: "1e63bb40fa80b70f4bd2d2a2561104244952015d5a50cccbffad7bdeba868728"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -63,13 +63,7 @@ Padrão Popular - 0,1 UFPBH por m²
 
 2.2 – Galpões
 
-PADRÃO DE ACABEMENTO
-
-Nº DE UFPBH POR M2
-
-ÁREA CONSTRUÍDA
-
-ATÉ 30m² | ACIMA DE 300 ATÉ 50 m² | ACIMA DE 500 m² | | LUXO | 1,0 | 1,5 | 2,0 | | ALTO | 0,5 | 1,0 | 1,7 | | NORMAL | 0,25 | 0,7 | 1,5 | | BAIXO | 0,15 | 0,5 | 1,0 | | POPULAR | 0,1 | 0,2 | 0,5
+<table> <tbody> <tr> <td rowspan="3">   <p><br></p>   <p><br></p>   <p><br></p>   <p>PADRÃO DE ACABEMENTO</p> </td> <td colspan="3">   <p><br></p>   <p>Nº DE UFPBH POR M2</p> </td> </tr> <tr> <td colspan="3">   <p><br></p>   <p>ÁREA CONSTRUÍDA</p>   <p><br></p> </td> </tr> <tr> <td>   <p>ATÉ 30m²</p> </td> <td>   <p>ACIMA DE 300 ATÉ 50 m²</p> </td> <td>   <p>ACIMA DE 500 m²</p> </td> </tr> <tr> <td>   <p>LUXO</p> </td> <td>   <p>1,0</p> </td> <td>   <p>1,5</p> </td> <td>   <p>2,0</p> </td> </tr> <tr> <td>   <p>ALTO</p> </td> <td>   <p>0,5</p> </td> <td>   <p>1,0</p> </td> <td>   <p>1,7</p> </td> </tr> <tr> <td>   <p>NORMAL</p> </td> <td>   <p>0,25</p> </td> <td>   <p>0,7</p> </td> <td>   <p>1,5</p> </td> </tr> <tr> <td>   <p>BAIXO</p> </td> <td>   <p>0,15</p> </td> <td>   <p>0,5</p> </td> <td>   <p>1,0</p> </td> </tr> <tr> <td>   <p>POPULAR</p> </td> <td>   <p>0,1</p> </td> <td>   <p>0,2</p> </td> <td>   <p>0,5</p> </td> </tr> </tbody> </table>
 
 2.3 - Garagem: 0,5 por m²
 

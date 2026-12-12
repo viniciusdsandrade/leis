@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei8679-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/8679/2003"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7665c8aa1d0165f263041c0063"
 sha256_fonte: "c82f864f1f1f91f6941fa817bed67f0c0a1084b362928e9ba7b053b20bdbde70"
-sha256_texto: "98ad85d0c95ecd582f01524f7ddb0422cf8f07d3abbf87679c2ab780b5532870"
+sha256_texto: "9165dcb41dff506a0ee2d4287ec3e46096e4285c6dfdf98283d94d6cb3fbac04"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -127,7 +127,7 @@ XIV - desincumbir-se de outras tarefas específicas que lhe forem atribuídas. (
 
 **Art. 6º** - **O Anexo IV da Lei nº 7.235/96** fica acrescido dos seguintes níveis de vencimentos da classe de Educador Infantil:
 
-**" | CARGOS EFETIVOS** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | | Educador Infantil | 424,24 | 445,45 | 467,72 | 491,11 | 515,67 | 541,45 | 568,52 | 596,95 | 626,80 | 658,14 | 691,04 | 725,59 | 761,87 | 799,97 | 839,97
+<table> <tbody> <tr> <td>   <p><strong>"</strong></p> </td> <td>   <p><strong>CARGOS EFETIVOS</strong></p> </td> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Educador Infantil</p> </td> <td>   <p>424,24</p> </td> <td>   <p>445,45</p> </td> <td>   <p>467,72</p> </td> <td>   <p>491,11</p> </td> <td>   <p>515,67</p> </td> <td>   <p>541,45</p> </td> <td>   <p>568,52</p> </td> <td>   <p>596,95</p> </td> <td>   <p>626,80</p> </td> <td>   <p>658,14</p> </td> <td>   <p>691,04</p> </td> <td>   <p>725,59</p> </td> <td>   <p>761,87</p> </td> <td>   <p>799,97</p> </td> <td>   <p>839,97</p> </td> </tr> </tbody> </table>
 
 (NR)".
 

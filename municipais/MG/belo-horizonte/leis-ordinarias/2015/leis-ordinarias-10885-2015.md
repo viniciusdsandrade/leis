@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10885.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10885/2015"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101515dd2d397000f"
 sha256_fonte: "ed20482ad1c04fec0d4acdd9c69739956a5f23336885362845189ec024d00a53"
-sha256_texto: "6bcc35d0a78ff83c9ce98d339dddb68be608ae36107ebeeca16c6b4907a82042"
+sha256_texto: "d5d684460a4acf35878a09c55e91db07f96aefcfce8b50543d635011cb937fd0"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -133,11 +133,7 @@ IV - por adesivo, nas hipóteses do art. 4º, § 2º, inciso III, alínea “z�
 
 **Art. 9º** - O **item 66 da Tabela de Penalidades do Anexo II da Lei nº 10.534/12 passa a vigorar acrescido da seguinte linha:**
 
-ITEM | SEÇÃO | DISPOSITIVO INFRINGIDO | DESCRIÇÃO DA INFRAÇÃO | NOTIFICAÇÃO PRÉVIA | PRAZO MÁXIMO DE ATENDIMENTO DA NOTIFICAÇÃO | MULTAS | NOTIFICAÇÃO ACESSÓRIA | APREENSÃO | SUSPENSÃO DA ATIVIDADE | CASSAÇÃO | | | | | | | | DETALHAMENTO | VALOR (R$) | PERIODICIDADE DE APLICAÇÃO
-
-#### CAPÍTULO X - DOS ATOS LESIVOS À CONSERVAÇÃO DA LIMPEZA URBANA
-
-66 | Capítulo VIII - Dos atos lesivos à conservação da limpeza urbana | Art. 55 - inciso I, alínea “c” | c) resíduos sólidos especiais. | Sim | 10 dias | Art. 4º- §2º, inciso III, alínea “z” | 1.145,37 | 10 dias | Sim | Sim
+<table> <tbody> <tr> <td>   <p>ITEM</p> </td> <td>   <p>SEÇÃO</p> </td> <td>   <p>DISPOSITIVO INFRINGIDO</p> </td> <td>   <p>DESCRIÇÃO DA INFRAÇÃO</p> </td> <td>   <p>NOTIFICAÇÃO PRÉVIA</p> </td> <td>   <p>PRAZO MÁXIMO DE ATENDIMENTO DA NOTIFICAÇÃO</p> </td> <td colspan="3">   <p>MULTAS</p> </td> <td>   <p>NOTIFICAÇÃO ACESSÓRIA</p> </td> <td>   <p>APREENSÃO</p> </td> <td>   <p>SUSPENSÃO DA ATIVIDADE</p> </td> <td>   <p>CASSAÇÃO</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>DETALHAMENTO</p> </td> <td>   <p>VALOR (R$)</p> </td> <td>   <p>PERIODICIDADE DE APLICAÇÃO</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p><br></p> </td> <td colspan="12">   <p>CAPÍTULO X - DOS ATOS LESIVOS À CONSERVAÇÃO DA LIMPEZA URBANA</p> </td> </tr> <tr> <td>   <p>66</p> </td> <td>   <p>Capítulo VIII - Dos atos lesivos à conservação da limpeza urbana</p> </td> <td>   <p>Art. 55 - inciso I, alínea “c”</p> </td> <td>   <p>c) resíduos sólidos especiais.</p> </td> <td>   <p>Sim</p> </td> <td>   <p>10 dias</p> </td> <td>   <p>Art. 4º- §2º, inciso III, alínea “z”</p> </td> <td>   <p>1.145,37</p> </td> <td>   <p>10 dias</p> </td> <td>   <p>Sim</p> </td> <td>   <p>Sim</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> </tbody> </table>
 
 **Art. 10** - Esta lei entra em vigor a partir de sua publicação.
 

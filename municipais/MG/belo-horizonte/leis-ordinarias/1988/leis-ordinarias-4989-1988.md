@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei4989-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/4989/1988"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a86001239ed673c6031d"
 sha256_fonte: "5c111831be478a049cfb3faae58a1d7a5b8f02cc4a31c5b32a7b5e9b22a29029"
-sha256_texto: "4572b0d694623b7c92bc0f394602d49b3f3ec44b72832d1cb19658491c98ab3a"
+sha256_texto: "cbf8f552cf30d4349263885bb5196419a66729a7c360a2451d588558332db6d5"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -99,41 +99,5 @@ Sérgio Ferrara
 
 Prefeito de Belo Horizonte
 
-**ANEXO I A QUE SE REFERE O ARTIGO 8º DA LEI Nº 4989 DE 18 DE JANEIRO DE 1988**
-
-**Grupo | Denominação dos Grupos e das Classes | Código das Classes | Símbolo de vencimento ou salário | Regime Jurídico | Composição das classes | Forma de Recrutamento** | | | | | | | **Cargos | Empregos | | | 1.**
-
-1.1
-
-**Administração Geral**
-
-Provimento em Comissão
-
-Presidente da Junta de Julgamento Fiscal
-
-Secretário Geral da Junta de Julgamento Fiscal
-
-DA-45
-
-DA-46
-
-XXI
-
-XX
-
-Estatutário
-
-Estatutário
-
-01
-
-01
-
--
-
--
-
-Limitado
-
-Limitado
+<table> <tbody> <tr> <td colspan="8">   <p><br></p>   <p><strong>ANEXO I A QUE SE REFERE O ARTIGO 8º DA LEI Nº 4989 DE 18 DE JANEIRO DE 1988</strong></p>   <p><br></p> </td> </tr> <tr> <td rowspan="2">   <p><strong>Grupo</strong></p> </td> <td rowspan="2">   <p><strong>Denominação dos Grupos e das Classes</strong></p> </td> <td rowspan="2">   <p><strong>Código das Classes</strong></p> </td> <td rowspan="2">   <p><strong>Símbolo de vencimento ou salário</strong></p> </td> <td rowspan="2">   <p><strong>Regime Jurídico</strong></p> </td> <td colspan="2">   <p><strong>Composição das classes</strong></p> </td> <td rowspan="2">   <p><strong>Forma de Recrutamento</strong></p> </td> </tr> <tr> <td>   <p><strong>Cargos</strong></p> </td> <td>   <p><strong>Empregos</strong></p> </td> </tr> <tr> <td>   <p><strong>1.</strong></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>1.1</p>   <p><br></p>   <p><br></p> </td> <td>   <p><strong>Administração Geral</strong></p>   <p><br></p>   <p><br></p>   <p>Provimento em Comissão</p>   <p><br></p>   <p><br></p>   <p>Presidente da Junta de Julgamento Fiscal</p>   <p><br></p>   <p><br></p>   <p>Secretário Geral da Junta de Julgamento Fiscal</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>DA-45</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>DA-46</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>XXI</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>XX</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Estatutário</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>01</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>01</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>-</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>-</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Limitado</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Limitado</p> </td> </tr> </tbody> </table>
 

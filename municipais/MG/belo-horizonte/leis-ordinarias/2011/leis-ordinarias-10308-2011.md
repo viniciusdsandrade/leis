@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10308-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10308/2011"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a55a782670256"
 sha256_fonte: "a11a7d865be815c3bcae7bcd3addbd6321893d72ff743d86e71204c6324386d3"
-sha256_texto: "0906f2b7a682a2707638266932a10c0ec88d05079d7291e9345aed8a4e12cc5d"
+sha256_texto: "8ddb8c31c45f03877389e1a13605a16a7028455d4f13e49b5305a33e10f28560"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -723,9 +723,9 @@ a partir de 1º de dezembro de 2012
 
 ## ANEXO II — TABELA DE VENCIMENTOS-BASE DO PLANO DE CARREIRA DA ÁREA DE ATIVIDADES DE FISCALIZAÇÃO INTEGRADA
 
-<table>   <tbody>     <tr>       <td>         <p>CARGO</p>       </td>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="3">   <p>CARGO</p> </td> <td colspan="20">   <p>NÍVEL</p> </td> </tr> <tr> <td colspan="4">   <p>TRANSITÓRIO</p> </td> <td rowspan="2">   <p>5</p> </td> <td rowspan="2">   <p>6</p> </td> <td rowspan="2">   <p>7</p> </td> <td rowspan="2">   <p>8</p> </td> <td rowspan="2">   <p>9</p> </td> <td rowspan="2">   <p>10</p> </td> <td rowspan="2">   <p>11</p> </td> <td rowspan="2">   <p>12</p> </td> <td rowspan="2">   <p>13</p> </td> <td rowspan="2">   <p>14</p> </td> <td rowspan="2">   <p>15</p> </td> <td rowspan="2">   <p>16</p> </td> <td rowspan="2">   <p>17</p> </td> <td rowspan="2">   <p>18</p> </td> <td rowspan="2">   <p>19</p> </td> <td rowspan="2">   <p>20</p> </td> </tr> <tr> <td>   <p>T1</p> </td> <td>   <p>T2</p> </td> <td>   <p>T3</p> </td> <td>   <p>T4</p> </td> </tr> <tr> <td>   <p>FISCAL DE CONTROLE URBANÍSTICO E AMBIENTAL</p> </td> <td>   <p>7.247,34</p> </td> <td>   <p>7.609,71</p> </td> <td>   <p>7.990,20</p> </td> <td>   <p>8.389,71</p> </td> <td>   <p>8.809,19</p> </td> <td>   <p>9.249,65</p> </td> <td>   <p>9.712,13</p> </td> <td>   <p>10.197,74</p> </td> <td>   <p>10.707,63</p> </td> <td>   <p>11.243,01</p> </td> <td>   <p>11.805,16</p> </td> <td>   <p>12.395,42</p> </td> <td>   <p>13.015,19</p> </td> <td>   <p>13.665,95</p> </td> <td>   <p>14.349,25</p> </td> <td>   <p>15.066,71</p> </td> <td>   <p>15.820,04</p> </td> <td>   <p>16.611,05</p> </td> <td>   <p>17.441,60</p> </td> <td>   <p>18.313,68</p> </td> </tr> </tbody> </table>
 
-TRANSITÓRIO | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | | | T1 | T2 | T3 | T4 | | | | | | | | | | | | | | | | | | FISCAL DE CONTROLE URBANÍSTICO E AMBIENTAL | 7.247,34 | 7.609,71 | 7.990,20 | 8.389,71 | 8.809,19 | 9.249,65 | 9.712,13 | 10.197,74 | 10.707,63 | 11.243,01 | 11.805,16 | 12.395,42 | 13.015,19 | 13.665,95 | 14.349,25 | 15.066,71 | 15.820,04 | 16.611,05 | 17.441,60 | 18.313,68 | | ***Anexo II com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 48 com vigência no art. 124)***
+***Anexo II com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 48 com vigência no art. 124)***
 
 ## ANEXO III — TABELA DE SALÁRIOS-BASE DOS OPTANTES NA FORMA DO
 
@@ -749,7 +749,7 @@ a partir de 1º de dezembro de 2012
 
 ## ANEXO III — TABELA DE SALÁRIOS-BASE DOS OPTANTES NA FORMA DO ART. 13 DESTA LEI
 
-<table>   <tbody>     <tr>       <td>         <p>CARGO</p>       </td>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="3">   <p>CARGO</p> </td> <td colspan="20">   <p>NÍVEL</p> </td> </tr> <tr> <td colspan="4">   <p>TRANSITÓRIO</p> </td> <td rowspan="2">   <p>5</p> </td> <td rowspan="2">   <p>6</p> </td> <td rowspan="2">   <p>7</p> </td> <td rowspan="2">   <p>8</p> </td> <td rowspan="2">   <p>9</p> </td> <td rowspan="2">   <p>10</p> </td> <td rowspan="2">   <p>11</p> </td> <td rowspan="2">   <p>12</p> </td> <td rowspan="2">   <p>13</p> </td> <td rowspan="2">   <p>14</p> </td> <td rowspan="2">   <p>15</p> </td> <td rowspan="2">   <p>16</p> </td> <td rowspan="2">   <p>17</p> </td> <td rowspan="2">   <p>18</p> </td> <td rowspan="2">   <p>19</p> </td> <td rowspan="2">   <p>20</p> </td> </tr> <tr> <td>   <p>T1</p> </td> <td>   <p>T2</p> </td> <td>   <p>T3</p> </td> <td>   <p>T4</p> </td> </tr> <tr> <td>   <p>FISCAL DE CONTROLE URBANÍSTICO E AMBIENTAL</p> </td> <td>   <p>7.247,34</p> </td> <td>   <p>7.609,71</p> </td> <td>   <p>7.990,20</p> </td> <td>   <p>8.389,71</p> </td> <td>   <p>8.809,19</p> </td> <td>   <p>9.249,65</p> </td> <td>   <p>9.712,13</p> </td> <td>   <p>10.197,74</p> </td> <td>   <p>10.707,63</p> </td> <td>   <p>11.243,01</p> </td> <td>   <p>11.805,16</p> </td> <td>   <p>12.395,42</p> </td> <td>   <p>13.015,19</p> </td> <td>   <p>13.665,95</p> </td> <td>   <p>14.349,25</p> </td> <td>   <p>15.066,71</p> </td> <td>   <p>15.820,04</p> </td> <td>   <p>16.611,05</p> </td> <td>   <p>17.441,60</p> </td> <td>   <p>18.313,68</p> </td> </tr> </tbody> </table>
 
-TRANSITÓRIO | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | | | T1 | T2 | T3 | T4 | | | | | | | | | | | | | | | | | | FISCAL DE CONTROLE URBANÍSTICO E AMBIENTAL | 7.247,34 | 7.609,71 | 7.990,20 | 8.389,71 | 8.809,19 | 9.249,65 | 9.712,13 | 10.197,74 | 10.707,63 | 11.243,01 | 11.805,16 | 12.395,42 | 13.015,19 | 13.665,95 | 14.349,25 | 15.066,71 | 15.820,04 | 16.611,05 | 17.441,60 | 18.313,68 | | ***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 48 com vigência no art. 124)***
+***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 48 com vigência no art. 124)***
 

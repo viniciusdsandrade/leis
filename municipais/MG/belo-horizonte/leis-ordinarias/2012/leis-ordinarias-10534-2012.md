@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10534-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10534/2012"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101515daa3f94000c"
 sha256_fonte: "3bd80a2e7fac90ada63eaa076ae662a77d3a5532f4fc41d78df0c76b8e1e3e48"
-sha256_texto: "f5aba6c0505915915f241d34a542be3bb00bc65aa966cd8463303c48efd4817d"
+sha256_texto: "132ea3c698613f3a947b98f1b4aed8b4a46353be15fa1254cc5bb322f703950b"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -751,15 +751,7 @@ III - a fixação de habitações temporárias ou permanentes.
 
 ## ANEXO VII — TABELA DE INFRAÇÕES E PENALIDADES CABÍVEIS
 
-<table>   <tbody>     <tr>       <td>         <p>Item</p>       </td>       <td>         <p>Detalhamento da Infração</p>       </td>       <td>         <p>Detalhamento da Penalidade</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>Multa</p>       </td>       <td>         <p>Embargo</p>       </td>       <td>         <p>Cassação da licença</p>       </td>       <td>         <p>Interdição</p>       </td>       <td>         <p>Demolição</p>       </td>     </tr>   </tbody> </table>
-
-Descrição | Dispositivo Infringido/
-
-Dispositivo previsto | Notificação | Prazo atendimento notificação
-
-(dias) | Infrator (es) | Detalhamento | Grau | Periodicidade de aplicação
-
-(dias) | | | | | | 01 | Lotes e terrenos em condições irregulares de fechamento. | Art. 10, caput, e §§ 1º ao 9º | NP | 30 | Proprietário | Por dispositivo infringido | L | 30 | -- | -- | -- | --
+<table> <tbody> <tr> <td>   <p>Item</p> </td> <td colspan="5">   <p>Detalhamento da Infração</p> </td> <td colspan="7">   <p>Detalhamento da Penalidade</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td colspan="5">   <p><br></p> </td> <td colspan="3">   <p>Multa</p> </td> <td>   <p>Embargo</p> </td> <td>   <p>Cassação da licença</p> </td> <td>   <p>Interdição</p> </td> <td>   <p>Demolição</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Descrição</p> </td> <td>   <p>Dispositivo Infringido/</p>   <p>Dispositivo previsto</p> </td> <td>   <p>Notificação</p> </td> <td>   <p>Prazo atendimento notificação</p>   <p>(dias)</p> </td> <td>   <p>Infrator (es)</p> </td> <td>   <p>Detalhamento</p> </td> <td>   <p>Grau</p> </td> <td>   <p>Periodicidade de aplicação</p>   <p>(dias)</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>01</p> </td> <td>   <p>Lotes e terrenos em condições irregulares de fechamento.</p> </td> <td>   <p>Art. 10, caput, e §§ 1º ao 9º</p> </td> <td>   <p>NP</p> </td> <td>   <p>30</p> </td> <td>   <p>Proprietário</p> </td> <td>   <p>Por dispositivo infringido</p> </td> <td>   <p>L</p> </td> <td>   <p>30</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> <td>   <p>--</p> </td> </tr> </tbody> </table>
 
 (NR)
 

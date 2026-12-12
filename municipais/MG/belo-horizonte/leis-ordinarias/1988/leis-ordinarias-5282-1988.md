@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5282-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5282/1988"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a86001239eee3525032d"
 sha256_fonte: "b3f237f67aa0766588c5ee206539f8bd878b532e06abdf33d9769a3c0d17e18c"
-sha256_texto: "5e863700cde29816c1e412ec2ffb5d6c91ee5418acce64d74466b65579785592"
+sha256_texto: "683ea6c0d417fa8ec534cba48215b08646e451327ee8265b1e25733310b167c7"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -233,29 +233,5 @@ Sérgio Ferrara
 
 Prefeito de Belo Horizonte
 
-ANEXO I A QUE SE REFERE A LEI Nº 5282 DE 03 DE OUTUBRO DE 1988
-
-<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
-
-Grupo
-
-Denominação dos Grupos e das Classes
-
-Código das Classes
-
-Símbolo de Vencimento ou Salário
-
-Regime Jurídico
-
-Composição das classes
-
-Forma de Recrutamento
-
-Cargos
-
-Empregos
-
-1
-
-<table> <tbody> <tr> <td>   <p>Administração Geral </p> </td> </tr> <tr> <td>   <p>1.1</p> </td> <td>   <p>Provimento em Comissão</p>   <p>Diretor II</p>   <p>Diretor I</p>   <p>Chefe de Serviço</p>   <p>Chefe de Seção</p> </td> <td>   <p><br></p>   <p><br></p>   <p>DA-23</p>   <p>DA-22</p>   <p>DA-15</p>   <p>DA-14</p> </td> <td>   <p><br></p>   <p><br></p>   <p>XXI</p>   <p>XX</p>   <p>XX</p>   <p>XIX</p> </td> <td>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p>Estatutário</p>   <p>Estatutário</p>   <p>Estatutário</p> </td> <td>   <p><br></p>   <p><br></p>   <p>02</p>   <p>02</p>   <p>05</p>   <p>05</p> </td> <td>   <p><br></p>   <p><br></p>   <p>-</p>   <p>-</p>   <p>-</p>   <p>-</p> </td> <td>   <p><br></p>   <p><br></p>   <p>Amplo</p>   <p>Amplo</p>   <p>Limitado</p>   <p>Limitado</p> </td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td colspan="8">   <p><br></p>   <p>ANEXO I A QUE SE REFERE A LEI Nº 5282 DE 03 DE OUTUBRO DE 1988</p>   <p><br></p> </td> </tr> <tr> <td rowspan="2">   <p><br></p>   <p>Grupo</p> </td> <td rowspan="2">   <p>Denominação dos Grupos e das Classes</p> </td> <td rowspan="2">   <p>Código das Classes</p> </td> <td rowspan="2">   <p>Símbolo de Vencimento ou Salário</p> </td> <td rowspan="2">   <p><br></p>   <p>Regime Jurídico</p> </td> <td colspan="2">   <p>Composição das classes</p> </td> <td rowspan="2">   <p>Forma de Recrutamento</p> </td> </tr> <tr> <td>   <p>Cargos</p> </td> <td>   <p>Empregos</p> </td> </tr> <tr> <td colspan="8">   <p>1</p>   <p>Administração Geral</p> </td> </tr> <tr> <td>   <p>1.1</p> </td> <td>   <p>Provimento em Comissão</p>   <p>Diretor II</p>   <p>Diretor I</p>   <p>Chefe de Serviço</p>   <p>Chefe de Seção</p> </td> <td>   <p><br></p>   <p><br></p>   <p>DA-23</p>   <p>DA-22</p>   <p>DA-15</p>   <p>DA-14</p> </td> <td>   <p><br></p>   <p><br></p>   <p>XXI</p>   <p>XX</p>   <p>XX</p>   <p>XIX</p> </td> <td>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p>Estatutário</p>   <p>Estatutário</p>   <p>Estatutário</p> </td> <td>   <p><br></p>   <p><br></p>   <p>02</p>   <p>02</p>   <p>05</p>   <p>05</p> </td> <td>   <p><br></p>   <p><br></p>   <p>-</p>   <p>-</p>   <p>-</p>   <p>-</p> </td> <td>   <p><br></p>   <p><br></p>   <p>Amplo</p>   <p>Amplo</p>   <p>Limitado</p>   <p>Limitado</p> </td> </tr> </tbody> </table>
 

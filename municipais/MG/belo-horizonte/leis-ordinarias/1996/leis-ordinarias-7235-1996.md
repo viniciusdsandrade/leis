@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7235-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7235/1996"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0ee650c01a0f3c27624008d"
 sha256_fonte: "adc15ecf0e207a1e4c4eec94d79e16f51db028e1c798795cefaf50cf301a12a2"
-sha256_texto: "f7a376c34fcb8416fc1c6828bc37aa7a9a068b3bc045e03e64b9c07125d668f9"
+sha256_texto: "7cb3be4eb99a36141f16741ffe8cd49b16d2a2f1dc65744c156f07f430e518df"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -631,25 +631,9 @@ ATRIBUIÇÕES ESPECÍFICAS, ENTRE OUTRAS: coordenar o planejamento e a execuçã
 
 ## ANEXO IV — TABELA DE VENCIMENTOS DOS CARGOS EFETIVOS DO QUADRO ESPECIAL DA EDUCAÇÃO
 
-<table>   <tbody>     <tr>       <td>         <p>NÍVEIS DE VENCIMENTO</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td colspan="25">   <p>NÍVEIS DE VENCIMENTO</p> </td> </tr> <tr> <td>   <p>Cargos</p>   <p>Efetivos</p> </td> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> <td>   <p>16</p> </td> <td>   <p>17</p> </td> <td>   <p>18</p> </td> <td>   <p>19</p> </td> <td>   <p>20</p> </td> <td>   <p>21</p> </td> <td>   <p>22</p> </td> <td>   <p>23</p> </td> <td colspan="2">   <p>24</p> </td> </tr> <tr> <td>   <p>Aux. de</p>   <p>Escola</p> </td> <td>   <p>191,31</p> </td> <td>   <p>200,88</p> </td> <td>   <p>210,92</p> </td> <td>   <p>221,47</p> </td> <td>   <p>232,54</p> </td> <td>   <p>244,17</p> </td> <td>   <p>256,57</p> </td> <td>   <p>269,19</p> </td> <td>   <p>282,65</p> </td> <td>   <p>296,78</p> </td> <td>   <p>311,62</p> </td> <td>   <p>327,21</p> </td> <td>   <p>343,57</p> </td> <td>   <p>360,74</p> </td> <td>   <p>378,78</p> </td> <td colspan="10" rowspan="3">   <p><br></p> </td> </tr> <tr> <td>   <p>Aux. de</p>   <p>Biblioteca</p> </td> <td>   <p>379,56</p> </td> <td>   <p>398,54</p> </td> <td>   <p>418,47</p> </td> <td>   <p>439,39</p> </td> <td>   <p>461,36</p> </td> <td>   <p>484,43</p> </td> <td>   <p>508,65</p> </td> <td>   <p>534,08</p> </td> <td>   <p>560,79</p> </td> <td>   <p>588,83</p> </td> <td>   <p>618,27</p> </td> <td>   <p>649,18</p> </td> <td>   <p>681,64</p> </td> <td>   <p>715,72</p> </td> <td>   <p>751,51</p> </td> </tr> <tr> <td>   <p>Téc. Sup.</p>   <p>de Ensino</p> </td> <td>   <p>689,27</p> </td> <td>   <p>723,73</p> </td> <td>   <p>759,91</p> </td> <td>   <p>797,91</p> </td> <td>   <p>837,81</p> </td> <td>   <p>879,70</p> </td> <td>   <p>923,68</p> </td> <td>   <p>969,87</p> </td> <td>   <p>1.018,36</p> </td> <td>   <p>1.069,28</p> </td> <td>   <p>1.122,74</p> </td> <td>   <p>1.178,88</p> </td> <td>   <p>1.237,82</p> </td> <td>   <p>1.299,71</p> </td> <td>   <p>1.364,70</p> </td> </tr> <tr> <td>   <p>Prof.</p>   <p>Munic.</p> </td> <td>   <p>448,57</p> </td> <td>   <p>471,00</p> </td> <td>   <p>494,55</p> </td> <td>   <p>519,27</p> </td> <td>   <p>545,24</p> </td> <td>   <p>572,50</p> </td> <td>   <p>601,13</p> </td> <td>   <p>631,18</p> </td> <td>   <p>662,74</p> </td> <td>   <p>695,88</p> </td> <td>   <p>730,67</p> </td> <td>   <p>767,20</p> </td> <td>   <p>805,57</p> </td> <td>   <p>845,84</p> </td> <td>   <p>888,14</p> </td> <td>   <p>932,54</p> </td> <td>   <p>979,17</p> </td> <td>   <p>1.028,13</p> </td> <td>   <p>1.079,53</p> </td> <td>   <p>1.133,51</p> </td> <td>   <p>1.190,19</p> </td> <td>   <p>1.249,70</p> </td> <td>   <p>1.312,18</p> </td> <td colspan="2">   <p>1.377,79</p> </td> </tr> </tbody> </table>
 
-Cargos
-
-Efetivos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | | Aux. de
-
-Escola | 191,31 | 200,88 | 210,92 | 221,47 | 232,54 | 244,17 | 256,57 | 269,19 | 282,65 | 296,78 | 311,62 | 327,21 | 343,57 | 360,74 | 378,78 | | | Aux. de
-
-Biblioteca | 379,56 | 398,54 | 418,47 | 439,39 | 461,36 | 484,43 | 508,65 | 534,08 | 560,79 | 588,83 | 618,27 | 649,18 | 681,64 | 715,72 | 751,51 | | | Téc. Sup.
-
-de Ensino | 689,27 | 723,73 | 759,91 | 797,91 | 837,81 | 879,70 | 923,68 | 969,87 | 1.018,36 | 1.069,28 | 1.122,74 | 1.178,88 | 1.237,82 | 1.299,71 | 1.364,70 | | | Prof.
-
-Munic. | 448,57 | 471,00 | 494,55 | 519,27 | 545,24 | 572,50 | 601,13 | 631,18 | 662,74 | 695,88 | 730,67 | 767,20 | 805,57 | 845,84 | 888,14 | 932,54 | 979,17 | 1.028,13 | 1.079,53 | 1.133,51 | 1.190,19 | 1.249,70 | 1.312,18 | 1.377,79
-
-**" | CARGOS EFETIVOS** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | | Educador Infantil
-
-Professor para a Educação Infantil
-
-***Cargo público com denominação alterada pela Lei n° 10.572, de 13/12/2012 (Art. 5°)*** | 424,24 | 445,45 | 467,72 | 491,11 | 515,67 | 541,45 | 568,52 | 596,95 | 626,80 | 658,14 | 691,04 | 725,59 | 761,87 | 799,97 | 839,97
+<table> <tbody> <tr> <td>   <p><strong>"</strong></p> </td> <td>   <p><strong>CARGOS EFETIVOS</strong></p> </td> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Educador Infantil</p>   <p>Professor para a Educação Infantil</p>   <p><strong><em>Cargo público com denominação alterada pela Lei n° 10.572, de 13/12/2012 (Art. 5°)</em></strong></p> </td> <td>   <p>424,24</p> </td> <td>   <p>445,45</p> </td> <td>   <p>467,72</p> </td> <td>   <p>491,11</p> </td> <td>   <p>515,67</p> </td> <td>   <p>541,45</p> </td> <td>   <p>568,52</p> </td> <td>   <p>596,95</p> </td> <td>   <p>626,80</p> </td> <td>   <p>658,14</p> </td> <td>   <p>691,04</p> </td> <td>   <p>725,59</p> </td> <td>   <p>761,87</p> </td> <td>   <p>799,97</p> </td> <td>   <p>839,97</p> </td> </tr> </tbody> </table>
 
 ***Cargo acrescentado pela Lei nº 8.679, de 11/11/2003 (Art. 6º)***
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei4694 - rep ret.doc); pr
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/4694/1987"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761de31c85011e5ec4b06c0c9e"
 sha256_fonte: "0d02e6c1e0fa36df1ee982321f85c27dc7337f9043eec26ff52faf76e693ad37"
-sha256_texto: "60d0aa04306475f91b1e590af497ae8f0c60447bcad6b93cf9e2c11a4ae6619e"
+sha256_texto: "10b43a743e71df0ba0752a75a0121cfadfd561268ad919ce0a139b49f596588b"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -151,103 +151,7 @@ Prefeito de Belo Horizonte
 
 ANEXO I A QUE SE REFERE A LEI Nº 4694 DE 22 DE ABRIL DE 1987
 
-<table>   <tbody>     <tr>       <td>         <p>GRUPO</p>       </td>       <td>         <p>DENOMINAÇÃO DOS GRUPOS E DAS CLASSES</p>       </td>       <td>         <p>CÓDIGO DAS CLASSES</p>       </td>       <td>         <p>SÍMBOLO DE VENCIMENTO OU SALÁRIO</p>       </td>       <td>         <p>REGIME JURÍDICO</p>       </td>       <td>         <p><br></p>         <p>COMPOSIÇÃO DAS CLASSES</p>       </td>       <td>         <p>FORMA DE RECRUTAMENTO</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="2">   <p>GRUPO</p> </td> <td rowspan="2">   <p>DENOMINAÇÃO DOS GRUPOS E DAS CLASSES</p> </td> <td rowspan="2">   <p>CÓDIGO DAS CLASSES</p> </td> <td rowspan="2">   <p>SÍMBOLO DE VENCIMENTO OU SALÁRIO</p> </td> <td rowspan="2">   <p>REGIME JURÍDICO</p> </td> <td colspan="2">   <p><br></p>   <p>COMPOSIÇÃO DAS CLASSES</p> </td> <td rowspan="2">   <p>FORMA DE RECRUTAMENTO</p> </td> </tr> <tr> <td>   <p>CARGOS</p> </td> <td>   <p>EMPREGOS</p> </td> </tr> <tr> <td>   <p><br></p>   <p>1.</p>   <p><br></p>   <p><br></p>   <p>1.1</p> </td> <td>   <p><br></p>   <p>ADMINISTRAÇÃO GERAL</p>   <p><br></p>   <p>PROVIMENTO EM COMISSÃO</p>   <p><br></p>   <p>Assessor II</p>   <p><br></p>   <p>Assessor I</p>   <p><br></p>   <p>Assistente II</p>   <p><br></p>   <p><br></p>   <p>Chefe de Serviço*</p>   <p><br></p>   <p>Coordenador Geral</p>   <p><br></p>   <p>Diretor II</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>DA-03</p>   <p><br></p>   <p>DA-04</p>   <p><br></p>   <p>DA-07</p>   <p><br></p>   <p><br></p>   <p>DA-15</p>   <p><br></p>   <p><br></p>   <p>DA-44</p>   <p><br></p>   <p>DA-23</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>XX</p>   <p><br></p>   <p>XIX</p>   <p><br></p>   <p>XVII</p>   <p><br></p>   <p><br></p>   <p>XX</p>   <p><br></p>   <p><br></p>   <p>Especial</p>   <p><br></p>   <p>XXI</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p><br></p>   <p>Estatutário</p>   <p><br></p>   <p>Estatutário</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>01</p>   <p><br></p>   <p>04</p>   <p><br></p>   <p>06</p>   <p><br></p>   <p><br></p>   <p>01</p>   <p><br></p>   <p><br></p>   <p>01</p>   <p><br></p>   <p>04</p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>-</p>   <p><br></p>   <p>-</p>   <p><br></p>   <p>-</p>   <p>-</p>   <p><br></p>   <p>-</p>   <p><br></p>   <p><br></p>   <p>-</p>   <p><br></p>   <p>-</p>   <p><br></p> </td> <td>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Amplo</p>   <p><br></p>   <p>Amplo</p>   <p><br></p>   <p>50% Amplo</p>   <p>50% Limitado</p>   <p><br></p>   <p>Limitado</p>   <p><br></p>   <p><br></p>   <p>Amplo</p>   <p><br></p>   <p>(VETADO)</p> </td> </tr> </tbody> </table>
 
-CARGOS | EMPREGOS
-
-1.
-
-1.1
-
-ADMINISTRAÇÃO GERAL
-
-PROVIMENTO EM COMISSÃO
-
-Assessor II
-
-Assessor I
-
-Assistente II
-
-Chefe de Serviço\*
-
-Coordenador Geral
-
-Diretor II
-
-DA-03
-
-DA-04
-
-DA-07
-
-DA-15
-
-DA-44
-
-DA-23
-
-XX
-
-XIX
-
-XVII
-
-XX
-
-Especial
-
-XXI
-
-Estatutário
-
-Estatutário
-
-Estatutário
-
-Estatutário
-
-Estatutário
-
-Estatutário
-
-01
-
-04
-
-06
-
-01
-
-01
-
-04
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
-Amplo
-
-Amplo
-
-50% Amplo
-
-50% Limitado
-
-Limitado
-
-Amplo
-
-(VETADO) | | ***\*Classe excluída conforme retificação em 17/07/1987***
+***\*Classe excluída conforme retificação em 17/07/1987***
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei8788-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/8788/2004"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3a88bd0a0105"
 sha256_fonte: "1f3533395ec8b6759e5a5c2fc1a78ae73d65a15915c1dcb147553f841c1a7e18"
-sha256_texto: "2143ce151862077b39029c76ca4b5dd9ff7f1e65453a6539899400813b748e66"
+sha256_texto: "6ebde088aef636acf6863d3881a584348a8a54a5f1c15d1332c918741eb35723"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -471,9 +471,9 @@ VIGILÂNCIA SANITÁRIA DA PREFEITURA DE BELO HORIZONTE
 
 ## ANEXO III — TABELA DE VENCIMENTOS DOS CARGOS DE PROVIMENTO EFETIVO DA VIGILÂNCIA SANITÁRIA DA PREFEITURA DE BELO HORIZONTE
 
-<table>   <tbody>     <tr>       <td>         <p>CARGOS</p>       </td>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="3">   <p>CARGOS</p> </td> <td colspan="20">   <p>NÍVEL</p> </td> </tr> <tr> <td colspan="4">   <p>TRANSITÓRIO</p> </td> <td rowspan="2">   <p>5</p> </td> <td rowspan="2">   <p>6</p> </td> <td rowspan="2">   <p>7</p> </td> <td rowspan="2">   <p>8</p> </td> <td rowspan="2">   <p>9</p> </td> <td rowspan="2">   <p>10</p> </td> <td rowspan="2">   <p>11</p> </td> <td rowspan="2">   <p>12</p> </td> <td rowspan="2">   <p>13</p> </td> <td rowspan="2">   <p>14</p> </td> <td rowspan="2">   <p>15</p> </td> <td rowspan="2">   <p>16</p> </td> <td rowspan="2">   <p>17</p> </td> <td rowspan="2">   <p>18</p> </td> <td rowspan="2">   <p>19</p> </td> <td rowspan="2">   <p>20</p> </td> </tr> <tr> <td>   <p>T1</p> </td> <td>   <p>T2</p> </td> <td>   <p>T3</p> </td> <td>   <p>T4</p> </td> </tr> <tr> <td>   <p>FISCAL SANITÁRIO MUNICIPAL</p> </td> <td>   <p>7.246,11</p> </td> <td>   <p>7.608,42</p> </td> <td>   <p>7.988,84</p> </td> <td>   <p>8.388,28</p> </td> <td>   <p>8.807,70</p> </td> <td>   <p>9.248,08</p> </td> <td>   <p>9.710,48</p> </td> <td>   <p>10.196,01</p> </td> <td>   <p>10.705,81</p> </td> <td>   <p>11.241,10</p> </td> <td>   <p>11.803,15</p> </td> <td>   <p>12.393,31</p> </td> <td>   <p>13.012,98</p> </td> <td>   <p>13.663,63</p> </td> <td>   <p>14.346,81</p> </td> <td>   <p>15.064,15</p> </td> <td>   <p>15.817,36</p> </td> <td>   <p>16.608,22</p> </td> <td>   <p>17.438,63</p> </td> <td>   <p>18.310,56</p> </td> </tr> <tr> <td>   <p>FISCAL SANITÁRIO MUNICIPAL DE NÍVEL SUPERIOR</p> </td> <td>   <p>8.012,94</p> </td> <td>   <p>8.413,59</p> </td> <td>   <p>8.834,27</p> </td> <td>   <p>9.275,98</p> </td> <td>   <p>9.739,78</p> </td> <td>   <p>10.226,77</p> </td> <td>   <p>10.738,11</p> </td> <td>   <p>11.275,01</p> </td> <td>   <p>11.838,76</p> </td> <td>   <p>12.430,70</p> </td> <td>   <p>13.052,23</p> </td> <td>   <p>13.704,85</p> </td> <td>   <p>14.390,09</p> </td> <td>   <p>15.109,59</p> </td> <td>   <p>15.865,07</p> </td> <td>   <p>16.658,33</p> </td> <td>   <p>17.491,24</p> </td> <td>   <p>18.365,80</p> </td> <td>   <p>19.284,09</p> </td> <td>   <p>20.248,29</p> </td> </tr> </tbody> </table>
 
-TRANSITÓRIO | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | | | T1 | T2 | T3 | T4 | | | | | | | | | | | | | | | | | | FISCAL SANITÁRIO MUNICIPAL | 7.246,11 | 7.608,42 | 7.988,84 | 8.388,28 | 8.807,70 | 9.248,08 | 9.710,48 | 10.196,01 | 10.705,81 | 11.241,10 | 11.803,15 | 12.393,31 | 13.012,98 | 13.663,63 | 14.346,81 | 15.064,15 | 15.817,36 | 16.608,22 | 17.438,63 | 18.310,56 | | FISCAL SANITÁRIO MUNICIPAL DE NÍVEL SUPERIOR | 8.012,94 | 8.413,59 | 8.834,27 | 9.275,98 | 9.739,78 | 10.226,77 | 10.738,11 | 11.275,01 | 11.838,76 | 12.430,70 | 13.052,23 | 13.704,85 | 14.390,09 | 15.109,59 | 15.865,07 | 16.658,33 | 17.491,24 | 18.365,80 | 19.284,09 | 20.248,29 | | ***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 22 com vigência no art. 124)***
+***Anexo III com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 22 com vigência no art. 124)***
 
 ## ANEXO IV — TABELA DE VALORES DO ADICIONAL DE INSALUBRIDADE
 

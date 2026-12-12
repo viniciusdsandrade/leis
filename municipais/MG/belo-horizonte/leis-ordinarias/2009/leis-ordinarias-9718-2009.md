@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9718-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9718/2009"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762255fec201225629f21c0002"
 sha256_fonte: "9b349bd369717e177abda3451e746abd0b9fcf7436124c47f044b0a0d68a0b4c"
-sha256_texto: "44f068e3652df45e236ca97f642082b74bdcb59b922f63a0243586bb2b052db0"
+sha256_texto: "1c87a58edb95c1a3c4361d5e5be70d047142907f87729028be5d5848c7cfc577"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -153,9 +153,7 @@ II - Secretário Municipal de Meio Ambiente; (NR)”.
 
 QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO E DE CORRELAÇÃO COM OS CARGOS ANTERIORES
 
-<table>   <tbody>     <tr>       <td>         <p><em>CARGO PREVISTO NA LEGISLAÇÃO ANTERIOR</em> | <em>CARGO PREVISTO NESTA LEI</em> | <em>QUANTIDADE DE VAGAS</em></p>       </td>     </tr>   </tbody> </table>
-
-<table>   <tbody>     <tr>       <td>         <p><em>Secretário Municipal Regional</em> | <em>Secretário Adjunto de Administração Regional</em> | <em>9</em></p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p><em>CARGO PREVISTO NA LEGISLAÇÃO ANTERIOR</em></p> </td> <td>   <p><em>CARGO PREVISTO NESTA LEI</em></p> </td> <td>   <p><em>QUANTIDADE DE VAGAS</em></p> </td> </tr> <tr> <td>   <p><em>Secretário Municipal Regional</em></p> </td> <td>   <p><em>Secretário Adjunto de Administração Regional</em></p> </td> <td>   <p><em>9</em></p> </td> </tr> </tbody> </table>
 
 (NR)”.
 
@@ -165,7 +163,7 @@ QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO DA ADMINISTRAÇÃO DIRETA DO PODER E
 
 QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO E DE CORRELAÇÃO COM OS CARGOS ANTERIORES
 
-<table>   <tbody>     <tr>       <td>         <p><em>CARGO PREVISTO NA LEGISLAÇÃO ANTERIOR</em> | <em>CARGO PREVISTO NESTA LEI</em> | <em>QUANTIDADE DE VAGAS</em></p>       </td>     </tr>     <tr>       <td>         <p>Secretário Municipal de Coordenação</p>       </td>       <td>         <p>Secretário Municipal</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de 2º Nível</p>       </td>       <td>         <p>Gerente de 2º Nível</p>       </td>       <td>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de 3º Nível</p>       </td>       <td>         <p>Gerente de 3º Nível</p>       </td>       <td>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Assessor I</p>       </td>       <td>         <p>Assessor I</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>Assessor II</p>       </td>       <td>         <p>Assessor II</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>Assessor III</p>       </td>       <td>         <p>Assessor III</p>       </td>       <td>         <p>02</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td>   <p><em>CARGO PREVISTO NA LEGISLAÇÃO ANTERIOR</em></p> </td> <td>   <p><em>CARGO PREVISTO NESTA LEI</em></p> </td> <td>   <p><em>QUANTIDADE DE VAGAS</em></p> </td> </tr> <tr> <td>   <p>Secretário Municipal de Coordenação</p> </td> <td>   <p>Secretário Municipal</p> </td> <td>   <p>01</p> </td> </tr> <tr> <td>   <p>Gerente de 2º Nível</p> </td> <td>   <p>Gerente de 2º Nível</p> </td> <td>   <p>03</p> </td> </tr> <tr> <td>   <p>Gerente de 3º Nível</p> </td> <td>   <p>Gerente de 3º Nível</p> </td> <td>   <p>03</p> </td> </tr> <tr> <td>   <p>Assessor I</p> </td> <td>   <p>Assessor I</p> </td> <td>   <p>10</p> </td> </tr> <tr> <td>   <p>Assessor II</p> </td> <td>   <p>Assessor II</p> </td> <td>   <p>20</p> </td> </tr> <tr> <td>   <p>Assessor III</p> </td> <td>   <p>Assessor III</p> </td> <td>   <p>02</p> </td> </tr> </tbody> </table>
 
 (NR)”.
 

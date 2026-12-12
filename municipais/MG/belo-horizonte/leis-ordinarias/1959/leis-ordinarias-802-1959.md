@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei802-atual.doc); promulg
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/802/1959"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76270554c301270ade6f1c00a0"
 sha256_fonte: "3028c236812d93f0d9632249692cfe2dad73da05dd9617ef9abe131ddfceebdf"
-sha256_texto: "49199a7010012fe1995e88a1032272c4d4ca0427fb0a379641da9cf83014f550"
+sha256_texto: "e2396e6041afe4337f5b635cc562b80398e3a32fa06ea3be1aab68d247160e24"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -2590,17 +2590,7 @@ A 2ª zona compreende as demais áreas do município.
 
 ANEXO Nº. 10
 
-<table>   <tbody>     <tr>       <td>         <p>AQUISIÇÕES</p>       </td>       <td>         <p>MOVIMENTO DO EMPRÊGO DOS SELOS</p>       </td>     </tr>   </tbody> </table>
-
-SELOS ADQUIRIDOS | Dia | Mês | Ano | Nº do ingresso
-
-(primeiro dia) | Nº do ingresso
-
-(último do dia) | Ingressos
-
-vendidos | Saldo de
-
-selos do dia | Selos empregados | Saldo de selos (para o dia o seguinte) | VISTO DO FISCAL | | DATA | TOTAL
+<table> <tbody> <tr> <td colspan="2">   <p>AQUISIÇÕES</p> </td> <td colspan="10">   <p>MOVIMENTO DO EMPRÊGO DOS SELOS</p> </td> </tr> <tr> <td colspan="2">   <p>SELOS ADQUIRIDOS</p> </td> <td rowspan="2">   <p>Dia</p> </td> <td rowspan="2">   <p>Mês</p> </td> <td rowspan="2">   <p>Ano</p> </td> <td rowspan="2">   <p>Nº do ingresso</p>   <p>(primeiro dia)</p> </td> <td rowspan="2">   <p>Nº do ingresso</p>   <p>(último do dia)</p> </td> <td rowspan="2">   <p>Ingressos</p>   <p>vendidos</p> </td> <td rowspan="2">   <p>Saldo de</p>   <p>selos do dia</p> </td> <td rowspan="2">   <p>Selos empregados</p> </td> <td rowspan="2">   <p>Saldo de selos (para o dia o seguinte)</p> </td> <td rowspan="2">   <p>VISTO DO FISCAL</p> </td> </tr> <tr> <td>   <p>DATA</p> </td> <td>   <p>TOTAL</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> </tbody> </table>
 
 ANEXO Nº 11
 
