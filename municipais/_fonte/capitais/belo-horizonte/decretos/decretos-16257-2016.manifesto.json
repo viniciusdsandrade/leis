@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16257",
+  "data": "2016-03-18",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.257, de 18 de março de 2016",
+  "slug": "decretos-16257-2016",
+  "arquivo_sil": "dec16257.doc",
+  "ementa_sil": "Altera o Decreto nº 14.060/2010 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16257/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76535c2b12015398b008b10127",
+  "sil_id_doc_da_norma": "2c907f76535c2b12015398b008b10127",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16257-2016.md",
+  "sha256": "ea1902e2a109624555459866fae3866d8ec7405e16eec1458dd76c27f51c5e25",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16257-2016.doc",
+  "sha256_fonte": "8e4fa12b38f711a16bd1cbb1b978deb635949bf37cd84fe90bc5884986f9295a",
+  "sha256_corpo": "fea46680ecc75ca5d850168db92ca32af9027970bef83c2d30629288443ac770",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T22:07:47.607089",
+  "anexos": [
+    {
+      "nome": "dec16257-anexo.doc",
+      "sil_id_doc_da_norma": "2c907f76535c2b12015398b1702b012b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76535c2b12015398b1702b012b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16257-anexo.doc",
+      "sha256_fonte": "01c83de615cf094303f4479fd278fe126b01a40755b4d2316c20830ede723f1f",
+      "bytes": 30720
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

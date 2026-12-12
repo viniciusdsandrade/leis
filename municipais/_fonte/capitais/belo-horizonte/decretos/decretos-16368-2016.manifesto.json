@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16368",
+  "data": "2016-07-11",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.368, de 11 de julho de 2016",
+  "slug": "decretos-16368-2016",
+  "arquivo_sil": "dec16368.doc",
+  "ementa_sil": "Regulamenta a Lei nº 10.941/16.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16368/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7655c6abd40155def29d2f00fe",
+  "sil_id_doc_da_norma": "2c907f7655c6abd40155def29d2f00fe",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16368-2016.md",
+  "sha256": "d80df72e5816edb2a4c5ed3b29bc335cc3279089284be98b4d3255773b2d075f",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16368-2016.doc",
+  "sha256_fonte": "6619f7c486ce7e6703cd2b3148952fb29921ab7d74246b095d1697406b1d7f14",
+  "sha256_corpo": "d508e91b0cb2e48db245447d163e629916aa70254e0b52ca6d6a85b3d65b98d1",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:49:17.781059",
+  "anexos": [
+    {
+      "nome": "dec16368-anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f7655c6abd40155def2f1be0100",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7655c6abd40155def2f1be0100",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16368-anexo.pdf",
+      "sha256_fonte": "dd3dd1108354590fce1ed4b2cd93e4a5270943f7ed8ebe472f9686c151663b1a",
+      "bytes": 186241
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
