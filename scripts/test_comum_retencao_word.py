@@ -2,17 +2,20 @@
 revisão, que o textutil põe no texto; com notas de rodapé ou de fim no Word 6 ou 95, que ele não traz; e, do Word 97
 em diante, com imagem ou objeto embutido no texto do ato, que ele também não traz, ou com caixa de texto, que ele põe
 no fim do documento."""
+import io
 import os
 import struct
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (DocWordRetido, documento_para_md, extrair_texto, html_do_doc_word,  # noqa: E402
-                   motivo_retencao_docx, motivo_retencao_word, texto_do_word)
+                   motivo_retencao_docx, motivo_retencao_rtf, motivo_retencao_word, sem_copia_das_caixas_docx,
+                   texto_do_rtf, texto_do_word)
 from test_comum_campos_word import cfb, doc_word, textutil  # noqa: E402
 
 # posições, no FIB, do tamanho das notas de rodapé, dos comentários e das notas de fim
@@ -287,11 +290,9 @@ class HtmlDoDocWordTest(unittest.TestCase):
 
 def docx(*paragrafos):
     """.docx mínimo: o document.xml com os parágrafos dados, cada um texto ou um pedaço de XML já pronto."""
-    import io as _io
-    import zipfile as _zipfile
     corpo = "".join(p if p.startswith("<") else f"<w:p><w:r><w:t>{p}</w:t></w:r></w:p>" for p in paragrafos)
-    buf = _io.BytesIO()
-    with _zipfile.ZipFile(buf, "w") as z:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
         z.writestr("word/document.xml", '<?xml version="1.0"?><w:document xmlns:w="w"><w:body>' + corpo
                    + "</w:body></w:document>")
     return buf.getvalue()
@@ -327,6 +328,83 @@ class ImagemDocxTest(unittest.TestCase):
         self.assertIsNone(motivo_retencao_docx(docx("LEI Nº 1, DE 2 DE MAIO DE 2020", "Art. 1º Texto.", CAIXA_DOCX)))
         # o que não é .docx passa
         self.assertIsNone(motivo_retencao_docx(b"PK\x03\x04 quebrado"))
+
+
+class CopiaDasCaixasDocxTest(unittest.TestCase):
+    def caixa(self, atual, copia, dentro=""):
+        def txbx(texto):
+            return f"<w:txbxContent><w:p><w:r><w:t>{texto}</w:t></w:r></w:p>{dentro}</w:txbxContent>" if texto else ""
+        return (f'<mc:AlternateContent><mc:Choice Requires="wps">{txbx(atual)}</mc:Choice>'
+                f"<mc:Fallback><w:pict>{txbx(copia)}</w:pict></mc:Fallback></mc:AlternateContent>")
+
+    def documento(self, bruto):
+        with zipfile.ZipFile(io.BytesIO(bruto)) as z:
+            return z.read("word/document.xml").decode("utf-8")
+
+    def test_so_sai_a_copia_igual(self):
+        # leis de Natal: o fecho do prefeito, numa caixa de texto, saía duas vezes
+        fecho = self.caixa("PREFEITO", "PREFEITO")
+        bruto = docx(f"<w:p><w:r>{fecho}</w:r></w:p>", "Art. 1º Texto.",
+                     f"<w:p><w:r>{self.caixa('SIM', 'NÃO')}</w:r></w:p>")
+        xml = self.documento(sem_copia_das_caixas_docx(bruto))
+        self.assertEqual([xml.count(x) for x in ("PREFEITO", "SIM", "NÃO", "mc:Fallback>")], [1, 1, 1, 2])
+        self.assertIn("</mc:Choice></mc:AlternateContent></w:r></w:p><w:p><w:r><w:t>Art. 1º Texto.", xml)
+
+    def test_caixa_dentro_de_caixa(self):
+        dentro = self.caixa("8 metros", "8 metros")
+        bruto = docx(f"<w:p><w:r>{self.caixa('Rua', 'Rua', dentro)}</w:r></w:p>")
+        xml = self.documento(sem_copia_das_caixas_docx(bruto))
+        self.assertEqual((xml.count("Rua"), xml.count("8 metros"), xml.count("mc:Fallback")), (1, 1, 0))
+
+    def test_sem_copia_o_arquivo_volta_como_veio(self):
+        figura = "<w:p><mc:AlternateContent><mc:Choice/><mc:Fallback><w:pict/></mc:Fallback></mc:AlternateContent></w:p>"
+        for bruto in (docx("Art. 1º Texto."), docx("Art. 1º Texto.", figura, "<w:p><mc:Fallback/></w:p>"),
+                      b"PK\x03\x04 quebrado"):
+            self.assertIs(sem_copia_das_caixas_docx(bruto), bruto)
+
+
+def rtf(*paragrafos):
+    """RTF mínimo, com a tabela de fontes, o cabeçalho da página (com o brasão) e os parágrafos dados, já em RTF."""
+    return (b"{\\rtf1\\ansi\\ansicpg1252\\uc1{\\fonttbl{\\f0\\froman Times New Roman;}}{\\info{\\author fulano}}"
+            b"{\\header\\pard ESTADO DO ACRE{\\pict\\wmetafile8 0100}\\par}\r\n"
+            + b"\r\n".join(p.encode("cp1252") + b"\\par" for p in paragrafos) + b"}")
+
+
+EPIGRAFE_RTF = r"\b LEI N. 1.347, DE 27 DE DEZEMBRO DE 2000\b0"
+PLANILHA_RTF = (r"{\object\objemb\objw9817\objh5550{\*\objclass Excel.Sheet.8}{\*\objdata 01050000}"
+                r"{\result {\*\shppict{\pict\wmetafile8 0100}}{\nonshppict{\pict\wmetafile8 0100}}}}")
+FIGURA_RTF = r"{\*\shppict{\pict\pngblip 89504e47}}{\nonshppict{\pict\wmetafile8 0100}}"
+
+
+class ImagemRtfTest(unittest.TestCase):
+    MOTIVO = "imagem ou objeto do Word que o textutil não traz ({} no .rtf); conferir o documento"
+
+    def test_planilha_embutida_e_figura_retem(self):
+        # Lei 1.347/2000 do Acre: as tabelas da receita e da despesa são planilhas do Excel
+        bruto = rtf(EPIGRAFE_RTF, r"Art. 3\'b0 A Receita apresenta o seguinte desdobramento:", "Em R$ 1,00", PLANILHA_RTF,
+                    r"Art. 5\'b0 A despesa, por fun\'e7\'e3o:", FIGURA_RTF)
+        self.assertEqual(motivo_retencao_rtf(bruto), self.MOTIVO.format(2))  # a cópia para o leitor antigo não soma
+        with mock.patch("comum.shutil.which", return_value="/usr/bin/textutil"), self.assertRaises(DocWordRetido):
+            extrair_texto(bruto, "x.rtf")
+
+    def test_figura_da_forma_retem_e_forma_sem_imagem_passa(self):
+        forma = r"{\shp{\*\shpinst\shpleft0{\sp{\sn %s}{\sv %s}}{\shptxt Nota\par}}{\shprslt{\pict\wmetafile8 0100}}}"
+        self.assertEqual(motivo_retencao_rtf(rtf(EPIGRAFE_RTF, "Texto.", forma % ("pib", r"{\pict\pngblip 89504e47}"))),
+                         self.MOTIVO.format(1))
+        self.assertIsNone(motivo_retencao_rtf(rtf(EPIGRAFE_RTF, "Texto.", forma % ("shapeType", "202"))))
+
+    def test_cabecalho_timbre_e_assinatura_passam(self):
+        self.assertIsNone(motivo_retencao_rtf(rtf(EPIGRAFE_RTF, "Art. 1 Texto.")))  # o brasão no cabeçalho da página
+        self.assertIsNone(motivo_retencao_rtf(rtf(FIGURA_RTF, "ESTADO DO ACRE", EPIGRAFE_RTF, "Art. 1 Texto.")))
+        self.assertIsNone(motivo_retencao_rtf(rtf(EPIGRAFE_RTF, "Art. 1 Texto.", "Rio Branco, 27 de dezembro de 2000.",
+                                                  FIGURA_RTF, "FULANO DE TAL", "Governador")))
+
+    def test_bytes_crus_da_imagem_e_texto_alternativo_do_unicode(self):
+        # o \\bin traz os bytes da imagem sem escape, chaves inclusive; o \\uN traz o substituto para o leitor antigo
+        crua = b"{\\rtf1\\ansi " + EPIGRAFE_RTF.encode() + b"\\par{\\pict\\pngblip\\bin6 }}{{\\x}" + b"Art. 1\\u186\\'ba Fa\\'e7o\\par}"
+        self.assertEqual(motivo_retencao_rtf(crua), self.MOTIVO.format(1))
+        self.assertEqual(texto_do_rtf(crua).split("\r"), ["LEI N. 1.347, DE 27 DE DEZEMBRO DE 2000", "\x01Art. 1º Faço", ""])
+        self.assertIsNone(motivo_retencao_rtf(b"{\\rtf1 }}} {"))
 
 
 if __name__ == "__main__":

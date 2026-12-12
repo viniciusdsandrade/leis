@@ -7,6 +7,7 @@ import gzip
 import html as _html
 import hashlib
 import io
+import itertools
 import json
 import os
 import re
@@ -23,6 +24,7 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from html2md import HEADINGS, LABEL, convert
+import numeracao_word
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
 DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
@@ -563,12 +565,15 @@ def _fluxos_do_word(bruto):
         return None
 
 
-def texto_do_word(bruto, parte=0):
-    """(texto, None) do documento principal do .doc do Word 97 em diante, lido do binário (FIB e tabela de peças do
-    MS-DOC), com os caracteres de controle do Word, entre eles as marcas de campo; (None, motivo) quando não dá para
-    lê-lo: OLE que não é do Word, Word 6 ou 95, documento criptografado ou estrutura que não fecha. `parte` escolhe
-    outra parte do documento, na ordem em que o FIB dá o tamanho de cada uma (_CCP_WORD_97): 6 é o texto das caixas
-    de texto."""
+# o .doc aberto: os fluxos WordDocument e de tabela; (posição, tamanho) de cada estrutura no de tabela, na ordem do FIB;
+# as peças do texto, (primeiro caractere, fim, posição no WordDocument, bytes por caractere); e o tamanho de cada parte
+DocumentoWord = collections.namedtuple("DocumentoWord", "wd tabela estruturas pecas tamanhos")
+
+
+def _abrir_doc_word(bruto):
+    """(DocumentoWord, None) do .doc do Word 97 em diante, lido do binário (FIB e tabela de peças do MS-DOC), ou
+    (None, motivo) quando não dá para lê-lo: OLE que não é do Word, Word 6 ou 95, documento criptografado ou estrutura
+    que não fecha."""
     fluxos = _fluxos_do_word(bruto)
     if fluxos is None:
         return None, "OLE sem o fluxo WordDocument legível"
@@ -583,38 +588,55 @@ def texto_do_word(bruto, parte=0):
         tabela = fluxos.get("1Table" if opcoes & 0x0200 else "0Table")
         if tabela is None:
             return None, "sem o fluxo de tabela do Word"
-        cslw, ccps = struct.unpack_from("<H", wd, 0x3E)[0], struct.unpack_from("<8I", wd, _CCP_WORD_97)
-        de, ccp_text = sum(ccps[:parte]), ccps[parte]
+        cslw, tamanhos = struct.unpack_from("<H", wd, 0x3E)[0], struct.unpack_from("<8I", wd, _CCP_WORD_97)
         rg = 0x40 + cslw * 4
-        if struct.unpack_from("<H", wd, rg)[0] < 34:
+        quantas = struct.unpack_from("<H", wd, rg)[0]
+        if quantas < 34:
             return None, "FIB sem a posição da tabela de peças"
-        fc_clx, lcb_clx = struct.unpack_from("<II", wd, rg + 2 + 33 * 8)
+        estruturas = list(struct.iter_unpack("<II", wd[rg + 2:rg + 2 + 8 * quantas]))
+        fc_clx, lcb_clx = estruturas[33]
         clx, i = tabela[fc_clx:fc_clx + lcb_clx], 0
         while i < len(clx) and clx[i] == 1:  # Prc: propriedades, antes da tabela de peças
             i += 3 + struct.unpack_from("<h", clx, i + 1)[0]
         if i >= len(clx) or clx[i] != 2:
             return None, "CLX sem a tabela de peças"
         lcb = struct.unpack_from("<I", clx, i + 1)[0]
-        pecas, n = clx[i + 5:i + 5 + lcb], (lcb - 4) // 12
-        cps = struct.unpack_from(f"<{n + 1}I", pecas)
-        partes = []
+        plc, n = clx[i + 5:i + 5 + lcb], (lcb - 4) // 12
+        cps, pecas = struct.unpack_from(f"<{n + 1}I", plc), []
         for k in range(n):
-            if cps[k] >= de + ccp_text:
-                break
-            pulo = max(de - cps[k], 0)
-            qtd = max(min(cps[k + 1], de + ccp_text) - cps[k] - pulo, 0)
-            fc = struct.unpack_from("<I", pecas, 4 * (n + 1) + 8 * k + 2)[0]
-            if fc & 0x40000000:  # comprimido: um byte por caractere
-                inicio = (fc & 0x3FFFFFFF) // 2 + pulo
-                partes.append("".join(_ANSI_WORD[b] for b in wd[inicio:inicio + qtd]))
-            else:
-                inicio = (fc & 0x3FFFFFFF) + 2 * pulo
-                partes.append(wd[inicio:inicio + 2 * qtd].decode("utf-16-le", "surrogatepass"))
-        texto = "".join(partes)
-    except (struct.error, IndexError, UnicodeDecodeError):
+            fc = struct.unpack_from("<I", plc, 4 * (n + 1) + 8 * k + 2)[0]
+            comprimida = bool(fc & 0x40000000)  # um byte por caractere
+            fc &= 0x3FFFFFFF
+            pecas.append((cps[k], cps[k + 1], fc // 2 if comprimida else fc, 1 if comprimida else 2))
+    except (struct.error, IndexError):
         return None, "FIB ou tabela de peças do Word ilegível"
-    # ccpText conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
-    if len(texto.encode("utf-16-le", "surrogatepass")) // 2 != ccp_text:
+    return DocumentoWord(wd, tabela, estruturas, pecas, tamanhos), None
+
+
+def texto_do_word(bruto, parte=0):
+    """(texto, None) do documento principal do .doc do Word 97 em diante, lido do binário (_abrir_doc_word), com os
+    caracteres de controle do Word, entre eles as marcas de campo; (None, motivo) quando não dá para lê-lo. `parte`
+    escolhe outra parte do documento, na ordem em que o FIB dá o tamanho de cada uma (_CCP_WORD_97): 6 é o texto das
+    caixas de texto."""
+    doc, motivo = _abrir_doc_word(bruto)
+    if doc is None:
+        return None, motivo
+    de, tamanho = sum(doc.tamanhos[:parte]), doc.tamanhos[parte]
+    partes = []
+    try:
+        for cp, cp_fim, fc, largura in doc.pecas:
+            if cp >= de + tamanho:
+                break
+            pulo = max(de - cp, 0)
+            qtd = max(min(cp_fim, de + tamanho) - cp - pulo, 0)
+            trecho = doc.wd[fc + largura * pulo:fc + largura * (pulo + qtd)]
+            partes.append("".join(_ANSI_WORD[b] for b in trecho) if largura == 1
+                          else trecho.decode("utf-16-le", "surrogatepass"))
+    except UnicodeDecodeError:
+        return None, "FIB ou tabela de peças do Word ilegível"
+    texto = "".join(partes)
+    # o tamanho conta unidades de UTF-16: o caractere fora do plano básico ocupa duas
+    if len(texto.encode("utf-16-le", "surrogatepass")) // 2 != tamanho:
         return None, "tabela de peças do Word sem o texto inteiro"
     return texto, None
 
@@ -747,6 +769,96 @@ def sem_instrucoes_de_campo(html, txt, texto):
                                 "do textutil; conferir o documento")
         saidas.append(_sem_letras(pedacos, donos, achadas))
     return saidas[0], saidas[1], None
+
+
+# o que abre ou fecha um bloco no HTML do textutil: o número da lista entra depois dele, antes da formatação do texto
+_TAG_DE_BLOCO = re.compile(r"</?(?:p|li|ol|ul|td|th|tr|table|tbody|div|h[1-6]|body|br)\b", re.I)
+
+
+def _prefixo_comum(a, b):
+    """Quantos caracteres iguais os dois textos têm no começo."""
+    return next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+
+
+def com_numeracao(html, paragrafos):
+    """(html, None): o HTML do textutil com o número da lista na frente de cada parágrafo que o tem; (None, motivo)
+    quando algum não tem lugar. `paragrafos` são os Paragrafo de numeracao_word, na ordem do documento.
+
+    As letras dos parágrafos e as do HTML, sem espaços e sem caixa, são as mesmas, a menos de um símbolo aqui e ali. O
+    parágrafo numerado é o bloco do HTML que começa pelas letras dele e mais letras vizinhas tem em comum com o
+    documento, perto do lugar que a ordem lhe dá. O número entra antes da formatação do texto, e depois do " | " de
+    separar_celulas_word, que não conta como letra e abre bloco.
+
+    O parágrafo numerado sem texto, como os da coluna "ITEM" das tabelas da Lei 1.715/2006 do Acre, é o <p> vazio de
+    mesma ordem entre as letras vizinhas. A linha irregular de tabela, que o textutil cola num parágrafo só, não traz o
+    <p> da célula vazia: o número dela vai para a frente do texto seguinte, com o separador ("1. | Não manter o DML no
+    local licenciado | Art. 9º", no Decreto 11.601/2004 de Belo Horizonte)."""
+    if not any(p.numero for p in paragrafos):
+        return html, None
+    pedacos = PEDACO_HTML.findall(html)
+    corpo = next((k for k, pedaco in enumerate(pedacos) if pedaco[:5].lower() == "<body"), 0)
+    # as letras do HTML; {posição da primeira letra do bloco: o pedaço em que o texto dele começa}; e {posição: o começo
+    # de cada <p> sem texto que vem antes da letra dela}
+    saida, blocos, vazios, bloco, aberto = "", {}, collections.defaultdict(list), corpo, None
+    for k, pedaco in enumerate(pedacos[corpo:], corpo):
+        letras = "".join(_letra_comparavel(c) for c in _html.unescape(pedaco) if _conta_como_letra(c))
+        if len(pedaco) > 1 and pedaco[0] == "<":
+            if _TAG_DE_BLOCO.match(pedaco):
+                bloco = k + 1
+            if re.match(r"</(?:p|li)\b", pedaco, re.I) and aberto is not None:
+                vazios[len(saida)].append(aberto)
+            if re.match(r"</?(?:p|li)\b", pedaco, re.I):
+                aberto = None if pedaco[1] == "/" else k + 1
+        elif pedaco == "|":
+            bloco = k + 1 + (k + 1 < len(pedacos) and pedacos[k + 1].isspace())
+        elif letras:
+            if bloco is not None:
+                blocos[len(saida)] = bloco
+            saida, bloco, aberto = saida + letras, None, None
+    comecos = [*blocos, len(saida)]
+    partes = ["".join(_letra_comparavel(c) for c in p.texto if _conta_como_letra(c) and c != "|") for p in paragrafos]
+    documento, inicios = "".join(partes), [0, *itertools.accumulate(map(len, partes))]
+
+    def lugar(inicio, esperado, minimo):
+        """O começo de bloco do HTML que é o do texto do documento na letra `inicio`, ou None."""
+        antes, depois = documento[max(0, inicio - _CONTEXTO_CAMPO):inicio], documento[inicio:inicio + _CONTEXTO_CAMPO]
+        do_paragrafo = len(partes[bisect.bisect_right(inicios, inicio) - 1]) if depois else 0
+
+        def em_comum(p):
+            return (_prefixo_comum(antes[::-1], saida[max(0, p - len(antes)):p][::-1]),
+                    _prefixo_comum(depois, saida[p:p + len(depois)]))
+
+        perto = comecos[bisect.bisect_left(comecos, max(minimo, esperado - _FOLGA_CAMPO)):
+                        bisect.bisect_right(comecos, esperado + _FOLGA_CAMPO)]
+        if not perto:
+            return None
+        p = max(perto, key=lambda p: (sum(em_comum(p)), -abs(p - esperado)))
+        de_antes, de_depois = em_comum(p)
+        # as primeiras letras do parágrafo têm de ser as dele, e as vizinhas, bastantes para não ser outro
+        bastam = de_depois >= min(4, do_paragrafo) and de_antes + de_depois >= min(8, len(antes) + len(depois))
+        return p if bastam else None
+
+    antes_de, desvio, minimo = collections.defaultdict(str), 0, 0
+    for k, paragrafo in enumerate(paragrafos):
+        if not paragrafo.numero:
+            continue
+        p, onde, separador = lugar(inicios[k], inicios[k] + desvio, minimo), None, " "
+        if p is not None and partes[k]:
+            onde = blocos.get(p)
+        elif p is not None:
+            # os parágrafos sem texto que o documento e o HTML têm antes dessa letra, um a um
+            juntos = range(bisect.bisect_left(inicios, inicios[k]), bisect.bisect_right(inicios, inicios[k]))
+            irmaos = [j for j in juntos if j < len(partes) and not partes[j]]
+            if len(irmaos) == len(vazios[p]):
+                onde, separador = vazios[p][irmaos.index(k)], ""
+            elif paragrafo.celula:
+                onde, separador = blocos.get(p), " | "
+        if onde is None:
+            return None, (f"número automático do Word ({paragrafo.numero}) sem lugar na saída do textutil; conferir o "
+                          "documento")
+        antes_de[onde] += paragrafo.numero + separador
+        desvio, minimo = p - inicios[k], p + bool(partes[k])
+    return "".join(_html.escape(antes_de.get(k, ""), quote=False) + pedaco for k, pedaco in enumerate(pedacos)), None
 
 
 # No texto do Word, a imagem ou o objeto em linha (a figura colada, a planilha e a equação embutidas) e o objeto
@@ -985,12 +1097,146 @@ def motivo_retencao_docx(bruto):
             partes.append(" ")
         else:
             partes.append("\r")
-    visivel = "".join(partes)
+    return _motivo_imagem_no_ato("".join(partes), ".docx")
+
+
+_ALTERNATIVA_DOCX = re.compile(rb"<(/?)mc:(AlternateContent|Fallback)\b[^>]*?(/?)>")
+
+
+def sem_copia_das_caixas_docx(bruto):
+    """O .docx sem a segunda cópia das caixas de texto, ou `bruto` como veio quando não há nenhuma.
+
+    O Word grava a caixa de texto duas vezes: a atual (mc:Choice) e a do leitor antigo (mc:Fallback). O Word mostra uma
+    só, e o textutil escreve as duas: o fecho "Palácio “FELIPE CAMARÃO” em Natal [...] PREFEITO" saía repetido em 18
+    leis de Natal. Só sai a cópia de texto igual ao da primeira."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(bruto)) as z:
+            xml = z.read("word/document.xml")
+            partes = {i: z.read(i) for i in z.infolist()} if b"<mc:Fallback" in xml else {}
+    except (zipfile.BadZipFile, KeyError, OSError):
+        return bruto
+
+    def texto(trecho):
+        return b"".join(re.findall(rb"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", trecho))
+
+    cortes, abertas, copia, nivel = [], [], None, 0
+    for m in _ALTERNATIVA_DOCX.finditer(xml):
+        fecha, nome, vazia = m.groups()
+        if nome == b"AlternateContent" and not vazia and copia is None:
+            abertas = abertas[:-1] if fecha else [*abertas, m.end()]
+        elif nome == b"Fallback" and not vazia:  # dentro da cópia pode haver outra: vale a de fora
+            nivel += -1 if fecha else 1
+            if not fecha and nivel == 1:
+                copia = m.start()
+            elif fecha and nivel == 0:
+                da_copia = texto(xml[copia:m.start()])
+                if da_copia and abertas and da_copia == texto(xml[abertas[-1]:copia]):
+                    cortes.append((copia, m.end()))
+                copia = None
+    if not cortes:
+        return bruto
+    for inicio, fim in reversed(cortes):
+        xml = xml[:inicio] + xml[fim:]
+    saida = io.BytesIO()
+    with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
+        for parte, conteudo in partes.items():
+            z.writestr(parte, xml if parte.filename == "word/document.xml" else conteudo)
+    return saida.getvalue()
+
+
+# no RTF: o byte em hexadecimal, a palavra de controle com o número, o símbolo de controle, a chave e o texto
+_PECA_RTF = re.compile(rb"\\'([0-9a-fA-F]{2})|\\([a-zA-Z]+)(-?\d+)? ?|\\([^a-zA-Z])|([{}])|([^\\{}\r\n]+)")
+# os grupos que não são texto do ato: o cabeçalho, o rodapé e as tabelas do documento, e a cópia da imagem para o
+# leitor antigo (nonshppict, shprslt), que repete a do grupo ao lado
+_DESTINO_FORA_DO_ATO_RTF = re.compile(
+    rb"(?:header|footer)[lrf]?|fonttbl|colortbl|stylesheet|info|footnote|nonshppict|shprslt")
+_QUEBRA_RTF = {b"par", b"line", b"sect", b"page", b"row", b"cell"}
+
+
+def texto_do_rtf(bruto):
+    """O texto do RTF, com IMAGEM_EM_LINHA_WORD no lugar de cada imagem (pict) e de cada objeto embutido (object) e com
+    o número da lista (listtext, pntext) entre INICIO_NUMERO_RTF e FIM_NUMERO_RTF."""
+    partes, pilha, i = [], [], 0
+    # o estado do grupo: fora do ato, sem texto, o tamanho da reserva do \uN (\ucN) e o número da lista; e o \*
+    fora, mudo, reserva, no_numero, opcional = False, False, 1, False, False
+    pular = 0  # o que falta saltar do texto alternativo que segue o \uN
+    while i < len(bruto):
+        m = _PECA_RTF.match(bruto, i)
+        if not m:
+            i += 1
+            continue
+        i = m.end()
+        hexa, palavra, numero, simbolo, chave, texto = m.groups()
+        if chave == b"{":
+            pilha.append((fora, mudo, reserva, no_numero))
+            opcional, pular = False, 0
+        elif chave == b"}":
+            era_numero = no_numero
+            if pilha:
+                fora, mudo, reserva, no_numero = pilha.pop()
+            if era_numero and not no_numero:
+                partes.append(numeracao_word.FIM_NUMERO_RTF)
+            opcional, pular = False, 0
+        elif palavra == b"bin":
+            i += max(0, int(numero or 0))  # os bytes da imagem, crus
+        elif fora:
+            continue
+        elif palavra:
+            # o grupo \* é de quem o conhece: o da imagem e o da forma contam, os demais ficam fora
+            if _DESTINO_FORA_DO_ATO_RTF.fullmatch(palavra) or opcional and palavra not in (b"shppict", b"shpinst"):
+                fora = True
+            elif palavra in (b"pict", b"object"):
+                partes.append(IMAGEM_EM_LINHA_WORD)
+                fora = True
+            elif palavra in (b"sn", b"sv"):
+                mudo = True  # o nome e o valor da propriedade da forma, que pode ser uma imagem
+            elif palavra in (b"listtext", b"pntext") and not no_numero:
+                partes.append(numeracao_word.INICIO_NUMERO_RTF)
+                no_numero = True
+            elif palavra in _QUEBRA_RTF:
+                partes.append("\r")
+            elif palavra == b"tab":
+                partes.append(" ")
+            elif palavra == b"uc":
+                reserva = int(numero or 1)
+            elif palavra == b"u" and numero and not mudo:
+                partes.append(chr(int(numero) % 0x10000))
+                pular = reserva
+            opcional = False
+        elif simbolo:
+            opcional = simbolo == b"*"
+            if simbolo in b"~_-" and not mudo:
+                partes.append({b"~": "\xa0", b"_": "-"}.get(simbolo, ""))
+            elif simbolo in b"{}\\" and not mudo:
+                partes.append(simbolo.decode())
+            elif simbolo in b"\r\n":
+                partes.append("\r")  # a barra no fim da linha é \par
+        elif not mudo:
+            letras = bytes([int(hexa, 16)]) if hexa else texto
+            if pular:
+                saltadas = min(pular, len(letras))
+                letras, pular = letras[saltadas:], pular - saltadas
+            partes.append(letras.decode("cp1252", "replace"))
+    return "".join(partes)
+
+
+def motivo_retencao_rtf(bruto):
+    """O motivo para reter o RTF cujo texto do ato mostra imagem ou objeto, que o textutil não traz, ou None.
+
+    É a regra do .docx, com as mesmas passagens: o timbre, a assinatura escaneada no fecho e a forma sem imagem. Na
+    Lei 1.347/2000 do Acre, que estima a receita e fixa a despesa de 2001, as cinco tabelas do orçamento são planilhas
+    do Excel embutidas, e o texto saía só com o "Em R$ 1,00" de cada uma."""
+    return _motivo_imagem_no_ato(texto_do_rtf(bruto), ".rtf")
+
+
+def _motivo_imagem_no_ato(visivel, formato):
+    """O motivo para reter o documento cujo texto `visivel` traz IMAGEM_EM_LINHA_WORD do título do ato em diante
+    (_fora_do_timbre) e fora do fecho (_no_fecho), ou None."""
     conta = _fora_do_timbre(visivel)
-    em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
-                   if conta(m.start()) and not _no_fecho(visivel, m.start()))
-    if em_linha:
-        return f"imagem ou objeto do Word que o textutil não traz ({em_linha} no .docx); conferir o documento"
+    quantas = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
+                  if conta(m.start()) and not _no_fecho(visivel, m.start()))
+    if quantas:
+        return f"imagem ou objeto do Word que o textutil não traz ({quantas} no {formato}); conferir o documento"
     return None
 
 
@@ -1016,11 +1262,11 @@ def motivo_retencao_word(bruto):
 
 
 def html_do_doc_word(src):
-    """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo) e
-    com as células de tabela coladas separadas (separar_celulas_word). O .doc que não se lê do binário (Word 6 ou 95,
-    criptografado) e o OLE que não é do Word passam sem a retirada das instruções. O .doc com comentários de revisão,
-    com notas no Word 6 ou 95, ou com imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do
-    textutil (motivo_retencao_word)."""
+    """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo), com
+    as células de tabela coladas separadas (separar_celulas_word) e com os números da numeração automática
+    (com_numeracao). O .doc que não se lê do binário (Word 6 ou 95, criptografado) e o OLE que não é do Word passam sem
+    a retirada das instruções e sem os números. O .doc com comentários de revisão, com notas no Word 6 ou 95, ou com
+    imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do textutil (motivo_retencao_word)."""
     with open(src, "rb") as f:
         bruto = f.read()
     motivo = motivo_retencao_word(bruto)
@@ -1033,16 +1279,47 @@ def html_do_doc_word(src):
         html, txt, motivo = sem_instrucoes_de_campo(html, txt, texto)
         if motivo:
             return None, motivo
-    return separar_celulas_word(html, txt)
+    html, motivo = separar_celulas_word(html, txt)
+    if motivo or texto is None:
+        return html, motivo
+    for inicio, fim in faixas_de_instrucao(texto):
+        texto = texto[:inicio] + "\0" * (fim - inicio) + texto[fim:]
+    try:
+        return com_numeracao(html, numeracao_word.paragrafos_do_doc(_abrir_doc_word(bruto)[0], texto))
+    except numeracao_word.NumeracaoIlegivel as e:
+        return None, str(e)
+
+
+def html_do_docx_ou_rtf(src):
+    """(html, motivo) do .docx, do .odt ou do RTF em `src` pelo textutil. O do .docx sai sem a cópia das caixas de texto
+    (sem_copia_das_caixas_docx), e o do .docx e o do RTF, com os números da numeração automática (com_numeracao). Fica
+    retido antes do textutil o que tem imagem ou objeto no texto do ato (motivo_retencao_docx, motivo_retencao_rtf)."""
+    with open(src, "rb") as f:
+        bruto = f.read()
+    try:
+        if bruto[:2] == b"PK":
+            motivo, paragrafos = motivo_retencao_docx(bruto), numeracao_word.paragrafos_do_docx(bruto)
+            with open(src, "wb") as f:
+                f.write(sem_copia_das_caixas_docx(bruto))
+        elif bruto[:5] == b"{\\rtf":
+            motivo, paragrafos = motivo_retencao_rtf(bruto), numeracao_word.paragrafos_do_rtf(texto_do_rtf(bruto))
+        else:
+            motivo, paragrafos = None, []
+    except numeracao_word.NumeracaoIlegivel as e:
+        return None, str(e)
+    if motivo:
+        return None, motivo
+    r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
+    return com_numeracao(r.stdout.decode("utf-8", "replace"), paragrafos)
 
 
 def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
-    O .doc do Word passa por html_do_doc_word, que tira as instruções de campo e separa as células de tabela que o
-    HTML do textutil cola; quando não faz isso com segurança, ou quando o textutil não daria o documento como o
-    Word o mostra (comentários de revisão; notas no Word 6 e 95; imagem, objeto embutido e caixa de texto no texto do
-    ato), levanta DocWordRetido."""
+    O .doc do Word passa por html_do_doc_word, e o .docx e o RTF, por html_do_docx_ou_rtf, que corrigem o que o
+    textutil cola, repete ou deixa de fora. Quando não dá para corrigir com segurança, ou quando o textutil não daria o
+    documento como o Word o mostra (comentários de revisão; notas no Word 6 e 95; imagem, objeto embutido e caixa de
+    texto no texto do ato), levanta DocWordRetido."""
     ext = os.path.splitext(url.split("?")[0])[1].lower()
     if imagem_bruta(bruto):
         return None, ocr_imagem(bruto)[0]
@@ -1059,16 +1336,11 @@ def extrair_texto(bruto, url="", content_type=""):
             with open(src, "wb") as f:
                 f.write(bruto)
             if shutil.which("textutil"):
-                if bruto.startswith(b"\xd0\xcf\x11\xe0"):
-                    html, motivo = html_do_doc_word(src)
-                    if motivo:
-                        raise DocWordRetido(motivo)
-                    return html, None
-                motivo = motivo_retencao_docx(bruto) if bruto[:2] == b"PK" else None
+                ole = bruto.startswith(b"\xd0\xcf\x11\xe0")
+                html, motivo = html_do_doc_word(src) if ole else html_do_docx_ou_rtf(src)
                 if motivo:
                     raise DocWordRetido(motivo)
-                r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
-                return r.stdout.decode("utf-8", "replace"), None
+                return html, None
             return None, texto_office_sem_textutil(bruto, src, ext)
     return decodificar(bruto, content_type), None
 
