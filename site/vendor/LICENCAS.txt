@@ -7,6 +7,9 @@ Integridade do pacote no registro do npm: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+v
 O arquivo embute as dependências do markdown-it: entities 8.1.0, linkify-it 6.1.0, mdurl 2.1.0,
 punycode.js 2.3.1 e uc.micro 3.0.0. As licenças seguem.
 
+A fonte Source Serif 4 fica em ../fontes/, com a licença dela (SIL Open Font License 1.1) em
+../fontes/LICENCA.txt.
+
 ------------------------------------------------------------------------------
 markdown-it
 ------------------------------------------------------------------------------
