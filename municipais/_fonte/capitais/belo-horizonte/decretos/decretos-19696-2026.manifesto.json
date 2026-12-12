@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "19696",
+  "data": "2026-08-14",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 19.696, de 14 de agosto de 2026",
+  "slug": "decretos-19696-2026",
+  "arquivo_sil": "dec19696.doc",
+  "ementa_sil": "Institui o Protocolo de Calor de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19696/2026",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a023d4b11a0289",
+  "sil_id_doc_da_norma": "2c907f769fbe234101a023d4b11a0289",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2026/decretos-19696-2026.md",
+  "sha256": "3e4a1189b11d83ebccf04909764bd02eb175fe79619eddd23ecb65656e7d682a",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-19696-2026.doc",
+  "sha256_fonte": "de207a2fd120452a6a0b23231f355cfb3938f316621fa0dc60987686ad222762",
+  "sha256_corpo": "2301e7e176ff6228f9e4629e1a48fc68cf67c0982bd195199f1c2c0febb0e3fb",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-09T18:12:25.505869",
+  "anexos": [
+    {
+      "nome": "dec19696-anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f769fbe234101a023d48b030286",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a023d48b030286",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec19696-anexo.pdf",
+      "sha256_fonte": "2ecb07124991231775050b3266025f0e6e3ee7fd997f284e57cd887256e18fe5",
+      "bytes": 327754
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "19856",
+  "data": "2026-12-02",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 19.856, de 2 de dezembro de 2026",
+  "slug": "decretos-19856-2026",
+  "arquivo_sil": "dec19856.doc",
+  "ementa_sil": "Dispõe sobre a distribuição, identificação, codificação e forma de recrutamento dos cargos de provimento em comissão e funções gratificadas de que trata a Lei nº 11.065, de 1º de agosto de 2017, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19856/2026",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a24096b1e602b8",
+  "sil_id_doc_da_norma": "2c907f76a1e3a31801a24096b1e602b8",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2026/decretos-19856-2026.md",
+  "sha256": "f0959724b304f8fb7c4693d2961d7f1021373b56f16c46b116614cd0655e09db",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-19856-2026.doc",
+  "sha256_fonte": "31293d8e75244d6b5e6edaa4e0957eb27904003899a7b48aac9ae3b59e9f4f1b",
+  "sha256_corpo": "0f70e621ffef9cc900e274cd192830aabb388e2f348526153045fe32856ac04f",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-09T17:42:45.996815",
+  "anexos": [
+    {
+      "nome": "dec19856-anexos-atual.doc",
+      "sil_id_doc_da_norma": "2c907f76a1e3a31801a2409223fd02ae",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a2409223fd02ae",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec19856-anexos-atual.doc",
+      "sha256_fonte": "95098d518933e5a9607d2ea90853be0cf02ebf63acd68615686689ba8732fd16",
+      "bytes": 654848
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
