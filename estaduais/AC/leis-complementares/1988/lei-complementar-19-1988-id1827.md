@@ -135,9 +135,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Diretor-Geral da Secretaria Diretor de Finanças e Planejamento Assessor-Chefe Jurídico Assessor-Chefe Administrativo Assessor-Técnico de Recursos Humanos Chefe de Gabinete da Presidência Chefe de Gabinete da Vice-Presidência Assessor de Desembargador Chefe de Gabinete de Desembargador Chefe de Seção Assessor Técnico-Administrativo Assistente Policial Militar Secretário da Presidência Secretário da Vice-Presidência Assessor-Chefe do Plenário Chefe de Setor | PJ-DSE PJ-DSE PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-102.4 PJ-DAS-102.3 PJ-DAS-101.4 PJ-DAS-102.3 PJ-DAS-102.1 PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-102.3 PJ-DAS-101.1 | 01 01 01 01 01 01 01 14 07 06 02 01 01 01 01 35 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral da Secretaria </p>         <p>Diretor de Finanças e Planejamento</p>         <p>Assessor-Chefe Jurídico</p>         <p>Assessor-Chefe Administrativo</p>         <p>Assessor-Técnico de Recursos Humanos</p>         <p>Chefe de Gabinete da Presidência</p>         <p>Chefe de Gabinete da Vice-Presidência</p>         <p>Assessor de Desembargador</p>         <p>Chefe de Gabinete de Desembargador</p>         <p>Chefe de Seção</p>         <p>Assessor Técnico-Administrativo</p>         <p>Assistente Policial Militar</p>         <p>Secretário da Presidência</p>         <p>Secretário da Vice-Presidência</p>         <p>Assessor-Chefe do Plenário</p>         <p>Chefe de Setor</p>       </td>       <td>         <p>PJ-DSE</p>         <p>PJ-DSE</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-102.4</p>         <p>PJ-DAS-102.3</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-102.3</p>         <p>PJ-DAS-102.1</p>         <p>PJ-DAS-101.2</p>         <p>PJ-DAS-101.1</p>         <p>PJ-DAS-102.3</p>         <p>PJ-DAS-101.1</p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>14</p>         <p>07</p>         <p>06</p>         <p>02</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>35</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -149,9 +147,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrevente Juramentado Oficial de Justiça Chefe de Gabinete | PJ - DAI - NS - 111.3 PJ - DAI - NS – 111.3 PJ - DAI - NS - 111.3 | 06 03 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrevente Juramentado </p>         <p>Oficial de Justiça</p>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>PJ - DAI - NS - 111.3</p>         <p> PJ - DAI - NS – 111.3</p>         <p>PJ - DAI - NS - 111.3</p>       </td>       <td>         <p>06</p>         <p>03</p>         <p>02</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO III — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -161,9 +157,7 @@ baixado_em: 2026-10-13
 
 **2ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrivão Tabelião Oficial de Registro Distribuidor Partidor Avaliador-Contador Depositário Público Escrivão Substituto Tabelião Substituto Oficial de Registro Substituto | PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.4 PJ - DAS - 101.1 PJ - DAS - 101.1 PJ - DAS - 101.1 | 13 02 08 02 02 02 02 13 02 08 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong> </p>       </td>       <td>         <p><strong>SÍMBOLO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrivão</p>         <p>Tabelião</p>         <p>Oficial de Registro</p>         <p>Distribuidor</p>         <p>Partidor</p>         <p>Avaliador-Contador</p>         <p>Depositário Público</p>         <p>Escrivão Substituto</p>         <p>Tabelião Substituto</p>         <p>Oficial de Registro Substituto</p>       </td>       <td>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.4</p>         <p>PJ - DAS - 101.1</p>         <p>PJ - DAS - 101.1</p>         <p>PJ - DAS - 101.1 </p>       </td>       <td>         <p>13</p>         <p>02</p>         <p>08</p>         <p>02</p>         <p>02</p>         <p>02</p>         <p>02</p>         <p>13</p>         <p>02</p>         <p>08</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO IV — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -173,9 +167,7 @@ baixado_em: 2026-10-13
 
 **1ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrivão Tabelião Oficial de Registro Contador - Distribuidor - Partidor Avaliador-Depositário Público Escrivão Substituto Tabelião Substituto Oficial de Registro Substituto | PJ - DAS - 101.3 PJ - DAS - 101.3 PJ - DAS - 101.3 PJ - DAS - 101.3 PJ - DAS - 101.1 PJ - DAS - 101.1 PJ - DAS - 101. | 18 18 18 18 18 18 18 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong> </p>       </td>       <td>         <p><strong>SÍMBOLO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrivão</p>         <p>Tabelião</p>         <p>Oficial de Registro</p>         <p>Contador - Distribuidor - Partidor</p>         <p>Avaliador-Depositário Público</p>         <p>Escrivão Substituto</p>         <p>Tabelião Substituto</p>         <p>Oficial de Registro Substituto</p>       </td>       <td>         <p>PJ - DAS - 101.3</p>         <p>PJ - DAS - 101.3</p>         <p>PJ - DAS - 101.3</p>         <p>PJ - DAS - 101.3</p>         <p>PJ - DAS - 101.1</p>         <p>PJ - DAS - 101.1</p>         <p>PJ - DAS - 101.</p>         <p><br></p>       </td>       <td>         <p>18</p>         <p>18</p>         <p>18</p>         <p>18</p>         <p>18</p>         <p>18</p>         <p>18</p>         <p> </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO V — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -185,9 +177,7 @@ baixado_em: 2026-10-13
 
 **OFÍCIOS JUDICIAIS DE 2ª ENTRÂNCIA**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrevente Juramentado Oficial de Justiça Comissário de Menor | PJ - DAI - NS - 111.2 PJ - DAI - NS - 111.2 PJ - DAI - NS - 111.2 | 60 72 04 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrevente Juramentado</p>         <p>Oficial de Justiça</p>         <p>Comissário de Menor</p>       </td>       <td>         <p>PJ - DAI - NS - 111.2</p>         <p>PJ - DAI - NS - 111.2 </p>         <p>PJ - DAI - NS - 111.2</p>       </td>       <td>         <p>60</p>         <p>72</p>         <p>04</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO VI — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -197,9 +187,7 @@ baixado_em: 2026-10-13
 
 **OFÍCIOS JUDICIAIS DE 1ª ENTRÂNCIA**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrevente Juramentado Oficial de Justiça Comissário de Menor | PJ - DAI - NS - 111.1 PJ - DAI - NS - 111.1 PJ - DAI - NS - 111.1 | 50 54 18 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrevente Juramentado</p>         <p>Oficial de Justiça</p>         <p>Comissário de Menor</p>       </td>       <td>         <p>PJ - DAI - NS - 111.1</p>         <p>PJ - DAI - NS - 111.1 </p>         <p>PJ - DAI - NS - 111.1</p>       </td>       <td>         <p>50</p>         <p>54</p>         <p>18</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO VII — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -213,9 +201,7 @@ baixado_em: 2026-10-13
 
 **OFÍCIOS JUDICIAIS DE DISTRITO**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Escrevente Juramentado Oficial de Justiça Comissário de Menor | PJ - DAS - NS – 101.1 PJ - DAI - NM - 111.2 PJ - DAI - NM - 111.1 | 50 50 50 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Escrevente Juramentado</p>         <p>Oficial de Justiça</p>         <p>Comissário de Menor</p>       </td>       <td>         <p>PJ - DAS - NS – 101.1</p>         <p>PJ - DAI - NM - 111.2</p>         <p>PJ - DAI - NM - 111.1</p>       </td>       <td>         <p>50</p>         <p>50</p>         <p>50</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO VIII — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -225,11 +211,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **NÍVEL** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Assessor Jurídico | PJ-AJ-021 | C B A | 49 e 50 47 e 48 45 e 46 | 01 02 03 |
-| Técnico Judiciário | PJ-AJ-022 | C B A | 49 e 50 47 e 48 45 e 46 | 05 08 12 |
-| Assistente Social | PJ-AJ-026 | C B A | 49 e 50 47 e 48 45 e 46 | 01 01 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>       </td>       <td>         <p><strong>CÓDIGO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N.  DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Assessor Jurídico</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-021</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>01</p>         <p>02</p>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Técnico Judiciário</p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-022</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>05</p>         <p>08</p>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Assistente Social</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-026</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p> 01</p>         <p>01</p>         <p>02</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO IX — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -239,11 +221,7 @@ baixado_em: 2026-10-13
 
 **2ª ENTRÂNCIA**
 
-| **CATEGORIA** **FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Assistente Social | PJ - AT- 026 | C B A | 49 e 50 47 e 48 45 e 46 | 02 03 04 |
-| Psicólogo | PJ - AT - 023 | C B A | 49 e 50 47 e 48 45 e 46 | 01 01 01 |
-| Técnico Judiciário | PJ - AJ - 022 | C B A | 49 e 50 47 e 48 45 e 46 | 08 12 15 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA</strong></p>         <p> <strong>FUNCIONAL</strong> </p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Assistente Social</p>       </td>       <td>         <p><br></p>         <p>PJ - AT- 026</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>02</p>         <p>03</p>         <p>04</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Psicólogo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ - AT - 023</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Técnico Judiciário</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ - AJ - 022</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>08</p>         <p>12</p>         <p>15</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO X — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -251,10 +229,7 @@ baixado_em: 2026-10-13
 
 **1ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |  |
-| --- | --- | --- | --- | --- | --- |
-| Técnico Judiciário | PJ-AJ-022 | C B A | 49 e 50 47 e 48 45 e 46 | 18 34 50 |  |
-| Assistente Social | PJ-AJ-026 | C B A | 49 e 50 47 e 48 45 e 46 | 02 04 05 |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong> </p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>       <td rowspan="3">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p> </p>         <p>Técnico Judiciário</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-022</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>18</p>         <p>34</p>         <p>50</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Assistente Social</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-026</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>49 e 50</p>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>02</p>         <p>04</p>         <p>05</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XI — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -264,13 +239,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **NÍVEL** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Auxiliar Judiciário | PJ-AJ-011 | C B A | 33 e 34 31 e 32 29 e 30 | 06 12 18 |
-| Atendente Judiciário | PJ-AJ-012 | C B A | 27 e 28 25 e 26 23 e 24 | 03 06 12 |
-| Agente Administrativo | PJ-AJ-013 | D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 | 06 12 18 24 |
-| Datilógrafo | PJ-AJ-014 | E D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 | 08 12 16 32 46 |
-| Taquígrafo | PJ-AJ-015 | C B A | 33 e 34 31 e 32 29 e 30 | 05 08 12 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>CÓDIGO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Auxiliar Judiciário</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-011</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>33 e 34</p>         <p>31 e 32</p>         <p>29 e 30</p>       </td>       <td>         <p>06</p>         <p>12</p>         <p>18</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Atendente Judiciário</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-012</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>03</p>         <p>06</p>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p>Agente Administrativo</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><br></p>         <p>PJ-AJ-013</p>       </td>       <td>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>       </td>       <td>         <p>06</p>         <p>12</p>         <p>18</p>         <p>24</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p>Datilógrafo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p><br></p>         <p>PJ-AJ-014</p>       </td>       <td>         <p>E</p>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>08</p>         <p>12</p>         <p>16</p>         <p>32</p>         <p>46</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Taquígrafo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-015</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>33 e 34</p>         <p>31 e 32</p>         <p>29 e 30</p>       </td>       <td>         <p>05</p>         <p>08</p>         <p>12</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XII — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -278,12 +247,7 @@ baixado_em: 2026-10-13
 
 **2ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Auxiliar Judiciário | PJ-AJ-011 | C B A | 33 e 34 31 e 32 29 e 30 | 12 18 30 |
-| Atendente Judiciário | PJ-AJ-012 | C B A | 27 e 28 25 e 26 23 e 24 | 06 12 18 |
-| Agente Administrativo | PJ-AJ-013 | D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 | 03 04 07 10 |
-| Datilógrafo | PJ-AJ-014 | E D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 | 08 12 20 35 45 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p> </p>         <p>Auxiliar Judiciário</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-011</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>33 e 34</p>         <p>31 e 32</p>         <p>29 e 30</p>       </td>       <td>         <p>12</p>         <p>18</p>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Atendente Judiciário</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-012</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>06</p>         <p>12</p>         <p>18</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Agente Administrativo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-013</p>       </td>       <td>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>       </td>       <td>         <p>03</p>         <p>04</p>         <p>07</p>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Datilógrafo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-014</p>       </td>       <td>         <p> E</p>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>08</p>         <p>12</p>         <p>20</p>         <p>35</p>         <p>45</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XIII — SERVIÇOS JUDICIÁRIOS DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -291,12 +255,7 @@ baixado_em: 2026-10-13
 
 **1ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Auxiliar Judiciário | PJ-AJ-011 | C B A | 33 e 34 31 e 32 29 e 30 | 18 32 46 |
-| Atendente Judiciário | PJ-AJ-012 | C B A | 27 e 28 25 e 26 23 e 24 | 18 32 46 |
-| Agente Administrativo | PJ-AJ-013 | D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 | 06 08 15 25 |
-| Datilógrafo | PJ-AJ-014 | E D C B A | 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 | 15 20 35 50 60 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p> </p>         <p>Auxiliar Judiciário</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-011</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>33 e 34</p>         <p>31 e 32</p>         <p>29 e 30</p>       </td>       <td>         <p>18</p>         <p>32</p>         <p>46</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Atendente Judiciário</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-012</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>18</p>         <p>32</p>         <p>46</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Agente Administrativo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-013</p>       </td>       <td>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>       </td>       <td>         <p>06</p>         <p>08</p>         <p>15</p>         <p>25</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Datilógrafo</p>         <p><br></p>       </td>       <td>         <p> </p>         <p>PJ-AJ-014</p>       </td>       <td>         <p>E</p>         <p>D</p>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>31 e 32</p>         <p>29 e 30</p>         <p>27 e 28</p>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>15</p>         <p>20</p>         <p>35</p>         <p>50</p>         <p>60</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XIV — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -306,13 +265,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **NÍVEL** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Assessor de Administração, Economia e Finanças | PJ-AJ-024 | B A | 47 e 48 45 e 46 | 01 02 |
-| Técnico em Comunicação Social | PJ-AJ-025 | B A | 47 e 48 45 e 46 | 01 02 |
-| Médico | PJ-AJ-027 |  | 49 e 50 | 03 |
-| Dentista | PJ-AJ-028 |  | 49 e 50 | 2 |
-| Enfermeiro | PJ-AJ-029 |  | 45 e 46 | 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>NÍVEL</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Assessor  de Administração, Economia e Finanças</p>       </td>       <td>         <p> </p>         <p>PJ-AJ-024</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>47 e 48</p>         <p>45 e 46</p>         <p> </p>       </td>       <td>         <p>01</p>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Técnico em Comunicação Social</p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-025</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>47 e 48</p>         <p>45 e 46</p>       </td>       <td>         <p>01</p>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p>Médico</p>       </td>       <td>         <p>PJ-AJ-027</p>       </td>       <td>         <p> </p>       </td>       <td>         <p>49 e 50</p>         <p> </p>       </td>       <td>         <p>03</p>         <p> </p>       </td>     </tr>     <tr>       <td>         <p>Dentista</p>         <p><br></p>         <p><br></p>       </td>       <td>         <p>PJ-AJ-028</p>       </td>       <td>         <p> </p>         <p> </p>       </td>       <td>         <p>49 e 50</p>         <p> </p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Enfermeiro</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>PJ-AJ-029</p>       </td>       <td>         <p> </p>         <p> </p>       </td>       <td>         <p><br></p>         <p>45 e 46</p>       </td>       <td>         <p> </p>         <p>02</p>         <p> </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XV — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -322,17 +275,7 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TJE**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **NÍVEL** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Motorista Oficial | PJ-SA-012 | B A | 22 e 23 20 e 21 | 08 12 |
-| Agente de Segurança | PJ-SA-013 | B A | 22 e 23 20 e 21 | 05 09 |
-| Auxiliar de Serviços Diversos | PJ-SA-014 | B A | 22 e 23 20 e 21 | 24 35 |
-| Telefonista | PJ-SA-015 | B A | 23 e 24 21 e 22 | 02 03 |
-| Operador de Telex | PJ-SA-016 | B A | 23 e 24 21 e 22 | 02 03 |
-| Artífice de Eletricidade e Comunicações | PJ-SA-017 | C B A | 24 e 25 22 e 23 20 e 21 | 02 04 08 |
-| Artífice de Mecânica | PJ-SA-018 | C B A | 24 e 25 22 e 23 20 e 21 | 02 04 08 |
-| Artífice de Artes Gráficas | PJ-SA-019 | C B A | 24 e 25 22 e 23 20 e 21 | 02 04 08 |
-| Auxiliar de Bibliotecário | PJ-SA-020 | B A | 25 e 26 23 e 24 | 01 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>CÓDIGO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Motorista Oficial</p>       </td>       <td>         <p>PJ-SA-012</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>08</p>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Agente de Segurança</p>       </td>       <td>         <p> </p>         <p>PJ-SA-013</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>05</p>         <p>09</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Auxiliar de Serviços Diversos</p>       </td>       <td>         <p><br></p>         <p>PJ-SA-014</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>24</p>         <p>35</p>       </td>     </tr>     <tr>       <td>         <p> </p>         <p>Telefonista</p>       </td>       <td>         <p> </p>         <p>PJ-SA-015</p>       </td>       <td>         <p> B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>02</p>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Operador de Telex</p>       </td>       <td>         <p>PJ-SA-016</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>02</p>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Artífice de Eletricidade e Comunicações</p>       </td>       <td>         <p>PJ-SA-017</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>24 e 25</p>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>02</p>         <p>04</p>         <p>08</p>       </td>     </tr>     <tr>       <td>         <p>Artífice de Mecânica</p>       </td>       <td>         <p>PJ-SA-018</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>24 e 25</p>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>02</p>         <p>04</p>         <p>08</p>       </td>     </tr>     <tr>       <td>         <p>Artífice de Artes Gráficas</p>       </td>       <td>         <p>PJ-SA-019</p>       </td>       <td>         <p>C</p>         <p>B</p>         <p>A</p>       </td>       <td>         <p>24 e 25</p>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>02</p>         <p>04</p>         <p>08</p>       </td>     </tr>     <tr>       <td>         <p>Auxiliar de Bibliotecário</p>       </td>       <td>         <p>PJ-SA-020</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>01</p>         <p>02</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XVI — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -342,13 +285,7 @@ baixado_em: 2026-10-13
 
 **2ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Motorista Oficial | PJ-SA-012 | B A | 23 e24 21 e 22 | 10 14 |
-| Agente de Segurança | PJ-SA-013 | B A | 22 e 23 20 e 21 | 05 09 |
-| Auxiliar de Serviços Diversos | PJ-SA-014 | B A | 22 e 23 20 e 21 | 40 60 |
-| Telefonista | PJ-SA-015 | B A | 23 e 24 21 e 22 | 01 02 |
-| Operador de Telex | PJ-SA-016 | B A | 23 e 24 21 e 22 | 01 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Motorista Oficial</p>       </td>       <td>         <p>PJ-SA-012</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e24</p>         <p>21 e 22</p>       </td>       <td>         <p>10</p>         <p>14</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Agente de Segurança</p>       </td>       <td>         <p> </p>         <p>PJ-SA-013</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>05</p>         <p>09</p>       </td>     </tr>     <tr>       <td>         <p>Auxiliar de Serviços Diversos</p>       </td>       <td>         <p>PJ-SA-014</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>40</p>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>Telefonista </p>       </td>       <td>         <p>PJ-SA-015</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>01</p>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p> Operador de Telex</p>         <p><br></p>       </td>       <td>         <p>PJ-SA-016</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>01</p>         <p>02</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XVII — SERVIÇOS AUXILIARES DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -358,13 +295,7 @@ baixado_em: 2026-10-13
 
 **1ª ENTRÂNCIA**
 
-| **CATEGORIA FUNCIONAL** | **SÍMBOLO** | **CLASSE** | **REFERÊNCIAS** | **N. DE CARGOS** |
-| --- | --- | --- | --- | --- |
-| Motorista Oficial | PJ-SA-012 | B A | 23 e 24 21 e 22 | 10 12 |
-| Agente de Segurança | PJ-SA-013 | B A | 22 e 23 20 e 21 | 25 30 |
-| Auxiliar de Serviços Diversos | PJ-SA-014 | B A | 22 e 23 20 e 21 | 25 30 |
-| Operador de Telex | PJ-SA-016 | B A | 23 e 24 21 e 22 | 04 07 |
-| Auxiliar Bibliotecário | PJ-SA-020 | B A | 25 e 26 23 e 24 | 05 06 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CATEGORIA FUNCIONAL</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>N. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p> Motorista Oficial</p>       </td>       <td>         <p>PJ-SA-012</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>10</p>         <p>12</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Agente de Segurança</p>         <p><br></p>       </td>       <td>         <p>PJ-SA-013</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>25</p>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>Auxiliar de Serviços Diversos</p>         <p><br></p>       </td>       <td>         <p>PJ-SA-014</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>22 e 23</p>         <p>20 e 21</p>       </td>       <td>         <p>25</p>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>Operador de Telex</p>       </td>       <td>         <p>PJ-SA-016</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>23 e 24</p>         <p>21 e 22</p>       </td>       <td>         <p>04</p>         <p>07</p>       </td>     </tr>     <tr>       <td>         <p>Auxiliar Bibliotecário</p>         <p><br></p>       </td>       <td>         <p> PJ-SA-020</p>       </td>       <td>         <p>B</p>         <p>A</p>       </td>       <td>         <p>25 e 26</p>         <p>23 e 24</p>       </td>       <td>         <p>05</p>         <p>06</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XVIII — CORREGEDORIA GERAL DA JUSTIÇA DO ESTADO DO ACRE
 
@@ -372,9 +303,7 @@ baixado_em: 2026-10-13
 
 **CARGOS DE PROVIMENTO EM COMISSÃO**
 
-| **DENOMINAÇÃO** | **CÓDIGO** | **N. DE CARGOS** |
-| --- | --- | --- |
-| Chefe de Gabinete Secretário da Corregedoria Assessor Escrivão Chefe de Fiscalização e Administração Chefe de Setor | PJ-DAS-101.4 PJ-DAS-101.1 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.1 | 01 01 02 01 01 05 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>       </td>       <td>         <p><strong>CÓDIGO</strong> </p>       </td>       <td>         <p><strong>N. DE CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>         <p>Secretário da Corregedoria </p>         <p>Assessor</p>         <p>Escrivão</p>         <p>Chefe de Fiscalização e Administração</p>         <p>Chefe de Setor</p>       </td>       <td>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.1</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-101.1 </p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>02</p>         <p>01</p>         <p>01</p>         <p>05 </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XIX — PODER JUDICIÁRIO
 
@@ -382,10 +311,7 @@ baixado_em: 2026-10-13
 
 **CARGO EM COMISSÃO - DAS**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DENOMINAÇÃO DO CARGO** | **CLAS.** | **REFERÊNCIA** | **N. DE** **CARGOS** | **DENOMINAÇÃO** **DO CARGO** | **CLAS.** | **REFERÊNCIA** | **N. DE** **CARGOS** |
-| Diretor-Geral da Secretaria Assessor-Chefe Jurídico Assessor-Chefe Administrativo Diretor de Finanças e Planejamento Ass. Téc. em Sel. e Comunicação Chefe de Gabinete da Presidência Chefe de Gab.da Vice-Presidência Assessor de Desembargador Chefe de Seção Assessor Técnico Administrativo Assistente Policial Militar Secretário da Presidência Secretário da Vice-Presidência Ass. Chefe do Plenário do Tribunal Escrivão Tabelião |  | PJ-DSE PJ-DSE PJ-DSE PJ-DSE PJ-DSE PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-102.4 PJ-DAS-102.3 PJ-DAS-101.4 PJ-DAS-102.3 PJ-DAS-102.1 PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-102.3 PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-101.2 PJ-DAS-101.1 | 01 01 01 01 01 01 01 05 05 06 02 01 01 01 01 12 18 02 18 | Diretor-Geral da Secretaria Diretor de Finanças e Planejamento Assessor-Chefe Jurídico Assessor-Chefe Administrativo Assessor Téc. de Rec. Humanos Chefe de Gabinete da Presidência Chefe de Gab.da Vice-Presidência Assessor de Desembargador Chefe de Gab. de Desembargador Chefe de Seção Assessor Técnico Administrativo Assistente Policial Militar Secretário da Presidência Secretário da Vice-Presidência Ass. Chefe do Plenário do Tribunal Escrivão Tabelião |  | PJ-DSE PJ-DSE PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-102.4 PJ-DAS-102.3 PJ-DAS-101.4 PJ-DAS-102.3 PJ-DAS-102.1 PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-102.3 PJ-DAS-101.4 PJ-DAS-101.3 PJ-DAS-101.4 PJ-DAS-101.3 | 01 14 18 02 18 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIA</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>         <p><strong>DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong></p>         <p><br></p>       </td>       <td>         <p> <strong>REFERÊNCIA</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral da Secretaria </p>         <p>Assessor-Chefe Jurídico </p>         <p>Assessor-Chefe Administrativo </p>         <p>Diretor de Finanças e Planejamento </p>         <p>Ass. Téc. em Sel. e Comunicação </p>         <p>Chefe de Gabinete da Presidência </p>         <p>Chefe de Gab.da Vice-Presidência </p>         <p>Assessor de Desembargador </p>         <p><br></p>         <p>Chefe de Seção </p>         <p>Assessor Técnico Administrativo </p>         <p>Assistente Policial Militar </p>         <p>Secretário da Presidência </p>         <p>Secretário da Vice-Presidência </p>         <p>Ass. Chefe do Plenário do Tribunal </p>         <p>Escrivão </p>         <p><br></p>         <p>Tabelião </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DSE </p>         <p>PJ-DSE </p>         <p>PJ-DSE </p>         <p>PJ-DSE </p>         <p>PJ-DSE </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-102.4 </p>         <p>PJ-DAS-102.3 </p>         <p><br></p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-102.1 </p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1  </p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>       </td>       <td>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>05 </p>         <p>05  </p>         <p>06 </p>         <p>02 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>         <p>12 </p>         <p>18  </p>         <p>02 </p>         <p>18 </p>       </td>       <td>         <p>Diretor-Geral da Secretaria </p>         <p>Diretor de Finanças e Planejamento </p>         <p>Assessor-Chefe Jurídico </p>         <p>Assessor-Chefe Administrativo </p>         <p>Assessor Téc. de Rec. Humanos </p>         <p>Chefe de Gabinete da Presidência </p>         <p>Chefe de Gab.da Vice-Presidência </p>         <p>Assessor de Desembargador </p>         <p><br></p>         <p>Chefe de Gab. de Desembargador </p>         <p>Chefe de Seção </p>         <p>Assessor Técnico Administrativo </p>         <p>Assistente Policial Militar </p>         <p>Secretário da Presidência </p>         <p>Secretário da Vice-Presidência </p>         <p>Ass. Chefe do Plenário do Tribunal </p>         <p>Escrivão  </p>         <p>Tabelião </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DSE </p>         <p>PJ-DSE </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-102.4  </p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-102.1 </p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.3 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.3 </p>       </td>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>01 </p>         <p>14 </p>         <p>18 </p>         <p>02 </p>         <p>18 </p>       </td>     </tr>   </tbody> </table>
 
 **PODER JUDICIÁRIO**
 
@@ -393,10 +319,7 @@ baixado_em: 2026-10-13
 
 **CARGO EM COMISSÃO - DAS**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DENOMINAÇÃO** **DO CARGO** | **CLAS** | **REFERÊNCIA** | **N. DE** **CARGOS** | **DENOMINAÇÃO** **DO CARGO** | **CLAS.** | **REFERÊNCIA** | **N. DE** **CARGOS** |
-| OFICIAL DE REGISTRO DISTRIBUIDOR DEPÓSITO PÚBLICO |  | PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-101.2 PJ-DAS-101.1 PJ-DAS-101.2 PJ-DAS-101.1 | 08 18 02 15 02 18 | Oficial de Registro Distribuidor Partidor Avaliador-Contador Contador-Dist.-Avaliador-Dep.Público Depositário Público Escrivão Substituto Tabelião Substituto Oficial de Registro Substituto Oficial de Registro Distrital Chefe de Setor Chefe de Gabinete da Corregedoria Secretário da Corregedoria Chefe de Fiscalização e Admin. |  | PJ-DAS-101.4 PJ-DAS-101.3 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.4 PJ-DAS-101.3 PJ-DAS-101.4 PJ-DAS-101.1 PJ-DAS-101.1 PJ-DAS-101.1 PJ-DAS-101.1 PJ-DAS-101.1 PJ-DAS-101.4 PJ-DAS-101.1 PJ-DAS-101.4 | 08 18 02 02 02 18 02 31 20 26 50 10 01 01 01 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO NOVA</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>         <p><strong>DO CARGO</strong> </p>       </td>       <td>         <p> <strong>CLAS</strong></p>       </td>       <td>         <p> <strong>REFERÊNCIA</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO</strong> </p>         <p><strong>DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong> </p>         <p><br></p>       </td>       <td>         <p><strong>REFERÊNCIA</strong></p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>OFICIAL DE REGISTRO  </p>         <p><br></p>         <p>DISTRIBUIDOR </p>         <p><br></p>         <p><br></p>         <p>DEPÓSITO PÚBLICO </p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>         <p><br></p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>         <p><br></p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.1 </p>       </td>       <td>         <p>08 </p>         <p>18 </p>         <p> </p>         <p>02 </p>         <p>15 </p>         <p> </p>         <p>02 </p>         <p>18 </p>         <p> </p>         <p> </p>       </td>       <td>         <p>Oficial de Registro </p>         <p><br></p>         <p><br></p>         <p>Distribuidor </p>         <p>Partidor </p>         <p>Avaliador-Contador </p>         <p>Contador-Dist.-Avaliador-Dep.Público </p>         <p>Depositário Público </p>         <p>Escrivão Substituto </p>         <p>Tabelião Substituto </p>         <p>Oficial de Registro Substituto </p>         <p>Oficial de Registro Distrital </p>         <p>Chefe de Setor </p>         <p>Chefe de Gabinete da Corregedoria </p>         <p>Secretário da Corregedoria </p>         <p>Chefe de Fiscalização e Admin. </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.3 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.3 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.1 </p>         <p>PJ-DAS-101.4 </p>         <p><br></p>       </td>       <td>         <p>08 </p>         <p>18 </p>         <p>02 </p>         <p>02 </p>         <p>02 </p>         <p>18 </p>         <p>02 </p>         <p>31 </p>         <p>20 </p>         <p>26 </p>         <p>50 </p>         <p>10 </p>         <p>01 </p>         <p>01 </p>         <p>01 </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XX — PODER JUDICIÁRIO
 
@@ -404,10 +327,7 @@ baixado_em: 2026-10-13
 
 **CARGO EM COMISSÃO - DAI**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DENOMINAÇÃO DO CARGO** | **CLAS.** | **REFERÊNCIA** | **N. DE** **CARGOS** | **DENOMINAÇÃO** **DO CARGO** | **CLAS.** | **REFERÊNCIA** | **N. DE** **CARGOS** |
-| Chefe de Setor Chefe de Gabinete Coordenador de Segurança Coordenador de Portaria Coordenador de Motorista Coordenador de Copa e Cozinha Escrivão Substituto Tabelião Substituto Oficial de Registro Substituto Escrevente Juramentado Oficial de Justiça Porteiro de Auditório Oficial de Registro e Tabelião de Nota e Escrivão de Paz |  | PJ-DAI-NS-111.3 PJ-DAI-NS-111.3 PJ-DAI-NS-111.2 PJ-DAI-NS-111.2 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.3 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.3 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.3 | 30 07 02 01 01 01 12 18 02 18 08 18 06 60 50 50 03 60 36 12 18 50 | Chefe de Gabinete Escrevente Juramentado Oficial de Justiça |  | PJ-DAI-NS-111.3 PJ-DAI-NS-111.3 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.2 PJ-DAI-NS-111.3 PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 | 06 60 50 50 03 72 54 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>         <p><br></p>       </td>       <td>         <p><strong>CLAS.</strong> </p>       </td>       <td>         <p><strong>REFERÊNCIA</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO</strong></p>         <p><strong>DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong> </p>         <p><br></p>       </td>       <td>         <p> <strong>REFERÊNCIA</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Setor </p>         <p>Chefe de Gabinete </p>         <p>Coordenador de Segurança </p>         <p>Coordenador de Portaria </p>         <p>Coordenador de Motorista </p>         <p>Coordenador de Copa e Cozinha </p>         <p>Escrivão Substituto </p>         <p><br></p>         <p>Tabelião Substituto </p>         <p>  Oficial de Registro Substituto </p>         <p><br></p>         <p>Escrevente Juramentado </p>         <p><br></p>         <p>Oficial de Justiça </p>         <p><br></p>         <p>Porteiro de Auditório </p>         <p>Oficial de Registro e Tabelião de Nota </p>         <p>e Escrivão de Paz </p>         <p><br></p>         <p><br></p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.3 </p>         <p><br></p>       </td>       <td>         <p>30 </p>         <p>07 </p>         <p>02 </p>         <p>01 </p>         <p>01 </p>         <p>01</p>         <p>12 </p>         <p>18 </p>         <p>02 </p>         <p>18 </p>         <p>08 </p>         <p>18 </p>         <p>06 </p>         <p>60 </p>         <p>50 </p>         <p>50 </p>         <p>03 </p>         <p>60 </p>         <p>36 </p>         <p>12 </p>         <p>18 </p>         <p>50 </p>       </td>       <td>         <p><br></p>         <p>Chefe de Gabinete </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Escrevente Juramentado </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Oficial de Justiça </p>       </td>       <td>         <p> </p>       </td>       <td>         <p><br></p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.3 </p>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>06 </p>         <p>60 </p>         <p>50 </p>         <p>50 </p>         <p>03 </p>         <p>72 </p>         <p>54 </p>       </td>     </tr>   </tbody> </table>
 
 **PODER JUDICIÁRIO**
 
@@ -415,10 +335,7 @@ baixado_em: 2026-10-13
 
 **CARGO EM COMISSÃO - DAI**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DEN. DO CARGO** | **CLAS.** | **REF.** | **N. DE** **CARGOS** | **DENOMINAÇÃO** **DO CARGO** | **CLAS.** | **REF.** | **N. DE** **CARGOS** |
-| Comissário de Menor |  | PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.1 | 04 18 50 | Comissário de Menor |  | PJ-DAI-NS-111.2 PJ-DAI-NS-111.1 PJ-DAI-NS-111.1 | 04 18 50 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>DEN. DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong> </p>       </td>       <td>         <p><strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO</strong></p>         <p> <strong>DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLAS.</strong> </p>       </td>       <td>         <p><strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Comissário de Menor </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.1 </p>       </td>       <td>         <p>04 </p>         <p>18 </p>         <p>50 </p>       </td>       <td>         <p><br></p>         <p>Comissário de Menor </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>PJ-DAI-NS-111.2 </p>         <p>PJ-DAI-NS-111.1 </p>         <p>PJ-DAI-NS-111.1 </p>       </td>       <td>         <p>04 </p>         <p>18 </p>         <p>50 </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XIX — PODER JUDICIÁRIO
 
@@ -428,10 +345,7 @@ baixado_em: 2026-10-13
 
 **APOIO JUDICIÁRIO DE NÍVEL SUPERIOR**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DEN. DO CARGO** | **CLASSE** | **REF.** | **N. DE** **CARGOS** | **DENOMINAÇÃO DO CARGO** | **CLASSE** | **REF.** | **N. DE** **CARGOS** |
-| Assessor Jurídico Técnico Judiciário Assistente Social Taquígrafa Assessor de Adm., Economia e Finanças Técnico de Comunicação Social | C B A C B A C B A C B A B A B A | 49 e 50 47 e 48 45 e 46 43 e 44 41 e 42 39 e 40 43 e 44 41 e 42 39 e 40 43 e 44 41 e 42 39 e 40 37 e 38 35 e 36 43 e 44 41 e 42 | 01 02 03 31 54 77 09 19 37 05 08 12 01 02 01 02 | Assessor Jurídico Técnico Judiciário Assistente Social Psicólogo | C B A C B A C B A C B A | 49 e 50 47 e 48 45 e 46 49 e 50 47 e 48 45 e 46 49 e 50 47 e 48 45 e 46 49 e 50 47 e 48 45 e 46 | 01 02 03 31 54 77 05 08 11 01 01 01 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO NOVA</strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>DEN. DO CARGO</strong> </p>       </td>       <td>         <p> <strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p> <strong>REF.</strong></p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Assessor Jurídico </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Técnico Judiciário </p>         <p><br></p>         <p><br></p>         <p>Assistente Social </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Taquígrafa </p>         <p><br></p>         <p>Assessor de Adm., Economia e Finanças </p>         <p><br></p>         <p>Técnico de Comunicação Social </p>       </td>       <td>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p> </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p> </p>         <p> </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>B </p>         <p>A </p>         <p> </p>         <p>B </p>         <p>A </p>       </td>       <td>         <p>49 e 50 </p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p><br></p>         <p>43 e 44 </p>         <p>41 e 42 </p>         <p>39 e 40 </p>         <p><br></p>         <p>43 e 44 </p>         <p>41 e 42 </p>         <p>39 e 40 </p>         <p><br></p>         <p><br></p>         <p>43 e 44 </p>         <p>41 e 42 </p>         <p>39 e 40 </p>         <p><br></p>         <p>37 e 38 </p>         <p>35 e 36 </p>         <p><br></p>         <p>43 e 44 </p>         <p>41 e 42 </p>       </td>       <td>         <p>01 </p>         <p>02 </p>         <p>03 </p>         <p> </p>         <p>31 </p>         <p>54 </p>         <p>77 </p>         <p> </p>         <p>09 </p>         <p>19 </p>         <p>37 </p>         <p> </p>         <p> </p>         <p>05 </p>         <p>08 </p>         <p>12 </p>         <p> </p>         <p>01 </p>         <p>02 </p>         <p> </p>         <p>01 </p>         <p>02 </p>       </td>       <td>         <p><br></p>         <p>Assessor Jurídico </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Técnico Judiciário </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Assistente Social </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Psicólogo </p>       </td>       <td>         <p>C </p>         <p>B </p>         <p>A </p>         <p> </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p> </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p> </p>         <p> </p>         <p> </p>         <p> </p>         <p> </p>         <p> </p>         <p> </p>         <p> </p>         <p>C </p>         <p>B </p>         <p>A </p>       </td>       <td>         <p><br></p>         <p>49 e 50 </p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p><br></p>         <p>49 e 50 </p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p><br></p>         <p>49 e 50 </p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>49 e 50 </p>         <p>47 e 48 </p>         <p>45 e 46 </p>       </td>       <td>         <p><br></p>         <p>01 </p>         <p>02 </p>         <p>03 </p>         <p> </p>         <p>31 </p>         <p>54 </p>         <p>77 </p>         <p> </p>         <p>05 </p>         <p>08 </p>         <p>11 </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p> </p>         <p><br></p>         <p>01 </p>         <p>01 </p>         <p>01 </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XXII — PODER JUDICIÁRIO
 
@@ -441,10 +355,7 @@ baixado_em: 2026-10-13
 
 **APOIO JUDICIÁRIO DE NÍVEL MÉDIO**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DENOM. DO CARGO** | **CLASSE** | **REF.** | **N. DE** **CARGOS** | **DENOMINAÇÃO DO CARGO** | **CLASSE** | **REF.** | **N. DE** **CARGOS** |
-| Auxiliar Judiciário Atendente Judiciário Agente de Segurança Auxiliar Operacional de Serviços Diversos Agente de Eletricidade e Comunicação Artífice de Mecânica | C B A C B A C B A C B A C B A C B A | 33 e 34 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 22 e 23 20 e 21 18 e 19 22 e 23 20 e 21 18 e 19 22 e 23 20 e 21 18 e 19 22 e 23 20 e 21 18 e 19 | 36 62 94 27 56 76 28 48 70 30 50 76 02 04 08 02 04 08 | Auxiliar Judiciário Atendente Judiciário Taquígrafo Agente Administrativo Datilógrafo | C B A C B A C B A D C B A E D C B A | 33 e 34 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 33 e 34 31 e 32 29 e 30 31 e 32 29 e 30 27 e 28 25 e 26 31 e 32 29 e 30 27 e 28 25 e 26 23 e 24 | 36 62 94 27 56 76 05 08 12 15 24 40 59 31 44 71 117 151 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>DENOM. DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p><strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>       </td>       <td>         <p><strong>CLASSE</strong> </p>       </td>       <td>         <p> <strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Auxiliar Judiciário </p>         <p><br></p>         <p><br></p>         <p>Atendente Judiciário </p>         <p><br></p>         <p><br></p>         <p>Agente de Segurança </p>         <p><br></p>         <p><br></p>         <p>Auxiliar Operacional de Serviços Diversos </p>         <p><br></p>         <p><br></p>         <p>Agente de Eletricidade e Comunicação</p>         <p><br></p>         <p>Artífice de Mecânica </p>         <p><br></p>       </td>       <td>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>       </td>       <td>         <p>33 e 34 </p>         <p>31 e 32 </p>         <p>29 e 30 </p>         <p>27 e 28 </p>         <p>25 e 26 </p>         <p>23 e 24 </p>         <p>22 e 23 </p>         <p>20 e 21 </p>         <p>18 e 19 </p>         <p>22 e 23 </p>         <p>20 e 21 </p>         <p>18 e 19 </p>         <p>22 e 23 </p>         <p>20 e 21 </p>         <p>18 e 19 </p>         <p>22 e 23 </p>         <p>20 e 21 </p>         <p>18 e 19 </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>       </td>       <td>         <p>36 </p>         <p>62 </p>         <p>94 </p>         <p>27 </p>         <p>56 </p>         <p>76 </p>         <p>28 </p>         <p>48 </p>         <p>70 </p>         <p>30 </p>         <p>50 </p>         <p>76 </p>         <p>02 </p>         <p>04 </p>         <p>08 </p>         <p>02 </p>         <p>04 </p>         <p>08 </p>         <p><br></p>         <p><br></p>       </td>       <td>         <p>Auxiliar Judiciário  </p>         <p><br></p>         <p><br></p>         <p>Atendente Judiciário </p>         <p>Taquígrafo </p>         <p><br></p>         <p>Agente Administrativo </p>         <p>Datilógrafo </p>       </td>       <td>         <p>C </p>         <p>B </p>         <p>A </p>         <p><br></p>         <p>C </p>         <p>B </p>         <p>A </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p>D </p>         <p>C </p>         <p>B </p>         <p>A </p>         <p>E </p>         <p>D </p>         <p>C </p>         <p>B </p>         <p>A </p>       </td>       <td>         <p>33 e 34 </p>         <p>31 e 32 </p>         <p>29 e 30 </p>         <p>27 e 28 </p>         <p>25 e 26 </p>         <p>23 e 24 </p>         <p>33 e 34 </p>         <p>31 e 32 </p>         <p>29 e 30 </p>         <p>31 e 32 </p>         <p>29 e 30 </p>         <p>27 e 28 </p>         <p>25 e 26 </p>         <p>31 e 32 </p>         <p>29 e 30 </p>         <p>27 e 28 </p>         <p>25 e 26 </p>         <p>23 e 24 </p>       </td>       <td>         <p>36 </p>         <p>62 </p>         <p>94  </p>         <p>27 </p>         <p>56 </p>         <p>76 </p>         <p>05 </p>         <p>08 </p>         <p>12 </p>         <p>15 </p>         <p>24 </p>         <p>40 </p>         <p>59 </p>         <p>31 </p>         <p>44 </p>         <p>71 </p>         <p>117 </p>         <p>151 </p>         <p> </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XXIII — PODER JUDICIÁRIO
 
@@ -454,10 +365,7 @@ baixado_em: 2026-10-13
 
 **SERVIÇOS AUXILIARES DE NÍVEL SUPERIOR**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **DENOMINAÇÃO DO CARGO** | **CLAS.** | **REF.** | **N. DE** **CARGOS** | **DENOMINAÇÃO DO CARGO** | **CLAS.** | **REF.** | **N. DE** **CARGOS** |
-|  |  |  |  | Assessor de Administração, Economia e Finanças Técnico em Comunicação Médico Dentista Enfermeiro | B A B A | 47 e 48 45 e 46 47 e 48 45 e 46 49 e 50 49 e 50 45 e 46 | 01 02 01 02 03 02 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong> </p>       </td>       <td>         <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>       </td>       <td>         <p> <strong>CLAS.</strong></p>       </td>       <td>         <p><strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>       <td>         <p><strong>DENOMINAÇÃO DO CARGO</strong> </p>       </td>       <td>         <p> <strong>CLAS.</strong> </p>         <p><br></p>       </td>       <td>         <p> <strong>REF.</strong> </p>       </td>       <td>         <p><strong>N. DE</strong> </p>         <p><strong>CARGOS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>       </td>       <td>         <p> </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>Assessor de Administração, Economia e Finanças </p>         <p><br></p>         <p>Técnico em Comunicação </p>         <p><br></p>         <p>Médico </p>         <p><br></p>         <p>Dentista </p>         <p><br></p>         <p>Enfermeiro </p>       </td>       <td>         <p> </p>         <p>B </p>         <p>A  </p>         <p><br></p>         <p><br></p>         <p>B </p>         <p>A </p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p><br></p>         <p><br></p>         <p><br></p>         <p>47 e 48 </p>         <p>45 e 46 </p>         <p>49 e 50 </p>         <p><br></p>         <p>49 e 50 </p>         <p><br></p>         <p>45 e 46 </p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>01 </p>         <p>02 </p>         <p> </p>         <p><br></p>         <p><br></p>         <p>01 </p>         <p>02 </p>         <p>03 </p>         <p><br></p>         <p>02</p>         <p>02 </p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO XXIV — PODER JUDICIÁRIO
 
@@ -467,251 +375,4 @@ baixado_em: 2026-10-13
 
 **SERVIÇOS AUXILIARES DE NÍVEL MÉDIO**
 
-| **SITUAÇÃO ATUAL** | **SITUAÇÃO NOVA** |  |
-| --- | --- | --- |
-
-**DEN. DO CARGO CLASSE REF.N. DE**
-
-**CARGOS DENOMINAÇÃO DO CARGO CLASSE**
-
-**REF.N. DE**
-
-**CARGOS** Agente Administrativo
-
-Datilógrafo
-
-Motorista Oficial
-
-Agente de Portaria
-
-D
-
-C
-
-B
-
-A
-
-E
-
-D
-
-C
-
-B
-
-A
-
-C
-
-B
-
-A
-
-C
-
-B
-
-A
-
-31 e 32
-
-29 e 30
-
-27 e 28
-
-25 e 26
-
-31 e 32
-
-29 e 30
-
-27 e 28
-
-25 e 26
-
-23 e 24
-
-22 e 23
-
-20 e 21
-
-18 e 19
-
-22 e 23
-
-20 e 21
-
-18 e 19
-
-06
-
-04
-
-42
-
-66
-
-08
-
-42
-
-70
-
-122
-
-172
-
-22
-
-32
-
-42
-
-22
-
-32
-
-42
-
-Motorista Oficial
-
-Agente de Segurança
-
-Auxiliar de Serviços Diversos
-
-Telefonista
-
-Operador de Telex
-
-Artífice de Eletricidade e Comunicações
-
-Artífice de Mecânica
-
-Artífice de Artes Gráficas
-
-Auxiliar de Bibliotecário
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-C
-
-B
-
-A
-
-C
-
-B
-
-A
-
-C
-
-B
-
-A
-
-B
-
-A
-
-23 e 24
-
-21 e 22
-
-22 e 23
-
-20 e 21
-
-22 e 23
-
-20 e 21
-
-23 e 24
-
-21 e 22
-
-23 e 24
-
-21 e 22
-
-24 e 25
-
-22 e 23
-
-20 e 21
-
-24 e 25
-
-22 e 23
-
-20 e 21
-
-24 e 25
-
-22 e 23
-
-20 e 21
-
-25 e 26
-
-23 e 24
-
-28
-
-38
-
-35
-
-48
-
-89
-
-125
-
-07
-
-07
-
-12
-
-02
-
-04
-
-08
-
-02
-
-04
-
-08
-
-02
-
-04
-
-08
-
-06
-
-08
+<table> <tbody> <tr> <td colspan="4">   <p><strong>SITUAÇÃO</strong>  <strong>ATUAL</strong></p> </td> <td colspan="4">   <p><strong>SITUAÇÃO</strong>  <strong>NOVA</strong></p> </td> <td rowspan="3">   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p> </td> </tr> <tr> <td>   <p><strong>DEN. DO CARGO</strong></p> </td> <td>   <p><strong>CLASSE</strong></p> </td> <td>   <p><strong>REF.</strong></p> </td> <td>   <p><strong>N. DE</strong></p>   <p><strong>CARGOS</strong></p> </td> <td>   <p><strong>DENOMINAÇÃO DO CARGO</strong></p> </td> <td>   <p><strong>CLASSE</strong></p>   <p><br></p> </td> <td>   <p><strong>REF.</strong></p> </td> <td>   <p><strong>N. DE</strong></p>   <p><strong>CARGOS</strong></p> </td> </tr> <tr> <td>   <p>Agente Administrativo</p>   <p><br></p>   <p>Datilógrafo</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Motorista Oficial</p>   <p><br></p>   <p><br></p>   <p>Agente de Portaria</p> </td> <td>   <p><br></p>   <p>D</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>E</p>   <p>D</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>C</p>   <p>B</p>   <p>A</p> </td> <td>   <p>31 e 32</p>   <p>29 e 30</p>   <p>27 e 28</p>   <p>25 e 26</p>   <p>31 e 32</p>   <p>29 e 30</p>   <p>27 e 28</p>   <p>25 e 26</p>   <p>23 e 24</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>18 e 19</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>18 e 19</p> </td> <td>   <p>06</p>   <p>04</p>   <p>42</p>   <p>66</p>   <p>08</p>   <p>42</p>   <p>70</p>   <p>122</p>   <p>172</p>   <p>22</p>   <p>32</p>   <p>42</p>   <p>22</p>   <p>32</p>   <p>42</p> </td> <td>   <p><br></p>   <p>Motorista Oficial</p>   <p><br></p>   <p><br></p>   <p><br></p>   <p>Agente de Segurança</p>   <p><br></p>   <p>Auxiliar de Serviços Diversos</p>   <p>Telefonista</p>   <p><br></p>   <p>Operador de Telex</p>   <p><br></p>   <p>Artífice de Eletricidade e Comunicações</p>   <p><br></p>   <p>Artífice de Mecânica</p>   <p>Artífice de Artes Gráficas</p>   <p>Auxiliar de Bibliotecário</p> </td> <td>   <p>B</p>   <p>A</p>   <p>B</p>   <p>A</p>   <p>B</p>   <p>A</p>   <p>B</p>   <p>A</p>   <p>B</p>   <p>A</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>C</p>   <p>B</p>   <p>A</p>   <p>B</p>   <p>A</p> </td> <td>   <p>23 e 24</p>   <p>21 e 22</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>23 e 24</p>   <p>21 e 22</p>   <p>23 e 24</p>   <p>21 e 22</p>   <p>24 e 25</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>24 e 25</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>24 e 25</p>   <p>22 e 23</p>   <p>20 e 21</p>   <p>25 e 26</p>   <p>23 e 24</p>   <p><br></p> </td> <td>   <p>28</p>   <p>38</p>   <p>35</p>   <p>48</p>   <p>89</p>   <p>125</p>   <p>07</p>   <p>07</p>   <p>12</p>   <p>02</p>   <p>04</p>   <p>08</p>   <p>02</p>   <p>04</p>   <p>08</p>   <p>02</p>   <p>04</p>   <p>08</p>   <p>06</p>   <p>08</p> </td> </tr> </tbody> </table>

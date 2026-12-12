@@ -629,21 +629,7 @@ O ocupante do cargo deve ser capaz de trabalho mental freqüente para retenção
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 1</p>       </td>     </tr>     <tr>       <td>         <p>CARGO: PROFESSOR</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 470,78 | 482,55 | 494,61 | 506,98 | 519,65 | 532,64 | 545,96 | 559,61 | 573,60 | | II
-
-ESPECIALIZAÇÃO | 427,98 | 438,68 | 449,65 | 460,89 | 472,41 | 484,22 | 496,33 | 508,74 | 521,45 | | I
-
-LICENCIATURA PLENA | 389,07 | 398,80 | 408,77 | 418,99 | 429,46 | 440,20 | 451,21 | 462,49 | 474,05 | | NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO | 330,71 | 338,98 | 347,46 | 356,14 | 365,05 | 374,17 | 383,53 | 393,11 | 402,94 | | NÍVEL ESPECIAL I
-
-MAGISTÉRIO | 277,91 | 284,86 | 291,98 | 299,28 | 306,76 | 314,43 | 322,29 | 330,35 | 338,61
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 1</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: PROFESSOR</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>470,78</p> </td> <td>   <p>482,55</p> </td> <td>   <p>494,61</p> </td> <td>   <p>506,98</p> </td> <td>   <p>519,65</p> </td> <td>   <p>532,64</p> </td> <td>   <p>545,96</p> </td> <td>   <p>559,61</p> </td> <td>   <p>573,60</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>427,98</p> </td> <td>   <p>438,68</p> </td> <td>   <p>449,65</p> </td> <td>   <p>460,89</p> </td> <td>   <p>472,41</p> </td> <td>   <p>484,22</p> </td> <td>   <p>496,33</p> </td> <td>   <p>508,74</p> </td> <td>   <p>521,45</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>389,07</p> </td> <td>   <p>398,80</p> </td> <td>   <p>408,77</p> </td> <td>   <p>418,99</p> </td> <td>   <p>429,46</p> </td> <td>   <p>440,20</p> </td> <td>   <p>451,21</p> </td> <td>   <p>462,49</p> </td> <td>   <p>474,05</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>330,71</p> </td> <td>   <p>338,98</p> </td> <td>   <p>347,46</p> </td> <td>   <p>356,14</p> </td> <td>   <p>365,05</p> </td> <td>   <p>374,17</p> </td> <td>   <p>383,53</p> </td> <td>   <p>393,11</p> </td> <td>   <p>402,94</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MAGISTÉRIO</p> </td> <td>   <p>277,91</p> </td> <td>   <p>284,86</p> </td> <td>   <p>291,98</p> </td> <td>   <p>299,28</p> </td> <td>   <p>306,76</p> </td> <td>   <p>314,43</p> </td> <td>   <p>322,29</p> </td> <td>   <p>330,35</p> </td> <td>   <p>338,61</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
@@ -663,21 +649,7 @@ MEMÓRIA DE CÁLCULO:
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 2</p>       </td>     </tr>     <tr>       <td>         <p>CARGO: PROFESSOR</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 941,56 | 965,10 | 989,23 | 1.013,96 | 1.039,31 | 1.065,29 | 1.091,92 | 1.119,22 | 1.147,20 | | II
-
-ESPECIALIZAÇÃO | 855,96 | 877,36 | 899,30 | 921,78 | 944,82 | 968,44 | 992,65 | 1.017,47 | 1.042,91 | | I
-
-LICENCIATURA PLENA | 778,15 | 797,60 | 817,54 | 837,98 | 858,93 | 880,41 | 902,42 | 924,98 | 948,10 | | NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO | 661,43 | 677,96 | 694,91 | 712,28 | 730,09 | 748,34 | 767,05 | 786,23 | 805,88 | | NÍVEL ESPECIAL I
-
-MAGISTÉRIO | 555,82 | 569,72 | 583,96 | 598,56 | 613,52 | 628,86 | 644,58 | 660,70 | 677,21
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 2</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: PROFESSOR</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>661,43</p> </td> <td>   <p>677,96</p> </td> <td>   <p>694,91</p> </td> <td>   <p>712,28</p> </td> <td>   <p>730,09</p> </td> <td>   <p>748,34</p> </td> <td>   <p>767,05</p> </td> <td>   <p>786,23</p> </td> <td>   <p>805,88</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MAGISTÉRIO</p> </td> <td>   <p>555,82</p> </td> <td>   <p>569,72</p> </td> <td>   <p>583,96</p> </td> <td>   <p>598,56</p> </td> <td>   <p>613,52</p> </td> <td>   <p>628,86</p> </td> <td>   <p>644,58</p> </td> <td>   <p>660,70</p> </td> <td>   <p>677,21</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
@@ -697,19 +669,7 @@ MEMÓRIA DE CÁLCULO:
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 3</p>       </td>     </tr>     <tr>       <td>         <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 470,78 | 482,55 | 494,61 | 506,98 | 519,65 | 532,64 | 545,96 | 559,61 | 573,60 | | II
-
-ESPECIALIZAÇÃO | 427,98 | 438,68 | 449,65 | 460,89 | 472,41 | 484,22 | 496,33 | 508,74 | 521,45 | | I
-
-LICENCIATURA PLENA | 389,07 | 398,80 | 408,77 | 418,99 | 429,46 | 440,20 | 451,21 | 462,49 | 474,05 | | NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO | 330,71 | 338,98 | 347,46 | 356,14 | 365,05 | 374,17 | 383,53 | 393,11 | 402,94
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 3</p> </td> </tr> <tr> <td colspan="10">   <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>470,78</p> </td> <td>   <p>482,55</p> </td> <td>   <p>494,61</p> </td> <td>   <p>506,98</p> </td> <td>   <p>519,65</p> </td> <td>   <p>532,64</p> </td> <td>   <p>545,96</p> </td> <td>   <p>559,61</p> </td> <td>   <p>573,60</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>427,98</p> </td> <td>   <p>438,68</p> </td> <td>   <p>449,65</p> </td> <td>   <p>460,89</p> </td> <td>   <p>472,41</p> </td> <td>   <p>484,22</p> </td> <td>   <p>496,33</p> </td> <td>   <p>508,74</p> </td> <td>   <p>521,45</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>389,07</p> </td> <td>   <p>398,80</p> </td> <td>   <p>408,77</p> </td> <td>   <p>418,99</p> </td> <td>   <p>429,46</p> </td> <td>   <p>440,20</p> </td> <td>   <p>451,21</p> </td> <td>   <p>462,49</p> </td> <td>   <p>474,05</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>330,71</p> </td> <td>   <p>338,98</p> </td> <td>   <p>347,46</p> </td> <td>   <p>356,14</p> </td> <td>   <p>365,05</p> </td> <td>   <p>374,17</p> </td> <td>   <p>383,53</p> </td> <td>   <p>393,11</p> </td> <td>   <p>402,94</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
@@ -727,19 +687,7 @@ MEMÓRIA DE CÁLCULO:
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 4</p>       </td>     </tr>     <tr>       <td>         <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 941,56 | 965,10 | 989,23 | 1.013,96 | 1.039,31 | 1.065,29 | 1.091,92 | 1.119,22 | 1.147,20 | | II
-
-ESPECIALIZAÇÃO | 855,96 | 877,36 | 899,30 | 921,78 | 944,82 | 968,44 | 992,65 | 1.017,47 | 1.042,91 | | I
-
-LICENCIATURA PLENA | 778,15 | 797,60 | 817,54 | 837,98 | 858,93 | 880,41 | 902,42 | 924,98 | 948,10 | | NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO | 661,43 | 677,96 | 694,91 | 712,28 | 730,09 | 748,34 | 767,05 | 786,23 | 805,88
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 4</p> </td> </tr> <tr> <td colspan="10">   <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>661,43</p> </td> <td>   <p>677,96</p> </td> <td>   <p>694,91</p> </td> <td>   <p>712,28</p> </td> <td>   <p>730,09</p> </td> <td>   <p>748,34</p> </td> <td>   <p>767,05</p> </td> <td>   <p>786,23</p> </td> <td>   <p>805,88</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
@@ -757,19 +705,7 @@ MEMÓRIA DE CÁLCULO:
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 30 HORAS                                                                Tabela n.º 5</p>       </td>     </tr>     <tr>       <td>         <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 706,17 | 723,82 | 741,92 | 760,47 | 779,48 | 798,97 | 818,94 | 839,41 | 860,40 | | II
-
-ESPECIALIZAÇÃO | 641,97 | 658,02 | 674,47 | 691,33 | 708,61 | 726,33 | 744,49 | 763,10 | 782,18 | | I
-
-LICENCIATURA PLENA | 583,60 | 598,19 | 613,14 | 628,47 | 644,19 | 660,29 | 676,80 | 693,72 | 711,06 | | NÍVEL ESPECIAL I
-
-MÉDIO | 416,86 | 427,28 | 437,96 | 448,91 | 460,14 | 471,64 | 483,43 | 495,52 | 507,90
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 30 HORAS                                                                Tabela n.º 5</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>706,17</p> </td> <td>   <p>723,82</p> </td> <td>   <p>741,92</p> </td> <td>   <p>760,47</p> </td> <td>   <p>779,48</p> </td> <td>   <p>798,97</p> </td> <td>   <p>818,94</p> </td> <td>   <p>839,41</p> </td> <td>   <p>860,40</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>641,97</p> </td> <td>   <p>658,02</p> </td> <td>   <p>674,47</p> </td> <td>   <p>691,33</p> </td> <td>   <p>708,61</p> </td> <td>   <p>726,33</p> </td> <td>   <p>744,49</p> </td> <td>   <p>763,10</p> </td> <td>   <p>782,18</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>583,60</p> </td> <td>   <p>598,19</p> </td> <td>   <p>613,14</p> </td> <td>   <p>628,47</p> </td> <td>   <p>644,19</p> </td> <td>   <p>660,29</p> </td> <td>   <p>676,80</p> </td> <td>   <p>693,72</p> </td> <td>   <p>711,06</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MÉDIO</p> </td> <td>   <p>416,86</p> </td> <td>   <p>427,28</p> </td> <td>   <p>437,96</p> </td> <td>   <p>448,91</p> </td> <td>   <p>460,14</p> </td> <td>   <p>471,64</p> </td> <td>   <p>483,43</p> </td> <td>   <p>495,52</p> </td> <td>   <p>507,90</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
@@ -789,19 +725,7 @@ MEMÓRIA DE CÁLCULO:
 
 ## ANEXO III
 
-<table>   <tbody>     <tr>       <td>         <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 40 HORAS                                                                Tabela n.º 6</p>       </td>     </tr>     <tr>       <td>         <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p>       </td>     </tr>   </tbody> </table>
-
-CLASSES
-
-NÍVEIS | a | b | c | d | e | f | g | h | i | | III
-
-MESTRADO OU DOUTORADO | 941,56 | 965,10 | 989,23 | 1.013,96 | 1.039,31 | 1.065,29 | 1.091,92 | 1.119,22 | 1.147,20 | | II
-
-ESPECIALIZAÇÃO | 855,96 | 877,36 | 899,30 | 921,78 | 944,82 | 968,44 | 992,65 | 1.017,47 | 1.042,91 | | I
-
-LICENCIATURA PLENA | 778,15 | 797,60 | 817,54 | 837,98 | 858,93 | 880,41 | 902,42 | 924,98 | 948,10 | | NÍVEL ESPECIAL I
-
-MÉDIO | 555,82 | 569,72 | 583,96 | 598,56 | 613,52 | 628,86 | 644,58 | 660,70 | 677,21
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 40 HORAS                                                                Tabela n.º 6</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MÉDIO</p> </td> <td>   <p>555,82</p> </td> <td>   <p>569,72</p> </td> <td>   <p>583,96</p> </td> <td>   <p>598,56</p> </td> <td>   <p>613,52</p> </td> <td>   <p>628,86</p> </td> <td>   <p>644,58</p> </td> <td>   <p>660,70</p> </td> <td>   <p>677,21</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
