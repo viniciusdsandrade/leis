@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; SEI 22.0.000049477-5"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44375"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44375/956_-_r0446-22_-_institui_a_declaracao_eletronica_de_servicos_-_22.0.000....docx"
 sha256_fonte: "6b7584bffcc174b27b233c4f269b2c67bd7d09633b080228ea7223a1c2dc01d8"
-sha256_texto: "ebd989b3f4eb3b09e67b5a68d1394eacf9e1b0d3bfebe94b6d18bd0e4910aaf2"
+sha256_texto: "460eb759eef790aad6af03a22a740c1daff36be07dbf08a27c3f5d76f0baef5c"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 956, de 28 de setembro de 2022
 
-LEI COMPLEMENTAR Nº 956, DE 28 DE SETEMBRO DE 2022.
+**LEI COMPLEMENTAR Nº 956, DE 28 DE SETEMBRO DE 2022.**
 
-Institui a Declaração Eletrônica de Serviços de Instituições Financeiras e o Controle Eletrônico de Serviços Tomados por Instituições Financeiras.
+**Institui a Declaração Eletrônica de Serviços de Instituições Financeiras e o Controle Eletrônico de Serviços Tomados por Instituições Financeiras.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Ficam instituídas a Declaração Eletrônica de Serviços de Instituições Financeiras e o Controle Eletrônico de Serviços Tomados por Instituições Financeiras, que servirão para apuração e controle do Imposto sobre Serviços de Qualquer Natureza (ISSQN) relativo aos serviços prestados e tomados pelas instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil, ou por decreto do Executivo Federal quando forem estrangeiras, e estejam submissas aos ditames, critérios e procedimentos contábeis definidos no Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).
 
@@ -39,7 +41,7 @@ II – Controle Eletrônico de Serviços Tomados por Instituições Financeiras.
 
 **Art. 4º** O conteúdo de Declaração Eletrônica de Serviços de Instituições Financeiras e as informações do Controle Eletrônico de Serviços Tomados por Instituições Financeiras entregues poderão ser objeto de retificação mesmo após o início da ação fiscal.
 
-**§ 1º** A retificação de que trata o caput deste artigo não implica denúncia espontânea e tampouco impede a aplicação da multa pelo descumprimento de obrigação principal ou acessória.
+**§ 1º** A retificação de que trata o *caput* deste artigo não implica denúncia espontânea e tampouco impede a aplicação da multa pelo descumprimento de obrigação principal ou acessória.
 
 **§ 2º** As multas serão calculadas ignorando a retificação realizada após o início da ação fiscal.
 
@@ -53,9 +55,13 @@ II – Controle Eletrônico de Serviços Tomados por Instituições Financeiras.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de setembro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Cristiane da Costa Nery, Procuradora-Geral do Município, em exercício.
+Cristiane da Costa Nery,
+
+Procuradora-Geral do Município, em exercício.
 

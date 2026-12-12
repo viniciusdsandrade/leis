@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCL 004-24\r\n24.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48810"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48810/1.015_-_r0066-24-_plcl_004-24-_inclui_art._20-a_na_lei_complementar_no_757_-24.0.000062648-8.docx"
 sha256_fonte: "e02a2167914645d1558f162c17ae1a10e58391e38a39bc44c02ac36e335e24a6"
-sha256_texto: "8ae3143366f7f12226bd45e08ba579966f6fcc595c14bd1b8dc8c15b3db9ab98"
+sha256_texto: "aec5eff21cdfe3d85a0e1257515b667bf2184be5899bcec86f8f0126d81a613e"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.015, de 28 de junho de 2024
 
-LEI COMPLEMENTAR Nº 1.015, DE 28 DE JUNHO DE 2024.
+**LEI COMPLEMENTAR Nº 1.015, DE 28 DE JUNHO DE 2024.**
 
-Inclui art. 20-A na Lei Complementar nº 757, de 14 de janeiro de 2015 – que estabelece regras para a supressão, o transplante ou a poda de espécimes vegetais no Município de Porto Alegre e dá outras providências –, determinando providências ao Executivo Municipal quanto à elaboração de laudo técnico e à execução do serviço de supressão, poda ou transplante em áreas privadas, nas situações que especifica.
+**Inclui art. 20-A na Lei Complementar nº 757, de 14 de janeiro de 2015 – que estabelece regras para a supressão, o transplante ou a poda de espécimes vegetais no Município de Porto Alegre e dá outras providências –, determinando providências ao Executivo Municipal quanto à elaboração de laudo técnico e à execução do serviço de supressão, poda ou transplante em áreas privadas, nas situações que especifica.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 20-A na Lei Complementar nº 757, de 14 de janeiro de 2015, conforme segue:
 
@@ -39,9 +41,13 @@ III – possuir ou ter dependente que possua deficiência, moléstia ou doença 
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de junho de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

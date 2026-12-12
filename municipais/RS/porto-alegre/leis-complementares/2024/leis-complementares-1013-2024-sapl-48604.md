@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 007_24 \r\n24.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48604"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48604/1.013_-_plce_007_24_-_r0365-24_-_recuperapoa_2024_-_24.0.000059935-9.docx"
 sha256_fonte: "6e03b1ef5fb3617619ca439c41f76949d8cc3c954b67259cf6bc3f4392a4b5a0"
-sha256_texto: "b849ae6824b1084fd4742a0b97a18585d5b017c096e186665bb3ae6ce1723216"
+sha256_texto: "35f2b5468888f7ac81db7c32d71fe6417116b164aef638123463843f9e673627"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.013, de 31 de maio de 2024
 
-LEI COMPLEMENTAR Nº 1.013, DE 31 DE MAIO DE 2024.
+**LEI COMPLEMENTAR Nº 1.013, DE 31 DE MAIO DE 2024.**
 
-Institui o Programa de Recuperação Fiscal (RecuperaPOA 2024).
+**Institui o Programa de Recuperação Fiscal (RecuperaPOA 2024).**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituído o Programa de Recuperação Fiscal (RecuperaPOA 2024).
 
@@ -45,9 +47,9 @@ VII – Imposto sobre Vendas a Varejo de combustíveis líquidos e gasosos (IVV)
 
 **§ 2º** A redução na multa por infração prevista no § 1º deste artigo não é cumulativa com aquelas previstas no § 2º do art. 56 da Lei Complementar nº 7, de 7 de dezembro de 1973.
 
-**§ 3º** Aplica-se o disposto no caput deste artigo aos contribuintes optantes do Simples Nacional, desde que tais valores tenham sido transferidos ao Município de Porto Alegre para inscrição em dívida ativa e cobrança, nos termos do convênio firmado com a Procuradoria-Geral da Fazenda Nacional, conforme art. 41, § 3º, da Lei Complementar Federal nº 123, de 14 de dezembro de 2006.
+**§ 3º** Aplica-se o disposto no *caput* deste artigo aos contribuintes optantes do Simples Nacional, desde que tais valores tenham sido transferidos ao Município de Porto Alegre para inscrição em dívida ativa e cobrança, nos termos do convênio firmado com a Procuradoria-Geral da Fazenda Nacional, conforme art. 41, § 3º, da Lei Complementar Federal nº 123, de 14 de dezembro de 2006.
 
-**§ 4º** Aplica-se o disposto no caput deste artigo às associações sem fins lucrativos devidamente registradas.
+**§ 4º** Aplica-se o disposto no *caput* deste artigo às associações sem fins lucrativos devidamente registradas.
 
 **Art. 3º** O disposto nesta Lei Complementar aplica-se aos créditos:
 
@@ -65,9 +67,9 @@ c) os demais créditos tributários notificados até a data final de adesão ao 
 
 **Art. 5º** A adesão ao Programa RecuperaPOA 2024 previsto nesta Lei Complementar implica a desistência das mediações tributárias, bem como das reclamações e recursos administrativos que contestem os débitos quitados por meio deste Programa, e das ações judiciais que tratem desses débitos, além da renúncia a quaisquer alegações de direito sobre as quais se fundem as referidas mediações tributárias, ações ou impugnações.
 
-**§ 1º** O sujeito passivo deverá protocolar nos autos judiciais petição de extinção do processo com resolução do mérito, nos termos da al. c do inc. III do caput do art. 487 do Código de Processo Civil, nos termos a serem estabelecidos em decreto.
+**§ 1º** O sujeito passivo deverá protocolar nos autos judiciais petição de extinção do processo com resolução do mérito, nos termos da al. *c* do inc. III do *caput* do art. 487 do Código de Processo Civil, nos termos a serem estabelecidos em decreto.
 
-**§ 2º** O disposto no caput deste artigo não se aplica aos processos relacionados ao IPTU e à TCL que possam resultar em alteração do cadastro imobiliário ou revisão da base de cálculo do imposto.
+**§ 2º** O disposto no *caput* deste artigo não se aplica aos processos relacionados ao IPTU e à TCL que possam resultar em alteração do cadastro imobiliário ou revisão da base de cálculo do imposto.
 
 **Art. 6º** O crédito será consolidado tomando-se como termo final para cálculo dos acréscimos devidos a data da emissão do termo de adesão ao Programa RecuperaPOA 2024.
 
@@ -75,7 +77,7 @@ c) os demais créditos tributários notificados até a data final de adesão ao 
 
 **Art. 7º** Os débitos com parcelamentos em vigor poderão ser quitados nos termos do art. 2º desta Lei Complementar.
 
-**Parágrafo único.** O requerimento de adesão ao Programa RecuperaPOA 2024 dos débitos previstos no caput deste artigo implicará:
+**Parágrafo único.** O requerimento de adesão ao Programa RecuperaPOA 2024 dos débitos previstos no *caput* deste artigo implicará:
 
 I – a desistência irrevogável e irretratável do parcelamento anteriormente concedido;
 
@@ -85,7 +87,7 @@ III – a consideração do sujeito passivo optante como notificado da extinçã
 
 **Art. 8º** Fica definida como data final de adesão ao Programa o dia 29 de julho de 2024.
 
-**§ 1º** A adesão ao Programa deverá ser requerida junto à Receita Municipal até a data final de adesão prevista no caput deste artigo.
+**§ 1º** A adesão ao Programa deverá ser requerida junto à Receita Municipal até a data final de adesão prevista no *caput* deste artigo.
 
 **§ 2º** A data de vencimento da guia para pagamento à vista ocorrerá em até 5 (cinco) dias úteis após a adesão ao Programa RecuperaPOA 2024, desde que dentro do respectivo mês.
 
@@ -95,7 +97,7 @@ III – a consideração do sujeito passivo optante como notificado da extinçã
 
 **Art. 10.** O Programa RecuperaPOA 2024 será rescindido em caso de descumprimento das obrigações previstas nesta Lei Complementar ou no decreto regulamentador.
 
-**§ 1º** A rescisão do Programa RecuperaPOA 2024 prevista no caput deste artigo implicará:
+**§ 1º** A rescisão do Programa RecuperaPOA 2024 prevista no *caput* deste artigo implicará:
 
 I – o restabelecimento dos acréscimos legais na forma da legislação aplicável, desconsiderando-se a redução prevista no § 1º do art. 2o desta Lei Complementar;
 
@@ -115,9 +117,13 @@ III – a continuidade da cobrança administrativa e judicial, quando for o caso
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de maio de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

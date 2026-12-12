@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 030-21\r\nRepublic
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43714"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/43714/937_republicacao_-_r1225-21_-_plce_030-21_-_cria_o_polo_historico_cul....docx"
 sha256_fonte: "3d67880ba737a81ce151465554f546d211d38d8a7b4011ceafb8def855d3c132"
-sha256_texto: "b12cca767698a00bbcf7faec5ee4155fa3b99fcaad79b561ba5e116724172a01"
+sha256_texto: "bb4c8eeaf40d87582fa16c17986d7ce6172f1607debbfe17b0cafae61179ce5a"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 937, de 09 de fevereiro de 2022
 
-REPUBLICAÇÃO
+**REPUBLICAÇÃO**
 
-LEI COMPLEMENTAR Nº 937, DE 9 DE FEVEREIRO DE 2022.
+**LEI COMPLEMENTAR Nº 937, DE 9 DE FEVEREIRO DE 2022.**
 
-Cria o polo histórico, cultural, turístico, gastronômico e de lazer do Centro Histórico de Porto Alegre, denominado Polo do Centro Histórico, cria incentivos e dá outras providências.
+**Cria o polo histórico, cultural, turístico, gastronômico e de lazer do Centro Histórico de Porto Alegre, denominado Polo do Centro Histórico, cria incentivos e dá outras providências.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica criado o polo histórico, cultural, turístico, gastronômico e de lazer do Centro Histórico, denominado Polo do Centro Histórico, na área definida no Anexo desta Lei Complementar, com a finalidade de preservação histórica e cultural, valorização de bens patrimoniais e arquitetônicos e de animação turística, de convívio social, de entretenimento e de lazer do Centro Histórico de Porto Alegre, bem como para o desenvolvimento das potencialidades econômicas do local, com a consequente geração de emprego e de renda.
 
@@ -51,79 +53,79 @@ X – à inovação, educação e a economia criativa.
 
 **Art. 3º** Os empreendimentos localizados no Polo do Centro Histórico e sediados em edificações com data de construção até o ano de 1960 e que possuam significativo valor arquitetônico, histórico ou cultural poderão receber benefícios fiscais quando atenderem às disposições desta Lei Complementar e corresponderem aos seguintes segmentos econômicos, relacionados à cultura, às artes, ao turismo, à gastronomia, ao entretenimento e lazer, à inovação e à economia criativa:
 
-agência de turismo receptivo;
+I – agência de turismo receptivo;
 
-agência e empresa de comunicação;
+II – agência e empresa de comunicação;
 
-albergue da juventude;
+III – albergue da juventude;
 
-antiquário;
+IV – antiquário;
 
-atelier de arte;
+V – atelier de arte;
 
-atelier de moda;
+VI – atelier de moda;
 
-bistrô;
+VII – bistrô;
 
-cafeteria;
+VIII – cafeteria;
 
-loja de vinho ou cachaça;
+IX – loja de vinho ou cachaça;
 
-choperia;
+X – choperia;
 
-cineclube e salas de cinema;
+XI – cineclube e salas de cinema;
 
-confeitaria;
+XII – confeitaria;
 
-conservatório de música;
+XIII – conservatório de música;
 
-espaço de coworking;
+XIV – espaço de *coworking*;
 
-escola de artes plásticas e artes cênicas;
+XV – escola de artes plásticas e artes cênicas;
 
-escola de cinema e teatro;
+XVI – escola de cinema e teatro;
 
-escola de circo;
+XVII – escola de circo;
 
-escola de dança;
+XVIII – escola de dança;
 
-escola de gastronomia;
+XIX – escola de gastronomia;
 
-escola de línguas;
+XX – escola de línguas;
 
-escola de música e canto;
+XXI – escola de música e canto;
 
-galeria de arte e exposições;
+XXII – galeria de arte e exposições;
 
-hostel;
+XXIII – *hostel;*
 
-livraria;
+XXIV – livraria;
 
-loja de artesanato com identidade local e regional;
+XXV – loja de artesanato com identidade local e regional;
 
-museu e espaço de memória;
+XXVI – museu e espaço de memória;
 
-nano e microcervejaria;
+XXVII – nano e microcervejaria;
 
-oficina e escola de artesanato;
+XXVIII – oficina e escola de artesanato;
 
-pousada;
+XXIX – pousada;
 
-produtora de áudio e vídeo;
+XXX – produtora de áudio e vídeo;
 
-restaurante temático e identitário;
+XXXI – restaurante temático e identitário;
 
-representação consular e diplomática;
+XXXII – representação consular e diplomática;
 
-serviço de atendimento e informação ao turista;
+XXXIII – serviço de atendimento e informação ao turista;
 
-sebo;
+XXXIV – sebo;
 
-empresas de base tecnológica, definidas no art. 1º da Lei Complementar nº 906, de 15 de junho de 2021;
+XXXV – empresas de base tecnológica, definidas no art. 1º da Lei Complementar nº 906, de 15 de junho de 2021;
 
-teatro.
+XXXVI – teatro.
 
-**Parágrafo único.** As propostas de atividades não especificadas no caput deste artigo, mas afins ao seu propósito, poderão ser beneficiadas desde que aprovadas pela comissão avaliadora prevista nesta Lei Complementar.
+**Parágrafo único.** As propostas de atividades não especificadas no *caput* deste artigo, mas afins ao seu propósito, poderão ser beneficiadas desde que aprovadas pela comissão avaliadora prevista nesta Lei Complementar.
 
 **Art. 4º** Ficam instituídos os seguintes benefícios fiscais para atendimento do disposto no art. 3º desta Lei Complementar:
 
@@ -135,7 +137,7 @@ III – redução para 2% (dois por cento) da alíquota do Imposto Sobre Serviç
 
 IV – isenção da Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras.
 
-**§ 1º** Os benefícios previstos neste artigo serão concedidos pelo prazo de 15 (quinze) anos, permitidas renovações por igual período, ficando condicionada a vigência de inscrição dos participantes no programa do Polo do Centro Histórico e nos benefícios que o caput deste artigo trata à correta manutenção do imóvel e de sua destinação.
+**§ 1º** Os benefícios previstos neste artigo serão concedidos pelo prazo de 15 (quinze) anos, permitidas renovações por igual período, ficando condicionada a vigência de inscrição dos participantes no programa do Polo do Centro Histórico e nos benefícios que o *caput* deste artigo trata à correta manutenção do imóvel e de sua destinação.
 
 **§ 2º** O início da percepção dos benefícios mencionados nesta Lei Complementar, referentes à atividade econômica, dar-se-á a partir do mês seguinte ao da aprovação pela Comissão referida no art. 5º desta Lei Complementar.
 
@@ -151,7 +153,7 @@ IV – isenção da Taxa de Aprovação e Licença de Parcelamento do Solo, Edif
 
 **§ 8º** A fim de garantir a funcionalidade do objetivo desta Lei Complementar, remir-se-ão, quando existentes, os débitos referentes ao IPTU ainda não prescritos dos imóveis, após a recuperação do imóvel e concessão de Carta de Habitação (Habite-se).
 
-**§ 9º** O benefício disposto no inc. III do caput deste artigo não é aplicável aos contribuintes optantes pelo Simples Nacional.
+**§ 9º** O benefício disposto no inc. III do *caput* deste artigo não é aplicável aos contribuintes optantes pelo Simples Nacional.
 
 **§ 10.** O cumprimento do disposto no art. 109 da Lei Orgânica do Município de Porto Alegre é fundamental à concessão e manutenção dos benefícios do Polo Centro Histórico.
 
@@ -159,7 +161,7 @@ IV – isenção da Taxa de Aprovação e Licença de Parcelamento do Solo, Edif
 
 **§ 1º** Na proposta deverá ser apresentado o projeto arquitetônico do empreendimento, de fachada e de interior, compreendendo identidade visual, mobiliário, iluminação e decoração, observadas as legislações específicas sobre patrimônio histórico, patrimônio arquitetônico, Plano Diretor, uso e ocupação do solo, obras, passeio público e anúncios.
 
-**§ 2º** A comissão de que trata o caput deste artigo poderá, se entender necessário, regrar os critérios, forma de solicitação, prazos e outros documentos a serem avaliados, de acordo com o disposto nesta Lei Complementar.
+**§ 2º** A comissão de que trata o *caput* deste artigo poderá, se entender necessário, regrar os critérios, forma de solicitação, prazos e outros documentos a serem avaliados, de acordo com o disposto nesta Lei Complementar.
 
 **§ 3º** Sob critérios estabelecidos pela comissão, poderá ser autorizado o uso do passeio público pelo estabelecimento.
 
@@ -181,7 +183,7 @@ VII – Gabinete do Prefeito (GP).
 
 **§ 1º** O titular da SMPAE será o presidente da Comissão e o vice será eleito por seus integrantes.
 
-**§ 2º** As conclusões da Comissão deverão ser tomadas em reunião conjunta e registradas em ata, obedecido o prazo estabelecido no caput do art. 5º desta Lei Complementar, conforme regulamento.
+**§ 2º** As conclusões da Comissão deverão ser tomadas em reunião conjunta e registradas em ata, obedecido o prazo estabelecido no *caput* do art. 5º desta Lei Complementar, conforme regulamento.
 
 **Art. 7º** Caso ocorra o desvirtuamento em relação à proposta aprovada, o contribuinte deverá ser advertido e, posteriormente, caso a condição de irregularidade não seja sanada, terá a sua participação no programa do Polo do Centro Histórico, com respectivos benefícios, cancelada.
 
@@ -197,21 +199,25 @@ VII – Gabinete do Prefeito (GP).
 
 **§ 2º** A LDO deverá incluir, anualmente, demonstração de renúncia de receita prevista nesta Lei Complementar.
 
-**Art. 10.** O perímetro urbano de abrangência desta Lei Complementar corresponde ao definido no inc. XVIII do art. 5º da Lei nº 12.112, de 22 de agosto de 2016.
+**Art. 10**. O perímetro urbano de abrangência desta Lei Complementar corresponde ao definido no inc. XVIII do art. 5º da Lei nº 12.112, de 22 de agosto de 2016.
 
-**Parágrafo único.** Nas situações limítrofes alusivas ao perímetro urbano referido no caput deste artigo deverão ser consideradas, para fins desta Lei Complementar, as duas margens da via.
+**Parágrafo único.** Nas situações limítrofes alusivas ao perímetro urbano referido no *caput* deste artigo deverão ser consideradas, para fins desta Lei Complementar, as duas margens da via.
 
 **Art. 11.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**§ 1º** Excetua-se ao disposto no caput deste artigo o art. 4º desta Lei Complementar, cujos efeitos serão produzidos a partir de 1º de janeiro de 2022.
+**§ 1º** Excetua-se ao disposto no *caput* deste artigo o art. 4º desta Lei Complementar, cujos efeitos serão produzidos a partir de 1º de janeiro de 2022.
 
 **§ 2º** Os benefícios fiscais indicados nos incs. II, III e IV do art. 4º desta Lei Complementar somente produzirão efeitos para fatos geradores ocorridos a partir de 1º de janeiro de 2022.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 9 de fevereiro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

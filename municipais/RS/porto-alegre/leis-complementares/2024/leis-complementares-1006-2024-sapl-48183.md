@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 27-23"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48183"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48183/1.006_-_r1199-23_plce_27-23_previmpa_-_altera_dispositivos_da_lc_478_-....docx"
 sha256_fonte: "c49b39c7e23b80effbfb591334b05c3e5215ff0acdac676b1951267b355be9ef"
-sha256_texto: "77017e13f84732ace6a8542ca16bbbc90cc144c80534ec3dc7fc82d635dcedbf"
+sha256_texto: "622252bf942bd61242ffe19c52f1ab51ce7760ada009b214645644ee62e86e25"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.006, de 12 de março de 2024
 
-LEI COMPLEMENTAR Nº 1.006, DE 12 DE MARÇO DE 2024.
+**LEI COMPLEMENTAR Nº 1.006, DE 12 DE MARÇO DE 2024.**
 
-Altera o § 1º do art. 34, os §§ 11 e 12 do art. 37-A, o § 1º do art. 63; inclui os incs. I e II no § 12 e o § 13 no art. 37-A; e revoga o § 6º do art. 64, o art. 68, o § 2º do art. 87 e o art. 93, todos da Lei Complementar nº 478, de 26 de setembro de 2002 – que dispõe sobre o Departamento Municipal de Previdência do Município de Porto Alegre, disciplina o Regime Próprio de Previdência Social dos Servidores do Município de Porto Alegre – e alterações posteriores.
+**Altera o § 1º do art. 34, os §§ 11 e 12 do art. 37-A, o § 1º do art. 63; inclui os incs. I e II no § 12 e o § 13 no art. 37-A; e revoga o § 6º do art. 64, o art. 68, o § 2º do art. 87 e o art. 93, todos da Lei Complementar nº 478, de 26 de setembro de 2002 – que dispõe sobre o Departamento Municipal de Previdência do Município de Porto Alegre, disciplina o Regime Próprio de Previdência Social dos Servidores do Município de Porto Alegre – e alterações posteriores.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica alterado o § 1º do art. 34 da Lei Complementar nº 478, de 26 de setembro de 2002, conforme segue:
 
@@ -51,13 +53,13 @@ II – proporcional ao tempo de contribuição, apurado em dias, a 30 (trinta) a
 
 “Art. 63. .…...............................................................................................................
 
-**§ 1º** O benefício de pensão por morte será reajustado na mesma data e nos mesmos índices do reajuste do funcionalismo municipal, conforme o respectivo Poder de origem.
+**§ 1º** O benefício de pensão por morte será reajustado na mesma data e nos mesmos índices do reajuste do funcionalismo municipal, conforme o respectivo Poder de origem.
 
 .........................................................................................................................” (NR)
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data da sua publicação.
 
-**Parágrafo único.** Excetuam-se ao disposto no caput deste artigo os arts. 2º e 3º desta Lei Complementar, que retroagem seus efeitos a 30 de setembro de 2021.
+**Parágrafo único.** Excetuam-se ao disposto no *caput* deste artigo os arts. 2º e 3º desta Lei Complementar, que retroagem seus efeitos a 30 de setembro de 2021.
 
 **Art. 5º** Ficam revogados os seguintes dispositivos da Lei Complementar nº 478, de 26 de setembro de 2002:
 
@@ -71,9 +73,13 @@ IV – o art. 93.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 de março de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

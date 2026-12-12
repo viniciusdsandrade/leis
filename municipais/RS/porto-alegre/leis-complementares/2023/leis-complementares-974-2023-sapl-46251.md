@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; 21.0.000125424-0"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/46251"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/46251/974_-_r0868-22_-_plce_022-22_-_inclui_art._82-b_na_lei_complementar_no_7_de_7_de_dezembro_de_1973_-_21.0.000125424-0_1.docx"
 sha256_fonte: "a26fd4e80cf06bc7e4e81e1a2b92d038acd05af2e343d64fe69d88d4ef4e3fea"
-sha256_texto: "54aa1b30f722b10eae0f57cbe4a494657f78e82c3b8f40ea9d5aec5e141fb5c8"
+sha256_texto: "30020998b6a0b973c131cbc97ca2badad58639d1f80c1a388f062033d4e78743"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 974, de 30 de maio de 2023
 
-LEI COMPLEMENTAR Nº 974, DE 30 DE MAIO DE 2023.
+**LEI COMPLEMENTAR Nº 974, DE 30 DE MAIO DE 2023.**
 
-Inclui art. 82-B na Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, e alterações posteriores, dispondo sobre a concessão de redução no valor do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) quando cumpridos critérios de sustentabilidade.
+**Inclui art. 82-B na Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, e alterações posteriores, dispondo sobre a concessão de redução no valor do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) quando cumpridos critérios de sustentabilidade.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 82-B na Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
 
@@ -31,7 +33,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **§ 2º** O cumprimento dos critérios de sustentabilidade para concessão da redução será atestado por certificado emitido pelo órgão competente do Executivo Municipal, e será válido para fins tributários durante 3 (três) anos, podendo ser renovado mediante análise do órgão emissor, a requerimento do contribuinte.
 
-**§ 3º** O valor global da renúncia fiscal anual a que se refere o caput deste artigo terá como limite prudencial o valor correspondente a 1.000.000 (um milhão) de UFMs, vedando-se a concessão de novos certificados a partir do atingimento desse limite.
+**§ 3º** O valor global da renúncia fiscal anual a que se refere o *caput* deste artigo terá como limite prudencial o valor correspondente a 1.000.000 (um milhão) de UFMs, vedando-se a concessão de novos certificados a partir do atingimento desse limite.
 
 **§ 4º** Fica a cargo da Secretaria Municipal de Meio Ambiente, Urbanismo e Sustentabilidade (Smamus) o gerenciamento do Programa de Premiação e Certificação em Sustentabilidade Ambiental de Porto Alegre, o processo de certificação e o controle do atingimento da renúncia prevista no § 3º deste artigo.
 
@@ -41,9 +43,13 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de maio de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

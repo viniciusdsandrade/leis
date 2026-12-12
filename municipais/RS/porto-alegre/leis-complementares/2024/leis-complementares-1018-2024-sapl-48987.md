@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 012-24 \r\n24.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48987"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48987/1.018_-_r0496-24_-_plce_012-24_-_inclui_arts._1o-a_a_1o-h_e_anexo_i_na_lc_no_1.017_-_24.0.000068419-4.docx"
 sha256_fonte: "cf7a8981f1f3837152e40e1c4c0df1295516dc0d1c27fea4d2f50f7daf50c299"
-sha256_texto: "f4020864eceb621eed97c841499d58af44e47d4b7b47c64013cac0dfeeb13d03"
+sha256_texto: "8daf0183ca58b72472b65b12267830c9a4d568293ee4eabeea5718b44c157ef4"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.018, de 31 de julho de 2024
 
-LEI COMPLEMENTAR Nº 1.018, DE 31 DE JULHO DE 2024.
+**LEI COMPLEMENTAR Nº 1.018, DE 31 DE JULHO DE 2024.**
 
-Inclui arts. 1º-A a 1º-H e Anexo I na Lei Complementar nº 1.017, de 8 de julho de 2024, e inclui novo § 3º e altera os §§ 3º e 4º para §§ 4º e 5º, tudo no art. 10 da Lei Complementar nº 7, de 7 de dezembro de 1973, dispondo sobre medidas complementares de enfrentamento à calamidade pública causada pela enchente de maio de 2024 no âmbito da tributação municipal, por meio de remissão e de concessão de crédito de compensação do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e da Taxa de Coleta de Lixo (TCL), aplicáveis exclusivamente aos imóveis edificados atingidos direta ou indiretamente, e do Imposto Sobre Serviços de qualquer Natureza (ISSQN), nos casos relativos à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), para os prestadores estabelecidos nos imóveis que especifica, e isenção do Imposto sobre a transmissão “intervivos”, por ato oneroso, de bens imóveis e de direitos reais a eles relativos (ITBI), no caso em que especifica, a remissão no pagamento da outorga mensal dos próprios municipais objeto de Termo de Permissão de Uso onerosa atingidos direta ou indiretamente, no caso em que especifica, e acrescentando hipótese para a adequação da constituição do valor venal do prédio para cálculo do IPTU.
+**Inclui arts. 1º-A a 1º-H e Anexo I na Lei Complementar nº 1.017, de 8 de julho de 2024, e inclui novo § 3º e altera os §§ 3º e 4º para §§ 4º e 5º, tudo no art. 10 da Lei Complementar nº 7, de 7 de dezembro de 1973, dispondo sobre medidas complementares de enfrentamento à calamidade pública causada pela enchente de maio de 2024 no âmbito da tributação municipal, por meio de remissão e de concessão de crédito de compensação do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e da Taxa de Coleta de Lixo (TCL), aplicáveis exclusivamente aos imóveis edificados atingidos direta ou indiretamente, e do Imposto Sobre Serviços de qualquer Natureza (ISSQN), nos casos relativos à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), para os prestadores estabelecidos nos imóveis que especifica, e isenção do Imposto sobre a transmissão “intervivos”, por ato oneroso, de bens imóveis e de direitos reais a eles relativos (ITBI), no caso em que especifica, a remissão no pagamento da outorga mensal dos próprios municipais objeto de Termo de Permissão de Uso onerosa atingidos direta ou indiretamente, no caso em que especifica, e acrescentando hipótese para a adequação da constituição do valor venal do prédio para cálculo do IPTU.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 1º-A na Lei Complementar nº 1.017, de 8 de julho de 2024, conforme segue:
 
@@ -39,13 +41,13 @@ II – imóveis edificados indiretamente atingidos as unidades imobiliárias em 
 
 “Art. 1º-B Ficam remitidos os créditos tributários, assim como os juros e os demais consectários legais insertos na composição desses créditos tributários, e ficam anistiadas as multas de mora, referentes às parcelas do IPTU e TCL do exercício de 2024, conforme segue:
 
-I – para os imóveis edificados diretamente atingidos, o valor correspondente à totalidade das parcelas com vencimento original nos meses de maio a dezembro do ano de 2024, conforme estabelecido nas als. c a j do inc. II do art. 4º do Decreto nº 22.376, de 19 de dezembro de 2023; e
+I – para os imóveis edificados diretamente atingidos, o valor correspondente à totalidade das parcelas com vencimento original nos meses de maio a dezembro do ano de 2024, conforme estabelecido nas als. *c* a *j* do inc. II do art. 4º do Decreto nº 22.376, de 19 de dezembro de 2023; e
 
-II – para os imóveis edificados indiretamente atingidos, o valor correspondente ao percentual de 20% (vinte por cento) de cada parcela com vencimento original nos meses de maio a dezembro, conforme estabelecido nas als. c a j do inc. II do art. 4º do Decreto nº 22.376, de 2023;
+II – para os imóveis edificados indiretamente atingidos, o valor correspondente ao percentual de 20% (vinte por cento) de cada parcela com vencimento original nos meses de maio a dezembro, conforme estabelecido nas als. *c* a *j* do inc. II do art. 4º do Decreto nº 22.376, de 2023;
 
-**§ 1º** O benefício previsto no caput deste artigo também se aplica aos demais créditos tributários do IPTU e TCL do exercício de 2024, com o mesmo percentual de redução previsto nos incs. I e II do caput deste artigo, a depender se o imóvel é direta ou indiretamente atingido.
+**§ 1º** O benefício previsto no *caput* deste artigo também se aplica aos demais créditos tributários do IPTU e TCL do exercício de 2024, com o mesmo percentual de redução previsto nos incs. I e II do *caput* deste artigo, a depender se o imóvel é direta ou indiretamente atingido.
 
-**§ 2º** Nos casos em que o parcelamento previsto no inc. II do art. 4º do Decreto nº 22.376, de 2023, contenha menos de 10 (dez) parcelas, aplicar-se-á o benefício previsto no caput deste artigo, em relação ao crédito lançado, no mesmo percentual previsto nos incs. I e II do caput, a depender se o imóvel é atingido direta ou indiretamente.
+**§ 2º** Nos casos em que o parcelamento previsto no inc. II do art. 4º do Decreto nº 22.376, de 2023, contenha menos de 10 (dez) parcelas, aplicar-se-á o benefício previsto no *caput* deste artigo, em relação ao crédito lançado, no mesmo percentual previsto nos incs. I e II do *caput*, a depender se o imóvel é atingido direta ou indiretamente.
 
 **§ 3º** Por meio do benefício previsto neste artigo, todas as unidades imobiliárias atingidas terão o mesmo percentual de redução em seu lançamento do IPTU e da TCL do exercício de 2024, diferenciando-se apenas em relação ao grau de atingimento, se direta ou indiretamente atingidos, conforme descrito no art. 1º-A desta Lei Complementar.”
 
@@ -53,19 +55,19 @@ II – para os imóveis edificados indiretamente atingidos, o valor corresponden
 
 “Art. 1º-C Fica concedida a compensação do crédito tributário do IPTU e da TCL no lançamento da carga geral do exercício de 2025 e subsequentes, se for o caso, dos valores pagos de IPTU e TCL referentes ao exercício 2024 que excederem o valor remanescente do lançamento do exercício após a redução disposta no art. 1º-B desta Lei Complementar, e na mesma proporção dos juros e multa de mora, quando recolhidos, a ser realizada sempre que possível na mesma inscrição imobiliária, ou nas dela derivadas, atualizando-se conforme a legislação.
 
-**Parágrafo único.** Para viabilizar a compensação prevista no caput deste artigo, o lançamento da carga geral do IPTU e da TCL do exercício de 2024 será reduzido no mesmo percentual da redução prevista nos incs. I e II do caput do art. 1º-B desta Lei Complementar, a depender se o imóvel é direta ou indiretamente atingido.”
+**Parágrafo único.** Para viabilizar a compensação prevista no *caput* deste artigo, o lançamento da carga geral do IPTU e da TCL do exercício de 2024 será reduzido no mesmo percentual da redução prevista nos incs. I e II do *caput* do art. 1º-B desta Lei Complementar, a depender se o imóvel é direta ou indiretamente atingido.”
 
 **Art. 4º** Fica incluído art. 1º-D na Lei Complementar nº 1.017, de 2024, conforme segue:
 
-“Art. 1º-D Ficam remitidos os créditos tributários, assim como os juros e os demais consectários legais insertos na composição desses créditos tributários, e ficam anistiadas as multas de mora, correspondentes às parcelas com vencimento original nos meses de maio a dezembro do ano de 2024 do ISSQN, referentes ao lançamento do exercício de 2024, nos casos relativos à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), de que trata a al. b do inc. I do art. 5º e a al. d do inc. III e o § 3º do art. 7º, todos do Decreto nº 22.376, de 2023, para os prestadores estabelecidos nos imóveis identificados no § 1º do art. 1º-A desta Lei Complementar.
+“Art. 1º-D Ficam remitidos os créditos tributários, assim como os juros e os demais consectários legais insertos na composição desses créditos tributários, e ficam anistiadas as multas de mora, correspondentes às parcelas com vencimento original nos meses de maio a dezembro do ano de 2024 do ISSQN, referentes ao lançamento do exercício de 2024, nos casos relativos à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), de que trata a al. *b* do inc. I do art. 5º e a al. *d* do inc. III e o § 3º do art. 7º, todos do Decreto nº 22.376, de 2023, para os prestadores estabelecidos nos imóveis identificados no § 1º do art. 1º-A desta Lei Complementar.
 
-**§ 1º** A remissão disposta no caput deste artigo aplicar-se-á também aos lançamentos posteriores à data da publicação desta Lei Complementar, que se refiram a fatos geradores do exercício de 2024.
+**§ 1º** A remissão disposta no *caput* deste artigo aplicar-se-á também aos lançamentos posteriores à data da publicação desta Lei Complementar, que se refiram a fatos geradores do exercício de 2024.
 
-**§ 2º** Nos casos de pagamento à vista ou de pagamento de parcelas remitidas do ISSQN dos prestadores dispostos no caput deste artigo, fica concedida a compensação do valor correspondente à remissão, e na mesma proporção dos juros e multa de mora, a ser realizada no lançamento do ISSQN do exercício de 2025, atualizando-se conforme a legislação.”
+**§ 2º** Nos casos de pagamento à vista ou de pagamento de parcelas remitidas do ISSQN dos prestadores dispostos no *caput* deste artigo, fica concedida a compensação do valor correspondente à remissão, e na mesma proporção dos juros e multa de mora, a ser realizada no lançamento do ISSQN do exercício de 2025, atualizando-se conforme a legislação.”
 
 **Art. 5º** Fica incluído art. 1º-E na Lei Complementar nº 1.017, de 2024, conforme segue:
 
-“Art. 1º-E Fica permitida nova concessão de isenção do ITBI de que tratam as alíneas c e d do inc. I do art. 8º da Lei Complementar nº 197, de 21 de março de 1989, em caso de inutilização total para moradia de imóvel anteriormente adquirido por meio do bônus moradia ou de programa governamental de habitação, podendo a nova aquisição ser adquirida em qualquer região da Cidade.”
+“Art. 1º-E Fica permitida nova concessão de isenção do ITBI de que tratam as alíneas *c* e *d* do inc. I do art. 8º da Lei Complementar nº 197, de 21 de março de 1989, em caso de inutilização total para moradia de imóvel anteriormente adquirido por meio do bônus moradia ou de programa governamental de habitação, podendo a nova aquisição ser adquirida em qualquer região da Cidade.”
 
 **Art. 6º** Fica incluído art. 1º-F na Lei Complementar nº 1.017, de 2024, conforme segue:
 
@@ -101,9 +103,13 @@ II – para os imóveis edificados indiretamente atingidos, o valor corresponden
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 31 de julho de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 033-23\r\n22.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48436"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48436/1010-r1.doc"
 sha256_fonte: "6db7887ad3cc30efdeedc4d52b59fcd5a3f90b774db7c95f34cfa8b8f4e713a3"
-sha256_texto: "631552f83e9a9bef61f8dc226899209f5d5ab315fa027264abf6cb566c1e5071"
+sha256_texto: "7b5eb6fdfb3ce5ecb49616ea1a73b5642f5a808ab4bca2365c0b3636cfc3c2a0"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.010, de 10 de maio de 2024
 
-LEI COMPLEMENTAR Nº 1.010, DE 10 DE MAIO DE 2024.
+**LEI COMPLEMENTAR Nº 1.010, DE 10 DE MAIO DE 2024.**
 
-Disciplina a aprovação, o licenciamento e a emissão de Carta de Habitação (Habite-se) de edificações para Unidades de Triagem (UTs) e Unidades de Destino Certo (UDCs) em Porto Alegre.
+**Disciplina a aprovação, o licenciamento e a emissão de Carta de Habitação (Habite-se) de edificações para Unidades de Triagem (UTs) e Unidades de Destino Certo (UDCs) em Porto Alegre.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Ficam disciplinados a aprovação, o licenciamento e a emissão de Carta de Habitação (Habite-se) de edificações novas, reformadas ou em reciclagem de uso, para implantação de Unidades de Triagem (UTs) e Unidades de Destino Certo (UDCs), sem prejuízo ao disposto nas demais legislações municipais, estaduais e federais, no que couber.
 
@@ -71,9 +73,13 @@ V – atender a exigência do art. 97 do PDDUA, de construção de reservatório
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de maio de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

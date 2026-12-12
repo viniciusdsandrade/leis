@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 014-24\r\n24.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49581"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49581/1.028_-_r0632-24_-_plce_014-24_-_dispensa_a_uniao_pelo_exercito_brasileiro_destinacao_publica_de_qualquer_pagamento_-_24.0.000043285-3.docx"
 sha256_fonte: "cdc4dbe8c7ad1d8a503ce7ba4a259c5cdb2d4d2616e81f7933d7ff515205556e"
-sha256_texto: "3a1881515ca2aaa7a3abd3a5f97d1d6c8370bc8ecbb25e4e666ee76a7908dc2b"
+sha256_texto: "ee7808c0602cb0d48e8e3eca8e1d98dbf3240b22a98bbc8b470754e1712af1e8"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.028, de 13 de dezembro de 2024
 
-LEI COMPLEMENTAR Nº 1.028, DE 13 DE DEZEMBRO DE 2024.
+**LEI COMPLEMENTAR Nº 1.028, DE 13 DE DEZEMBRO DE 2024.**
 
-Dispensa a União, através do Exército Brasileiro, da destinação pública e de qualquer pagamento pela conversão ou recompra do desmembramento do imóvel localizado na Avenida João Pessoa, 651, também com frente para a Rua Luiz Afonso, 55, Bairro Cidade Baixa, registrado sob a transcrição 17.638/RI da 1ª Zona de Porto Alegre.
+**Dispensa a União, através do Exército Brasileiro, da destinação pública e de qualquer pagamento pela conversão ou recompra do desmembramento do imóvel localizado na Avenida João Pessoa, 651, também com frente para a Rua Luiz Afonso, 55, Bairro Cidade Baixa, registrado sob a transcrição 17.638/RI da 1ª Zona de Porto Alegre.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica a União, através do Exército Brasileiro, dispensada da destinação pública e de qualquer pagamento pela conversão ou recompra do desmembramento do imóvel localizado na Avenida João Pessoa, 651, também com frente para a Rua Luiz Afonso, 55, Bairro Cidade Baixa, registrado sob a transcrição 17.638/RI da 1ª Zona de Porto Alegre, vinculado ao Expediente Único nº 002.251344.00.7.
 
@@ -29,9 +31,13 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de dezembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

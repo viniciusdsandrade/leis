@@ -11,21 +11,25 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 22.0.000144591
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/46833"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/46833/lei_complementar_983.docx"
 sha256_fonte: "ea719f450cf3712a15f5c8e65fe278f10a0978bfbee1894f2a7f05519240fc33"
-sha256_texto: "15cc5592890930f7251a21fa33d8f61b098fbbd8cbdae833ec733c6b6839fa88"
+sha256_texto: "44259da458a07bc98c2b2a22a00da2650be92763b88add8ca9b013795ef1afe2"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 983, de 21 de julho de 2023
 
-LEI COMPLEMENTAR Nº 983, DE 21 DE JULHO DE 2023.
+**LEI COMPLEMENTAR Nº 983, DE 21 DE JULHO DE 2023.**
 
-Inclui Capítulo V-A, com arts. 29-A a 29-E, na Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui posturas para o Município de Porto Alegre –, e alterações posteriores; inclui parágrafo único no art. 1º-A da Lei Complementar nº 554, de 11 de julho de 2006 – que institui a autorização para o funcionamento de atividades econômicas no Município de Porto Alegre, dispõe sobre sua aplicação, expedição, vigência, renovação e cancelamento e dá outras providências –, e alterações posteriores; altera o § 1º e inclui inc. XI no caput e §§ 8º e 9º no art. 4º e § 3º no art. 6º, todos na Lei Complementar nº 876, de 3 de março de 2020 – que institui a Declaração Municipal de Direitos de Liberdade Econômica, estabelece normas para os atos de liberação de atividade econômica e a análise de impacto regulatório –; e revoga o Capítulo V, com seus arts. 29 a 34, da Lei Complementar nº 12, de 7 de janeiro de 1975, dispondo sobre atividades econômicas ou associativas e dando outras providências.
+**Inclui Capítulo V-A, com arts. 29-A a 29-E, na Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui posturas para o Município de Porto Alegre –, e alterações posteriores; inclui parágrafo único no art. 1º-A da Lei Complementar nº 554, de 11 de julho de 2006 – que institui a autorização para o funcionamento de atividades econômicas no Município de Porto Alegre, dispõe sobre sua aplicação, expedição, vigência, renovação e cancelamento e dá outras providências –, e alterações posteriores; altera o § 1º e inclui inc. XI no *caput* e §§ 8º e 9º no art. 4º e § 3º no art. 6º, todos na Lei Complementar nº 876, de 3 de março de 2020 – que institui a Declaração Municipal de Direitos de Liberdade Econômica, estabelece normas para os atos de liberação de atividade econômica e a análise de impacto regulatório –; e revoga o Capítulo V, com seus arts. 29 a 34, da Lei Complementar nº 12, de 7 de janeiro de 1975, dispondo sobre atividades econômicas ou associativas e dando outras providências.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído Capítulo V-A, com arts. 29-A a 29-E, na Lei Complementar nº 12, de 7 de janeiro de 1975, e alterações posteriores, conforme segue:
 
-“CAPÍTULO V-A DAS ATIVIDADES ECONÔMICAS OU ASSOCIATIVAS
+“CAPÍTULO V-A
+
+DAS ATIVIDADES ECONÔMICAS OU ASSOCIATIVAS
 
 **Art. 29-A.** É livre o exercício da atividade econômica e associativa localizada, observados os casos em que a lei exigir atos públicos de liberação da atividade na forma regulamentada pelo Executivo Municipal, sendo que em nenhuma hipótese tais atos serão exigidos para a liberação de atividades de baixo risco.
 
@@ -79,7 +83,7 @@ a) interdição da atividade irregularmente exercida e multa de 500 (quinhentas)
 
 b) no caso de reincidência, a interdição de todas as atividades do estabelecimento e multa de 1.000 (mil) UFMs a 5.000 (cinco mil) UFMs, observadas as agravantes e atenuantes.
 
-**§ 1º** Havendo risco grave e iminente, a interdição do exercício de atividades irregulares previstas na al. a do inc. I e na al. a do inc. II do caput deste artigo será procedida de forma sumária e cautelar como medida administrativa no ato fiscalizatório, devidamente descrita e fundamentada pela autoridade no auto de interdição, cabendo o devido recurso administrativo.
+**§ 1º** Havendo risco grave e iminente, a interdição do exercício de atividades irregulares previstas na al. *a* do inc. I e na al. *a* do inc. II do *caput* deste artigo será procedida de forma sumária e cautelar como medida administrativa no ato fiscalizatório, devidamente descrita e fundamentada pela autoridade no auto de interdição, cabendo o devido recurso administrativo.
 
 **§ 2º** Considera-se risco grave e iminente a condição ou situação de operação da atividade que possa causar acidente ou doença com lesão grave ao público.
 
@@ -139,7 +143,7 @@ IV – multa de 300 (trezentas) UFMs, a partir da reincidência específica e in
 
 **Parágrafo único.** As atividades dedicadas à operação de desmanche de veículos, de fundições, de galpões de reciclagem, de compra e venda de sucata e de peças usadas de veículos automotores, mesmo que de baixo risco, necessitarão de emissão de autorização para funcionamento no Município de Porto Alegre.” (NR)
 
-**Art. 3º** No art. 4º da Lei Complementar nº 876, de 3 de março de 2020, ficam incluídos inc. XI no caput e §§ 8º e 9º e fica alterado o § 1º , conforme segue:
+**Art. 3º** No art. 4º da Lei Complementar nº 876, de 3 de março de 2020, ficam incluídos inc. XI no *caput* e §§ 8º e 9º e fica alterado o § 1º , conforme segue:
 
 “Art. 4º .....................................................................................................................
 
@@ -175,11 +179,15 @@ XI – observar o critério de dupla visita para lavratura de autos de infraçã
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de julho de 2023.
 
-Ricardo Gomes, Prefeito, em exercício.
+Ricardo Gomes,
+
+Prefeito, em exercício.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 
 Publicada no DOPA de 24/07/2023.
 

@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 5-24 \r\n24.0.0000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49557"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49557/1.025_-_r0284-24_plce_5-24_-_revogaco_-_24.0.000046381-3_1.docx"
 sha256_fonte: "2bc6c70ef12c842ed53b5fef3a39559485389f9a9f47e5862e71d0864b6522cd"
-sha256_texto: "7108e459fd70a2f573fd99576440c38a592471161bde30509b5c08af009dff2e"
+sha256_texto: "4bd5f7f9841c50f972f3730d60b2dbef830efcd8cc1071d30967b0084a9e9659"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.025, de 11 de dezembro de 2024
 
-LEI COMPLEMENTAR Nº 1.025, DE 11 DE DEZEMBRO DE 2024.
+**LEI COMPLEMENTAR Nº 1.025, DE 11 DE DEZEMBRO DE 2024.**
 
-Revoga Leis Ordinárias e Leis Complementares, no âmbito do Município de Porto Alegre, dos eixos Desenvolvimento Econômico, Desenvolvimento Social, Gestão, Serviços Públicos e Transversal.
+**Revoga Leis Ordinárias e Leis Complementares, no âmbito do Município de Porto Alegre, dos eixos Desenvolvimento Econômico, Desenvolvimento Social, Gestão, Serviços Públicos e Transversal.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Ficam revogadas as Leis Ordinárias e Leis Complementares do eixo Desenvolvimento Econômico, conforme segue:
 
@@ -905,9 +907,13 @@ VI – Lei nº 11.649, de 1º de julho de 2014.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de dezembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

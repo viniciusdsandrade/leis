@@ -11,25 +11,27 @@ versao_texto: "texto integral anexado no SAPL municipal; SEI 20.0.000025633-2"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44376"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44376/957_-_r0943-21_-_altera_a_lc_133_de_31.12.1985_-_20.0.000025633-2.docx"
 sha256_fonte: "d94fb06e9c24e3e62a620078745e33ea0ba2e7fb755be795d1c47511ac598713"
-sha256_texto: "6daed4d030b89ee4388a0a6e3e5f370707cd789583f05a31ba3b908b6588f25b"
+sha256_texto: "0d29b22aec1132b2f4de689b4e226ea4d96328c4769bc86acaba670434dd4922"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 957, de 28 de setembro de 2022
 
-LEI COMPLEMENTAR Nº 957, DE 28 DE SETEMBRO DE 2022.
+**LEI COMPLEMENTAR Nº 957, DE 28 DE SETEMBRO DE 2022.**
 
-Altera o caput do art. 9º, o inc. XVIII do caput do art. 76, o inc. VI do art. 110, o caput e o § 1º do art. 148, o § 4º do art. 152, o caput do art. 154, o caput, do art. 154-A; inclui arts. 133-A a 133-F, 140-A a 140-H, 142-A a 142-H, 152-A a 152-C, §§ 1º a 4º no art. 154 e §§ 3º e 4º no art. 154-A; e revoga o inc. XIX do caput do art. 76, o § 2º do art. 148, o art. 153 e o § 1º do art. 154-A, todos na Lei Complementar nº 133, de 31 de dezembro de 1985 – Estatuto dos Funcionários Públicos do Município de Porto Alegre –, e alterações posteriores, dispondo sobre salário-família, auxílio-reclusão e licenças.
+**Altera o *caput* do art. 9º, o inc. XVIII do *caput* do art. 76, o inc. VI do art. 110, o *caput* e o § 1º do art. 148, o § 4º do art. 152, o *caput* do art. 154, o *caput *, do art. 154-A; inclui arts. 133-A a 133-F, 140-A a 140-H, 142-A a 142-H, 152-A a 152-C, §§ 1º a 4º no art. 154 e §§ 3º e 4º no art. 154-A; e revoga o inc. XIX do *caput* do art. 76, o § 2º do art. 148, o art. 153 e o § 1º do art. 154-A, todos na Lei Complementar nº 133, de 31 de dezembro de 1985 – Estatuto dos Funcionários Públicos do Município de Porto Alegre –, e alterações posteriores, dispondo sobre salário-família, auxílio-reclusão e licenças.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Fica alterado o caput do art. 9º da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores, conforme segue:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica alterado o *caput* do art. 9º da Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores, conforme segue:
 
 “Art. 9º Precederá o ingresso no serviço público municipal a inspeção de saúde realizada por órgão competente do Município ou por serviço por ele designado, à exceção dos cargos em comissão, que terão trinta (30) dias para realizá-la.
 
 .........................................................................................................................” (NR)
 
-**Art. 2º** Fica alterado o inc. XVIII do caput do art. 76 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
+**Art. 2º** Fica alterado o inc. XVIII do *caput* do art. 76 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
 
 “Art. 76. ....................................................................................................................
 
@@ -39,7 +41,7 @@ XVIII – participação em reunião no estabelecimento escolar em que estude de
 
 .........................................................................................................................” (NR)
 
-**Art. 3º** Fica alterado o inc. VI do art. 110 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
+**Art. 3**º Fica alterado o inc. VI do art. 110 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
 
 “Art. 110. ..................................................................................................................
 
@@ -51,7 +53,9 @@ VI – Salário-família;
 
 **Art. 4º** Fica incluída Subseção III-A, contendo arts. 133-A a 133-F, na Seção III do Capítulo VII do Título III da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
 
-“Subseção III-A Do Salário-Família
+“Subseção III-A
+
+Do Salário-Família
 
 “Art. 133-A. Será devido o salário-família mensalmente ao servidor de baixa renda na proporção do número de filhos ou equiparados, de qualquer condição, com até 14 (quatorze) anos de idade ou inválidos.
 
@@ -73,7 +77,9 @@ VI – Salário-família;
 
 **Art. 5º** Fica incluída Subseção VII, contendo arts. 140-A a 140-H, na Seção III do Capítulo VII do Título III, da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
 
-“Subseção VII Do Auxílio-Reclusão
+“Subseção VII
+
+Do Auxílio-Reclusão
 
 **Art. 140-A.** O auxílio-reclusão consistirá em uma importância mensal concedida aos dependentes do servidor ativo de baixa renda que for recolhido à prisão, em regime fechado ou semiaberto, e que, por este motivo, não perceba remuneração dos cofres públicos.
 
@@ -109,7 +115,7 @@ VI – Salário-família;
 
 “Art. 142-A. Será concedida, a pedido ou de ofício, licença para tratamento de saúde ao servidor temporariamente incapacitado para o trabalho, com base em inspeção médica a cargo do órgão de perícia médica do Município ou de serviço por ele designado.
 
-**§ 1º** Quando o servidor residir no Município e for impossível seu comparecimento ao órgão pericial de que trata o caput deste artigo, a inspeção será realizada em domicílio.
+**§ 1º** Quando o servidor residir no Município e for impossível seu comparecimento ao órgão pericial de que trata o *caput* deste artigo, a inspeção será realizada em domicílio.
 
 **§ 2º** A licença somente terá início na data do pedido caso o servidor se apresente para exame nas 24 (vinte e quatro) horas subsequentes.
 
@@ -181,7 +187,7 @@ II – moléstia profissional, o laudo médico deverá estabelecer sua rigorosa 
 
 “Art. 142-H. Se concedida nova licença decorrente da mesma doença dentro dos 60 (sessenta) dias seguintes à cessação da licença, esta será prorrogada.”
 
-**Art. 14.** Ficam alterados o caput e o § 1º do art. 148 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
+**Art. 14.** Ficam alterados o *caput* e o § 1º do art. 148 da Lei Complementar nº 133, de 1985, e alterações posteriores, conforme segue:
 
 “Art. 148. Será integralmente assegurada a retribuição pecuniária ao servidor licenciado para tratamento de saúde, acidentado em serviço, vítima de agressão não provocada no exercício de suas atribuições ou acometido de moléstia profissional.
 
@@ -213,7 +219,7 @@ II – moléstia profissional, o laudo médico deverá estabelecer sua rigorosa 
 
 “Art. 152-C. Os casos patológicos, verificados antes ou depois do parto ou deste decorrentes, serão considerados objeto de licença para tratamento de saúde.”
 
-**Art. 19.** No art. 154 da Lei Complementar nº 133, de 1985, e alterações posteriores, fica alterado o caput e ficam incluídos §§ 1º a 4º, conforme segue:
+**Art. 19.** No art. 154 da Lei Complementar nº 133, de 1985, e alterações posteriores, fica alterado o *caput* e ficam incluídos §§ 1º a 4º, conforme segue:
 
 “Art. 154. Ao servidor que adotar ou que obtiver guarda judicial para fins de adoção de criança ou adolescente com até 18 (dezoito) anos de idade, será concedida licença-paternidade pelo período de 20 (vinte) dias, observado o disposto neste artigo.
 
@@ -229,7 +235,7 @@ II – pelo período de 20 (vinte) dias, nos demais casos.
 
 **§ 4º** A licença terá início a partir do trânsito em julgado da sentença de adoção, salvo se precedido de termo de guarda para fins de adoção, quando então terá início a partir deste, e, em quaisquer das hipóteses, desde que não haja transcorrido prazo de convivência de fato, por tempo igual ou superior ao período de licença previsto.” (NR)
 
-**Art. 20.** No art. 154-A da Lei Complementar nº 133, de 1985, e alterações posteriores, fica alterado o caput e ficam incluídos § 3º e 4º, conforme segue:
+**Art. 20.** No art. 154-A da Lei Complementar nº 133, de 1985, e alterações posteriores, fica alterado o *caput* e ficam incluídos § 3º e 4º, conforme segue:
 
 “Art. 154-A. À servidora que adotar ou que obtiver guarda judicial para fins de adoção de criança ou adolescente com até 18 (dezoito) anos de idade será concedida licença-maternidade pelo período de 180 (cento e oitenta) dias, observado o disposto neste artigo.
 
@@ -237,7 +243,7 @@ II – pelo período de 20 (vinte) dias, nos demais casos.
 
 **§ 3º** Nos casos de adoção por casal homoafetivo, será concedida licença:
 
-I – pelo período de que trata o caput deste artigo, quando a companheira ou cônjuge não obtiver afastamento igual ou superior a 120 (cento e vinte) dias, mediante comprovação; ou
+I – pelo período de que trata o *caput* deste artigo, quando a companheira ou cônjuge não obtiver afastamento igual ou superior a 120 (cento e vinte) dias, mediante comprovação; ou
 
 II – pelo período de 20 (vinte) dias, nos demais casos.
 
@@ -249,7 +255,7 @@ II – pelo período de 20 (vinte) dias, nos demais casos.
 
 **Art. 23.** Ficam revogados, na Lei Complementar nº 133, de 31 de dezembro de 1985:
 
-I – o inc. XIX do caput do art. 76;
+I – o inc. XIX do *caput* do art. 76;
 
 II – o § 2º do art. 148;
 
@@ -259,9 +265,13 @@ IV – o § 1º do art. 154-A.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de setembro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Cristiane da Costa Nery, Procuradora-Geral do Município, em exercício.
+Cristiane da Costa Nery,
+
+Procuradora-Geral do Município, em exercício.
 

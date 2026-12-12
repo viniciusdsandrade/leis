@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 12-23\r\n001.02468
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48522"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48522/1.012_-_r0590-23_-_plce_12-23-001.024684.12.0.00000.docx"
 sha256_fonte: "1dca7dad8029f45284bf469438033a22fb08a33278807e29a069a76cf86ea7fc"
-sha256_texto: "39183ee3e1d68493873e501c100b9ec56b12a30ec97dfa3fbeb55bb4cb00906b"
+sha256_texto: "a8dc9a35c3d579db6b2f72e0200a5f139d91c7da8d34910462cf16f7f91426d8"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.012, de 21 de maio de 2024
 
-LEI COMPLEMENTAR Nº 1.012, DE 21 DE MAIO DE 2024.
+**LEI COMPLEMENTAR Nº 1.012, DE 21 DE MAIO DE 2024.**
 
-Autoriza o Executivo Municipal a encaminhar a correção dos limites territoriais do Município de Porto Alegre com o Município de Viamão.
+**Autoriza o Executivo Municipal a encaminhar a correção dos limites territoriais do Município de Porto Alegre com o Município de Viamão.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Poder Executivo Municipal autorizado, nos termos da Lei Estadual nº 14.338, de 30 de outubro de 2013, a encaminhar a correção dos limites territoriais do Município de Porto Alegre com o Município de Viamão.
 
@@ -41,9 +43,13 @@ IV – Oeste: inicia no vértice de encontro da estrada das Quirinas e o afluent
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de maio de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

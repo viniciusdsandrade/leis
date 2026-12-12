@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; SEI 22.0.000037743-4"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44398"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44398/960_-_r0405-22._institui_o_programa_4d_de_regeneracao_urbana_do_4o_dist....docx"
 sha256_fonte: "718c3afaa721296f7224ed6109b9a8d42180ac4e956ead278e301d0016a83f99"
-sha256_texto: "188d1596ef164e4a27bffea6d83b9a1b0cfd69d14391448fdbd8053efadc95c2"
+sha256_texto: "0b68c3729265a6a88d7ded1bef15b6622f26c2e4b250a6630b9961c7033d7f32"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 960, de 05 de outubro de 2022
 
-LEI COMPLEMENTAR Nº 960, DE 5 DE OUTUBRO DE 2022.
+**LEI COMPLEMENTAR Nº 960, DE 5 DE OUTUBRO DE 2022.**
 
-Institui o Programa +4D de Regeneração Urbana do 4º Distrito de Porto Alegre e estabelece regramentos urbanísticos específicos, além de incentivos urbanísticos e tributários promotores de desenvolvimento, inclui inc. XXXII no caput e §§ 16 e 17 no art. 70 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, e inclui inc. VIII no caput e § 8º no art. 8º da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores.
+**Institui o Programa +4D de Regeneração Urbana do 4º Distrito de Porto Alegre e estabelece regramentos urbanísticos específicos, além de incentivos urbanísticos e tributários promotores de desenvolvimento, inclui inc. XXXII no *caput* e §§ 16 e 17 no art. 70 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, e inclui inc. VIII no *caput* e § 8º no art. 8º da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-#### CAPÍTULO I DO OBJETIVO E DOS EIXOS DE DESENVOLVIMENTO
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+#### CAPÍTULO I — DO OBJETIVO E DOS EIXOS DE DESENVOLVIMENTO
 
 **Art. 1º** Fica instituído o Programa +4D (mais 4D), programa urbanístico de vocação regenerativa, com o objetivo de promover no 4º Distrito diversidade de usos e de atividades voltadas ao desenvolvimento urbano sustentável, valorizando suas características, sua história e sua identidade, com vistas à transformação da região em um lugar aprazível para morar, trabalhar, estudar e empreender.
 
@@ -31,7 +33,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **Art. 2º** O Programa +4D contará com 6 (seis) eixos temáticos e complementares de atuação, que deverão orientar a gestão urbanística do 4º Distrito em cada um dos Setores previstos no art. 4º desta Lei Complementar, a saber:
 
-I – Eixo Infraestrutura Estratégica, envolvendo temas relacionados à mobilidade urbana, aos sistemas de abastecimento de água, de esgotamento sanitário, de drenagem, de energia elétrica e iluminação pública, de gás, de comunicação e internet, de obras viárias, entre outros;
+I – Eixo Infraestrutura Estratégica, envolvendo temas relacionados à mobilidade urbana, aos sistemas de abastecimento de água, de esgotamento sanitário, de drenagem, de energia elétrica e iluminação pública, de gás, de comunicação e *internet*, de obras viárias, entre outros;
 
 II – Eixo Qualificação Ambiental, envolvendo temas relacionados à descontaminação do solo, à melhoria da qualidade do ar, à redução da poluição sonora, à gestão dos resíduos, à matriz energética, ao sistema de espaços abertos e à arborização, à educação ambiental, entre outros;
 
@@ -45,7 +47,7 @@ VI – Eixo Cultural, envolvendo os temas relacionados à memória cultural, às
 
 **Parágrafo único.** Para garantir o desenvolvimento das ações previstas nos eixos de atuação, poderão ser desenvolvidos estudos, planos, programas e projetos transversais, que terão execução integrada e articulada.
 
-#### CAPÍTULO II DA IMPLEMENTAÇÃO DO PROGRAMA
+#### CAPÍTULO II — DA IMPLEMENTAÇÃO DO PROGRAMA
 
 **Art. 3º** Fica delimitado o Perímetro de Abrangência do Programa +4D, conforme o Anexo I desta Lei Complementar.
 
@@ -83,7 +85,7 @@ b) Setor de Consolidação 8 – Floresta Leste, que compreende prioritariamente
 
 **§ 2º** Novos marcos referenciais devem ter sua interferência minimizada em relação às bacias visuais de marcos referenciais existentes.
 
-#### CAPÍTULO III DAS AÇÕES E DAS INTERVENÇÕES
+#### CAPÍTULO III — DAS AÇÕES E DAS INTERVENÇÕES
 
 **Art. 6º** Para a consecução dos objetivos deste Programa, sem prejuízo de outras intervenções, ficam definidas as ações, as intervenções e os projetos transversais de transformação urbana a serem executados no 4º Distrito, nos termos do Anexo V desta Lei Complementar, que observarão necessariamente:
 
@@ -125,13 +127,13 @@ VII – a qualificação das Unidades de Triagem existentes no território do 4�
 
 VIII – a articulação e integração do território com o restante da cidade através da continuação do traçado da 2ª Perimetral com a extensão do binário Dr. Timóteo - Félix da Cunha pelas ruas do Parque e Almirante Tamandaré até chegar na Rua Voluntários da Pátria, passando por trechos das Ruas Olinda e Conde de Porto Alegre e da Av. Pernambuco.
 
-**§ 1º** As vias elencadas no incs. I, II e III do caput deste artigo serão objeto de ações que envolvam, entre outras, a valorização do patrimônio edificado, com especial atenção ao patrimônio histórico cultural, valorização da identidade local, a ampliação e qualificação dos passeios, o incremento da rede cicloviária, a melhoria na infraestrutura para o transporte, a priorização dos modais suaves no desenho de soluções para deslocamentos, o incremento do paisagismo e melhorias das condições de arborização, iluminação, mobiliário urbano e demais elementos de comunicação visual e soluções que atendam à acessibilidade universal, no que couber.
+**§ 1º** As vias elencadas no incs. I, II e III do *caput* deste artigo serão objeto de ações que envolvam, entre outras, a valorização do patrimônio edificado, com especial atenção ao patrimônio histórico cultural, valorização da identidade local, a ampliação e qualificação dos passeios, o incremento da rede cicloviária, a melhoria na infraestrutura para o transporte, a priorização dos modais suaves no desenho de soluções para deslocamentos, o incremento do paisagismo e melhorias das condições de arborização, iluminação, mobiliário urbano e demais elementos de comunicação visual e soluções que atendam à acessibilidade universal, no que couber.
 
-**§ 2º** O entorno dos equipamentos elencados no inc. IV do caput deste artigo será objeto de ações que envolvam urbanismo tático, melhorias na iluminação pública e no mobiliário urbano, qualificação dos passeios e da arborização, soluções de paisagismo como forma de valorizar o espaço público e a implantação de serviços rápidos, próximos a estes equipamentos, voltados a todos os usuários, tanto os do ônibus e trens quanto os de bicicleta.
+**§ 2º** O entorno dos equipamentos elencados no inc. IV do *caput* deste artigo será objeto de ações que envolvam urbanismo tático, melhorias na iluminação pública e no mobiliário urbano, qualificação dos passeios e da arborização, soluções de paisagismo como forma de valorizar o espaço público e a implantação de serviços rápidos, próximos a estes equipamentos, voltados a todos os usuários, tanto os do ônibus e trens quanto os de bicicleta.
 
 **§ 3º** As Unidades de Triagem serão objeto de ações que envolvam a capacitação de seus colaboradores, a fim de aperfeiçoar o trabalho operacional e de gestão, aquisição de máquinas e equipamentos para beneficiamento do material reciclado dentro da própria unidade, melhorias nas instalações físicas das unidades e seu entorno, e programas de regularização urbanística e jurídica.
 
-**§ 4º** As ruas e trechos elencados no inc. VIII do caput deste artigo serão objeto de intervenções que envolvam, no que couber, a compatibilização do traçado viário, a qualificação dos passeios, melhorias na iluminação pública e no mobiliário urbano, valorização do espaço público por meio da qualificação arborização e soluções de paisagismo.
+**§ 4º** As ruas e trechos elencados no inc. VIII do *caput* deste artigo serão objeto de intervenções que envolvam, no que couber, a compatibilização do traçado viário, a qualificação dos passeios, melhorias na iluminação pública e no mobiliário urbano, valorização do espaço público por meio da qualificação arborização e soluções de paisagismo.
 
 **Art. 7º** Além das ações, das intervenções e dos projetos transversais, a fim de garantir o processo de regeneração urbana, fica previsto o desenvolvimento de uma série de ações elencadas no Anexo V desta Lei Complementar, que poderão ser ampliadas ou revistas no decorrer da implementação do Programa.
 
@@ -163,17 +165,19 @@ XII – gestão e monitoramento do Programa, envolvendo investimentos em tecnolo
 
 XIII – executar serviços de pintura, limpeza e outros reparos ou fornecer a tinta, preferencialmente antipichação, aos proprietários ou responsáveis dos imóveis particulares considerados de relevante interesse para recuperação da paisagem das áreas delimitadas ou aos permissionários de jazigos considerados como de interesse de preservação, cuja participação se dará por meio de Termo de Adesão dos interessados.
 
-**§ 1º** Para fins do disposto no inc. XIII do caput deste artigo, serão enquadrados como de relevante interesse para recuperação da paisagem os imóveis em áreas assim definidas mediante decreto e cuja revitalização seja imprescindível para o êxito do Programa, além das seguintes diretrizes gerais:
+**§ 1º** Para fins do disposto no inc. XIII do *caput* deste artigo, serão enquadrados como de relevante interesse para recuperação da paisagem os imóveis em áreas assim definidas mediante decreto e cuja revitalização seja imprescindível para o êxito do Programa, além das seguintes diretrizes gerais:
 
 I – pedido de adesão feito pelo contribuinte ou permissionário; e
 
 II – compromisso em adotar e manter as cores determinadas para a pintura da fachada e em proceder à pintura, conforme as orientações técnicas encaminhadas pelo Município.
 
-**§ 2º** Para fins do disposto no inc. XIII do caput deste artigo, o Município poderá instituir parceria com a iniciativa privada para o fornecimento das tintas ou outras ações pertinentes, por meio de instrumento próprio.
+**§ 2º** Para fins do disposto no inc. XIII do *caput* deste artigo, o Município poderá instituir parceria com a iniciativa privada para o fornecimento das tintas ou outras ações pertinentes, por meio de instrumento próprio.
 
 **Art. 9º** Para garantir a execução das ações e das intervenções deste Programa, o Município poderá destinar recursos e promover a aquisição de áreas e desapropriações, bem como receber levantamentos, estudos, projetos e obras diretamente do beneficiário da outorga onerosa do direito de construir, a título de contrapartida.
 
-#### CAPÍTULO IV DO REGIME URBANÍSTICO, DOS INSTRUMENTOS E DOS INCENTIVOS URBANÍSTICOS
+#### CAPÍTULO IV — DO REGIME URBANÍSTICO, DOS INSTRUMENTOS E
+
+DOS INCENTIVOS URBANÍSTICOS
 
 **Art. 10.** No cumprimento dos objetivos deste Programa, o Município de Porto Alegre utilizará, entre outros instrumentos e incentivos, a alteração de padrões de regime urbanístico e incentivos relativos ao potencial construtivo e à outorga onerosa do direito de construir.
 
@@ -233,7 +237,7 @@ XXVI – ficam redefinidos os limites da SUBUEU 2 da UEU 020 da MZ 2.
 
 **Art. 12.** Fica alterado o Anexo 1.2 da Lei Complementar nº 434, de 1999, e alterações posteriores, e atribuído regime urbanístico às subunidades integrantes da área do Perímetro de Abrangência do Programa +4D, conforme o disposto nos Anexos VI-A e VI-B desta Lei Complementar.
 
-**Art. 13.** Na área de abrangência do Programa +4D fica afastada a incidência dos arts. 57, 58, 60, 61, 92-A, 122, 123, 132, 32, inc. II, al. c, 52, § 2º, 92, § 7º, 99, §§ 3º e 5º, 100, § 3º, 113, §§ 2º, 4º, 5º e 6º, 118, incs. VIII e XIV e § 3º e 199, parágrafo único, todos da Lei Complementar nº 434, de 1999, e alterações posteriores, aplicando-se o disposto nesta Lei Complementar.
+**Art. 13.** Na área de abrangência do Programa +4D fica afastada a incidência dos arts. 57, 58, 60, 61, 92-A, 122, 123, 132, 32, inc. II, al. *c*, 52, § 2º, 92, § 7º, 99, §§ 3º e 5º, 100, § 3º, 113, §§ 2º, 4º, 5º e 6º, 118, incs. VIII e XIV e § 3º e 199, parágrafo único, todos da Lei Complementar nº 434, de 1999, e alterações posteriores, aplicando-se o disposto nesta Lei Complementar.
 
 **Parágrafo único.** Aplica-se subsidiariamente ao Programa +4D o disposto na Lei Complementar nº 434, de 1999, e alterações posteriores.
 
@@ -245,13 +249,13 @@ II – Regime Padrão, a ser aplicado nos Setores 3, 4, 5, 6, 7 e 8, conforme pa
 
 III – Regime Especial +4D, caracterizado pela substituição e flexibilização de padrões de regime urbanístico e concessão de benefícios urbanísticos através de pontuações mínimas e obrigatórias da lista de controle, podendo ser aplicado na integralidade do polígono do Programa +4D, na forma desta Lei Complementar e seus anexos.
 
-**Parágrafo único.** Na aplicação dos regimes previstos nos incs. II e III do caput deste artigo, considera-se:
+**Parágrafo único.** Na aplicação dos regimes previstos nos incs. II e III do *caput* deste artigo, considera-se:
 
 I – faixa de compatibilização a faixa crítica do imóvel, responsável pelo estabelecimento de relação mais próxima com o nível do passeio e pela criação de ambiência urbana, destinada prioritariamente à integração e à adequação com o entorno imediato, sendo a altura desta faixa estabelecida de forma proporcional ao gabarito da via, podendo, excepcionalmente, sofrer influência da necessidade de compatibilização com o entorno; e
 
 II – faixa de densificação a faixa do imóvel sem relação direta com o nível do passeio, destinada a garantir a possibilidade de execução do potencial construtivo de acordo com os parâmetros de desempenho propostos e agregar qualidades urbanas ao território.
 
-##### Seção I Do Regime Padrão
+##### Seção I — Do Regime Padrão
 
 **Art. 15.** O Regime Padrão é disciplinado no Anexo VI-B desta Lei Complementar e observará o processo de licenciamento urbanístico, atendendo aos seguintes regramentos específicos:
 
@@ -285,7 +289,7 @@ c) a não limitação de altura para a faixa de densificação, respeitadas as r
 
 **Art. 16.** Nas faixas de compatibilização e de densificação, quando houver edificações lindeiras existentes com aberturas do tipo pátio de ventilação, será priorizada a localização de estruturas semelhantes espelhadas nessas interfaces, a fim de garantir melhores condições de habitabilidade.
 
-##### Seção II Do Regime Especial +4D
+##### Seção II — Do Regime Especial +4D
 
 **Art. 17.** O Regime Especial +4D permitirá a flexibilização de parâmetros urbanísticos e a concessão de benefícios através da avaliação de atividades e empreendimentos por meio de pontuações mínimas obrigatórias e opcionais, nos termos dos Anexos VII-A, VII-B, VII-C, VII-D e VII-E desta Lei Complementar.
 
@@ -385,11 +389,11 @@ f) de esquina; e
 
 g) com realização de Transferência de Potencial Construtivo oriunda do próprio imóvel.
 
-**Art. 21.** A destinação de área pública no parcelamento do solo, no valor máximo de 10% (dez por cento), dar-se-á por meio do atendimento das als. a e b do inc. I do art. 23 desta Lei Complementar, na forma de terrenos, conversão em projetos, obras e serviços, bem como em moeda corrente nacional, mediante avaliação urbanística do impacto da proposta e sua relação com o entorno.
+**Art. 21.** A destinação de área pública no parcelamento do solo, no valor máximo de 10% (dez por cento), dar-se-á por meio do atendimento das als. *a* e *b* do inc. I do art. 23 desta Lei Complementar, na forma de terrenos, conversão em projetos, obras e serviços, bem como em moeda corrente nacional, mediante avaliação urbanística do impacto da proposta e sua relação com o entorno.
 
-**Parágrafo único.** Sem prejuízo do disposto no caput deste artigo, o impacto urbano será avaliado com vistas à sua mitigação ou compensação, notadamente quanto aos parâmetros aplicáveis à sua relação direta com o entorno, em razão de seu porte e localização.
+**Parágrafo único.** Sem prejuízo do disposto no *caput* deste artigo, o impacto urbano será avaliado com vistas à sua mitigação ou compensação, notadamente quanto aos parâmetros aplicáveis à sua relação direta com o entorno, em razão de seu porte e localização.
 
-**Art. 22.** Quando houver projeto de parcelamento do solo com edificação enquadrada no Regime Especial +4D, o projeto receberá automaticamente os incentivos do inc. II do caput do art. 19, na forma do Anexo VII-D desta Lei Complementar.
+**Art. 22.** Quando houver projeto de parcelamento do solo com edificação enquadrada no Regime Especial +4D, o projeto receberá automaticamente os incentivos do inc. II do *caput* do art. 19, na forma do Anexo VII-D desta Lei Complementar.
 
 **Art. 23.** Os critérios de pontuação do Regime Especial +4D serão disciplinados em regulamento do Poder Executivo, observado o disposto nos anexos desta Lei Complementar e os seguintes parâmetros:
 
@@ -417,7 +421,7 @@ b) Contribuição para a paisagem e para a vitalidade urbana, notadamente quanto
 
 c) Patrimônio Histórico, consideradas a promoção, a recuperação, a reabilitação e a reconversão de imóveis listados ou inventariados, abandonados ou ociosos, as soluções de projeto de valorização do patrimônio histórico e compatibilização entre edificações a serem preservadas e novas construções; e
 
-III – Faixa de Densificação, diretamente relacionada à estrutura urbana, notadamente quanto ao aproveitamento pleno da infraestrutura existente, avaliada a partir de critérios de habitabilidade e de marcação da estrutura urbana, através de visuais, eixos, estrutura do skyline, entre outros, composto pelos itens pontuáveis:
+III – Faixa de Densificação, diretamente relacionada à estrutura urbana, notadamente quanto ao aproveitamento pleno da infraestrutura existente, avaliada a partir de critérios de habitabilidade e de marcação da estrutura urbana, através de visuais, eixos, estrutura do *skyline*, entre outros, composto pelos itens pontuáveis:
 
 a) Compatibilização e Coroamento das Edificações, considerada a relação harmônica entre a faixa de compatibilização e a faixa de densificação, especialmente quanto aos imóveis de interesse histórico e cultural e adjacentes; e
 
@@ -425,7 +429,7 @@ b) Valorização da Paisagem Urbana, considerada a diversidade de forma das edif
 
 **Parágrafo único.** Os itens pontuáveis que compõem a lista de controle dos anexos desta Lei Complementar serão detalhados por tabela descritiva e manual de apoio gráfico por regulamento do Poder Executivo.
 
-##### Seção III Dos Demais Instrumentos e Dispositivos Urbanísticos Aplicáveis ao Programa
+##### Seção III — Dos Demais Instrumentos e Dispositivos Urbanísticos Aplicáveis ao Programa
 
 **Art. 24.** Para fins de monitoramento da densificação e concessão da outorga onerosa do direito de construir, o estoque de potencial construtivo na área de abrangência do Programa +4D fica estabelecido em 6.000.000m² (seis milhões de metros quadrados) adensáveis, não sendo estabelecidas limitações, exceto aquelas estabelecidas pelos anexos desta Lei Complementar, no que couber.
 
@@ -433,13 +437,13 @@ b) Valorização da Paisagem Urbana, considerada a diversidade de forma das edif
 
 **§ 1º** O Executivo Municipal poderá aceitar bens, serviços e obras a título de contrapartida de Solo Criado, observado o disposto no art. 31 da Lei Federal nº 10.257, de 2001, e alterações posteriores, considerando o disposto nesta Lei Complementar;
 
-**§ 2º** Em qualquer caso, o Solo Criado será concedido diretamente ao interessado, observado o critério cronológico na aprovação dos projetos, sem qualquer distinção entre padrões de adensamento de outorga onerosa, na forma do caput deste artigo.
+**§ 2º** Em qualquer caso, o Solo Criado será concedido diretamente ao interessado, observado o critério cronológico na aprovação dos projetos, sem qualquer distinção entre padrões de adensamento de outorga onerosa, na forma do *caput* deste artigo.
 
 **Art. 26.** No âmbito do Programa, não é aplicável o parâmetro de quota ideal por economia.
 
-#### CAPÍTULO V DOS INCENTIVOS TRIBUTÁRIOS
+#### CAPÍTULO V — DOS INCENTIVOS TRIBUTÁRIOS
 
-**Art. 27.** Ficam incluídos inc. XXXII no caput e §§ 16 e 17 do art. 70 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
+**Art. 27.** Ficam incluídos inc. XXXII no *caput* e §§ 16 e 17 do art. 70 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
 
 “Art.70. ...................................................................................................................
 
@@ -451,21 +455,25 @@ a) com Carta de Habitação, ou documento anterior que autorize a ocupação, ex
 
 b) com Carta de Habitação decorrente de projeto arquitetônico enquadrado no Regime Especial do Programa +4D e aprovado entre 1º de maio de 2022 a 31 de dezembro de 2025; ou
 
-c) com Carta de Habitação e certidão expedida pelo Município de que foram realizadas na edificação existente as intervenções previstas para a aplicação do Regime Especial do Programa +4D, conforme projeto aprovado entre 1º de maio de 2022 a 31 de dezembro de 2025. ..................................................................................................................................
+c) com Carta de Habitação e certidão expedida pelo Município de que foram realizadas na edificação existente as intervenções previstas para a aplicação do Regime Especial do Programa +4D, conforme projeto aprovado entre 1º de maio de 2022 a 31 de dezembro de 2025.
 
-**§ 16.** Os benefícios previstos nas als. a e b do inc. XXXII do caput deste artigo terão eficácia até 31 de dezembro de 2038, por inscrição do cadastro imobiliário, desde que cumpridos os demais requisitos legais.
+..................................................................................................................................
 
-**§ 17.** O benefício previsto na al. c do inc. XXXII do caput deste artigo terá eficácia até 31 de dezembro de 2030, por inscrição do cadastro imobiliário, desde que cumpridos os demais requisitos legais.” (NR)
+**§ 16.** Os benefícios previstos nas als. *a* e *b* do inc. XXXII do *caput* deste artigo terão eficácia até 31 de dezembro de 2038, por inscrição do cadastro imobiliário, desde que cumpridos os demais requisitos legais.
 
-**Art. 28.** Ficam incluídos inc. VIII no caput e § 8º no art. 8º da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores, conforme segue:
+**§ 17.** O benefício previsto na al. *c* do inc. XXXII do *caput* deste artigo terá eficácia até 31 de dezembro de 2030, por inscrição do cadastro imobiliário, desde que cumpridos os demais requisitos legais.” (NR)
+
+**Art. 28.** Ficam incluídos inc. VIII no *caput* e § 8º no art. 8º da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores, conforme segue:
 
 “Art. 8º.......................................................................................................................
 
 ..................................................................................................................................
 
-VIII – os imóveis localizados no polígono que inicia no entroncamento da Rua da Conceição com a Av. Alberto Bins, prossegue pela Av. Alberto Bins em direção à Av. Cristóvão Colombo, segue pela Av. Cristóvão Colombo até a esquina com a Rua Comendador Coruja, segue pela Rua Comendador Coruja até o encontro com a Rua São Carlos, prossegue pela Rua São Carlos, fazendo uma leve inflexão à esquerda no encontro com a Av. Ramiro Barcelos, em seguida outra inflexão à direita para continuar na Av. São Carlos até o cruzamento com a Rua Sete de Abril, fazendo uma leve inflexão à esquerda e em seguida à direita para seguir na Rua São Carlos até a Rua Álvaro Chaves, visando à direita segue pela Rua Álvaro Chaves até o encontro com a Rua Santa Rita, virando à esquerda prossegue pela Rua Santa Rita até o encontro com a Av. Pernambuco, virando à esquerda, prossegue pela Av. Pernambuco até o encontro com a Av. Cairú, virando à esquerda, segue pela Av. Cairú até o limite do município no encontro com o Rio Jacuí/Guaíba, segue pela beira do Rio até a altura da Rua da Conceição, seguindo pela Rua da Conceição até o encontro com a Av. Alberto Bins, ponto do início do percurso. ..................................................................................................................................
+VIII – os imóveis localizados no polígono que inicia no entroncamento da Rua da Conceição com a Av. Alberto Bins, prossegue pela Av. Alberto Bins em direção à Av. Cristóvão Colombo, segue pela Av. Cristóvão Colombo até a esquina com a Rua Comendador Coruja, segue pela Rua Comendador Coruja até o encontro com a Rua São Carlos, prossegue pela Rua São Carlos, fazendo uma leve inflexão à esquerda no encontro com a Av. Ramiro Barcelos, em seguida outra inflexão à direita para continuar na Av. São Carlos até o cruzamento com a Rua Sete de Abril, fazendo uma leve inflexão à esquerda e em seguida à direita para seguir na Rua São Carlos até a Rua Álvaro Chaves, visando à direita segue pela Rua Álvaro Chaves até o encontro com a Rua Santa Rita, virando à esquerda prossegue pela Rua Santa Rita até o encontro com a Av. Pernambuco, virando à esquerda, prossegue pela Av. Pernambuco até o encontro com a Av. Cairú, virando à esquerda, segue pela Av. Cairú até o limite do município no encontro com o Rio Jacuí/Guaíba, segue pela beira do Rio até a altura da Rua da Conceição, seguindo pela Rua da Conceição até o encontro com a Av. Alberto Bins, ponto do início do percurso.
 
-**§ 8º** O benefício previsto no inc. VIII do caput deste artigo:
+..................................................................................................................................
+
+**§ 8º** O benefício previsto no inc. VIII do *caput* deste artigo:
 
 I – em caso de imóveis edificados, se aplica aos imóveis com Carta de Habitação expedida até 31 de dezembro de 1970;
 
@@ -473,7 +481,7 @@ II – não se aplica para transmissões ocorridas anteriormente a 1º de janeir
 
 III – deve ser requerido no período de 1º de janeiro de 2023 a 31 de dezembro de 2025.” (NR)
 
-#### CAPÍTULO VI DO SISTEMA DE GESTÃO E IMPLEMENTAÇÃO
+#### CAPÍTULO VI — DO SISTEMA DE GESTÃO E IMPLEMENTAÇÃO
 
 **Art. 29.** O Programa +4D contará com um Escritório de Gestão e Monitoramento, composto pelos órgãos municipais afetos aos objetivos deste Programa, com vistas a garantir a efetiva implementação das ações e intervenções propostas, a eficiência no processo de licenciamento dos empreendimentos, das edificações e das atividades econômicas, bem como monitorar o desenvolvimento do território no curso da execução desta Lei Complementar.
 
@@ -507,7 +515,7 @@ III – receber do comitê técnico de gestão os indicadores das ações necess
 
 **Parágrafo único.** O funcionamento dos trabalhos do Escritório de Gestão e Monitoramento e do Comitê de Monitoramento do Programa +4D será regulamentado por decreto do Executivo Municipal.
 
-#### CAPÍTULO VII DAS DISPOSIÇÕES FINAIS
+#### CAPÍTULO VII — DAS DISPOSIÇÕES FINAIS
 
 **Art. 31.** As edificações integrantes do Programa +4D atenderão ao disposto nesta Lei Complementar e na legislação edilícia vigente, notadamente quanto às normas de desempenho edilício e de prevenção contra incêndios.
 
@@ -515,7 +523,7 @@ III – receber do comitê técnico de gestão os indicadores das ações necess
 
 **Art. 33.** Para as edificações submetidas ao Regime Especial +4D poderá ser observada a NBR 15575 (Norma de Desempenho) em alternativa ao Código de Edificações de Porto Alegre, no que couber, devendo ser atendida a legislação de prevenção contra incêndio.
 
-**Art. 34.** Ficam estabelecidas as Ruas Almirante Tamandaré, da altura da Av. Voluntários da Pátria até a Rua Félix da Cunha, e a Rua Félix da Cunha, da altura da Rua Almirante Tamandaré até a Praça Maurício Cardoso, como vias coletoras, de uso local, ao estilo boulevard, que compatibilize o trânsito de pedestres e automóveis.
+**Art. 34.** Ficam estabelecidas as Ruas Almirante Tamandaré, da altura da Av. Voluntários da Pátria até a Rua Félix da Cunha, e a Rua Félix da Cunha, da altura da Rua Almirante Tamandaré até a Praça Maurício Cardoso, como vias coletoras, de uso local, ao estilo *boulevard*, que compatibilize o trânsito de pedestres e automóveis.
 
 **Art. 35.** Fica o Executivo Municipal autorizado, por oportunidade e conveniência, dentro do Perímetro de Abrangência do Programa +4D, delimitado no Anexo I desta Lei Complementar, a executar pintura da fachada de imóveis em situação de abandono e mau estado de conservação, por meio de seus órgãos responsáveis.
 
@@ -553,9 +561,13 @@ XII – Anexo VII-E – Incremento de Índice de Aproveitamento Máximo.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 5 de outubro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Cristiane da Costa Nery, Procuradora-Geral do Município, em exercício.
+Cristiane da Costa Nery,
+
+Procuradora-Geral do Município, em exercício.
 

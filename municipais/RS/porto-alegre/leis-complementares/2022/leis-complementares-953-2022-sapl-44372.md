@@ -11,25 +11,27 @@ versao_texto: "texto integral anexado no SAPL municipal; SEI  21.0.000098488-1"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44372"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44372/953_-_r1369-21_-reorganiza_o_conselho_municipal_de_educacao_de_porto_ale....docx"
 sha256_fonte: "ff44338f0f91b38fa283642c59d20bfbe50569c47f7b3209145180b1a7400beb"
-sha256_texto: "8c0da693525027bd8b23a4dd1e8ccc766c583f4c82e17060a2b6dc7fb688ab95"
+sha256_texto: "9147974076c16aab856934e4053251f30017613aac0f4b9c3d9040357c8b2de6"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 953, de 28 de setembro de 2022
 
-LEI COMPLEMENTAR Nº 953, DE 28 DE SETEMBRO DE 2022.
+**LEI COMPLEMENTAR Nº 953, DE 28 DE SETEMBRO DE 2022.**
 
-Reorganiza o Conselho Municipal de Educação de Porto Alegre (CME/POA) e revoga a Lei Complementar nº 248, de 23 de janeiro de 1991, o Decreto nº 9.954, de 12 de abril de 1991, os arts. 9º, 10 e 11 da Lei nº 8.198, de 18 de agosto de 1998, o art. 1º da Lei Complementar nº 660, de 7 de dezembro de 2010 e a Lei Complementar nº 795, de 13 de maio de 2016.
+**Reorganiza o Conselho Municipal de Educação de Porto Alegre (CME/POA) e revoga a Lei Complementar nº 248, de 23 de janeiro de 1991, o Decreto nº 9.954, de 12 de abril de 1991, os arts. 9º, 10 e 11 da Lei nº 8.198, de 18 de agosto de 1998, o art. 1º da Lei Complementar nº 660, de 7 de dezembro de 2010 e a Lei Complementar nº 795, de 13 de maio de 2016.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-##### Seção I Disposições Iniciais
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+##### Seção I — Disposições Iniciais
 
 **Art. 1º** Fica reorganizado o Conselho Municipal de Educação de Porto Alegre (CME/POA), órgão normativo, deliberativo e consultivo do Sistema Municipal de Ensino, que exercerá a fiscalização do cumprimento das legislações educacionais vigentes no âmbito do Município de Porto Alegre.
 
 **Parágrafo único.** O CME/POA está vinculado e será mantido pela Secretaria Municipal da Educação de Porto Alegre (Smed).
 
-##### Seção II Da Competência
+##### Seção II — Da Competência
 
 **Art. 2º** Sem prejuízo das funções já previstas na legislação federal, estadual e municipal, compete ao CME/POA:
 
@@ -57,11 +59,11 @@ IX – publicar relatório anual sobre a sua atuação; e
 
 X – elaborar e modificar seu regimento interno, sempre que necessário, submetendo-o à aprovação do colegiado e à homologação por decreto do prefeito.
 
-##### Seção III Da Composição do CME/POA
+##### Seção III — Da Composição do CME/POA
 
 **Art. 3º** O Plenário do CME/POA, órgão colegiado, será composto por 22 (vinte e dois) membros titulares e seus respectivos suplentes, representantes do Executivo Municipal e da sociedade civil organizada.
 
-**Parágrafo único.** A representação dos diferentes segmentos, elencados no caput deste artigo, será paritária, devendo observar a seguinte proporcionalidade:
+**Parágrafo único.** A representação dos diferentes segmentos, elencados no *caput* deste artigo, será paritária, devendo observar a seguinte proporcionalidade:
 
 I – 50% (cinquenta por cento) de representantes da Administração Pública Municipal, correspondente a 11 (onze) membros; e
 
@@ -103,7 +105,7 @@ V – 1 (um) membro de entidades representantes dos estudantes.
 
 **§ 2º** Caso haja interessados em número excedente ao número de representações, o respectivo segmento deverá convocar uma reunião plenária com a finalidade de eleger os seus representantes, devendo ser comprovada a votação entre as próprias entidades em ata respectiva.
 
-##### Seção IV Do Regimento Interno e do Plenário
+##### Seção IV — Do Regimento Interno e do Plenário
 
 **Art. 12.** O Conselho se organizará em comissões permanentes e comissões especiais, de acordo com a necessidade e a especificidade dos assuntos que lhe forem pertinentes.
 
@@ -125,7 +127,7 @@ V – 1 (um) membro de entidades representantes dos estudantes.
 
 **Art. 15.** O Plenário do CME/POA somente poderá deliberar com a presença de, no mínimo, metade de seus membros.
 
-##### Seção V Das Disposições Finais
+##### Seção V — Das Disposições Finais
 
 **Art. 16.** A nova composição do Conselho tomará posse 30 (trinta) dias após a publicação desta Lei Complementar, por meio de ato publicado no DOPA-e pelo prefeito.
 
@@ -147,9 +149,13 @@ V – a Lei Complementar nº 795, de 13 de maio de 2016.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de setembro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Cristiane da Costa Nery, Procuradora-Geral do Município, em exercício.
+Cristiane da Costa Nery,
+
+Procuradora-Geral do Município, em exercício.
 

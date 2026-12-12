@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 008-24\r\n24.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48769"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48769/1.014_-_r0370-24_-_plce_008-24-projeto_dos_fundos-24.0.000058220-0.docx"
 sha256_fonte: "e121b0bd554b4a5cd8daea589519b51cd855f6bc56c47e2b9cc96cf42ca51cad"
-sha256_texto: "61563ed50b09046831d7e4ef63892ac85c6df5ad2f2430bebabc4ae2ad942445"
+sha256_texto: "6f27a6ce669fdb20ac420613f2acf1be19f859b80c43cd92463690d0a608e889"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.014, de 21 de junho de 2024
 
-LEI COMPLEMENTAR Nº 1.014, DE 21 DE JUNHO DE 2024.
+**LEI COMPLEMENTAR Nº 1.014, DE 21 DE JUNHO DE 2024.**
 
-Inclui art. 3º-D na Lei nº 4.235, de 21 de dezembro de 1976; art. 6º-D na Lei nº 5.994, de 25 de novembro de 1987; art. 12-B na Lei nº 6.099, de 3 de fevereiro de 1988; art. 9º-B na Lei nº 9.329, de 22 de dezembro de 2003; e art. 18-D na Lei Complementar nº 563, de 30 de janeiro de 2007, dispondo, em todos os casos, sobre a desvinculação do valor dos saldos financeiros existentes e contabilizados, na competência de abril de 2024, para atendimento às necessidades relacionadas ao Decreto nº 22.647, de 2 de maio de 2024, do Fundo Pró-Defesa do Meio Ambiente de Porto Alegre (Pró-Ambiente); do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio); Fundo Pró-Cultura do Município de Porto Alegre (Funcultura); do Fundo Municipal de Iluminação Pública (FUMIP); e do Fundo Municipal dos Direitos Difusos (FMDD).
+**Inclui art. 3º-D na Lei nº 4.235, de 21 de dezembro de 1976; art. 6º-D na Lei nº 5.994, de 25 de novembro de 1987; art. 12-B na Lei nº 6.099, de 3 de fevereiro de 1988; art. 9º-B na Lei nº 9.329, de 22 de dezembro de 2003; e art. 18-D na Lei Complementar nº 563, de 30 de janeiro de 2007, dispondo, em todos os casos, sobre a desvinculação do valor dos saldos financeiros existentes e contabilizados, na competência de abril de 2024, para atendimento às necessidades relacionadas ao Decreto nº 22.647, de 2 de maio de 2024, do Fundo Pró-Defesa do Meio Ambiente de Porto Alegre (Pró-Ambiente); do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio); Fundo Pró-Cultura do Município de Porto Alegre (Funcultura); do Fundo Municipal de Iluminação Pública (FUMIP); e do Fundo Municipal dos Direitos Difusos (FMDD).**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 3º-D na Lei nº 4.235, de 21 de dezembro de 1976, conforme segue:
 
@@ -89,9 +91,13 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de junho de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 
