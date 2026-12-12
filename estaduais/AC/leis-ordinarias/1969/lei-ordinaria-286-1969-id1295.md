@@ -112,5 +112,3 @@ CRÉDITOS ESPECIAL autorizado pela Lei n. 272 de 8 de julho de 1969 e aberto pel
 Decreto n. 128-A, art. 1º, de 11 de julho de 1969.................................... 11.013,09
 
 TOTAL GERAL........................................................................................ 15.172,21
-
-SEITE \\\*Arabisch 3

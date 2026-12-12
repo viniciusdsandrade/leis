@@ -151,9 +151,9 @@ baixado_em: 2026-10-13
 
 **Art. 18.** Os cargos do DERACRE estão escalonados em cinco grupos, na forma a seguir elencada:
 
-Grupo Básico I;
+I - Grupo Básico I;
 
-Grupo Básico II;
+II - Grupo Básico II;
 
 **III** - Grupo Médio;
 
@@ -201,30 +201,19 @@ Grupo Básico II;
 
 ## ANEXO I — Cargos de Provimento Efetivo
 
-| **GRUPO OCUPACIONAL** | **DENOMINAÇÃO DO CARGO** |
-| --- | --- |
-| **BÁSICO I** | VIGIA SERVENTE BORRACHEIRO AUXILIAR OPERACIONAL DE SERVIÇOS DIVERSOS SOLDADOR MAÇARIQUEIRO LUBRIFICADOR AGENTE DE PORTARIA |
-| **BÁSICO II** | MOTORISTA OPERADOR DE MÁQUINAS MECÂNICO CARPINTEIRO ELETRICISTA DE AUTO ELETRICISTA ENCANADOR PEDREIRO TORNEIRO MECÂNICO AUXILIAR ADMINISTRATIVO OPERADOR DE USINA INDUSTRIAL ARTÍFICE DE CARPINTARIA ARTÍFICE DE MECÂNICA ARTÍFICE DE TELEFONIA E ELÉTRICA AGENTE DE SERV. DE ENGENHARIA AGENTE DE MECÂNICA E APOIO DATILÓGRAFO |
-| **MÉDIO** | ARQUIVISTA TÉCNICO EM CONTABILIDADE ASSISTENTE ADMINISTRATIVO |
-| **TÉCNICO** | TECNÓLOGO |
-| **SUPERIOR** | ENGENHEIRO CIVIL PROCURADOR JURÍDICO ASSISTENTE SOCIAL GEÓLOGO AGRIMENSOR ENGENHEIRO MECÂNICO ENGENHEIRO DE SEGURANÇA DO TRABALHO ODONTÓLOGO |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO OCUPACIONAL</strong></p>       </td>       <td>         <p>               <strong>DENOMINAÇÃO DO CARGO</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>BÁSICO I</strong></p>         <p><br></p>       </td>       <td>         <p>• VIGIA</p>         <p>• SERVENTE</p>         <p>• BORRACHEIRO</p>         <p>• AUXILIAR OPERACIONAL DE SERVIÇOS DIVERSOS</p>         <p>• SOLDADOR</p>         <p>• MAÇARIQUEIRO</p>         <p>• LUBRIFICADOR </p>         <p>• AGENTE DE PORTARIA </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>BÁSICO II</strong></p>         <p><br></p>       </td>       <td>         <p>• MOTORISTA </p>         <p>• OPERADOR DE MÁQUINAS</p>         <p>• MECÂNICO</p>         <p>• CARPINTEIRO</p>         <p>• ELETRICISTA DE AUTO</p>         <p>• ELETRICISTA</p>         <p>• ENCANADOR</p>         <p>• PEDREIRO</p>         <p>• TORNEIRO MECÂNICO</p>         <p>• AUXILIAR ADMINISTRATIVO</p>         <p>• OPERADOR DE USINA INDUSTRIAL</p>         <p>• ARTÍFICE  DE CARPINTARIA</p>         <p>• ARTÍFICE DE MECÂNICA</p>         <p>• ARTÍFICE DE TELEFONIA E ELÉTRICA</p>         <p>• AGENTE DE SERV. DE ENGENHARIA</p>         <p>• AGENTE DE MECÂNICA E APOIO</p>         <p>• DATILÓGRAFO</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>MÉDIO</strong></p>         <p><br></p>       </td>       <td>         <p>• ARQUIVISTA</p>         <p>• TÉCNICO EM CONTABILIDADE</p>         <p>• ASSISTENTE ADMINISTRATIVO</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>TÉCNICO</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>• TECNÓLOGO</p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>SUPERIOR</strong></p>         <p><br></p>       </td>       <td>         <p>• ENGENHEIRO CIVIL</p>         <p>• PROCURADOR JURÍDICO</p>         <p>• ASSISTENTE SOCIAL</p>         <p>• GEÓLOGO</p>         <p>• AGRIMENSOR</p>         <p>• ENGENHEIRO MECÂNICO</p>         <p>• ENGENHEIRO DE SEGURANÇA DO TRABALHO</p>         <p>• ODONTÓLOGO</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — Titulação
 
-| **GRUPO BÁSICO I** MÁXIMO 15% | 1º Grau – 5% do vencimento básico Somatória de cursos totalizando 60 horas – 5% do vencimento básico Curso profissionalizante – 10% do vencimento básico |
-| --- | --- |
-| **GRUPO BÁSICO II** MÁXIMO 15% | 2º Grau – 5% do vencimento básico Somatória de cursos totalizando 80 horas – 5% do vencimento básico Curso profissionalizante – 10% do vencimento básico |
-| **GRUPO MÉDIO** MÁXIMO 20% | 3º Grau – 20% do vencimento básico Somatória de cursos totalizando 100 horas – 5% do vencimento básico Por Curso de 80 horas – 5% do vencimento básico |
-| **GRUPO TÉCNICO** MÁXIMO 20% | Somatória de cursos totalizando 150 horas – 5% do vencimento básico Mestrado – 10% do vencimento básico Doutorado – 15% do vencimento básico |
-| **GRUPO NÍVEL SUPERIOR** MÁXIMO 20% | Somatória de cursos totalizando 150 horas – 5% do vencimento básico Mestrado – 10% do vencimento básico Doutorado – 15% do vencimento básico |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO BÁSICO I</strong></p>         <p><br></p>         <p>MÁXIMO 15%</p>       </td>       <td>         <p>• 1º Grau – 5% do vencimento básico</p>         <p>• Somatória de cursos totalizando 60 horas – 5% do vencimento básico</p>         <p>• Curso profissionalizante – 10% do vencimento básico</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO BÁSICO II</strong></p>         <p><br></p>         <p>MÁXIMO 15%</p>       </td>       <td>         <p>• 2º Grau – 5% do vencimento básico</p>         <p>• Somatória de cursos totalizando 80 horas – 5% do vencimento básico</p>         <p>• Curso profissionalizante – 10% do vencimento básico</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO MÉDIO</strong></p>         <p><br></p>         <p>MÁXIMO 20%</p>       </td>       <td>         <p>• 3º Grau – 20% do vencimento básico</p>         <p>• Somatória de cursos totalizando 100 horas – 5% do vencimento básico</p>         <p>• Por Curso de 80 horas – 5% do vencimento básico</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO TÉCNICO</strong></p>         <p><br></p>         <p>MÁXIMO 20%</p>       </td>       <td>         <p>• Somatória de cursos totalizando 150 horas – 5% do vencimento básico</p>         <p>• Mestrado – 10% do vencimento básico</p>         <p>• Doutorado – 15% do vencimento básico</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO NÍVEL SUPERIOR</strong></p>         <p><br></p>         <p>MÁXIMO 20%</p>       </td>       <td>         <p>• Somatória de cursos totalizando 150 horas – 5% do vencimento básico</p>         <p>• Mestrado – 10% do vencimento básico</p>         <p>• Doutorado – 15% do vencimento básico</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO III — Estrutura de Vencimentos
 
-**NíveisMesesBásico I**
+**Níveis | Meses | Básico I**
 
-**VencimentoBásico II**
+**Vencimento | Básico II**
 
-**VencimentoMédioTécnicoSuperior**21
+**Vencimento | Médio | Técnico | Superior** | | 21
 
 360
 
@@ -520,20 +509,9 @@ R$ 1.200,00
 
 ## ANEXO IV — Gratificação de Campo
 
-| **Níveis** | **Remuneração** | **Funções** |
-| --- | --- | --- |
-| Nível I | R$ 100,00 | Vigia e Servente |
-| Nível II | R$ 200,00 | Borracheiro e Auxiliar Operacional de Serviços Diversos |
-| Nível III | R$ 300,00 | Soldador, Maçariqueiro, Motorista de veículo leve e Lubrificador |
-| Nível IV | R$ 400,00 | Motorista de veículo pesado, Mecânico Leve, Carpinteiro, Eletricista de auto, Eletricista de edificações, Encanador, Pedreiro e Auxiliar Administrativo |
-| Nível V | R$ 500,00 | Torneiro Mecânico, Mecânico Pesado, Operador de Usina Industrial, Motorista de cavalo mecânico e Tecnólogo |
-| Nível VI | R$ 600,00 | Engenheiros |
+<table> <tbody> <tr> <td>   <p><strong>Níveis</strong></p> </td> <td>   <p><strong>Remuneração</strong></p> </td> <td>   <p><strong>Funções</strong></p> </td> </tr> <tr> <td>   <p>Nível I</p> </td> <td>   <p>R$ 100,00</p> </td> <td>   <p>Vigia e Servente</p> </td> </tr> <tr> <td>   <p>Nível II</p> </td> <td>   <p>R$ 200,00</p> </td> <td>   <p>Borracheiro e Auxiliar Operacional de Serviços Diversos</p> </td> </tr> <tr> <td>   <p>Nível III</p> </td> <td>   <p>R$ 300,00</p> </td> <td>   <p>Soldador, Maçariqueiro, Motorista de veículo leve e Lubrificador</p> </td> </tr> <tr> <td>   <p>Nível IV</p> </td> <td>   <p>R$ 400,00</p> </td> <td>   <p>Motorista de veículo pesado, Mecânico Leve, Carpinteiro, Eletricista de auto, Eletricista de edificações, Encanador, Pedreiro e Auxiliar Administrativo</p> </td> </tr> <tr> <td>   <p>Nível V</p> </td> <td>   <p>R$ 500,00</p> </td> <td>   <p>Torneiro Mecânico, Mecânico Pesado, Operador de Usina Industrial, Motorista de cavalo mecânico e Tecnólogo</p> </td> </tr> <tr> <td>   <p>Nível VI</p> </td> <td>   <p>R$ 600,00</p> </td> <td>   <p>Engenheiros</p> </td> </tr> </tbody> </table>
 
-| **Nível de Gratificação Operador de máquinas pesadas** | **Funções** |
-| --- | --- |
-| Nível III | Operadores de tratores agrícolas e rolo compressor |
-| Nível IV | Operadores de retroescavadeiras, de balsa e de motor scraper |
-| Nível V | Operadores de pá mecânica, trator de esteira, motoniveladora, motorista de cavalo mecânico e operador de usina industrial e operador de vibro acabadora |
+<table> <tbody> <tr> <td>   <p><strong>Nível de Gratificação Operador de máquinas pesadas</strong></p> </td> <td>   <p><strong>Funções</strong></p> </td> </tr> <tr> <td>   <p>Nível III</p> </td> <td>   <p>Operadores de tratores agrícolas e rolo compressor</p> </td> </tr> <tr> <td>   <p>Nível IV</p> </td> <td>   <p>Operadores de retroescavadeiras, de balsa e de motor scraper</p> </td> </tr> <tr> <td>   <p>Nível V</p> </td> <td>   <p>Operadores de pá mecânica, trator de esteira, motoniveladora, motorista de cavalo mecânico e operador de usina industrial e operador de vibro acabadora</p> </td> </tr> </tbody> </table>
 
 ## ANEXO V — ESPECIFICAÇOES DOS CARGOS, PRÉ-REQUISITOS E ATRIBUIÇÕES
 

@@ -946,5 +946,3 @@ FONTE DE RECURSOS: FE (02)
 4.3.1.0 - Transferência Intragovernamentais
 
 4.3.1.1 - Auxilio para Despesas de Capital................. 527.935.000
-
-SEITE \\\*Arabisch 1

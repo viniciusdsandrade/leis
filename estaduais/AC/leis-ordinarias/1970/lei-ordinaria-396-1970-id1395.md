@@ -210,5 +210,3 @@ TOTAL GERAL.......................................................... 30.000,00
 **Governador do Estado do Acre**
 
 **OBS:** Referidos anexos encontram-se à disposição na Subsecretaria de Atividades.
-
-SEITE \\\*Arabisch 6

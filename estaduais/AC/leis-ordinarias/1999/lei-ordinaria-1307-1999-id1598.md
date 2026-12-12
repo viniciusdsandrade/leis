@@ -436,7 +436,3 @@ O Governo Estadual desenvolverá metodologia para obtenção dos indicadores, a 
 | **OBJETIVO** | **ÍNDICES** |
 | --- | --- |
 | Medir o grau de satisfação da sociedade quanto aos bens e serviços ofertados pelos programas governamentais através de pesquisa primária | **Pesquisa de Satisfação junto à:** - População (comunidade) - Entidades de Classe - Sindicatos e Cooperativas - Empresários - Organizações não-governamentais - Outros |
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1

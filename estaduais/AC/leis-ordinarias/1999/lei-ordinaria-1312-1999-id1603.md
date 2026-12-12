@@ -332,7 +332,3 @@ baixado_em: 2026-10-13
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 10
-
-SEITE \\\*Arabisch 10

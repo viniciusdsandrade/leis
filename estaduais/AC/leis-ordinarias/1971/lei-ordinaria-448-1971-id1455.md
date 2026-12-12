@@ -76,5 +76,3 @@ Atividade 2.43 - Coordenação do Sistema Penitenciário
 **FRANCISCO WANDERLEY DANTAS**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

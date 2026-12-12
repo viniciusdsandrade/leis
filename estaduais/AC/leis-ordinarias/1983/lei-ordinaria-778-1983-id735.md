@@ -164,5 +164,3 @@ TOTAL 43.689.994.000
 **Governador do Estado do Acre**
 
 **OBS:** Referidos anexos encontram-se à disposição na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 1

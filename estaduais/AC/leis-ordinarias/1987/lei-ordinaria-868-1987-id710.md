@@ -203,5 +203,3 @@ baixado_em: 2026-10-13
 |  |  | V 1 | V E |
 | 1. PAVIMENTAÇÃO 1.1 - Pavimentação asfáltica 2. DRENAGEM 2.1 - Drenagem Superficial 3. EQUIPAMENTOS COMUNITÁRIOS 3.1 - Construção 4. COMPLEMENTAÇÃO DE SERVIÇOS BÁSICOS 4.1 - Ampliação | 20.000m2 7.500m 1.000m2 4.400m | 106.702,597 9.414,935 7.741,169 23.014,286 | 101.367,468 8.944,189 7.354,110 21.863,572 |
 | T O T A I S |  | 146.872,987 | 139.529,339 |
-
-SEITE \\\*Arabisch 1

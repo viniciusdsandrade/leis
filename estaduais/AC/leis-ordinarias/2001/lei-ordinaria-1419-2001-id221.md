@@ -75,17 +75,17 @@ baixado_em: 2026-10-13
 
 **Art. 6º** Os cargos da Secretaria de Estado da Fazenda estão escalonados em seis grupos, na forma a seguir elencada, de acordo com discriminação do Anexo I desta lei:
 
-Grupo Básico I;
+I - Grupo Básico I;
 
-Grupo Básico II;
+II - Grupo Básico II;
 
-Grupo Médio;
+III - Grupo Médio;
 
-Grupo Tecnólogo;
+IV - Grupo Tecnólogo;
 
-Grupo Superior; e
+V - Grupo Superior; e
 
-Grupo de Tributação e Fisco.
+VI - Grupo de Tributação e Fisco.
 
 #### CAPÍTULO II — DO VENCIMENTO E DA REMUNERAÇÃO
 
@@ -203,12 +203,7 @@ Grupo de Tributação e Fisco.
 
 **QUADRO PERMANENTE DE CARGOS DE APOIO DA SEFAZ**
 
-| **GRUPO OCUPACIONAL** | **DENOMINAÇÃO DOS CARGOS** | **QUANTIDADE DE CARGOS** | **PRÉ-REQUISITOS PARA PROVIMENTO** |
-| --- | --- | --- | --- |
-| **BÁSICO I** | Auxiliar Operacional de serviços Diversos | 30 | Ensino Fundamental incompleto e/ou experiência na área de atuação do Cargo que ocupar. |
-| **BÁSICO II** | Motorista Oficial Telefonista Digitador | 15 5 15 | Ensino Fundamental completo e experiência ou curso na área de atuação do Cargo que ocupar. |
-| **NÍVEL MÉDIO** | Técnico em Contabilidade Agente Administrativo Técnico em Microinformática Programador de Computador | 90 68 2 2 | Ensino Médio completo, Cursos Profissionalizantes Específicos, habilitação legal para o exercício da profissão, quando for o caso. |
-| **NÍVEL SUPERIOR** | Administrador Contador Economista Estatístico Assistente Jurídico Arquivista Técnico da Fazenda Estadual Analista de Sistema | 4 5 10 2 3 2 20 2 | Ensino Superior completo em nível de licenciatura plena ou Bacharel, mais habilitação legal para o exercício da profissão, quando for o caso. |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO OCUPACIONAL</strong></p>       </td>       <td>         <p><strong>DENOMINAÇÃO DOS CARGOS</strong></p>       </td>       <td>         <p><strong>QUANTIDADE DE CARGOS</strong></p>       </td>       <td>         <p><strong>PRÉ-REQUISITOS PARA PROVIMENTO</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>BÁSICO I</strong></p>       </td>       <td>         <p><br></p>         <p>Auxiliar Operacional de serviços Diversos</p>       </td>       <td>         <p><br></p>         <p>30</p>       </td>       <td>         <p>Ensino Fundamental incompleto e/ou experiência na área de atuação do Cargo que ocupar.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>BÁSICO II</strong></p>       </td>       <td>         <p>Motorista Oficial</p>         <p>Telefonista</p>         <p> Digitador</p>       </td>       <td>         <p>15</p>         <p>5</p>         <p>15</p>       </td>       <td>         <p>Ensino Fundamental completo e experiência ou curso na área de atuação do Cargo que ocupar.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>NÍVEL</strong> <strong>MÉDIO</strong></p>       </td>       <td>         <p><br></p>         <p>Técnico em Contabilidade</p>         <p>Agente Administrativo</p>         <p>Técnico em Microinformática</p>         <p>Programador de Computador</p>       </td>       <td>         <p><br></p>         <p>90</p>         <p>68</p>         <p>2</p>         <p>2</p>       </td>       <td>         <p>Ensino Médio completo, Cursos Profissionalizantes Específicos, habilitação legal para o exercício da profissão, quando for o caso.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>NÍVEL</strong> <strong>SUPERIOR</strong></p>       </td>       <td>         <p>Administrador</p>         <p>Contador</p>         <p>Economista</p>         <p>Estatístico</p>         <p>Assistente Jurídico</p>         <p>Arquivista</p>         <p>Técnico da Fazenda Estadual</p>         <p>Analista de Sistema</p>       </td>       <td>         <p>4</p>         <p>5</p>         <p>10</p>         <p>2</p>         <p>3</p>         <p>2</p>         <p>20</p>         <p>2</p>       </td>       <td>         <p>Ensino Superior completo em nível de licenciatura plena ou Bacharel, mais habilitação legal para o exercício da profissão, quando for o caso.</p>       </td>     </tr>   </tbody> </table>
 
 **ANEXO I (Continuação)**
 
@@ -216,25 +211,17 @@ Grupo de Tributação e Fisco.
 
 **QUADRO PERMANENTE DE CARGOS DO GRUPO TRIBUTAÇÃO E FISCO DA SEFAZ**
 
-| **GRUPO** **OCUPACIONAL** | **DENOMINAÇÃO DOS CARGOS** | **QUANTIDADE** **DE CARGOS** | **PRÉ-REQUISITOS PARA PROVIMENTO** |
-| --- | --- | --- | --- |
-| **NÍVEL SUPERIOR** | Fiscal de Tributos Estaduais Técnico de Tributos Estaduais | 100 20 | Ensino Superior completo em nível de licenciatura plena ou Bacharel, mais habilitação legal para o exercício da profissão, quando for o caso. |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO</strong></p>         <p><strong>OCUPACIONAL</strong></p>       </td>       <td>         <p><strong>DENOMINAÇÃO DOS CARGOS</strong> </p>       </td>       <td>         <p><strong>QUANTIDADE</strong></p>         <p><strong>DE CARGOS</strong></p>       </td>       <td>         <p><strong>PRÉ-REQUISITOS PARA PROVIMENTO</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>NÍVEL SUPERIOR</strong></p>       </td>       <td>         <p><br></p>         <p>Fiscal de Tributos Estaduais</p>         <p>Técnico de Tributos Estaduais</p>       </td>       <td>         <p><br></p>         <p>100</p>         <p>20</p>       </td>       <td>         <p>Ensino Superior completo em nível de licenciatura plena ou Bacharel, mais habilitação legal para o exercício da profissão, quando for o caso.</p>       </td>     </tr>   </tbody> </table>
 
 **QUADRO C**
 
 **QUADRO EM EXTINÇÃO DE CARGOS DA SEFAZ**
 
-| **GRUPO OCUPACIONAL** | **DENOMINAÇÃO DOS CARGOS** | **QUANTIDADE DE CARGOS** | **SITUAÇÃO** |
-| --- | --- | --- | --- |
-| **BÁSICO I** | Agente de Atividades Fluviais | 1 | EM EXTINÇÃO |
-| **BÁSICO II** | Agente de Mecanização e Apoio Agente de Telecomunicações e Eletricidade Agente Administrativo Auxiliar Datilógrafo | 5 3 20 18 | EM EXTINÇÃO EM EXTINÇÃO EM EXTINÇÃO EM EXTINÇÃO |
-| **NÍVEL MÉDIO** | Fiscal Auxiliar de Tributos Estaduais | 26 |  |
-| **TECNÓLOGO** | Tecnólogo em Heveicultura | 2 | EM EXTINÇÃO |
-| **NÍVEL SUPERIOR** | Técnico em Educação | 11 | EM EXTINÇÃO |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO OCUPACIONAL</strong></p>       </td>       <td>         <p><strong>DENOMINAÇÃO DOS CARGOS</strong> </p>       </td>       <td>         <p><strong>QUANTIDADE DE CARGOS</strong></p>       </td>       <td>         <p><strong>SITUAÇÃO</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>BÁSICO I</strong></p>       </td>       <td>         <p>Agente de Atividades Fluviais</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>EM EXTINÇÃO</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><strong>BÁSICO II</strong></p>       </td>       <td>         <p>Agente de Mecanização e Apoio</p>         <p>Agente de Telecomunicações e Eletricidade</p>         <p>Agente Administrativo Auxiliar</p>         <p>Datilógrafo</p>       </td>       <td>         <p>5</p>         <p>3</p>         <p>20</p>         <p>18</p>       </td>       <td>         <p>EM EXTINÇÃO</p>         <p>EM EXTINÇÃO</p>         <p>EM EXTINÇÃO</p>         <p>EM EXTINÇÃO</p>       </td>     </tr>     <tr>       <td>         <p><strong>NÍVEL MÉDIO</strong></p>       </td>       <td>         <p>Fiscal Auxiliar de Tributos Estaduais</p>       </td>       <td>         <p>26</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>TECNÓLOGO</strong></p>       </td>       <td>         <p>Tecnólogo em Heveicultura</p>       </td>       <td>         <p>2</p>       </td>       <td>         <p>EM EXTINÇÃO</p>       </td>     </tr>     <tr>       <td>         <p><strong>NÍVEL SUPERIOR</strong></p>       </td>       <td>         <p>Técnico em Educação</p>       </td>       <td>         <p>11</p>       </td>       <td>         <p>EM EXTINÇÃO</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — TABELA SALARIAL - SERVIDORES DE APOIO DA SEFAZ
 
-**NÍVELANOSMESESBÁSICO IBÁSICO IIMÉDIOTECNÓLOGOSUPERIORSalário R$Salário R$Salário R$Salário R$Salário R$**21
+**NÍVEL | ANOS | MESES | BÁSICO I | BÁSICO II | MÉDIO** | **TECNÓLOGO** | **SUPERIOR** | | | | | **Salário R$ | Salário R$ | Salário R$ | Salário R$ | Salário R$** | | 21
 
 30,0
 
@@ -572,10 +559,9 @@ Grupo de Tributação e Fisco.
 
 ## ANEXO III — TABELA SALARIAL - GRUPO TRIBUTAÇÃO E FISCO DA SEFAZ
 
-| **NÍVEL** | **ANOS** | **MESES** | **NÍVEL MÉDIO** | **NÍVEL SUPERIOR** | **GRUPO** |
-| --- | --- | --- | --- | --- | --- |
+<table> <tbody> <tr> <td>   <p><strong>NÍVEL</strong></p> </td> <td>   <p><strong>ANOS</strong></p> </td> <td>   <p><strong>MESES</strong></p> </td> <td>   <p><strong>NÍVEL MÉDIO</strong></p> </td> <td>   <p><strong>NÍVEL SUPERIOR</strong></p> </td> <td>   <p><strong>GRUPO</strong></p> </td> </tr> </tbody> </table>
 
-**Salário R$VFA R$Salário R$Produtividade R$**21
+**Salário R$ | VFA R$ | Salário R$ | Produtividade R$** | | 21
 
 30,0
 
@@ -871,21 +857,8 @@ Grupo de Tributação e Fisco.
 
 ## ANEXO IV
 
-| **TITULAÇÃO** |  |
-| --- | --- |
-| **Grupo** **Básico I** **Máximo 15%** | **1º Grau** – cinco por cento do Vencimento Básico **Somatório de cursos a cada 60 horas** - cinco por cento do Vencimento Básico **Curso Profissionalizante** – dez por cento do Vencimento Básico |
-| **Grupo** **Básico II** **Máximo 15%** | **2º Grau -** cinco por cento do Vencimento Básico **Somatório de cursos a cada 80 horas** - cinco por cento do Vencimento Básico **Curso Profissionalizante** – dez por cento do Vencimento Básico |
-| **Grupo** **Nível Médio** **Máximo 20%** | **3º Grau** – vinte por cento do Vencimento Básico **Somatório de cursos a cada 100 horas** - cinco por cento do Vencimento Básico **Por curso de 80 horas** – cinco por cento do Vencimento Básico |
-| **Grupo** **Tecnólogo** **Máximo 20%** | **Somatório de cursos a cada 150 horas -** cinco por cento do Vencimento Básico **Pós-Graduação** – sete e meio por cento do Vencimento Básico **Mestrado** – dez por cento do Vencimento Básico **Doutorado** – quinze por cento do Vencimento Básico |
-| **Grupo** **Nível Superior** **Máximo 20%** | **Somatório de cursos a cada 150 horas** – cinco por cento do Vencimento Básico **Pós-Graduação** – sete e meio por cento do Vencimento Básico **Mestrado** – dez por cento do Vencimento Básico **Doutorado** – quinze por cento do Vencimento Básico |
+<table> <tbody> <tr> <td> <p><strong>TITULAÇÃO</strong></p> </td> </tr> <tr> <td> <p><strong>Grupo</strong></p> <p><strong>Básico I</strong></p> <p><strong>Máximo 15%</strong></p> </td> <td> <p><strong>1º Grau</strong> – cinco por cento do Vencimento Básico</p> <p><strong>Somatório de cursos a cada 60 horas</strong> - cinco por cento do Vencimento Básico</p> <p><strong>Curso Profissionalizante</strong> – dez por cento do Vencimento Básico</p> </td> </tr> <tr> <td> <p><strong>Grupo</strong></p> <p><strong>Básico II</strong></p> <p><strong>Máximo 15%</strong></p> </td> <td> <p><strong>2º Grau - </strong>cinco por cento do Vencimento Básico</p> <p><strong>Somatório de cursos a cada 80 horas</strong> - cinco por cento  do Vencimento Básico</p> <p><strong>Curso Profissionalizante</strong> – dez por cento do Vencimento Básico</p> </td> </tr> <tr> <td> <p><strong>Grupo</strong></p> <p><strong>Nível Médio</strong></p> <p><strong>Máximo 20%</strong></p> </td> <td> <p><strong>3º Grau </strong>– vinte por cento do Vencimento Básico</p> <p><strong>Somatório de cursos a cada 100 horas</strong> - cinco por cento do Vencimento Básico</p> <p><strong>Por curso de 80 horas</strong> – cinco por cento do Vencimento Básico</p> </td> </tr> <tr> <td> <p><br></p> <p><strong>Grupo</strong></p> <p><strong>Tecnólogo</strong></p> <p><strong>Máximo 20%</strong></p> </td> <td> <p><strong>Somatório de cursos a cada 150 horas -</strong> cinco por cento do Vencimento Básico</p> <p><strong>Pós-Graduação</strong> – sete e meio por cento do Vencimento Básico</p> <p><strong>Mestrado</strong> – dez por cento do Vencimento Básico</p> <p><strong>Doutorado</strong> – quinze por cento do Vencimento Básico</p> </td> </tr> <tr> <td> <p><br></p> <p><strong>Grupo</strong></p> <p><strong>Nível Superior</strong></p> <p><strong>Máximo 20%</strong></p> </td> <td> <p><strong>Somatório de cursos a cada 150 horas </strong>– cinco por cento do Vencimento Básico</p> <p><strong>Pós-Graduação</strong> – sete e meio por cento do Vencimento Básico</p> <p><strong>Mestrado</strong> – dez por cento do Vencimento Básico</p> <p><strong>Doutorado</strong> – quinze por cento do Vencimento Básico</p> </td> </tr> </tbody> </table>
 
 ## ANEXO V — TABELA DE PERCENTUAL DE PRODUTIVIDADE DA SEFAZ
 
-| **GRUPOS** | **PRODUTIVIDADE FIXA** | **PRODUTIVIDADE VARIÁVEL** | **TOTAL** |
-| --- | --- | --- | --- |
-| **BÁSICO I** | 70% | 30% | 100% |
-| **BÁSICO II** | 60% | 40% | 100% |
-| **NÍVEL MÉDIO** | 50% | 50% | 100% |
-| **TECNÓLOGO** | 30% | 70% | 100% |
-| **NÍVEL SUPERIOR** | 30% | 70% | 100% |
-| **TRIBUTAÇÃO E FISCO** | 30% | 170% | 200% |
+<table> <tbody> <tr> <td> <p><strong>GRUPOS</strong></p> </td> <td> <p><strong>PRODUTIVIDADE FIXA</strong></p> </td> <td> <p> <strong>PRODUTIVIDADE VARIÁVEL</strong></p> </td> <td> <p><strong>TOTAL</strong></p> </td> </tr> <tr> <td> <p><strong>BÁSICO I</strong></p> </td> <td> <p>70%</p> </td> <td> <p>30%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p><strong>BÁSICO II</strong></p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p><strong>NÍVEL MÉDIO</strong></p> </td> <td> <p>50%</p> </td> <td> <p>50%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p><strong>TECNÓLOGO</strong></p> </td> <td> <p>30%</p> </td> <td> <p>70%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p><strong>NÍVEL SUPERIOR</strong></p> </td> <td> <p>30%</p> </td> <td> <p>70%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p><strong>TRIBUTAÇÃO E FISCO</strong></p> </td> <td> <p>30%</p> </td> <td> <p>170%</p> </td> <td> <p>200%</p> </td> </tr> </tbody> </table>

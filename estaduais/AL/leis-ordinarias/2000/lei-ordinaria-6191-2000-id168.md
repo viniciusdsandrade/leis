@@ -79,15 +79,15 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **a)** Gabinete do Secretário, integrado por:
 
-Chefia de Gabinete;
+1\. Chefia de Gabinete;
 
-Assessoria de Planejamento e Orçamento;
+2\. Assessoria de Planejamento e Orçamento;
 
-Assessoria Técnica.
+3\. Assessoria Técnica.
 
 **II -** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças;
+a) Departamento de Administração e Finanças;
 
 **b)** Secretaria Particular do Governador, integrada por:
 
@@ -211,18 +211,4 @@ Regulamentada pelo Decreto n.º 38.643, de 28/11/2000
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR** **UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário Geral de Governo | SE-1 | 01 | 6.000,00 |
-| Secretário Particular do Governador | SE-3 | 01 | 3.000,00 |
-| Secretário Executivo | SE-3 | 01 | 3.000,00 |
-| Assessor Técnico | AS-2 | 12 | 1.008,00 |
-| Assessor Técnico | AS-1 | 04 | 1.149,00 |
-| Assessor Técnico | AS-3 | 16 | 780,00 |
-| Assessor Intermediário | AI | 15 | 350,00 |
-| Coordenador Regional | DS-1 | 10 | 2.276,00 |
-| Chefe de Gabinete do Secretário | DS-2 | 01 | 1.517,00 |
-| Chefe do Gabinete do Governador | DS-2 | 01 | 1.517,00 |
-| Diretor de Departamento | DS-2 | 01 | 1.517,00 |
-| Chefe de Divisão | DI | 03 | 509,00 |
-| Chefe de Serviço | FG-1 | 05 | 271,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>         <p><strong>UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário Geral de Governo</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Particular do Governador</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Executivo</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>12</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>16</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Intermediário</p>       </td>       <td>         <p>AI</p>       </td>       <td>         <p>15</p>       </td>       <td>         <p>350,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador Regional</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>2.276,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Secretário</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe do Gabinete do Governador</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Serviço</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>   </tbody> </table>

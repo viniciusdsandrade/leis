@@ -57,13 +57,13 @@ TOTAL GERAL 18.035,61
 
 **01 - ASSEMBLÉIA LEGISLATIVA DO ESTADO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 06 - Retribuição de contratados sob o regime de locação de serviço 1.735,00
 
@@ -77,15 +77,15 @@ TOTAL GERAL 18.035,61
 
 T O T A L 46.865,54
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
-\- Material e acessórios para viaturas de passageiros e cargas...1.200,00 ... 1.200,00
+3.1.2.1 - Material e acessórios para viaturas de passageiros e cargas...1.200,00 ... 1.200,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.15 - Diversos 1.500,00 1.500,00
 
-\- TRANSFERÊNCIAS CORRENTES.
+3.2.0.0 - TRANSFERÊNCIAS CORRENTES.
 
 3.2.5.0 - Salário-Família 2.572,00 2.572,00
 
@@ -95,7 +95,7 @@ TOTAL GERAL 52.137,54
 
 **01 - ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE**
 
-\- DEPESAS CORRENTES
+3.0.0.0 - DEPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -113,7 +113,7 @@ TOTAL GERAL 52.137,54
 
 TOTAL 48.513,15
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3.- Artigos de expediente 1.100,00
 
@@ -123,7 +123,7 @@ TOTAL 48.513,15
 
 TOTAL 1.900,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.5 - Divulgação e publicação de atos oficiais 3.800,00
 
@@ -131,7 +131,7 @@ TOTAL 1.900,00
 
 TOTAL 11.600,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.6 - Serviço de defesa do Estado em juízo 1.160,00
 

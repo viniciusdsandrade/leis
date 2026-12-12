@@ -60,5 +60,3 @@ PROJETO - Reequipamento da Guarnição Estadual ...................... 174.311
 **FRANCISCO WANDERLEY DANTAS**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

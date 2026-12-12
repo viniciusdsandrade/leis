@@ -128,5 +128,3 @@ ASSESSORIA DE ADMINISTRAÇÃO E FINANÇAS
 \- Chefe do Núcleo de Material e Patrimônio
 
 \- Chefe do Núcleo de Serviços Gerais
-
-SEITE \\\*Arabisch 4

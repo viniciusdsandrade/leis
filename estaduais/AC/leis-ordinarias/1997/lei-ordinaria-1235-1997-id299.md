@@ -446,5 +446,3 @@ USO SUSTENTÁVEL: utilização de componentes da diversidade biológica de modo 
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 19

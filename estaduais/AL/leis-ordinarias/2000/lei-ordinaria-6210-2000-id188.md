@@ -59,11 +59,11 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 I - Órgãos de Direção Superior:
 
-Gabinete do Secretário, integrado por:
+a) Gabinete do Secretário, integrado por:
 
-Subchefia;
+1\. Subchefia;
 
-Adjunto ao Secretário do Gabinete Militar;
+2\. Adjunto ao Secretário do Gabinete Militar;
 
 ► Art. 3º, caput, inciso I, alínea a), itens 1 e 2, com a redação dada pelo art. 1º da Lei Delegada nº 38, de 23 de abril de 2003.
 

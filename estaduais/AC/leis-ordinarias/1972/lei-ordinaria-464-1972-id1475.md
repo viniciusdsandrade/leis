@@ -726,5 +726,3 @@ PROJETO 1.45 - Construção do Pavilhão Agrícola da Colônia Penal "Evaristo d
 4.1.1.2 - Início de obras .............................................. 90.000
 
 TOTAL ....................................................................... 6.523.017
-
-SEITE \\\*Arabisch 14

@@ -61,51 +61,51 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **I –** Órgãos Colegiados:
 
-Conselho de Políticas de Gestão Pública;
+a) Conselho de Políticas de Gestão Pública;
 
-Conselho Permanente de Controle de Gastos com Pessoal;
+b) Conselho Permanente de Controle de Gastos com Pessoal;
 
-Comissão Permanente de Acumulação de Cargos;
+c) Comissão Permanente de Acumulação de Cargos;
 
-Comissão Permanente de Inquérito Administrativo;
+d) Comissão Permanente de Inquérito Administrativo;
 
 **II –** Órgãos de Direção Superior:
 
-Gabinete do Secretário, integrado por:
+a) Gabinete do Secretário, integrado por:
 
-Secretário Adjunto;
+1\. Secretário Adjunto;
 
-Chefia do Gabinete;
+2\. Chefia do Gabinete;
 
-Assessoria Técnica;
+3\. Assessoria Técnica;
 
-Assessoria de Planejamento e Orçamento;
+4\. Assessoria de Planejamento e Orçamento;
 
-Assessoria de Tecnologia de Informática e Informação;
+5\. Assessoria de Tecnologia de Informática e Informação;
 
-Assessoria de Comunicação;
+6\. Assessoria de Comunicação;
 
-Secretaria Administrativa.
+7\. Secretaria Administrativa.
 
 **III –** Órgãos de Apoio Administrativo:
 
 a) Departamento de Administração e Finanças, integrado por:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2\. Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais.
+3\. Divisão de Serviços Gerais.
 
 **IV –** Órgãos de Execução:
 
-Coordenadoria de Gestão de Recursos Humanos - CAPEAL, integrada por:
+a) Coordenadoria de Gestão de Recursos Humanos - CAPEAL, integrada por:
 
 1\. Gerência Administrativa de Pessoal;
 
 2\. Gerência Financeira de Pessoal.
 
-Coordenadoria de Gestão Administrativa - CGA, integrada por:
+b) Coordenadoria de Gestão Administrativa - CGA, integrada por:
 
 1\. Gerência de Logística;
 
@@ -113,17 +113,17 @@ Coordenadoria de Gestão Administrativa - CGA, integrada por:
 
 3\. Gerência de Documentação e Cadastro.
 
-Coordenadoria de Políticas de Gestão Pública – COGESP;
+c) Coordenadoria de Políticas de Gestão Pública – COGESP;
 
-Coordenadoria de Saúde do Trabalho - CST, integrada por:
+d) Coordenadoria de Saúde do Trabalho - CST, integrada por:
 
 1\. Gerência de Prevenção, Reabilitação e Readaptação;
 
 2\. Gerência de Perícia Médica;
 
-Superintendência de Atendimento ao Cidadão – SAC; e
+e) Superintendência de Atendimento ao Cidadão – SAC; e
 
-Escola de Governo Germano Santos – EGS.
+f) Escola de Governo Germano Santos – EGS.
 
 **Art. 5º** Os órgãos colegiados de que tratam as alíneas “a” e “b” do inciso I do artigo anterior têm caráter consultivo, e são vinculados diretamente ao Secretário de Estado de Administração, Recursos Humanos e Patrimônio.
 
@@ -249,26 +249,4 @@ Regulamentada pelo Decreto nº 299, de 10/09/2001, publicado no DOE de 11/09/200
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Secretário Adjunto | SE-3 | 01 | 3.000,00 |
-| Superintendente | DS-1 | 01 | 2.276,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Assessoria Técnica | AS-1 | 03 | 1.149,00 |
-| Assessoria Técnica | AS-2 | 08 | 1.008,00 |
-| Coordenadorias | DS-2 | 04 | 1.517,00 |
-| Assessoria Técnica | AS-3 | 07 | 780,00 |
-| Gerente de programa | DS-3 | 06 | 1.008,00 |
-| Gerente de projeto | DS-4 | 09 | 780,00 |
-| Diretor da EGS | SE-2 | 01 | 4.100,00 |
-| Gerente Administrativo | DS-3 | 07 | 1.008,00 |
-| Chefe de Divisão | DI | 03 | 509,00 |
-| Secretaria administrativa | DI | 02 | 509,00 |
-| Secretaria administrativa | FG-1 | 06 | 217,00 |
-| Secretaria de colegiado | FG-1 | 04 | 217,00 |
-| Diretor de Departamento | DS-2 | 01 | 1.517,00 |
-| Chefes de serviço | FG-1 | 20 | 217,00 |
-| Chefes de serviço | FG-2 | 05 | 237,00 |
-| Chefes de serviço | FG-3 | 08 | 203,00 |
-| Chefes de serviço | FG-4 | 24 | 169,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>2.276,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>08</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenadorias</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>09</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor da EGS</p>       </td>       <td>         <p>SE-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>4.100,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente Administrativo</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria administrativa</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria administrativa</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>217,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de colegiado</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>217,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefes de serviço</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>217,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefes de serviço</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefes de serviço</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>08</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefes de serviço</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>24</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>

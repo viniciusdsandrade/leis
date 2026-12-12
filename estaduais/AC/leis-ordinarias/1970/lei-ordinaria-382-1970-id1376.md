@@ -57,27 +57,27 @@ baixado_em: 2026-10-13
 
 21 - Diferença de caixa............... 1.000,00 ...... 8.650,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.6 - Impressos em geral .................. 1.700,00
 
-\- Combustíveis e lubrificantes....... 4.000,00
+3.1.2.9 - Combustíveis e lubrificantes....... 4.000,00
 
 3.1.2.23 - Peças e acessórios para viaturas de passageiros e cargas..... 4.000,00 .....9.700,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transportes de funcionários a serviço da administração........... 3.000,00
+3.1.3.1 - Passagens e transportes de funcionários a serviço da administração........... 3.000,00
 
-Diversos ....................................................................... 2.000,00 ........... 5.000,00
+3.1.3.15- Diversos ....................................................................... 2.000,00 ........... 5.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Serviços de caráter secreto e reservado .................4.500,00
+3.1.4.5 - Serviços de caráter secreto e reservado .................4.500,00
 
-\- Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas ........ 5.000,00 ............9.500,00
+3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas ........ 5.000,00 ............9.500,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
@@ -87,7 +87,7 @@ Diversos .......................................................................
 
 4.1.4.6 - Bibliotecas, filmotecas e discotecas................ 1.800,00
 
-Material e acessórios elétricos ........................ 1.400,00 ........ 4.150,00 TOTAL ...................................................................... 37.000,00
+4.1.4.18- Material e acessórios elétricos ........................ 1.400,00 ........ 4.150,00 TOTAL ...................................................................... 37.000,00
 
 **2.8 - REPRESENTAÇÃO DO GOVERNO DO ACRE EM MANAUS**
 
@@ -107,23 +107,23 @@ Material e acessórios elétricos ........................ 1.400,00 ........ 4.1
 
 21 - Auxílio para diferença de caixa ................ 1,00 ............... 3.108,80
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transportes de funcionários a serviço da administração... 600,00
+3.1.3.1 - Passagens e transportes de funcionários a serviço da administração... 600,00
 
 3.1.3.8 - Alimentação e hospedagem.......................................... 500,00
 
-Reparos, adaptação e conservação de bens móveis...... 1.000,00
+3.1.3.11- Reparos, adaptação e conservação de bens móveis...... 1.000,00
 
-Diversos ................................1.500,00 ...........3.600,00
+3.1.3.15- Diversos ................................1.500,00 ...........3.600,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos ............... 400,00 ........ 400,00
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
-\- Aparelhos eletrodomésticos ..... 300,00
+4.1.4.1 - Aparelhos eletrodomésticos ..... 300,00
 
 4.1.4.14 - Mobiliário para escritório,biblioteca e museu .... 500,00 ... 800,00... 7.908,80
 
@@ -131,7 +131,7 @@ Diversos ................................1.500,00 ...........3.600,00
 
 **6 - DEPARTAMENTO DE CULTURA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -171,21 +171,21 @@ TOTAL GERAL.....................................................................
 
 03 – Subsídios....................... 9.000,00 .......... 9.000,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expediente ............ 7.350,00 ......... 7.350,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.6 - Serviços de impressão e encadernação............... 10.000,00
 
-\- Alimentação e hospedagem.............................. 3.000,00
+3.1.3.8 - Alimentação e hospedagem.............................. 3.000,00
 
 3.1.3.13- Serviços de consultoria e assessoria adjudicados a terceiros .... 2.000,00 ...... 15.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-Diversos ........................... 1.500,00 ........... 1.500,00
+3.1.4.14- Diversos ........................... 1.500,00 ........... 1.500,00
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
@@ -205,11 +205,11 @@ Diversos ........................... 1.500,00 ........... 1.500,00
 
 02 - Vencimentos dos cargos de provimento em comissão...... 3.108,80 ....... 3.108,80
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.10 - Drogas, produtos químicos e farmacêutico........ 600,00 ......... 600,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.5 - Divulgação e publicidade de atos e atividades governamentais..... 300,00
 
@@ -231,7 +231,7 @@ Diversos ........................... 1.500,00 ........... 1.500,00
 
 **6 - DEPARTAMENTO DE CULTURA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -245,7 +245,7 @@ Diversos ........................... 1.500,00 ........... 1.500,00
 
 **3 - DEPARTAMENTO DE OBRAS**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
@@ -254,5 +254,3 @@ Diversos ........................... 1.500,00 ........... 1.500,00
 4.1.1.1 - Estudos e projetos......... 10.000,00............... 10.000,00
 
 TOTAL GERAL .............................................. 259.164,80
-
-SEITE \\\*Arabisch 4

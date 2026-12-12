@@ -50,5 +50,3 @@ ATIVIDADE 1.28 - Construção de Coletorias em Feijó, Tarauacá e Xapuri
 **ALBERTO BARBOSA DA COSTA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

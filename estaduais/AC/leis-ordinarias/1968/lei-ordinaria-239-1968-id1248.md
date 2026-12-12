@@ -39,7 +39,7 @@ baixado_em: 2026-10-13
 
 **04 - SECRETARIA PARA ASSUNTOS DE GABINETE**
 
-\- DESPESAS CORRESNTES
+3.0.0.0 - DESPESAS CORRESNTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -55,29 +55,29 @@ baixado_em: 2026-10-13
 
 **7 - DEPARTAMENTO DE SEGURANÇA PÚBLICA**
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da administração.... 1.000,00 ...1.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da administração.... 1.000,00 ...1.000,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
 4.1.3.4 - Armas 3.000,00
 
-Diversos 2.000,00 5.000,00
+4.1.3.21- Diversos 2.000,00 5.000,00
 
 **13 - SECRETARIA DE EDUCAÇÃO E CULTURA**
 
 **4.3** - **DIVISÃO DO ENSINO MÉDIO**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- OBRAS PÚBLICAS
+4.1.1.0 - OBRAS PÚBLICAS
 
 Para construção da Escola Técnica de Comércio Acreano.... 100.000,00... 100.000,00
 
@@ -101,7 +101,7 @@ TOTAL 50.000,00
 
 **2 - SERVIÇO DA ADMINISTRAÇÃO**
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.13 - Gêneros alimentícios 2.000,00 2.000,00
 
@@ -109,11 +109,11 @@ TOTAL 50.000,00
 
 **5 - DEPARTAMENTO DE JUSTIÇA E INTERIOR**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- ENCARGOS DIIVERSOS
+3.1.4.0 - ENCARGOS DIIVERSOS
 
 3.1.4.10 - Seleção e aperfeiçoamento de pessoal 1.200,00
 
@@ -121,7 +121,7 @@ TOTAL 50.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-Seleção e aperfeiçoamento de pessoal 1.000,00 2.200,00
+3.1.4.10- Seleção e aperfeiçoamento de pessoal 1.000,00 2.200,00
 
 **14 - SECRETARIA DE SAÚDE E SERVIÇO SOCIAL**
 
@@ -129,6 +129,6 @@ Seleção e aperfeiçoamento de pessoal 1.000,00 2.200,00
 
 3.1.2.0 - MATERIAL DE CONSUMO
 
-Gêneros alimentícios 800,00 800,00
+3.1.2.13- Gêneros alimentícios 800,00 800,00
 
 TOTAL GERAL 5.000,00

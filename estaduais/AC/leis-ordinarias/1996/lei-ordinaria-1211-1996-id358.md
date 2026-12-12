@@ -1910,5 +1910,3 @@ FONTE DE RECURSOS: RP - (03)
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

@@ -41,37 +41,37 @@ baixado_em: 2026-10-13
 
 **1 - SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 18 - Diárias CR$ 2.000,00 2.000,00
 
 **5 - DEPARTAMENTO DE JUSTIÇA, INTERIOR E SEGURANÇAS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 10 - Adicional por tempo de serviço 3.200,00 3.200,00
 
 **7 - DEPARTAMENTO DE SEGURANÇA PÚBLICA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 18 – Diárias 1.000,00 1.000,00
 
@@ -95,11 +95,11 @@ TOTAL............................. 19.000,00
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.3 - Luz, força motriz, telefone e gás; taxa d´água e lixo.................. 880,00
 
@@ -107,32 +107,30 @@ TOTAL............................. 19.000,00
 
 **4 - CONSELHO ESTADUAL DE TRÂNSITO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 16 - Gratificação pela participação em órgão de deliberação coletiva.... 4.320, 00 .......4.320,00
 
 **5 - DEPARTAMENTO DE JUSTIÇA, INTERIOR E SEGURANÇA**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.3.0 - EQUIPAMENTO E INSTALAÇÕES
 
-\- Automóveis, auto-caminhões e outros veículos de tração mecânica............... 11.000,00 11.000,00
+4.1.3.4 - Automóveis, auto-caminhões e outros veículos de tração mecânica............... 11.000,00 11.000,00
 
 **7 - DEPARTAMENTO DE SEGURANÇA PÚBLICA**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.3.0 - EQUIPAMENTO E INSTALAÇÕES
 
 4.1.4.0 - Embarcações ..................... 8.000,00 .......... 8.000,00
 
 TOTAL ...................................................... CR$ 25.200,00
-
-SEITE \\\*Arabisch 4

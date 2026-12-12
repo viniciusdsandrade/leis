@@ -70,5 +70,3 @@ baixado_em: 2026-10-13
 |  | III | 3 2 1 | 2.142,84 1.928,56 1.735,70 |
 | PROCURADOR DE ESTADO E | II | 3 2 1 | 1.562,13 1.405,92 1.265,33 |
 | DEFENSOR PÚBLICO | I | 3 2 1 | 1.138,79 1.024,92 922,42 |
-
-SEITE \\\*Arabisch 2

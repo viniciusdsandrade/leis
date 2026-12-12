@@ -57,31 +57,31 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **a)** Gabinete do Secretário, integrado por:
 
-Chefia do Gabinete;
+1\. Chefia do Gabinete;
 
-Assessoria Técnica;
+2\. Assessoria Técnica;
 
-Assessoria de Planejamento e Orçamento;
+3\. Assessoria de Planejamento e Orçamento;
 
-Assessoria de Tecnologia de Informática e Informação;
+4\. Assessoria de Tecnologia de Informática e Informação;
 
-Secretaria Administrativa;
+5\. Secretaria Administrativa;
 
 **III -** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças:
+a) Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2\. Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais;
+3\. Divisão de Serviços Gerais;
 
 **IV -** Órgãos de Execução:
 
 **a)** Coordenadoria de Desenvolvimento Científico e Tecnológico;
 
-Coordenadoria de Educação Superior e Ensino Profissionalizante.
+b) Coordenadoria de Educação Superior e Ensino Profissionalizante.
 
 **§ 1º** São vinculados à Secretaria de Estado de Ciência, Tecnologia e Educação Superior: UNCISAL, FAPEAL e FUNESA.
 

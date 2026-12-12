@@ -59,41 +59,41 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **I -** Órgão de Direção Superior:
 
-Gabinete do Secretário integrado por:
+a) Gabinete do Secretário integrado por:
 
-Secretário Adjunto;
+1\. Secretário Adjunto;
 
-Chefia do Gabinete;
+2\. Chefia do Gabinete;
 
-Assessoria Técnica;
+3\. Assessoria Técnica;
 
-Assessoria de Planejamento e Orçamento;
+4\. Assessoria de Planejamento e Orçamento;
 
-Assessoria de Tecnologia de Informática e Informação;
+5\. Assessoria de Tecnologia de Informática e Informação;
 
-Assessoria de Comunicação;
+6\. Assessoria de Comunicação;
 
-Secretaria Administrativa;
+7\. Secretaria Administrativa;
 
 **II -** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças:
+a) Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2\. Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais;
+3\. Divisão de Serviços Gerais;
 
 **III -** Órgãos de Execução:
 
 **a)** Diretoria de Desenvolvimento e Promoção;
 
-Diretoria de Recursos Minerais;
+b) Diretoria de Recursos Minerais;
 
-Diretoria de Oportunidades de Investimentos;
+c) Diretoria de Oportunidades de Investimentos;
 
-Junta Comercial do Estado de Alagoas.
+d) Junta Comercial do Estado de Alagoas.
 
 **Art. 4º** A Secretaria será dotada de 05 (cinco) programas estruturantes e 05 (cinco) projetos estratégicos, para a composição da rede matricial de planejamento, gestão e execução dos órgãos e entidades do Poder Executivo.
 

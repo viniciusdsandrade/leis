@@ -25,13 +25,13 @@ baixado_em: 2026-10-13
 
 **Parágrafo único.** Os animais objeto da doação autorizada neste artigo, têm a seguinte especificação:
 
-Raça - GIR
+a) Raça - GIR
 
 Cor - Chitado Vermelho
 
 n. – 21 (vinte e um)
 
-Raça - GIR
+b) Raça - GIR
 
 Cor - Chitado Vermelho
 

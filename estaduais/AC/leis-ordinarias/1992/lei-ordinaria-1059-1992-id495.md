@@ -92,5 +92,3 @@ baixado_em: 2026-10-13
 | - Secretário de Estado - Chefe do Gabinete Civil - Chefe do Gabinete Militar - Assessor-Chefe de Comunicação - Procurador Geral do Estado - Procurador Geral da Justiça - Comandante Geral da PMAC - Comandante Geral do Corpo de Bombeiros | VENCIMENTO REPRESENTAÇÃO | 6.368.544,00 8.279.107,20 |
 
 **OBS:** O valor correspondente à diferença individual fixa e irreajustável, é de Cr$ 7.323.825,80
-
-SEITE \\\*Arabisch 3

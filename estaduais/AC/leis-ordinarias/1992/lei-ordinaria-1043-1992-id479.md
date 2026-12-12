@@ -40,5 +40,3 @@ baixado_em: 2026-10-13
 **ILSON ALVES RIBEIRO**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 2

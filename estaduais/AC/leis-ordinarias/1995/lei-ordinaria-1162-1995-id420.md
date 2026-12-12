@@ -622,5 +622,3 @@ Em R$ 1.000,00
 | Governo Federal | Governo Estadual | Outras Fontes | Total | Governo Federal | Governo Estadual | Outras Fontes | Total |  |  |
 | 19. Construção de Unidades Habitacionais. 20. Implantação de Lotes urbanizados. 21. Implantação de infra-estrutura social nos Conjuntos Habitacionais. 22. Reestruturação e modernização do sistema de comunicação social do Estado. 23. Construção, ampliação reforma e aquisição de equipamentos para o Projeto de reintegração do menor carente. 24. Construção, amplia-ção e reforma de infra-estrutura social | 68.160 8.149 2.880 2.650 616 120 | 900 - 400 - 407 28 | 226 49 225 - 88 12 | 13.050 900 - - - - | 14.176 949 625 - 495 40 | 30.000 700 200 - 24 56 | 6.284 4.000 2.055 2.650 97 24 | 17.700 2.500 - - - - | 53.984 7.200 2.255 2.650 121 80 |
 | TOTAL | 331.863 | 13.987 | 27.932 | 45.114 | 877.033 | 85.451 | 98.215 | 61.165 | 244.830 |
-
-SEITE \\\*Arabisch 32

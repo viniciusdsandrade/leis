@@ -211,35 +211,35 @@ Texto anterior: “*Secretaria de Estado da Agricultura, Abastecimento e Pesca�
 
 Gabinete do Secretário, integrado por:
 
-Chefia de Gabinete;
+a) Chefia de Gabinete;
 
-Assessoria de Planejamento e Orçamento;
+b) Assessoria de Planejamento e Orçamento;
 
-Assessoria Técnica;
+c) Assessoria Técnica;
 
-Assessoria de Tecnologia de Informática e Informação;
+d) Assessoria de Tecnologia de Informática e Informação;
 
-Secretaria Administrativa.
+e) Secretaria Administrativa.
 
 **II** – Órgãos de Apoio Administrativo:
 
 Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+a) Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+b) Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais.
+c) Divisão de Serviços Gerais.
 
 **III** – Órgãos de execução:
 
-Diretorias e Coordenadorias;
+a) Diretorias e Coordenadorias;
 
-Gerências Executivas;
+b) Gerências Executivas;
 
-Gerências de Programas;
+c) Gerências de Programas;
 
-Gerências de Projetos.
+d) Gerências de Projetos.
 
 **§ 1º** Deverá ser adotado, preferencialmente, o modelo de administração matricial para a adequação ao sistema de planejamento e gestão, através de redes constituídas por programas e projetos estratégicos.
 

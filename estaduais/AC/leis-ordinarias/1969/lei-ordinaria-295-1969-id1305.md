@@ -120,5 +120,3 @@ TOTAL GERAL............................................................... 5.359
 02 - Vencimentos de cargos de provimento em Comissão..... 5.359,20 ..... 5.359,20
 
 TOTAL GERAL................. 26.436,00
-
-SEITE \\\*Arabisch 3

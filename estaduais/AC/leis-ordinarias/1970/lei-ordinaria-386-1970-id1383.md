@@ -170,5 +170,3 @@ c) Idem, idem em Vila Japiim............................. 60.000,00
 03 - Para a construção do Hospital Psicopatas em Rio Branco ......... 25.000,00
 
 TOTAL GERAL............................................................................ 291.870,00
-
-SEITE \\\*Arabisch 4

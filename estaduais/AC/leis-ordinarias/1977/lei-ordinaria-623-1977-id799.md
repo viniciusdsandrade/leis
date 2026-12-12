@@ -46,5 +46,3 @@ ao Sul - Avenida Nações Unidas;
 ao Leste - Rua Afonso Amoedo; e
 
 ao Oeste - Área pertencente à COHAB-ACRE.
-
-SEITE \\\*Arabisch 2

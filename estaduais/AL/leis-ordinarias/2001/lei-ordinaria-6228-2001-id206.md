@@ -75,9 +75,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **IV -** Quadro Complementar de Oficiais Bombeiros Militares (QCOBM):
 
-Major 01
+a) Major 01
 
-Capitão 03
+b) Capitão 03
 
 **c)** Primeiro Tenente 04
 
@@ -97,11 +97,11 @@ Capitão 03
 
 **VI -** Quadro de Oficiais Bombeiros Militares Capelães (QOBM/C):
 
-Católico
+a) Católico
 
 1\. Segundo Tenente 01
 
-Evangélico
+b) Evangélico
 
 1\. Segundo Tenente 01
 

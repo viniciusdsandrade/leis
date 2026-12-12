@@ -75,15 +75,15 @@ baixado_em: 2026-10-13
 
 **Art. 6º** Os cargos efetivos do IMAC estão escalonados em cinco grupos, na forma a seguir elencada:
 
-Grupo Básico I;
+I - Grupo Básico I;
 
-Grupo Básico II;
+II - Grupo Básico II;
 
-Grupo Médio;
+III - Grupo Médio;
 
-Grupo Tecnólogo; e
+IV - Grupo Tecnólogo; e
 
-Grupo Superior.
+V - Grupo Superior.
 
 #### CAPÍTULO II — DO VENCIMENTO E DA REMUNERAÇÃO
 
@@ -175,27 +175,21 @@ Grupo Superior.
 
 ## ANEXO I — DOS CARGOS: QUANTIDADE E DENOMINAÇÃO
 
-| **GRUPO OCUPACIONAL** | **QUANTIDADE** | **NOMENCLATURA** |
-| --- | --- | --- |
-| **BÁSICO I** | 12 12 4 | VIGIA SERVENTE AUX. OP. SERV. DIVERSOS |
-| **BÁSICO II** | 12 1 4 3 | MOTORISTA DESENHISTA PROJETISTA BARQUEIRO MATEIRO |
-| **GRUPO MÉDIO** | 3 12 3 14 1 2 5 | TÉCNICO EM CONTABILIDADE ASSISTENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO FISCAL II SECRETÁRIA TELEFONISTA DIGITADOR |
-| **GRUPO TECNÓLOGO** | 5 | TECNÓLOGO |
-| **NÍVEL SUPERIOR** | 4 4 1 8 8 3 20 5 3 4 1 10 8 4 2 2 4 2 3 2 3 2 | PROCURADOR JURÍDICO ENGENHEIRO CIVIL ENGENHEIRO AGRÍCOLA ENGENHEIRO AGRÔNOMO ENGENHEIRO FLORESTAL ENGENHEIRO SANITARISTA AGENTE AMBIENTAL GESTOR AMBIENTAL SECRETÁRIO EXECUTIVO CIENTISTA SOCIAL BIBLIOTECONOMISTA BIÓLOGO GEÓGRAFO ECONOMISTA ADMINISTRADOR HISTORIADOR PEDADOGO GEÓLOGO TÉCNICO EM INFORMÁTICA TÉCNICO EM COMUNICAÇÃO TÉCNICO EM GEOPROCESSAMENTO CONTADOR |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRUPO OCUPACIONAL</strong></p>       </td>       <td>         <p><strong>QUANTIDADE</strong></p>       </td>       <td>         <p><strong>NOMENCLATURA</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>BÁSICO I</strong></p>         <p><br></p>       </td>       <td>         <p>12</p>         <p>12</p>         <p>4</p>       </td>       <td>         <p>VIGIA</p>         <p>SERVENTE</p>         <p>AUX. OP. SERV. DIVERSOS</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><strong>BÁSICO II</strong></p>       </td>       <td>         <p>12</p>         <p>1</p>         <p>4</p>         <p>3</p>       </td>       <td>         <p>MOTORISTA</p>         <p>DESENHISTA PROJETISTA</p>         <p>BARQUEIRO</p>         <p>MATEIRO</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>GRUPO MÉDIO</strong></p>       </td>       <td>         <p>3</p>         <p>12</p>         <p>3</p>         <p>14</p>         <p>1</p>         <p>2</p>         <p>5</p>       </td>       <td>         <p>TÉCNICO EM CONTABILIDADE</p>         <p>ASSISTENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>FISCAL II</p>         <p>SECRETÁRIA</p>         <p>TELEFONISTA</p>         <p>DIGITADOR</p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>GRUPO TECNÓLOGO</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>5</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>TECNÓLOGO</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><br></p>         <p><strong>NÍVEL SUPERIOR</strong></p>       </td>       <td>         <p>4</p>         <p>4</p>         <p>1</p>         <p>8</p>         <p>8</p>         <p>3</p>         <p>20</p>         <p>5</p>         <p>3</p>         <p>4</p>         <p>1</p>         <p>10</p>         <p>8</p>         <p>4</p>         <p>2</p>         <p>2</p>         <p>4</p>         <p>2</p>         <p>3</p>         <p>2</p>         <p>3</p>         <p>2</p>       </td>       <td>         <p>PROCURADOR JURÍDICO</p>         <p>ENGENHEIRO CIVIL</p>         <p>ENGENHEIRO AGRÍCOLA</p>         <p>ENGENHEIRO AGRÔNOMO</p>         <p>ENGENHEIRO FLORESTAL</p>         <p>ENGENHEIRO SANITARISTA</p>         <p>AGENTE AMBIENTAL</p>         <p>GESTOR AMBIENTAL</p>         <p>SECRETÁRIO EXECUTIVO</p>         <p>CIENTISTA SOCIAL</p>         <p>BIBLIOTECONOMISTA</p>         <p>BIÓLOGO</p>         <p>GEÓGRAFO</p>         <p>ECONOMISTA</p>         <p>ADMINISTRADOR</p>         <p>HISTORIADOR</p>         <p>PEDADOGO</p>         <p>GEÓLOGO</p>         <p>TÉCNICO EM INFORMÁTICA</p>         <p>TÉCNICO EM COMUNICAÇÃO</p>         <p>TÉCNICO EM GEOPROCESSAMENTO</p>         <p>CONTADOR</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — Tabela de Vencimentos
 
-**NÍVEISMESESBÁSICO I**
+**NÍVEIS | MESES | BÁSICO I**
 
-**Vencimento R$BÁSICO II**
+**Vencimento R$ | BÁSICO II**
 
-**Vencimento R$MÉDIO**
+**Vencimento R$** | **MÉDIO**
 
-**Vencimento R$TECNÓLOGO**
+**Vencimento R$ | TECNÓLOGO**
 
-**Vencimento R$SUPERIOR**
+**Vencimento R$ | SUPERIOR**
 
-**Vencimento R$**21
+**Vencimento R$** | | 21
 
 360
 
@@ -491,18 +485,8 @@ Grupo Superior.
 
 ## ANEXO III — Titulação
 
-| **GRUPO BÁSICO I** **MÁXIMO 15%** | 1º Grau – cinco por cento do vencimento básico Somatória de cursos totalizando 60 horas – cinco por cento do vencimento básico Curso profissionalizante – dez por cento do vencimento básico |
-| --- | --- |
-| **GRUPO BÁSICO II** **MÁXIMO 15%** | 2º Grau – cinco por cento do vencimento básico Somatória de cursos totalizando 80 horas – cinco por cento do vencimento básico Curso profissionalizante – dez por cento do vencimento básico |
-| **GRUPO MÉDIO** **MÁXIMO 20%** | 3º Grau – vinte por cento do vencimento básico Somatória de cursos totalizando 100 horas – cinco por cento do vencimento básico Por Curso de 80 horas – cinco por cento do vencimento básico |
-| **GRUPO TÉCNOLOGO** **MÁXIMO 20%** | Somatória de cursos totalizando 150 horas – cinco por cento do vencimento básico Especialização – sete e meio por cento do vencimento básico Mestrado – dez por cento do vencimento básico Doutorado – quinze por cento do vencimento básico |
-| **GRUPO NÍVEL SUPERIOR** **MÁXIMO 20%** | Somatória de cursos totalizando 150 horas – cinco por cento do vencimento básico Especialização – sete e meio por cento do vencimento básico Mestrado – dez por cento do vencimento básico Doutorado – quinze por cento do vencimento básico |
+<table> <tbody> <tr> <td>   <p><br></p>   <p><strong>GRUPO BÁSICO I</strong></p>   <p><strong>MÁXIMO 15%</strong></p> </td> <td>   <p>• 1º Grau – cinco por cento do vencimento básico</p>   <p>• Somatória de cursos totalizando 60 horas – cinco por cento do vencimento básico</p>   <p>• Curso profissionalizante – dez por cento do vencimento básico</p> </td> </tr> <tr> <td>   <p><br></p>   <p><strong>GRUPO BÁSICO II</strong></p>   <p><strong>MÁXIMO 15%</strong></p> </td> <td>   <p>• 2º Grau – cinco por cento do vencimento básico</p>   <p>• Somatória de cursos totalizando 80 horas – cinco por cento do vencimento básico</p>   <p>• Curso profissionalizante – dez por cento do vencimento básico</p> </td> </tr> <tr> <td>   <p><br></p>   <p><strong>GRUPO MÉDIO</strong></p>   <p><strong>MÁXIMO 20%</strong></p> </td> <td>   <p>• 3º Grau – vinte por cento do vencimento básico</p>   <p>• Somatória de cursos totalizando 100 horas – cinco por cento do vencimento básico</p>   <p>• Por  Curso de 80 horas – cinco por cento do vencimento básico</p> </td> </tr> <tr> <td>   <p><br></p>   <p><strong>GRUPO TÉCNOLOGO</strong></p>   <p><strong>MÁXIMO 20%</strong></p> </td> <td>   <p>• Somatória de cursos totalizando 150 horas – cinco por cento do vencimento básico</p>   <p>• Especialização – sete e meio por cento do vencimento básico</p>   <p>• Mestrado – dez por cento do vencimento básico</p>   <p>• Doutorado – quinze por cento do vencimento básico</p> </td> </tr> <tr> <td>   <p><br></p>   <p><strong>GRUPO NÍVEL SUPERIOR</strong></p>   <p><strong>MÁXIMO 20%</strong></p> </td> <td>   <p>• Somatória de cursos totalizando 150 horas – cinco por cento do vencimento básico</p>   <p>• Especialização – sete e meio por cento do vencimento básico</p>   <p>• Mestrado – dez por cento do vencimento básico</p>   <p>• Doutorado – quinze por cento do vencimento básico</p> </td> </tr> </tbody> </table>
 
 ## ANEXO IV — Gratificação de Atividade Ambiental
 
-| **Níveis** | **Remuneração** | **Funções** |
-| --- | --- | --- |
-| Nível I | R$ 300,00 | Níveo Básico (Motorista, Barqueiro e Mateiro) |
-| Nível II | R$ 400,00 | Técnico de Nível Médio (Fiscal II) |
-| Nível III | R$ 500,00 | Tecnólogo |
-| Nível IV | R$ 600,00 | Técnicos de Nível Superior |
+<table> <tbody> <tr> <td>   <p><strong>Níveis</strong></p> </td> <td>   <p><strong>Remuneração</strong></p> </td> <td>   <p><strong>Funções</strong></p> </td> </tr> <tr> <td>   <p>Nível I</p> </td> <td>   <p>R$ 300,00</p> </td> <td>   <p>Níveo Básico (Motorista, Barqueiro e Mateiro)</p> </td> </tr> <tr> <td>   <p>Nível II</p> </td> <td>   <p>R$ 400,00</p> </td> <td>   <p>Técnico de Nível Médio (Fiscal II)</p> </td> </tr> <tr> <td>   <p>Nível III</p> </td> <td>   <p>R$ 500,00</p> </td> <td>   <p>Tecnólogo</p> </td> </tr> <tr> <td>   <p>Nível IV</p> </td> <td>   <p>R$ 600,00</p> </td> <td>   <p>Técnicos de Nível Superior</p> </td> </tr> </tbody> </table>

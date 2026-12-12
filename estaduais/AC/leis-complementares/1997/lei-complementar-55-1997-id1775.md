@@ -45,7 +45,7 @@ baixado_em: 2026-10-13
 
 **III -** a entrada no território do Estado do Acre, proveniente de outra unidade federada de:
 
-mercadoria sujeita ao regime de pagamento antecipado do imposto;
+a) mercadoria sujeita ao regime de pagamento antecipado do imposto;
 
 **b)** bens ou serviços adquiridos por contribuinte do imposto, destinados a uso, consumo ou ativo permanente;
 
@@ -245,9 +245,9 @@ mercadoria sujeita ao regime de pagamento antecipado do imposto;
 
 **1)** sujeita ao regime de pagamento antecipado do imposto, ressalvando o disposto no inciso VII;
 
-a ser comercializada sem destinatário certo;
+2) a ser comercializada sem destinatário certo;
 
-destinada a estabelecimento em situação cadastral irregular;
+3) destinada a estabelecimento em situação cadastral irregular;
 
 **b)** de energia elétrica e de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando não destinados à comercialização ou à industrialização, o valor da operação de que decorreu a entrada, observado o inciso I do art. 8º;
 
@@ -255,9 +255,9 @@ destinada a estabelecimento em situação cadastral irregular;
 
 **X –** o valor da mercadoria, acrescido do percentual de margem de lucro fixado em razão do produto ou da atividade, nos termos do regulamento, quando:
 
-da constatação da existência de estabelecimento em situação cadastral irregular; e
+a) da constatação da existência de estabelecimento em situação cadastral irregular; e
 
-do encerramento de atividade.
+b) do encerramento de atividade.
 
 **§ 1º** O valor fixado pela autoridade aduaneira para a base de cálculo do imposto de importação, nos termos da lei aplicável, substituirá o valor declarado do documento de importação.
 
@@ -283,9 +283,9 @@ do encerramento de atividade.
 
 **II -** o valor correspondente a:
 
-seguros, juros e demais importâncias recebidas ou debitadas, bem como descontos concedidos sob condição, assim entendidos os que estiverem subordinados a eventos futuros e incertos; e
+a) seguros, juros e demais importâncias recebidas ou debitadas, bem como descontos concedidos sob condição, assim entendidos os que estiverem subordinados a eventos futuros e incertos; e
 
-frete, quando o transporte, inclusive o realizado dentro do Estado do Acre, for efetuado pelo próprio remetente ou por sua conta e ordem, e seja cobrado em separado.
+b) frete, quando o transporte, inclusive o realizado dentro do Estado do Acre, for efetuado pelo próprio remetente ou por sua conta e ordem, e seja cobrado em separado.
 
 **Art. 9º** Não integra a base de cálculo do imposto sobre produtos industrializados quando a operação realizada entre contribuintes e relativa a produtos destinados a industrialização ou comercialização configurem fato gerador de ambos os impostos.
 
@@ -353,29 +353,29 @@ frete, quando o transporte, inclusive o realizado dentro do Estado do Acre, for 
 
 **III –** nas operações e prestações internas, vinte e cinco por cento, para:
 
-armas e munição, exceto espingardas, chumbo, pólvoras, espoletas e cartucho;
+1) armas e munição, exceto espingardas, chumbo, pólvoras, espoletas e cartucho;
 
-embarcações de esporte e recreação;
+2) embarcações de esporte e recreação;
 
-perfumes, jóias, cigarros, fumos e seus derivados;
+3) perfumes, jóias, cigarros, fumos e seus derivados;
 
-automóveis importados;
+4) automóveis importados;
 
-motocicletas acima de 250 cilindradas;
+5) motocicletas acima de 250 cilindradas;
 
-bebidas alcoólicas, exceto cerveja, chope e aguardente de cana; e
+6) bebidas alcoólicas, exceto cerveja, chope e aguardente de cana; e
 
-combustíveis, exceto gás liquefeito de petróleo para uso doméstico e óleo diesel destinado a geração em usinas geradoras de energia elétrica, concessionárias de serviços públicos;
+7) combustíveis, exceto gás liquefeito de petróleo para uso doméstico e óleo diesel destinado a geração em usinas geradoras de energia elétrica, concessionárias de serviços públicos;
 
 **IV -** nas operações de exportações e prestações de serviços de comunicações ao exterior -13% (treze por cento);
 
 **V -** as operações e prestações internas de distribuição de energia elétrica obedecerão à seguinte tabela:
 
-o consumo mensal de 50 KWH será isento;
+a) o consumo mensal de 50 KWH será isento;
 
-de 50 KWH até 100, doze por cento; e
+b) de 50 KWH até 100, doze por cento; e
 
-acima de 100 KWH, dezessete por cento.
+c) acima de 100 KWH, dezessete por cento.
 
 **Parágrafo único.** A alíquota interna será, também, aplicada quando:
 
@@ -397,55 +397,55 @@ acima de 100 KWH, dezessete por cento.
 
 **I –** em se tratando de mercadoria ou bem:
 
-o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;
+a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;
 
-onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser o regulamento;
+b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser o regulamento;
 
-o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria de produção nacional e que por ele não tenha transitado;
+c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria de produção nacional e que por ele não tenha transitado;
 
-importado do exterior ainda que se destine ao uso, consumo ou ativo permanente:
+d) importado do exterior ainda que se destine ao uso, consumo ou ativo permanente:
 
-o do estabelecimento onde ocorrer a entrada física no Estado do Acre, no caso de importação própria ou cuja mercadoria ou bem não transitar pelo estabelecimento importador estabelecido em outra unidade federada;
+1) o do estabelecimento onde ocorrer a entrada física no Estado do Acre, no caso de importação própria ou cuja mercadoria ou bem não transitar pelo estabelecimento importador estabelecido em outra unidade federada;
 
-o do domicílio, no Estado do Acre, do adquirente, quando este não for estabelecido;
+2) o do domicílio, no Estado do Acre, do adquirente, quando este não for estabelecido;
 
-aquele onde seja realizada a licitação pública, no caso de aquisição de mercadoria importada do exterior, apreendida ou abandonada;
+e) aquele onde seja realizada a licitação pública, no caso de aquisição de mercadoria importada do exterior, apreendida ou abandonada;
 
-o do estabelecimento adquirente, quando proveniente de outra unidade federada, de:
+f) o do estabelecimento adquirente, quando proveniente de outra unidade federada, de:
 
-mercadoria sujeita ao regime de pagamento antecipado do imposto, ressalvado o disposto no inciso V;
+1) mercadoria sujeita ao regime de pagamento antecipado do imposto, ressalvado o disposto no inciso V;
 
-bens adquiridos por contribuinte do imposto, destinados a uso, consumo ou ativo permanente;
+2) bens adquiridos por contribuinte do imposto, destinados a uso, consumo ou ativo permanente;
 
-energia elétrica e de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando não destinados à comercialização ou à industrialização;
+3) energia elétrica e de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando não destinados à comercialização ou à industrialização;
 
-mercadoria destinada a estabelecimento em situação cadastral em situação irregular;
+4) mercadoria destinada a estabelecimento em situação cadastral em situação irregular;
 
-o do estabelecimento alienante, inclusive na hipótese do inciso III do art. 23, relativamente à mercadoria a ser comercializada, sem destinatário certo, proveniente de outra unidade federada;
+g) o do estabelecimento alienante, inclusive na hipótese do inciso III do art. 23, relativamente à mercadoria a ser comercializada, sem destinatário certo, proveniente de outra unidade federada;
 
-o da extração do ouro, quando não definido em lei como ativo financeiro ou instrumento cambial;
+h) o da extração do ouro, quando não definido em lei como ativo financeiro ou instrumento cambial;
 
-o do desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos;
+i) o do desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos;
 
-o do estabelecimento em situação cadastral irregular, em relação ao estoque de mercadoria nele encontrada:
+j) o do estabelecimento em situação cadastral irregular, em relação ao estoque de mercadoria nele encontrada:
 
 **l)** o do estabelecimento do remetente, na hipótese de operação interna destinada à comercialização sem destinatário certo;
 
 **II –** em se tratando de prestação de serviço de transporte:
 
-onde tenha início a prestação, observando o disposto no § 2º;
+a) onde tenha início a prestação, observando o disposto no § 2º;
 
-onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser o regulamento; e
+b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser o regulamento; e
 
-o do estabelecimento destinatário, na hipótese de utilização, por contribuinte do imposto, de serviço cuja prestação se tenha iniciado em outra unidade federada e não esteja vinculada à operação ou prestação subseqüente.
+c) o do estabelecimento destinatário, na hipótese de utilização, por contribuinte do imposto, de serviço cuja prestação se tenha iniciado em outra unidade federada e não esteja vinculada à operação ou prestação subseqüente.
 
 **III -** em se tratando de prestação onerosa de serviço de comunicação:
 
-o da prestação do serviço de comunicação, por qualquer meio, inclusive de radiodifusão sonora e de sons e imagens, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção de serviço de comunicação de qualquer natureza;
+a) o da prestação do serviço de comunicação, por qualquer meio, inclusive de radiodifusão sonora e de sons e imagens, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção de serviço de comunicação de qualquer natureza;
 
-o do estabelecimento destinatário, na hipótese de utilização por contribuinte do imposto, de serviço cuja prestação se tenha iniciado em outra unidade federada e não esteja vinculada a operação ou prestação subseqüente; e
+b) o do estabelecimento destinatário, na hipótese de utilização por contribuinte do imposto, de serviço cuja prestação se tenha iniciado em outra unidade federada e não esteja vinculada a operação ou prestação subseqüente; e
 
-onde seja cobrado o serviço, nos demais casos.
+c) onde seja cobrado o serviço, nos demais casos.
 
 **IV -** em se tratando de serviços prestados ou iniciados no exterior, o do estabelecimento ou, na falta deste, o do domicílio do destinatário;
 
@@ -491,8 +491,7 @@ onde seja cobrado o serviço, nos demais casos.
 
 **IV -** respondem pelo crédito tributário todos os estabelecimentos do mesmo titular.
 
-##### Seção III 
-Da Responsabilidade
+##### Seção III Da Responsabilidade
 
 ###### Subseção I — Da Substituição Tributária
 
@@ -568,19 +567,19 @@ Da Responsabilidade
 
 **III -** aos transportadores, depositários e demais encarregados da guarda ou comercialização de bens ou mercadorias, ainda que estabelecidos em outra unidade federada:
 
-na sua saída ou transmissão de propriedade, quando depositados por contribuinte do Estado do Acre;
+a) na sua saída ou transmissão de propriedade, quando depositados por contribuinte do Estado do Acre;
 
-na sua entrega, quando importados do exterior, sem autorização prevista no § 6º do art. 5º;
+b) na sua entrega, quando importados do exterior, sem autorização prevista no § 6º do art. 5º;
 
-no seu recebimento para depósito, sem documentação fiscal ou com documentação fiscal inidônea;
+c) no seu recebimento para depósito, sem documentação fiscal ou com documentação fiscal inidônea;
 
-na sua entrega a destinatário não designado no território do Estado do Acre, quando proveniente de qualquer unidade federada;
+d) na sua entrega a destinatário não designado no território do Estado do Acre, quando proveniente de qualquer unidade federada;
 
-na sua comercialização, no território do Estado do Acre, durante o transporte;
+e) na sua comercialização, no território do Estado do Acre, durante o transporte;
 
-na sua aceitação para despacho ou no seu transporte, sem documentação fiscal ou acompanhadas de documento fiscal inidôneo; e
+f) na sua aceitação para despacho ou no seu transporte, sem documentação fiscal ou acompanhadas de documento fiscal inidôneo; e
 
-na sua entrega em local ou para destinatário diverso do indicado na documentação fiscal.
+g) na sua entrega em local ou para destinatário diverso do indicado na documentação fiscal.
 
 **IV –** os endossatários de títulos representativos de mercadorias;
 
@@ -602,7 +601,7 @@ na sua entrega em local ou para destinatário diverso do indicado na documentaç
 
 **XIII -** o estabelecimento gráfico que imprimir documentos fiscais, se o débito do imposto tiver origem nos mencionados documentos, quando não houver:
 
-o prévio credenciamento do referido estabelecimento; e
+a) o prévio credenciamento do referido estabelecimento; e
 
 **b)** a prévia autorização fazendária para a impressão.
 
@@ -620,9 +619,9 @@ o prévio credenciamento do referido estabelecimento; e
 
 **I -** quando a operação ou prestação;
 
-for realizada sem a emissão de documentação fiscal; e
+a) for realizada sem a emissão de documentação fiscal; e
 
-quando se comprovar que o valor constante do documento foi inferior ao real.
+b) quando se comprovar que o valor constante do documento foi inferior ao real.
 
 **II -** em outras situações previstas no regulamento.
 
@@ -730,11 +729,11 @@ quando se comprovar que o valor constante do documento foi inferior ao real.
 
 **I -** determinar que o montante do imposto seja apurado:
 
-por mercadoria ou serviço, dentro de determinado período;
+a) por mercadoria ou serviço, dentro de determinado período;
 
-por mercadoria ou serviço à vista de cada operação ou prestação; e
+b) por mercadoria ou serviço à vista de cada operação ou prestação; e
 
-em função do porte ou da atividade do estabelecimento, por estimativa fixa ou variável, calculado em relação a cada contribuinte, observados, no que couber, os critérios do § 4º do art. 6º e do art. 14, e seja pago em parcelas periódicas, assegurado ao sujeito passivo o direito de impugnar o lançamento e instaurar o processo contencioso.
+c) em função do porte ou da atividade do estabelecimento, por estimativa fixa ou variável, calculado em relação a cada contribuinte, observados, no que couber, os critérios do § 4º do art. 6º e do art. 14, e seja pago em parcelas periódicas, assegurado ao sujeito passivo o direito de impugnar o lançamento e instaurar o processo contencioso.
 
 **II -** facultar ao contribuinte a opção pelo abatimento de percentagem fixa a título de montante do imposto cobrado nas operações e prestações anteriores.
 
@@ -920,15 +919,15 @@ em função do porte ou da atividade do estabelecimento, por estimativa fixa ou 
 
 **II -** de setenta e cinco por cento do valor do imposto devido:
 
-quando este não tenha sido registrado em livro próprio;
+a) quando este não tenha sido registrado em livro próprio;
 
-por contribuinte dispensado de escrituração fiscal;
+b) por contribuinte dispensado de escrituração fiscal;
 
-por contribuinte substituto, quando o imposto não tenha sido registrado em livro próprio;
+c) por contribuinte substituto, quando o imposto não tenha sido registrado em livro próprio;
 
-relativamente às mercadorias destinadas a terceiros sob condição de retorno, após vencimento do prazo para este fim fixado; e
+d) relativamente às mercadorias destinadas a terceiros sob condição de retorno, após vencimento do prazo para este fim fixado; e
 
-em virtude de qualquer irregularidade que implique na falta de pagamento do imposto, que não haja previsão específica quanto à penalidade.
+e) em virtude de qualquer irregularidade que implique na falta de pagamento do imposto, que não haja previsão específica quanto à penalidade.
 
 **III -** de cem por cento do valor do imposto:
 
@@ -938,73 +937,73 @@ em virtude de qualquer irregularidade que implique na falta de pagamento do impo
 
 **2 -** por contribuintes substitutos quando não registrados em livro próprio;
 
-pela entrega, remessa, posse, transporte, recebimento, estocagem ou depósito de mercadorias em situação fiscal irregular ou, ainda, pela prestação ou utilização de serviços na mesma condição, não obstante o imposto devido tenha sido recolhido por antecipação do fato gerador ou que não estejam sujeitas ao recolhimento do imposto;
+a) pela entrega, remessa, posse, transporte, recebimento, estocagem ou depósito de mercadorias em situação fiscal irregular ou, ainda, pela prestação ou utilização de serviços na mesma condição, não obstante o imposto devido tenha sido recolhido por antecipação do fato gerador ou que não estejam sujeitas ao recolhimento do imposto;
 
-pelo desvio em trânsito das mercadorias ou a sua entrega a destinatário diverso do indicado no documento fiscal;
+b) pelo desvio em trânsito das mercadorias ou a sua entrega a destinatário diverso do indicado no documento fiscal;
 
-pela entrega ou remessa de mercadorias depositadas por terceiros a pessoa ou a estabelecimento que não o depositante, sem o recolhimento do imposto devido;
+c) pela entrega ou remessa de mercadorias depositadas por terceiros a pessoa ou a estabelecimento que não o depositante, sem o recolhimento do imposto devido;
 
-pelo aproveitamento indevido do crédito do imposto destacado em documento fiscal;
+d) pelo aproveitamento indevido do crédito do imposto destacado em documento fiscal;
 
-pela emissão de documento fiscal com valor inferior ao que for realmente atribuído a operação ou que contenha declaração falsa quanto à origem ou destino das mercadorias ou serviços;
+e) pela emissão de documento fiscal com valor inferior ao que for realmente atribuído a operação ou que contenha declaração falsa quanto à origem ou destino das mercadorias ou serviços;
 
-pela emissão do documento fiscal como se referindo a operação ou prestação interestadual, quando na realidade não o é;
+f) pela emissão do documento fiscal como se referindo a operação ou prestação interestadual, quando na realidade não o é;
 
-pela emissão do documento fiscal que contenha valor divergente nas demais vias em relação àquela que se destina a escrituração fiscal;
+g) pela emissão do documento fiscal que contenha valor divergente nas demais vias em relação àquela que se destina a escrituração fiscal;
 
-pelo registro e operação como não sendo tributada pelo imposto, quando na realidade o é;
+h) pelo registro e operação como não sendo tributada pelo imposto, quando na realidade o é;
 
-pelo fornecimento de declaração falsa, ainda que o imposto esteja sujeito à substituição tributária;
+i) pelo fornecimento de declaração falsa, ainda que o imposto esteja sujeito à substituição tributária;
 
 **l)** pela emissão de documento fiscal não correspondente a uma efetiva operação ou prestação;
 
 **m)** pela adulteração, vício ou falsificação de livros ou documentos fiscais ou sua utilização com o propósito de obtenção de vantagens ilícitas, ainda que em proveito de terceiros;
 
-pela emissão de documento fiscal para acobertar operação ou prestação em que se consigne valor, quantidade, qualidade, espécie e origem ou destino diferentes nas suas respectivas vias;
+n) pela emissão de documento fiscal para acobertar operação ou prestação em que se consigne valor, quantidade, qualidade, espécie e origem ou destino diferentes nas suas respectivas vias;
 
-pela falta de registro de aquisição de mercadorias ou serviços, ainda que aquelas não tenham transitado pelo estabelecimento do adquirente;
+o) pela falta de registro de aquisição de mercadorias ou serviços, ainda que aquelas não tenham transitado pelo estabelecimento do adquirente;
 
-pela omissão do imposto devido em função da super ou sub avaliação de mercadorias inventariadas em estoque; e
+p) pela omissão do imposto devido em função da super ou sub avaliação de mercadorias inventariadas em estoque; e
 
-pela não emissão de documento fiscal correspondente a cada operação ou prestação, ainda que tenha sido efetuado o recolhimento do imposto devido.
+q) pela não emissão de documento fiscal correspondente a cada operação ou prestação, ainda que tenha sido efetuado o recolhimento do imposto devido.
 
 **§ 1º** Considerando-se mercadorias ou serviços adquiridos sem documentação fiscal aqueles cuja circulação posterior estejam desacompanhados dos documentos correspondentes.
 
 **IV -** de vinte Unidades Padrão Fiscal do Estado do Acre – UPF-AC:
 
-por mês ou fração deste, pela utilização irregular de livros fiscais ou sua utilização sem o visto da repartição fiscal;
+a) por mês ou fração deste, pela utilização irregular de livros fiscais ou sua utilização sem o visto da repartição fiscal;
 
-pela escrituração de livros fiscais com atraso superior ao permitido no regulamento;
+b) pela escrituração de livros fiscais com atraso superior ao permitido no regulamento;
 
-pela não escrituração de documentos fiscais relativos à saída de mercadorias ou prestação de serviços realizados, ainda que não tributados pelo imposto; e
+c) pela não escrituração de documentos fiscais relativos à saída de mercadorias ou prestação de serviços realizados, ainda que não tributados pelo imposto; e
 
-por não remeter ao destino fixado no regulamento as vias dos documentos fiscais exigidos.
+d) por não remeter ao destino fixado no regulamento as vias dos documentos fiscais exigidos.
 
 **V -** de cinqüenta Unidades Padrão Fiscal do Estado do Acre – UPF – AC:
 
-por cada livro ou documento fiscal cuja manutenção seja obrigatória, pelo extravio, perda ou inutilização;
+a) por cada livro ou documento fiscal cuja manutenção seja obrigatória, pelo extravio, perda ou inutilização;
 
-por cada operação relativa à entrada de mercadorias sem registro ou sem a emissão do documento fiscal correspondente;
+b) por cada operação relativa à entrada de mercadorias sem registro ou sem a emissão do documento fiscal correspondente;
 
-por período de apuração do imposto, pela não apresentação do Demonstrativo de Apuração Mensal do ICMS – DAM;
+c) por período de apuração do imposto, pela não apresentação do Demonstrativo de Apuração Mensal do ICMS – DAM;
 
-por documento, pela não apresentação da Declaração Anual de Movimento Econômico – DAME;
+d) por documento, pela não apresentação da Declaração Anual de Movimento Econômico – DAME;
 
-por documento fiscal, pela não apresentação de qualquer documento cuja apresentação seja obrigatória, inclusive informações acessórias exigidas na lei e no regulamento e que não haja penalidade específica definida nas alíneas anteriores; e
+e) por documento fiscal, pela não apresentação de qualquer documento cuja apresentação seja obrigatória, inclusive informações acessórias exigidas na lei e no regulamento e que não haja penalidade específica definida nas alíneas anteriores; e
 
-por deixar de promover as alterações cadastrais.
+f) por deixar de promover as alterações cadastrais.
 
 **VI –** de cem Unidades Padrão Fiscal do Estado do Acre – UPF-AC:
 
-por unidade de processadores de dados ou quaisquer outros emissores de cupons fiscais, pela utilização de equipamentos não homologados por leis ou convênios ou utilizados sem o credenciamento na Secretaria da Fazenda;
+a) por unidade de processadores de dados ou quaisquer outros emissores de cupons fiscais, pela utilização de equipamentos não homologados por leis ou convênios ou utilizados sem o credenciamento na Secretaria da Fazenda;
 
-pelo embaraço, de qualquer forma, ao exercício da fiscalização ou ainda pela recusa quanto à apresentação de livro e/ou documentos fiscais, quando solicitados pelo fisco, observado o disposto nos §§ 6º e 7º deste artigo;
+b) pelo embaraço, de qualquer forma, ao exercício da fiscalização ou ainda pela recusa quanto à apresentação de livro e/ou documentos fiscais, quando solicitados pelo fisco, observado o disposto nos §§ 6º e 7º deste artigo;
 
-pela violação do lacre da carga e/ou de móveis aposto pelo fisco;
+c) pela violação do lacre da carga e/ou de móveis aposto pelo fisco;
 
-relativamente a cada encomenda, pela confecção ou impressão, pelo estabelecimento gráfico, de documentos fiscais sem observância das exigências legais; e
+d) relativamente a cada encomenda, pela confecção ou impressão, pelo estabelecimento gráfico, de documentos fiscais sem observância das exigências legais; e
 
-por iniciar atividade sem o prévio Registro no Cadastro de Contribuinte do Estado, quando obrigatório nos termos desta lei.
+e) por iniciar atividade sem o prévio Registro no Cadastro de Contribuinte do Estado, quando obrigatório nos termos desta lei.
 
 **§ 2º** O pagamento da multa aplicada não eximirá o infrator do cumprimento da obrigação acessória correspondente, ou da obrigação a pagar o imposto devido, na forma da legislação infringida, conforme o caso.
 
@@ -1028,9 +1027,9 @@ por iniciar atividade sem o prévio Registro no Cadastro de Contribuinte do Esta
 
 **III –** de cinqüenta por cento se o sujeito passivo efetuar o pagamento da importância exigida:
 
-no período que vai do dia subseqüente ao último do prazo previsto no inciso precedente, até o último dia fixado para cumprimento da decisão de primeira instância administrativa; e
+a) no período que vai do dia subseqüente ao último do prazo previsto no inciso precedente, até o último dia fixado para cumprimento da decisão de primeira instância administrativa; e
 
-dentro do prazo fixado para cumprimento da decisão da segunda instância, no caso de interposição de recurso contestatório.
+b) dentro do prazo fixado para cumprimento da decisão da segunda instância, no caso de interposição de recurso contestatório.
 
 **Parágrafo único.** As reduções previstas neste artigo aplicam-se também, nas hipóteses de concessão de parcelamento de crédito tributário, nos termos previstos em Regulamento.
 
@@ -1040,9 +1039,9 @@ dentro do prazo fixado para cumprimento da decisão da segunda instância, no ca
 
 **I –** 16 de setembro de 1996:
 
-a não incidência do imposto sobre operações que destinem ao exterior mercadorias, de que trata o inciso I do *caput* e §§ 1º e 2º do art. 3º, inclusive produtos primários e produtos industrializados semi-elaborados, bem como sobre prestações de serviços para o exterior; e
+a) a não incidência do imposto sobre operações que destinem ao exterior mercadorias, de que trata o inciso I do *caput* e §§ 1º e 2º do art. 3º, inclusive produtos primários e produtos industrializados semi-elaborados, bem como sobre prestações de serviços para o exterior; e
 
-a manutenção do crédito fiscal relativa às entradas de bens e mercadorias para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semi-elaboradas, destinadas ao exterior.
+b) a manutenção do crédito fiscal relativa às entradas de bens e mercadorias para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semi-elaboradas, destinadas ao exterior.
 
 **II -** 1º de novembro de 1996, o crédito correspondente à aquisição de serviços de transporte interestadual e intermunicipal e de comunicação, à entrada de bens do ativo permanente e à utilização ou ao consumo de energia elétrica pelo contribuinte de imposto; e
 

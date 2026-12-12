@@ -60,5 +60,3 @@ FONTE DE RECURSO: FPE (01) CR$ 1,00
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

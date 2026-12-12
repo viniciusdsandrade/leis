@@ -95,9 +95,9 @@ recepções, homenagens, prêmios, condecorações e medalhas.... 8.000,00.... 6
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Aluguel e arrendamento de imóveis ..... 8.760,00 ......... 8.760,00
+3.1.4.1 - Aluguel e arrendamento de imóveis ..... 8.760,00 ......... 8.760,00
 
 TOTAL GERAL................................................................ NCR$ 107.060,00
 
@@ -154,5 +154,3 @@ TOTAL GERAL ....................................................................
 45.000,00
 
 TOTAL GERAL ............................................................................ NCR$ 65.000,00
-
-SEITE \\\*Arabisch 4

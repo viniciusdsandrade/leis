@@ -25,68 +25,13 @@ baixado_em: 2026-10-13
 
 **Art. 2º** A Receita será realizada mediante a arrecadação dos tributos, rendas e outras Receitas Correntes e de Capital, na forma da legislação em vigor, relacionada em anexo, integrante desta Lei, com o seguinte desdobramento:
 
-|  | Cr$ 1,00 |
-| --- | --- |
-| **1 -** RECEITAS CORRENTES................... | 160.036.837.000,00 |
-| Receita Tributária.................... | 21.162.773.000,00 |
-| Receita Patrimonial ................. | 5.101.000,00 |
-| Receita Industrial..................... | 11.000,00 |
-| Transferências Correntes.......... | 138.667.155.000,00 |
-| Receitas Diversas..................... | 201.797.000,00 |
-| RECEITAS DE CAPITAL............ | 95.977.045.000,00 |
-| Alienação de Bens.................... | 200.000,00 |
-| Transferências de Capital.......... | 95.976.845.000,00 |
-| TOTAL GERAL.......................... | 256.013.882.000,00 |
+<table>   <tbody>     <tr>       <td>         <p>  			           </p>       </td>       <td>         <p>Cr$ 1,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>1 - </strong>RECEITAS CORRENTES................... </p>       </td>       <td>         <p>160.036.837.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Receita Tributária....................</p>       </td>       <td>         <p>21.162.773.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Receita Patrimonial .................</p>       </td>       <td>         <p>5.101.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Receita Industrial.....................</p>       </td>       <td>         <p>11.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Transferências Correntes.......... </p>       </td>       <td>         <p>138.667.155.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Receitas Diversas.....................</p>       </td>       <td>         <p>201.797.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• RECEITAS DE CAPITAL............ </p>       </td>       <td>         <p>95.977.045.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Alienação de Bens.................... </p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>     <tr>       <td>         <p>• Transferências de Capital..........</p>       </td>       <td>         <p>95.976.845.000,00</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL.......................... </p>       </td>       <td>         <p>256.013.882.000,00</p>       </td>     </tr>   </tbody> </table>
 
 **Art. 3º** A Despesa será realizada segundo a discriminação do Anexo II e que apresenta sua composição por Função e por Órgão, conforme o desdobramento sintético a seguir:
 
-| **A - DESPESA POR FUNÇÃO** | Cr$ 1,00 |
-| --- | --- |
-| Legislativa ............................................... | 6.672.283.000,00 |
-| Judiciária.................................................. | 7.648.841.000,00 |
-| Administração e Planejamento.................... | 25.650.325.000,00 |
-| Agricultura................................................ | 9.916.535.000,00 |
-| Comunicações........................................... | 150.000.000,00 |
-| Defesa Nacional e Segurança Pública.......... | 9.780.792.000,00 |
-| Desenvolvimento Regional.......................... | 15.101.075.000,00 |
-| Educação e Cultura.................................... | 22.343.521.000,00 |
-| Energia e Recursos Minerais....................... | 8.500.000.000,00 |
-| Habitação e Urbanismo ............................. | 3.250.000.000,00 |
-| Indústria, Comércio e Serviços.................... | 4.051.678.000,00 |
-| Saúde e Saneamento................................. | 21.037.919.000,00 |
-| Assistência e Previdência........................... | 20.919.938.000,00 |
-| Transporte................................................ | 61.828.720.000,00 |
-| Reserva de Contingência............................ | 39.162.255.000,00 |
-| TOTAL...................................................... | 256.013.882.000,00 |
-| **B - DESPESAS POR ÓRGÃOS** |  |
-| **1 - PODER LEGISLATIVO**....................... | 6.672.283.000,00 |
-| Assembléia Legislativa.......................... | 6.327.632.000,00 |
-| Auditoria Geral de Contas..................... | 344.651.000,00 |
-| **2 - PODER JUDICIÁRIO**....................... | 4.211.553.000,00 |
-| Tribunal de Justiça do Estado ........... | 4.211.553.000,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>A - DESPESA POR FUNÇÃO</strong></p>       </td>       <td>         <p>	Cr$ 1,00</p>       </td>     </tr>     <tr>       <td>         <p>Legislativa ...............................................</p>       </td>       <td>         <p>6.672.283.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Judiciária..................................................</p>       </td>       <td>         <p>7.648.841.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Administração e Planejamento....................</p>       </td>       <td>         <p>25.650.325.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Agricultura................................................</p>       </td>       <td>         <p>9.916.535.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Comunicações...........................................</p>       </td>       <td>         <p>150.000.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Defesa Nacional e Segurança Pública..........</p>       </td>       <td>         <p>9.780.792.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Desenvolvimento Regional..........................</p>       </td>       <td>         <p>15.101.075.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Educação e Cultura....................................</p>       </td>       <td>         <p>22.343.521.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Energia e Recursos Minerais.......................</p>       </td>       <td>         <p>8.500.000.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Habitação e Urbanismo .............................</p>       </td>       <td>         <p>3.250.000.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Indústria, Comércio e Serviços....................</p>       </td>       <td>         <p>4.051.678.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Saúde e Saneamento.................................</p>       </td>       <td>         <p>21.037.919.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assistência e  Previdência........................... </p>       </td>       <td>         <p>20.919.938.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Transporte................................................</p>       </td>       <td>         <p>61.828.720.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Reserva de Contingência............................</p>       </td>       <td>         <p>39.162.255.000,00</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL......................................................</p>       </td>       <td>         <p>256.013.882.000,00</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>B - DESPESAS POR ÓRGÃOS</strong></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>1 - PODER LEGISLATIVO</strong>.......................</p>       </td>       <td>         <p>6.672.283.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assembléia Legislativa..........................</p>       </td>       <td>         <p>6.327.632.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Auditoria Geral de Contas.....................</p>       </td>       <td>         <p>344.651.000,00</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>2 - PODER JUDICIÁRIO</strong>.......................</p>       </td>       <td>         <p> 4.211.553.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Tribunal de Justiça do Estado  ...........</p>       </td>       <td>         <p>4.211.553.000,00</p>       </td>     </tr>   </tbody> </table>
 
-| **3 - PODER EXECUTIVO**...................................... | 245.130.046.000,00 |
-| --- | --- |
-| Gabinete Civil.................................................. | 6.809.845.000,00 |
-| Gabinete Militar............................................... | 548.701.000,00 |
-| Assessoria de Administração............................. | 26.281.846.000,00 |
-| Assessoria de Comunicação Social..................... | 1.157.332.000,00 |
-| Assessoria de Planejamento e Coordenação....... | 57.422.438.000,00 |
-| Gabinete do Vice-Governador........................... | 333.702.000,00 |
-| Ministério Público............................................. | 1.762.664.000,00 |
-| Assessoria Parlamentar em Brasília.................... | 275.180.000,00 |
-| Representação do Governo do Acre em Belém.... | 71.495.000,00 |
-| Representação do Governo do Acre em Manaus.. | 77.779.000,00 |
-| Secretaria de Educação e Cultura...................... | 20.793.521.000,00 |
-| Secretaria da Fazenda..................................... | 28.138.059.000,00 |
-| Secretaria de Desenvolvimento Agrário............. | 10.084.535.000,00 |
-| Secretaria de Interior e Justiça......................... | 3.125.551.000,00 |
-| Secretaria de Transporte e Serviços Públicos..... | 54.740.114.000,00 |
-| Secretaria de Saúde........................................ | 19.424.434.000,00 |
-| Secretaria de Segurança Pública....................... | 9.622.599.000,00 |
-| Procuradoria Geral do Estado........................... | 576.373.000,00 |
-| Secretaria de Indústria e Comércio................... | 3.883.678.000,00 |
-| TOTAL........................................................... | 256.013.882.000,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>3 - PODER EXECUTIVO</strong>......................................</p>       </td>       <td>         <p> 245.130.046.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Gabinete Civil..................................................</p>       </td>       <td>         <p>6.809.845.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Gabinete Militar...............................................</p>       </td>       <td>         <p>548.701.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria de Administração.............................</p>       </td>       <td>         <p>26.281.846.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria de Comunicação Social.....................</p>       </td>       <td>         <p>1.157.332.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria de Planejamento e Coordenação.......</p>       </td>       <td>         <p>57.422.438.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Gabinete do Vice-Governador...........................</p>       </td>       <td>         <p>333.702.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Ministério Público.............................................</p>       </td>       <td>         <p>1.762.664.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Parlamentar em Brasília....................</p>       </td>       <td>         <p>275.180.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Representação do Governo do Acre em Belém....</p>       </td>       <td>         <p>71.495.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Representação do Governo do Acre em Manaus..</p>       </td>       <td>         <p>77.779.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Educação e Cultura......................</p>       </td>       <td>         <p>20.793.521.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria da Fazenda.....................................</p>       </td>       <td>         <p>28.138.059.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Desenvolvimento Agrário.............</p>       </td>       <td>         <p>10.084.535.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Interior e Justiça.........................</p>       </td>       <td>         <p>3.125.551.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Transporte e Serviços Públicos.....</p>       </td>       <td>         <p>54.740.114.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Saúde........................................</p>       </td>       <td>         <p>19.424.434.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Segurança Pública.......................</p>       </td>       <td>         <p>9.622.599.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Procuradoria Geral do Estado...........................</p>       </td>       <td>         <p>576.373.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretaria de Indústria e Comércio...................</p>       </td>       <td>         <p>3.883.678.000,00</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL...........................................................</p>       </td>       <td>         <p>256.013.882.000,00</p>       </td>     </tr>   </tbody> </table>
 
 **Art. 4º** As despesas dos Órgãos da Administração Indireta e Fundações instituídas pelo Poder Público, serão discriminadas em seus orçamentos próprios, aprovado em conformidade com a legislação vigente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado e conter a discriminação por Funções, Programas, Subprogramas, Projetos e Atividades, constantes dos Anexos desta Lei.
 
@@ -117,5 +62,3 @@ baixado_em: 2026-10-13
 **Governadora do Estado do Acre, em exercício.**
 
 **OBS:** Referidos anexos encontram-se à disposição na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 5

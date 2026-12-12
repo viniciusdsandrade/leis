@@ -280,5 +280,3 @@ FONTE DE RECURSOS: TTE (21) - (4) - ANULAÇÃO
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 6

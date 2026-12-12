@@ -37,39 +37,39 @@ baixado_em: 2026-10-13
 
 **Art. 3º** O referido programa promoverá as seguintes ações:
 
-criação de uma rede composta por instituições governamentais e não governamentais para desenvolvimento deste programa;
+a) criação de uma rede composta por instituições governamentais e não governamentais para desenvolvimento deste programa;
 
-desenvolvimento de atividades educativas, informativas e de formação;
+b) desenvolvimento de atividades educativas, informativas e de formação;
 
-criação de um código de ética junto aos setores de imprensa, comunicação e cultura, visando a reprodução dos valores de paz e a não-reprodução dos valores que reforçam a violência, bem como a qualificação de profissionais que atuam nessa área para esse fim;
+c) criação de um código de ética junto aos setores de imprensa, comunicação e cultura, visando a reprodução dos valores de paz e a não-reprodução dos valores que reforçam a violência, bem como a qualificação de profissionais que atuam nessa área para esse fim;
 
-avaliação dos conteúdos escolares e dos procedimentos pedagógicos identificando as situações em que os mesmos reforçam e reproduzem a violência intrafamiliar, bem como a qualificação dos profissionais que atuam na área e na comunidade escolar para identificação das crianças em situação e intervenção;
+d) avaliação dos conteúdos escolares e dos procedimentos pedagógicos identificando as situações em que os mesmos reforçam e reproduzem a violência intrafamiliar, bem como a qualificação dos profissionais que atuam na área e na comunidade escolar para identificação das crianças em situação e intervenção;
 
-avaliação dos procedimentos clínicos, identificando as situações onde as vítimas de violência são revitimizadas ou os procedimentos contribuam para perpetuação da violência intrafamiliar, bem como qualificação dos profissionais que atuam na área de saúde para identificação e intervenção nos casos;
+e) avaliação dos procedimentos clínicos, identificando as situações onde as vítimas de violência são revitimizadas ou os procedimentos contribuam para perpetuação da violência intrafamiliar, bem como qualificação dos profissionais que atuam na área de saúde para identificação e intervenção nos casos;
 
-disponibilização de atendimento social às famílias em situação de violência, visando seu fortalecimento diante dos fatores que propiciam as agressões (álcool, drogas, pobreza, etc.) e a reintegração social das pessoas em situação de violência;
+f) disponibilização de atendimento social às famílias em situação de violência, visando seu fortalecimento diante dos fatores que propiciam as agressões (álcool, drogas, pobreza, etc.) e a reintegração social das pessoas em situação de violência;
 
-disponibilização de serviço para tratamento terapêutico das famílias em situação de violência;
+g) disponibilização de serviço para tratamento terapêutico das famílias em situação de violência;
 
-qualificação dos profissionais que atuam na área de Justiça e Segurança Pública (Delegacias de Polícia, Instituto Médico Legal, Defensoria Pública, Ministério Público e Polícia Comunitária), para intervenção nas situações de violência sem revitimizar seus clientes;
+h) qualificação dos profissionais que atuam na área de Justiça e Segurança Pública (Delegacias de Polícia, Instituto Médico Legal, Defensoria Pública, Ministério Público e Polícia Comunitária), para intervenção nas situações de violência sem revitimizar seus clientes;
 
-criação de Delegacias Especializadas de Proteção à Criança e ao Adolescente e Delegacias Especializadas para atendimentos a mulheres e idosos, em todas as regionais do Estado, como também a disponibilização de serviços especializados para atendimento nas demais delegacias;
+i) criação de Delegacias Especializadas de Proteção à Criança e ao Adolescente e Delegacias Especializadas para atendimentos a mulheres e idosos, em todas as regionais do Estado, como também a disponibilização de serviços especializados para atendimento nas demais delegacias;
 
-disponibilização de serviços de atendimento psicológico e social às vítimas nas Delegacias Especializadas e no Instituto Médico Legal;
+j) disponibilização de serviços de atendimento psicológico e social às vítimas nas Delegacias Especializadas e no Instituto Médico Legal;
 
-disponibilização de serviços de atendimento ginecológico e coleta de material para exame de corpo delito, para as vítimas de violência sexual, nas maternidades, centros e postos de saúde e serviços de ginecologia, qualificando profissionais para esse fim;
+k) disponibilização de serviços de atendimento ginecológico e coleta de material para exame de corpo delito, para as vítimas de violência sexual, nas maternidades, centros e postos de saúde e serviços de ginecologia, qualificando profissionais para esse fim;
 
-criação de centros de atendimento integral às vítimas de violência sexual, que sirvam como referência;
+l) criação de centros de atendimento integral às vítimas de violência sexual, que sirvam como referência;
 
-criação de centros de atendimento integral aos idosos vítimas de violência, que sirvam como referência;
+m) criação de centros de atendimento integral aos idosos vítimas de violência, que sirvam como referência;
 
-criação de centros de atendimento integral às mulheres vítimas de violência, que sirvam como referência;
+n) criação de centros de atendimento integral às mulheres vítimas de violência, que sirvam como referência;
 
-criação de centros de atendimento integral a crianças e adolescentes vítimas de violência sexual, que sirvam como referência;
+o) criação de centros de atendimento integral a crianças e adolescentes vítimas de violência sexual, que sirvam como referência;
 
-criação de um banco de dados e de um sistema de notificação dos casos de violência envolvendo todos os setores da rede de atenção e intervenção; e
+p) criação de um banco de dados e de um sistema de notificação dos casos de violência envolvendo todos os setores da rede de atenção e intervenção; e
 
-qualificação dos profissionais que atuam nos serviços judiciários para intervenção nas situações de violência sem revitimizar seus clientes.
+q) qualificação dos profissionais que atuam nos serviços judiciários para intervenção nas situações de violência sem revitimizar seus clientes.
 
 **Art. 4º** O Poder Executivo regulamentará a presente lei no prazo de sessenta dias, contados da data de sua publicação.
 

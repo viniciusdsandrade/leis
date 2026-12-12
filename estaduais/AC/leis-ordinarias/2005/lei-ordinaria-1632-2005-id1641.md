@@ -36,9 +36,3 @@ baixado_em: 2026-10-13
 **Deputado SÉRGIO OLIVEIRA**
 
 **Presidente da Assembléia Legislativa do Estado do Acre**
-
-EMBED Word.Picture.6
-
-***ESTADO DO ACRE***
-
-***ASSEMBLÉIA LEGISLATIVA***

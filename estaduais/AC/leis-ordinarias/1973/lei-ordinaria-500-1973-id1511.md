@@ -74,5 +74,3 @@ baixado_em: 2026-10-13
 **FRANCISCO WADERLEY DANTAS**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

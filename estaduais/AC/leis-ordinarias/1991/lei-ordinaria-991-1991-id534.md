@@ -51,5 +51,3 @@ baixado_em: 2026-10-13
 | Taquígrafo | PJ.DAS.101.1 | 04 |
 | Oficial de Justiça | PJ.DAS.101.1 | 04 |
 | Datilógrafo | PJ.DAS.101.1 | 04 |
-
-SEITE \\\*Arabisch 2

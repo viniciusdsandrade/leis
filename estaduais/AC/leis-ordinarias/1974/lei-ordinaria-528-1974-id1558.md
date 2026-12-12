@@ -1163,5 +1163,3 @@ moral, é necessário que o candidato não exerça, nem tenha exercido atividade
 **FRANCISCO WANDERLEY DANTAS**
 
 **Governador do Estado do Estado**
-
-SEITE \\\*Arabisch 45

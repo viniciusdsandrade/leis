@@ -38,9 +38,3 @@ baixado_em: 2026-10-13
 **Deputado HELDER PAIVA**
 
 **Presidente da Assembléia Legislativa do Estado do Acre, em exercício**
-
-EMBED Word.Picture.6
-
-***ESTADO DO ACRE***
-
-***ASSEMBLÉIA LEGISLATIVA***

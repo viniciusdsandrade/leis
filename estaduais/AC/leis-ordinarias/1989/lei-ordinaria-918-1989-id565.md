@@ -2520,5 +2520,3 @@ elaborar mapas, gráficos e cartas, coletando dados e informações e fazendo pe
 **FLAVIANO FLÁVIO BAPTISTA DE MELO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 64

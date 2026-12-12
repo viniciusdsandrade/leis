@@ -88,5 +88,3 @@ TOTAL GERAL.................................................... 37.386,00
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

@@ -179,5 +179,3 @@ baixado_em: 2026-10-13
 | SUPLENTES | 08 | - | - |
 | ENC. SOCIAIS (30%.A) | - | - | 69.256,20 |
 | TOTAL GERAL | 34 | - | 425.763,08 |
-
-SEITE \\\*Arabisch 6

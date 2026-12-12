@@ -44,5 +44,3 @@ A gleba, é constituída por um polígono irregular estando situada entre: estra
 **EDMUNDO PINTO DE ALMEIDA NETO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

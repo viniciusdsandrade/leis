@@ -87,7 +87,7 @@ X - de quaisquer outros Conselhos e Comissões existentes ou que vierem a existi
 
 I - Órgãos de Administração Superior
 
-Defensor Público-Geral;
+a) Defensor Público-Geral;
 
 **b)** Subdefensor Público-Geral;
 
@@ -99,13 +99,13 @@ II - Órgãos de Coordenação
 
 **a)** Coordenadoria da Capital; e
 
-Coordenadoria do Interior.
+b) Coordenadoria do Interior.
 
 III - Órgãos de Atuação
 
 **a)** Defensorias Públicas nas Comarcas; e
 
-Núcleos de Atendimento nas Comarcas.
+b) Núcleos de Atendimento nas Comarcas.
 
 IV - Órgãos de Execução
 
@@ -125,11 +125,11 @@ V - Órgãos Auxiliares
 
 **2.1.** Chefia de Gabinete;
 
-Assessoria;
+2.2. Assessoria;
 
-Secretaria Administrativa; e
+2.3. Secretaria Administrativa; e
 
-Núcleo de Estágio Forense.
+2.4. Núcleo de Estágio Forense.
 
 3) Gabinete do Corregedor
 
@@ -137,9 +137,9 @@ Núcleo de Estágio Forense.
 
 **3.2.** Assessoria; e
 
-Secretaria Administrativa.
+3.3. Secretaria Administrativa.
 
-Departamento Setorial de Administração
+4) Departamento Setorial de Administração
 
 **4.1.** Coordenadoria Setorial de Pessoal;
 

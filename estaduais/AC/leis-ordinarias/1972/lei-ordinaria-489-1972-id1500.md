@@ -110,5 +110,3 @@ a) na capital................................................................. 2
 b) nas demais cidades do Estado.................................... 1.500,00
 
 VIII - BAILES AVULSOS - com cobrança de entrada (por vez) ... 50,00
-
-SEITE \\\*Arabisch 4

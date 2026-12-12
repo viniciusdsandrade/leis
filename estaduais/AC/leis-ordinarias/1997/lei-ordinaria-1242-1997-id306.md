@@ -38,5 +38,3 @@ O imóvel é constituído por um polígono regular, tendo início no vértice 01
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

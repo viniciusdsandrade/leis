@@ -41,27 +41,27 @@ baixado_em: 2026-10-13
 
 **3 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
-\- Gratificação pela prestação de serviços extraordinários ........... 2.347,63
+13 - Gratificação pela prestação de serviços extraordinários ........... 2.347,63
 
 TOTAL......................................................................................... 2.347,63
 
 **4 - DEPARTAMENTO DE PESSOAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 13 – Gratificação pela prestação de serviço extraordinários........... 4.723,84
 
@@ -69,43 +69,43 @@ TOTAL...........................................................................
 
 **5 - DEPARTAMENTO DO MATERIAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.2.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
-\- Gratificação pela prestação de serviços extraordinários.......... 2.159,53
+13 - Gratificação pela prestação de serviços extraordinários.......... 2.159,53
 
 TOTAL....................................................................................... 2.159,53
 
 **6 - SERVIÇO DE COMUNICAÇÃO**
 
-\- PESSOAL
+3.1.2.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
-\- Gratificação pela prestação de serviços extraordinários.......... 723,33
+13 - Gratificação pela prestação de serviços extraordinários.......... 723,33
 
 TOTAL....................................................................................... 723,33
 
-**- DEPARTAMENTO DE IMPRENSA OFICIAL**
+8 **- DEPARTAMENTO DE IMPRENSA OFICIAL**
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
-\- Gratificação pela prestação de serviços extraordinários............ 1.637,79
+13 - Gratificação pela prestação de serviços extraordinários............ 1.637,79
 
 TOTAL ........................................................................................ 1.637,79
 
 **10 - SERVIÇO DE TRANSPORTE**
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificantes...... 5.140,00
 
@@ -117,9 +117,9 @@ TOTAL PARCIAL...................... 16.732,12
 
 **3 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- SERVIÇO DE TERCEIROS
+3.1.3.0 - SERVIÇO DE TERCEIROS
 
-\- Passagens e transporte de funcionários da administração.......... 3.000,00
+3.1.3.1 - Passagens e transporte de funcionários da administração.......... 3.000,00
 
 3.1.3.12 – Reparos, adaptações e conservação de bens imóveis................ 12.000,00
 
@@ -133,15 +133,15 @@ TOTAL GERAL................... 31.732,12
 
 **4 - DEPARTAMENTO DE PESSOAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
-\- Substituições....................... 800,00
+20 - Substituições....................... 800,00
 
 TOTAL........................................ 800,00
 
@@ -151,17 +151,17 @@ TOTAL........................................ 800,00
 
 **2 - DEPARTAMENTO DE PLANEJAMENTO E CONTROLE**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
 3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função .......... 800,00 ......... 800,00
 
-**- SECRETARIA DE ADMINISTRAÇÃO**
+2.6 **- SECRETARIA DE ADMINISTRAÇÃO**
 
 **3 - SERVIÇO DE ADMINISTRAÇÃO**
 
@@ -227,7 +227,7 @@ TOTAL.................................. 12.000,00
 
 **2 - DEPARTAMENTO DE ABASTECIMENTO D’AGUA E SANEAMENTO**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 5 - Salário de contratados sob o regime de legislação trabalhista...... 3.000,00
 
@@ -235,7 +235,7 @@ TOTAL.................................. 3.000,00
 
 **5 - DIVISÃO DO SERVIÇO INDUSTRIAL**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 – Salário de contratados sob o regimede legislação trabalhista....... 1.920,00
 
@@ -250,5 +250,3 @@ TOTAL..................................... 1.920,00
 TOTAL.................................... 1.000,00
 
 TOTAL GERAL........................ 32.532,12
-
-SEITE \\\*Arabisch 5

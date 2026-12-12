@@ -64,5 +64,3 @@ c) - Desenvolvimento das Colônias do Acre...................... CR$ 12.000,00
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

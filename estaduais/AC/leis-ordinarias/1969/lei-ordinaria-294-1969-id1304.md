@@ -45,7 +45,7 @@ baixado_em: 2026-10-13
 
 3.1.4.15 – Desenvolvimento das colônias do Acre
 
-\- Fixação de novas famílias nas colônias e serviço topográfico..... 11.300,00
+2 - Fixação de novas famílias nas colônias e serviço topográfico..... 11.300,00
 
 TOTAL.................... 11.300,00
 
@@ -81,7 +81,7 @@ TOTAL GERAL........................ 4.200,00
 
 **1 - SECRETÁRIO**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 – Vencimentos dos cargos de provimento em comissão......... 13.200,00
 
@@ -127,7 +127,7 @@ TOTAL......................................................... .................
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
--Diversos
+3.1.4.14 -Diversos
 
 c) - Desenvolvimento da ovincultura.............. 4.900,00
 
@@ -143,12 +143,10 @@ TOTAL........................................................ 11.480,00
 
 16 – Gratificação para participação em órgãos de deliberação coletiva.... 1.400,00
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
-\- Utensílios em geral ................................. 4.200,00
+4.1.3.20 - Utensílios em geral ................................. 4.200,00
 
 TOTAL..................................................... 5.600,00
 
 TOTAL GERAL......................................... 38.754,00
-
-SEITE \\\*Arabisch 4

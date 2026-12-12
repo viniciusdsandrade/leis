@@ -874,5 +874,3 @@ Categoria “B” - quinze por cento.
 | Cabo PM | 600,00 |
 | Soldado PM Engajado | 440,00 |
 | Soldado PM Recruta | 200,00 |
-
-SEITE \\\*Arabisch 3

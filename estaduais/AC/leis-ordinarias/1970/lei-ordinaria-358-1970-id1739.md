@@ -33,7 +33,7 @@ baixado_em: 2026-10-13
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Biblioteca, filmotecas e discotecas 7.000,00
+4.1.4.6 - Biblioteca, filmotecas e discotecas 7.000,00
 
 7.000,00
 
@@ -49,7 +49,7 @@ baixado_em: 2026-10-13
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-Mobiliário para escritório, bibliotecas e museus......... 5.000,00
+4.1.4.14- Mobiliário para escritório, bibliotecas e museus......... 5.000,00
 
 4.1.4.17- Obras de artes, objetos históricos e antigüidades...... 2.000,00
 

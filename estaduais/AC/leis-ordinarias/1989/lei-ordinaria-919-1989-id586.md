@@ -1174,7 +1174,3 @@ PS-04
 | 3º Sargento PM | 248,27 | 310,34 |
 | Cabo PM | 199,93 | 249,92 |
 | Soldado PM | 178,42 | 223,03 |
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1

@@ -54,5 +54,3 @@ FONTES DE RECURSOS: OUTROS RECURSOS (07)
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

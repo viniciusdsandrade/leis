@@ -153,17 +153,17 @@ e) Quadro de Oficiais Músicos (QOM): formado por 7 (sete) oficiais, sendo:
 
 f) Quadro de Oficiais Veterinários (QOV): formado por 10 (dez) oficiais, sendo:
 
-Coronel PM 001
+1\. Coronel PM 001
 
-Tenente Coronel PM 001
+2\. Tenente Coronel PM 001
 
-Major PM 002
+3\. Major PM 002
 
-Capitão PM 002
+4\. Capitão PM 002
 
-1º Tenente PM 002
+5\. 1º Tenente PM 002
 
-2º Tenente PM 002
+6\. 2º Tenente PM 002
 
 II – Quadro de Praças: constituído de 11.167 (onze mil, cento e sessenta e sete) praças distribuídos nas seguintes Qualificações Policiais Militares Particulares (QPMP):
 

@@ -35,31 +35,31 @@ I – Quadro de Oficiais policiais militares (QOPM) combatentes
 
 II – Quadro de Oficiais de Saúde (QOS)
 
-Médicos
+a) Médicos
 
 <table>   <tbody>     <tr>       <td>         <p>Coronel PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Tenente Coronel PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Major PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>013</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>025</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>020</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p><strong>.............................</strong></p>       </td>       <td>         <p><strong>066</strong></p>       </td>     </tr>   </tbody> </table>
 
-Dentista
+b) Dentista
 
 <table>   <tbody>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>005</strong></p>       </td>     </tr>   </tbody> </table>
 
-Farmacêutico
+c) Farmacêutico
 
 <table>   <tbody>     <tr>       <td>         <p>Major PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>005</strong></p>       </td>     </tr>   </tbody> </table>
 
-Veterinário
+d) Veterinário
 
 <table>   <tbody>     <tr>       <td>         <p>Major PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>010</strong></p>       </td>     </tr>   </tbody> </table>
 
-Fisioterapeuta
+e) Fisioterapeuta
 
 <table>   <tbody>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>005</strong></p>       </td>     </tr>   </tbody> </table>
 
-Enfermeiro
+f) Enfermeiro
 
 <table>   <tbody>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>006</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>012</strong></p>       </td>     </tr>   </tbody> </table>
 
-Laboratorista
+g) Laboratorista
 
 <table>   <tbody>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>005</strong></p>       </td>     </tr>   </tbody> </table>
 
@@ -69,163 +69,163 @@ III – Quadro de Oficiais da Administração (QOA)
 
 IV – Quadro de Oficiais Especialistas (QOE)
 
-Músico
+a) Músico
 
 <table>   <tbody>     <tr>       <td>         <p>Major PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>007</strong></p>       </td>     </tr>   </tbody> </table>
 
-Comunicação
+b) Comunicação
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>003</strong></p>       </td>     </tr>   </tbody> </table>
 
-Capelão
+c) Capelão
 
 <table>   <tbody>     <tr>       <td>         <p>Major PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Capitão PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>004</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Motomecanização
+d) Motomecanização
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Tenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>002</strong></p>       </td>     </tr>   </tbody> </table>
 
 V – Quadro de Praças Policiais Militares (Praças PM)
 
-Praças Policiais Militares Combatentes (QPMP/0)
+a) Praças Policiais Militares Combatentes (QPMP/0)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>110</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>337</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>347</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>1026</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>2324</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>9794</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>13938</strong></p>       </td>     </tr>   </tbody> </table>
 
-Praças Policiais Militares Especialistas (Praças PM Esp)
+b) Praças Policiais Militares Especialistas (Praças PM Esp)
 
-Manutenção de Armamento (QPMP/1)
+1) Manutenção de Armamento (QPMP/1)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>015</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>026</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>033</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>082</strong></p>       </td>     </tr>   </tbody> </table>
 
-Operador de Comunicação (QPMP/2)
+2) Operador de Comunicação (QPMP/2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>006</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>016</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>018</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>045</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>087</strong></p>       </td>     </tr>   </tbody> </table>
 
-Manutenção de Motomecanização (QPMP/3)
+3) Manutenção de Motomecanização (QPMP/3)
 
-Mecânica de Auto (QPMP/3.1)
+(a) Mecânica de Auto (QPMP/3.1)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>014</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>015</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>044</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>082</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Lanternagem (QPMP/3.2)
+(b) Lanternagem (QPMP/3.2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>000</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>010</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Pintura (QPMP/3.3)
+(c) Pintura (QPMP/3.3)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>008</strong></p>       </td>     </tr>   </tbody> </table>
 
-Eletricista de Auto (QPMP/3.4)
+(d) Eletricista de Auto (QPMP/3.4)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>008</strong></p>       </td>     </tr>   </tbody> </table>
 
-Músico
+4) Músico
 
-Músico (QPMP/4)
+(a) Músico (QPMP/4)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>006</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>009</strong></p>       </td>     </tr>   </tbody> </table>
 
-Instrumentos de sopro e palheta (QPMP/4.1)
+(b) Instrumentos de sopro e palheta (QPMP/4.1)
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>013</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>017</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>022</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>057</strong></p>       </td>     </tr>   </tbody> </table>
 
-Instrumentos de bocal médios e agudos (QPMP/4.2)
+(c) Instrumentos de bocal médios e agudos (QPMP/4.2)
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>008</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>011</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>015</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>039</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Instrumentos de bocal médios e graves (QPMP/4.3)
+(d) Instrumentos de bocal médios e graves (QPMP/4.3)
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>010</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>010</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>030</strong></p>       </td>     </tr>   </tbody> </table>
 
-Instrumentos de cordas e teclas (QPMP/4.4)
+(e) Instrumentos de cordas e teclas (QPMP/4.4)
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>009</strong></p>       </td>     </tr>   </tbody> </table>
 
-Instrumentos de percussão (QPMP/4.5)
+(f) Instrumentos de percussão (QPMP/4.5)
 
 <table>   <tbody>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>018</strong></p>       </td>     </tr>   </tbody> </table>
 
-Manutenção de Comunicação (Rádio Técnico) – (QPMP/5)
+5) Manutenção de Comunicação (Rádio Técnico) – (QPMP/5)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>010</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Auxiliar de Saúde (QPMP/6)
+6) Auxiliar de Saúde (QPMP/6)
 
-Auxiliar de Enfermagem (QPMP/6.1)
+(a) Auxiliar de Enfermagem (QPMP/6.1)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>011</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>018</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>031</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>014</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>079</strong></p>       </td>     </tr>   </tbody> </table>
 
-Auxiliar de Veterinária (QPMP/6.2)
+(b) Auxiliar de Veterinária (QPMP/6.2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>006</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>007</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>025</strong></p>       </td>     </tr>   </tbody> </table>
 
-Auxiliar de Laboratório (QPMP/6.3)
+(c) Auxiliar de Laboratório (QPMP/6.3)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>011</strong></p>       </td>     </tr>   </tbody> </table>
 
-Auxiliar de Farmácia (QPMP/6.4)
+(d) Auxiliar de Farmácia (QPMP/6.4)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>006</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>007</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>010</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>030</strong></p>       </td>     </tr>   </tbody> </table>
 
-Corneteiro (QPMP/7)
+7) Corneteiro (QPMP/7)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>010</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>019</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>046</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>079</strong></p>       </td>     </tr>   </tbody> </table>
 
-Motorista (QPMQ/8)
+8) Motorista (QPMQ/8)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>009</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>033</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>131</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>266</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>444</strong></p>       </td>     </tr>   </tbody> </table>
 
-Manutenção de Obras (QPMP/9)
+9) Manutenção de Obras (QPMP/9)
 
-Pedreiro (QPMP/9.1)
+(a) Pedreiro (QPMP/9.1)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>008</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>020</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>036</strong></p>       </td>     </tr>   </tbody> </table>
 
-Carpinteiro (QPMP/9.2)
+(b) Carpinteiro (QPMP/9.2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>008</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>016</strong></p>       </td>     </tr>   </tbody> </table>
 
-Eletricista (QPMP/9.3)
+(c) Eletricista (QPMP/9.3)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>007</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>007</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>019</strong></p>       </td>     </tr>   </tbody> </table>
 
-Encanador (QPMP/9.4)
+(d) Encanador (QPMP/9.4)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>011</strong></p>       </td>     </tr>   </tbody> </table>
 
-Armador (QPMP/9.5)
+(e) Armador (QPMP/9.5)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>011</strong></p>       </td>     </tr>   </tbody> </table>
 
-Artífice (QPMP/10)
+10) Artífice (QPMP/10)
 
-Artífice-Alfaiate (QPMP/10.1) - em extinção
+(a) Artífice-Alfaiate (QPMP/10.1) - em extinção
 
 <table>   <tbody>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>002</strong></p>       </td>     </tr>   </tbody> </table>
 
-Artífice-Sapateiro ((QPMP/10.2)
+(b) Artífice-Sapateiro ((QPMP/10.2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>009</strong></p>       </td>     </tr>   </tbody> </table>
 
-Artífice-Cabeleireiro (QPMP/10.3)
+(c) Artífice-Cabeleireiro (QPMP/10.3)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>008</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>014</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>027</strong></p>       </td>     </tr>   </tbody> </table>
 
-Artífice Ferrador (QPMP/10.4)
+(d) Artífice Ferrador (QPMP/10.4)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>006</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Taifeiro (QPMP/11)
+11) Taifeiro (QPMP/11)
 
-Taifeiro-Padeiro (QPMP/11.1)
+(a) Taifeiro-Padeiro (QPMP/11.1)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>003</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>010</strong></p>       </td>     </tr>   </tbody> </table>
 
-Taifeiro-Cozinheiro (11.2)
+(b) Taifeiro-Cozinheiro (11.2)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>012</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>028</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>035</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>079</strong></p>       </td>     </tr>   </tbody> </table>
 
-Taifeiro-Garçon (11.3)
+(c) Taifeiro-Garçon (11.3)
 
 <table>   <tbody>     <tr>       <td>         <p>Subtenente PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>1.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>2.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>001</p>       </td>     </tr>     <tr>       <td>         <p>3.º Sargento PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>002</p>       </td>     </tr>     <tr>       <td>         <p>Cabo PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>004</p>       </td>     </tr>     <tr>       <td>         <p>Soldado PM</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p>005</p>       </td>     </tr>     <tr>       <td>         <p>Soma</p>       </td>       <td>         <p>.............................</p>       </td>       <td>         <p><strong>014</strong></p>       </td>     </tr>   </tbody> </table>
 
@@ -233,15 +233,15 @@ Taifeiro-Garçon (11.3)
 
 **Art. 4.º** A qualificação das praças QPMP/4 (Músico) está dividida em subqualificações por grupos de instrumentos musicais, cuja ascensão hierárquica à graduação superior dar-se-á dentro do respectivo grupo, por instrumento, exceto a de subtenente PM que será comum aos demais grupos, do seguinte modo:
 
-Grupo I (QPMP/4.1) - Instrumentos de sopro e palheta;
+a) Grupo I (QPMP/4.1) - Instrumentos de sopro e palheta;
 
-Grupo II (QPMP/4.2) - Instrumentos de bocais médios e agudos;
+b) Grupo II (QPMP/4.2) - Instrumentos de bocais médios e agudos;
 
-Grupo III (QPMP/4.3) - Instrumentos de bocais médios e graves;
+c) Grupo III (QPMP/4.3) - Instrumentos de bocais médios e graves;
 
-Grupo IV (QPMP/4.4) - Instrumentos de cordas e teclas;
+d) Grupo IV (QPMP/4.4) - Instrumentos de cordas e teclas;
 
-Grupo V (QPMP/4.5) - Instrumentos de percussão.
+e) Grupo V (QPMP/4.5) - Instrumentos de percussão.
 
 **Art. 5.º** Os efetivos fixados na forma dos artigos precedentes estão distribuídos por organização policial militar, nos cargos e funções constantes nos Quadros de Organização da Polícia Militar.
 
@@ -249,13 +249,13 @@ Grupo V (QPMP/4.5) - Instrumentos de percussão.
 
 **Art. 7º** Na elaboração do novo Quadro de Organização da Corporação deverá ser acrescido ao efetivo já existente na Assessoria Militar da Assembléia Legislativa Estadual o quantitativo de vinte e oito policiais militares, no posto e graduações seguintes:
 
-um oficial QOS, médico, no posto de 1º Tenente;
+a) um oficial QOS, médico, no posto de 1º Tenente;
 
-um oficial QOPM no posto de Primeiro Tenente;
+b) um oficial QOPM no posto de Primeiro Tenente;
 
-cinco cabos QPMP/O; e
+c) cinco cabos QPMP/O; e
 
-vinte e um soldados QPMP/0.
+d) vinte e um soldados QPMP/0.
 
 **Art. 8.º** As despesas decorrentes desta Lei correrão à conta dos recursos próprios consignados no orçamento do Estado de Alagoas, à medida que os efetivos forem sendo preenchidos.
 

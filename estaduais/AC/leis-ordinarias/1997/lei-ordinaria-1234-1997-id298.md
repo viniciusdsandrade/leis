@@ -60,5 +60,3 @@ A área contida nos limites acima descritos é de 4,0813 (quatro hectares, oito 
 **LABIB MURAD**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

@@ -104,5 +104,3 @@ c) Construção e conservação de Estradas Vicinais a cargo do DERACRE ........
 **GERALDO GURGEL DE MESQUITA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

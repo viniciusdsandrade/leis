@@ -37,19 +37,19 @@ baixado_em: 2026-10-13
 
 **Art. 2º** A Comenda da Florestania Indígena “Suero Kaxinawá” será administrada por um Comitê Permanente, constituído de representantes dos seguintes órgãos e instituições, indicados por seus titulares e nomeados pelo Governador do Estado:
 
-Assembléia Legislativa do Estado do Acre - ALEAC;
+\- Assembléia Legislativa do Estado do Acre - ALEAC;
 
-Fundação de Cultura e Comunicação Elias Mansour;
+\- Fundação de Cultura e Comunicação Elias Mansour;
 
-Universidade Federal do Acre - UFAC;
+\- Universidade Federal do Acre - UFAC;
 
-Secretaria Extraordinária de Assuntos Indígenas;
+\- Secretaria Extraordinária de Assuntos Indígenas;
 
-União das Nações Indígenas do Acre e Sul do Amazonas;
+\- União das Nações Indígenas do Acre e Sul do Amazonas;
 
-Comissão Pró-Índio – CPI; e
+\- Comissão Pró-Índio – CPI; e
 
-Conselho Indigenista Missionário – CIMI.
+\- Conselho Indigenista Missionário – CIMI.
 
 **§ 1º** O Comitê Permanente elegerá anualmente, entre seus membros, o Presidente, o Vice-Presidente e o Secretário Executivo da comenda.
 

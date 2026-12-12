@@ -29,11 +29,11 @@ baixado_em: 2026-10-13
 
 **V –** adicional para o apoio administrativo Nível I, incidente sobre o vencimento base, no percentual máximo de quinze por cento, obedecendo aos seguintes critérios:
 
-cinco por cento para o curso de 1º Grau;
+a) cinco por cento para o curso de 1º Grau;
 
-cinco por cento para o curso de 2º Grau; e
+b) cinco por cento para o curso de 2º Grau; e
 
-cinco por cento para o somatório de cursos totalizando sessenta horas.
+c) cinco por cento para o somatório de cursos totalizando sessenta horas.
 
 **VI –** concessão auxílio pecuniário de apoio à formação para os professores com magistério, no valor de cinqüenta reais. ( NR)
 
@@ -59,17 +59,13 @@ cinco por cento para o somatório de cursos totalizando sessenta horas.
 
 Contrato de 30 horas (aplicação a partir de maio de 2002)
 
-| **REFERÊNCIAS** | **A** | **B** | **C** | **D** | **E** | **F** |
-| --- | --- | --- | --- | --- | --- | --- |
-| PE 3 | 697,50 | 767,25 | 837,00 | 906,75 | 976,50 | 1.046,25 |
+<table>   <tbody>     <tr>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>A</strong></p>       </td>       <td>         <p><strong>B</strong></p>       </td>       <td>         <p><strong>C</strong></p>       </td>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>E</strong></p>       </td>       <td>         <p><strong>F</strong></p>       </td>     </tr>     <tr>       <td>         <p>PE 3</p>       </td>       <td>         <p>697,50</p>       </td>       <td>         <p>767,25</p>       </td>       <td>         <p>837,00</p>       </td>       <td>         <p>906,75</p>       </td>       <td>         <p>976,50</p>       </td>       <td>         <p>1.046,25</p>       </td>     </tr>   </tbody> </table>
 
 **(NR)**
 
 Contrato de 30 horas (aplicação a partir de julho de 2002)
 
-| **REFERÊNCIAS** | **A** | **B** | **C** | **D** | **E** | **F** |
-| --- | --- | --- | --- | --- | --- | --- |
-| PE 3 | 900,00 | 990,00 | 1.080,00 | 1.170,00 | 1.260,00 | 1.350,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>A</strong></p>       </td>       <td>         <p><strong>B</strong></p>       </td>       <td>         <p><strong>C</strong></p>       </td>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>E</strong></p>       </td>       <td>         <p><strong>F</strong></p>       </td>     </tr>     <tr>       <td>         <p>PE 3</p>       </td>       <td>         <p>900,00</p>       </td>       <td>         <p>990,00</p>       </td>       <td>         <p>1.080,00</p>       </td>       <td>         <p>1.170,00</p>       </td>       <td>         <p>1.260,00</p>       </td>       <td>         <p>1.350,00</p>       </td>     </tr>   </tbody> </table>
 
 **(NR)**
 
@@ -77,11 +73,7 @@ Contrato de 30 horas (aplicação a partir de julho de 2002)
 
 Contrato de 30 horas (aplicação a partir de maio de 2002)
 
-| **REFERÊNCIAS** | **A** | **B** | **C** | **D** | **E** | **F** |
-| --- | --- | --- | --- | --- | --- | --- |
-| PS 1 | 250,00 | 275,00 | 300,00 | 325,00 | 350,00 | 375,00 |
-| PS 2 | 330,00 | 363,00 | 396,00 | 429,00 | 462,00 | 495,00 |
-| PS 3 | 750,00 | 825,00 | 900,00 | 975,00 | 1.050,00 | 1.125,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>A</strong></p>       </td>       <td>         <p><strong>B</strong></p>       </td>       <td>         <p><strong>C</strong></p>       </td>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>E</strong></p>       </td>       <td>         <p><strong>F</strong></p>       </td>     </tr>     <tr>       <td>         <p>PS 1</p>       </td>       <td>         <p>250,00</p>       </td>       <td>         <p>275,00</p>       </td>       <td>         <p>300,00</p>       </td>       <td>         <p>325,00</p>       </td>       <td>         <p>350,00</p>       </td>       <td>         <p>375,00</p>       </td>     </tr>     <tr>       <td>         <p>PS 2</p>       </td>       <td>         <p>330,00</p>       </td>       <td>         <p>363,00</p>       </td>       <td>         <p>396,00</p>       </td>       <td>         <p>429,00</p>       </td>       <td>         <p>462,00</p>       </td>       <td>         <p>495,00</p>       </td>     </tr>     <tr>       <td>         <p>PS 3</p>       </td>       <td>         <p>750,00</p>       </td>       <td>         <p>825,00</p>       </td>       <td>         <p>900,00</p>       </td>       <td>         <p>975,00</p>       </td>       <td>         <p>1.050,00</p>       </td>       <td>         <p>1.125,00</p>       </td>     </tr>   </tbody> </table>
 
 **(NR)**
 
@@ -89,11 +81,7 @@ Contrato de 30 horas (aplicação a partir de maio de 2002)
 
 Contrato de 25 horas (aplicação a partir de maio de 2002)
 
-| **REFERÊNCIAS** | **A** | **B** | **C** | **D** | **E** | **F** |
-| --- | --- | --- | --- | --- | --- | --- |
-| **NÍVEL I** | 250,00 | 275,00 | 300,00 | 325,00 | 350,00 | 375,00 |
-| **NÍVEL II** | 330,00 | 363,00 | 396,00 | 429,00 | 462,00 | 495,00 |
-| **NÍVEL III** | 1.200,00 | 1.320,00 | 1.440,00 | 1.560,00 | 1.680,00 | 1.800,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>REFERÊNCIAS</strong></p>       </td>       <td>         <p><strong>A</strong></p>       </td>       <td>         <p><strong>B</strong></p>       </td>       <td>         <p><strong>C</strong></p>       </td>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>E</strong></p>       </td>       <td>         <p><strong>F</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>NÍVEL I</strong></p>       </td>       <td>         <p>250,00</p>       </td>       <td>         <p>275,00</p>       </td>       <td>         <p>300,00</p>       </td>       <td>         <p>325,00</p>       </td>       <td>         <p>350,00</p>       </td>       <td>         <p>375,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>NÍVEL II</strong></p>       </td>       <td>         <p>330,00</p>       </td>       <td>         <p>363,00</p>       </td>       <td>         <p>396,00</p>       </td>       <td>         <p>429,00</p>       </td>       <td>         <p>462,00</p>       </td>       <td>         <p>495,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>NÍVEL III</strong></p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.320,00</p>       </td>       <td>         <p>1.440,00</p>       </td>       <td>         <p>1.560,00</p>       </td>       <td>         <p>1.680,00</p>       </td>       <td>         <p>1.800,00</p>       </td>     </tr>   </tbody> </table>
 
 **.............................................................................................................................................................(NR)”**
 

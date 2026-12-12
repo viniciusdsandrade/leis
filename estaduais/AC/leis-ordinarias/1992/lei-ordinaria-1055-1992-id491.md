@@ -50,5 +50,3 @@ baixado_em: 2026-10-13
 | **NÍVEIS** | **QUANTIDADES** | **LOCALIZAÇÃO** |
 | --- | --- | --- |
 | DAS-101-N.3 DAS-101-N.2 DAS-101-N.1 | um sete três | Cruzeiro do Sul Brasiléia, Sena Madureira, Feijó, Tarauacá, Plácido de Castro, Senador Giomard e Xapuri Mâncio Lima, Manoel Urbano e Assis Brasil |
-
-SEITE \\\*Arabisch 3

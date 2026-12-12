@@ -231,9 +231,9 @@ baixado_em: 2026-10-13
 
 **a)** ajuda de custo;
 
-diárias; e
+b) diárias; e
 
-transporte.
+c) transporte.
 
 **Parágrafo único.** As indenizações serão concedidas segundo as normas próprias, estabelecidas na Lei Complementar n. 39/93.
 
@@ -407,7 +407,7 @@ Nível 2 ...............................................1,50.
 
 **PROFESSOR 25 HORAS**
 
-**ABCDEFP1**
+**A | B | C | D | E | F** | | **P1**
 
 450,00
 
@@ -451,7 +451,7 @@ Nível 2 ...............................................1,50.
 
 **PROFESSOR 40 HORAS**
 
-**ABCDEFP1**
+**A | B | C | D | E | F** | | **P1**
 
 720,00
 
@@ -495,7 +495,7 @@ Nível 2 ...............................................1,50.
 
 **QUADRO EM EXTINÇÃO - PROFESSOR LICENCIATURA CURTA - 25 HORAS**
 
-**ABCDEFPE3**
+**A | B | C | D | E | F** | | **PE3**
 
 495,00
 
@@ -513,7 +513,7 @@ Nível 2 ...............................................1,50.
 
 **TABELA SALARIAL DOS PROFISSIONAIS DE APOIO ADMINISTRATIVO EDUCACIONAL - 25 HORAS**
 
-**25 HORASABCDEFN-I**
+**25 HORAS** | **A | B | C | D | E | F** | | **N-I**
 
 250,00
 
@@ -559,7 +559,7 @@ Nível 2 ...............................................1,50.
 
 **ADMINISTRATIVO EDUCACIONAL** - **40 HORAS**
 
-**40 HORASABCDEFN-I**
+**40 HORAS** | **A | B | C | D | E | F** | | **N-I**
 
 400,00
 
@@ -603,7 +603,7 @@ Nível 2 ...............................................1,50.
 
 **TABELA SALARIAL DO TÉCNICO-ADMINISTRATIVO EDUCACIONAL** - **25 HORAS**
 
-**25 HORASABCDEFN-I**
+**25 HORAS** | **A | B | C | D | E | F** | | **N-I**
 
 350,00
 
@@ -633,7 +633,7 @@ Nível 2 ...............................................1,50.
 
 **TABELA SALARIAL DO TÉCNICO-ADMINISTRATIVO EDUCACIONAL**- **40 HORAS**
 
-**40 HORASABCDEFN-I**
+**40 HORAS** | **A | B | C | D | E | F** | | **N-I**
 
 560,00
 

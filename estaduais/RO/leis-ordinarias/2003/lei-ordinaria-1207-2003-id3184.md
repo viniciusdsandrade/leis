@@ -203,11 +203,11 @@ XV - demonstrativo da despesa por programa;
 
 XVI - outros demonstrativos:
 
-demonstrativo da despesa por órgão e unidade;
+a) demonstrativo da despesa por órgão e unidade;
 
-programa de trabalho; e
+b) programa de trabalho; e
 
-natureza da receita;
+c) natureza da receita;
 
 XVII - demonstrativo das despesas de capital por função – empresas;
 
@@ -684,19 +684,3 @@ ASSEMBLÉIA LEGISLATIVA, 05 DE DEZEMBRO DE 2003.
 Deputado Carlão de Oliveira
 
 Presidente
-
-PAGE
-
-PAGE 20
-
-PAGE
-
-***PAGE \\# "'Página: '#'* *  
-'" A reforma que não aumenta o uso habitual da coisa pública, constituindo simples deleite ou recreio***
-
-PAGE \\# "'Página: '#'  
-  
-'" Dispõe sobre a qualificação de pessoas jurídicas de direito privado, sem fins lucrativos, como organizações da sociedade civil de interesse publico, institui e disciplina o termo de parceria, e da outras providencias.
-
-***PAGE \\# "'Página: '#'* *  
-'" Dispõe sobre as Sociedades por Ações***

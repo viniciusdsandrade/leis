@@ -36,5 +36,3 @@ LEI N. 1.298, DE 14 DE DEZEMBRO DE 1999
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

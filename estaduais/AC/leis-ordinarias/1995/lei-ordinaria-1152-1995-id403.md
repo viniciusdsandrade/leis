@@ -167,5 +167,3 @@ R$ 1,00
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 6

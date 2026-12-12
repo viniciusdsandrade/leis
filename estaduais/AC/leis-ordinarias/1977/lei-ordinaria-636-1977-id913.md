@@ -84,5 +84,3 @@ Os cargos, empregos e funções, abrangendo atividades de transporte coletivo ou
 **OMAR SABINO DE PAULA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 3

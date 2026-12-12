@@ -267,122 +267,25 @@ baixado_em: 2026-10-13
 
 **COMPETÊNCIA DA SECRETARIA DA FAZENDA**
 
-| **01**. DOCUMENTOS FISCAIS FORNECIDOS PELAS AGÊNCIAS ESTADUAIS: |
-| --- |
-| 1.1 Autorização para Impressão de Documentos fiscais AID, por vez .............................. 20% |
-| Documentos de Arrecadação Estadual – DAE: |
-| 1.2.1 por conjunto de 06 (seis) .............................................................................. 20% |
-| 1.2.2 por conjunto de 12 (doze) ............................................................................. 30% |
-| 1.2.3 por conjunto de 24 (vinte e quatro) ................................................................ 40% |
-| 1.2.4 por jogo de DAE ............................................................................................ 1% |
-| 1.2.5 por unidade avulsa - DAE ............................................................................... 5% |
-| 1.3 Ficha de Autorização Cadastra l - FAC por unidade ................................................... 5% |
-| 1.4 Ficha de Inscrição Cadastral - FIC: |
-| 1.4.1 1ª via ou Renovação .................................................................................... 30% |
-| 1.4.2 2ª via ou Subsequente ................................................................................. 50% |
-| 1.5 Relação de ICM retido na fonte, por unidade ..................................................... 5% |
-| 1.6 Notas Fiscais Avulsas ou do Produtor ................................................................ 10% |
-| **02**. Requerimentos referentes a pedidos diversos: |
-| 2.1 Restituição de Tributos ................................................................................... 15% |
-| 2.2 Presença da Fiscalização para incineração de mercadorias ................................. 30% |
-| 2.3 Regime Especial ............................................................................................. 20% |
-| 2.4 Baixa de inscrição ou mudança de domicílio fiscal ............................................. 20% |
-| 2.5 Desembaraço de mercadorias nos Postos Fiscais ............................................... 20% |
-| 2.6 Declaração para trânsito livre de mercadorias. .................................................. 20% |
-| 2.7 Autenticação de livros fiscais por unidade ........................................................ 1,5% |
-| 2.8 Autenticação de talonários- por blocos ............................................................. 1% |
-| 2.9 Defesa à instância Administrativa .................................................................... 20% |
-| 2.10 Recurso à Segunda Instância ........................................................................ 20% |
-| 2.11 Inscrição no Cadastro de Contribuintes .......................................................... 20% |
-| 2.12 Retificação de documentos Fiscais ou Declaração entregues ao Fisco ............... 50% |
-| 2.13 Certidão Negativa de Débitos Fiscais .............................................................. 15% |
-| 2.14 Outras Certidões .......................................................................................... 15% |
-| **03**. Processo de Licitação (Concorrência, Tomada de Preços e Convite) quando de valor superior a 10 UPFs ............................................................................................................ 200% |
-| **04.** Termos lavrados em repartição pública para efeito de fiança, caução, depósito e outros fins, quando de interesse da parte ............................................................................. 10% |
-| **05.** Inscrição em concurso para cargo público ............................................................ 20% |
+<table>   <tbody>     <tr>       <td>         <p><strong>01</strong>. DOCUMENTOS FISCAIS FORNECIDOS PELAS AGÊNCIAS ESTADUAIS:</p>       </td>     </tr>     <tr>       <td>         <p>1.1 Autorização para Impressão de Documentos fiscais AID, por vez ..............................  20%</p>       </td>     </tr>     <tr>       <td>         <p>1.2  Documentos de Arrecadação Estadual – DAE: </p>       </td>     </tr>     <tr>       <td>         <p>1.2.1 por conjunto de 06 (seis) ..............................................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>1.2.2 por conjunto de 12 (doze) .............................................................................  30%</p>       </td>     </tr>     <tr>       <td>         <p>1.2.3 por conjunto de 24 (vinte e quatro) ................................................................ 40%</p>       </td>     </tr>     <tr>       <td>         <p>1.2.4 por jogo de DAE ............................................................................................  1%</p>       </td>     </tr>     <tr>       <td>         <p>1.2.5 por unidade avulsa - DAE ...............................................................................  5%</p>       </td>     </tr>     <tr>       <td>         <p>1.3 Ficha de Autorização Cadastra l - FAC por unidade ...................................................  5%</p>       </td>     </tr>     <tr>       <td>         <p>1.4 Ficha de Inscrição Cadastral - FIC:</p>       </td>     </tr>     <tr>       <td>         <p>1.4.1 1ª via ou Renovação ....................................................................................  30%</p>       </td>     </tr>     <tr>       <td>         <p>1.4.2 2ª via ou Subsequente .................................................................................  50%</p>       </td>     </tr>     <tr>       <td>         <p>1.5 Relação de ICM retido na fonte, por unidade .....................................................   5%</p>       </td>     </tr>     <tr>       <td>         <p>1.6 Notas Fiscais Avulsas ou do Produtor ................................................................ 10%</p>       </td>     </tr>     <tr>       <td>         <p><strong>02</strong>. Requerimentos referentes a pedidos diversos:</p>       </td>     </tr>     <tr>       <td>         <p>2.1 Restituição de Tributos ...................................................................................  15%</p>       </td>     </tr>     <tr>       <td>         <p>2.2 Presença da Fiscalização para incineração de mercadorias .................................  30%</p>       </td>     </tr>     <tr>       <td>         <p>2.3 Regime Especial .............................................................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.4 Baixa de inscrição ou mudança de domicílio fiscal .............................................  20%                </p>       </td>     </tr>     <tr>       <td>         <p>2.5 Desembaraço de mercadorias nos Postos Fiscais ...............................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.6 Declaração para trânsito livre de mercadorias. ..................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.7 Autenticação de livros fiscais por unidade ........................................................ 1,5%</p>       </td>     </tr>     <tr>       <td>         <p>2.8 Autenticação de talonários- por blocos .............................................................   1%</p>       </td>     </tr>     <tr>       <td>         <p>2.9 Defesa à instância Administrativa ....................................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.10 Recurso à Segunda Instância ........................................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.11 Inscrição no Cadastro de Contribuintes ..........................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>2.12 Retificação de documentos Fiscais ou Declaração entregues ao Fisco ...............  50%</p>       </td>     </tr>     <tr>       <td>         <p>2.13 Certidão Negativa de Débitos Fiscais .............................................................. 15%</p>       </td>     </tr>     <tr>       <td>         <p>2.14 Outras Certidões .......................................................................................... 15%</p>       </td>     </tr>     <tr>       <td>         <p><strong>03</strong>. Processo de Licitação (Concorrência, Tomada de Preços e Convite) quando de valor superior a 10 UPFs ............................................................................................................  200%</p>       </td>     </tr>     <tr>       <td>         <p><strong>04. </strong>Termos lavrados em repartição pública para efeito de fiança, caução, depósito e outros fins, quando de interesse da parte .............................................................................   10%</p>       </td>     </tr>     <tr>       <td>         <p><strong>05. </strong>Inscrição em concurso para cargo público ............................................................    20%</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA “B”**
 
 **COMPETÊNCIA DA SECRETARIA DE INDÚSTRIA E COMÉRCIO**
 
-| **1.** REGISTRO |
-| --- |
-| 1.1 Registro de firma individual, anotação ou baixa ...................................................... 120% |
-| **2.** ARQUIVAMENTO |
-| 2.1 Contrato Social, Filial ou Distrato de Ltda ............................................................... 300% |
-| 2.2 Atos Constitutivos de Sociedade Anônima e Comandita por ações ........................ 400% |
-| 2.3 Alteração de contrato .............................................................................................. 150% |
-| 2.4 Atas de Assembléia Geral, fusão, Incorporação, transformação, liquidação e Diretoria ........................................................................................................................ 200% |
-| 2.5 Documentos diversos não especificados, que por interesse da Empresa devem ser arquivados .............................................................................................................. 60% |
-| **3.** AUTENTICAÇÃO |
-| 3.1 Livros Mercantis e outros por cada 100 fls. ............................................................ 20% |
-| 3.2 Fichas ou equivalentes, cada centena .................................................................... 20% |
-| 3.3 Autenticação de qualquer documento, no mínimo de 10 vias ................................. 20% |
-| **4.** CERTIDÃO |
-| 4.1 Pedido de arquivamento de 1 (uma) certidão ......................................................... 30% |
-| 4.2 Pedido de certidão em breve relatório .................................................................... 25% |
-| 4.3 Pedido de certidão inteiro teor de até 10 (dez) arquivamento. ................................ 80% |
-| 4.4 Pelo excedente de 10 (dez), cada arquivamento .................................................... 20% |
-| 4.5 Pedido de fotocópia de cada arquivamento ............................................................ 20% |
-| 4.6 Por fotocópia autenticada (mínimo de 10) ............................................................... 20% |
-| **5.** RECURSOS E OPOSIÇÕES |
-| 5.1 Por cada recurso ou oposição.................................................................................. 70% |
-| **6.** PUBLICIDADE |
-| 6.1 Por pedido ou registro de arquivamento ................................................................. 70% |
-| **7.** DESARQUIVAMENTO |
-| 7.1 Desarquivamento de processos ou documento enquadrado nas disposições do art. 78, parágrafo único do Decreto-Lei n. 57.651 de 19.01.68 ........................................... 60% |
-| **8.** MATRÍCULA OU HABILITAÇÃO |
-| 8.1 Matrícula de tradutores, leiloeiros, trapicheiros, administradores e fiéis de depósitos ou armazém geral, corretores, avaliadores e preposto................................................80% |
-| 8.2 Nomeação de *ad-hoc* .............................................................................................. 40% |
-| 8.3 Cancelamento de matrícula ..................................................................................... 40% |
-| **9.** CARTEIRA PROFISSIONAL DE COMERCIANTE |
-| 9.1 Expedição de Carteira Profissional de Comerciante ................................................. 70% |
-| **10.** FISCALIZAÇÃO OU INSPEÇÃO |
-| 10.1 Armazéns por Empresa ou Agências (anual)........................................................150% |
-| 10.2 Leiloeiros, por leilão realizado e autorizado ......................................................... 70% |
-| 10.3 Corretores de mercadorias e navios (anual) ......................................................... 80% |
-| 10.4 Tradutores, avaliadores e outros agentes de comércio (anual) ............................ .80% |
-| **Cont. Tabela “B”** |
-| **11**. EXPEDIENTE |
-| 11.1 Por cada Processo protocolado ......................................................................... 20% |
-| **12.** URGÊNCIA |
-| 12.1 Será dada urgência por solicitação da parte interessada, desde que a documentação se encontre completa e acompanhada do pedido de urgência com acréscimo de 100% (cem por cento) das taxas devidas. |
-| **13.** DESENTRANHAMENTO DE PEÇAS DE PROCESSO INDEFERIDOS |
-| 13.1 Por cada 5 (cinco) peças .................................................................................... 20% |
-| **14.** CADASTRO NACIONAL .............................................................................................. 25% |
-| **15.** BUSCA ......................................................................................................................... 20% |
-| **16.** Pedido de reunião extra do Colégio Deliberativo da Junta .......................................... 700% |
+<table>   <tbody>     <tr>       <td>         <p><strong>1.</strong> REGISTRO</p>       </td>     </tr>     <tr>       <td>         <p>1.1 Registro de firma individual, anotação ou baixa ...................................................... 120%</p>       </td>     </tr>     <tr>       <td>         <p><strong>2.</strong> ARQUIVAMENTO</p>       </td>     </tr>     <tr>       <td>         <p>2.1 Contrato Social, Filial ou Distrato de Ltda ............................................................... 300%</p>       </td>     </tr>     <tr>       <td>         <p>2.2 Atos Constitutivos de Sociedade Anônima e Comandita por ações ........................ 400%</p>       </td>     </tr>     <tr>       <td>         <p>2.3 Alteração de contrato .............................................................................................. 150%</p>       </td>     </tr>     <tr>       <td>         <p>2.4 Atas de Assembléia Geral, fusão, Incorporação, transformação, liquidação e  Diretoria ........................................................................................................................ 200%</p>       </td>     </tr>     <tr>       <td>         <p>2.5 Documentos diversos não  especificados,   que    por    interesse da Empresa  devem ser arquivados ..............................................................................................................  60%</p>       </td>     </tr>     <tr>       <td>         <p><strong>3.</strong> AUTENTICAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>3.1 Livros Mercantis e outros por cada 100 fls. ............................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>3.2 Fichas ou equivalentes, cada centena ....................................................................  20%</p>       </td>     </tr>     <tr>       <td>         <p>3.3 Autenticação de qualquer documento, no mínimo de 10 vias .................................  20%</p>       </td>     </tr>     <tr>       <td>         <p><strong>4.</strong> CERTIDÃO</p>       </td>     </tr>     <tr>       <td>         <p>4.1 Pedido de arquivamento de 1 (uma) certidão ......................................................... 30%</p>       </td>     </tr>     <tr>       <td>         <p>4.2 Pedido de certidão em breve relatório .................................................................... 25%</p>       </td>     </tr>     <tr>       <td>         <p>4.3 Pedido de certidão inteiro teor de até 10 (dez) arquivamento. ................................ 80%</p>       </td>     </tr>     <tr>       <td>         <p>4.4 Pelo excedente de 10 (dez), cada arquivamento .................................................... 20%</p>       </td>     </tr>     <tr>       <td>         <p>4.5 Pedido de fotocópia de cada arquivamento ............................................................ 20%</p>       </td>     </tr>     <tr>       <td>         <p>4.6 Por fotocópia autenticada (mínimo de 10) ............................................................... 20%</p>       </td>     </tr>     <tr>       <td>         <p><strong>5.</strong> RECURSOS E OPOSIÇÕES</p>       </td>     </tr>     <tr>       <td>         <p>5.1 Por cada recurso ou oposição.................................................................................. 70%</p>       </td>     </tr>     <tr>       <td>         <p><strong>6. </strong>PUBLICIDADE</p>       </td>     </tr>     <tr>       <td>         <p>6.1 Por pedido ou registro de arquivamento ................................................................. 70%</p>       </td>     </tr>     <tr>       <td>         <p><strong>7.</strong> DESARQUIVAMENTO</p>       </td>     </tr>     <tr>       <td>         <p>7.1 Desarquivamento de processos ou documento enquadrado nas disposições     do art. 78, parágrafo único do Decreto-Lei n. 57.651 de 19.01.68 ........................................... 60%</p>       </td>     </tr>     <tr>       <td>         <p><strong>8.</strong> MATRÍCULA OU HABILITAÇÃO </p>       </td>     </tr>     <tr>       <td>         <p>8.1 Matrícula de tradutores, leiloeiros, trapicheiros, administradores e fiéis de     depósitos ou armazém geral, corretores, avaliadores  e    preposto................................................80%</p>       </td>     </tr>     <tr>       <td>         <p>8.2 Nomeação de <em>ad-hoc</em> .............................................................................................. 40%</p>       </td>     </tr>     <tr>       <td>         <p>8.3 Cancelamento de matrícula ..................................................................................... 40%</p>       </td>     </tr>     <tr>       <td>         <p><strong>9.</strong> CARTEIRA PROFISSIONAL DE COMERCIANTE</p>       </td>     </tr>     <tr>       <td>         <p>9.1 Expedição de Carteira Profissional de Comerciante ................................................. 70%</p>       </td>     </tr>     <tr>       <td>         <p><strong>10.</strong> FISCALIZAÇÃO OU INSPEÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>10.1 Armazéns por Empresa ou Agências (anual)........................................................150%</p>       </td>     </tr>     <tr>       <td>         <p>10.2 Leiloeiros, por leilão realizado e autorizado .........................................................  70%</p>       </td>     </tr>     <tr>       <td>         <p>10.3 Corretores de mercadorias e navios (anual) ......................................................... 80%</p>       </td>     </tr>     <tr>       <td>         <p>10.4 Tradutores, avaliadores e outros agentes de comércio (anual) ............................ .80%</p>       </td>     </tr>     <tr>       <td>         <p><strong>Cont. Tabela</strong>  <strong>“B”</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>11</strong>. EXPEDIENTE</p>       </td>     </tr>     <tr>       <td>         <p>11.1 Por cada Processo protocolado ......................................................................... 20%</p>       </td>     </tr>     <tr>       <td>         <p><strong>12. </strong>URGÊNCIA</p>       </td>     </tr>     <tr>       <td>         <p>12.1 Será dada urgência por solicitação da parte interessada, desde que a documentação se encontre completa e acompanhada do pedido de urgência com acréscimo de 100% (cem por cento) das taxas devidas.</p>       </td>     </tr>     <tr>       <td>         <p><strong>13. </strong>DESENTRANHAMENTO DE PEÇAS DE PROCESSO INDEFERIDOS</p>       </td>     </tr>     <tr>       <td>         <p>13.1  Por cada 5 (cinco) peças .................................................................................... 20%</p>       </td>     </tr>     <tr>       <td>         <p><strong>14. </strong>CADASTRO NACIONAL .............................................................................................. 25%</p>       </td>     </tr>     <tr>       <td>         <p><strong>15.</strong> BUSCA ......................................................................................................................... 20%</p>       </td>     </tr>     <tr>       <td>         <p><strong>16.</strong> Pedido de reunião extra do Colégio Deliberativo da Junta .......................................... 700%</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA “C”**
 
 **COMPETÊNCIA DA SECRETARIA DE SAÚDE**
 
-| **1.** LICENÇA OU SUA RENOVAÇÃO ANUAL EXPEDIDA POR QUALQUER AUTORIDADE ADMINISTRATIVA PARA ABERTURA E FUNCIONAMENTO DOS SEGUINTES ESTABELECIMENTOS: |
-| --- |
-| 1.1 Drogarias, farmácias, depósitos de drogas, laboratórios e Indústrias Farmacêuticas .......................................................................................................... 100% |
-| 1.2 Casas de artigos dentários e médico-hospitalares, casas de ótica, gabinete de Raios X, Laboratórios de Análises Clínicas ............................................................................... 100% |
-| 1.3 Hospitais, Clínicas Médicas e Dentárias ................................................................. 100% |
-| 1.4 Laboratórios de prótese dentária, salão de beleza de manicure e pedicure..................................................................................................................... 50% |
-| 1.5 Banco de sangue, de leite humano ou estabelecimento de atividades e afins ......................................................................................................................... 50% |
-| 1.6 Estabelecimento industrial ou comercial que industrialize ou venda produtos alimentícios e bebidas ou correlatos................................................................................................ 100% |
-| 1.7 Estabelecimentos que fabriquem ou manipulem inseticidas ou produtos congêneres, e serviço de desintetização domiciliar ou de ambiente de uso coletivo .................................................................................................................... 100% |
+<table>   <tbody>     <tr>       <td>         <p><strong>1.</strong> LICENÇA OU SUA RENOVAÇÃO ANUAL EXPEDIDA POR QUALQUER AUTORIDADE ADMINISTRATIVA PARA ABERTURA E FUNCIONAMENTO DOS SEGUINTES ESTABELECIMENTOS:</p>       </td>     </tr>     <tr>       <td>         <p>1.1 Drogarias, farmácias, depósitos de drogas, laboratórios e Indústrias  Farmacêuticas .......................................................................................................... 100%</p>       </td>     </tr>     <tr>       <td>         <p>1.2 Casas de artigos dentários e médico-hospitalares, casas de ótica, gabinete      de Raios X, Laboratórios de Análises Clínicas ...............................................................................  100%</p>       </td>     </tr>     <tr>       <td>         <p>1.3 Hospitais, Clínicas Médicas e Dentárias .................................................................  100%</p>       </td>     </tr>     <tr>       <td>         <p>1.4 Laboratórios de prótese dentária, salão de beleza de manicure e pedicure.....................................................................................................................  50%</p>       </td>     </tr>     <tr>       <td>         <p>1.5 Banco de sangue, de   leite   humano   ou   estabelecimento de atividades e afins .........................................................................................................................  50%</p>       </td>     </tr>     <tr>       <td>         <p>1.6 Estabelecimento industrial ou comercial que industrialize ou venda produtos alimentícios e bebidas ou correlatos................................................................................................  100%</p>       </td>     </tr>     <tr>       <td>         <p>1.7 Estabelecimentos que fabriquem ou manipulem inseticidas ou produtos        congêneres, e serviço de desintetização domiciliar ou de ambiente de uso coletivo .................................................................................................................... 100%</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA “D”**
 
 **COMPETÊNCIA DA SECRETARIA DE DESENVOLVIMENTO AGRÁRIO**
 
-| **1**.TÍTULOS DE AQUISIÇÃO DE TERRAS DEVOLUTAS: |
-| --- |
-| 1.1 Até 100 ha (cem hectares)................................................................................. 50% |
-| 1.2 Por hectare excedente ou fração......................................................................... 1% |
-| **2**. DECLARAÇÃO DE TERMO DE POSSE: |
-| 2.1 Até 100ha (cem hectares) ................................................................................ 30% 2.2 Por hectare excedente ou fração ....................................................................... 1% |
-| **3**. DEMARCAÇÃO DE TERRAS PÚBLICAS, PARA EFEITO DE ALIENAÇÃO POR HECTARES: |
-| 3.1 DE 100 a 300 hectares ....................................................................................... 5% |
-| 3.2 De 301 a 400 hectares ....................................................................................... 4% |
-| 3.3 De 401 a 500 hectares ....................................................................................... 3% |
-| 3.4 De 501 a 3.000 hectares .................................................................................... 2% |
-| 3.5 De mais de 3.001 hectares ................................................................................. 4% |
+<table>   <tbody>     <tr>       <td>         <p><strong>1</strong>.TÍTULOS DE AQUISIÇÃO DE TERRAS DEVOLUTAS:</p>       </td>     </tr>     <tr>       <td>         <p>1.1 Até 100 ha (cem hectares)................................................................................. 50%</p>       </td>     </tr>     <tr>       <td>         <p>1.2 Por hectare excedente ou fração.........................................................................  1%</p>       </td>     </tr>     <tr>       <td>         <p><strong>2</strong>. DECLARAÇÃO DE TERMO DE POSSE:</p>       </td>     </tr>     <tr>       <td>         <p>2.1 Até 100ha (cem hectares) ................................................................................  30%</p>         <p>2.2 Por hectare excedente ou fração .......................................................................  1%</p>       </td>     </tr>     <tr>       <td>         <p><strong>3</strong>. DEMARCAÇÃO DE TERRAS PÚBLICAS, PARA EFEITO DE ALIENAÇÃO POR HECTARES:</p>       </td>     </tr>     <tr>       <td>         <p>3.1 DE 100 a 300 hectares .......................................................................................  5%</p>       </td>     </tr>     <tr>       <td>         <p>3.2 De 301 a 400 hectares .......................................................................................  4%</p>       </td>     </tr>     <tr>       <td>         <p>3.3 De 401 a 500 hectares .......................................................................................  3%</p>       </td>     </tr>     <tr>       <td>         <p>3.4 De 501 a 3.000 hectares ....................................................................................  2%</p>       </td>     </tr>     <tr>       <td>         <p>3.5 De mais de 3.001 hectares .................................................................................  4%</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA “E”**
 
@@ -390,19 +293,7 @@ baixado_em: 2026-10-13
 
 **SERVIÇOS RELACIONADOS COM O TRANSPORTE COLETIVO INTERMUNICIPAL**
 
-| **1.** Fiscalização do transporte coletivo intermunicipal de passageiros: |
-| --- |
-| - acréscimo ao coeficiente tarifário de 0,001% (um milésimo por cento) da UPFAC a ser cobrado por estimativa, levando-se em conta a lotação permitida por viagem, o percurso e a frequência de viagem. |
-| **2.** Criação de linhas de transporte coletivo intermunicipal: |
-| - 3% (três por cento) sobre o valor da concessão. |
-| **3.** Permissão de linhas de transporte coletivo intermunicipal: |
-| - 2,5% (dois e meio por cento) sobre o valor da concessão, a ser pago na assinatura do contrato. |
-| **4.** Transferência de linhas de transporte coletivo intermunicipal: |
-| - 5% (cinco por cento) sobre o valor da concessão. |
-| **5.** Mudança de horário, quando a requerimento do respectivo concessionário: |
-| - 10% (dez por cento) da UPFAC. |
-| **6.** Prorrogação do contrato de concessão: |
-| - 1% (um por cento) sobre o valor da concessão. |
+<table>   <tbody>     <tr>       <td>         <p><strong>1.</strong> Fiscalização do transporte coletivo intermunicipal de passageiros:</p>       </td>     </tr>     <tr>       <td>         <p>- acréscimo ao coeficiente tarifário de 0,001% (um milésimo por cento) da UPFAC a ser cobrado por estimativa, levando-se em conta a lotação permitida por viagem, o percurso e a frequência de viagem.</p>       </td>     </tr>     <tr>       <td>         <p><strong>2.</strong> Criação de linhas de transporte coletivo intermunicipal:</p>       </td>     </tr>     <tr>       <td>         <p>- 3% (três por cento) sobre o valor da concessão.</p>       </td>     </tr>     <tr>       <td>         <p><strong>3.</strong> Permissão de linhas de transporte coletivo intermunicipal:</p>       </td>     </tr>     <tr>       <td>         <p>- 2,5% (dois e meio por cento) sobre o valor da concessão, a ser pago na assinatura do contrato.</p>       </td>     </tr>     <tr>       <td>         <p><strong>4.</strong> Transferência de linhas de transporte coletivo intermunicipal:</p>       </td>     </tr>     <tr>       <td>         <p>- 5% (cinco por cento) sobre o valor da concessão.</p>       </td>     </tr>     <tr>       <td>         <p><strong>5.</strong> Mudança de horário, quando a requerimento do respectivo concessionário:</p>       </td>     </tr>     <tr>       <td>         <p>- 10% (dez por cento) da UPFAC.</p>       </td>     </tr>     <tr>       <td>         <p><strong>6.</strong> Prorrogação do contrato de concessão:</p>       </td>     </tr>     <tr>       <td>         <p>- 1% (um por cento) sobre o valor da concessão.</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA “F”**
 
@@ -872,9 +763,9 @@ C Alvará de vistorias, por aparelho (anual) ...................................
 
 4.4 Cópia de prontuário ........................................................................................10%
 
-Implantação de sinalização ............................................................................ 15%
+4.5 Implantação de sinalização ............................................................................ 15%
 
-Visto em guia de embarque de veículo ............................................................10%
+4.6 Visto em guia de embarque de veículo ............................................................10%
 
 4.7 Laudo Pericial fora da sede do município (despesa de locomoção por conta do requerente) .........................................................................................................150%
 
@@ -911,5 +802,3 @@ Visto em guia de embarque de veículo ..........................................
 2.5 - Até 300 m²................................................................................................... 25%
 
 2.6 - Acima de 300 m²........................................................................................... 30%
-
-SEITE \\\*Arabisch 14

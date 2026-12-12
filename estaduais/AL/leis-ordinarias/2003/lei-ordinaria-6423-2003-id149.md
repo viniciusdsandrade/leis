@@ -49,11 +49,11 @@ X – a administração do Palácio Marechal Floriano Peixoto e de seu patrimôn
 
 XI – a movimentação de seus créditos orçamentários e ordenação de suas despesas e, com delegação do Governador, dos seguintes órgãos:
 
-Assessoria de Articulação de Gestão Colegiada;
+a) Assessoria de Articulação de Gestão Colegiada;
 
-Assessoria Técnica do Governo; e
+b) Assessoria Técnica do Governo; e
 
-Ouvidoria Geral do Estado;
+c) Ouvidoria Geral do Estado;
 
 XII – a execução de outras atividades análogas aos objetivos e competências da Secretaria.
 
@@ -103,15 +103,15 @@ a) Gabinete do Secretário, integrado por:
 
 II – Órgãos de Apoio Administrativo:
 
-Administração do Palácio do Governo;
+a) Administração do Palácio do Governo;
 
-Departamento de Administração e Finanças, integrado por:
+b) Departamento de Administração e Finanças, integrado por:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças; e
+2\. Divisão de Controle e Finanças; e
 
-Divisão de Serviços Gerais;
+3\. Divisão de Serviços Gerais;
 
 III – Órgãos de Execução:
 
@@ -121,7 +121,7 @@ b) Superintendência do Cerimonial, integrada por:
 
 1\. Assessoria Técnica; e
 
-Escritório de Alagoas em Brasília – ESEAL, integrado por:
+c) Escritório de Alagoas em Brasília – ESEAL, integrado por:
 
 1\. Gabinete do Diretor.
 
@@ -129,11 +129,11 @@ Escritório de Alagoas em Brasília – ESEAL, integrado por:
 
 IV - Gabinete do Governador, integrado por:
 
-Secretaria Especial do Gabinete do Governador;
+a) Secretaria Especial do Gabinete do Governador;
 
-Chefia de Gabinete do Governador; e
+b) Chefia de Gabinete do Governador; e
 
-Assessoria Técnica do Gabinete do Governador.
+c) Assessoria Técnica do Gabinete do Governador.
 
 #### CAPÍTULO II — DAS ATRIBUIÇÕES
 
@@ -351,35 +351,7 @@ Processo nº 1101-4687/2003
 
 Cargos de provimento em comissão e funções gratificadas criadas nesta Lei e na Lei Delegada nº 1, de 2003, com as alterações posteriores.
 
-| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANT.** |
-| --- | --- | --- |
-| Secretário Geral de Governo | SE | 01 |
-| Subsecretário | SE-1 | 01 |
-| Secretário Especial do Gabinete do Governador | SE-3 | 02 |
-| Superintendente do Cerimonial | SE-2 | 01 |
-| Administrador do Palácio do Governo | DS-1 | 01 |
-| Diretor do ESEAL | SE-2 | 01 |
-| Chefe de Gabinete do Governador | DS-2 | 01 |
-| Coordenador Técnico | DS-1 | 01 |
-| Chefe de Gabinete do Secretário | DS-2 | 01 |
-| Diretor de Departamento de Administração e Finanças | DS-2 | 01 |
-| Diretor Adjunto | DS-1 | 01 |
-| Chefe de Divisão | DI-1 | 03 |
-| Gerente Administrativo | DS-3 | 02 |
-| Mordomo | DS-4 | 01 |
-| Governanta | DS-4 | 01 |
-| Assessor de Planejamento e Orçamento | AS-2 | 01 |
-| Assessor de Tecnologia de Informática e Informação | AS-2 | 01 |
-| Assessor de Cerimonial | AS-2 | 03 |
-| Assessor Intermediário | AI-2 | 16 |
-| Assessor de Comunicação | AS-2 | 01 |
-| Assessor Técnico | AS-1 | 06 |
-| Assessor Técnico | AS-2 | 08 |
-| Assessor Técnico | AS-3 | 23 |
-| Assessor Técnico | AS-4 | 02 |
-| Função Gratificada | FG-1 | 05 |
-| Função Gratificada | FG-2 | 02 |
-| Função Gratificada | FG-3 | 02 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário Geral de Governo</p>       </td>       <td>         <p>SE</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Subsecretário</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Especial do Gabinete do Governador</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p>Superintendente do Cerimonial</p>       </td>       <td>         <p>SE-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Administrador do Palácio do Governo</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Diretor do ESEAL</p>       </td>       <td>         <p>SE-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Governador</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador Técnico</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete do Secretário</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento de Administração e Finanças</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Adjunto</p>       </td>       <td>         <p>DS-1</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI-1</p>       </td>       <td>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Gerente Administrativo</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p>Mordomo</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Governanta</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Planejamento e Orçamento</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Tecnologia de Informática e Informação</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Cerimonial</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>03</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Intermediário</p>       </td>       <td>         <p>AI-2</p>       </td>       <td>         <p>16</p>       </td>     </tr>     <tr>       <td>         <p>Assessor de Comunicação</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>06</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>08</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>23</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-4</p>       </td>       <td>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>05</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>02</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>02</p>       </td>     </tr>   </tbody> </table>
 
 **- Este anexo substituiu o anterior**
 

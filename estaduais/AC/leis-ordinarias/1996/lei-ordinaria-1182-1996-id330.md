@@ -362,7 +362,3 @@ FONTE DE RECURSOS: FPE - (01)
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 6
-
-SEITE \\\*Arabisch 6

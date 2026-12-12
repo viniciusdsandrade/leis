@@ -51,17 +51,17 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **I -** Órgãos de Direção Superior:
 
-Chefia da Casa Militar:
+a) Chefia da Casa Militar:
 
-Subchefia;
+1\. Subchefia;
 
-Adjunto à Chefia da Casa Militar;
+2\. Adjunto à Chefia da Casa Militar;
 
 **II -** Órgãos de Assessoramento Militar:
 
 **a)** Assistência Militar;
 
-Ajudância de Ordens do Governador;
+b) Ajudância de Ordens do Governador;
 
 **c)** Assessoria Militar do Vice-Governador.
 

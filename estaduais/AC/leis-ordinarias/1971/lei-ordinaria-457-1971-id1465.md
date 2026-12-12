@@ -75,5 +75,3 @@ Projeto 1.31 - Construção e Equipamento do Laboratório de Análises Físico- 
 | 2.10 - Secretaria de Agricultura, Indústria e Comércio | 4.1.3.0 | 2.06.1.02 - Formação de Patrulhas Moto Mecanizadas.......................... | 20.000 |  |
 | 2.13 - Secretaria de Justiça, Interior e Segurança | 4.1.3.0 | 07.03.2.51 - Coordenação dos Serviços de Segurança Pública......... | 20.000 |  |
 | 2.14 - Secretaria de Obras e Serviços Públicos | 4.1.1.2 | 10.05.1.19-A - Execução de Projetos e Urbanização (Localidade alvorada-Vale do Iáco) | 200.000 | 250.000 |
-
-SEITE \\\*Arabisch 3

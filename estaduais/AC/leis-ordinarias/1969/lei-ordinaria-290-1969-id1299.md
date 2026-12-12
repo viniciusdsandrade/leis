@@ -67,7 +67,7 @@ TOTAL GERAL.................................................................. 49
 
 **2.13 – SECRETARIA DE EDUCAÇÃO E CULTURA**
 
-**- DIVISÃO DO ENSINO MÉDIO**
+4.3 **- DIVISÃO DO ENSINO MÉDIO**
 
 3.0.0.0 – DESPESAS CORRENTES
 

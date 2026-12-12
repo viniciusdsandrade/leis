@@ -146,5 +146,3 @@ Ecoando por todo o Brasil.
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

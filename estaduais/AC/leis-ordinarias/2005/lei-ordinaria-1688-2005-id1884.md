@@ -584,9 +584,3 @@ VIMENTO ECONÔMICO SUSTENTÁVEL
 | --- | --- | --- | --- |
 | Contador | 1 | Bacharel em Contabilidade | R$ 3.000,00 (três mil reais) |
 | Atuário | 1 | Bacharel em Ciências Atuariais | R$ 3.000,00 (três mil reais) |
-
-PAGE
-
-PAGE 17
-
-CEPS e não CEPSA

@@ -150,5 +150,3 @@ FONTE DE RECURSOS: FPE
 **JOAQUIM FALCÃO DE MACEDO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

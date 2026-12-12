@@ -1668,5 +1668,3 @@ Sistema Estadual de Planejamento, comandado normativa e tecnicamente pela Secret
 | **QUANTITATIVO** | **ÓRGÃO E DENOMINAÇÃO DO CARGO** | **SÍMBOLO** |
 | --- | --- | --- |
 | 01 01 01 01 01 01 01 01 01 01 01 01 01 01 14 01 01 02 | **15. SECRETARIA DE ESTADO DE SAÚDE** Diretor Geral Chefe do Departamento Setorial de Planejamento Chefe do Departamento Setorial de Administração Chefe do Departamento Setorial de Finanças Chefe do Centro de Hematologia e Homoterapia do Acre Chefe do Departamento de Ações Básicas de Saúde Chefe do Departamento de Vigilância Epidemiológica e Sanitária Chefe do Departamento de Controle e Avaliação Chefe do Departamento de Assistência Médico Hospitalar Chefe da Regional de Rio Branco Chefe da Regional de Cruzeiro do Sul Chefe da Regional de Brasiléia Assessor Técnico Chefe de Gabinete **16. SECRETARIA DE ESTADO DO MEIO AMBIENTE DO ACRE** Chefe do Departamento de Política Ambiental Chefe do Departamento de Preservação e Conservação dos Recursos Naturais | DAS - 3 DAS - 3 DAS - 3 DAS - 3 DAS - 3 DAS - 3 DAS - 3 DAS - 3 DAS - 2 DAS - 2 DAS - 2 DAS - 3 DAS -2 DAS - 3 DAS - 3 |
-
-SEITE \\\*Arabisch 1

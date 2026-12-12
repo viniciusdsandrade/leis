@@ -52,5 +52,3 @@ A área contida nos limites acima descritos é de 3,0623 ha (três hectares, sei
 **EDMUNDO PINTO DE ALMEIDA NETO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

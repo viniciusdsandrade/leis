@@ -113,5 +113,3 @@ baixado_em: 2026-10-13
 | Odontólogo | 35,59 X Vencimento Inicial do Grupo V |
 | Enfermeiro | 29,66 X Vencimento Inicial do Grupo V |
 | Farmacêutico | 35,59 X Vencimento Inicial do Grupo V |
-
-SEITE \\\*Arabisch 5

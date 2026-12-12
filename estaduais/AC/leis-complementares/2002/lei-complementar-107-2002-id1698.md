@@ -29,15 +29,15 @@ baixado_em: 2026-10-13
 
 **II –** programas relacionados às necessidades e carências detectadas pelo Conselho Superior do Fundo de Desenvolvimento Científico e Tecnológico–FDCT. Prioritariamente, serão atendidos os seguintes programas:
 
-programa de apoio à recuperação e modernização da infra-estrutura das instituições de pesquisa no Estado do Acre;
+a) programa de apoio à recuperação e modernização da infra-estrutura das instituições de pesquisa no Estado do Acre;
 
-programa de apoio à capacitação tecnológica da Universidade Federal do Acre – UFAC, Institutos e Fundações de Pesquisa e Desenvolvimento e Empresas;
+b) programa de apoio à capacitação tecnológica da Universidade Federal do Acre – UFAC, Institutos e Fundações de Pesquisa e Desenvolvimento e Empresas;
 
-programa de pesquisas aplicadas sobre a melhoria das atividades produtivas no Estado do Acre;
+c) programa de pesquisas aplicadas sobre a melhoria das atividades produtivas no Estado do Acre;
 
-programa de capacitação de recursos humanos e apoio à pesquisa; e
+d) programa de capacitação de recursos humanos e apoio à pesquisa; e
 
-programa de inovações tecnológicas em pequenas empresas.
+e) programa de inovações tecnológicas em pequenas empresas.
 
 **Art. 3º** Os estímulos financeiros do Fundo de Desenvolvimento Científico e Tecnológico–FDCT serão concedidos após avaliação das propostas, encaminhadas e enquadradas em quaisquer de seus programas, após avaliação feita por assessores escolhidos entre cientistas de reconhecida competência, de acordo com a natureza e a área disciplinar de cada pedido e que preencham no mínimo, uma das seguintes condições:
 

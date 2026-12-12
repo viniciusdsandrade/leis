@@ -154,5 +154,3 @@ administração..................................................... 2.303,50
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

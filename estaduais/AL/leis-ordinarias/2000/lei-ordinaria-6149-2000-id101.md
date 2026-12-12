@@ -31,9 +31,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
 **Art. 3º** O Incentivo a que alude o art. 1º será calculado tomando por base o Limite de Referência – LR, pertinente ao Prêmio de Produtividade, ou outro que vier a substituí-lo, nos seguintes percentuais:
 
-Apoio de Nível Elementar – 7%(sete por cento) do LR;
+a) Apoio de Nível Elementar – 7%(sete por cento) do LR;
 
-Apoio de Nível Médio - 10% (dez por cento) do LR.
+b) Apoio de Nível Médio - 10% (dez por cento) do LR.
 
 **Parágrafo único.** Aos servidores ocupantes de cargos de provimento efetivo, originalmente de Nível Superior, é extensivo o benefício de que trata esta Lei, no percentual indicado na alínea **“b”** do caput deste artigo.
 
@@ -47,15 +47,15 @@ I – férias;
 
 II – licença:
 
-à gestante, à adotante ou paternidade;
+a) à gestante, à adotante ou paternidade;
 
-para tratamento da própria saúde, até 02(dois) anos;
+b) para tratamento da própria saúde, até 02(dois) anos;
 
-por motivo de acidente em serviço ou doença profissional;
+c) por motivo de acidente em serviço ou doença profissional;
 
-para capacitação profissional; e
+d) para capacitação profissional; e
 
-para atividade política.
+e) para atividade política.
 
 **Parágrafo único.**No caso do inciso II, alínea “e”, observar-se-á o estatuído no art. 90 da Lei n.º 5.247, de 26 de julho de 1991.
 

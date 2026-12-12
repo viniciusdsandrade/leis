@@ -240,5 +240,3 @@ FONTE DE RECURSOS: R P - (03)
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

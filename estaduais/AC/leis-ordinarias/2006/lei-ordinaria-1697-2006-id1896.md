@@ -82,9 +82,3 @@ baixado_em: 2026-10-13
 | 37 | Brasília -DF | Box de Garagem n. 08, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6906 |
 | 38 | Brasília - DF | Box de Garagem n. 09, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6907 |
 | 39 | Brasília - DF | Box de Garagem n. 10, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6908 |
-
-PAGE
-
-PAGE 2
-
-.

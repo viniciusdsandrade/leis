@@ -139,5 +139,3 @@ VII - Supervisor do Núcleo de Material.
 | **N. DE CARGOS** | **CATEGORIA FUNCIONAL** | **REFERÊNCIA** |
 | --- | --- | --- |
 | 03 04 07 02 02 03 03 04 04 02 02 02 02 | II - Empregos de Provimento Efetivo Agente Administrativo - LT-AD.801 Agente Administrativo - LT-AD.801 Técnico em Contabilidade - LT - NM -1016 Datilógrafo - LT - NM - 1.010 Agente de Telecomunicações e Eletricidade - LT-NM-1.010 Auxiliar Operacional de Serviços Diversos -LT-NM-1005 Motorista Oficial - LT-TP-1.201 | 22 29 22 16 15 13 07 |
-
-SEITE \\\*Arabisch 6

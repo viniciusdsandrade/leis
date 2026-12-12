@@ -154,5 +154,3 @@ TOTAL...........................................................................
 c) Para construção de uma ponte sobre o Igarapé São Francisco ligando as Colônias Alberto Torres à Custódio Freire ............... 9.800,00 ................... 9.800,00
 
 TOTAL GERAL.......................................................... 43.800,00
-
-SEITE \\\*Arabisch 4

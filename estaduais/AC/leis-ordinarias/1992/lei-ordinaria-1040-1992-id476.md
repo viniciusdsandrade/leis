@@ -132,9 +132,3 @@ baixado_em: 2026-10-13
 | Secretário de Estado, Chefe do Gabinete Civil, Chefe do Gabinete Militar, Assessor-Chefe de Comunicação Social, Procurador Geral do Estado, Procurador Geral da Justiça, Comandante da Polícia Militar e Comandante do Corpo de Bombeiros Militar. | Salário Representação Auxílio Moradia TOTAL | 1.473.725,22 1.915.842,78 1.694.794,00 5.084.352,00 |
 | Diretor Geral, Sub-Chefe do Gabinete Civil, Sub-chefe do Gabinete Militar, Sub-Comandante da Polícia Militar e Sub-Comandante do Corpo de Bombeiros Militar. | Salário Representação Auxílio Moradia TOTAL | 1.031.607,65 1.341.089,95 1.186.348,80 3.559.046,40 |
 | D A S - 1 D A S - 2 D A S - 3 |  | 814.800,00 977.760,00 1.271.088,00 |
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1

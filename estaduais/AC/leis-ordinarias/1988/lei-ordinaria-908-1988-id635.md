@@ -69,5 +69,3 @@ baixado_em: 2026-10-13
 | Secretaria de Assuntos Municipais | 3111.02 3120 3132 | 1.500.000 2.600.000 3.000.000 |
 | Secretaria de Segurança Pública | 3120 | 26.000.000 |
 | Total |  | 3.318.318.553 |
-
-SEITE \\\*Arabisch 3

@@ -69,5 +69,3 @@ baixado_em: 2026-10-13
 | --- | --- | --- | --- |
 | **DENOMINAÇÃO** | **CÓDIGO** | **NÍVEL** |  |
 | 15 15 15 | Prof. Titular Prof. Adjunto Prof. Assistente | EC-501-PQ EC- 502 18EC-503 | 18 17 |
-
-SEITE \\\*Arabisch 2

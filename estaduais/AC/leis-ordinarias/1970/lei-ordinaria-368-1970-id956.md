@@ -72,5 +72,3 @@ TOTAL.................................................................. 3.634,70
 **ANTÔNIO DA COSTA GADELHA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 2

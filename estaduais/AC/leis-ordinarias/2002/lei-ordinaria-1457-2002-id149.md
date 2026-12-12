@@ -23,9 +23,9 @@ baixado_em: 2026-10-13
 
 **§ 1º** O café da manhã obedecerá às quantidades mínimas de:
 
-um pão de massa de trigo de 50 gramas ou similar, com recheio de manteiga, margarina ou similar; e
+• um pão de massa de trigo de 50 gramas ou similar, com recheio de manteiga, margarina ou similar; e
 
-200 ml de café com leite.
+• 200 ml de café com leite.
 
 **§ 2º** O cardápio do café da manhã poderá sofrer alterações, se convencionado entre empregados e patrões.
 

@@ -376,5 +376,3 @@ NORMAS PROVISÓRIAS DO IMPOSTO SOBRE OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE ME
 #### CAPÍTULO VII — DA DISPOSIÇÃO FINAL
 
 **Art. 35.** As referências aos Estados nestas normas devem ser entendidas como feitas também ao Distrito federal.
-
-SEITE \\\*Arabisch 15

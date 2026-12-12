@@ -610,5 +610,3 @@ baixado_em: 2026-10-13
 \- Dar continuidade às obras de construção, recuperação e ampliação dos conjuntos Habitacionais de Rio Branco, inclusive infra-estrutura; e
 
 \- elaborar projetos de edificação de novos conjuntos habitacionais.
-
-SEITE \\\*Arabisch 20

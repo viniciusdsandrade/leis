@@ -162,5 +162,3 @@ TOTAL...........................................................................
 **JOSÉ FERNANDES DO RÊGO**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 4

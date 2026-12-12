@@ -39,13 +39,13 @@ baixado_em: 2026-10-13
 
 **2 - SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 14 - Gratificação pela representação de Gabinete....... 21.900,00
 
@@ -53,43 +53,43 @@ baixado_em: 2026-10-13
 
 **3 - DEPARTAMENTO DE ASSISTÊNCIA MÉDICA HOSPITALAR**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista ...... 109.217,60
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.1 - Artigos para dormitório...................................................................... 10.000,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transportes de funcionários a serviço da administração ..... 2.500,00
+3.1.3.1 - Passagens e transportes de funcionários a serviço da administração ..... 2.500,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.15 - Diversos ......................................................................................... 47.600,00
 
 **4 - DEPARTAMENTO DE SAÚDE PÚBLICA**
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.13 - Salários de presos, educandos e internos............. ............................. 8.000,00
 
 **5 - DEPARTAMENTO DE SERVIÇO SOCIAL**
 
-DESPESAS CORRENTES
+3.0.0.0 DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos de cargos de provimento em comissão........ 2.552,52
 
@@ -101,13 +101,13 @@ TOTAL GERAL ....................................................................
 
 **1- SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos de cargos de provimento em comissão........... 8.393,09
 
@@ -115,23 +115,23 @@ TOTAL GERAL ....................................................................
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função......................... 11.882,60
 
 13 - Gratificação pela prestação de serviços extraordinários...... 4.120,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 24 - Material para acondicionamento e embalagem................... 1.274,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 02 - Acondicionamento de encomendas e cargas...................... 3.000,00
 
 12 - Reparos, adaptações e conservação de bens imóveis......... 8.931,50
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 04 - Despesas miúdas de pronto pagamento............................ 4.000,00
 
@@ -206,5 +206,3 @@ TOTAL GERAL ....................................................................
 06 - Serviços de impressão e encadernação........................................... 840,00
 
 TOTAL GERAL.................................................................................. 205.770,12
-
-SEITE \\\*Arabisch 2

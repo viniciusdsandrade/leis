@@ -36,5 +36,3 @@ O imóvel acima especificado será desmembrado da área destinada ao Centro Admi
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

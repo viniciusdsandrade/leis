@@ -68,5 +68,3 @@ Cassimiro de Araújo, durante o exercício de 1970........................3.225,
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

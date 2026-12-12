@@ -39,27 +39,27 @@ baixado_em: 2026-10-13
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão ... 3.276,00
 
 12 - Gratificação de função ................................................ 524,16 .... 3.800,16
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificantes .............................................. 2.800,00 ... 2.800,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.8 - Alimentação e hospedagem................................................ 500,00
 
-Telefonemas, telegramas e porte postais............................. 800,00
+3.1.3.10- Telefonemas, telegramas e porte postais............................. 800,00
 
-\- Serviço de consultoria e assessorias adjudicados a terceiros ... 5.700,00 ....7.000,00
+3.1.3.13 - Serviço de consultoria e assessorias adjudicados a terceiros ... 5.700,00 ....7.000,00
 
 TOTAL............................................................................................. 13.600,16
 
@@ -67,11 +67,11 @@ TOTAL...........................................................................
 
 **3 - DEPARTAMENTO DE OBRAS**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- OBRAS PÚBLICAS
+4.1.1.0 - OBRAS PÚBLICAS
 
 4.1.1.3 - Prosseguimento e conclusão de obras
 
@@ -89,60 +89,58 @@ TOTAL GERAL 57.800,16
 
 **2.9 - REPRESENTAÇÃO DO GOVERNO DO ACRE EM BELÉM**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 06 - Retribuição a contratados sob o regime de locação de serviço ........... 6.720,00
 
 13 - Gratificação pela prestação de serviços extraordinários ... 600,00 ......7.320,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos e expediente....................... 240,00
 
-Peças e acessórios para viaturas de passageiros e cargas .... 1.000,00 ..... 1.240,00
+3.1.2.23- Peças e acessórios para viaturas de passageiros e cargas .... 1.000,00 ..... 1.240,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.3 - Luz, força motriz, telefone e gás; taxa d’água e lixo............. 1.136,16
 
-\- Limpeza, higiene e condomínio.......................................... 500,00
+3.1.3.9 - Limpeza, higiene e condomínio.......................................... 500,00
 
 3.1.3.11 - Reparos, adaptações e conservação de bens móveis......... 1.000,00 .... 2.636,16
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Aluguel e arrendamento de imóveis.................................. 560,00
+3.1.4.1 - Aluguel e arrendamento de imóveis.................................. 560,00
 
 3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas...... 800,00 ......1.360,00
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.9 - Máquina para escritório................................................... 500,00
 
-Mobiliário para escritório, biblioteca e museu.... 544,00 .... 1.044,00.....13.600,16
+4.1.4.14- Mobiliário para escritório, biblioteca e museu.... 544,00 .... 1.044,00.....13.600,16
 
-**- SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS**
+2.15 **- SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS**
 
 **3 - DEPARTAMENTO DE OBRAS**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- Estudos e projetos
+4.1.1.1 - Estudos e projetos
 
-\- Início de obras
+4.1.1.2 - Início de obras
 
 01) Para o sistema de energia elétrica da Vila Assis Brasil....... 30.000,00
 
 02) idem, idem da Vila Quinari.......... 14.200,00 ..... 44.200,00 .... 44.200,00
 
 TOTAL GERAL 57.800,16
-
-SEITE \\\*Arabisch 3

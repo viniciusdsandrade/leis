@@ -307,19 +307,9 @@ TOTAL GERAL.....................................................................
 
 ## ANEXO II
 
-|  | ARRECADAÇÃO PREVISTA |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Janeiro | Fevereiro | Março | Abril | Total |  |
-| Impostos e Taxas Estaduais | 272.237,90 | 272.237,90 | 272.237,90 | 272.237,90 | 1.088.951,60 |
-| Fundo de Part. dos Estados | 616.666,66 | 616.666,66 | 616.666,66 | 616.666,66 | 2466666,64 |
-| TOTAIS | 888.904,56 | 888.904,56 | 888.904,56 | 888.904,56 | 3.555.618,24 |
+<table>   <tbody>     <tr>       <td rowspan="2">         <p><br></p>       </td>       <td>         <p>ARRECADAÇÃO PREVISTA</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Janeiro</p>       </td>       <td>         <p>  Fevereiro</p>       </td>       <td>         <p> Março</p>       </td>       <td>         <p>        Abril</p>       </td>       <td>         <p>            Total</p>       </td>     </tr>     <tr>       <td>         <p>Impostos e Taxas Estaduais</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>1.088.951,60</p>       </td>     </tr>     <tr>       <td>         <p>Fundo de Part. dos Estados</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>2466666,64</p>       </td>     </tr>     <tr>       <td>         <p>TOTAIS</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>3.555.618,24</p>       </td>     </tr>   </tbody> </table>
 
-| **RECEITA REALIZADA** | **EXCESSO DO** | **EXCESSO PREVISTO PARA O** |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| JANEIRO | FEVEREIRO | MARÇO | ABRIL | TOTAL |  |  |
-| 205.906,89 | 195.716,03 | 118.199,57 | 132.909,56 | 652.732,50 | -436.219,55 | 1.308.658,65 |
-| 984.681,15 | 1.277.062,48 | 1.895.701,79 | 1.600.555,95 | 5.758.001,35 | 3.291.334,71 | 9.874.004,13 |
-| 1.190.588.84 | 1.472.778,51 | 2.013.901,36 | 1.733.465,49 | 6.410.733,90 | 2.855.115,16 | 8.565.345,48 |
+<table>   <tbody>     <tr>       <td>         <p><strong>RECEITA REALIZADA</strong></p>       </td>       <td>         <p><strong>EXCESSO DO</strong></p>       </td>       <td>         <p><strong>EXCESSO PREVISTO PARA O</strong> </p>       </td>     </tr>     <tr>       <td>         <p>JANEIRO</p>       </td>       <td>         <p>FEVEREIRO</p>       </td>       <td>         <p>MARÇO</p>       </td>       <td>         <p>ABRIL</p>       </td>       <td>         <p>TOTAL</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>205.906,89</p>       </td>       <td>         <p>195.716,03</p>       </td>       <td>         <p>118.199,57</p>       </td>       <td>         <p>132.909,56</p>       </td>       <td>         <p>652.732,50</p>       </td>       <td>         <p>-436.219,55</p>       </td>       <td>         <p>1.308.658,65</p>       </td>     </tr>     <tr>       <td>         <p>984.681,15</p>       </td>       <td>         <p>1.277.062,48</p>       </td>       <td>         <p>1.895.701,79</p>       </td>       <td>         <p>1.600.555,95</p>       </td>       <td>         <p>5.758.001,35</p>       </td>       <td>         <p>3.291.334,71</p>       </td>       <td>         <p>9.874.004,13</p>       </td>     </tr>     <tr>       <td>         <p>1.190.588.84</p>       </td>       <td>         <p>1.472.778,51</p>       </td>       <td>         <p>2.013.901,36</p>       </td>       <td>         <p>1.733.465,49</p>       </td>       <td>         <p>6.410.733,90</p>       </td>       <td>         <p>2.855.115,16</p>       </td>       <td>         <p>8.565.345,48</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO III — PROGRAMA DE INVESTIMENTOS PARA 1968
 
@@ -367,112 +357,112 @@ TOTAL GERAL.....................................................................
 
 2.4.2 - Posto médico em Vila Manoel Urbano 30.000,00
 
-\- FEIJÓ
+2.5.0 - FEIJÓ
 
-\- Construção do hospital, inclusive equipamento 100.000,00
+2.5.1 - Construção do hospital, inclusive equipamento 100.000,00
 
-– TARAUACÁ
+2.6.0 – TARAUACÁ
 
-\- Posto médico 25.000,00
+2.6.1 - Posto médico 25.000,00
 
-\- CRUZEIRO DO SUL
+2.7.0 - CRUZEIRO DO SUL
 
-\- Construção do hospital, inclusive equipamento 300.000,00
+2.7.1 - Construção do hospital, inclusive equipamento 300.000,00
 
-\- Posto de puericultura 80.000,00
+2.7.2 - Posto de puericultura 80.000,00
 
-\- Posto médico em Japiim 30.000,00
+2.7.3 - Posto médico em Japiim 30.000,00
 
-\- Posto médico em Rodrigues Alves 30.000,00
+2.7.4 - Posto médico em Rodrigues Alves 30.000,00
 
-\- Posto médico em Vila Thaumaturgo 30.000,00
+2.7.5 - Posto médico em Vila Thaumaturgo 30.000,00
 
-\- Para pesquisas de minérios 7.000,00 1.471.000,00
+2.7.6 - Para pesquisas de minérios 7.000,00 1.471.000,00
 
 3.0.0 - EDUCAÇÃO E CULTURA
 
 3.1.0 - RIO BRANCO
 
-\- Escola Técnica de Comércio 350.000,00
+3.1.1 - Escola Técnica de Comércio 350.000,00
 
-\- Grupo Escolar no bairro Cerâmica 180.000,00
+3.1.2 - Grupo Escolar no bairro Cerâmica 180.000,00
 
-\- Palácio da Cultura 400.000,00
+3.1.3 - Palácio da Cultura 400.000,00
 
-\- Escola rural na colônia Fontenele de Castro,
+3.1.4 - Escola rural na colônia Fontenele de Castro,
 
 em Vila Plácido de Castro 8.000,00
 
-– XAPURI
+3.2.0 – XAPURI
 
-\- Grupo escolar (antigo hospital) 150.000,00
+3.2.1 - Grupo escolar (antigo hospital) 150.000,00
 
-\- Escola rural na localidade Sibéria 30.000,00
+3.2.2 - Escola rural na localidade Sibéria 30.000,00
 
-\- SENA MADUREIRA
+3.3.0 - SENA MADUREIRA
 
-\- Escola rural em Vila Manoel Urbano 60.000,00
+3.3.1 - Escola rural em Vila Manoel Urbano 60.000,00
 
-\- TARAUACÁ
+3.4.0 - TARAUACÁ
 
-\- Escola Normal (antigo hospital) 150.000,00
+3.4.1 - Escola Normal (antigo hospital) 150.000,00
 
-\- Escola rural em Vila Jordão 40.000,00
+3.4.2 - Escola rural em Vila Jordão 40.000,00
 
-\- CRUZEIRO DO SUL
+3.5.0 - CRUZEIRO DO SUL
 
-\- Conclusão do ginásio 200.000,00 1.568.000,00
+3.5.1 - Conclusão do ginásio 200.000,00 1.568.000,00
 
 4.0.0 - ABASTECIMENTO
 
-\- RIO BRANCO
+4.1.0 - RIO BRANCO
 
-\- Mercadinho em Porto Acre 40.000,00
+4.1.1 - Mercadinho em Porto Acre 40.000,00
 
-\- Mercado na Rua 6 de Agosto 80.000,00
+4.1.2 - Mercado na Rua 6 de Agosto 80.000,00
 
 4.2.0 - TARAUACÁ
 
 4.2.1 - Núcleo mecanizado para beneficiamento de produtos agrícolas........ 10.000,00
 
-\- CRUZEIRO DO SUL
+4.3.0 - CRUZEIRO DO SUL
 
-\- Mercadinho de Vila Japiim 50.000,00
+4.3.1 - Mercadinho de Vila Japiim 50.000,00
 
-\- Núcleo mecanizado em Rodrigues Alves 10.000,00 190.000,00
+4.3.2 - Núcleo mecanizado em Rodrigues Alves 10.000,00 190.000,00
 
 5.0.0 - SEGURANÇA
 
-\- FEIJÓ
+5.1.0 - FEIJÓ
 
-\- Quartel da Guarda 100.000,00
+5.1.1 - Quartel da Guarda 100.000,00
 
-\- CRUZEIRO DO SUL
+5.2.0 - CRUZEIRO DO SUL
 
-\- Quartel da guarda 50.000,00 150.000,00
+5.2.1 - Quartel da guarda 50.000,00 150.000,00
 
 6.0.0 - TRANSPORTE
 
-\- RIO BRANCO
+6.1.0 - RIO BRANCO
 
-\- Ponte sobre o rio Acre 300.000,00
+6.1.1 - Ponte sobre o rio Acre 300.000,00
 
-\- Obras de conservação do aeroporto 100.000,00 400.000,00
+6.1.2 - Obras de conservação do aeroporto 100.000,00 400.000,00
 
 7.0.0 - ADMINISTRAÇÃO GERAL
 
-\- RIO BRANCO
+7.1.0 - RIO BRANCO
 
-\- Edifício do IBGE 100.000,00
+7.1.1 - Edifício do IBGE 100.000,00
 
-\- Palácio das Secretarias de Estado 700.000,00
+7.1.2 - Palácio das Secretarias de Estado 700.000,00
 
-\- Reparos e conservação de prédios públicos 300.000,00
+7.1.3 - Reparos e conservação de prédios públicos 300.000,00
 
-\- Estudos e projetos 200.000,00
+7.1.4 - Estudos e projetos 200.000,00
 
-– BRASILÉIA
+7.2.0 – BRASILÉIA
 
-\- Conclusão do prédio dos serviços administrativos do Estado (antigo mercado) ...... 90.000,00 ............................ 1.390.000,00
+7.2.1 - Conclusão do prédio dos serviços administrativos do Estado (antigo mercado) ...... 90.000,00 ............................ 1.390.000,00
 
 TOTAL................................. 6.369.000,00

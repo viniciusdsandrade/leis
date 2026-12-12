@@ -113,7 +113,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **III –** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças:
+a) Departamento de Administração e Finanças:
 
 **1.** Divisão de Recursos Humanos;
 
@@ -199,13 +199,13 @@ Departamento de Administração e Finanças:
 
 **I –** Coordenadoria de Orientação e Proteção ao Consumidor – PROCON, constituído de:
 
-Departamento de Atendimento e Orientação ao Consumidor;
+a) Departamento de Atendimento e Orientação ao Consumidor;
 
 **II –** A Coordenadoria da Criança e do Adolescente, constituída de:
 
 **a)** Departamento de Medidas Sócio-Educativas;
 
-Departamento de Garantia de Direito.
+b) Departamento de Garantia de Direito.
 
 **Parágrafo único.** Junto ao PROCON funcionarão:
 
@@ -235,13 +235,13 @@ Departamento de Garantia de Direito.
 
 **I –** Departamento do Sistema Penitenciário, constituído de:
 
-Estabelecimento Prisional ‘’São Leonardo’’;
+a) Estabelecimento Prisional ‘’São Leonardo’’;
 
-Estabelecimento Prisional ‘’Santa Luzia’’;
+b) Estabelecimento Prisional ‘’Santa Luzia’’;
 
-Penitenciária Masculina ‘’Baldomero Cavalcanti de Oliveira’’;
+c) Penitenciária Masculina ‘’Baldomero Cavalcanti de Oliveira’’;
 
-Centro Psiquiátrico Judiciário ‘’Pedro Marinho Suruagy’’.
+d) Centro Psiquiátrico Judiciário ‘’Pedro Marinho Suruagy’’.
 
 ###### Subseção II — Das Atribuições
 
@@ -307,21 +307,6 @@ G o v e r n a d o r
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR** **UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Secretário Adjunto (\*) | SE-3 | 01 | 3.000,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Assessor Técnico | AS-2 | 02 | 1.008,00 |
-| Assessor Técnico | AS-3 | 06 | 780,00 |
-| Diretor de Diretoria | DS-2 | 03 | 1.517,00 |
-| Coordenador | DS-2 | 02 | 1.517,00 |
-| Diretor de Unidade Prisional | DS-3 | 04 | 1.008,00 |
-| Diretor de Departamento | DS-4 | 06 | 780,00 |
-| Diretor de Divisão | DI | 14 | 509,00 |
-| Gerente de Programa | DS-3 | 04 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 06 | 780,00 |
-| Função Gratificada | FG-3 | 30 | 203,00 |
-| Função Gratificada | FG-4 | 18 | 169,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>         <p><strong>UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto (*)</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Diretoria</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Unidade Prisional</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>14</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>30</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>18</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>
 
 (\*) Cargo de Secretário Adjunto, Símbolo SE-3, acrescentado pelo art. 1º da Lei nº 6.321, de 03/07/2002.

@@ -72,5 +72,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES DA SILVA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

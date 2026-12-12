@@ -64,5 +64,3 @@ FONTE DE RECURSOS: FPE (01)
 **ROMILDO MAGALHÃES DA SILVA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

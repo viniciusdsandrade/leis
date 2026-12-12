@@ -757,189 +757,15 @@ baixado_em: 2026-10-13
 
 **para fins de gestão e operacionalização do Estado de Alagoas**
 
-| **AVES** |  |  |
-| --- | --- | --- |
-| **Nome científico** | **Nome comum** | **Observações\*** |
-| ***Agaporniscanus; A. fischeri; A. liliani; A. nigrigenis; A. personatus; A. pullarius; A. swindernianus e A. taranta*** | Periquitos-agapornis |  |
-| ***Agapornisroseicollis;*** | Agaporne Rose face |  |
-| ***Aidemosyne modesta*** | Diamante-modesto |  |
-| ***Aix galericulata*** | Pato-mandarim |  |
-| ***Aix sponsa*** | Pato-carolina |  |
-| ***Alectoris spp.*** | Perdiz |  |
-| ***Alopochenaegyptiaca*** | Ganso-do-nilo |  |
-| ***Amadinaerytrocephala*** | Amandine |  |
-| ***Amadinafasciata*** | Degolado |  |
-| ***Amandauaamandua*** | Bengalês da Índia |  |
-| ***Amblynurapsittacea*** | Bicolor |  |
-| ***Amblynuratrichroa*** | Tricolor |  |
-| ***Anasspp*** | Marrecos |  |
-| ***Anserspp.*** | Gansos |  |
-| ***Aythiasp.*** | Marrecos |  |
-| ***Barnardius spp.*** | Periquitos Port Lincoln |  |
-| ***Barnarrdiusbarnardi*** | Barnard e mutações |  |
-| ***Bathildaruficauda*** | *Star finch* |  |
-| ***Bolborhynchuslineola*** | Catarinas |  |
-| ***Brantacanadensis*** | Ganso-canadense |  |
-| ***Cacatua alba*** | Cacatua Alba |  |
-| ***Cacatua Galerita*** | Cacatua Galetira |  |
-| ***Cacatua Goffini*** | Cacatua Goffini |  |
-| ***Cacatua moluccensis*** | Cacatua Moluca |  |
-| ***Cacatua pastinator*** | Cacatua Pastinator (Sanguinea) |  |
-| ***Cacatua Sulphurea*** | Cacatua Sulphurea |  |
-| ***Cairinamoschata*** | Pato-doméstico |  |
-| ***Calipepla spp.*** | Perdiz da Califórnia |  |
-| ***Chalcopsittaatra*** | Loris Negro |  |
-| ***Chalcopsittaduyvenbodei*** | Loris Castanho |  |
-| ***Chloebiagouldiae*** | Diamante-de-gould |  |
-| ***Chrysolophusamherstiae*** | Faisão-*lady* |  |
-| ***Chrysolophuspictus*** | Faisão-dourado |  |
-| ***Columbaguinea*** | Pomba |  |
-| ***Columbalivia*** | Pombo-doméstico |  |
-| ***Coturnixchinensis*** | Cdorno chinesa |  |
-| ***Coturnixcoturnix*** | Codorna |  |
-| ***Cyanoramphusnovaezelandiae*** | Periquito Kakariki |  |
-| ***Cygnusatratus*** | Cisne-negro |  |
-| ***Cygnus. cygnus; C. columbianus *e *C. olor*** | Cisnes brancos |  |
-| ***Eclectusroratus*** | Papagaio Ecletus |  |
-| ***Emblema picta*** | Amandine-pintada |  |
-| ***Eolophusroseicapillus*** | Cacatua Galah |  |
-| ***EosBornea*** | LorisBornea (Loris Vermelho) |  |
-| ***Erithurahyperythra*** | Bicolor-pastel |  |
-| ***Erithuraprasina*** | Quadricolor |  |
-| ***Estrildamelpoda*** | *Orange* |  |
-| ***Forpuscoeletis*** | Forpus do pacífico |  |
-| ***Francolinusfrancolinus*** | Francolin-negro |  |
-| ***Fringillacoelebs*** | Pinzão-europeu |  |
-| ***Fringillamontfringilla*** | Pinzão-do-norte |  |
-| ***Galusspp*** | Galinha |  |
-| ***Geopeliacuneta*** | Pomba-diamante |  |
-| ***Geopeliastriata*** | Pomba- zebrinha |  |
-| ***Granatinagranatina*** | Granatina-violeta |  |
-| ***Granatinaianthinogaster*** | Granatina-púrpura |  |
-| ***Lagonosticasenegalla*** | Amarante |  |
-| ***Leiothrixlutea*** | Rouxinol-do-Japão |  |
-| ***Lonchuraatricapilla*** | Manon-cabeça-negra |  |
-| ***Lonchuracaniceps*** | Manon- cabeça-cinza |  |
-| ***Lonchuracantans*** | Manon- bico-de-prata |  |
-| ***Lonchuramaja*** | Manon-cabeça-branca |  |
-| ***Lonchuramalabarica*** | Manon- indiano |  |
-| ***Lonchurapunctulata*** | Manon-tricolor |  |
-| ***Lonchurastriata*** | *Manon* |  |
-| ***Lophuranycthemera*** | Faisão-prateado |  |
-| ***Loriuslory*** | Loris Bailarino |  |
-| ***Loriusgarrulus*** | Loris Amor-Amor |  |
-| ***Meleagrisgallopavo*** | Peru |  |
-| ***Melopsittacusundulatus*** | Periquito-australiano |  |
-| ***Neochmiaphaeton*** | *Phaeton* |  |
-| ***Neophemabourkii*** | Periquito- neofema rosa |  |
-| ***Neophemaelegans*** | Periquito-elegante |  |
-| ***Neophemapulchella*** | Periquito-turquesa |  |
-| ***Neophemasplendida*** | Periquito-esplêndido |  |
-| ***Nettarufina*** | Marreco-colorado |  |
-| ***Numidameleagris*** | Galinha-d’angola |  |
-| ***Nymphicushollandicus*** | Calopsita |  |
-| ***Ocyphapslophotes*** | Pomba-lofote |  |
-| ***Oenacapensis*** | Pomba-máscara-de-ferro |  |
-| ***Paddafuscata*** | Calafate-timor |  |
-| ***Paddaoryzivora*** | Calafate |  |
-| ***Passerdomesticus*** | Pardal |  |
-| ***Pavocristatus*** | Pavão (azul, pavão-branco, pavão-arlequim e pavão ombros-negros) |  |
-| ***Pavomuticus*** | Pavão-verde |  |
-| ***Perdixperdix*** | Perdiz parda |  |
-| ***Phasianuscolchicus*** | Faisão-de-coleira |  |
-| ***Phasianus versicolor*** | Faisão-verde |  |
-| ***Platycercusadelaidae*** | Rosela-adelaide |  |
-| ***Platycercusadscitus*** | Rosela-pálida |  |
-| ***Platycercuscaledonicus*** | Rosela-da-Caledônia |  |
-| ***Platycercuselegans*** | Rosela-elegante |  |
-| ***Platycercuseximius*** | Rosela-multicolorida |  |
-| ***Platycercusflaveolus*** | Rosela-amarela |  |
-| ***Platycercusicterotis*** | Rosela-do-Leste |  |
-| ***Poephilaacuticauda*** | Bavete-cauda-longa |  |
-| ***Poephilabichenovii (Stizopterabichenovii)*** | Diamante bichenovi |  |
-| ***Poephilacincta*** | Bavete-cauda-curta |  |
-| ***Poephilaguttata*** | Bavete-grande |  |
-| ***Poephilapersonata*** | Bavete-masqué |  |
-| ***Polytelisalexandrae*** | Periquito-príncipe de Gales e mutações |  |
-| ***Polytelisanthopeplus*** | Periquito-regente |  |
-| ***Polytelisswainsonii*** | Periquito-soberbo |  |
-| ***Polytelisswainsonni*** | Barraband e mutações |  |
-| ***Psephotushaematonotus*** | Periquito-dorso-vermelho |  |
-| ***Psephotusvarius*** | Periquito-de-mulga |  |
-| ***PseudeosFuscata*** | LorisDusky |  |
-| ***Psitacullaeupatria*** | Periquito-alexandrino |  |
-| ***Psitacullakrameri*** | Periquito-*ring-neck* |  |
-| ***PsittaculaAlexandri*** | Moustache e mutações |  |
-| ***Psittaculacyanocephala*** | Cabeça de Ameixa e mutações |  |
-| ***Psittacuserithacus*** | Papagaio do Congo |  |
-| ***Pytiliamelba*** | Melba |  |
-| ***Serinuscanarius*** | Canário-do-reino (ou belga) |  |
-| ***Sporaeginthussubflavus*** | Laranjinha |  |
-| ***Stagonopleuraguttata*** | *Sparrow* |  |
-| ***Streptopeliadecaocto*** | Rolinha-de-coleira |  |
-| ***Struthiocamelus*** | Avestruz- |  |
-| ***Syrmaticusreevesii*** | Faisão-venerado |  |
-| ***Tadornaspp.*** | Tadorna |  |
-| ***Taeniopygiaguttata*** | Diamante-mandarim |  |
-| ***Tragopansatyra*** | Faisão-satira |  |
-| ***Tragopantemminckii*** | Faisão-*teminck* |  |
-| ***Trichoglossuseuteles*** | LorisEuteles |  |
-| ***Trichoglossushaematodus*** | LorisArco-Íiris |  |
-| ***Trichoglossusmollucanus*** | Loris Montanha Azul |  |
-| ***Trichoglossusornatus*** | Lorisornatus |  |
-| ***Uraeginthusspp*** | Peito-celeste |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>AVES</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Nome científico</strong></p>       </td>       <td>         <p><strong>Nome comum</strong></p>       </td>       <td>         <p><strong>Observações*</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Agaporniscanus; A. fischeri; A. liliani; A. nigrigenis; A. personatus; A. pullarius; A. swindernianus e A. taranta</em></strong> </p>       </td>       <td>         <p>Periquitos-agapornis</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Agapornisroseicollis;</em></strong></p>       </td>       <td>         <p>Agaporne Rose face</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Aidemosyne modesta</em></strong> </p>       </td>       <td>         <p>Diamante-modesto</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Aix galericulata</em></strong></p>       </td>       <td>         <p>Pato-mandarim</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Aix sponsa</em></strong></p>       </td>       <td>         <p>Pato-carolina</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Alectoris spp.</em></strong> </p>       </td>       <td>         <p>Perdiz</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Alopochenaegyptiaca</em></strong></p>       </td>       <td>         <p>Ganso-do-nilo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Amadinaerytrocephala</em></strong></p>       </td>       <td>         <p>Amandine</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Amadinafasciata</em></strong></p>       </td>       <td>         <p>Degolado </p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Amandauaamandua</em></strong></p>       </td>       <td>         <p>Bengalês da Índia</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Amblynurapsittacea</em></strong></p>       </td>       <td>         <p>Bicolor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Amblynuratrichroa</em></strong></p>       </td>       <td>         <p>Tricolor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Anasspp</em></strong></p>       </td>       <td>         <p>Marrecos</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Anserspp.</em></strong></p>       </td>       <td>         <p>Gansos</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Aythiasp.</em></strong></p>       </td>       <td>         <p>Marrecos</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Barnardius spp.</em></strong></p>       </td>       <td>         <p>Periquitos Port Lincoln </p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Barnarrdiusbarnardi</em></strong></p>       </td>       <td>         <p>Barnard e mutações</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bathildaruficauda</em></strong></p>       </td>       <td>         <p><em>Star finch</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bolborhynchuslineola</em></strong></p>       </td>       <td>         <p>Catarinas</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Brantacanadensis</em></strong></p>       </td>       <td>         <p>Ganso-canadense</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua alba</em></strong></p>       </td>       <td>         <p>Cacatua Alba</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua Galerita</em></strong></p>       </td>       <td>         <p>Cacatua Galetira</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua Goffini</em></strong></p>       </td>       <td>         <p>Cacatua Goffini</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua moluccensis</em></strong></p>       </td>       <td>         <p>Cacatua Moluca</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua pastinator</em></strong></p>       </td>       <td>         <p>Cacatua Pastinator (Sanguinea)</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cacatua Sulphurea</em></strong></p>       </td>       <td>         <p>Cacatua Sulphurea</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cairinamoschata</em></strong></p>       </td>       <td>         <p>Pato-doméstico</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Calipepla spp.</em></strong></p>       </td>       <td>         <p>Perdiz da Califórnia</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chalcopsittaatra</em></strong></p>       </td>       <td>         <p>Loris Negro</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chalcopsittaduyvenbodei</em></strong></p>       </td>       <td>         <p>Loris Castanho</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chloebiagouldiae</em></strong></p>       </td>       <td>         <p>Diamante-de-gould</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chrysolophusamherstiae</em></strong></p>       </td>       <td>         <p>Faisão-<em>lady</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chrysolophuspictus</em></strong></p>       </td>       <td>         <p>Faisão-dourado</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Columbaguinea</em></strong></p>       </td>       <td>         <p>Pomba</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Columbalivia</em></strong></p>       </td>       <td>         <p>Pombo-doméstico</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Coturnixchinensis</em></strong></p>       </td>       <td>         <p>Cdorno chinesa</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Coturnixcoturnix</em></strong></p>       </td>       <td>         <p>Codorna</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cyanoramphusnovaezelandiae</em></strong></p>       </td>       <td>         <p>Periquito Kakariki</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cygnusatratus</em></strong></p>       </td>       <td>         <p>Cisne-negro</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cygnus. cygnus; C. columbianus</em></strong><strong>e</strong><strong><em> C. olor</em></strong></p>       </td>       <td>         <p>Cisnes brancos</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Eclectusroratus</em></strong></p>       </td>       <td>         <p>Papagaio Ecletus</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Emblema picta</em></strong></p>       </td>       <td>         <p>Amandine-pintada</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Eolophusroseicapillus</em></strong></p>       </td>       <td>         <p>Cacatua Galah</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>EosBornea</em></strong></p>       </td>       <td>         <p>LorisBornea (Loris Vermelho)</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Erithurahyperythra</em></strong></p>       </td>       <td>         <p>Bicolor-pastel</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Erithuraprasina</em></strong></p>       </td>       <td>         <p>Quadricolor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Estrildamelpoda</em></strong></p>       </td>       <td>         <p><em>Orange</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Forpuscoeletis</em></strong></p>       </td>       <td>         <p>Forpus do pacífico</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Francolinusfrancolinus</em></strong></p>       </td>       <td>         <p>Francolin-negro</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Fringillacoelebs</em></strong></p>       </td>       <td>         <p>Pinzão-europeu</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Fringillamontfringilla</em></strong></p>       </td>       <td>         <p>Pinzão-do-norte</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Galusspp</em></strong></p>       </td>       <td>         <p>Galinha</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Geopeliacuneta</em></strong></p>       </td>       <td>         <p>Pomba-diamante</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Geopeliastriata</em></strong></p>       </td>       <td>         <p>Pomba- zebrinha</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Granatinagranatina</em></strong></p>       </td>       <td>         <p>Granatina-violeta</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Granatinaianthinogaster</em></strong></p>       </td>       <td>         <p>Granatina-púrpura</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lagonosticasenegalla</em></strong></p>       </td>       <td>         <p>Amarante</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Leiothrixlutea</em></strong></p>       </td>       <td>         <p>Rouxinol-do-Japão</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchuraatricapilla</em></strong></p>       </td>       <td>         <p>Manon-cabeça-negra</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchuracaniceps</em></strong></p>       </td>       <td>         <p>Manon- cabeça-cinza</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchuracantans</em></strong></p>       </td>       <td>         <p>Manon- bico-de-prata</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchuramaja</em></strong></p>       </td>       <td>         <p>Manon-cabeça-branca</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchuramalabarica</em></strong></p>       </td>       <td>         <p>Manon- indiano</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchurapunctulata</em></strong></p>       </td>       <td>         <p>Manon-tricolor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lonchurastriata</em></strong></p>       </td>       <td>         <p><em>Manon</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lophuranycthemera</em></strong></p>       </td>       <td>         <p>Faisão-prateado</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Loriuslory</em></strong></p>       </td>       <td>         <p>Loris Bailarino</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Loriusgarrulus</em></strong></p>       </td>       <td>         <p>Loris Amor-Amor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Meleagrisgallopavo</em></strong></p>       </td>       <td>         <p>Peru</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Melopsittacusundulatus</em></strong></p>       </td>       <td>         <p>Periquito-australiano</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Neochmiaphaeton</em></strong></p>       </td>       <td>         <p><em>Phaeton</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Neophemabourkii</em></strong></p>       </td>       <td>         <p>Periquito- neofema rosa</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Neophemaelegans</em></strong></p>       </td>       <td>         <p>Periquito-elegante</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Neophemapulchella</em></strong></p>       </td>       <td>         <p>Periquito-turquesa</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Neophemasplendida</em></strong></p>       </td>       <td>         <p>Periquito-esplêndido</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Nettarufina</em></strong></p>       </td>       <td>         <p>Marreco-colorado</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Numidameleagris</em></strong></p>       </td>       <td>         <p>Galinha-d’angola</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Nymphicushollandicus</em></strong></p>       </td>       <td>         <p>Calopsita</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Ocyphapslophotes</em></strong></p>       </td>       <td>         <p>Pomba-lofote</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Oenacapensis</em></strong></p>       </td>       <td>         <p>Pomba-máscara-de-ferro</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Paddafuscata</em></strong></p>       </td>       <td>         <p>Calafate-timor</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Paddaoryzivora</em></strong></p>       </td>       <td>         <p>Calafate</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Passerdomesticus</em></strong></p>       </td>       <td>         <p>Pardal</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Pavocristatus</em></strong></p>       </td>       <td>         <p>Pavão (azul, pavão-branco, pavão-arlequim e pavão ombros-negros)</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Pavomuticus</em></strong></p>       </td>       <td>         <p>Pavão-verde</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Perdixperdix</em></strong></p>       </td>       <td>         <p>Perdiz parda</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Phasianuscolchicus</em></strong></p>       </td>       <td>         <p>Faisão-de-coleira</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Phasianus versicolor</em></strong></p>       </td>       <td>         <p>Faisão-verde</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercusadelaidae</em></strong></p>       </td>       <td>         <p>Rosela-adelaide</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercusadscitus</em></strong></p>       </td>       <td>         <p>Rosela-pálida</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercuscaledonicus</em></strong></p>       </td>       <td>         <p>Rosela-da-Caledônia</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercuselegans</em></strong></p>       </td>       <td>         <p>Rosela-elegante</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercuseximius</em></strong></p>       </td>       <td>         <p>Rosela-multicolorida</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercusflaveolus</em></strong></p>       </td>       <td>         <p>Rosela-amarela</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Platycercusicterotis</em></strong></p>       </td>       <td>         <p>Rosela-do-Leste</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Poephilaacuticauda</em></strong></p>       </td>       <td>         <p>Bavete-cauda-longa</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Poephilabichenovii (Stizopterabichenovii)</em></strong></p>       </td>       <td>         <p>Diamante bichenovi</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Poephilacincta</em></strong></p>       </td>       <td>         <p>Bavete-cauda-curta</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Poephilaguttata</em></strong></p>       </td>       <td>         <p>Bavete-grande</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Poephilapersonata</em></strong></p>       </td>       <td>         <p>Bavete-masqué</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Polytelisalexandrae</em></strong></p>       </td>       <td>         <p>Periquito-príncipe de Gales e mutações</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Polytelisanthopeplus</em></strong></p>       </td>       <td>         <p>Periquito-regente</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Polytelisswainsonii</em></strong></p>       </td>       <td>         <p>Periquito-soberbo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Polytelisswainsonni</em></strong></p>       </td>       <td>         <p>Barraband e mutações</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psephotushaematonotus</em></strong></p>       </td>       <td>         <p>Periquito-dorso-vermelho</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psephotusvarius</em></strong></p>       </td>       <td>         <p>Periquito-de-mulga</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>PseudeosFuscata</em></strong></p>       </td>       <td>         <p>LorisDusky</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psitacullaeupatria</em></strong></p>       </td>       <td>         <p>Periquito-alexandrino</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psitacullakrameri</em></strong></p>       </td>       <td>         <p>Periquito-<em>ring-neck</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>PsittaculaAlexandri</em></strong></p>       </td>       <td>         <p>Moustache e mutações</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psittaculacyanocephala</em></strong></p>       </td>       <td>         <p>Cabeça de Ameixa e mutações</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Psittacuserithacus</em></strong></p>       </td>       <td>         <p>Papagaio do Congo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Pytiliamelba</em></strong></p>       </td>       <td>         <p>Melba</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Serinuscanarius</em></strong></p>       </td>       <td>         <p>Canário-do-reino (ou belga)</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Sporaeginthussubflavus</em></strong></p>       </td>       <td>         <p>Laranjinha</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Stagonopleuraguttata</em></strong></p>       </td>       <td>         <p><em>Sparrow</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Streptopeliadecaocto</em></strong></p>       </td>       <td>         <p>Rolinha-de-coleira</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Struthiocamelus</em></strong></p>       </td>       <td>         <p>Avestruz-</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Syrmaticusreevesii</em></strong></p>       </td>       <td>         <p>Faisão-venerado</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Tadornaspp.</em></strong></p>       </td>       <td>         <p>Tadorna</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Taeniopygiaguttata</em></strong></p>       </td>       <td>         <p>Diamante-mandarim</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Tragopansatyra</em></strong></p>       </td>       <td>         <p>Faisão-satira</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Tragopantemminckii</em></strong></p>       </td>       <td>         <p>Faisão-<em>teminck</em></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Trichoglossuseuteles</em></strong></p>       </td>       <td>         <p>LorisEuteles</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Trichoglossushaematodus</em></strong></p>       </td>       <td>         <p>LorisArco-Íiris</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Trichoglossusmollucanus</em></strong></p>       </td>       <td>         <p>Loris Montanha Azul</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Trichoglossusornatus</em></strong></p>       </td>       <td>         <p>Lorisornatus</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Uraeginthusspp</em></strong></p>       </td>       <td>         <p>Peito-celeste</p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-| **MAMÍFEROS** |  |  |
-| --- | --- | --- |
-| **Nome científico** | **Nome comum** | **Observações \*** |
-| ***Bosindicus*** | Gado zebuíno |  |
-| ***Bostaurus*** | Gado bovino |  |
-| ***Bubalusbubalis*** | Búfalo-doméstico | Exceto populações asselvajadas, sujeitas ao manejo para controle ou erradicação |
-| ***Camelusbactrianus*** | Camelo |  |
-| ***Camelusdromedarius*** | Dromedário |  |
-| ***Canis familiaris*** | Cão |  |
-| ***Capra hircus***. | Cabra | Exceto populações asselvajadas, sujeitas ao manejo para controle ou erradicação |
-| ***Equusasinus*** | Jumento |  |
-| ***Equuscaballus*** | Cavalo |  |
-| ***Caviaporcellus*** | Cobaia ou porquinho-da-índia |  |
-| ***Chinchillalanigera*** | Chinchila | Anexo I CITES - Requer Licença CITES para importação e exportação somente para espécimes originários da natureza. |
-| ***Cricetuscricetus*** | Hamster |  |
-| ***Equusasinus*** | Jumento |  |
-| ***Equuscaballus*** | Cavalo |  |
-| ***Feliscattus*** | Gato |  |
-| ***Merionesunguiculatus*** | Gerbil ou esquillo da Mongólia |  |
-| ***Lama glama*** | Lhama |  |
-| ***Lama pacos*** | Alpaca |  |
-| ***Mus musculus*** | Camundongo |  |
-| ***Oryctolaguscuniculus*** | Coelho |  |
-| ***Ovis aries*** | Ovelha |  |
-| ***Phodopusssp.*** | Hamster chinês (siberiano) |  |
-| ***Rattusnorvegicus*** | Ratazana |  |
-| ***Rattusrattus*** | Rato-de-telhado |  |
-| ***Susscrofa*** | Porco | Exceto o javali-europeu - *Susscrofascrofa*, isento de autorização ou licença somente para comercialização de animais abatidos ou partes |
+<table>   <tbody>     <tr>       <td>         <p><strong>MAMÍFEROS</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Nome científico</strong></p>       </td>       <td>         <p><strong>Nome comum</strong></p>       </td>       <td>         <p><strong>Observações *</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bosindicus</em></strong></p>       </td>       <td>         <p>Gado zebuíno</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bostaurus</em></strong></p>       </td>       <td>         <p>Gado bovino</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bubalusbubalis</em></strong></p>       </td>       <td>         <p>Búfalo-doméstico</p>       </td>       <td>         <p>Exceto populações asselvajadas, sujeitas ao manejo para controle ou erradicação</p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Camelusbactrianus</em></strong></p>       </td>       <td>         <p>Camelo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Camelusdromedarius</em></strong></p>       </td>       <td>         <p>Dromedário</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Canis familiaris</em></strong></p>       </td>       <td>         <p>Cão</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Capra hircus</em></strong><strong>.</strong></p>       </td>       <td>         <p>Cabra</p>       </td>       <td>         <p>Exceto populações asselvajadas, sujeitas ao manejo para controle ou erradicação</p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Equusasinus</em></strong></p>       </td>       <td>         <p>Jumento</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Equuscaballus</em></strong></p>       </td>       <td>         <p>Cavalo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Caviaporcellus</em></strong></p>       </td>       <td>         <p>Cobaia ou porquinho-da-índia</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Chinchillalanigera</em></strong></p>       </td>       <td>         <p>Chinchila</p>       </td>       <td>         <p>Anexo I CITES - Requer Licença CITES para importação e exportação somente para espécimes originários da natureza. </p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Cricetuscricetus</em></strong></p>       </td>       <td>         <p>Hamster</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Equusasinus</em></strong></p>       </td>       <td>         <p>Jumento</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Equuscaballus</em></strong></p>       </td>       <td>         <p>Cavalo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Feliscattus</em></strong></p>       </td>       <td>         <p>Gato</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Merionesunguiculatus</em></strong></p>       </td>       <td>         <p>Gerbil ou esquillo da Mongólia</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lama glama</em></strong></p>       </td>       <td>         <p>Lhama</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lama pacos</em></strong></p>       </td>       <td>         <p>Alpaca</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Mus musculus</em></strong></p>       </td>       <td>         <p>Camundongo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Oryctolaguscuniculus</em></strong></p>       </td>       <td>         <p>Coelho</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Ovis aries</em></strong></p>       </td>       <td>         <p>Ovelha</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Phodopusssp.</em></strong></p>       </td>       <td>         <p>Hamster chinês (siberiano)</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Rattusnorvegicus</em></strong></p>       </td>       <td>         <p>Ratazana</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Rattusrattus</em></strong></p>       </td>       <td>         <p>Rato-de-telhado</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Susscrofa</em></strong></p>       </td>       <td>         <p>Porco</p>       </td>       <td>         <p>Exceto o javali-europeu - <em>Susscrofascrofa</em>, isento de autorização ou licença somente para comercialização de animais abatidos ou partes</p>       </td>     </tr>   </tbody> </table>
 
-| **INSETOS** |  |  |
-| --- | --- | --- |
-| **Nome científico** | **Nome comum** | **Observações \*** |
-| ***Achetadomesticus*** | Grilo |  |
-| ***Apismellifera*** | Abelhas |  |
-| ***Bombyx *sp** | Bicho-da-seda |  |
-| ***Drosophilamelanogaster*** | Drosófila |  |
-| ***Gryllusassimilis*** | Grilo-preto |  |
-| ***Leurolestescircunvagans*** | Barata |  |
-| ***Nauphoetacinerea*** | Barata-cinerea |  |
-| ***Tenebriomolitor*** | Tenébrio |  |
-| ***Zophobasmorio*** | Tenebrio-gigante |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>INSETOS</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Nome científico</strong></p>       </td>       <td>         <p><strong>Nome comum</strong></p>       </td>       <td>         <p><strong>Observações *</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Achetadomesticus</em></strong></p>       </td>       <td>         <p>Grilo</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Apismellifera</em></strong></p>       </td>       <td>         <p>Abelhas </p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Bombyx</em></strong><strong>sp</strong></p>       </td>       <td>         <p>Bicho-da-seda</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Drosophilamelanogaster</em></strong></p>       </td>       <td>         <p>Drosófila</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Gryllusassimilis</em></strong></p>       </td>       <td>         <p>Grilo-preto</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Leurolestescircunvagans</em></strong></p>       </td>       <td>         <p>Barata</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Nauphoetacinerea</em></strong></p>       </td>       <td>         <p>Barata-cinerea</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Tenebriomolitor</em></strong></p>       </td>       <td>         <p>Tenébrio</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Zophobasmorio</em></strong></p>       </td>       <td>         <p>Tenebrio-gigante</p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-| **MOLUSCA (GASTROPODA)** |  |  |
-| --- | --- | --- |
-| **Nome científico** | **Nome comum** | **Observações \*** |
-| ***Helixsp.*** | Escargot |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>MOLUSCA (GASTROPODA)</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Nome científico</strong></p>       </td>       <td>         <p><strong>Nome comum</strong></p>       </td>       <td>         <p><strong>Observações *</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Helixsp.</em></strong></p>       </td>       <td>         <p>Escargot</p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-| **ANNELIDA** |  |  |
-| --- | --- | --- |
-| **Nome científico** | **Nome comum** | **Observações \*** |
-| ***Lumbricina.*** | Minhoca |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>ANNELIDA</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Nome científico</strong></p>       </td>       <td>         <p><strong>Nome comum</strong></p>       </td>       <td>         <p><strong>Observações *</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong><em>Lumbricina.</em></strong></p>       </td>       <td>         <p>Minhoca</p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 \* Para qualquer espécie que passe a integrar uma das listas de Anexos da CITES**1** (I, II e III) fica automaticamente obrigada a emissão de licenças CITES, exclusivamente para importação e exportação de seus espécimes. A saída de espécies das listas de Anexos desobriga à emissão de licenças para importação e exportação de seus espécimes.
 
@@ -949,82 +775,81 @@ baixado_em: 2026-10-13
 
 **São expressamente proibidas a criação comercial e a comercialização dos seguintes Classes e Ordens de animais da fauna silvestre nativa, autóctones, para estimação (companhia, ambientação e ornamentação):**
 
-| **VERTEBRADOS** |
-| --- |
+<table>   <tbody>     <tr>       <td>         <p><strong>VERTEBRADOS</strong></p>       </td>     </tr>   </tbody> </table>
 
-**MAMIFEROSDAS ORDENS**
+**MAMIFEROS | DAS ORDENS**
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Sirenia" \\o "Sirenia"SIRENIA
+SIRENIA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Pilosa" \\o "Pilosa"PILOSA
+PILOSA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Primates" \\o "Primates"PRIMATES
+PRIMATES
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Chiroptera" \\o "Chiroptera"CHIROPTERA
+CHIROPTERA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Carnivora" \\o "Carnivora"CARNIVORA
+CARNIVORA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Perissodactyla" \\o "Perissodactyla"PERISSODACTYLA
+PERISSODACTYLA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Artiodactyla" \\o "Artiodactyla"ARTIODACTYLA
+ARTIODACTYLA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Cetacea" \\o "Cetacea"CETACEA
+CETACEA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Rodentia" \\o "Rodentia"RODENTIA**Exceções**
-
--
+RODENTIA | **Exceções**
 
 -
 
-**Permitida toda aSubfamília**HYPERLINK "http://pt.wikipedia.org/wiki/Callitrichinae" \\o "Callitrichinae"***Callitrichinae *da**
+-
 
-**Família**HYPERLINK "http://pt.wikipedia.org/wiki/Cebidae" \\o "Cebidae"***Cebidae***
+**Permitida toda aSubfamília *Callitrichinae *da**
+
+**Família *Cebidae***
 
 -
 
 **Permitidasas espécies *Galictis cuja,Galictis***
 
-***vittata* e *Mustela africana *da Família** HYPERLINK "http://pt.wikipedia.org/wiki/Mustelidae" \\o "Mustelidae"***Mustelidae***
+***vittata* e *Mustela africana *da Família *Mustelidae***
 
-**Permitida toda a Família** HYPERLINK "http://pt.wikipedia.org/wiki/Cervidae" \\o "Cervidae"***Cervidae***
-
--
-
-**Permitido toda a família** HYPERLINK "http://pt.wikipedia.org/wiki/Erethizontidae" \\o "Erethizontidae"***Erethizontidae***
+**Permitida toda a Família *Cervidae***
 
 -
 
-**RÉPTEIS:DAS ORDENS**
+**Permitido toda a família *Erethizontidae***
+
+-
+
+**RÉPTEIS: | DAS ORDENS**
 
 TESTUDINATA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Crocodylia" \\o "Crocodylia"CROCODYLIA
+CROCODYLIA
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Squamata" \\o "Squamata"SQUAMATA
+SQUAMATA
 
 **E SUBORDEM SERPENTES, das**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Anomalepididae" \\o "Anomalepididae"*Anomalepididae*
+Família *Anomalepididae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Typhlopidae" \\o "Typhlopidae"*Typhlopidae*
+Família *Typhlopidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Leptotyphlopidae" \\o "Leptotyphlopidae"*Leptotyphlopidae*
+Família *Leptotyphlopidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Aniliidae" \\o "Aniliidae"*Aniliidae*
+Família *Aniliidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Dipsadidae" \\o "Dipsadidae"*Dipsadidae*
+Família *Dipsadidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Elapidae" \\o "Elapidae"*Elapidae*
+Família *Elapidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Viperidae" \\o "Viperidae"*Viperidae*.
+Família *Viperidae*.
 
-**Permitido todos, exceto das Famílias**HYPERLINK "http://pt.wikipedia.org/wiki/Cheloniidae" \\o "Cheloniidae"*Cheloniidae*,
+**Permitido todos, exceto das Famílias***Cheloniidae*,
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Dermochelyidae" \\o "Dermochelyidae"*Dermochelyidae*, HYPERLINK "http://pt.wikipedia.org/wiki/Podocnemididae" \\o "Podocnemididae"*Podocnemididae*.
+*Dermochelyidae*, *Podocnemididae*.
 
 **Permitido todos, exceto da Família**
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Amphisbaenidae" \\o "Amphisbaenidae"*Amphisbaenidae*
+*Amphisbaenidae*
 
 -
 
@@ -1032,79 +857,79 @@ HYPERLINK "http://pt.wikipedia.org/wiki/Amphisbaenidae" \\o "Amphisbaenidae"*Amp
 
 **Subordem.**
 
-**ANFÍBIOSDAS ORDENS**
+**ANFÍBIOS | DAS ORDENS**
 
 ANURA
 
 GYMNOPHIONA
 
-**Permitidas as Famílias** HYPERLINK "http://pt.wikipedia.org/wiki/Dendrobatidae" \\o "Dendrobatidae"***Dendrobatidae* e** HYPERLINK "http://pt.wikipedia.org/wiki/Hylidae" \\o "Hylidae"***Hylidae***.
+**Permitidas as Famílias *Dendrobatidae* e *Hylidae***.
 
 -
 
-**AVESDAS ORDENS**
+**AVES | DAS ORDENS**
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Sphenisciformes" \\o "Sphenisciformes"SPHENISCIFORMES:
+SPHENISCIFORMES:
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Procellariiformes" \\o "Procellariiformes"PROCELLARIIFORMES, **da**
+PROCELLARIIFORMES, **da**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Diomedeidae" \\o "Diomedeidae"*Diomedeidae*
+Família *Diomedeidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Procellariidae" \\o "Procellariidae"*Procellariidae*
+Família *Procellariidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Hydrobatidae" \\o "Hydrobatidae"*Hydrobatidae*
+Família *Hydrobatidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Pelecanoididae" \\o "Pelecanoididae"*Pelecanoididae*
+Família *Pelecanoididae*
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Phaethontiformes" \\o "Phaethontiformes"PHAETHONTIFORMES: **da**
+PHAETHONTIFORMES: **da**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Phaethontidae" \\o "Phaethontidae"*Phaethontidae*
+Família *Phaethontidae*
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Suliformes" \\o "Suliformes"SULIFORMES: **da**
+SULIFORMES: **da**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Sulidae" \\o "Sulidae"*Sulidae*
+Família *Sulidae*
 
-FamíliaHYPERLINK "http://pt.wikipedia.org/wiki/Phalacrocoracidae" \\o "Phalacrocoracidae"*Phalacrocoracidae*
+Família*Phalacrocoracidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Anhingidae" \\o "Anhingidae"*Anhingidae*
+Família *Anhingidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Fregatidae" \\o "Fregatidae"*Fregatidae*
+Família *Fregatidae*
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Pelecaniformes" \\o "Pelecaniformes"PELECANIFORMES: **da**
+PELECANIFORMES: **da**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Pelecanidae" \\o "Pelecanidae"*Pelecanidae*
+Família *Pelecanidae*
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Charadriiformes" \\o "Charadriiformes"CHARADRIIFORMES: **da**
+CHARADRIIFORMES: **da**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Haematopodidae" \\o "Haematopodidae"*Haematopodidae*
+Família *Haematopodidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Recurvirostridae" \\o "Recurvirostridae"*Recurvirostridae*
+Família *Recurvirostridae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Burhinidae" \\o "Burhinidae"*Burhinidae*
+Família *Burhinidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Chionididae" \\o "Chionididae"*Chionididae*
+Família *Chionididae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Scolopacidae" \\o "Scolopacidae"*Scolopacidae*
+Família *Scolopacidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Thinocoridae" \\o "Thinocoridae"*Thinocoridae*
+Família *Thinocoridae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Rostratulidae" \\o "Rostratulidae"*Rostratulidae*
+Família *Rostratulidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Glareolidae" \\o "Glareolidae"*Glareolidae*
+Família *Glareolidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Stercorariidae" \\o "Stercorariidae"*Stercorariidae*
+Família *Stercorariidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Laridae" \\o "Laridae"*Laridae*
+Família *Laridae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Sternidae" \\o "Sternidae"*Sternidae*
+Família *Sternidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Rhynchopidae" \\o "Rhynchopidae"*Rhynchopidae*
+Família *Rhynchopidae*
 
-HYPERLINK "http://pt.wikipedia.org/wiki/Apodiformes" \\o "Apodiformes"APODIFORMES: **das**
+APODIFORMES: **das**
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Apodidae" \\o "Apodidae"*Apodidae*
+Família *Apodidae*
 
-Família HYPERLINK "http://pt.wikipedia.org/wiki/Trochilidae" \\o "Trochilidae"*Trochilidae*
+Família *Trochilidae*
 
 -
 
@@ -1120,10 +945,7 @@ Família HYPERLINK "http://pt.wikipedia.org/wiki/Trochilidae" \\o "Trochilidae"*
 
 **Permitidas todas as demais Famílias**
 
-|  | **INVERTEBRADOS** |  |
-| --- | --- | --- |
-| **ARACHNIDA** | **DAS ORDENS** ACARINA AMBLYPYGI OPILIONES PALPIGRADI PSEUDOSCORPIONIDA RICINULEI SCHIZOMIDA SCORPIONES SOLIFUGAE THELYPHONIDA ARANEAE | **Exceções** - - - - - - - - - - **Permitidos os das FamíliasSalticidae e** **Theraphosidae** |
-| **INSECTA** | **DAS ORDENS** BLATTODEA DERMAPTERA DIPTERA EPHEMEROPTERA EMBIOPTERA GRYLLOBLATTODEA HEMIPTERA ISOPTERA MANTODEA MANTOPHASMATODEA MECOPTERA MEGALOPTERA NEUROPTERA ODONATA ORTHOPTERA PHTHIRAPTERA PLECOPTERA PSOCOPTERA RAPHIDIOPTERA SIPHONAPTERA STREPSIPTERA TRICHOPTERA THYSANOPTERA ZORAPTERA | - - - - - - - - - - - - - - - - - - - - - - - - |
+<table> <tbody> <tr> <td> <p><br></p> </td> <td> <p><strong>INVERTEBRADOS</strong></p> </td> </tr> <tr> <td> <p><strong>ARACHNIDA</strong></p> </td> <td> <p><strong>DAS ORDENS</strong></p> <p>ACARINA</p> <p>AMBLYPYGI</p> <p>OPILIONES</p> <p>PALPIGRADI</p> <p>PSEUDOSCORPIONIDA</p> <p>RICINULEI</p> <p>SCHIZOMIDA</p> <p>SCORPIONES</p> <p>SOLIFUGAE</p> <p>THELYPHONIDA</p> <p>ARANEAE</p> <p><br></p> </td> <td> <p><strong>Exceções</strong></p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p>-</p> <p><strong>Permitidos os das Famílias</strong><strong>Salticidae</strong><strong> e</strong></p> <p><strong>Theraphosidae</strong></p> </td> </tr> <tr> <td> <p><strong>INSECTA</strong></p> </td> <td> <p><strong>DAS ORDENS</strong></p> <p>BLATTODEA</p> <p>DERMAPTERA</p> <p>DIPTERA</p> <p>EPHEMEROPTERA</p> <p>EMBIOPTERA</p> <p>GRYLLOBLATTODEA</p> <p>HEMIPTERA</p> <p>ISOPTERA</p> <p>MANTODEA</p> <p>MANTOPHASMATODEA</p> <p>MECOPTERA</p> <p>MEGALOPTERA</p> <p>NEUROPTERA</p> <p>ODONATA</p> <p>ORTHOPTERA</p> <p>PHTHIRAPTERA</p> <p>PLECOPTERA</p> <p>PSOCOPTERA</p> <p>RAPHIDIOPTERA</p> <p>SIPHONAPTERA</p> <p>STREPSIPTERA</p> <p>TRICHOPTERA</p> <p>THYSANOPTERA</p> <p>ZORAPTERA</p> </td> <td> <p><br></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> <p><strong>-</strong></p> </td> </tr> </tbody> </table>
 
 As espécies e famílias em “exceção” podem ser criadas.
 

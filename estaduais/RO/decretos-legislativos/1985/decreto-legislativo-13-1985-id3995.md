@@ -39,7 +39,7 @@ Presidente
 
 Ao Decreto Legislativo nº 13, de 09 de outubro de 1985, publicado no Diário Oficial do Estado nº 930, de 22 de outubro de 1985.
 
-Onde se lê:
+01) Onde se lê:
 
 **Art. 2º** - Colorado D’Oeste
 

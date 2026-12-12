@@ -65,5 +65,3 @@ baixado_em: 2026-10-13
 | DOCUMENTOS COMPROBATÓRIOS: Certificado do 2º Grau e do Curso de Auxiliar de Necrópsia. |  |
 | ÁREA DE RECRUTAMENTO: Interna através de seleção e externa, mediante concurso público. |  |
 | PERSPECTIVA DE CARREIRA: Horizontal e vertical conforme o estabelecimento em ato do Poder Executivo. PROMOÇÃO: |  |
-
-SEITE \\\*Arabisch 3

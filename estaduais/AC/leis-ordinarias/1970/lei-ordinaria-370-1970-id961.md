@@ -92,5 +92,3 @@ TOTAL 23.970,00
 3.170,00
 
 TOTAL 23.970,00
-
-SEITE \\\*Arabisch 3

@@ -39,43 +39,43 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **I** – Não delegáveis:
 
-aquelas conferias aos Secretários de Estado;
+a) aquelas conferias aos Secretários de Estado;
 
-exercer a direção superior da AGE, dirigindo, coordenando suas atividades e orientando-lhe a atuação;
+b) exercer a direção superior da AGE, dirigindo, coordenando suas atividades e orientando-lhe a atuação;
 
-promover os contatos externos necessários ao desenvolvimento das atividades da AGE;
+c) promover os contatos externos necessários ao desenvolvimento das atividades da AGE;
 
-assessorar o Governador do Estado em assuntos de competência da AGE;
+d) assessorar o Governador do Estado em assuntos de competência da AGE;
 
-manter contato com Órgãos e Entidades Públicas ligadas às funções de auditoria;
+e) manter contato com Órgãos e Entidades Públicas ligadas às funções de auditoria;
 
-atender às solicitações e convocações da Assembléia Legislativa;
+f) atender às solicitações e convocações da Assembléia Legislativa;
 
-representar ao Governador do Estado sobre irregularidades e abusos que verificar;
+g) representar ao Governador do Estado sobre irregularidades e abusos que verificar;
 
-indicar auditores internos estaduais para compor os Conselhos Fiscais de empresas públicas e sociedades de economia mista, quando solicitado;
+h) indicar auditores internos estaduais para compor os Conselhos Fiscais de empresas públicas e sociedades de economia mista, quando solicitado;
 
-propor ao Governador do Estado a adoção de diretrizes para formulação da política de controle interno do Estado;
+i) propor ao Governador do Estado a adoção de diretrizes para formulação da política de controle interno do Estado;
 
-expedir Portarias e outros atos de natureza interna da AGE;
+j) expedir Portarias e outros atos de natureza interna da AGE;
 
-apresentar ao Governador do Estado relatório das atividades da AGE;
+k) apresentar ao Governador do Estado relatório das atividades da AGE;
 
-aprovar proposta orçamentária anual da AGE, bem como suas alterações;
+l) aprovar proposta orçamentária anual da AGE, bem como suas alterações;
 
-indicar auditor ou auditores internos estaduais para prestar serviço de natureza técnica, ao Ministério Público ou a outros órgãos, quando solicitado.
+m) indicar auditor ou auditores internos estaduais para prestar serviço de natureza técnica, ao Ministério Público ou a outros órgãos, quando solicitado.
 
 **II** – Delegáveis:
 
-cuidar da administração geral da AGE;
+a) cuidar da administração geral da AGE;
 
-requisitar de qualquer órgão ou entidade do Poder Executivo processos, documentos e quaisquer outros subsídios necessários ao exercício das atividades da AGE;
+b) requisitar de qualquer órgão ou entidade do Poder Executivo processos, documentos e quaisquer outros subsídios necessários ao exercício das atividades da AGE;
 
-autorizar, no âmbito da AGE, a instauração de processos de licitação ou sua dispensa, homologando-os, nos termos da legislação aplicáveis à espécie;
+c) autorizar, no âmbito da AGE, a instauração de processos de licitação ou sua dispensa, homologando-os, nos termos da legislação aplicáveis à espécie;
 
-autorizar despesas, assinar Ordens de Pagamento e/ou Ordens Bancárias;
+d) autorizar despesas, assinar Ordens de Pagamento e/ou Ordens Bancárias;
 
-praticar outros atos correlatos.
+e) praticar outros atos correlatos.
 
 ### TÍTULO II — DA ESTRUTURA E DAS ATRIBUIÇÕES
 
@@ -85,31 +85,31 @@ praticar outros atos correlatos.
 
 **I** – Órgãos de Direção Superior:
 
-Gabinete do Auditor-Geral do Estado, integrado por:
+a) Gabinete do Auditor-Geral do Estado, integrado por:
 
-Chefia do Gabinete;
+1) Chefia do Gabinete;
 
-Assessoria Técnica;
+2) Assessoria Técnica;
 
-Secretaria do Gabinete.
+3) Secretaria do Gabinete.
 
 **II** – Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças, integrado por:
+a) Departamento de Administração e Finanças, integrado por:
 
-Divisão de Recursos Humanos;
+1) Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2) Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais.
+3) Divisão de Serviços Gerais.
 
 **III** – Órgãos de Execução:
 
-Diretoria Técnica, integrada por:
+a) Diretoria Técnica, integrada por:
 
-Coordenadoria de Auditoria da Administração Direta;
+1) Coordenadoria de Auditoria da Administração Direta;
 
-Coordenadoria de Auditoria da Administração Indireta.
+2) Coordenadoria de Auditoria da Administração Indireta.
 
 #### CAPÍTULO II — DAS ATRIBUIÇÕES
 
@@ -211,17 +211,7 @@ Governador
 
 **Auditoria Geral do Estado – Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **NÍVEL** | **QUANTITATIVO** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| AUDITOR-GERAL DO ESTADO | SE-1 | 01 | 6.000,00 |
-| CHEFE DE GABINETE | DS-2 | 01 | 1.517,00 |
-| DIRETOR TÉCNICO | DS-2 | 01 | 1.517,00 |
-| DIRETOR DE ADMINISTRAÇÃO E FINANÇAS | DS-2 | 01 | 1.517,00 |
-| COORDENADOR TÉCNICO | DS-3 | 02 | 1.008,00 |
-| ASSESSOR TÉCNICO | AS-2 | 01 | 1.008,00 |
-| SECRETÁRIA DE GABINETE | AS-2 | 01 | 1.008,00 |
-| ASSESSOR | AI-1 | 06 | 350,00 |
-| CHEFE DE SEÇÃO | FG-1 | 05 | 271,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong></p>       </td>       <td>         <p><strong>QUANTITATIVO</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>AUDITOR-GERAL DO ESTADO</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>CHEFE DE GABINETE</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>DIRETOR TÉCNICO</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>DIRETOR DE ADMINISTRAÇÃO E FINANÇAS</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>COORDENADOR TÉCNICO</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>ASSESSOR TÉCNICO</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>SECRETÁRIA DE GABINETE</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>ASSESSOR</p>       </td>       <td>         <p>AI-1</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>   350,00</p>       </td>     </tr>     <tr>       <td>         <p>CHEFE DE SEÇÃO</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>   271,00</p>       </td>     </tr>   </tbody> </table>
 
 **Observação:** 1) Na reprodução do texto da Lei n.º 6.178, não foi publicado este anexo, em virtude do veto ao art. 14 do Projeto de Lei n.º 145/00, “verbis”: *“Ficam criados os cargos de provimento em comissão e as funções de confiança relacionados no Anexo Único a esta lei”.*
 

@@ -216,5 +216,3 @@ baixado_em: 2026-10-13
 13 - duas portas de aço
 
 14 - Gerador de 110 volts
-
-SEITE \\\*Arabisch 5

@@ -62,5 +62,3 @@ Só existe o Distrito Sede.
 **EDMUNDO PINTO DE ALMEIDA NETO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

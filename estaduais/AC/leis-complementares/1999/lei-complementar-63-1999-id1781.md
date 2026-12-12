@@ -427,7 +427,7 @@ Corpo de Bombeiros Militar.
 
 **5. Secretarias de Estado:**
 
-**da Área de Gestão:**
+a) **da Área de Gestão:**
 
 Secretaria de Estado do Planejamento e Coordenação;
 
@@ -455,7 +455,7 @@ Secretaria de Estado de Ciências, Tecnologia e Meio Ambiente.
 
 **II - Administração Indireta:**
 
-**Vinculadas à Secretaria de Estado de Saúde e Saneamento:**
+a) **Vinculadas à Secretaria de Estado de Saúde e Saneamento:**
 
 Fundação Hospitalar do Estado do Acre – FUNDHACRE;
 
@@ -463,7 +463,7 @@ Departamento Estadual de Água e Saneamento – DEAS;
 
 Companhia de Saneamento do Estado do Acre – SANACRE.
 
-**Vinculado à Secretaria de Justiça e Segurança Pública:**
+b) **Vinculado à Secretaria de Justiça e Segurança Pública:**
 
 Departamento Estadual de Trânsito – DETRAN
 

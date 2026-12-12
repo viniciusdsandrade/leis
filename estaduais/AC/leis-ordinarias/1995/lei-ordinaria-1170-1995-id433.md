@@ -148,5 +148,3 @@ Tipo 0 PANO..................... 0.35 X 0.50m
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

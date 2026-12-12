@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.160, de 26 de junho de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -53,17 +51,17 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **II –** licença;
 
-à gestante, à adotante e paternidade;
+a) à gestante, à adotante e paternidade;
 
-para tratamento da própria saúde, até 02 (dois) anos;
+b) para tratamento da própria saúde, até 02 (dois) anos;
 
-para desempenho de mandato classista;
+c) para desempenho de mandato classista;
 
-por motivo de acidente em serviço ou doença profissional;
+d) por motivo de acidente em serviço ou doença profissional;
 
-prêmio assiduidade; e
+e) prêmio assiduidade; e
 
-para atividade política.
+f) para atividade política.
 
 **III** - afastamento para realização no país ou no exterior, de curso de qualificação profissional diretamente relacionado com a atividade própria do cargo que ocupe.
 

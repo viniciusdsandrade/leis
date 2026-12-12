@@ -52,5 +52,3 @@ Só existe o Distrito Sede.
 **ROMILDO MAGALHÃES DA SILVA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

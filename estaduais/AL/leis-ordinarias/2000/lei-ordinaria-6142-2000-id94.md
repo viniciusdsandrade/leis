@@ -327,9 +327,9 @@ q) Encargos Gerais do Estado, código 19.573.0009.1181.0000, elemento de despesa
 
 **XIX -** Altera o Quadro de Detalhamento de Despesa da Fundação Universidade Estadual de Alagoas – FUNESA, acrescentando em Manutenção das Atividades do Órgão, código orçamentário 12.364.0007.2001.0000, elemento de despesa 34.90.36, o valor correspondente a R$ 249.167,00, oferecendo para este fim a anulação parcial no montante correspondente às dotações do Gabinete Militar, Secretaria de Estado de Recursos Humanos e Administração Pública e Secretaria de Estado de Planejamento e Desenvolvimento, nos seguintes projetos/atividades:
 
-06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.000,00;
+a) 06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.000,00;
 
-04.122.0007.2565.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 100.000,00;
+b) 04.122.0007.2565.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 100.000,00;
 
 **c)** 04.544.0072.1603.0000, elemento de despesa 45.90.51, fonte 00, no valor de R$ 99.167,00. (\*)
 
@@ -337,13 +337,13 @@ q) Encargos Gerais do Estado, código 19.573.0009.1181.0000, elemento de despesa
 
 **XXI -** Altera o Quadro de Detalhamento de Despesa do Ministério Público, acrescentando no projeto construção do prédio-sede do Ministério Público e Segundo Centro de Apoio de Arapiraca, dotando-o de melhores condições de trabalho, em busca da qualidade de seus serviços, código orçamentário 03.122.0007.1039.0000, elemento de despesa 45.90.51, o valor correspondente a R$ 300.000,00, oferecendo para este fim a anulação parcial no montante correspondente às dotações da Secretaria de Estado para Assuntos do Gabinete Civil e Gabinete Militar, nos seguintes projetos/atividades.
 
-04.122.0007.2026.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 100.000,00;
+a) 04.122.0007.2026.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 100.000,00;
 
-06.122.0007.2031.0000, elemento de despesa 34.90.30, fonte 00, no valor de R$ 100.000,00;
+b) 06.122.0007.2031.0000, elemento de despesa 34.90.30, fonte 00, no valor de R$ 100.000,00;
 
-06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.000,00;
+c) 06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.000,00;
 
-06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.0000,00 (\*)
+d) 06.122.0007.2031.0000, elemento de despesa 34.90.39, fonte 00, no valor de R$ 50.0000,00 (\*)
 
 **Art. 11. VETADO.**
 

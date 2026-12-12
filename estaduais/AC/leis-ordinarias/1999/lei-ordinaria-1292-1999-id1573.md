@@ -496,7 +496,3 @@ baixado_em: 2026-10-13
 | Construção, ampliação e manutenção das BR’s 364 e 317 | Consolidar as BR’s 364 e 317 como eixo de integração intermunicipal e regional, contextualizadas nas políticas estaduais de desenvolvimento. | Conclusão da obra da BR 317 e continuação das obras e serviços na BR 364. |
 | Hidrovias e aerovias | Intensificar o transporte fluvial, visando a reduzir os custos de transporte. Melhoria dos aeroportos no interior do Estado. | Implantação e melhoria das hidrovias, aerovias e pequenos aeroportos. |
 | Abertura e conservação de estradas vicinais | Melhorar o escoamento da produção. | Incentivar a produção do setor primário, melhorias no atendimento dos serviços sociais, saúde e educação. |
-
-SEITE \\\*Arabisch 23
-
-SEITE \\\*Arabisch 23

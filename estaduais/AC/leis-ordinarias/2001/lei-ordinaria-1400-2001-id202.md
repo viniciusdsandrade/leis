@@ -35,25 +35,25 @@ baixado_em: 2026-10-13
 
 **Art. 2°** A Comenda da Florestania “Hélio Melo” será administrada por um Comitê Permanente, constituído de representantes dos seguintes órgãos e instituições, indicados por seus titulares e nomeados pelo Governador do Estado:
 
-Assembléia Legislativa do Estado do Acre;
+\- Assembléia Legislativa do Estado do Acre;
 
-Fundação de Cultura e Comunicação Elias Mansour;
+\- Fundação de Cultura e Comunicação Elias Mansour;
 
-Universidade Federal do Acre;
+\- Universidade Federal do Acre;
 
-Secretaria Estadual de Educação;
+\- Secretaria Estadual de Educação;
 
-Comitê Chico Mendes;
+\- Comitê Chico Mendes;
 
-Central Única dos Trabalhadores – Acre;
+\- Central Única dos Trabalhadores – Acre;
 
-Federação de Teatro do Acre;
+\- Federação de Teatro do Acre;
 
-Associação dos Artistas Plásticos do Acre;
+\- Associação dos Artistas Plásticos do Acre;
 
-Associação dos Músicos do Acre; e
+\- Associação dos Músicos do Acre; e
 
-Centro de Defesa dos Direitos da Pessoa Humana e Educação Popular.
+\- Centro de Defesa dos Direitos da Pessoa Humana e Educação Popular.
 
 **§ 1°** O Comitê Permanente elegerá anualmente, entre seus membros, o Presidente, o Vice-Presidente e o Secretário Executivo da comenda.
 

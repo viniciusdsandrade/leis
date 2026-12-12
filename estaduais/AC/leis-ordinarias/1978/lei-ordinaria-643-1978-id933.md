@@ -118,5 +118,3 @@ baixado_em: 2026-10-13
 13 - Jeep Universal FORD mod. C-15
 
 **OBS:** (\*) Encontram-se em Cruzeiro do Sul-Acre.
-
-SEITE \\\*Arabisch 3

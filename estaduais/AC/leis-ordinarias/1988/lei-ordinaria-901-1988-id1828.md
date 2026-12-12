@@ -566,9 +566,3 @@ CLASSE
 | 28 | 17.165 |  |  |
 | 29 | 17.844 |  |  |
 | 30 | 18.562 |  |  |
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1

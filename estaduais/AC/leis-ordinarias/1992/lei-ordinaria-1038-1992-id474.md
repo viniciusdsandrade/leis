@@ -68,5 +68,3 @@ baixado_em: 2026-10-13
 | **CARGO** | **LOTAÇÃO** | **LOCALIDADE** | **INCENTIVO** |
 | --- | --- | --- | --- |
 | Profissionais da área de saúde de nível superior | Ambulatório de Hospitais, Centro e Posto de Saúde e Programas Especiais | Rio Branco e demais Municípios e Vilas | três vírgula cinco vezes o salário inicial do Grupo V da Tabela Salarial do Estado |
-
-SEITE \\\*Arabisch 3

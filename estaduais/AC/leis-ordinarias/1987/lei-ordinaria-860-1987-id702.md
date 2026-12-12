@@ -130,5 +130,3 @@ um Coordenador das Obras de Infra-Estrutura, código DAS-101, nível 1.
 **EDSON SIMÕES CADAXO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 4
