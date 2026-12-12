@@ -25,6 +25,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from html2md import HEADINGS, LABEL, convert
 import numeracao_word
+import planilha_word
 import tabelas_word
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
@@ -697,7 +698,7 @@ def _letras_da_saida(pedacos, e_html):
 
 def _instrucoes_na_saida(letras, blocos, saida):
     """([(início, fim)], None) das letras de cada instrução (blocos de `letras`, as do texto do Word) em `saida`, as da
-    saída do textutil; (None, k) quando o bloco k não tem lugar nela."""
+    saída do textutil, com None no lugar da que a saída não traz; (None, k) quando o bloco k não tem lugar nela."""
     achadas, cursor, fim_anterior = [], 0, 0
     for k, (inicio, fim) in enumerate(blocos):
         esperado = cursor + inicio - fim_anterior
@@ -719,21 +720,24 @@ def _instrucoes_na_saida(letras, blocos, saida):
             p = saida.find(antes + depois, max(0, de - len(antes)), ate + len(depois)) if antes or depois else -1
             if p < 0:
                 return None, k
+            achadas.append(None)
             cursor = p + len(antes)
         fim_anterior = fim
     return achadas, None
 
 
-def _sem_letras(pedacos, donos, faixas):
-    """Os pedaços sem o texto de cada faixa de letras e sem os espaços entre elas; as tags ficam."""
+def _sem_letras(pedacos, donos, faixas, marcas=None):
+    """Os pedaços sem o texto de cada faixa de letras e sem os espaços entre elas; as tags ficam. `marcas`, {primeira
+    letra da faixa: tag}, entram no lugar dela."""
+    marcas = {donos[letra]: tag for letra, tag in (marcas or {}).items()}
     tirar = set()
     for inicio, fim in faixas:
         tirar.update(k for k in range(donos[inicio], donos[fim - 1] + 1)
                      if not (len(pedacos[k]) > 1 and pedacos[k][0] == "<"))
-    return "".join(p for k, p in enumerate(pedacos) if k not in tirar)
+    return "".join(marcas.get(k, "") + ("" if k in tirar else p) for k, p in enumerate(pedacos))
 
 
-def sem_instrucoes_de_campo(html, txt, texto):
+def sem_instrucoes_de_campo(html, txt, texto, marcas=None):
     """(html, txt, None): a saída do textutil (-convert html e -convert txt) sem as instruções de campo do documento
     principal do .doc do Word, que o texto lido do binário (texto_do_word) marca; (None, None, motivo) quando alguma
     instrução não tem lugar na saída.
@@ -748,7 +752,8 @@ def sem_instrucoes_de_campo(html, txt, texto):
     fora. Sai só o texto da instrução: as tags ficam, e o resultado também, que é o que o Word mostra (a imagem de
     EMBED e de INCLUDEPICTURE o textutil não traz; aqui só chega a do timbre, porque a do texto do ato retém o
     documento antes, em motivo_retencao_word). Os campos de cabeçalho e rodapé, que o textutil põe depois do texto,
-    ficam como estão (sem_campo_pagina_word)."""
+    ficam como estão (sem_campo_pagina_word). `marcas`, {posição do campo em `texto`: tag}, diz o que fica no HTML no
+    lugar da instrução (planilhas_do_doc)."""
     faixas = faixas_de_instrucao(texto)
     if not faixas:
         return html, txt, None
@@ -769,7 +774,9 @@ def sem_instrucoes_de_campo(html, txt, texto):
             instrucao = re.sub(r"[\x00-\x1f]", " ", texto[blocos[k][2]:blocos[k][3]]).split()
             return None, None, (f"instrução de campo do Word ({instrucao[0] if instrucao else '?'}) sem lugar na saída "
                                 "do textutil; conferir o documento")
-        saidas.append(_sem_letras(pedacos, donos, achadas))
+        no_lugar = {faixa[0]: marcas[bloco[2]] for bloco, faixa in zip(blocos, achadas)
+                    if e_html and faixa and marcas and bloco[2] in marcas}
+        saidas.append(_sem_letras(pedacos, donos, [faixa for faixa in achadas if faixa], no_lugar))
     return saidas[0], saidas[1], None
 
 
@@ -980,6 +987,89 @@ def refazer_tabelas(html, blocos):
     for de, ate, novo, depois in reversed(trocas):
         pedacos[de:ate] = [novo + depois]
     return "".join(pedacos)
+
+
+# a planilha do Excel embutida no .doc, pelo campo dela, e no RTF, pelo objeto; e a marca dela no HTML e no RTF
+_CAMPO_DE_PLANILHA = re.compile("\x13\\s*EMBED\\s+Excel\\.Sheet\\.\\d+[^\x13\x14\x15]*(\x14)\\s*\x01\\s*\x15")
+_SPRM_LUGAR_DO_OBJETO = 0x6A03
+_MARCA_DE_PLANILHA, _MARCA_DE_PLANILHA_RTF = "<!--planilha {}-->", "PLANILHAEMBUTIDA{}FIM"
+
+
+def planilhas_do_doc(bruto, texto):
+    """{posição do campo em `texto`, o de texto_do_word: HTML da tabela} das planilhas do Excel embutidas em linha no
+    .doc. Fica fora a que planilha_word não lê, que retém o documento (motivo_retencao_word).
+
+    O separador do campo traz, no lugar da figura, o número da pasta do objeto no ObjectPool."""
+    campos = list(_CAMPO_DE_PLANILHA.finditer(texto))
+    if not campos:
+        return {}
+    doc, _ = _abrir_doc_word(bruto)
+    planilhas = {}
+    try:
+        fluxos, trechos = planilha_word.fluxos_ole(bruto), numeracao_word.trechos_de_letra(doc)
+    except (planilha_word.PlanilhaIlegivel, struct.error, IndexError):
+        return {}
+    for campo in campos:
+        # a posição do Word conta unidades de UTF-16
+        cp = len(texto[:campo.start(1)].encode("utf-16-le")) // 2
+        primeiro, _, fc, largura = next(peca for peca in doc.pecas if peca[0] <= cp < peca[1])
+        fc += (cp - primeiro) * largura
+        propriedades = next((dict(numeracao_word.propriedades(g)) for de, ate, g in trechos if de <= fc < ate), {})
+        pasta = "_" + str(int.from_bytes(propriedades.get(_SPRM_LUGAR_DO_OBJETO, b""), "little"))
+        try:
+            planilhas[campo.start()] = planilha_word.tabela_do_objeto(
+                {nome[-1]: dados for nome, dados in fluxos.items() if nome[:-1] == ("ObjectPool", pasta)})
+        except planilha_word.PlanilhaIlegivel:
+            pass
+    return planilhas
+
+
+def sem_planilhas_rtf(bruto):
+    """(RTF, [HTML da tabela]): o RTF com _MARCA_DE_PLANILHA_RTF no lugar de cada planilha do Excel embutida que
+    planilha_word lê. As outras ficam, e retêm o documento (motivo_retencao_rtf)."""
+    partes, tabelas, fim_anterior = [], [], 0
+    for objeto in re.finditer(rb"\{\\object\b", bruto):
+        if objeto.start() < fim_anterior:
+            continue
+        fundo, fim = 0, None
+        for m in re.finditer(rb"\\[\\{}]|[{}]", bruto[objeto.start():]):
+            fundo += {b"{": 1, b"}": -1}.get(m.group(), 0)
+            if not fundo:
+                fim = objeto.start() + m.end()
+                break
+        grupo = bruto[objeto.start():fim]
+        dados = re.search(rb"\\objdata\s*((?:[0-9a-fA-F]{2}|\s)+)", grupo)
+        if fim is None or not dados or not re.search(rb"\\objclass Excel\.Sheet\.\d", grupo):
+            continue
+        dados = bytes.fromhex(dados.group(1).decode("ascii"))
+        try:
+            # antes do arquivo composto, o cabeçalho do OLE 1 com o nome da classe
+            fluxos = planilha_word.fluxos_ole(dados[max(0, dados.find(planilha_word.MARCA_OLE)):])
+            tabela = planilha_word.tabela_do_objeto({nome[0]: conteudo for nome, conteudo in fluxos.items()})
+        except planilha_word.PlanilhaIlegivel:
+            continue
+        partes += [bruto[fim_anterior:objeto.start()], _MARCA_DE_PLANILHA_RTF.format(len(tabelas)).encode("ascii")]
+        tabelas.append(tabela)
+        fim_anterior = fim
+    return b"".join(partes) + bruto[fim_anterior:], tabelas
+
+
+def por_planilhas(html, tabelas):
+    """(html, None): o HTML com as `tabelas` no lugar das marcas de planilha; (None, motivo) quando alguma marca se
+    perdeu. O parágrafo que só tem a marca dá lugar à tabela, e o que tem texto fica antes dela."""
+    marca = re.compile(_MARCA_DE_PLANILHA.format(r"(\d+)"))
+    if [int(n) for n in marca.findall(html)] != list(range(len(tabelas))):
+        return None, "planilha embutida do Word sem lugar na saída do textutil; conferir o documento"
+
+    def trocar(m):
+        numeros = marca.findall(m.group())
+        if not numeros:
+            return m.group()
+        resto = marca.sub("", m.group())
+        vazio = not _html.unescape(re.sub(r"<[^>]*>", "", resto)).strip()
+        return ("" if vazio else resto + "\n") + "\n".join(tabelas[int(n)] for n in numeros)
+
+    return re.sub(r"<(p|li|h[1-6])\b[^>]*>.*?</\1>", trocar, html, flags=re.S | re.I), None
 
 
 def com_numeracao(html, paragrafos):
@@ -1217,8 +1307,8 @@ def _motivo_imagem_word(bruto, fluxos):
 
     O textutil não traz a imagem nem o objeto embutido: a tabela de despesa da Lei 1.470/2002 do Acre é uma planilha
     do Excel, as tabelas da Lei 11.130/2018 de Belo Horizonte são imagens e as fórmulas dela são objetos do editor
-    de equações. O texto sai sem eles e sem marca do lugar. Contam a imagem ou o objeto em linha
-    (IMAGEM_EM_LINHA_WORD), o campo de objeto (CAMPO_DE_OBJETO_WORD) e o objeto desenhado (DESENHO_WORD) que é figura
+    de equações. O texto sai sem eles e sem marca do lugar; só a planilha que planilhas_do_doc lê volta ao texto, e
+    passa. Contam a imagem ou o objeto em linha (IMAGEM_EM_LINHA_WORD), o campo de objeto (CAMPO_DE_OBJETO_WORD) e o objeto desenhado (DESENHO_WORD) que é figura
     ou grupo de formas, ou que o OfficeArt não descreve. O traço (a linha, o retângulo) é enfeite, e passa. A caixa de
     texto retém por outro motivo: o textutil traz o texto dela, mas no fim do documento, fora do lugar.
 
@@ -1242,6 +1332,9 @@ def _motivo_imagem_word(bruto, fluxos):
     visivel = "".join(visivel) + texto[fim_anterior:]
 
     conta = _fora_do_timbre(visivel)
+    for inicio in planilhas_do_doc(bruto, texto):  # a que se lê vira tabela: o campo dela sai da conta
+        fim = texto.index(FIM_CAMPO_WORD, inicio) + 1
+        texto, visivel = (t[:inicio] + "\0" * (fim - inicio) + t[fim:] for t in (texto, visivel))
 
     em_linha = sum(1 for m in re.finditer(IMAGEM_EM_LINHA_WORD, visivel)
                    if conta(m.start()) and not _no_fecho(visivel, m.start()))
@@ -1432,8 +1525,8 @@ def motivo_retencao_rtf(bruto):
 
     É a regra do .docx, com as mesmas passagens: o timbre, a assinatura escaneada no fecho e a forma sem imagem. Na
     Lei 1.347/2000 do Acre, que estima a receita e fixa a despesa de 2001, as cinco tabelas do orçamento são planilhas
-    do Excel embutidas, e o texto saía só com o "Em R$ 1,00" de cada uma."""
-    return _motivo_imagem_no_ato(texto_do_rtf(bruto), ".rtf")
+    do Excel embutidas, e o texto saía só com o "Em R$ 1,00" de cada uma. A planilha que sem_planilhas_rtf lê passa."""
+    return _motivo_imagem_no_ato(texto_do_rtf(sem_planilhas_rtf(bruto)[0]), ".rtf")
 
 
 def _motivo_imagem_no_ato(visivel, formato):
@@ -1470,8 +1563,9 @@ def motivo_retencao_word(bruto):
 
 def html_do_doc_word(src):
     """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo), com
-    as células de tabela coladas separadas (separar_celulas_word) e com os números da numeração automática
-    (com_numeracao). O .doc que não se lê do binário (Word 6 ou 95, criptografado) e o OLE que não é do Word passam sem
+    as células de tabela coladas separadas (separar_celulas_word), com as tabelas desfeitas remontadas
+    (refazer_tabelas), com os números da numeração automática (com_numeracao) e com as planilhas do Excel embutidas
+    (planilhas_do_doc). O .doc que não se lê do binário (Word 6 ou 95, criptografado) e o OLE que não é do Word passam sem
     a retirada das instruções e sem os números. O .doc com comentários de revisão, com notas no Word 6 ou 95, ou com
     imagem, objeto embutido ou caixa de texto no texto do ato fica retido antes do textutil (motivo_retencao_word)."""
     with open(src, "rb") as f:
@@ -1483,7 +1577,9 @@ def html_do_doc_word(src):
                  .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
     texto, _ = texto_do_word(bruto)
     if texto is not None:
-        html, txt, motivo = sem_instrucoes_de_campo(html, txt, texto)
+        planilhas = planilhas_do_doc(bruto, texto)
+        marcas = {campo: _MARCA_DE_PLANILHA.format(k) for k, campo in enumerate(planilhas)}
+        html, txt, motivo = sem_instrucoes_de_campo(html, txt, texto, marcas)
         if motivo:
             return None, motivo
     html, motivo = separar_celulas_word(html, txt)
@@ -1496,7 +1592,8 @@ def html_do_doc_word(src):
         texto = numeracao_word.sem_texto_oculto(doc, texto)
         paragrafos = numeracao_word.paragrafos_do_doc(doc, texto)
         blocos, omitidos = tabelas_word.blocos_do_doc(doc, texto, {p.ordem for p in paragrafos if p.numero})
-        return com_numeracao(refazer_tabelas(html, blocos), [p for p in paragrafos if p.ordem not in omitidos])
+        html, motivo = com_numeracao(refazer_tabelas(html, blocos), [p for p in paragrafos if p.ordem not in omitidos])
+        return (None, motivo) if motivo else por_planilhas(html, list(planilhas.values()))
     except (numeracao_word.NumeracaoIlegivel, tabelas_word.TabelaIlegivel) as e:
         return None, str(e)
 
@@ -1504,9 +1601,11 @@ def html_do_doc_word(src):
 def html_do_docx_ou_rtf(src):
     """(html, motivo) do .docx, do .odt ou do RTF em `src` pelo textutil. O do .docx sai sem a cópia das caixas de texto
     (sem_copia_das_caixas_docx), e o do .docx e o do RTF, com os números da numeração automática (com_numeracao). Fica
-    retido antes do textutil o que tem imagem ou objeto no texto do ato (motivo_retencao_docx, motivo_retencao_rtf)."""
+    retido antes do textutil o que tem imagem ou objeto no texto do ato (motivo_retencao_docx, motivo_retencao_rtf). A
+    planilha do Excel embutida no RTF sai como tabela (sem_planilhas_rtf)."""
     with open(src, "rb") as f:
         bruto = f.read()
+    tabelas = []
     try:
         if bruto[:2] == b"PK":
             motivo, paragrafos = motivo_retencao_docx(bruto), numeracao_word.paragrafos_do_docx(bruto)
@@ -1514,6 +1613,10 @@ def html_do_docx_ou_rtf(src):
                 f.write(sem_copia_das_caixas_docx(bruto))
         elif bruto[:5] == b"{\\rtf":
             motivo, paragrafos = motivo_retencao_rtf(bruto), numeracao_word.paragrafos_do_rtf(texto_do_rtf(bruto))
+            sem_planilhas, tabelas = sem_planilhas_rtf(bruto)
+            if tabelas:
+                with open(src, "wb") as f:
+                    f.write(sem_planilhas)
         else:
             motivo, paragrafos = None, []
     except numeracao_word.NumeracaoIlegivel as e:
@@ -1521,7 +1624,11 @@ def html_do_docx_ou_rtf(src):
     if motivo:
         return None, motivo
     r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
-    return com_numeracao(r.stdout.decode("utf-8", "replace"), paragrafos)
+    html = r.stdout.decode("utf-8", "replace")
+    for k in range(len(tabelas)):
+        html = html.replace(_MARCA_DE_PLANILHA_RTF.format(k), _MARCA_DE_PLANILHA.format(k))
+    html, motivo = com_numeracao(html, paragrafos)
+    return por_planilhas(html, tabelas) if tabelas and not motivo else (html, motivo)
 
 
 def extrair_texto(bruto, url="", content_type=""):

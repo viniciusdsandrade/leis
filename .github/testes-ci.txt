@@ -35,6 +35,7 @@ test_comum_celulas_word.py
 test_comum_campos_word.py
 test_comum_retencao_word.py
 test_numeracao_word.py
+test_planilha_word.py
 test_tabelas_word.py
 test_contexto_completo_ta.py
 test_continuacao_indice_ta_coerente_20261027.py

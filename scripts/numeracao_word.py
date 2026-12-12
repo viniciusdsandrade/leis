@@ -251,13 +251,11 @@ def _trechos_com_propriedades(doc):
     return sorted(trechos, key=lambda trecho: trecho[:2])
 
 
-def sem_texto_oculto(doc, texto):
-    """`texto`, o de comum.texto_do_word, com "\0" no lugar de cada caractere que a formatação do documento esconde
-    (sprmCFVanish). O Word não o mostra, e o textutil o omite: a relação de bens da Lei 1.533/2004 do Acre esconde
-    linhas inteiras da tabela. As marcas de parágrafo e de célula escondidas ficam."""
-    trechos = []
+def trechos_de_letra(doc):
+    """[(posição inicial, posição final, grpprl)] dos trechos do fluxo WordDocument com a mesma formatação de letra, em
+    ordem (ChpxFkp)."""
     plc = _estrutura(doc, _PLCF_BTE_CHPX)
-    quantas = (len(plc) - 4) // 8
+    quantas, trechos = (len(plc) - 4) // 8, []
     for k in range(quantas):
         pagina = struct.unpack_from("<I", plc, 4 * (quantas + 1) + 4 * k)[0] & 0x3FFFFF
         fkp = doc.wd[512 * pagina:512 * (pagina + 1)]
@@ -265,11 +263,18 @@ def sem_texto_oculto(doc, texto):
         posicoes = struct.unpack_from(f"<{quantos + 1}I", fkp)
         for j in range(quantos):
             i = 2 * fkp[4 * (quantos + 1) + j]
-            if i and dict(propriedades(fkp[i + 1:i + 1 + fkp[i]])).get(_SPRM_OCULTO) in _LIGADA:
-                trechos.append((posicoes[j], posicoes[j + 1]))
+            trechos.append((posicoes[j], posicoes[j + 1], fkp[i + 1:i + 1 + fkp[i]] if i else b""))
+    return sorted(trechos)
+
+
+def sem_texto_oculto(doc, texto):
+    """`texto`, o de comum.texto_do_word, com "\\0" no lugar de cada caractere que a formatação do documento esconde
+    (sprmCFVanish). O Word não o mostra, e o textutil o omite: a relação de bens da Lei 1.533/2004 do Acre esconde
+    linhas inteiras da tabela. As marcas de parágrafo e de célula escondidas ficam."""
+    trechos = [(de, ate) for de, ate, grpprl in trechos_de_letra(doc)
+               if dict(propriedades(grpprl)).get(_SPRM_OCULTO) in _LIGADA]
     if not trechos:
         return texto
-    trechos.sort()
     fins = [fim for _, fim in trechos]
     unidades = [u for c in texto for u in ((c,) if c <= "\uffff" else (c, ""))]
     for primeiro, limite, fc, largura in doc.pecas:
