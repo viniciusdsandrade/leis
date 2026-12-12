@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 12/12/2026 19:39:16 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 12/12/2026 20:09:56 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.584.217 documentos · 1.429.389 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
+**1.584.232 documentos · 1.429.404 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 65.179 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 65.164 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -93,15 +93,15 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-895.860 documentos · 759.963 / ~1.991.401 nas séries com meta (38.2%) · 16.059 sem meta
+895.875 documentos · 759.978 / ~1.991.401 nas séries com meta (38.2%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
-100.344 documentos · 94.404 / ~139.853 nas séries com meta (67.5%) · 5.940 sem meta
+100.359 documentos · 94.419 / ~139.853 nas séries com meta (67.5%) · 5.940 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos | 75.827 | 115.238 | `reguladores/rfb` | RFB — Sijut (23 espécies normativas) e Diário Oficial da União |
+| 🟦 | Receita Federal: instruções normativas, portarias, atos declaratórios, soluções de consulta e pareceres normativos | 75.842 | 115.238 | `reguladores/rfb` | RFB — Sijut (23 espécies normativas) e Diário Oficial da União |
 | 🟦 | CONFAZ: convênios, protocolos, ajustes SINIEF, despachos e atos COTEPE | 16.933 | 17.815 | `reguladores/confaz` | portal oficial CONFAZ e Diário Oficial da União (in.gov.br) |
 | 🟦 | Tesouro Nacional: portarias e instruções | 466 | 2.000 | `reguladores/stn` | Diário Oficial da União (in.gov.br) |
 | 🟦 | Procuradoria-Geral da Fazenda Nacional | 255 | 1.500 | `reguladores/pgfn` | Diário Oficial da União (in.gov.br) |
