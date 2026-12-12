@@ -333,7 +333,7 @@ Ponta misturadora MIXPAC
 
 8037 - MATERIAL - Cancelamento de registro, cadastro ou notificação - ANVISA / 1924335209
 
-Ponta misturadora T-Mixer Colibri
+Ponta misturadora T-Mixer Colibri™
 
 25351.381886/2020-84 / 81966280001
 

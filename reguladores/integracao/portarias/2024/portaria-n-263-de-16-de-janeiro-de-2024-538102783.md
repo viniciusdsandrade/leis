@@ -23,7 +23,7 @@ A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO RE
 
 **Art. 1°** O art. 2° da Portaria n. 9, de 2 de janeiro de 2024, passa a vigorar com a seguinte redação:
 
-Art. 2° Os recursos financeiros serão empenhados a título de Transferência Obrigatória, conforme legislação vigente, observando a classificação orçamentária: PT: 06.182.2318.22BO.0001; GND: 3.3.40.41; Fonte: 1000; UG: 530012.
+“Art. 2° Os recursos financeiros serão empenhados a título de Transferência Obrigatória, conforme legislação vigente, observando a classificação orçamentária: PT: 06.182.2318.22BO.0001; GND: 3.3.40.41; Fonte: 1000; UG: 530012.”
 
 **Art. 2°** Ficam ratificados os demais dispositivos da Portaria acima citada, não alterados por esta.
 

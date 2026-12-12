@@ -181,29 +181,29 @@ Nesse tópico, o índice de desempenho ambiental será detalhado, com a apresent
 
 Para a avaliação desse indicador, serão observados os critérios descritos abaixo:
 
- Acréscimo de 1 ponto, se a concessionária possuir uma política ambiental que defina os objetivos que orientem a concessionária no sentido de alcançar um desempenho ambiental adequado;
+• Acréscimo de 1 ponto, se a concessionária possuir uma política ambiental que defina os objetivos que orientem a concessionária no sentido de alcançar um desempenho ambiental adequado;
 
- Acréscimo de 1 ponto, se a concessionária possuir na sua estrutura organizacional, uma área específica responsável por desempenhar atividades relacionadas aos aspectos socioambientais.
+• Acréscimo de 1 ponto, se a concessionária possuir na sua estrutura organizacional, uma área específica responsável por desempenhar atividades relacionadas aos aspectos socioambientais.
 
 3.1.2. Certificações Ambientais
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária possuir certificação NBR ISO 14.001;
+• Acréscimo de 1 ponto, se a concessionária possuir certificação NBR ISO 14.001;
 
- Acréscimo de 1 ponto, se a concessionária possuir outras certificações ambientais, como por exemplo, Selo Verde da ABNT, Carbon Free, Selo Verde CNDA, Processo AQUA, Leadership in Energy and Environmental Design LEED, Procel Edifica, dentre outros. Caso a resposta seja sim, especificar quais selos.
+• Acréscimo de 1 ponto, se a concessionária possuir outras certificações ambientais, como por exemplo, Selo Verde da ABNT, Carbon Free, Selo Verde CNDA, Processo AQUA, Leadership in Energy and Environmental Design LEED, Procel Edifica, dentre outros. Caso a resposta seja sim, especificar quais selos.
 
 3.1.3. Preservação da Biodiversidade
 
 Para a avaliação desse indicador, serão observados os critérios descritos abaixo:
 
- Acréscimo de 1 ponto, se a concessionária possuir e executar um plano voluntário de recuperação de áreas degradadas e/ou alteradas. Caso a resposta seja sim, especificar qual o plano desenvolvido, incluindo a localidade e descrição sucinta das ações desenvolvidas.
+• Acréscimo de 1 ponto, se a concessionária possuir e executar um plano voluntário de recuperação de áreas degradadas e/ou alteradas. Caso a resposta seja sim, especificar qual o plano desenvolvido, incluindo a localidade e descrição sucinta das ações desenvolvidas.
 
 Com relação à mitigação ao atropelamento de fauna serão observados os critérios descrito a seguir:
 
- Acréscimo de 1 ponto, se a concessionária tiver executado, ao longo do período a ser avaliado, algumas das seguintes ações de mitigação na implantação ou manutenção de: passagens de fauna, cercas direcionadoras e radares com foco na mitigação do atropelamento de fauna. Caso a resposta seja sim, especificar quais ações foram implementadas.
+• Acréscimo de 1 ponto, se a concessionária tiver executado, ao longo do período a ser avaliado, algumas das seguintes ações de mitigação na implantação ou manutenção de: passagens de fauna, cercas direcionadoras e radares com foco na mitigação do atropelamento de fauna. Caso a resposta seja sim, especificar quais ações foram implementadas.
 
- Obteve redução na taxa de atropelamento de fauna. Se sim, informar qual a taxa do ano anterior e a taxa do ano corrente.
+• Obteve redução na taxa de atropelamento de fauna. Se sim, informar qual a taxa do ano anterior e a taxa do ano corrente.
 
 Esse indicador levará em consideração a taxa de atropelamento de fauna anual das concessionárias.
 
@@ -215,11 +215,11 @@ Deverão ser considerados somente os dados provenientes das amostragens sistemá
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para os colaboradores;
+• Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para os colaboradores;
 
- Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para a comunidade;
+• Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para a comunidade;
 
- Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para os usuários.
+• Acréscimo de 1 ponto, se a concessionária executar ações sociais ou educacionais para os usuários.
 
 Para cada item acima descrito, caso a resposta seja sim, especificar qual o tipo de ação desenvolvida.
 
@@ -227,67 +227,67 @@ Para cada item acima descrito, caso a resposta seja sim, especificar qual o tipo
 
 Para a avaliação desse indicador, os seguintes critérios serão observados:
 
- Acréscimo de 1 ponto, se a concessionária possuir ações voluntárias de assistência à população vulnerável, afetada pela necessidade de desapropriação ou desocupação da faixa de domínio. Caso a resposta seja sim, especificar quais ações são desenvolvidas.
+• Acréscimo de 1 ponto, se a concessionária possuir ações voluntárias de assistência à população vulnerável, afetada pela necessidade de desapropriação ou desocupação da faixa de domínio. Caso a resposta seja sim, especificar quais ações são desenvolvidas.
 
 3.1.6. Mobilidade e acessibilidade
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se as edificações relativas aos serviços da concessão possuírem estruturas adequadas ao acesso do público com mobilidade reduzida e pessoas com deficiência;
+• Acréscimo de 1 ponto, se as edificações relativas aos serviços da concessão possuírem estruturas adequadas ao acesso do público com mobilidade reduzida e pessoas com deficiência;
 
-Acréscimo de 1 ponto, se a concessionária executar ações de incentivo ao uso de transportes alternativos aos seus colaboradores (utilização de bicicleta, carona solidária, transporte coletivo, dentre outros). Caso a resposta seja sim, especificar quais ações são desenvolvidas.
+•Acréscimo de 1 ponto, se a concessionária executar ações de incentivo ao uso de transportes alternativos aos seus colaboradores (utilização de bicicleta, carona solidária, transporte coletivo, dentre outros). Caso a resposta seja sim, especificar quais ações são desenvolvidas.
 
 3.1.7. Gerenciamento e redução de ruídos e emissões atmosféricas
 
 Para a avaliação desse indicador, serão observados os critérios a seguir:
 
- Acréscimo de 1 ponto, se a concessionária possuir pelo menos 10 (dez) % de sua frota de veículos híbridos/elétricos;
+• Acréscimo de 1 ponto, se a concessionária possuir pelo menos 10 (dez) % de sua frota de veículos híbridos/elétricos;
 
- Acréscimo de 1 ponto, se existirem estruturas que garantam ao usuário autonomia de locomoção com carros elétricos, em todo o trecho rodoviário concedido;
+• Acréscimo de 1 ponto, se existirem estruturas que garantam ao usuário autonomia de locomoção com carros elétricos, em todo o trecho rodoviário concedido;
 
- Acréscimo de 1 ponto, se a concessionária utilizar, voluntariamente, soluções que minimizem o impacto dos ruídos e vibrações para a comunidade do entorno na operação da rodovia. Caso a resposta seja sim, especificar quais os tipos de soluções são utilizados.
+• Acréscimo de 1 ponto, se a concessionária utilizar, voluntariamente, soluções que minimizem o impacto dos ruídos e vibrações para a comunidade do entorno na operação da rodovia. Caso a resposta seja sim, especificar quais os tipos de soluções são utilizados.
 
 3.1.8. Uso da água
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de captação e uso da água da chuva;
+• Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de captação e uso da água da chuva;
 
- Acréscimo de 1 ponto, se a concessionária executar ações de redução do consumo de água. Caso a resposta seja sim, especificar quais ações são implementadas;
+• Acréscimo de 1 ponto, se a concessionária executar ações de redução do consumo de água. Caso a resposta seja sim, especificar quais ações são implementadas;
 
- Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de reuso de água. Se sim, especificar quais os sistemas utilizados.
+• Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de reuso de água. Se sim, especificar quais os sistemas utilizados.
 
 3.1.9. Gerenciamento e redução de efluentes
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de tratamento de efluentes.
+• Acréscimo de 1 ponto, se a concessionária possuir nas edificações relativas aos serviços da concessão, sistemas de tratamento de efluentes.
 
 3.1.10. Gerenciamento e redução de resíduos sólidos
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária executar coleta seletiva de resíduos sólidos nas edificações relativas aos serviços da concessão;
+• Acréscimo de 1 ponto, se a concessionária executar coleta seletiva de resíduos sólidos nas edificações relativas aos serviços da concessão;
 
- Acréscimo de 1 ponto, se a concessionária executar ações de destinação alternativa de resíduos sólidos (compostagem, reciclagem, geração de energia, logística reversa, dentre outros). Caso a resposta seja sim, especificar quais tipos de ações são implementadas;
+• Acréscimo de 1 ponto, se a concessionária executar ações de destinação alternativa de resíduos sólidos (compostagem, reciclagem, geração de energia, logística reversa, dentre outros). Caso a resposta seja sim, especificar quais tipos de ações são implementadas;
 
- Acréscimo de 1 ponto, se a concessionária executar ações de redução de geração de resíduos sólidos. Caso a resposta seja sim, especificar quais tipos de ações são implementadas.
+• Acréscimo de 1 ponto, se a concessionária executar ações de redução de geração de resíduos sólidos. Caso a resposta seja sim, especificar quais tipos de ações são implementadas.
 
 3.1.11. Eficiência energética
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária executar ações de redução de consumo de energia nas BSO/SAU e praças de pedágio;
+• Acréscimo de 1 ponto, se a concessionária executar ações de redução de consumo de energia nas BSO/SAU e praças de pedágio;
 
- Acréscimo de 1 ponto, se a concessionária utilizar fontes de energia renovável em suas instalações. Caso a resposta seja sim, especificar quais tipos de fontes e sistemas são utilizados.
+• Acréscimo de 1 ponto, se a concessionária utilizar fontes de energia renovável em suas instalações. Caso a resposta seja sim, especificar quais tipos de fontes e sistemas são utilizados.
 
 3.1.12. Infraestrutura Resiliente
 
 Para a avaliação desse indicador, serão observados os critérios descritos abaixo:
 
- Acréscimo de 1 ponto, se a concessionária possuir estruturas resilientes a eventos climáticos extremos (tempestades, secas, enchentes, etc.) ou outros tipos de desastres naturais (incêndios, deslizamentos de terra, etc.). Especificar quais tipos de estruturas e adaptações;
+• Acréscimo de 1 ponto, se a concessionária possuir estruturas resilientes a eventos climáticos extremos (tempestades, secas, enchentes, etc.) ou outros tipos de desastres naturais (incêndios, deslizamentos de terra, etc.). Especificar quais tipos de estruturas e adaptações;
 
- Acréscimo de 1 ponto, se a concessionária possuir um plano de ação para mitigar vulnerabilidades e/ou aumentar a resiliência e segurança do sistema rodoviário, seus colaboradores e comunidades locais em relação a eventos climáticos e desastres naturais.
+• Acréscimo de 1 ponto, se a concessionária possuir um plano de ação para mitigar vulnerabilidades e/ou aumentar a resiliência e segurança do sistema rodoviário, seus colaboradores e comunidades locais em relação a eventos climáticos e desastres naturais.
 
 Entende-se por resiliente: capaz, nos contextos social, ambiental e econômico, de lidar com eventos extremos, conseguindo manter ou recuperar suas funções essenciais, identidade e estrutura, além de suas capacidades de se adaptar, aprender e se transformar.
 
@@ -295,27 +295,27 @@ Entende-se por resiliente: capaz, nos contextos social, ambiental e econômico, 
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária possuir um Plano de Gerenciamento de Riscos e um Plano de Ações de Emergência;
+• Acréscimo de 1 ponto, se a concessionária possuir um Plano de Gerenciamento de Riscos e um Plano de Ações de Emergência;
 
- Acréscimo de 1 ponto, se no trecho concedido existirem estruturas de contenção de derramamento de produtos perigosos (barreiras rígidas nos trechos que a rodovia atravessa mananciais, caixas de contenção, entre outros).
+• Acréscimo de 1 ponto, se no trecho concedido existirem estruturas de contenção de derramamento de produtos perigosos (barreiras rígidas nos trechos que a rodovia atravessa mananciais, caixas de contenção, entre outros).
 
 3.1.14. Obrigações contratuais e normativas referentes aos aspectos socioambientais
 
 Para a avaliação desse indicador, serão observados os critérios descritos a seguir:
 
- Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Acompanhamento Ambiental - RAAs, no prazo estabelecido pela Agência;
+• Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Acompanhamento Ambiental - RAAs, no prazo estabelecido pela Agência;
 
- Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Programas Sociais e Educacionais - RSEs, no prazo estabelecido pela Agência;
+• Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Programas Sociais e Educacionais - RSEs, no prazo estabelecido pela Agência;
 
- Acréscimo de 1 ponto, se a concessionária protocolar as correspondências mensais, no prazo estabelecido pela Agência;
+• Acréscimo de 1 ponto, se a concessionária protocolar as correspondências mensais, no prazo estabelecido pela Agência;
 
- Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Informações Relacionadas aos Acidentes Envolvendo Carga Perigosas, no prazo estabelecido pela Agência.
+• Acréscimo de 1 ponto, se a concessionária protocolar os Relatórios de Informações Relacionadas aos Acidentes Envolvendo Carga Perigosas, no prazo estabelecido pela Agência.
 
 3.1.15. Tecnologias e boas práticas socioambientais inovadoras
 
 Para a avaliação desse indicador, serão observados os critérios descritos abaixo:
 
- Acréscimo de 1 ponto, se a concessionária utilizar tecnologias ou executar boas práticas socioambientais inovadoras.
+• Acréscimo de 1 ponto, se a concessionária utilizar tecnologias ou executar boas práticas socioambientais inovadoras.
 
 Uso de tecnologias ou execução de práticas socioambientais inovadoras diz respeito às ações que não se enquadraram em nenhum item acima descrito, mas que a concessionária considere ser uma ação que deva avaliada no IDA. Caso a concessionária possua ações que se enquadram nesse item, elas devem ser brevemente especificadas.
 

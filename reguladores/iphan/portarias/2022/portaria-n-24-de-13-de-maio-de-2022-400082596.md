@@ -377,7 +377,7 @@ Arqueóloga Coordenadora: Janaína Patrícia Coutinho
 
 Arqueólogo de Campo: Thandryus Augusto Guerra Bacciotti Denardo
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Municípios de Cachoeiras de Macacu, Itaboraí, São Gonçalo e Tanguá, estado do Rio de Janeiro
 

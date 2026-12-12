@@ -297,7 +297,7 @@ Refere-se à organização, armazenamento, conservação e distribuição de imu
 | Sanitários/Vest. Funcionários Feminino | Conforme a necessidade | 15,12m² |
 | Sanitários/Vest. Funcionários Masculino | Conforme a necessidade | 15,12m² |
 | Sala de Estar para Funcionários | Conforme a necessidade | 22,10m² |
-| Guarda/Vestiário de EPIs | Conforme a necessidade | 5,75m² |
+| Guarda/Vestiário de EPI’s | Conforme a necessidade | 5,75m² |
 
 | ATRIBUIÇÃO MEIO d) Unidade Funcional: Central de Administração de Materiais e Equipamentos |  |  |
 | --- | --- | --- |
@@ -374,7 +374,7 @@ Refere-se à organização, armazenamento, conservação e distribuição de imu
 | Sanitários/Vest.Funcionários Feminino | Conforme a necessidade | 22,90m² |
 | Sanitários/Vest.Funcionários Masculino | Conforme a necessidade | 16,50m² |
 | Sala de Estar paraFuncionários | Conforme a necessidade | 26,00m² |
-| Guarda/Vestiário de EPIs | Conforme a necessidade | 8,40m² |
+| Guarda/Vestiário de EPI’s | Conforme a necessidade | 8,40m² |
 
 | ATRIBUIÇÃO MEIO d) Unidade Funcional - Central de Administração de Materiais e Equipamentos |  |  |
 | --- | --- | --- |
@@ -454,7 +454,7 @@ Refere-se à organização, armazenamento, conservação e distribuição de imu
 | Sanitários/Vest.Funcionários Feminino | Conforme a necessidade | 22,90m² |
 | Sanitários/Vest.Funcionários Masculino | Conforme a necessidade | 16,50m² |
 | Sala de Estar paraFuncionários | Conforme a necessidade | 26,00m² |
-| Guarda/Vestiário de EPIs | Conforme a necessidade | 8,40m² |
+| Guarda/Vestiário de EPI’s | Conforme a necessidade | 8,40m² |
 
 | ATRIBUIÇÃO MEIO d) Unidade Funcional - Central de Administração de Materiais e Equipamentos |  |  |
 | --- | --- | --- |

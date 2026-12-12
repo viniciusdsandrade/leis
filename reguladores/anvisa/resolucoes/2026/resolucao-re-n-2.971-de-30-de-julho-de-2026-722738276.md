@@ -56,7 +56,7 @@ ELETRODOS LAPAROSCÓPICOS DESCARTÁVEIS
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 0612269264
 
-CABO ELETRODO DE FIXAÇÃO ATIVA CAPSUREFIX NOVUS MRI SURESCAN 4076
+CABO ELETRODO DE FIXAÇÃO ATIVA CAPSUREFIX NOVUS MRI™ SURESCAN™ 4076
 
 25351.463669/2021-92 / 10349001082
 
@@ -124,7 +124,7 @@ Injection Gold Probe - Cateter para Eletro-Hemostasia Bipolar
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 0601110269
 
-COMET FIO GUIA DE PRESSÃO
+COMET™ FIO GUIA DE PRESSÃO
 
 25351.494657/2016-03 / 10341350908
 
@@ -444,7 +444,7 @@ CÂNULA DE RADIOFREQUENCIA NEUROTHERM
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 0647276267
 
-Cateter Circular de Mapeamento Advisor FL SE
+Cateter Circular de Mapeamento Advisor™ FL SE™
 
 25351.107113/2017-07 / 10332340411
 

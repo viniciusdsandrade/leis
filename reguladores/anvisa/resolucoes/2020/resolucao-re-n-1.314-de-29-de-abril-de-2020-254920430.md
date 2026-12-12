@@ -421,7 +421,7 @@ FREEZER BIOMÉDICO
 
 MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO EIRELI / 03.580.620/0001-35
 
-Sistema de Oxímetro Regional Masimo O3 (Sistema O3)
+Sistema de Oxímetro Regional Masimo O3™ (Sistema O3™)
 
 25351.317326/2020-76 / 80047300760
 
@@ -613,7 +613,7 @@ INSTRUMENTAIS ORTOPÉDICOS
 
 SMITHS MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Extensão CADD com Filtro e conector NRFit
+Extensão CADD com Filtro e conector NRFit™
 
 25351.297784/2020-81 / 80228990163
 

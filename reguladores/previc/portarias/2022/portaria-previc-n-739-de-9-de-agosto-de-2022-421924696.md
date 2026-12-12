@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 Portaria Previc Nº 739, DE 9 DE agosto DE 2022
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea d do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.004493/2022-17, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “d” do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.004493/2022-17, resolve:
 
 **Art. 1º** Aprovar, com vigência a partir da data de emissão do protocolo pelo sistema informatizado utilizado pela Previc, ocorrida em 22 de julho de 2022 (licenciamento automático), a retirada vazia de patrocínio da Companhia Técnica de Comercialização de Energia S.A., CNPJ nº 04.169.257/0001-22, do Plano de Benefícios Elétricas OP, CNPB nº 1998.0063-11, administrado pela Energisaprev - Fundação Energisa de Previdência, CNPJ nº 06.056.449/0001-58.
 

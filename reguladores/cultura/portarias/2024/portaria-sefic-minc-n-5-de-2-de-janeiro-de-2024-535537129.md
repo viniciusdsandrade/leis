@@ -1207,7 +1207,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 29/10/2024
 
-232885 - Damas em Jogo Â- História de Mulheres
+232885 - Damas em Jogo - História de Mulheres
 
 SRV CONSULTORIA E PRODUÇÃO CULTURAL LTDA
 
@@ -3047,7 +3047,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 233781 - Espetáculo de Teatro Musical As Bruxinhas de Verlon
 
-ASSOCIAÇÃO AUGUSTA DE PRODUÇÃOES ARTÍSTICAS
+ASSOCIAÇÃO AUGUSTA DE PRODUÇÃO•ES ARTÍSTICAS
 
 CNPJ/CPF: 48.819.982/0001-74
 
@@ -4537,7 +4537,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 234702 - TRIBALISTAS - O Musical
 
-ANDREA MOTA PRODUÃÂÃÂES EIRELI
+ANDREA MOTA PRODUÇÕES EIRELI
 
 CNPJ/CPF: 23.039.756/0001-40
 
@@ -5265,7 +5265,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 235105 - TRAJETÓRIA DO CAIPIRA BARNABÉ
 
-JOSÃÂ FERREIRA DE MELO 41952324815
+JOSÉ FERREIRA DE MELO 41952324815
 
 CNPJ/CPF: 22.274.761/0001-74
 
@@ -6243,7 +6243,7 @@ Cidade: Novo Hamburgo - RS;
 
 Prazo de Captação: 01/01/2024 à 31/10/2024
 
-235701 - CIRCUITO BREAKJAM Â- NORTE
+235701 - CIRCUITO BREAKJAM - NORTE
 
 ASSOCIACAO MULTICULTURAL AMAZONIA MAIS
 
@@ -6785,7 +6785,7 @@ Prazo de Captação: 01/01/2024 à 31/08/2024
 
 235927 - Projeto Entre Faces
 
-NUCLEO DE DANÃÂA MENDES E SANTOS LTDA ME
+NUCLEO DE DANÇA MENDES E SANTOS LTDA ME
 
 CNPJ/CPF: 17.906.087/0001-63
 
@@ -8223,7 +8223,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-236688 - Estação Guarani Â- Oficinas Culturais
+236688 - Estação Guarani - Oficinas Culturais
 
 MAXSUEL GUIMARAES DE SOUZA
 
@@ -8583,7 +8583,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-236974 - PROJETO PIPAS Â- 5º ANO
+236974 - PROJETO PIPAS - 5º ANO
 
 INSTITUTO CULTURAL AMAZONIA DO AMANHA
 
@@ -9043,7 +9043,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-237176 - O ASTRONAUTA Â- 2ª Temporada
+237176 - O ASTRONAUTA - 2ª Temporada
 
 CAJA PRODUCOES ARTISTICAS LTDA-ME
 
@@ -9483,7 +9483,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 18/12/2024
 
-237398 - MARCO DA PAZ Â- A Origem
+237398 - MARCO DA PAZ - A Origem
 
 Gilmar Aparecido Guido
 
@@ -9985,7 +9985,7 @@ Cidade: Lajeado - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-237703 - Â"CHEZ TOI: EM SEU LUGARÂ"
+237703 - "CHEZ TOI: EM SEU LUGAR"
 
 LUGIBI PRODUÇÕES ARTISTICA EIRELE -ME
 
@@ -11323,7 +11323,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-238497 - ECOAR - ECOLOGIA COM ARTE - CIRCULAÇÃO DOS ESPETACULOS DO RETICENCIAS Â- 3ª EDIÇÃO
+238497 - ECOAR - ECOLOGIA COM ARTE - CIRCULAÇÃO DOS ESPETACULOS DO RETICENCIAS - 3ª EDIÇÃO
 
 Reticências Núcleo de Artes Cênicas
 
@@ -13381,7 +13381,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 01/11/2024
 
-239906 - Teatro Sustentável Â- Celebrando a Diversidade no Palco
+239906 - Teatro Sustentável - Celebrando a Diversidade no Palco
 
 Brasil Entretenimento Infantil Representação Eireli
 
@@ -15255,7 +15255,7 @@ Cidade: Brasília - RS;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-234380 - PLANO ANUAL 2024 Â- REGENDO SONHOS PARA TRANSFORMAR VIDAS
+234380 - PLANO ANUAL 2024 - REGENDO SONHOS PARA TRANSFORMAR VIDAS
 
 ASSOCIAÇÃO LAR DA BENÇÃO DIVINA
 
@@ -15637,7 +15637,7 @@ Prazo de Captação: 01/01/2024 à 02/10/2024
 
 234659 - Brasis - Cultura e Convivência/São Roque
 
-Instituto Indago Â- Social, Cultural e Meio Ambiente
+Instituto Indago - Social, Cultural e Meio Ambiente
 
 CNPJ/CPF: 07.824.563/0001-43
 
@@ -17405,7 +17405,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 236383 - Brasis - Cultura e Convivência/Bertioga
 
-Instituto Indago Â- Social, Cultural e Meio Ambiente
+Instituto Indago - Social, Cultural e Meio Ambiente
 
 CNPJ/CPF: 07.824.563/0001-43
 
@@ -18989,7 +18989,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-237777 - PRACATUM Â- ESCOLA DE MÚSICA E TECNOLOGIAS
+237777 - PRACATUM - ESCOLA DE MÚSICA E TECNOLOGIAS
 
 Associação Pracatum Ação Social - APAS
 
@@ -20895,7 +20895,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-239215 - CULTURA JAZZ Â- Festival de jazz & oficinas
+239215 - CULTURA JAZZ - Festival de jazz & oficinas
 
 warley mascarenhas figueiredo
 
@@ -23937,7 +23937,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-236104 - Arte e Filosofia Â Revelação e Descoberta
+236104 - Arte e Filosofia • Revelação e Descoberta
 
 Daiana Castilho Dias ME
 
@@ -25177,7 +25177,7 @@ Prazo de Captação: 01/01/2024 à 08/11/2024
 
 238129 - CONTEMPORÂNEO - Exposição Internacional de Arte Têxtil Contemporânea - 16ª edição
 
-ARQUIDESIGN Â- Assessoria de Comunicação e PDV Ltda. ME
+ARQUIDESIGN - Assessoria de Comunicação e PDV Ltda. ME
 
 CNPJ/CPF: 06.280.056/0001-23
 
@@ -25195,7 +25195,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-238185 - FEIRA CULTURAL DE ARTESANATO Â- ARTE MAIOR - 1ª EDIÇÃO
+238185 - FEIRA CULTURAL DE ARTESANATO - ARTE MAIOR - 1ª EDIÇÃO
 
 PROMO PRODUTORA DE PROMOCOES E EVENTOS LTDA
 
@@ -26093,7 +26093,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 04/12/2024
 
-239810 - Moda Tech Â- Visões do Amanhã
+239810 - Moda Tech - Visões do Amanhã
 
 GABRIELA SPLENDORE SERVULO DA CUNHA 22779475803
 
@@ -27927,7 +27927,7 @@ Prazo de Captação: 01/01/2024 à 05/01/2024
 
 234353 - 8º Feira Estopim
 
-ALFAIATARIA ESPAÃÂO DE ARTES LTDA
+ALFAIATARIA ESPAÇO DE ARTES LTDA
 
 CNPJ/CPF: 35.671.380/0001-70
 
@@ -28025,7 +28025,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-234457 - JUIZ DE FORA Â- MANCHESTER ARTISTICA MINEIRA
+234457 - JUIZ DE FORA - MANCHESTER ARTISTICA MINEIRA
 
 CS CULTURAL DESIGN LTDA - ME
 
@@ -28663,7 +28663,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-235430 - CONSTITUIÇÃO DE 1824 Â- 200 ANOS
+235430 - CONSTITUIÇÃO DE 1824 - 200 ANOS
 
 ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &#x2013; EPP
 
@@ -28703,7 +28703,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 18/10/2024
 
-235442 - Citações Â- Carlos Araújo
+235442 - Citações - Carlos Araújo
 
 Capella Editorial Ltda - ME
 
@@ -29543,7 +29543,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-236812 - OCEANOS Â- PRÊMIO DE LITERATURA EM LÍNGUA PORTUGUESA 2024
+236812 - OCEANOS - PRÊMIO DE LITERATURA EM LÍNGUA PORTUGUESA 2024
 
 OCEANOS CULTURA E COMUNICAÇÃO LTDA
 
@@ -31593,7 +31593,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 20/03/2024
 
-233040 - Museu do Oratório Â- Plano Trienal de Manutenção 2024-2026
+233040 - Museu do Oratório - Plano Trienal de Manutenção 2024-2026
 
 Instituto Cultural Flávio Gutierrez - ICFG
 
@@ -32065,7 +32065,7 @@ Prazo de Captação: 01/01/2024 à 30/08/2024
 
 235776 - MOVIMENTO DE AQUISIÇÃO DE OBRAS DE ARTE PARA MUSEUS: BRASILIA ENFIM - CHRISTUS NÓBREGA
 
-INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA Â- IPAC
+INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA - IPAC
 
 CNPJ/CPF: 38.120.875/0001-08
 
@@ -32265,7 +32265,7 @@ Cidade: Belém - PA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232728 - FESTANÃÂA JUNINA - ANO 20
+232728 - FESTANÇA JUNINA - ANO 20
 
 ASSOCIACAO FOLCLORICA BOI ENCANTO DO OLHO D ÁGUA
 
@@ -33105,7 +33105,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 16/12/2024
 
-237300 - Coração Bifurcado Â- Circulação de shows Jards Macalé
+237300 - Coração Bifurcado - Circulação de shows Jards Macalé
 
 DALAPA PRODUCOES ARTISTICAS LTDA. - ME
 

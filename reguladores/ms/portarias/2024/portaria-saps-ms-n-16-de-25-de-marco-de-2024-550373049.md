@@ -139,11 +139,11 @@ METODOLOGIA DOS TRABALHOS
 
 Neste tópico, devem ser explicitados, obrigatoriamente, os seguintes pontos:
 
- Data da Reunião.
+• Data da Reunião.
 
- Horário e Pauta.
+• Horário e Pauta.
 
- Prazos para entrega de trabalhos/relatórios, se necessário.
+• Prazos para entrega de trabalhos/relatórios, se necessário.
 
 CRONOGRAMA DE ATIVIDADES
 

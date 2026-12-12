@@ -224,7 +224,7 @@ Resumo do Projeto: Realizar Festival de Chamamé, ritmo do Folclore regional do 
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-260128 - Festival ParaisÃ³polis das Artes 2027
+260128 - Festival Paraisópolis das Artes 2027
 
 INSTITUTO G10 FAVELAS
 

@@ -36,7 +36,7 @@ Município/UF: Presidente Prudente/SP
 
 DADOS DO PROJETO
 
-Título do Projeto: Modernização e Expansão da Capacidade de Radioterapia no Hospital Regional do Câncer de Presidente Prudente com Aquisição de Acelerador Linear Halcyon Elite.
+Título do Projeto: Modernização e Expansão da Capacidade de Radioterapia no Hospital Regional do Câncer de Presidente Prudente com Aquisição de Acelerador Linear Halcyon™ Elite.
 
 Extrato do Projeto (Resumo): Implantar solução de radioterapia moderna, precisa e humanizada, com alto desempenho tecnológico, visando expandir a capacidade de atendimento oncológico e garantir equidade no acesso à saúde de alta complexidade na região de Presidente Prudente.
 

@@ -282,7 +282,7 @@ Resumo do Projeto: A Mostra Brasil de Cinema, é uma mostra de cinema, não comp
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
-266007 - 4Âº Festival PCD: Pinta, Canta e DanÃ§a (Videoarte, Videoclipe e VideodanÃ§a)
+266007 - 4º Festival PCD: Pinta, Canta e Dança (Videoarte, Videoclipe e Videodança)
 
 TRIZ COMUNICACAO E CULTURA LTDA
 
@@ -426,7 +426,7 @@ Resumo do Projeto: O 4º REVOADA: Festival Internacional de Cinema de Maceió de
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
-266020 - 4o Fenda | Festival Experimental de Artes FÃlmicas | BH + Diamantina
+266020 - 4o Fenda | Festival Experimental de Artes Fílmicas | BH + Diamantina
 
 INVENTARIO PRODUCOES ARTISTICAS E CULTURAIS LTDA
 
@@ -480,7 +480,7 @@ Resumo do Projeto: O projeto "Festival de Cinema Filmaê - Filmes Produzidos com
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
-266024 - 6Âº Festival Metaverso Brasil: TerritÃ³rios brasileiros (EdiÃ§Ã£o Acre)
+266024 - 6º Festival Metaverso Brasil: Territórios brasileiros (Edição Acre)
 
 ALEM DO SUDESTE PROJETOS CULTURAIS LTDA
 

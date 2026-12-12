@@ -634,13 +634,13 @@ Lactate (Lactate Dehydrogenase Method)
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearGuide Guiding Catheter Vascular Periférico
+ClearGuide™ Guiding Catheter Vascular Periférico
 
 25351.128497/2026-18 / 80898209028
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0724786261
 
-ClearCath Diagnostic Catheter Vascular Periférico
+ClearCath™ Diagnostic Catheter Vascular Periférico
 
 25351.128679/2026-99 / 80898209029
 
@@ -982,7 +982,7 @@ Kit Instrumental para Haste GAM ELEGANT
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-CaliSense Tubo de Calibração Gástrico Descartável
+CaliSense™ Tubo de Calibração Gástrico Descartável
 
 25351.128078/2026-86 / 81504799338
 

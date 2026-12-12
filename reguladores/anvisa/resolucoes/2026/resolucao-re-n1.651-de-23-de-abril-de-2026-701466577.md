@@ -124,7 +124,7 @@ ALÇA RÁPIDA
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD PhaSeal Optima Infusion Adapters
+BD PhaSeal™ Optima Infusion Adapters
 
 25351.066395/2026-00 / 10033439126
 
@@ -136,7 +136,7 @@ Família BD Vacutainer Citrate Blood Collection Tubes
 
 80197 - IVD - Notificação de produto Classe I / 0271551267
 
-Família BD Vacutainer SST II Advance
+Família BD Vacutainer SST™ II Advance
 
 25351.049256/2026-11 / 10033430910
 

@@ -1057,7 +1057,7 @@ Arqueólogo de campo: Lindomar Mafioletti Júnior
 
 Apoio Institucional: Laboratório de Arqueologia, Etnologia e Etno-história (LAEE) - Universidade Estadual de Maringá (UEM)
 
-Área de Abrangência: Municípios de Bom Sucesso do Sul e Itapejara dOeste, estado do Paraná
+Área de Abrangência: Municípios de Bom Sucesso do Sul e Itapejara d’Oeste, estado do Paraná
 
 Prazo de Validade: 24 (vinte e quatro) meses
 

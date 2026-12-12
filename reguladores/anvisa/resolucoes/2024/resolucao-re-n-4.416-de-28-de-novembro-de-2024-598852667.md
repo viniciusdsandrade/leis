@@ -401,7 +401,7 @@ CALCIUM ARSENAZO
 
 ENDOTEC PRODUTOS MEDICOS S/A / 09.586.279/0001-01
 
-VIA Microcateter
+VIA™ Microcateter
 
 25351.588335/2018-25 / 80583400013
 
@@ -847,7 +847,7 @@ AGULHA MICROCÂNULA - SR DERMA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 
@@ -979,7 +979,7 @@ CAMA HOSPITALAR HR 900
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 1500767247
 
-Cateter Diagnóstico para Cardiologia Intervencionista ALVISION 
+Cateter Diagnóstico para Cardiologia Intervencionista ALVISION ™
 
 25351.749671/2013-40 / 80102511409
 
@@ -1009,7 +1009,7 @@ Conjunto NEOMED\* de extensão entérica com Conector ENFit®
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1397725249
 
-CAMA HILL-ROM® 900 ACCELLA
+CAMA HILL-ROM® 900 ACCELLA™
 
 25351.031606/2018-75 / 80102512070
 

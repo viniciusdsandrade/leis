@@ -192,19 +192,19 @@ REGENEEDLE
 
 CML- Centro Médico Logístico Ltda / 23.378.089/0001-20
 
-TrabEx+¿ 
+TrabEx+¿ ™
 
 25351.031787/2025-69 / 81346509082
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0294120254
 
-TrabEx+ 
+TrabEx+ ™
 
 25351.031788/2025-11 / 81346509083
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0294121251
 
-TrabEx
+TrabEx™
 
 25351.031782/2025-36 / 81346509081
 
@@ -704,7 +704,7 @@ ESPÁTULAS STRAUMED
 
 STRYKER DO BRASIL LTDA / 02.966.317/0001-02
 
-Superfície de apoio de gel IsoTour com ISOTOUR PUMP
+Superfície de apoio de gel IsoTour™ com ISOTOUR PUMP
 
 25351.461332/2024-93 / 80005439076
 

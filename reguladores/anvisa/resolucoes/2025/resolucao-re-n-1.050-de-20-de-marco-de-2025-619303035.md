@@ -182,7 +182,7 @@ NEAVIA STIMULATE
 
 MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO LTDA / 03.580.620/0001-35
 
-Fassier-Duval Telescopic IM System
+Fassier-Duval Telescopic IM System™
 
 25351.663527/2023-95 / 80047300889
 

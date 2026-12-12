@@ -635,7 +635,7 @@ Fotobiomodulação Transcraniana
 
 FIRST MEDICAL SERVICE LTDA / 02.629.588/0001-72
 
-EyeMax  Pinça de biopsia descartavel
+EyeMax ™ Pinça de biopsia descartavel
 
 25351.209086/2023-80 / 81245769002
 
@@ -1555,7 +1555,7 @@ KIT INTRODUTOR DE CATETER BM
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 
@@ -1583,7 +1583,7 @@ CONJUNTO PARA FIXAÇÃO EXTERNA SIDEKICK®
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0939687259
 
-INSTRUMENTAIS INBONE
+INSTRUMENTAIS INBONE™
 
 25351.770810/2021-19 / 80005430706
 

@@ -627,7 +627,7 @@ Canula IV Healcath Super Harsoria
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0251532232
 
-Optilyte Teste digital de gravidez de hCG (Urina)
+Optilyte™ Teste digital de gravidez de hCG (Urina)
 
 25351.643260/2021-58 / 81325990200
 
@@ -705,7 +705,7 @@ Mesa de Operações
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0258494239
 
-Oclusor CeraFlex PFO
+Oclusor CeraFlex™ PFO
 
 25351.899707/2020-61 / 80102512672
 
@@ -747,7 +747,7 @@ INTRODUTOR STEEREASE
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0313709238
 
-DISPOSITIVO DE CAPTURA (LAÇO) SEQURE
+DISPOSITIVO DE CAPTURA (LAÇO) SEQURE™
 
 25351.491969/2014-46 / 80102511441
 

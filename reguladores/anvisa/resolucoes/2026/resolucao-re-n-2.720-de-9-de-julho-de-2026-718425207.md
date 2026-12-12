@@ -878,7 +878,7 @@ Equipo Cassete para DPA com Cicladora
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Kit Introdutor Brilliant Aço Inoxidável (com agulha introdutora )
+Kit Introdutor Brilliant™ Aço Inoxidável (com agulha introdutora )
 
 25351.108767/2026-74 / 80102519432
 

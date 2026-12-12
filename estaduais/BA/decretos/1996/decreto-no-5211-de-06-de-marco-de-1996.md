@@ -28,9 +28,9 @@ D E C R E T A
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente da Universidade do Estado da Bahia - UNEB, o crédito suplementar que será consignado ao seguinte projeto:
 
-Â§ 1º - Os valores resultantes do crédito suplementar de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
+§ 1º - Os valores resultantes do crédito suplementar de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-Â§ 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítica vigente da Entidade à seguinte atividade:
+§ 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítica vigente da Entidade à seguinte atividade:
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 

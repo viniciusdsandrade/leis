@@ -351,7 +351,7 @@ T-mixer colibri plus breakable
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1423322258
 
-Ponta misturadora T-Mixer Colibri
+Ponta misturadora T-Mixer Colibri™
 
 25351.234540/2020-98 / 81966280004
 

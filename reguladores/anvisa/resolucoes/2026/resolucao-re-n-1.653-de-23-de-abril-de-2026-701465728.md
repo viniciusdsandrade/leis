@@ -54,7 +54,7 @@ Kit de Cerclagem para Perda Óssea Glenoidal Arthrex
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-TissuePatchDural
+TissuePatchDural™
 
 25351.208260/2025-39 / 10033430911
 

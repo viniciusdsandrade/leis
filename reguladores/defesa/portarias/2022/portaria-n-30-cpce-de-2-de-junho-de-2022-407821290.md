@@ -31,7 +31,7 @@ a) Substituir alínea b com o seguinte texto:
 
 b) Litoral do município de Jijoca de Jericoacoara: os limites são definidos pela linha imaginária que liga os seguintes pontos, com a distância máxima de 1,0 MN:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS DE MANOBRA</p></td>      <td rowspan="1" colspan="1"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>Ponto A: Lat. 02º 46,000S // Long. 040° 30,000W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto B: Lat. 02° 49,670S // Long. 040° 34,110W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto C: Lat. 02° 50,160S // Long. 040° 35,539W</p></td>     </tr>    </tbody>   </table>
+<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS DE MANOBRA</p></td>      <td rowspan="1" colspan="1"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>Ponto A: Lat. 02º 46,000’S // Long. 040° 30,000’W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto B: Lat. 02° 49,670’S // Long. 040° 34,110’W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ponto C: Lat. 02° 50,160’S // Long. 040° 35,539’W</p></td>     </tr>    </tbody>   </table>
 
 Fig 03 Limites para área 2 no município de Jijoca de Jericoacoara com os pontos A, B e C.jpg
 

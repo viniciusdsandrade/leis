@@ -122,7 +122,7 @@ STENT PERIFÉRICO AUTO-EXPANSÍVEL PROTEGE EVERFLEX
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-HemoSplit
+HemoSplit™
 
 25351.105722/2020-52 / 80689090181
 
@@ -200,7 +200,7 @@ Fios-Guia Sentai Hornet e Judo
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 0574961267
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
@@ -212,13 +212,13 @@ Fios-Guia Sentai Fighter
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 0592699269
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0580447260
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
@@ -230,7 +230,7 @@ Conjunto para acesso percutâneo com cateter espiral
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0580565262
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
@@ -242,7 +242,7 @@ Sistema de Stent Pancreático Curto ADVANIX
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0531135268
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
@@ -752,7 +752,7 @@ SOLUÇÃO MULTIUSO PARA LENTES
 
 LIVANOVA BRASIL COMERCIO E DISTRIBUICAO DE EQUIPAMENTOS MEDICO-HOSPITALARES LTDA. - EPP / 45.489.614/0001-17
 
-Cânula EasyFlow Duo
+Cânula EasyFlow™ Duo
 
 25351.100338/2025-78 / 80483300067
 
@@ -902,7 +902,7 @@ CONJUNTO DE DILATADORES RENAIS AMPLATZ
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Dragonfly OpStar Imaging Catheter
+Dragonfly OpStar™ Imaging Catheter
 
 25351.283304/2022-67 / 10332340489
 

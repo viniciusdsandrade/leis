@@ -354,7 +354,7 @@ SOFIA
 
 8419 - MATERIAL - Retificação - Correção pela ANVISA / 0202979261
 
-VIA Microcateter
+VIA™ Microcateter
 
 25351.588335/2018-25 / 80583400013
 
@@ -374,13 +374,13 @@ Glenóide Metal Back de Ombro SMR
 
 FIRST MEDICAL SERVICE LTDA / 02.629.588/0001-72
 
-S.T.A.R Dispositivo descartável de clipe hemostático
+S.T.A.R™ Dispositivo descartável de clipe hemostático
 
 25351.331201/2024-82 / 81245760012
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 0567975258
 
-Clipe de Hemostasia Reposicionável Lockado
+Clipe de Hemostasia Reposicionável Lockado™
 
 25351.160424/2024-59 / 81245760010
 
@@ -568,7 +568,7 @@ VALVULAS NAO PROGRAMAVEIS CODMAN MEDOS
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-TECNIS Eyhance Toric II IOL with TECNIS Simplicity Delivery System
+TECNIS Eyhance Toric II IOL with TECNIS Simplicity™ Delivery System
 
 25351.674230/2020-11 / 80147060191
 
@@ -928,7 +928,7 @@ RECARGA PARA GRAMPEADOR DE CORTE LINEAR ENDOSCÓPICO ENDO REACH - ENDO III
 
 PHADIA DIAGNOSTICOS LTDA / 04.930.429/0001-39
 
-Família MicroTest M4RT®
+Família MicroTest™ M4RT®
 
 25351.307328/2020-57 / 80254180357
 
@@ -1200,7 +1200,7 @@ CIENTIFIC HYALURONIC FACIAL IMPLANT - GEL SINTETICO INJETAVEL PARA AUMENTO TISSU
 
 80132 - MATERIAL - Retificação - Correção pela EMPRESA / 0176347267
 
-Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure
+Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure™
 
 25351.120513/2021-10 / 80102512655
 

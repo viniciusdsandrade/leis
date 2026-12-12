@@ -1633,19 +1633,19 @@ INSTRUMENTAL REFLECTION
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter de Mapeamento Advisor HD Grid SE
+Cateter de Mapeamento Advisor™ HD Grid SE™
 
 25351.152179/2018-68 / 10332340435
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0793124247
 
-Cateter de Mapeamento Advisor HD Grid SE
+Cateter de Mapeamento Advisor™ HD Grid SE™
 
 25351.152179/2018-68 / 10332340435
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0793114241
 
-Cateter de Mapeamento Advisor HD Grid SE
+Cateter de Mapeamento Advisor™ HD Grid SE™
 
 25351.152179/2018-68 / 10332340435
 

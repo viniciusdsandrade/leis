@@ -584,7 +584,7 @@ ADAPT PASTA PARA ESTOMIA
 
 ICU MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Cateter Epidural MINIPACK com conector NRFit Sem dispositivo de Fixação sem Seringa LOR
+Cateter Epidural MINIPACK com conector NRFit™ Sem dispositivo de Fixação sem Seringa LOR
 
 25351.773248/2021-77 / 80228990190
 
@@ -596,13 +596,13 @@ AGULHA PARA ANESTESIA COMBINADA RAQUI-PERIDURAL SEM TRAVA
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1376570254
 
-Agulha Espinhal Ponta em Lanceta MINIPACK Espinhal/Epidural com Conector NRFit
+Agulha Espinhal Ponta em Lanceta MINIPACK Espinhal/Epidural com Conector NRFit™
 
 25351.568975/2021-14 / 80228990188
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1403304254
 
-Cateter Epidural MINIPACK com conector NRFit Sem dispositivo de Fixação com Seringa LOR
+Cateter Epidural MINIPACK com conector NRFit™ Sem dispositivo de Fixação com Seringa LOR
 
 25351.773247/2021-22 / 80228990191
 
@@ -620,7 +620,7 @@ AGULHA ESPINHAL PONTA DE LÁPIS
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1403545251
 
-Cateter Epidural MINIPACK com conector NRFit Com dispositivo de Fixação
+Cateter Epidural MINIPACK com conector NRFit™ Com dispositivo de Fixação
 
 25351.030678/2021-09 / 80228990189
 

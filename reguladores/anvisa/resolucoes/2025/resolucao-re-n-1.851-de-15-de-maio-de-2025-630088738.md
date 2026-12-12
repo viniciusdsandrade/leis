@@ -92,7 +92,7 @@ PEÇAS DE MÃO HIGH SPEED
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Cateter-balão para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509842/2020-25 / 10341350986
 
@@ -164,7 +164,7 @@ Sensura Post Op Bolsa para Estomia Estéril
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-miLab Platform
+miLab™ Platform
 
 25351.054003/2025-71 /
 
@@ -398,7 +398,7 @@ Atellica CH Lactato 3 (Lac\_3)
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter de Ablação TactiCath SE
+Cateter de Ablação TactiCath™ SE™
 
 25351.533073/2017-81 / 10332340427
 

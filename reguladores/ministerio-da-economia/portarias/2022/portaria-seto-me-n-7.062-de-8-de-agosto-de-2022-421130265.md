@@ -19,7 +19,7 @@ PORTARIA SETO/ME Nº 7.062, DE 8 DE AGOSTO DE 2022
 
 Abre ao Orçamento Fiscal da União, em favor do Ministério da Infraestrutura, crédito suplementar no valor de R$ 37.158.654,00, para reforço de dotações constantes da Lei Orçamentária vigente.
 
-O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo inciso II do art. 34 da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização contida no art. 4º, caput, incisos III, alínea i, item 1, e IV, da Lei nº 14.303, de 21 de janeiro de 2022, resolve:
+O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo inciso II do art. 34 da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização contida no art. 4º, caput, incisos III, alínea “i”, item “1”, e IV, da Lei nº 14.303, de 21 de janeiro de 2022, resolve:
 
 **Art. 1º** Abrir ao Orçamento Fiscal da União (Lei nº 14.303, de 21 de janeiro de 2022), em favor do Ministério da Infraestrutura, crédito suplementar no valor de R$ 37.158.654,00 (trinta e sete milhões, cento e cinquenta e oito mil, seiscentos e cinquenta e quatro reais), para atender às programações constantes do Anexo I.
 

@@ -116,7 +116,7 @@ Dispositivo de Revascularização Solitaire X
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-ichroma IGRA-TB Tube
+ichroma™ IGRA-TB Tube
 
 25351.367127/2024-32 / 10350840470
 

@@ -151,7 +151,7 @@ CONTOUR - CANULA PARA CPER
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0438127201
 
-Vercise PC - Sistema de Estimulação Cerebral Profunda
+Vercise™ PC - Sistema de Estimulação Cerebral Profunda
 
 25351.994035/2016-35 / 10341350858
 
@@ -673,7 +673,7 @@ VÁLVULA CARDÍACA MECÂNICA SJM® MASTERS SERIES ROTÁVEL AÓRTICA HEMODYNAMIC 
 
 80004 - MATERIAL - Alteração das condições de armazenamento e transporte do produto em registro / 0708595208
 
-Portico Transcatheter Heart Valve
+Portico™ Transcatheter Heart Valve
 
 25351.762058/2018-29 / 10332340453
 
@@ -777,7 +777,7 @@ Kit Cirúrgico Discotome
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Nebulizador com máscara pediátrica AirLife Brand Misty Max 10
+Nebulizador com máscara pediátrica AirLife™ Brand Misty Max 10™
 
 25351.200009/2012-45 / 80102511055
 
@@ -837,7 +837,7 @@ Bracket Cerâmico com Adesivo Pré-Aplicado 3M
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0464088208
 
-Clarity Ultra SL com APC Flash Free
+Clarity™ Ultra SL com APC Flash Free
 
 25351.735065/2019-39 / 80284930385
 

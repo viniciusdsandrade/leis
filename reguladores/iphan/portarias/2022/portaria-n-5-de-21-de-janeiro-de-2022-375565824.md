@@ -889,9 +889,9 @@ Processo nº 01402.000564/2021-15
 
 Projeto: Avaliação de Impacto ao Patrimônio Arqueológico na Área de Implantação do Complexo Fotovoltaico UFV Sol de Itaueira I
 
-Arqueóloga Coordenadora: Isadora DLavor Santana de Almeida Rocha
+Arqueóloga Coordenadora: Isadora D’Lavor Santana de Almeida Rocha
 
-Arqueóloga de Campo: Isadora DLavor Santana de Almeida Rocha
+Arqueóloga de Campo: Isadora D’Lavor Santana de Almeida Rocha
 
 Apoio Institucional: Museu Dom Avelar Brandão Vilela - Fundação Cultural Cristo Rei
 

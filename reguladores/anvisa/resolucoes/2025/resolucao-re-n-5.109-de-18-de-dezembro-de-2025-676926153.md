@@ -1159,7 +1159,7 @@ BOMBA DE IRRIGAÇÃO
 
 STRYKER DO BRASIL LTDA / 02.966.317/0001-02
 
-ProCuity
+ProCuity™
 
 25351.881401/2021-39 / 80005430738
 
@@ -1347,7 +1347,7 @@ Gel sintético para uso tópico local para cicatrizes e estrias
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1312357258
 
-SISTEMA DE CAMA BARIÁTRICA COMPELLA
+SISTEMA DE CAMA BARIÁTRICA COMPELLA™
 
 25351.185412/2017-76 / 80102511782
 

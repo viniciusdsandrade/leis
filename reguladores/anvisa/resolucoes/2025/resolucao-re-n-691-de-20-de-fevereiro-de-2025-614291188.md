@@ -94,13 +94,13 @@ MAGNI ICE YAG
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-Família ichroma Dengue NS1 Ag
+Família ichroma™ Dengue NS1 Ag
 
 25351.888934/2024-94 / 10350840471
 
 8017 - IVD - Registro de produtos em família / 0004561244
 
-ichroma IGRA-TB Tube
+ichroma™ IGRA-TB Tube
 
 25351.367127/2024-32 / 10350840470
 

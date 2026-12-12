@@ -683,7 +683,7 @@ KIT INSTRUMENTAL PFC SIGMA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0103315233
 
-Gerador nGEN
+Gerador nGEN™
 
 25351.225670/2021-11 / 80145901926
 
@@ -701,7 +701,7 @@ ACUSON ACUNAV CATETER POR ULTRA-SOM
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0184329230
 
-Gerador nGEN
+Gerador nGEN™
 
 25351.225670/2021-11 / 80145901926
 
@@ -787,7 +787,7 @@ LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTD
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0160557232
 
-Fast 96-Well Spectral Calibration Plate with Cy5 Dye
+Fast 96-Well Spectral Calibration Plate with Cy5™ Dye
 
 25351.317563/2020-37 / 10358940109
 
@@ -805,19 +805,19 @@ Fast 96-Well Spectral Calibration Plate with Cy5 Dye
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0160579236
 
-Fast 96-Well Spectral Calibration Plate with FAM Dye
+Fast 96-Well Spectral Calibration Plate with FAM™ Dye
 
 25351.317569/2020-12 / 10358940115
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0155592238
 
-Fast 96-Well Spectral Calibration Plate with ROX Dye
+Fast 96-Well Spectral Calibration Plate with ROX™ Dye
 
 25351.317565/2020-26 / 10358940111
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0160396239
 
-Fast 96-Well Normalization Plates with FAMROX and VIC®/ROX
+Fast 96-Well Normalization Plates with FAM™ROX™ and VIC®/ROX™
 
 25351.317562/2020-92 / 10358940108
 

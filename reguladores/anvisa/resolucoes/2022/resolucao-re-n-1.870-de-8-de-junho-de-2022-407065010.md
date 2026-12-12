@@ -33,7 +33,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >ASSUNTO DE PETIÇÃO</p>
   <p class="dou-paragraph" >-------------------------------------------------------------------------------------------------------------------</p>
   <p class="dou-paragraph" >WCT Serviços de Pesquisa Clínica LTDA. - 11.334.242/0001-38</p>
-  <p class="dou-paragraph" >Trappsol Cyclo (Hidroxipropil-beta-ciclodextrina)</p>
+  <p class="dou-paragraph" >Trappsol Cyclo™ (Hidroxipropil-beta-ciclodextrina)</p>
   <p class="dou-paragraph" >49/2022</p>
   <p class="dou-paragraph" >25351.176556/2022-31 1083921/22-6</p>
   <p class="dou-paragraph" >10751 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Sintético</p>

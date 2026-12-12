@@ -24,11 +24,11 @@ D E C R E T A
 
 "Art. 6º - Competirá ao Secretário da Administração a expedição e publicação do ato de exoneração a pedido."
 
-"Â§ 2º - Publicado o ato de exoneração a Secretaria da Administração promoverá as medidas necessárias para o pagamento da indenização fixada."
+"§ 2º - Publicado o ato de exoneração a Secretaria da Administração promoverá as medidas necessárias para o pagamento da indenização fixada."
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 13 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 13 de março de 1996.
 
 PAULO SOUTO
 

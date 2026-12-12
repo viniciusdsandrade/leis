@@ -178,7 +178,7 @@ Cânula para traqueostomia com balão e via de aspiração subglótica, BCI Medi
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-Site~Rite 8
+Site~Rite™ 8
 
 25351.143001/2022-11 / 80689099019
 
@@ -500,7 +500,7 @@ Fita Microporosa Hipoalérgica
 
 CYTIVA DO BRASIL COMERCIO E SERVICOS PARA BIOTECNOLOGIA LTDA / 55.487.029/0001-31
 
-Pall LaparoShield Plus sistema de filtragem de fumo laparoscópico
+Pall LaparoShield™ Plus sistema de filtragem de fumo laparoscópico
 
 25351.171748/2023-31 / 10175850078
 
@@ -1712,7 +1712,7 @@ STA® - Owren-Koller
 
 STERIS SOLUTIONS DO BRASIL IMPORTACAO E COMERCIALIZACAO DE PRODUTOS DA SAUDE LTDA. / 59.233.783/0001-04
 
-EXACTO Cold Snare
+EXACTO™ Cold Snare
 
 25351.073578/2020-88 / 10259750021
 

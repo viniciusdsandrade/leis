@@ -21,7 +21,7 @@ Delega competências ao Decano do Centro de Filosofia e Ciências Humanas.
 
 A REITORA DA UNIVERSIDADE FEDERAL DO RIO DE JANEIRO, nomeada pelo Decreto de 31 de maio de 2019, publicado no Diário Oficial da União de 3 de junho de 2019, no uso de suas atribuições legais, estatutária e regimental, com base nos arts. 11 e 12 do Decreto-Lei nº 200/67, visando à descentralização prevista na Reforma Administrativa, resolve:
 
-**Art. 1º** Delegar competências ao Decano do Centro de Filosofia e Ciências Humanas, e, na sua ausência, ao seu substituto, para ordenação de despesas, desempenhando as tarefas abaixo listadas, em conjunto com as já determinadas pelo Estatuto e Regimento-Geral da UFRJ, de acordo com o parágrafo único do art. 12 do Decreto- Lei n 200/67:
+**Art. 1º** Delegar competências ao Decano do Centro de Filosofia e Ciências Humanas, e, na sua ausência, ao seu substituto, para ordenação de despesas, desempenhando as tarefas abaixo listadas, em conjunto com as já determinadas pelo Estatuto e Regimento-Geral da UFRJ, de acordo com o parágrafo único do art. 12 do Decreto- Lei n° 200/67:
 
 I - autorizar:
 

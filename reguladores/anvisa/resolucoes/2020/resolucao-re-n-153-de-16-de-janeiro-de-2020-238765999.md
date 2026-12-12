@@ -67,19 +67,19 @@ Histamine Elisa
 
 ARTHREX DO BRASIL IMPORTACAO E COMERCIO DE EQUIPAMENTOS LTDA / 18.272.616/0001-87
 
-Kit para Âncora de Sutura FiberTak DX - AR-8990DS
+Kit para Âncora de Sutura FiberTak™ DX - AR-8990DS
 
 25351.717257/2019-63 / 80978563749
 
 80090 - MATERIAL - Cadastro de Conjunto de Materiais de Uso Médico / 3434691191
 
-Kit para Âncora de Sutura sem nó FiberTak, Curva - AR-3638DC
+Kit para Âncora de Sutura sem nó FiberTak™, Curva - AR-3638DC
 
 25351.717258/2019-16 / 80978563750
 
 80090 - MATERIAL - Cadastro de Conjunto de Materiais de Uso Médico / 3434693197
 
-Kit para Âncora de Sutura sem nó FiberTak, Reta - AR-3638DS
+Kit para Âncora de Sutura sem nó FiberTak™, Reta - AR-3638DS
 
 25351.717256/2019-19 / 80978563748
 

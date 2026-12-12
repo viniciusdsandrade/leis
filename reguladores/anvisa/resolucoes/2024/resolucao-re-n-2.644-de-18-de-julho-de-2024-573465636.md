@@ -239,13 +239,13 @@ RHEO KNEE; RHEO KNEE XC
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-GOLD PROBE
+GOLD PROBE™
 
 25351.048317/2004-18 / 10341350350
 
 80226 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração do nome comercial e/ou denominação nome/código (part number) do modelo comercial, componente, parte ou acessório; ou da identidade visual do software / 0674977246
 
-Gateway Advantage - Adaptador em Y
+Gateway™ Advantage - Adaptador em Y
 
 25351.086296/2014-38 / 10341350757
 
@@ -281,7 +281,7 @@ ESFINCTEROTOMO AUTOTOME RX
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0566578247
 
-GOLD PROBE
+GOLD PROBE™
 
 25351.048317/2004-18 / 10341350350
 
@@ -1759,7 +1759,7 @@ BANDA DE ANULOPLASTIA SJM TAILOR
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0898421241
 
-ANEL SJM RÍGID SADDLE
+ANEL SJM™ RÍGID SADDLE
 
 25351.344891/2011-49 / 10332340292
 
@@ -1789,25 +1789,25 @@ TENDRIL STS MRI
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0675957249
 
-Quartet MRI
+Quartet™ MRI
 
 25351.400180/2016-07 / 10332340401
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0675941245
 
-Quartet MRI
+Quartet™ MRI
 
 25351.400180/2016-07 / 10332340401
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0675448247
 
-Quartet MRI
+Quartet™ MRI
 
 25351.400180/2016-07 / 10332340401
 
 80230 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Exclusão de modelos, componentes do sistema, acessórios, partes, indicação de uso, método de esterilização / 0675958245
 
-Quartet MRI
+Quartet™ MRI
 
 25351.400180/2016-07 / 10332340401
 
@@ -1991,7 +1991,7 @@ Fio Guia Nitinol DORATEK
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-CAMA HILL-ROM® 900 ACCELLA
+CAMA HILL-ROM® 900 ACCELLA™
 
 25351.031606/2018-75 / 80102512070
 
@@ -2003,7 +2003,7 @@ Dispositivo Odontológico Eletrônico
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0734032242
 
-CAMA HILL-ROM® 900 ACCELLA
+CAMA HILL-ROM® 900 ACCELLA™
 
 25351.031606/2018-75 / 80102512070
 
@@ -2051,7 +2051,7 @@ ORTHOVIEW
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0737979241
 
-MAGLUMI IgG de toxoplasmose (CLIA)
+MAGLUMI™ IgG de toxoplasmose (CLIA)
 
 25351.586518/2018-14 / 80102512123
 

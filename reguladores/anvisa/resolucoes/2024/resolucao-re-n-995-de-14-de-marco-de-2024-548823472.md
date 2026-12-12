@@ -31,7 +31,7 @@ ALESSANDRA PAIXÃO DIAS
 
 Fabricante: HARTMANN - RICO A.S
 
-Endereço: Masarykovo nám. 77, Veverská Bítýka, 664 71 - República Checa
+Endereço: Masarykovo nám. 77, Veverská Bítýška, 664 71 - República Checa
 
 Solicitante: Bace Comércio Internacional Ltda. CNPJ: 47.411.780/0001-26
 

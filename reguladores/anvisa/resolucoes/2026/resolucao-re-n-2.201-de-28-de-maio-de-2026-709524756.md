@@ -1130,7 +1130,7 @@ Instrumentos Médicos Hospitalares com Conexão para Otorrinolaringologia
 
 SIRONA DENTAL COMÉRCIO DE PRODUTOS E SISTEMAS ODONTOLÓGICOS LTDA. / 12.483.930/0001-22
 
-Limas VDW.ROTATE
+Limas VDW.ROTATE™
 
 25351.089368/2026-05 / 80745409043
 

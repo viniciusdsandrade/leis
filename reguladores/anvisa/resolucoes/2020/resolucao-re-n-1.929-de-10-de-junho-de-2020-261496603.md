@@ -613,13 +613,13 @@ Tubos de Traqueostomia com cânula interna lisa e fenestrada BLUselect®
 
 Spectrun Bio Engenharia Médica Hospitalar Ltda. / 54.446.810/0001-03
 
-Família LensHooke Semen Test Cassette
+Família LensHooke™ Semen Test Cassette
 
 25351.693849/2019-82 / 10318390117
 
 8437 - IVD - Cadastro de produtos importados em família / 3325363193
 
-LensHooke X1 PRO Semen Quality Analyzer
+LensHooke™ X1 PRO Semen Quality Analyzer
 
 25351.693843/2019-13 / 10318390116
 

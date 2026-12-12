@@ -17,11 +17,11 @@ baixado_em: 2026-10-20
 
 PORTARIA Nº 15, DE 4 DE NOVEMBRO DE 2021 (\*)
 
-Aprova o Regimento Interno da V Conferência Nacional de Promoção da Igualdade Racial  CONAPIR.
+Aprova o Regimento Interno da V Conferência Nacional de Promoção da Igualdade Racial — CONAPIR.
 
 O SECRETÁRIO NACIONAL DE POLÍTICAS DE PROMOÇÃO DA IGUALDADE RACIAL, no uso das atribuições que lhe foram conferidas pelo art. 3º, inciso I, alínea "a", do Decreto nº 4885, de 20 de novembro de 2003, considerando o disposto no art. 3º do Decreto nº 10.774, de 16 de agosto de 2021, e tendo em vista a deliberação realizada na 74º Reunião Ordinária colegiada, de 29 de setembro de 2021, resolve:
 
-**Art. 1º** Tornar público o Regimento Interno da V Conferência Nacional de Promoção da Igualdade Racial  CONAPIR, aprovado pela Resolução nº 22, de 26 de outubro de 2021, na forma do anexo a esta Portaria.
+**Art. 1º** Tornar público o Regimento Interno da V Conferência Nacional de Promoção da Igualdade Racial — CONAPIR, aprovado pela Resolução nº 22, de 26 de outubro de 2021, na forma do anexo a esta Portaria.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
@@ -75,7 +75,7 @@ b) avaliação das políticas afirmativas vigentes, como as políticas de cotas 
 
 c) avaliação do impacto das pandemias sobre a população negra, os povos e comunidades tradicionais, e avaliação das estratégias adotadas pela gestão pública para o seu enfrentamento;
 
-d) avaliação sobre a implementação e recomendações para o aprimoramento do Sistema Nacional de Políticas de Promoção da Igualdade Racial  SINAPIR, incluindo o desenvolvimento de órgãos e conselhos de promoção da igualdade racial;
+d) avaliação sobre a implementação e recomendações para o aprimoramento do Sistema Nacional de Políticas de Promoção da Igualdade Racial — SINAPIR, incluindo o desenvolvimento de órgãos e conselhos de promoção da igualdade racial;
 
 e) avaliação e recomendações sobre a implementação da Agenda Social Quilombola - Decreto nº 6261/2007;
 

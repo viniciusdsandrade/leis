@@ -1,6 +1,6 @@
 ---
 titulo: "PORTARIA  nº 19, DE 12 DE AGOSTO DE 2019"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA  2ª REGIÃO"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA – 2ª REGIÃO"
 tipo: "Portaria"
 numero: "19"
 data: 2019-08-12

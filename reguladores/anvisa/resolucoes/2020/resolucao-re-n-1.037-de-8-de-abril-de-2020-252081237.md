@@ -193,7 +193,7 @@ Sonda Endotraqueal Aramada com Balão Well Lead
 
 Domo Salute Consultoria Regulatória Ltda / 26.263.959/0001-03
 
-PowerServer
+PowerServer™
 
 25351.237615/2020-92 / 81464750047
 

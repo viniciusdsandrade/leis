@@ -250,19 +250,19 @@ BALANCED SALT SOLUTION
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
 80239 - MATERIAL - Alteração de registro - Aprovação requerida - Composição química/matéria-prima / 0580566269
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0605707260
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
@@ -280,7 +280,7 @@ Reservatório de Baixo Perfil Conceal
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0840040261
 
-STENT URETERAL POLARIS ULTRA
+STENT URETERAL POLARIS™ ULTRA
 
 25351.467971/2011-84 / 10341350673
 
@@ -404,7 +404,7 @@ Válvula Aórtica Inspiris Resilia Edwards
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 1608254259
 
-VÁLVULA AÓRTICA INSPIRIS RESILIA
+VÁLVULA AÓRTICA INSPIRIS™ RESILIA™
 
 25351.534824/2017-86 / 80219050170
 
@@ -714,13 +714,13 @@ COMPONENTES ESTÉREIS SIN
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Navitor Transcatheter Heart Valve
+Navitor™ Transcatheter Heart Valve
 
 25351.373535/2021-81 / 10332340484
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 1451358253
 
-Navitor Transcatheter Heart Valve
+Navitor™ Transcatheter Heart Valve
 
 25351.373535/2021-81 / 10332340484
 

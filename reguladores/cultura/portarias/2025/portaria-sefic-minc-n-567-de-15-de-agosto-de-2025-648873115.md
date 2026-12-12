@@ -275,7 +275,7 @@ Valor Aprovado: R$ 1.499.999,05
 
 Prazo de Captação: 18/08/2025 à 31/12/2025
 
-Resumo do Projeto: O Natal Iluminado 2025 é um festival de celebração das tradições natalinas, que percorrerá quatro cidades da capital e interior de Minas Gerais: Divinópolis, Belo Horizonte, Paracatu e Extrema. O projeto promove apresentações de música, teatro e dança, cortejos festivos, oficinas de gastronomia e artesanato, e instalações cenográficas natalinas  tudo com acesso gratuito. A ação valoriza o patrimônio cultural local, movimenta a economia criativa, fortalece o turismo e proporciona experiências artísticas inclusivas e emocionantes para toda a comunidade durante as festas de fim de ano.
+Resumo do Projeto: O Natal Iluminado 2025 é um festival de celebração das tradições natalinas, que percorrerá quatro cidades da capital e interior de Minas Gerais: Divinópolis, Belo Horizonte, Paracatu e Extrema. O projeto promove apresentações de música, teatro e dança, cortejos festivos, oficinas de gastronomia e artesanato, e instalações cenográficas natalinas — tudo com acesso gratuito. A ação valoriza o patrimônio cultural local, movimenta a economia criativa, fortalece o turismo e proporciona experiências artísticas inclusivas e emocionantes para toda a comunidade durante as festas de fim de ano.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -593,7 +593,7 @@ CNPJ/CPF: 28.669.556/0001-94
 
 Processo: 01400024639202505
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 846.120,00
 

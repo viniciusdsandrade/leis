@@ -503,13 +503,13 @@ CAGE GLENOIDE EQUINOXE
 
 80084 - MATERIAL - Cancelamento de registro ou cadastro por transferência de titularidade / 0965811204
 
-FAMÍLIA DE HASTES PRESS-FIT ALTEON TAPER WEDGE PLASMA COATED
+FAMÍLIA DE HASTES PRESS-FIT ALTEON™ TAPER WEDGE PLASMA COATED
 
 25351.753227/2018-30 / 10247530208
 
 80084 - MATERIAL - Cancelamento de registro ou cadastro por transferência de titularidade / 0965960209
 
-Hastes Alteon  Monobloco - Exactech
+Hastes Alteon ™ Monobloco - Exactech
 
 25351.349065/2018-39 / 10247530207
 
@@ -1127,13 +1127,13 @@ Stent Elunir® Coronário de troca rápida com eluição de riderforolimus Eluni
 
 80061 - MATERIAL - Transferência de titularidade de registro de material de uso em saúde / 1948030200
 
-Hastes Alteon  Monobloco - Exactech
+Hastes Alteon ™ Monobloco - Exactech
 
 25351.563228/2020-17 / 80102512507
 
 80062 - MATERIAL - Transferência de titularidade de registro de material implantável em ortopedia / 1948020202
 
-FAMÍLIA DE HASTES PRESS-FIT ALTEON TAPER WEDGE PLASMA COATED
+FAMÍLIA DE HASTES PRESS-FIT ALTEON™ TAPER WEDGE PLASMA COATED
 
 25351.563222/2020-31 / 80102512506
 

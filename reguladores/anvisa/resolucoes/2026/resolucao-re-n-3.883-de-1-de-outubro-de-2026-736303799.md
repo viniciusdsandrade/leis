@@ -202,7 +202,7 @@ Família Controle de coagulação
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-Dispositivo de Fechamento de Tecido Sem Nós Sanaloc PDO (Polidioxanona)
+Dispositivo de Fechamento de Tecido Sem Nós Sanaloc™ PDO (Polidioxanona)
 
 25351.048246/2025-70 / 81504790619
 

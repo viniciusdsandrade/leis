@@ -49,41 +49,41 @@ I - Secretaria de Atenção Primária à Saúde
 
 a) Departamento de Ações Programáticas Estratégicas (DAPES/SAPS/MS):
 
- Coordenação-Geral de Ciclos da Vida (CGCIVI/DAPES/SAPS/MS);
+• Coordenação-Geral de Ciclos da Vida (CGCIVI/DAPES/SAPS/MS);
 
- Coordenação de Saúde das Mulheres (COSMU/CGCIVI/DAPES/SAPS/MS);
+• Coordenação de Saúde das Mulheres (COSMU/CGCIVI/DAPES/SAPS/MS);
 
- Coordenação de Saúde do Homem (COSAH/CGCIVI/DAPES/SAPS/MS);
+• Coordenação de Saúde do Homem (COSAH/CGCIVI/DAPES/SAPS/MS);
 
- Coordenação-Geral de Saúde Mental, Álcool e Outras Drogas (CGMAD/DAPES/SAPS/MS).
+• Coordenação-Geral de Saúde Mental, Álcool e Outras Drogas (CGMAD/DAPES/SAPS/MS).
 
 b) Departamento de Saúde da Família (DESF/SAPS/MS):
 
- Coordenação-Geral de Garantia dos Atributos da Atenção Primária (CGGAP/DESF/SAPS/MS);
+• Coordenação-Geral de Garantia dos Atributos da Atenção Primária (CGGAP/DESF/SAPS/MS);
 
- Coordenação de Garantia da Equidade (COGE/CGGAP/DESF/SAPS/MS).
+• Coordenação de Garantia da Equidade (COGE/CGGAP/DESF/SAPS/MS).
 
 c) Departamento de Promoção da Saúde (DEPROS/SAPS/MS):
 
- Coordenação-Geral de Promoção da Atividade Física e Ações Intersetoriais (CGPROFI/DEPROS/SAPS/MS).
+• Coordenação-Geral de Promoção da Atividade Física e Ações Intersetoriais (CGPROFI/DEPROS/SAPS/MS).
 
 II - Secretaria de Atenção Especializada à Saúde
 
 a) Departamento de Atenção Especializada e Temática (DAET/SAES/MS):
 
- Coordenação Geral da Pessoa com Deficiência (CGSPD/DAET/SAES/MS).
+• Coordenação Geral da Pessoa com Deficiência (CGSPD/DAET/SAES/MS).
 
 III - Secretaria de Vigilância em Saúde
 
 a) Departamento de Doenças de Condições Crônicas e Infecções Sexualmente Transmissíveis (DCCI/SVS/MS):
 
- Coordenação-Geral de Vigilância do HIV/Aids e das Hepatites Virais (CGAHV/DCCI/SVS/MS).
+• Coordenação-Geral de Vigilância do HIV/Aids e das Hepatites Virais (CGAHV/DCCI/SVS/MS).
 
 IV - Secretaria Especial de Saúde Indígena
 
 a) Departamento de Atenção à Saúde Indígena (DASI/SESAI/MS):
 
- Coordenação de Gestão da Atenção da Saúde Indígena (COGASI/DASI/SESAI/MS).
+• Coordenação de Gestão da Atenção da Saúde Indígena (COGASI/DASI/SESAI/MS).
 
 V - Especialistas e pesquisadores convidados
 
@@ -173,11 +173,11 @@ METODOLOGIA DOS TRABALHOS.
 
 Neste tópico, devem ser explicitados, obrigatoriamente, os seguintes pontos:
 
- Data da Reunião.
+• Data da Reunião.
 
- Horário e Pauta.
+• Horário e Pauta.
 
- Prazos para entrega de trabalhos/relatórios, se necessário.
+• Prazos para entrega de trabalhos/relatórios, se necessário.
 
 CRONOGRAMA DE ATIVIDADES.
 

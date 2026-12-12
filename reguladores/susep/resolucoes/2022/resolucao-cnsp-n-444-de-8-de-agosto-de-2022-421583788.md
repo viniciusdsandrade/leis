@@ -65,7 +65,7 @@ II - limitação ou suspensão de:
 
 a) aumento da remuneração fixa e variável, inclusive sob a forma de antecipação, de diretores, estatutários ou não, e membros de órgãos estatutários, ressalvadas, quando aplicáveis, as disposições da legislação trabalhista;
 
-b) pagamentos de parcelas de remuneração variável das pessoas mencionadas na alínea a, ressalvadas, quando aplicáveis, as disposições da legislação trabalhista;
+b) pagamentos de parcelas de remuneração variável das pessoas mencionadas na alínea “a”, ressalvadas, quando aplicáveis, as disposições da legislação trabalhista;
 
 c) remuneração do capital próprio, mesmo a título de juros sobre o capital próprio, inclusive sob a forma de antecipação;
 
@@ -95,7 +95,7 @@ VI - implementação de controles ou procedimentos específicos, inclusive no in
 
 VII - quaisquer outras medidas que entender necessárias para alcançar os objetivos expressos no inciso III do art. 2º.
 
-**§ 1º** A remuneração variável de que tratam as alíneas a e b do inciso II do caput inclui bônus, participação nos lucros, quaisquer parcelas de remuneração diferidas e outros incentivos remuneratórios associados ao desempenho.
+**§ 1º** A remuneração variável de que tratam as alíneas “a” e “b” do inciso II do caput inclui bônus, participação nos lucros, quaisquer parcelas de remuneração diferidas e outros incentivos remuneratórios associados ao desempenho.
 
 **§ 2º** A Susep poderá, uma vez frustradas as medidas previstas nos incisos III ou IV do caput, determinar que outra(s) supervisionada(s) pertencente(s) ao mesmo grupo prudencial da supervisionada receba(m) ou adquira(m) os respectivos passivos ou ativos, preservados a solvência, a liquidez e o regular funcionamento da(s) supervisionada(s) adquirente(s).
 

@@ -30,7 +30,7 @@ D E C R E T A
 
 **Art. 5º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 19 de março de 1997.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 19 de março de 1997.
 
 PAULO SOUTO
 

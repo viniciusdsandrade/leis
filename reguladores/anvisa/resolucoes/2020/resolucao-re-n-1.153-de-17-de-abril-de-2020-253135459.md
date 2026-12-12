@@ -647,7 +647,7 @@ Software para processamento de imagens médicas - DBSWIN
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-Cochlear Osia® OSI200 Implant
+Cochlear™ Osia® OSI200 Implant
 
 25351.261172/2020-51 / 10178010302
 

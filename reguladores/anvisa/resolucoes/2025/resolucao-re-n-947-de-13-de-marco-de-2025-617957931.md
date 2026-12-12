@@ -94,7 +94,7 @@ EYECRYL - SERT
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 

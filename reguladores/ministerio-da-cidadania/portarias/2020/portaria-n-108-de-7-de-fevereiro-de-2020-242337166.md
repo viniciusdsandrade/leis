@@ -33,7 +33,7 @@ Projeto GALO DA MADRUGADA 2020 - Pronac: 19.1295 na Portaria nº 511 de 30/08/20
 
 Projeto Plano Anual 2020 - Instituto Core de Música - Pronac: 19.1537 na Portaria nº 511 de 30/08/2019, publicada no D.O.U. nº 169 de 02/09/2019, Seção 1, página 3.
 
-Projeto PLANO ANUAL 2020  FUNDAÇÃO BACHIANA FILARMÔNICA - Pronac: 19.0780 na Portaria nº 467 de 7/08/2019, publicada no D.O.U. nº 152 de 08/08/2019, Seção 1, página 284.
+Projeto PLANO ANUAL 2020 – FUNDAÇÃO BACHIANA FILARMÔNICA - Pronac: 19.0780 na Portaria nº 467 de 7/08/2019, publicada no D.O.U. nº 152 de 08/08/2019, Seção 1, página 284.
 
 Projeto Restauração da Vila Itororó - Etapa 2- Pronac: 19.1009 na Portaria nº 576 de 27/09/2019, publicada no D.O.U. nº 189 de 30/09/2019, Seção 1, página 7.
 

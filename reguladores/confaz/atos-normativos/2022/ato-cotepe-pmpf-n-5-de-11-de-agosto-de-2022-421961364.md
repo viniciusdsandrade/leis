@@ -31,7 +31,7 @@ CONSIDERANDO a solicitação da Secretaria de Estado de Fazenda da Paraíba, rec
 
 **Art. 1º** O item 15 do Ato COTEPE/PMPF nº 4, de 9 de agosto de 2022, referente ao Estado da Paraíba, passa a vigorar com a seguinte redação:
 
-
+“
 
 <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>QAV</p></td>      <td rowspan="1" colspan="1"><p>AEHC</p></td>      <td rowspan="1" colspan="1"><p>GNV</p></td>      <td rowspan="1" colspan="1"><p>GNI</p></td>      <td rowspan="1" colspan="2"><p>ÓLEO COMBUSTÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>***</p></td>      <td rowspan="1" colspan="1"><p>**4,8600</p></td>      <td rowspan="1" colspan="1"><p>***</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>***</p></td>      <td rowspan="1" colspan="1"><p>***</p></td>     </tr>    </tbody>   </table>
 

@@ -191,7 +191,7 @@ Instrumentais Reutilizáveis Arthrex X
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-CATETER DE SUPORTE TRAILBLAZER
+CATETER DE SUPORTE TRAILBLAZER™
 
 25351.482066/2014-95 / 10349000473
 
@@ -401,7 +401,7 @@ OptiCross 18 - Cateter Ecográfico Periférico de 30MHz
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0644162244
 
-LithoVue Sistema para Ureteroscopia flexível digital
+LithoVue™ Sistema para Ureteroscopia flexível digital
 
 25351.926415/2016-01 / 10341350851
 
@@ -2175,7 +2175,7 @@ SISTEMA DE RADIOGRAFIA DE ESPÉCIME PATH e PATH+
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0828954241
 
-FAXITRON CORE
+FAXITRON™ CORE
 
 25351.606998/2020-53 / 81504790215
 

@@ -63,7 +63,7 @@ Resumo do Projeto: O Projeto de Acessibilidade, Revitalização e Modernização
 
 ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )
 
-230815 - Livro: Encontro de Culturas (tÃtulo provisÃ³rio)
+230815 - Livro: Encontro de Culturas (tÃtulo provisório)
 
 EX-LIBRIS LTDA
 

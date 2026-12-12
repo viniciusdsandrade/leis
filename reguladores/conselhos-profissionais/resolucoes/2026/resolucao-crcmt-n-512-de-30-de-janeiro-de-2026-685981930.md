@@ -36,19 +36,19 @@ DEFINIÇÃO DE COMPETÊNCIAS
 
 1 - NÍVEL DE INSTRUÇÃO:
 
- Ensino Superior completo, preferencialmente em Ciências Contábeis, admitidas áreas afins, conforme a natureza das atribuições do cargo.
+• Ensino Superior completo, preferencialmente em Ciências Contábeis, admitidas áreas afins, conforme a natureza das atribuições do cargo.
 
- Possuir registro ativo no conselho de classe competente da sua respectiva profissão.
+• Possuir registro ativo no conselho de classe competente da sua respectiva profissão.
 
 2 - EXPERIÊNCIA:
 
- Experiência comprovada em funções de gerência e direção de entidades, públicas ou privadas.
+• Experiência comprovada em funções de gerência e direção de entidades, públicas ou privadas.
 
 3 - CONHECIMENTOS:
 
- Conhecimento na área administrativa e de gestão institucional;
+• Conhecimento na área administrativa e de gestão institucional;
 
- Dominar técnicas e métodos de desenvolvimento de projetos, planos e gestão de pessoas e de instituições, compatíveis com a natureza e o porte do CRCMT.
+• Dominar técnicas e métodos de desenvolvimento de projetos, planos e gestão de pessoas e de instituições, compatíveis com a natureza e o porte do CRCMT.
 
 **Art. 3º** Permanecem inalteradas as demais disposições do Plano de Cargos, Carreiras e Salários - PCCS, aprovado pela Resolução CRCMT nº 488/2021.
 

@@ -81,13 +81,13 @@ Enxerto Vascular PTFE MSB
 
 PROMEDON DO BRASIL PRODUTOS MEDICO HOSPITALARES LTDA / 00.028.682/0001-40
 
-Selante Dural DuraSeal Integra®
+Selante Dural DuraSeal™ Integra®
 
 25351.303394/2015-79 / 10306840137
 
 80150 - MATERIAL - Desistência de petição/processo a pedido / 1556712243
 
-Selante Dural DuraSeal Integra®
+Selante Dural DuraSeal™ Integra®
 
 25351.303394/2015-79 / 10306840137
 

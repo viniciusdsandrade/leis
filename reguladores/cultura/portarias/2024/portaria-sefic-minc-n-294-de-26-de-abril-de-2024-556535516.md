@@ -51,7 +51,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 ## ANEXO II — ÁREA: 3 MÚSICA (Artigo 26)
 
-231173 - MPB - Meu prÃ³prio Brasil
+231173 - MPB - Meu próprio Brasil
 
 INSTIT. DE INCENTIVO A CRIANCA E AO ADOLESCENTE DE MOGI MIRIM
 

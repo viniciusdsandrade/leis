@@ -41,7 +41,7 @@ Projeto: Monitoramento e Resgate do Asilo Barão do Amparo
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município de Vassouras, estado do Rio de Janeiro
 
@@ -53,7 +53,7 @@ Projeto: Prospecção, Monitoramento e Resgate Arqueológico da Casa do Barão d
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município de Vassouras, estado do Rio de Janeiro
 

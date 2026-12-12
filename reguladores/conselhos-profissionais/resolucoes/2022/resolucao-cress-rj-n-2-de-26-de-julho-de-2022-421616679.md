@@ -31,7 +31,7 @@ CONSIDERANDO que as anuidades pagas pelas/os assistentes sociais são a única r
 
 CONSIDERANDO que o CRESS 7ª Região não pode incorrer em renúncia fiscal, conforme a legislação vigente;
 
-CONSIDERANDO o MANUAL DE ORIENTAÇÃO DE PROCEDIMENTOS PARA OS CÁLCULOS NA JUSTIÇA FEDERAL, editado pela Resolução nº 658/2020 do Egrégio Conselho da Justiça Federal;
+CONSIDERANDO o “MANUAL DE ORIENTAÇÃO DE PROCEDIMENTOS PARA OS CÁLCULOS NA JUSTIÇA FEDERAL”, editado pela Resolução nº 658/2020 do Egrégio Conselho da Justiça Federal;
 
 CONSIDERANDO a Lei nº 12.514, de 28 de outubro de 2011 e a Lei nº 14.195, de 26 de agosto de 2021; resolve:
 
@@ -49,9 +49,9 @@ c) Preparar carta de cobrança para enviar às/aos assistentes sociais que não 
 
 Art. 4º- As etapas da fase administrativa são:
 
-1ª. Etapa: a anuidade é inserida na dívida ativa administrativa anualmente, após o término do ano a que ela se refere. Esta etapa garante a abertura do processo administrativo eletrônico, no módulo PROCESSOS. Não pode ser gerada a Certidão de Divida Ativa (CDA) nesta etapa, pois os débitos ainda não serão executados. Para esta etapa será necessário ter os seguintes modelos de documentos inseridos no sistema: Termo de abertura do Livro, Termo de encerramento do Livro e Termo de lançamento da Dívida Ativa. É importante analisar os relatórios atualizados emitidos pela IMPLANTA, contendo os dados das/os assistentes sociais que estão em dívida ativa;
+1ª. Etapa: a anuidade é inserida na dívida ativa administrativa anualmente, após o término do ano a que ela se refere. Esta etapa garante a abertura do processo administrativo eletrônico, no módulo “PROCESSOS”. Não pode ser gerada a Certidão de Divida Ativa (CDA) nesta etapa, pois os débitos ainda não serão executados. Para esta etapa será necessário ter os seguintes modelos de documentos inseridos no sistema: Termo de abertura do Livro, Termo de encerramento do Livro e Termo de lançamento da Dívida Ativa. É importante analisar os relatórios atualizados emitidos pela IMPLANTA, contendo os dados das/os assistentes sociais que estão em dívida ativa;
 
-2ª.Etapa: abrir processo administrativo eletrônico de cobrança, pelo SISDOC/IMPLANTA (Sistema de Documentos) para cada assistente social, analisando os relatórios atualizados emitidos pelo Sistema da Implanta, contendo os dados das/os assistentes sociais que estão em dívida ativa (fase administrativa), durante os cinco últimos anos. Verificar dentre eles, os que não possuem um processo administrativo de dívida ativa criado no módulo PROCESSOS, e criá-lo manualmente - prazo de 10 (dez) dias úteis;
+2ª.Etapa: abrir processo administrativo eletrônico de cobrança, pelo “SISDOC/IMPLANTA” (Sistema de Documentos) para cada assistente social, analisando os relatórios atualizados emitidos pelo Sistema da Implanta, contendo os dados das/os assistentes sociais que estão em dívida ativa (fase administrativa), durante os cinco últimos anos. Verificar dentre eles, os que não possuem um processo administrativo de dívida ativa criado no módulo PROCESSOS, e criá-lo manualmente - prazo de 10 (dez) dias úteis;
 
 3ª. Etapa: enviar por meio do sistema Implanta, uma Carta de Notificação de Débito (CND) para cada assistente social que estiver com processo administrativo aberto e que não quitaram ou negociaram as anuidades dos últimos cinco anos; enviar a referida notificação assinada pela assessoria jurídica deste Conselho, por meio do sistema. Criar ocorrência coletiva, informando sobre o envio do referido documento- prazo de 10 (dez) dias úteis;
 
@@ -65,7 +65,7 @@ Art. 4º- As etapas da fase administrativa são:
 
 Art. 4º- A fase executiva corresponde ao débito inscrito na dívida ativa administrativa, acumulado em cinco anuidades e não quitados e, assim, transferida para fase executiva, onde é cobrado judicialmente e os acréscimos aplicados;
 
-Art.5º- Os acréscimos dispostos no artigo anterior são: honorários de sucumbência, custas judiciais e atualização monetária prevista no MANUAL DE ORIENTAÇÃO DE PROCEDIMENTOS PARA OS CÁLCULOS NA JUSTIÇA FEDERAL, editado pela Resolução nº 658/2020 do Egrégio Conselho da Justiça Federal, nos seus itens 2.3.1.2 e 2.6, que expressamente prevê que os créditos relativos a contribuições devidas a Conselhos Profissionais a título de anuidades devem ser atualizados por critérios idênticos ao do imposto de renda, ou seja, TAXA SELIC, que é composta de juros e correção monetária, não podendo ser acumulada com juros moratórios.
+Art.5º- Os acréscimos dispostos no artigo anterior são: honorários de sucumbência, custas judiciais e atualização monetária prevista no “MANUAL DE ORIENTAÇÃO DE PROCEDIMENTOS PARA OS CÁLCULOS NA JUSTIÇA FEDERAL”, editado pela Resolução nº 658/2020 do Egrégio Conselho da Justiça Federal, nos seus itens 2.3.1.2 e 2.6, que expressamente prevê que os créditos relativos a contribuições devidas a Conselhos Profissionais a título de anuidades devem ser atualizados por critérios idênticos ao do imposto de renda, ou seja, TAXA SELIC, que é composta de juros e correção monetária, não podendo ser acumulada com juros moratórios.
 
 Art.6º- As etapas da fase executiva são:
 

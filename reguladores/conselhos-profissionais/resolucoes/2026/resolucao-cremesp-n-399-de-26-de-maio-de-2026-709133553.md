@@ -102,19 +102,19 @@ Cabe ao CREMESP, como autarquia federal responsável pela fiscalização e norma
 
 A presente Resolução:
 
- define o conceito de inadimplemento remuneratório injustificado, afastando expressamente a alegação de ausência de repasse de verbas públicas como justificativa;
+• define o conceito de inadimplemento remuneratório injustificado, afastando expressamente a alegação de ausência de repasse de verbas públicas como justificativa;
 
- estabelece rito administrativo claro e célere para apuração das denúncias, com garantia do contraditório e da ampla defesa;
+• estabelece rito administrativo claro e célere para apuração das denúncias, com garantia do contraditório e da ampla defesa;
 
- prevê sanções graduadas, incluindo multa, suspensão e cancelamento do registro de Pessoa Jurídica;
+• prevê sanções graduadas, incluindo multa, suspensão e cancelamento do registro de Pessoa Jurídica;
 
- estende os efeitos das sanções às demais empresas do mesmo sócio-administrador, evitando a mera migração formal de CNPJ como forma de burlar a responsabilização;
+• estende os efeitos das sanções às demais empresas do mesmo sócio-administrador, evitando a mera migração formal de CNPJ como forma de burlar a responsabilização;
 
- reconhece o direito do médico de recusar plantões e escalas subsequentes em caso de inadimplência, sem que isso configure, por si só, abandono de plantão;
+• reconhece o direito do médico de recusar plantões e escalas subsequentes em caso de inadimplência, sem que isso configure, por si só, abandono de plantão;
 
- protege o médico contra desligamento imotivado em represália à denúncia de más condições de trabalho ou atraso de pagamentos;
+• protege o médico contra desligamento imotivado em represália à denúncia de más condições de trabalho ou atraso de pagamentos;
 
- institui o Cadastro Paulista de Inadimplência Médica, conferindo transparência às decisões e permitindo que médicos e gestores conheçam o histórico das empresas.
+• institui o Cadastro Paulista de Inadimplência Médica, conferindo transparência às decisões e permitindo que médicos e gestores conheçam o histórico das empresas.
 
 Com isso, o CREMESP reafirma seu compromisso com a dignidade do exercício profissional, com a proteção do corpo clínico e com a segurança da assistência à população, reconhecendo que não há medicina ética possível em ambiente de calote sistemático e precarização remuneratória.
 

@@ -486,7 +486,7 @@ Parafusos de Compressão OMEGATECH
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Sistema de Endoprótese de Bifurcação Ilíaca G-iliac
+Sistema de Endoprótese de Bifurcação Ilíaca G-iliac™
 
 25351.288101/2023-48 / 80102513220
 

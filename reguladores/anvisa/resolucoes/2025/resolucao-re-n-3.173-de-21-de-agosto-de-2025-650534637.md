@@ -135,19 +135,19 @@ MONITOR CARDÍACO IMPLANTÁVEL REVEAL LINQ
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-INGEVITY+ Eletrodo de Estimulação/Detecção
+INGEVITY™+ Eletrodo de Estimulação/Detecção
 
 25351.651016/2021-69 / 10341350989
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0899486258
 
-INGEVITY+ Eletrodo de Estimulação/Detecção
+INGEVITY™+ Eletrodo de Estimulação/Detecção
 
 25351.651016/2021-69 / 10341350989
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0899525253
 
-INGEVITY+ Eletrodo de Estimulação/Detecção
+INGEVITY™+ Eletrodo de Estimulação/Detecção
 
 25351.651016/2021-69 / 10341350989
 
@@ -1133,7 +1133,7 @@ Instrumental Salvation Beams e Bolts
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0503392251
 
-INSTRUMENTAIS INFINITY
+INSTRUMENTAIS INFINITY™
 
 25351.770823/2021-80 / 80005430707
 
@@ -1381,7 +1381,7 @@ GRANDIO BLOCS e GRANDIO DISC
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Sistema de Bisturi Ultrassônico SoniCure
+Sistema de Bisturi Ultrassônico SoniCure™
 
 25351.987470/2021-55 / 80102512632
 

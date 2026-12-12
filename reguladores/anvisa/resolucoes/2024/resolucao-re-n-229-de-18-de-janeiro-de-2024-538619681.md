@@ -289,13 +289,13 @@ FAMÍLIA DE INSTRUMENTAIS CIRÚRGICOS EUROMED
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-UltraScore Com Fio-guia Recomendado 0,014"
+UltraScore™ Com Fio-guia Recomendado 0,014"
 
 25351.322821/2022-69 / 80689099021
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1451476230
 
-UltraScore Com Fio-guia Recomendado 0,035
+UltraScore™ Com Fio-guia Recomendado 0,035
 
 25351.322856/2022-06 / 80689099022
 
@@ -351,7 +351,7 @@ BD FC Beads 5-Color Kit
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 1458053237
 
-BD FC Beads 8-Color Kit for BD OneFlow Assays
+BD FC Beads 8-Color Kit for BD OneFlow™ Assays
 
 25351.619705/2022-60 / 10033430859
 

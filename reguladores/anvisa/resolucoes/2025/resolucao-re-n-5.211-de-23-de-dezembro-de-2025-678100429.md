@@ -57,7 +57,7 @@ Micropore Corta Reto 3M Nexcare
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-CATETER BALÃO DE DILATAÇÃO PARA NEFROSTOMIA X-FORCE N30 BARD COM INSUFLADOR EAGLE
+CATETER BALÃO DE DILATAÇÃO PARA NEFROSTOMIA X-FORCE™ N30 BARD COM INSUFLADOR EAGLE™
 
 25351.260980/2013-37 / 80689090014
 
@@ -69,13 +69,13 @@ CATETER BALÃO X-FORCE U30 COM INSUFLADOR EAGLE
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1628290251
 
-X-Force Nephrostomy with Eagle
+X-Force™ Nephrostomy with Eagle™
 
 25351.414369/2021-80 / 80689099010
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1627981250
 
-X-Force with Eagle
+X-Force™ with Eagle™
 
 25351.414372/2021-01 / 80689099012
 
@@ -85,13 +85,13 @@ X-Force with Eagle
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD BACTEC MGIT 960 PZA Medium
+BD BACTEC™ MGIT™ 960 PZA Medium
 
 25351.146682/2004-89 / 10033430381
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1636619258
 
-BD BACTEC MGIT 960 PZA KIT
+BD BACTEC™ MGIT™ 960 PZA KIT
 
 25351.380061/2005-11 / 10033430448
 
@@ -223,7 +223,7 @@ KIT DE DETECÇÃO POLÍMERO PICTURE-MAX
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1590711254
 
-Cal-Lyse Lysing Solution
+Cal-Lyse™ Lysing Solution
 
 25351.097607/2020-05 / 10358940106
 
@@ -261,7 +261,7 @@ Sistema Coaxial Semiautomático Descartável para Microbiopsia REVEAL
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1586194259
 
-Cateter Allevio  para Bloqueio de Nervo e GEP (ganglio esfenopalatino).
+Cateter Allevio ™ para Bloqueio de Nervo e GEP (ganglio esfenopalatino).
 
 25351.201006/2015-50 / 10312219006
 

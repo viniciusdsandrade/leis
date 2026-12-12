@@ -204,7 +204,7 @@ Teste Rápido Combinado Dengue NS1 IgG/IgM
 
 Penumbra Latin America Distribuidora de Equipamentos e Produtos Médicos Ltda / 21.873.761/0001-28
 
-Penumbra System - Thunderbolt SENDit 
+Penumbra System™ - Thunderbolt SENDit ™
 
 25351.109090/2026-91 / 81248520048
 

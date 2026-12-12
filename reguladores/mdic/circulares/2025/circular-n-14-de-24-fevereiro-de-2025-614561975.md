@@ -158,17 +158,17 @@ b) Zhongtian Technology Fibre Optics Co., Ltd
 
 47\. Como temas a serem tratados em audiência, a CCCME elencou os seguintes:
 
- Ausência de capacidade para atendimento da demanda nacional por parte da Indústria Doméstica, e a consequente necessidade de importações, tanto da China, como também das demais origens;
+• Ausência de capacidade para atendimento da demanda nacional por parte da Indústria Doméstica, e a consequente necessidade de importações, tanto da China, como também das demais origens;
 
- Análise do Mercado brasileiro: o volume de vendas da indústria brasileira permaneceu estável durante o período de análise de dano, sem impactos quanto à variação do volume importado de cada origem;
+• Análise do Mercado brasileiro: o volume de vendas da indústria brasileira permaneceu estável durante o período de análise de dano, sem impactos quanto à variação do volume importado de cada origem;
 
- Ausência de dano e de nexo de causalidade: o aumento das importações da China ocorreu em substituição às importações das demais origens e não das vendas da indústria doméstica; efeitos das importações das demais origens sobre o suposto dano experimentado pela Indústria Doméstica; e a queda das exportações como fator causador de dano;
+• Ausência de dano e de nexo de causalidade: o aumento das importações da China ocorreu em substituição às importações das demais origens e não das vendas da indústria doméstica; efeitos das importações das demais origens sobre o suposto dano experimentado pela Indústria Doméstica; e a queda das exportações como fator causador de dano;
 
- Análise da operação da Indústria Doméstica relacionada às fibras ópticas, e dos reflexos e influência da produção e vendas de cabos de fibras ópticas pela mesma empresa;
+• Análise da operação da Indústria Doméstica relacionada às fibras ópticas, e dos reflexos e influência da produção e vendas de cabos de fibras ópticas pela mesma empresa;
 
- Análise do consumo cativo da Industria Doméstica e dos impactos nos indicadores da empresa; e
+• Análise do consumo cativo da Industria Doméstica e dos impactos nos indicadores da empresa; e
 
- Impossibilidade de uma análise de dano em razão da inexatidão e da falta de confiabilidade dos dados apresentados pela Indústria Doméstica.
+• Impossibilidade de uma análise de dano em razão da inexatidão e da falta de confiabilidade dos dados apresentados pela Indústria Doméstica.
 
 48\. Cumpre informar que a audiência solicitada será realizada no dia 27 de março de 2025.
 

@@ -509,7 +509,7 @@ Valor Aprovado: R$ 1.484.851,50
 
 Prazo de Captação: 23/07/2025 à 31/12/2025
 
-Resumo do Projeto: O Projeto se propõe a concepção e desenvolvimento de fantasias e alegorias do GREMIO RECREATIVO E CULTURAL ESCOLA DE SAMBA DRAGÃES DA REAL para realização do Carnaval 2026 e realização de ensaios técnicos.
+Resumo do Projeto: O Projeto se propõe a concepção e desenvolvimento de fantasias e alegorias do GREMIO RECREATIVO E CULTURAL ESCOLA DE SAMBA DRAGÕES DA REAL para realização do Carnaval 2026 e realização de ensaios técnicos.
 
 ## ANEXO II — ÁREA: 3 Música (Artigo 26 , § 1º )
 

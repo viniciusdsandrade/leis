@@ -1072,7 +1072,7 @@ Resumo do Projeto: Formação, desenvolvimento técnico-vocal e circulação do 
 
 267829 - Projeto Cultural: Música e Inclusão Social - Oficinas de Percussão e Cordas Dedilhadas para Jovens
 
-Marcos JosÃ© Santos MendonÃ§a Junior
+Marcos José Santos Mendonça Junior
 
 CNPJ/CPF: \*\*\*.743.277-\*\*
 

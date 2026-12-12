@@ -135,7 +135,7 @@ Instrumentais Descartáveis Estéreis I Arthrex
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-X-Force
+X-Force™
 
 25351.414366/2021-46 / 80689099008
 

@@ -491,7 +491,7 @@ Limas Endodônticas Manuais Inox
 
 EMERGO BRAZIL IMPORT IMPORTACAO E DISTRIBUICAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 04.967.408/0001-98
 
-ORAcollectDNA
+ORAcollect•DNA
 
 25351.567289/2011-30 / 80117580124
 
@@ -983,7 +983,7 @@ Mesa de Operações
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 1471709248
 
-Cama Hospitalar Centuris Pro
+Cama Hospitalar Centuris™ Pro
 
 25351.311338/2019-53 / 80102512279
 

@@ -503,7 +503,7 @@ GUIDESTAR - Steerable Guiding Sheath
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1397051256
 
-Cateter LASSOSTAR NAV
+Cateter LASSOSTAR™ NAV
 
 25351.595399/2023-40 / 80145901960
 

@@ -19,7 +19,7 @@ Promotoria de Justiça de Defesa do Patrimônio Público e Social
 
 PORTARIA nº 28, de 14 de dezembro de 2021
 
-O Promotor de Justiça do Distrito Federal e Territórios em ofício na Promotoria de Justiça de Defesa do Patrimônio Público e Social, na forma do art. 8º, 1º, da Lei 7.345/1985 e art. 7º, inciso I, da Lei Complementar nº 75/1993, resolve:
+O Promotor de Justiça do Distrito Federal e Territórios em ofício na Promotoria de Justiça de Defesa do Patrimônio Público e Social, na forma do art. 8º, §1º, da Lei 7.345/1985 e art. 7º, inciso I, da Lei Complementar nº 75/1993, resolve:
 
 Instaurar o Inquérito Civil, registrado no SISPROWEB nº 08190.031972/21-11, para apurar o desuso e inutilização dos aparelhos adquiridos no curso do Processo nº 055.032.652/2013, o que evidenciaria a prática de atos antieconômicos, e possíveis danos ao erário.
 

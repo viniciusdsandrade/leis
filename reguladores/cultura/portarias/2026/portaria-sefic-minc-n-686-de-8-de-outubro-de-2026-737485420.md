@@ -998,7 +998,7 @@ Resumo do Projeto: MUSICAR é uma capacitação com duração de 120 min, uma of
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-268763 - KAI  A Máquina da Criatividade
+268763 - KAI — A Máquina da Criatividade
 
 KG SOLUTIONS LTDA
 
@@ -1012,7 +1012,7 @@ Valor Aprovado: R$ 447.348,00
 
 Prazo de Captação: 09/10/2026 à 31/12/2026
 
-Resumo do Projeto: KAI  A Máquina da Criatividade realizará um circuito gratuito de experiências formativas em música e produção musical para estudantes da rede pública de ensino. Por meio de beatmaking, ritmo, voz, DJ e criação sonora, integrados a VJ, audiovisual, iluminação e tecnologia, os participantes desenvolverão processos de criação coletiva. As atividades contarão com material educativo digital e registro audiovisual como apoio e memória do processo formativo.
+Resumo do Projeto: KAI — A Máquina da Criatividade realizará um circuito gratuito de experiências formativas em música e produção musical para estudantes da rede pública de ensino. Por meio de beatmaking, ritmo, voz, DJ e criação sonora, integrados a VJ, audiovisual, iluminação e tecnologia, os participantes desenvolverão processos de criação coletiva. As atividades contarão com material educativo digital e registro audiovisual como apoio e memória do processo formativo.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1048,7 +1048,7 @@ Valor Aprovado: R$ 1.484.406,00
 
 Prazo de Captação: 09/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto Orquestra Sinfônica UFG, proposto pela FUNAPE em parceria com a UFG e sua Escola de Música, realiza programa formativo de prática orquestral e coral  com ensaios regulares, masterclasses e oficinas  integrando a Orquestra Sinfônica, o Coro Sinfônico, a Camerata do Cerrado e a Camerata de Cordas Jean Douliez. O programa culmina em temporada de 5 concertos públicos gratuitos (Gala, Didático, 70 anos EM, Aniversário UFG e Natal), com 1.500 ingressos gratuitos, além de ações formativas (palestras, seminários, oficinas e visitas pedagógicas) e publicações educativas acessíveis (livro técnico, cadernos pedagógicos e materiais digitais). Todas as atividades contam com acessibilidade (Libras, audiodescrição, legendas, Braille) e mediação cultural, democratizando o acesso à música sinfônica e formando plateia.
+Resumo do Projeto: O projeto Orquestra Sinfônica UFG, proposto pela FUNAPE em parceria com a UFG e sua Escola de Música, realiza programa formativo de prática orquestral e coral — com ensaios regulares, masterclasses e oficinas — integrando a Orquestra Sinfônica, o Coro Sinfônico, a Camerata do Cerrado e a Camerata de Cordas Jean Douliez. O programa culmina em temporada de 5 concertos públicos gratuitos (Gala, Didático, 70 anos EM, Aniversário UFG e Natal), com 1.500 ingressos gratuitos, além de ações formativas (palestras, seminários, oficinas e visitas pedagógicas) e publicações educativas acessíveis (livro técnico, cadernos pedagógicos e materiais digitais). Todas as atividades contam com acessibilidade (Libras, audiodescrição, legendas, Braille) e mediação cultural, democratizando o acesso à música sinfônica e formando plateia.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -2092,11 +2092,11 @@ Valor Aprovado: R$ 390.317,40
 
 Prazo de Captação: 09/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto consiste na escrita, publicação e difusão do box "Goianidade Desandada", composto por 3 livros de contos de ficção divididos em três partes temáticas  Araguaia, Ipês e Coralinas , que retratam a vida pública e privada dos cidadãos goianos a partir de pesquisa de campo no interior do Estado. O produto principal é o box com os 3 livros, com tiragem de até 3.000 exemplares de distribuição gratuita, e o produto secundário é a participação do autor, com estande próprio, na Bienal do Rio de Janeiro (2º semestre de 2027) e na Feira do Livro de Lisboa (1º semestre de 2028), acompanhado pelo produtor de projetos.
+Resumo do Projeto: O projeto consiste na escrita, publicação e difusão do box "Goianidade Desandada", composto por 3 livros de contos de ficção divididos em três partes temáticas — Araguaia, Ipês e Coralinas —, que retratam a vida pública e privada dos cidadãos goianos a partir de pesquisa de campo no interior do Estado. O produto principal é o box com os 3 livros, com tiragem de até 3.000 exemplares de distribuição gratuita, e o produto secundário é a participação do autor, com estande próprio, na Bienal do Rio de Janeiro (2º semestre de 2027) e na Feira do Livro de Lisboa (1º semestre de 2028), acompanhado pelo produtor de projetos.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-268805 - Pequenos Cuidados  Histórias que Continuam
+268805 - Pequenos Cuidados — Histórias que Continuam
 
 53.575.474 LETICIA MARIA MOSSMANN
 
@@ -2110,11 +2110,11 @@ Valor Aprovado: R$ 199.283,37
 
 Prazo de Captação: 09/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto Pequenos Cuidados  Histórias que Continuam realizará a edição, produção e distribuição gratuita de dez obras literárias do universo Pequenos Cuidados, organizadas em kits literários destinados prioritariamente a instituições públicas de ensino. As obras compõem um universo literário ambientado no Vale da Amizade, território ficcional inspirado no cotidiano de pequenas cidades do interior gaúcho. A circulação dos livros será articulada à Formação Pequenos Cuidados  Literatura, Cotidiano e Território, destinada a educadores, e à realização de vivências literárias presenciais com crianças e adolescentes. O projeto contemplará ainda propostas de continuidade vinculadas às obras, ampliando as experiências de leitura e favorecendo novos encontros entre as histórias, os leitores e os territórios onde vivem.
+Resumo do Projeto: O projeto Pequenos Cuidados — Histórias que Continuam realizará a edição, produção e distribuição gratuita de dez obras literárias do universo Pequenos Cuidados, organizadas em kits literários destinados prioritariamente a instituições públicas de ensino. As obras compõem um universo literário ambientado no Vale da Amizade, território ficcional inspirado no cotidiano de pequenas cidades do interior gaúcho. A circulação dos livros será articulada à Formação Pequenos Cuidados — Literatura, Cotidiano e Território, destinada a educadores, e à realização de vivências literárias presenciais com crianças e adolescentes. O projeto contemplará ainda propostas de continuidade vinculadas às obras, ampliando as experiências de leitura e favorecendo novos encontros entre as histórias, os leitores e os territórios onde vivem.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-268806 - Brasil, o País do Basquete  Memórias de um Jogo
+268806 - Brasil, o País do Basquete — Memórias de um Jogo
 
 61.590.788 GUILHERME TADEU DE PAULA
 
@@ -2416,11 +2416,11 @@ Valor Aprovado: R$ 249.999,75
 
 Prazo de Captação: 09/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto "Jogo da Onça \_ Patrimônio Cultural Brasileiro em Jogo" propõe o desenvolvimento de três produtos culturais  um jogo de tabuleiro, um livro ilustrado e um aplicativo educativo  inspirados em um tradicional jogo indígena brasileiro. A iniciativa busca preservar, valorizar e difundir esse patrimônio cultural por meio de experiências lúdicas e acessíveis, contemplando também ações formativas voltadas a estudantes, educadores e comunidade. Parte da produção será distribuída gratuitamente, ampliando o alcance social e educativo do projeto.
+Resumo do Projeto: O projeto "Jogo da Onça \_ Patrimônio Cultural Brasileiro em Jogo" propõe o desenvolvimento de três produtos culturais — um jogo de tabuleiro, um livro ilustrado e um aplicativo educativo — inspirados em um tradicional jogo indígena brasileiro. A iniciativa busca preservar, valorizar e difundir esse patrimônio cultural por meio de experiências lúdicas e acessíveis, contemplando também ações formativas voltadas a estudantes, educadores e comunidade. Parte da produção será distribuída gratuitamente, ampliando o alcance social e educativo do projeto.
 
 ÁREA: 6 Humanidades (Artigo 26 , § 1º )
 
-268803 - O Importante é Como Você Se Vê  Journal Criativo
+268803 - O Importante é Como Você Se Vê — Journal Criativo
 
 68.188.586 VIVIANE DE OLIVEIRA LEITE
 

@@ -161,11 +161,11 @@ ANEXO III - TERMO DE REFERÊNCIA REUNIÃO DA CÂMARA TÉCNICA ASSESSORA DAS DOEN
 
 (Especificar detalhes sobre o funcionamento pretendido para os trabalhos da câmara técnica). Neste tópico, devem ser explicitados, obrigatoriamente, os seguintes pontos:
 
- Data da Reunião.
+• Data da Reunião.
 
- Horário e Pauta.
+• Horário e Pauta.
 
- Prazos para entrega de trabalhos/relatórios, se necessário.
+• Prazos para entrega de trabalhos/relatórios, se necessário.
 
 6\. Cronograma de atividades.
 

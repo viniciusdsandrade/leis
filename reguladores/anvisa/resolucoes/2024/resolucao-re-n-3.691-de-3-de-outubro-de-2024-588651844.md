@@ -83,7 +83,7 @@ CONTACTO FILM
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Sistema de cirurgia assistida por robô Hugo
+Sistema de cirurgia assistida por robô Hugo™
 
 25351.063585/2022-33 / 10349001280
 
@@ -799,7 +799,7 @@ EXTENSÃO CADD COM FILTRO
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 

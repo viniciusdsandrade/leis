@@ -392,7 +392,7 @@ IV - os limites exteriores da falha, por meio do mapeamento de seus traços, por
 
 **§ 2º** Define-se tsunami como a onda de longo período, causada por um distúrbio submarino, tal como um sismo ou uma erupção vulcânica.
 
-**§ 3º** Define-se seiche como a movimentação oscilatória, induzida por um sismo ou pela ação do vento, sobre uma massa dágua confinada ou semiconfinada.
+**§ 3º** Define-se seiche como a movimentação oscilatória, induzida por um sismo ou pela ação do vento, sobre uma massa d’água confinada ou semiconfinada.
 
 ###### Subseção VII — Da Estabilidade dos Materiais em Subsuperfície
 
@@ -596,19 +596,19 @@ c) estudo de viabilidade para uso do recurso hídrico, demonstrando a disponibil
 
 **Art. 43.** Com relação às regiões costeiras e estuarinas, no Relatório do Local devem sera presentados e descritos os dados hidrológicos, contendo:
 
-I - a localização e as características hidrológicas de todos os corpos dágua superficiais relevantes, as principais estruturas de controle de água, a localização das estruturas de tomada dágua e informações sobre o uso da água na região;
+I - a localização e as características hidrológicas de todos os corpos d’água superficiais relevantes, as principais estruturas de controle de água, a localização das estruturas de tomada d’água e informações sobre o uso da água na região;
 
 II - a hidrologia subterrânea da região, incluindo as principais características das formações produtoras de água, sua interação com as águas superficiais e dados sobre o uso da água subterrânea na região;
 
 III - a descrição do local, incluindo mapas topográficos que mostrem as características de drenagem natural e artificial e quaisquer mudanças propostas;
 
-IV - marés e níveis dágua em função do tempo (hidrógrafas) dos corpos dágua da região; e
+IV - marés e níveis d’água em função do tempo (hidrógrafas) dos corpos d’água da região; e
 
 V - a história das enchentes na região, incluindo marcas históricas e outras informações, tais como: hidrógrafas de enchentes, datas de ocorrência e picos de vazões e níveis máximos atingidos.
 
 **§ 1º** O que não for aplicável ao caso em estudo deve ser devidamente justificado.
 
-**§ 2º** Entende-se como corpos dágua relevantes córregos, rios, lagos artificiais ou naturais, ravinas, pântanos, sistemas de drenagem e esgoto que possam produzir ou afetar a inundação na região proposta. Corpos dágua que se encontram situados fora do divisor de águas no qual a instalação estará localizada mas que, devido à inundação, podem sobrepassar o divisor de águas, produzindo ou afetando a inundação no local da(s) usina(s), são também considerados como corpos de água relevantes.
+**§ 2º** Entende-se como corpos d’água relevantes córregos, rios, lagos artificiais ou naturais, ravinas, pântanos, sistemas de drenagem e esgoto que possam produzir ou afetar a inundação na região proposta. Corpos d’água que se encontram situados fora do divisor de águas no qual a instalação estará localizada mas que, devido à inundação, podem sobrepassar o divisor de águas, produzindo ou afetando a inundação no local da(s) usina(s), são também considerados como corpos de água relevantes.
 
 **§ 3º** Entende-se por hidrógrafa ou hidrograma a representação gráfica da variação do nível da água ou da vazão em função do tempo.
 
@@ -618,11 +618,11 @@ I - batimetria dos corpos de água, em particular a batimetria detalhada da áre
 
 II - observações de ondas para condições normais e de tempestade;
 
-III - ondas de tempestade (storm surges) e seiches, incluindo picos de nível dágua, hidrógrafas e suas respectivas datas de ocorrência;
+III - ondas de tempestade (storm surges) e seiches, incluindo picos de nível d’água, hidrógrafas e suas respectivas datas de ocorrência;
 
-IV - marés e anomalias de níveis dágua em mar aberto e em estuários;
+IV - marés e anomalias de níveis d’água em mar aberto e em estuários;
 
-V - nível de galgamento (runup) e abaixamento (drawn-down) de tsunamis, incluindo picos de nível dágua, hidrógrafas e datas de ocorrência;
+V - nível de galgamento (runup) e abaixamento (drawn-down) de tsunamis, incluindo picos de nível d’água, hidrógrafas e datas de ocorrência;
 
 VI - correntes costeiras induzidas por maré, vento e pela arrebentação das ondas, a batimetria e o movimento de sedimentos. Esta última informação deve ser necessariamente fornecida sea erosão da linha de costa for crítica para a segurança da(s) usina(s); e
 
@@ -630,29 +630,29 @@ VII - dados de erosão, de curto e longo prazos, provenientes de fontes de consu
 
 **§ 1º** O que não for aplicável ao caso em estudo deve ser devidamente justificado.
 
-**§ 2º** Define-se ondas de tempestade (storm surge) como a elevação acima do nível normal da água em costa aberta, causada pela ação da tensão do vento na superfície da água. A onda de tempestade resultante de um ciclone ou furacão inclui também a elevação do nível dágua devida à redução de pressão atmosférica, além da devida à tensão do vento na superfície da água.
+**§ 2º** Define-se ondas de tempestade (storm surge) como a elevação acima do nível normal da água em costa aberta, causada pela ação da tensão do vento na superfície da água. A onda de tempestade resultante de um ciclone ou furacão inclui também a elevação do nível d’água devida à redução de pressão atmosférica, além da devida à tensão do vento na superfície da água.
 
 ###### Subseção II — Dos Dados Relevantes para Regiões Fluviais
 
 **Art. 45.** Com relação às regiões fluviais, no Relatório do Local devem ser apresentados e descritos os dados hidrológicos, contendo:
 
-I - a localização e as características hidrológicas de todos os corpos dágua superficiais relevantes;
+I - a localização e as características hidrológicas de todos os corpos d’água superficiais relevantes;
 
 II - a descrição do local, incluindo mapas topográficos que mostrem as características de drenagem natural e artificial e quaisquer mudanças propostas;
 
-III - a localização e descrição das estruturas de controle de água, existentes e propostas, a montante e a jusante do local da(s) usina(s), que possam influenciar as condições locais, a localização das estruturas de tomada dágua e informações sobre o uso da água na região, identificando o principal curso dágua receptor dos efluentes e fonte para abastecimento de água para as instalações;
+III - a localização e descrição das estruturas de controle de água, existentes e propostas, a montante e a jusante do local da(s) usina(s), que possam influenciar as condições locais, a localização das estruturas de tomada d’água e informações sobre o uso da água na região, identificando o principal curso d’água receptor dos efluentes e fonte para abastecimento de água para as instalações;
 
 IV - a história das enchentes na região, incluindo marcas históricas e informações, tais como: hidrógrafas de enchentes, suas datas de ocorrência, picos de vazões e níveis máximos atingidos;
 
 V - a hidrologia subterrânea da região, incluindo as principais características das formações produtoras de água, sua interação com as águas superficiais e os dados sobre o uso da água subterrânea na região;
 
-VI - dados hidráulicos, tais como velocidade do escoamento (corrente), vazão, nível dágua e hidrógrafas e dados geométricos (por exemplo, batimetria, declividades) na região;
+VI - dados hidráulicos, tais como velocidade do escoamento (corrente), vazão, nível d’água e hidrógrafas e dados geométricos (por exemplo, batimetria, declividades) na região;
 
 VII - informações sobre o movimento de sedimentos (função das correntes) e a estabilidade geométrica do canal do rio. Essa informação deve ser necessariamente fornecida se a erro são das margens do rio for crítica para a segurança da(s) usina(s); e
 
 VIII - informações sobre o meandramento do canal do rio na região, provenientes de fontes de consulta tais como: antigos levantamentos, fotografias aéreas e imagens de satélite;
 
-IX - o mapeamento da área de estudo dimensionado em função da bacia hidrográfica de contribuição do curso dágua receptor de efluente e fonte para abastecimento de água para as instalações.
+IX - o mapeamento da área de estudo dimensionado em função da bacia hidrográfica de contribuição do curso d’água receptor de efluente e fonte para abastecimento de água para as instalações.
 
 **Parágrafo único.** O que não for aplicável ao caso em estudo deve ser devidamente justificado.
 
@@ -664,7 +664,7 @@ I - aplicar modelos hidrológicos e meteorológicos adequados, levando em conta 
 
 II - examinar as possíveis combinações dos efeitos das diversas causas, empregando modelos adequados;
 
-III - incluir os parâmetros utilizados para caracterizar as ameaças devidas a inundações, tais como o nível dágua, a altura e o período das ondas (se relevantes), o tempo de advertência para a inundação, a duração da enchente e as condições do escoamento; e
+III - incluir os parâmetros utilizados para caracterizar as ameaças devidas a inundações, tais como o nível d’água, a altura e o período das ondas (se relevantes), o tempo de advertência para a inundação, a duração da enchente e as condições do escoamento; e
 
 IV - avaliar o potencial de instabilidade de uma área costeira ou canal de um rio devida a erosão ou sedimentação.
 
@@ -690,7 +690,7 @@ I - avaliar o potencial de ocorrência de tsunamis ou seiches causados por event
 
 II - determinar, para locais próximos a lagos e rios, o potencial de a(s) usina(s) proposta(s)estar(em) sujeita(s) a enchentes e a ondas induzidas sismicamente, por exemplo a partir do rompimento, durante um sismo, de uma barragem a montante ou a partir de deslizamentos de terreno ou de grandes blocos de rocha em um lago próximo;
 
-III - avaliar os perigos associados a tsunamis e seiches a partir de registros sísmicos conhecidos e de características sismotectônicas, bem como utilizando modelos físicos e/ou analíticos. Esses perigos incluem o rebaixamento do nível dágua em um local na costa (draw-down) ou a elevação repentina do nível dágua (runup) sob a forma de uma onda sobre a praia ou sobre uma estrutura.
+III - avaliar os perigos associados a tsunamis e seiches a partir de registros sísmicos conhecidos e de características sismotectônicas, bem como utilizando modelos físicos e/ou analíticos. Esses perigos incluem o rebaixamento do nível d’água em um local na costa (draw-down) ou a elevação repentina do nível d’água (runup) sob a forma de uma onda sobre a praia ou sobre uma estrutura.
 
 **Parágrafo único.** Define-se runup como o avanço rápido ascendente da água sobre uma praia ou sobre uma estrutura, devido à arrebentação de uma onda. A altura do runup é a elevação, acimado nível de repouso da água, que o movimento ascendente atinge.
 
@@ -760,17 +760,17 @@ III - precipitações antecedentes.
 
 **Art. 55.** No Relatório do Local deve ser apresentado o hidrograma do escoamento da EMP resultante da PMP.
 
-**§ 1º** Considerar as características hidrológicas resultantes da influência potencial de barragens existentes ou propostas, a montante e a jusante do local, e de estruturas fluviais de regularização ou de elevação do nível dágua.
+**§ 1º** Considerar as características hidrológicas resultantes da influência potencial de barragens existentes ou propostas, a montante e a jusante do local, e de estruturas fluviais de regularização ou de elevação do nível d’água.
 
-**§ 2º** Na hipótese de tais barreiras ou estruturas não serem projetadas ou construídas para suportar a EMP (ou o fluxo de uma ruptura de barragem a montante), adicionar à estimativa da EMP as vazões máximas dágua e os efeitos estáticos e dinâmicos resultantes da onda de cheia.
+**§ 2º** Na hipótese de tais barreiras ou estruturas não serem projetadas ou construídas para suportar a EMP (ou o fluxo de uma ruptura de barragem a montante), adicionar à estimativa da EMP as vazões máximas d’água e os efeitos estáticos e dinâmicos resultantes da onda de cheia.
 
-**Art. 56.** No Relatório do Local deve ser analisado o comportamento do modelo de respostado curso dágua às passagens de enchentes de várias grandezas, até a atingir a EMP.
+**Art. 56.** No Relatório do Local deve ser analisado o comportamento do modelo de respostado curso d’água às passagens de enchentes de várias grandezas, até a atingir a EMP.
 
-**§ 1º** Estabelecer, para o local da(s) usina(s), a correlação entre a vazão de pico estimada da EMP e a elevação de nível dágua usando, quando aplicável:
+**§ 1º** Estabelecer, para o local da(s) usina(s), a correlação entre a vazão de pico estimada da EMP e a elevação de nível d’água usando, quando aplicável:
 
 I - dados de seções transversais e de perfis;
 
-II - reconstituição de enchentes históricas (com consideração de marcas dos níveis dágua máximos e vazões estimadas);
+II - reconstituição de enchentes históricas (com consideração de marcas dos níveis d’água máximos e vazões estimadas);
 
 III - métodos de propagação de ondas de cheia;
 
@@ -812,7 +812,7 @@ VII - especificação das fontes de abastecimento propostas e o uso previsto nas
 
 **Art. 60.** No Relatório do Local devem ser descritos os tipos de uso de água subterrânea no local, as fontes de recarga, os poços de água subterrânea utilizados para abastecimento de água potável ou irrigação e outros tipos de uso com possibilidades de contaminação pelos efluentes normais ou acidentais da(s) usina(s), apresentando:
 
-I - levantamento dos usuários de água subterrânea, o inventário dos poços cadastrados, com sua localização, produção e informações sobre o nível piezométrico e de rebaixamento do nível dágua do aquífero;
+I - levantamento dos usuários de água subterrânea, o inventário dos poços cadastrados, com sua localização, produção e informações sobre o nível piezométrico e de rebaixamento do nível d’água do aquífero;
 
 II - previsão dos efeitos do uso potencial futuro da água subterrânea em áreas de recarga, que afetem a vazão, dentro da zona de influência da(s) usina(s);
 
@@ -882,7 +882,7 @@ III - a DCPR deve corresponder a, no mínimo, 4/3 (quatro terços) da distância
 
 **Art. 65.** Com base no art. 43, o requerente deve executar um programa de estudos e medições da hidrologia superficial da região, visando determinar:
 
-I - as características dispersoras e diluidoras dos corpos dágua;
+I - as características dispersoras e diluidoras dos corpos d’água;
 
 II - a capacidade de acumulação de radionuclídeos pelos sedimentos e pela biota;
 
@@ -904,7 +904,7 @@ VII - os períodos de desova e os ciclos de alimentação.
 
 I - a geometria do canal, definida pela largura média, área média da seção transversal e declividade média ao longo do trecho de interesse do rio e irregularidades importantes que possam influenciar a dispersão dos efluentes;
 
-II - as vazões características do rio (regime fluvial do curso dágua) e de outros corpos dágua relevantes, especialmente os tributários a jusante do rio, que influenciam a dispersão;
+II - as vazões características do rio (regime fluvial do curso d’água) e de outros corpos d’água relevantes, especialmente os tributários a jusante do rio, que influenciam a dispersão;
 
 III - as vazões extremas, avaliadas com base em dados históricos disponíveis;
 
@@ -934,7 +934,7 @@ XI - o coeficiente de distribuição dos vários radionuclídeos que possam ser 
 
 **Art. 67.** Para regiões estuarinas, devem ser apresentadas no Relatório do Local, dentre outras, as seguintes informações:
 
-I - dados de nível dágua corrente e salinidade ao longo de ciclos de maré, cobrindo as suas variações (por exemplo, sizígia, quadratura) em seções transversais adequadamente espaçadas, na região que vai desde a foz até o limite de inversão do escoamento, e de vazão fluvial, logo a montante do limite de remanso da maré, que possibilitem o conhecimento de sua hidrodinâmica, além de definir o tipo de estuário: estratificado (com cunha salina bem definida), parcialmente misturado ou totalmente misturado;
+I - dados de nível d’água corrente e salinidade ao longo de ciclos de maré, cobrindo as suas variações (por exemplo, sizígia, quadratura) em seções transversais adequadamente espaçadas, na região que vai desde a foz até o limite de inversão do escoamento, e de vazão fluvial, logo a montante do limite de remanso da maré, que possibilitem o conhecimento de sua hidrodinâmica, além de definir o tipo de estuário: estratificado (com cunha salina bem definida), parcialmente misturado ou totalmente misturado;
 
 II - a carga de material fino em suspensão e as características do seu transporte e deposição com as correntes de maré;
 
@@ -942,7 +942,7 @@ III - coeficientes de distribuição dos radionuclídeos que possam ser liberado
 
 IV - as características dos sedimentos depositados, incluindo a composição mineralógica e orgânica e a classificação granulométrica.
 
-**Parágrafo único.** As medições da temperatura da água, da salinidade e de outros parâmetros da qualidade da água relevantes em estuários devem ser realizadas em profundidades, distâncias e tempos adequados, dependendo da vazão do rio, dos níveis de maré e da configuração do corpo dágua em diferentes estações do ano.
+**Parágrafo único.** As medições da temperatura da água, da salinidade e de outros parâmetros da qualidade da água relevantes em estuários devem ser realizadas em profundidades, distâncias e tempos adequados, dependendo da vazão do rio, dos níveis de maré e da configuração do corpo d’água em diferentes estações do ano.
 
 ###### Subseção III — Das Regiões Costeiras
 
@@ -950,7 +950,7 @@ IV - as características dos sedimentos depositados, incluindo a composição mi
 
 I - a configuração geral da costa, morfologia do fundo da região e as feições originais da linha de costa na vizinhança do ponto de liberação. Fornecer dados de batimetria e dados sobre as características dos sedimentos na plataforma rasa, de uma região suficiente para a aplicação de modelos de previsão;
 
-II - medições de vento, pressão atmosférica, nível dágua e velocidade das correntes na região costeira, permitindo definir o padrão de circulação hidrodinâmica do sistema, o que irá determinara dispersão do material radioativo liberado;
+II - medições de vento, pressão atmosférica, nível d’água e velocidade das correntes na região costeira, permitindo definir o padrão de circulação hidrodinâmica do sistema, o que irá determinara dispersão do material radioativo liberado;
 
 III - medições de temperatura e salinidade que permitam avaliar a estratificação térmica das camadas de água e a sua variação com o tempo, incluindo a posição da termoclina e suas variações sazonais;
 
@@ -970,7 +970,7 @@ III - variações mensais esperadas do nível de água;
 
 IV - qualidade da água na entrada e na saída, incluindo a temperatura e a quantidade de sólidos em suspensão;
 
-V - dados sobre a estratificação térmica e a sua variação sazonal, para corpos dágua relevantes;
+V - dados sobre a estratificação térmica e a sua variação sazonal, para corpos d’água relevantes;
 
 VI - dados sobre a interação com as águas subterrâneas;
 
@@ -988,9 +988,9 @@ potencial, incluindo:
 
 I - as principais premissas dos modelos, assim como suas equações básicas;
 
-II - a justificativa da seleção do modelo, com base no tipo de descarga (superficial ou submersa), no tipo de corpo dágua (rio, estuário, reservatório, lago ou oceano), na magnitude do termo fonte, na precisão requerida e no tipo de uso da água; e
+II - a justificativa da seleção do modelo, com base no tipo de descarga (superficial ou submersa), no tipo de corpo d’água (rio, estuário, reservatório, lago ou oceano), na magnitude do termo fonte, na precisão requerida e no tipo de uso da água; e
 
-III - a modelagem da dispersão aquática, que deve ser feita com base em levantamentos decampo e informações disponíveis que considerem as características específicas do corpo dágua.
+III - a modelagem da dispersão aquática, que deve ser feita com base em levantamentos decampo e informações disponíveis que considerem as características específicas do corpo d’água.
 
 ##### Seção IV — Da Dispersão de Material Radioativo nas Águas Subterrâneas
 
@@ -1040,7 +1040,7 @@ XI - represas.
 
 **§ 4º** Devem ser levantados os programas governamentais nas esferas municipal, estadual e federal que possam interferir no empreendimento.
 
-**Art. 74.** No Relatório do Local devem ser descritos os usos dos corpos dágua superficiais, para os seguintes propósitos:
+**Art. 74.** No Relatório do Local devem ser descritos os usos dos corpos d’água superficiais, para os seguintes propósitos:
 
 I - comercial e industrial;
 

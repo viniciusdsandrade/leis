@@ -288,7 +288,7 @@ EnCor Probe
 
 8419 - MATERIAL - Retificação - Correção pela ANVISA / 0783653263
 
-Marcador de tecido mamário UltraClip II
+Marcador de tecido mamário UltraClip™ II
 
 25351.206370/2017-74 / 80689090142
 
@@ -306,7 +306,7 @@ DISPOSITIVO DE INSUFLAÇÃO PRESTO
 
 80040 - EQUIPAMENTO - Retificação - Correção pela ANVISA / 0860195261
 
-HemoSplit Alphacurve
+HemoSplit™ Alphacurve™
 
 25351.452193/2021-64 / 80689090193
 
@@ -318,7 +318,7 @@ PowerPICC 3CG Mono Lúmen
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0020326262
 
-Marcador de tecido mamário UltraClip II
+Marcador de tecido mamário UltraClip™ II
 
 25351.206370/2017-74 / 80689090142
 
@@ -456,7 +456,7 @@ Reservatório de Baixo Perfil Conceal
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0995342253
 
-WATCHMAN FLX Dispositivo de Fecho do Apêndice Auricular Esquerdo com Sistema Introdutor
+WATCHMAN FLX™ Dispositivo de Fecho do Apêndice Auricular Esquerdo com Sistema Introdutor
 
 25351.063987/2020-76 / 10341350985
 
@@ -798,7 +798,7 @@ Drenagem lombar externa free flow
 
 Halma Saúde e Ótica do Brasil Importação Exportação e Distribuição Ltda / 13.640.053/0001-19
 
-Oscar 2
+Oscar 2™
 
 25351.214046/2017-45 / 80891620038
 
@@ -880,7 +880,7 @@ Ferritin Reagent Kit
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearGuide Guiding Catheter Vascular Periférico
+ClearGuide™ Guiding Catheter Vascular Periférico
 
 25351.128497/2026-18 / 80898209028
 
@@ -1220,7 +1220,7 @@ I-thread
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 

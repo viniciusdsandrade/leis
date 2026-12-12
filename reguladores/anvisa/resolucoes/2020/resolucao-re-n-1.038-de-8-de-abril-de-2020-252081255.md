@@ -53,7 +53,7 @@ TELA VENTRALEX ST
 
 80156 - MATERIAL - Alteração de informações do relatório técnico em registro de material de uso médico / 0416142204
 
-TELA VENTRALIGHT ST
+TELA VENTRALIGHT™ ST
 
 25351.083062/2013-97 / 80689090020
 
@@ -133,7 +133,7 @@ Família BioPlex 2200 Syphilis Total & RPR
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-ADVANTAGE FIT IMPLANTE TRANSVAGINAL
+ADVANTAGE FIT™ IMPLANTE TRANSVAGINAL
 
 25351.662987/2011-20 / 10341350703
 
@@ -667,7 +667,7 @@ Vital Signs® Circuito Respiratório com Tubo, Bolsa, Filtro e Linha de Gás
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0602110207
 
-Circuito respiratório Adulto AirLife
+Circuito respiratório Adulto AirLife™
 
 25351.436286/2012-61 / 80102511133
 

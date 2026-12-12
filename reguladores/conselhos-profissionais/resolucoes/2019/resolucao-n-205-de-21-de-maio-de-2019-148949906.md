@@ -93,15 +93,15 @@ a) FINANCIAMENTO EM SAÚDE:
 
 1 - O município deverá apresentar documento impresso, obtido junto ao Sistema de Informações sobre Orçamento Público em Saúde (SIOPS), em que esteja informado o percentual da contrapartida municipal no financiamento em saúde do ano anterior (2018). A pontuação dar-se-á da seguinte forma:
 
-percentual de financiamento menor do que 15,0% - não pontuará;
+•percentual de financiamento menor do que 15,0% - não pontuará;
 
-de 15,0% a 17,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 04 pontos;
+•de 15,0% a 17,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 04 pontos;
 
-de 17,6% a 20,0% de participação dos gastos municipais em saúde no orçamento municipal - obterá 06 pontos;
+•de 17,6% a 20,0% de participação dos gastos municipais em saúde no orçamento municipal - obterá 06 pontos;
 
-de 20,1% a 22,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 08 pontos; e,
+•de 20,1% a 22,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 08 pontos; e,
 
-maior do que 22,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 10 pontos.
+•maior do que 22,5% de participação dos gastos municipais em saúde no orçamento municipal - obterá 10 pontos.
 
 O acesso ao SIOPS é feito pelo URL: http://siops.datasus. gov.br/rel\_perc\_LC141.php?S=1&UF=12;&Municipio=&Ano=2018&Periodo=20&g=0&e=2
 
@@ -111,11 +111,11 @@ b) CONTROLE SOCIAL:
 
 1 - O município deverá apresentar documentos distintos, referentes a 2018, que serão pontuados individualmente e cuja soma dará a totalidade de 10 pontos:
 
-se existir um profissional de saúde bucal no Conselho Municipal de Saúde, como conselheiro efetivo ou suplente, receberá 04 pontos;
+•se existir um profissional de saúde bucal no Conselho Municipal de Saúde, como conselheiro efetivo ou suplente, receberá 04 pontos;
 
-reunião plenária do Conselho Municipal de Saúde em que a Saúde Bucal tenha sido incluída na Ordem do Dia, comprovada por ata, receberá 02 pontos por ata, sendo o limite máximo de 04 pontos para este item; e,
+•reunião plenária do Conselho Municipal de Saúde em que a Saúde Bucal tenha sido incluída na Ordem do Dia, comprovada por ata, receberá 02 pontos por ata, sendo o limite máximo de 04 pontos para este item; e,
 
-se um ou mais profissionais de Saúde Bucal tenham participado de alguma conferência de saúde, receberá 02 pontos.
+•se um ou mais profissionais de Saúde Bucal tenham participado de alguma conferência de saúde, receberá 02 pontos.
 
 c) POLÍTICA MUNICIPAL DE SAÚDE BUCAL:
 
@@ -129,25 +129,25 @@ d) ASSISTÊNCIA ODONTOLÓGICA BÁSICA:
 
 1 - O município deverá apresentar documento impresso, obtido junto ao Departamento de Atenção Básica (DAB), do Ministério da Saúde, para avaliação da cobertura da Saúde Bucal na Atenção Básica. A pontuação dar-se-á da seguinte maneira:
 
-se a cobertura for de 100% o município receberá 04 pontos;
+•se a cobertura for de 100% o município receberá 04 pontos;
 
-se a cobertura for de 80% a 99% o município receberá 03 pontos;
+•se a cobertura for de 80% a 99% o município receberá 03 pontos;
 
-se a cobertura for de 50 a 79%município receberá 02 pontos; e,
+•se a cobertura for de 50 a 79%município receberá 02 pontos; e,
 
-se a cobertura for abaixo de 50% o município terá 01 ponto.
+•se a cobertura for abaixo de 50% o município terá 01 ponto.
 
 2 - O município deverá apresentar documento impresso, obtido junto ao Departamento de Atenção Básica (DAB), do Ministério da Saúde, para avaliação da cobertura da Saúde Bucal na Atenção Básica, na modalidade Estratégia Saúde da Família. A pontuação dar-se-á da seguinte maneira:
 
-se a cobertura for de 100% o município receberá 06 pontos;
+•se a cobertura for de 100% o município receberá 06 pontos;
 
-se a cobertura for de 90% a 99% o município receberá 05 pontos;
+•se a cobertura for de 90% a 99% o município receberá 05 pontos;
 
-se a cobertura for de 70% a 89%município receberá 04 pontos;
+•se a cobertura for de 70% a 89%município receberá 04 pontos;
 
-se a cobertura for de 50% a 69% o município terá 03 pontos; e,
+•se a cobertura for de 50% a 69% o município terá 03 pontos; e,
 
-se a cobertura for abaixo de 50% o município terá 01 ponto.
+•se a cobertura for abaixo de 50% o município terá 01 ponto.
 
 O acesso ao DAB é feito pelo URL: https://egestorab.saude.gov.br /paginas/acessoPublico/relatorios/relHistoricoCoberturaSB.xhtml
 
@@ -163,49 +163,49 @@ e) ASSISTÊNCIA ODONTOLÓGICA ESPECIALIZADA:
 
 a)Municípios com até 100.000 habitantes:
 
-CEO tipo I: 03 pontos;
+•CEO tipo I: 03 pontos;
 
-CEO tipo II ou tipo III: 07 pontos; e,
+•CEO tipo II ou tipo III: 07 pontos; e,
 
-LRPD: 03 pontos.
+•LRPD: 03 pontos.
 
 b)Municípios com 100.001 até 500.000 habitantes:
 
-a cada CEO tipo I: 2,5 pontos;
+•a cada CEO tipo I: 2,5 pontos;
 
-a cada CEO tipo II: 03 pontos;
+•a cada CEO tipo II: 03 pontos;
 
-a cada CEO tipo III: 3,5 pontos; e,
+•a cada CEO tipo III: 3,5 pontos; e,
 
-LRPD: 03 pontos.
+•LRPD: 03 pontos.
 
 c)Municípios com população a partir de 500.001 habitantes:
 
-a cada CEO tipo I: 0,5 ponto;
+•a cada CEO tipo I: 0,5 ponto;
 
-a cada CEO tipo II: 01 ponto;
+•a cada CEO tipo II: 01 ponto;
 
-a cada CEO tipo III: 1,5 ponto; e,
+•a cada CEO tipo III: 1,5 ponto; e,
 
-a cada LRPD: 1,5 ponto.
+•a cada LRPD: 1,5 ponto.
 
 f) PROMOÇÃO DE SAÚDE BUCAL:
 
 1 - O município deverá apresentar documento comprobatório da realização de ações de ações preventivas específicas em saúde bucal, como escovação dental supervisionada e aplicação tópica de flúor. A comprovação poderá ser feita pelo envio de folders ou cartazes, registro fotográfico ou filmagem dos eventos, mapas de atendimento e relatórios de produção. Uma vez comprovado, o município receberá 04 pontos, conforme os seguintes critérios:
 
-se a cobertura for maior do que 50% o município receberá 04 pontos;
+•se a cobertura for maior do que 50% o município receberá 04 pontos;
 
-se a cobertura for de 30% a 50% o município receberá 02 pontos;
+•se a cobertura for de 30% a 50% o município receberá 02 pontos;
 
-se a cobertura for de 10% a 29% o município receberá 01 pontos;
+•se a cobertura for de 10% a 29% o município receberá 01 pontos;
 
-se a cobertura for menor do que de 10% o município não pontuará.
+•se a cobertura for menor do que de 10% o município não pontuará.
 
 2 - O município deverá comprovar a realização de ações setoriais ou intersetoriais de promoção de saúde. A comprovação poderá ser feita pelo envio de folders ou cartazes, registro fotográfico ou filmagem dos eventos, mapas de atendimento, consolidado dos exames e intervenções realizadas. Uma vez comprovado, o município receberá 04 pontos, atribuídos de acordo com os seguintes critérios:
 
-se a promoção de saúde for realizada de modo intersetorial ou multiprofissional, o município receberá 04 pontos; e,
+•se a promoção de saúde for realizada de modo intersetorial ou multiprofissional, o município receberá 04 pontos; e,
 
-se a promoção de saúde for realizada apenas pela equipe de saúde bucal, o município receberá 02 pontos.
+•se a promoção de saúde for realizada apenas pela equipe de saúde bucal, o município receberá 02 pontos.
 
 3 - Os 02 pontos restantes para completar os 10 pontos deste critério, serão atribuídos aos municípios que apresentarem legislação municipal ou estadual que contemplem ações preventivas ou de promoção da saúde, dirigidas a problemas de saúde bucal, como o câncer de boca, as anomalias craniofaciais, as alterações da oclusão dentária, as doenças periodontais e a cárie dentária.
 
@@ -225,25 +225,25 @@ h) QUADRO DE PESSOAL ODONTOLÓGICO:
 
 2 - O município deverá comprovar, por meio de documento emitido pela Secretaria Municipal de Saúde ou pela área de recursos humanos da Prefeitura, que o ingresso de profissionais no serviço público odontológico municipal ocorre mediante concurso público ou processo seletivo, pontuando conforme os critérios a seguir:
 
-100% dos profissionais do quadro de pessoal odontológico do município - 05 pontos;
+•100% dos profissionais do quadro de pessoal odontológico do município - 05 pontos;
 
-75% a 99,99% dos profissionais do quadro de pessoal odontológico do município - 04 pontos;
+•75% a 99,99% dos profissionais do quadro de pessoal odontológico do município - 04 pontos;
 
-50% a 74,99% dos profissionais do quadro de pessoal odontológico do município - 03 pontos; e,
+•50% a 74,99% dos profissionais do quadro de pessoal odontológico do município - 03 pontos; e,
 
-menos de 50% dos profissionais do quadro de pessoal odontológico do município - não pontuará.
+•menos de 50% dos profissionais do quadro de pessoal odontológico do município - não pontuará.
 
 i) REMUNERAÇÃO NA ATENÇÃO BÁSICA:
 
 1 - O município deverá informar por meio de documento emitido pela área de recursos humanos da Prefeitura os vencimentos totais do cirurgião-dentista ingressante na atenção básica do município, para jornada de trabalho de 20 (vinte) horas semanais, relativo aos meses de outubro, novembro e dezembro, do ano anterior ao prêmio. Se a carga horária for diferente de vinte horas, far-se-á uma proporção. Ao informar os vencimentos totais, não deverão ser considerados 1/3 de férias, parcelas do 13º salário, horas-extras, retroativos ou qualquer valor que resulte numa flutuação momentânea dos valores dos vencimentos. Nos vencimentos totais, devem ser incluídas todas as outras gratificações e demais vantagens pagas pelo município. A pontuação dar-se-á da seguinte maneira:
 
-acima de R$ 5.000,00: 10 pontos;
+•acima de R$ 5.000,00: 10 pontos;
 
-entre R$ 4.101,00 e R$ 5.000,00: 08 pontos;
+•entre R$ 4.101,00 e R$ 5.000,00: 08 pontos;
 
-entre R$ 2.200,00 e R$ 4.100,99: 05 pontos; e,
+•entre R$ 2.200,00 e R$ 4.100,99: 05 pontos; e,
 
-abaixo de R$ 2.200,00: não pontuará.
+•abaixo de R$ 2.200,00: não pontuará.
 
 j) EDUCAÇÃO PERMANENTE:
 

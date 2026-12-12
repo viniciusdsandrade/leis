@@ -548,7 +548,7 @@ EPIDURAL MINIPACK SYSTEM 4 PORTEX
 
 8544 - MATERIAL - Revalidação de Registro de SISTEMA / 0333568265
 
-Cateter Epidural MINIPACK com conector NRFit Com dispositivo de Fixação
+Cateter Epidural MINIPACK com conector NRFit™ Com dispositivo de Fixação
 
 25351.030678/2021-09 / 80228990189
 
@@ -1016,7 +1016,7 @@ Cunhas em Titânio Poroso OsteoSinter Cotton
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Assert-IQ
+Assert-IQ™
 
 25351.365418/2024-96 / 10332340505
 
@@ -1062,7 +1062,7 @@ SISTEMA ENDOVASCULAR PERIFÉRICO DE ESPIRAL PARA EMBOLIZAÇÃO AZUR HYDROCOIL
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 1537488252
 
-DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL VIP (8F)
+DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL™ VIP (8F)
 
 25351.497349/2017-09 / 80012280197
 

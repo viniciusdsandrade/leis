@@ -214,7 +214,7 @@ Família de Analisadores Semi-Automáticos de Coagulação E-LAB
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Stent Wallflex Biliar Transhepatic Parcialmente Revestido
+Stent Wallflex™ Biliar Transhepatic Parcialmente Revestido
 
 25351.308532/2012-31 / 10341350766
 
@@ -870,7 +870,7 @@ Sistema de Distribuição de Energia por Radiofrequência (RF)
 
 80219 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de componentes em sistema / 0466697261
 
-CATETER ANGIOGRÁFICO HIDROFÍLICO ANGIOPOINTER
+CATETER ANGIOGRÁFICO HIDROFÍLICO ANGIOPOINTER™
 
 25351.417805/2024-15 / 80102513635
 

@@ -21,27 +21,27 @@ PORTARIA Nº 4, DE 27 DE MARÇO DE 2020
 
 O Presidente do Conselho Regional de Fonoaudiologia - 6a Região, no uso das atribuições que lhe conferem a Lei nº. 6.965/81, o Decreto nº. 87.218/82 e o Regimento Interno.
 
-Considerando a Declaração de Emergência em Saúde Pública de Importância Internacional pela Organização Mundial de Saúde (OMS) em 30 de janeiro de 2020, em decorrência da infecção humana pelo novo coronavírus (COVID-19);
+•Considerando a Declaração de Emergência em Saúde Pública de Importância Internacional pela Organização Mundial de Saúde (OMS) em 30 de janeiro de 2020, em decorrência da infecção humana pelo novo coronavírus (COVID-19);
 
-Considerando a Portaria nº 188/GM/MS, de 04 de fevereiro de 2020, que declara Emergência em Saúde Pública de Importância Nacional (ESPIN), em decorrência da infecção humana pelo novo coronavírus (COVID-19);
+•Considerando a Portaria nº 188/GM/MS, de 04 de fevereiro de 2020, que declara Emergência em Saúde Pública de Importância Nacional (ESPIN), em decorrência da infecção humana pelo novo coronavírus (COVID-19);
 
-Considerando as recomendações da Organização Mundial de Saúde (OMS), divulgadas em 27 de fevereiro de 2020, para prevenir a propagação do novo coronavírus (COVID-19) no ambiente de trabalho;
+•Considerando as recomendações da Organização Mundial de Saúde (OMS), divulgadas em 27 de fevereiro de 2020, para prevenir a propagação do novo coronavírus (COVID-19) no ambiente de trabalho;
 
-Considerando que a Organização Mundial de Saúde (OMS) declarou, em 11 de março de 2020, que a contaminação com o novo coronavírus (COVID-19), caracteriza pandemia;
+•Considerando que a Organização Mundial de Saúde (OMS) declarou, em 11 de março de 2020, que a contaminação com o novo coronavírus (COVID-19), caracteriza pandemia;
 
-Considerando os ditames do Decreto nº 10.282, de 20 de março de 2020;
+•Considerando os ditames do Decreto nº 10.282, de 20 de março de 2020;
 
-Considerando os ditames do Decreto Legislativo nº 6 de 20 de março de 2020;
+•Considerando os ditames do Decreto Legislativo nº 6 de 20 de março de 2020;
 
-Considerando os ditames da Medida Provisória nº 927, de 22 de março de 2020.
+•Considerando os ditames da Medida Provisória nº 927, de 22 de março de 2020.
 
-Considerando os ditames do Decreto nº 10.292, de 25 de março de 2020;
+•Considerando os ditames do Decreto nº 10.292, de 25 de março de 2020;
 
-Considerando a necessidade de conter a propagação da infecção e transmissão local, bem como preservar a saúde dos funcionários, prestadores de serviço, conselheiros, profissionais e demais agentes que atuam no âmbito do CREFONO 6;
+•Considerando a necessidade de conter a propagação da infecção e transmissão local, bem como preservar a saúde dos funcionários, prestadores de serviço, conselheiros, profissionais e demais agentes que atuam no âmbito do CREFONO 6;
 
-Considerando a necessidade de manter, tanto quanto possível, a prestação do serviço público desempenhado pelo CREFONO 6 e da administração de modo a causar o mínimo impacto aos profissionais fonoaudiólogos e à sociedade;
+•Considerando a necessidade de manter, tanto quanto possível, a prestação do serviço público desempenhado pelo CREFONO 6 e da administração de modo a causar o mínimo impacto aos profissionais fonoaudiólogos e à sociedade;
 
-Considerando que a medida mais eficaz para evitar a propagação do vírus é a prevenção, tendo o Poder Público o dever de agir diante da situação que ora se apresenta, determina:
+•Considerando que a medida mais eficaz para evitar a propagação do vírus é a prevenção, tendo o Poder Público o dever de agir diante da situação que ora se apresenta, determina:
 
 **Art. 1º** - A Suspensão do Atendimento Presencial na Sede, devendo ser mantido o atendimento telefônico, por correspondência e via e-mail.
 

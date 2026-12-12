@@ -99,7 +99,7 @@ Scalp cânula para infusão intravenosa Safer
 
 DENTSPLY IND.COM. LTDA / 31.116.239/0001-55
 
-TruNatomy Conform Fit Gutta-Percha
+TruNatomy™ Conform Fit™ Gutta-Percha
 
 25351.684362/2019-17 / 80196880442
 

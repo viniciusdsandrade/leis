@@ -91,7 +91,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >Motivo: Subsidiado por relatório de inspeções anteriores e abordagem baseada em risco.</p>
   <p class="dou-paragraph" >---------------------------------</p>
   <p class="dou-paragraph" >Fabricante: HARTMANN - RICO a.s.</p>
-  <p class="dou-paragraph" >Endereço: Masarykovo nám. 77, Veverská Bítýka, 664 71 - República Tcheca</p>
+  <p class="dou-paragraph" >Endereço: Masarykovo nám. 77, Veverská Bítýška, 664 71 - República Tcheca</p>
   <p class="dou-paragraph" >Solicitante: Bace Comércio Internacional Ltda CNPJ: 47.411.780/0001-26</p>
   <p class="dou-paragraph" >Autorização de Funcionamento: 8017031 Expediente: 0323416/24-1</p>
   <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde: Materiais de uso médico da classe III.</p>

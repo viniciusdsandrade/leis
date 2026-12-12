@@ -60,7 +60,7 @@ A equipe multidisciplinar mínima, além do cirurgião, é composta por:
 
 2\. PERÍODO PRÉ-OPERATÓRIO
 
- CONTRAINDICAÇÃO CIRÚRGICA
+• CONTRAINDICAÇÃO CIRÚRGICA
 
 \- Obesidade ou doença metabólica passíveis de controle com tratamento clínico;
 
@@ -72,7 +72,7 @@ A equipe multidisciplinar mínima, além do cirurgião, é composta por:
 
 A presença de deficiência cognitiva é um fator relevante, mas não é uma contraindicação absoluta, devendo cada paciente ser avaliado pela equipe multidisciplinar para a indicação de cirurgia.
 
- INDICAÇÃO CIRÚRGICA (ADULTOS)
+• INDICAÇÃO CIRÚRGICA (ADULTOS)
 
 São considerados pacientes elegíveis para a cirurgia bariátrica ou metabólica:
 
@@ -100,7 +100,7 @@ São considerados pacientes elegíveis para a cirurgia bariátrica ou metabólic
 
 \- Pacientes com IMC igual ou superior a 60Kg.m-2 deverão ser avaliados quanto à capacidade estrutural/física do hospital em que serão operados (camas, macas, mesa cirúrgica, cadeira de rodas e outros equipamentos médicos hospitalares necessários), assim como o preparo da equipe multidisciplinar na assistência a esses pacientes singulares, por serem mais propensos a eventos adversos devido a maior complexidade de sua doença.
 
- INDICAÇÃO CIRÚRGICA (ADOLESCENTES)
+• INDICAÇÃO CIRÚRGICA (ADOLESCENTES)
 
 Os estudos longitudinais atuais, avaliando desfechos de segurança e eficácia, não aplicam limite máximo específico de idade para a indicação da cirurgia.
 
@@ -146,7 +146,7 @@ Após preparo pré-operatório, o paciente elegível à cirurgia bariátrica ou 
 
 As cirúrgicas reconhecidas pelo Conselho Federal de Medicina (CFM) para obesidade e distúrbios metabólicos são:
 
- Cirurgias primárias altamente recomendadas:
+• Cirurgias primárias altamente recomendadas:
 
 \- Bypass gástrico em Y de Roux;
 
@@ -154,7 +154,7 @@ As cirúrgicas reconhecidas pelo Conselho Federal de Medicina (CFM) para obesida
 
 Essas cirurgias são atualmente as operações com maior embasamento científico na literatura mundial, sendo altamente recomendadas na maioria absoluta das situações clínicas devido à segurança e eficácia, comprovadas e reconhecidas amplamente em estudos com acompanhamento dos pacientes em longo prazo.
 
- Cirurgias alternativas reconhecidas, com indicação principalmente para procedimentos revisionais:
+• Cirurgias alternativas reconhecidas, com indicação principalmente para procedimentos revisionais:
 
 \- Duodenal switch com gastrectomia vertical;
 
@@ -166,7 +166,7 @@ Essas cirurgias são atualmente as operações com maior embasamento científico
 
 Essas cirurgias podem ser consideradas como alternativas cirúrgicas a serem realizadas de acordo com a necessidade do paciente, desde que com a aprovação da equipe multidisciplinar, além da compreensão e do consentimento do paciente, que deve estar ciente que essas cirurgias não são as que oferecem maior eficácia e segurança quando realizadas como procedimentos primários.
 
- Cirurgias não recomendadas:
+• Cirurgias não recomendadas:
 
 \- Banda gástrica ajustável;
 
@@ -176,7 +176,7 @@ Essas cirurgias não são autorizadas pelo CFM em razão dos resultados insatisf
 
 Os pacientes já submetidos a tais procedimentos devem ser acolhidos e acompanhados clinicamente, conforme protocolo da equipe médica.
 
- Procedimentos endoscópicos reconhecidos pelo CFM:
+• Procedimentos endoscópicos reconhecidos pelo CFM:
 
 \- Balão intragástrico pode ser recomendado como tratamento da obesidade em pacientes com restrição aos procedimentos cirúrgicos ou como preparo pré-operatório para cirurgia bariátrica ou metabólica;
 

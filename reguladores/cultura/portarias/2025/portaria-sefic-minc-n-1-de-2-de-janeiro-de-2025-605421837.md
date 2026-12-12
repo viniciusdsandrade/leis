@@ -1128,7 +1128,7 @@ Prazo de Captação: 01/01/2025 à 06/12/2025
 
 222058 - CIRCUITO CULTURAL ITINERANTE ENERGISA
 
-ASSOCIAÇÃO DE PROMOÇÃO HUMANA E SOCIAL Â- INSTITUTO ATITUDE
+ASSOCIAÇÃO DE PROMOÇÃO HUMANA E SOCIAL - INSTITUTO ATITUDE
 
 CNPJ/CPF: 08.791.800/0001-80
 
@@ -14658,7 +14658,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 233768 - Circuito Arte na Rua
 
-TRI TV ServiÃ§os de Comunicacoes Ltda
+TRI TV Serviços de Comunicacoes Ltda
 
 CNPJ/CPF: 41.644.309/0001-00
 
@@ -19938,7 +19938,7 @@ Prazo de Captação: 01/01/2025 à 20/12/2025
 
 239807 - VAPOR CÊNICO
 
-Wallace GonÃ§alves de Barros
+Wallace Gonçalves de Barros
 
 CNPJ/CPF: 47.652.633/0001-48
 
@@ -32304,7 +32304,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/07/2025
 
-2416864 - Esquenta de VerÃ£o de Lauro de Freitas 2025
+2416864 - Esquenta de Verão de Lauro de Freitas 2025
 
 LOURENCO ALVES DE OLIVEIRA JUNIOR
 
@@ -36876,7 +36876,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 243867 - Paraíba da Mulinga
 
-LuÃs Eduardo Santos de Oliveira Ramos 08246859463
+Luís Eduardo Santos de Oliveira Ramos 08246859463
 
 CNPJ/CPF: 33.622.138/0001-81
 
@@ -74864,7 +74864,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2416823 - MÃºsica Transformadora
+2416823 - Música Transformadora
 
 VALDEMAR LINO CHAVES NETO
 
@@ -80376,7 +80376,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 245539 - Circuito de Arte e Cultura RS
 
-TRI TV ServiÃ§os de Comunicacoes Ltda
+TRI TV Serviços de Comunicacoes Ltda
 
 CNPJ/CPF: 41.644.309/0001-00
 
@@ -92030,7 +92030,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 234812 - MAPA
 
-JoÃ£o Pacca
+João Pacca
 
 CNPJ/CPF: 18.280.508/0001-56
 
@@ -122732,7 +122732,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2416518 - Bebetecas: literatura e arte para primeira infÃ¢ncia
+2416518 - Bebetecas: literatura e arte para primeira infância
 
 AMLHX SERVICOS DE ASSESSORIA LTDA
 
@@ -129924,7 +129924,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2414073 - Acervos em foco - Museus das Cidades Brasileiras PatrimÃ´nio Mundial
+2414073 - Acervos em foco - Museus das Cidades Brasileiras Patrimônio Mundial
 
 ORGANIZACAO DAS CIDADES BRASILEIRAS PATRIMONIO MUNDIAL - OCBPM
 

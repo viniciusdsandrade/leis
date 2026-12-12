@@ -788,7 +788,7 @@ Espirômetros
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0395239265
 
-MAGLUMI HSV-2 IgG (CLIA)
+MAGLUMI™ HSV-2 IgG (CLIA)
 
 25351.818424/2018-10 / 80102512184
 

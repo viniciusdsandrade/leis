@@ -282,7 +282,7 @@ Cabe ao gestor organizar os processos internos (fluxo de trabalho e informaçõe
 
 Possíveis Formas de Obtenção de Evidências:
 
- Verificar os relatórios (regulares) de acompanhamento (por exemplo: operacionais, financeiros e assistenciais), bem como a execução do cronograma definido;
+• Verificar os relatórios (regulares) de acompanhamento (por exemplo: operacionais, financeiros e assistenciais), bem como a execução do cronograma definido;
 
 Verificar se o monitoramento é realizado com base nos mesmos indicadores utilizados no documento de planejamento estratégico.
 
@@ -542,19 +542,19 @@ A política ou diretrizes de divulgação de informações da operadora, devidam
 
 O Relatório de Administração deve ser uma das principais fontes de informações da operadora e deve refletir os seguintes aspectos:
 
- Descrição e explicação do desempenho financeiro da operadora no período;
+• Descrição e explicação do desempenho financeiro da operadora no período;
 
- Os principais riscos e incertezas enfrentados pela operadora;
+• Os principais riscos e incertezas enfrentados pela operadora;
 
- Enfatizar os resultados da operadora no período e seu alinhamento com a estratégia da operadora;
+• Enfatizar os resultados da operadora no período e seu alinhamento com a estratégia da operadora;
 
- Ser aprovado pelo Conselho da operadora;
+• Ser aprovado pelo Conselho da operadora;
 
- Ser claro, realista e conter todos os principais destaques da operadora no período, tanto positivos quanto adversos;
+• Ser claro, realista e conter todos os principais destaques da operadora no período, tanto positivos quanto adversos;
 
- Informações sobre o andamento do negócio, desempenho e expectativas para curto, médio e longo prazo;
+• Informações sobre o andamento do negócio, desempenho e expectativas para curto, médio e longo prazo;
 
- Como as informações contidas no texto se originam de diferentes áreas elas devem ser apresentadas e comentadas de forma inter-relacionada.
+• Como as informações contidas no texto se originam de diferentes áreas elas devem ser apresentadas e comentadas de forma inter-relacionada.
 
 (IBGC, 2015) (OCDE, 2016; 2017) (IAIS, 2011)
 
@@ -1016,15 +1016,15 @@ Os programas de incentivo à inovação e manifestação de ideias, devem ser ba
 
 Tais programas, podem considerar as seguintes ações elencadas a seguir:
 
- Canal de sugestões de colaboradores e Programa de ideias;
+• Canal de sugestões de colaboradores e Programa de ideias;
 
- Fluxo de análise de sugestões;
+• Fluxo de análise de sugestões;
 
- Programa de incentivos à Criatividade;
+• Programa de incentivos à Criatividade;
 
- Realização de concurso interno para Prêmios em Inovação entre os colaboradores;
+• Realização de concurso interno para Prêmios em Inovação entre os colaboradores;
 
- Formação de Grupos de Trabalho ou comitês para o tratamento das manifestações encaminhadas.
+• Formação de Grupos de Trabalho ou comitês para o tratamento das manifestações encaminhadas.
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -1358,13 +1358,13 @@ A decisão por terceirizar serviços deve ser precedida por uma rigorosa anális
 
 Particularmente na terceirização de serviços como, por exemplo, serviços de Tecnologia da Informação, as operadoras de planos privados de assistência à saúde devem implementar medidas que visem a mitigar os riscos envolvidos, como por exemplo:
 
- contratar empresas idôneas e com capacidade e conhecimento adequados ao trabalho a ser executado;
+• contratar empresas idôneas e com capacidade e conhecimento adequados ao trabalho a ser executado;
 
- definir quais processos de trabalho devem efetivamente ser terceirizados;
+• definir quais processos de trabalho devem efetivamente ser terceirizados;
 
- implementar mecanismos que permitam manter o controle sobre os processos de trabalho, como exigência de documentação, relatórios operacionais, estabelecimento de níveis mínimos de qualidade;
+• implementar mecanismos que permitam manter o controle sobre os processos de trabalho, como exigência de documentação, relatórios operacionais, estabelecimento de níveis mínimos de qualidade;
 
- elaborar contrato de prestação de serviços que defina de forma completa e objetiva todas as obrigações a serem cumpridas pela empresa terceirizada, em especial, cláusulas referentes à obrigação de manter o sigilo e confidencialidade das informações, à continuidade dos serviços, e à exigência de cumprimento de níveis de qualidade preestabelecidos.
+• elaborar contrato de prestação de serviços que defina de forma completa e objetiva todas as obrigações a serem cumpridas pela empresa terceirizada, em especial, cláusulas referentes à obrigação de manter o sigilo e confidencialidade das informações, à continuidade dos serviços, e à exigência de cumprimento de níveis de qualidade preestabelecidos.
 
 Especificamente no caso de Operadoras e Administradora de Benefícios, esta relação deverá estar estabelecida em contrato e em tal contrato deverá prever o estabelecido neste item.
 
@@ -1398,21 +1398,21 @@ Especificamente no caso de Operadoras e Administradoras de Benefícios:
 
 A cláusula/termo de confidencialidade das informações obtidas em razão da atividade desempenhada pela administradora de benefícios deverá contemplar os seguintes aspectos, dentre outros:
 
- Informações relativas aos dados cadastrais de beneficiários;
+• Informações relativas aos dados cadastrais de beneficiários;
 
- Informações relativas à condição de saúde de beneficiários;
+• Informações relativas à condição de saúde de beneficiários;
 
- Informações relativas aos dados cadastrais das pessoas jurídicas contratantes dos planos;
+• Informações relativas aos dados cadastrais das pessoas jurídicas contratantes dos planos;
 
- Informações cadastrais dos associados das pessoas jurídicas contratantes;
+• Informações cadastrais dos associados das pessoas jurídicas contratantes;
 
- Informações referentes aos aspectos operacionais dos planos;
+• Informações referentes aos aspectos operacionais dos planos;
 
- Dados e informações referentes à gestão dos benefícios;
+• Dados e informações referentes à gestão dos benefícios;
 
- Dados de movimentação cadastral, faturas e cobranças; e
+• Dados de movimentação cadastral, faturas e cobranças; e
 
- Dados estratégicos, de competitividade e de mercado da operadora.
+• Dados estratégicos, de competitividade e de mercado da operadora.
 
 No caso de a operadora não possuir nenhum serviço terceirizado, este item não será considerado na avaliação.
 
@@ -1434,29 +1434,29 @@ A Gestão de Riscos Corporativos permite que a alta administração e os gestore
 
 A Gestão de Riscos Corporativos é composta por princípios, estrutura e processos desenhados para identificar e responder a eventos que possam afetar os objetivos da operadora. Além disso, a Gestão de Riscos Corporativos deve atender alguns princípios, entre eles:
 
- Proteger e criar valor para operadora;
+• Proteger e criar valor para operadora;
 
- Ser parte integrante de todos os processos organizacionais;
+• Ser parte integrante de todos os processos organizacionais;
 
- Ser considerada no processo de tomada de decisão;
+• Ser considerada no processo de tomada de decisão;
 
- Abordar explicitamente a incerteza;
+• Abordar explicitamente a incerteza;
 
- Basear-se nas melhores informações disponíveis;
+• Basear-se nas melhores informações disponíveis;
 
- Estar alinhada com os contextos internos e externos da operadora e com o perfil do risco, além de considerar os fatores humanos e culturais;
+• Estar alinhada com os contextos internos e externos da operadora e com o perfil do risco, além de considerar os fatores humanos e culturais;
 
- Ser transparente, inclusiva, interativa e capaz de reagir às mudanças;
+• Ser transparente, inclusiva, interativa e capaz de reagir às mudanças;
 
- Permitir a melhoria contínua dos processos da operadora.
+• Permitir a melhoria contínua dos processos da operadora.
 
 A Gestão de Riscos Corporativos deve ter por objetivo:
 
- Uniformizar o conhecimento entre os administradores da Operadora quanto aos principais riscos das suas atividades;
+• Uniformizar o conhecimento entre os administradores da Operadora quanto aos principais riscos das suas atividades;
 
- Conduzir tomadas de decisões que possam dar tratamento e monitoramento dos riscos e consequentemente aperfeiçoar os processos organizacionais e controles internos da operadora; e
+• Conduzir tomadas de decisões que possam dar tratamento e monitoramento dos riscos e consequentemente aperfeiçoar os processos organizacionais e controles internos da operadora; e
 
- Promover a garantia do cumprimento da missão da Operadora, sua continuidade e sustentabilidade alinhada aos seus objetivos estratégicos.
+• Promover a garantia do cumprimento da missão da Operadora, sua continuidade e sustentabilidade alinhada aos seus objetivos estratégicos.
 
 O modelo de Gestão de Riscos Corporativos deve buscar quantificar as incertezas envolvidas na fase de planejamento e projetar os resultados da operadora em cenários alternativos (simulações). Deve passar pela identificação de cada fator que pode afetar o desempenho da operadora e pela determinação de seus impactos no resultado.
 
@@ -1520,11 +1520,11 @@ A metodologia deve ainda levar em consideração a complexidade da operação, n
 
 Para efeitos desta resolução normativa, não foi estabelecido um modelo específico de gestão de risco a ser adotado pela operadora, como por exemplo o estabelecido pela ISO 31000 ou o modelo de*EnterpriseRiskManagement*- ERM estabelecido pelo*CommitteeofSponsoringOrganizationsofthe Treadway Commission*- COSO. De todo modo, a metodologia deve prever:
 
- Identificação dos riscos: Definição do conjunto de eventos, internos e/ou externos que podem impactar os objetivos da operadora.
+• Identificação dos riscos: Definição do conjunto de eventos, internos e/ou externos que podem impactar os objetivos da operadora.
 
- Classificação dos riscos: A classificação deve considerar as características de cada operadora e contemplar suas particularidades. Uma forma de categorização dos riscos consiste na elaboração de uma matriz de riscos que considere a origem dos eventos (interno/externo), a natureza dos riscos (estratégico/operacional/financeiro) e a tipificação dos mesmos (macroeconômico/tecnológico/legal/conformidade; entre outros).
+• Classificação dos riscos: A classificação deve considerar as características de cada operadora e contemplar suas particularidades. Uma forma de categorização dos riscos consiste na elaboração de uma matriz de riscos que considere a origem dos eventos (interno/externo), a natureza dos riscos (estratégico/operacional/financeiro) e a tipificação dos mesmos (macroeconômico/tecnológico/legal/conformidade; entre outros).
 
- Monitoramento dos riscos: É a avaliação contínua da adequação e da eficácia da metodologia de gestão de riscos e deve ocorrer de forma sistemática/periódica conforme definição previamente estabelecida na metodologia.
+• Monitoramento dos riscos: É a avaliação contínua da adequação e da eficácia da metodologia de gestão de riscos e deve ocorrer de forma sistemática/periódica conforme definição previamente estabelecida na metodologia.
 
 No caso de a operadora pertencer a um grupo de sociedades de fato e de direito, a metodologia de Gestão de Riscos Corporativos poderá ser estabelecida e executada pela estrutura de Gestão de Riscos Corporativos vinculada à controladora. Entretanto, deverá haver um responsável pela gestão de risco na operadora, que fará a interface com a controladora considerando o estabelecido nos itens de verificação, bem como as especificidades da operadora e da regulamentação aplicável ao setor de saúde suplementar. A mesma recomendação se aplica ao caso das Cooperativas Médicas que utilizem a estrutura de suas Federações.
 
@@ -1546,15 +1546,15 @@ O Gestor de Risco é o profissional que atua com independência dentro da operad
 
 Dentre as atribuições e responsabilidades de um Gestor de Riscos pode-se destacar as seguintes:
 
- Monitoramento do Perfil de Risco e os níveis de exposição da operadora, verificando seu alinhamento com o apetite a Risco definido para a operadora;
+• Monitoramento do Perfil de Risco e os níveis de exposição da operadora, verificando seu alinhamento com o apetite a Risco definido para a operadora;
 
- Avaliação periódica sobre a adequação da estrutura operacional e de controles internos da operadora para verificação da efetividade da política de Gestão de Riscos Corporativos adotada;
+• Avaliação periódica sobre a adequação da estrutura operacional e de controles internos da operadora para verificação da efetividade da política de Gestão de Riscos Corporativos adotada;
 
- Avaliação da metodologia e ferramentas utilizadas para a Gestão de Riscos Corporativos;
+• Avaliação da metodologia e ferramentas utilizadas para a Gestão de Riscos Corporativos;
 
- Acompanhamento da implementação de plano de ação ou medidas corretivas que visem sanar as deficiências apontadas;
+• Acompanhamento da implementação de plano de ação ou medidas corretivas que visem sanar as deficiências apontadas;
 
- Obrigação de reportar à alta direção da operadora, de forma periódica e sempre que entender necessário, os resultados das análises da sua atuação, bem como qualquer inadequação ou irregularidade observada na estrutura de Gestão de Riscos Corporativos da operadora.
+• Obrigação de reportar à alta direção da operadora, de forma periódica e sempre que entender necessário, os resultados das análises da sua atuação, bem como qualquer inadequação ou irregularidade observada na estrutura de Gestão de Riscos Corporativos da operadora.
 
 A Gestão de Riscos Corporativos é tema sensível e de extrema importância em qualquer organização, em especial para as Operadoras de Planos Privados de Assistência à Saúde. Assim, mesmo que a Operadora pertença a um grupo de sociedades de fato e de direito que ofereça a estrutura, expertise técnica e execute operacionalmente a Gestão de Riscos Corporativos, entende-se necessária a nomeação formal de um gestor responsável na Operadora. Tal gestor será o interlocutor que terá o conhecimento específico da Operação de Planos Privados de Assistência à saúde, do Setor de Saúde Suplementar e das especificidades da Operadora (por exemplo: seus procedimentos de governança, sua estratégia geral de negócios e seus procedimentos operacionais). A mesma recomendação também se aplica ao caso das Cooperativas Médicas que utilizam para determinados processos de trabalho a estrutura de suas Federações.
 
@@ -2824,19 +2824,19 @@ Cabe à Operadora garantir a qualidade dos serviços prestados por sua rede pres
 
 Constam nos normativos da ANS atributos de qualificação que podem ser adotados pela operadora na conformação da sua rede, como os previstos no Programa QUALISS, disposto pela 510/2022:
 
- Selos de qualidade: Acreditação e Certificação;
+• Selos de qualidade: Acreditação e Certificação;
 
- Indicadores de Qualidade;
+• Indicadores de Qualidade;
 
- Participação em projetos de indução da qualidade da ANS;
+• Participação em projetos de indução da qualidade da ANS;
 
- Qualificação profissional;
+• Qualificação profissional;
 
- Horas de Capacitação anual por profissional;
+• Horas de Capacitação anual por profissional;
 
- Efetivo envio de notificações - NOTIVISA;
+• Efetivo envio de notificações - NOTIVISA;
 
- Uso regular da última versão do Padrão TISS.
+• Uso regular da última versão do Padrão TISS.
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -2966,15 +2966,15 @@ Os mecanismos de regulação são um conjunto de instrumentos que auxiliam no ge
 
 As operadoras deverão seguir os seguintes requisitos gerais para a utilização de mecanismos de regulação:
 
- A previsão e as regras de sua aplicação devem estar descritas de forma clara no contrato;
+• A previsão e as regras de sua aplicação devem estar descritas de forma clara no contrato;
 
- Estar em consonância com os códigos de ética profissionais;
+• Estar em consonância com os códigos de ética profissionais;
 
- Divulgar no livro ou indicador de serviços, no sítio eletrônico ou em qualquer mídia que venha a ser utilizada para contato com o beneficiário;
+• Divulgar no livro ou indicador de serviços, no sítio eletrônico ou em qualquer mídia que venha a ser utilizada para contato com o beneficiário;
 
- Divulgar previamente no material publicitário no momento da comercialização do produto; e
+• Divulgar previamente no material publicitário no momento da comercialização do produto; e
 
- Não estabelecer de forma diferenciada por usuários, faixas etárias e graus de parentesco.
+• Não estabelecer de forma diferenciada por usuários, faixas etárias e graus de parentesco.
 
 Os mecanismos de regulação assistencial deverão ser operacionalizados respeitando o direito de acesso aos procedimentos de cobertura obrigatória previstos no Rol de Procedimentos e Eventos em saúde e nas cláusulas contratuais e deverão ser operacionalizados respeitando os prazos máximos de atendimento estabelecidos pela ANS.
 
@@ -4382,19 +4382,19 @@ Possíveis Formas de Obtenção de Evidência:
 
 Verificar as seguintes práticas nos distintos canais de atendimento (central telefônica, cartas, formulário via site, e-mail, presencial, ouvidoria, redes sociais, aplicativos, etc.):
 
- Políticas, procedimentos ou documentos formais para registrar, analisar, responder e encaminhar as reclamações dos beneficiários, efetuadas por qualquer canal de comunicação - presencial, telefônico e digital (via internet/web, e-mail, redes sociais e aplicativos).
+• Políticas, procedimentos ou documentos formais para registrar, analisar, responder e encaminhar as reclamações dos beneficiários, efetuadas por qualquer canal de comunicação - presencial, telefônico e digital (via internet/web, e-mail, redes sociais e aplicativos).
 
- Relatórios que contenham fluxogramas, rotinas implementadas, atribuições dos colaboradores envolvidos, método de processamento e classificação das manifestações dos beneficiários (solicitações, consultas, reclamações, elogios, denúncias, outros).
+• Relatórios que contenham fluxogramas, rotinas implementadas, atribuições dos colaboradores envolvidos, método de processamento e classificação das manifestações dos beneficiários (solicitações, consultas, reclamações, elogios, denúncias, outros).
 
- Manuais, script de computador, cartilhas, treinamento, informações sistêmicas, árvore temática utilizados pelos colaboradores da operadora para o atendimento, contendo informações detalhadas acerca dos assuntos mais demandados. Por exemplo: cobertura, franquia, coparticipação, reembolso, reajuste por faixa etária etc.
+• Manuais, script de computador, cartilhas, treinamento, informações sistêmicas, árvore temática utilizados pelos colaboradores da operadora para o atendimento, contendo informações detalhadas acerca dos assuntos mais demandados. Por exemplo: cobertura, franquia, coparticipação, reembolso, reajuste por faixa etária etc.
 
- Canais adequados para recebimento de sugestões e reclamações.
+• Canais adequados para recebimento de sugestões e reclamações.
 
- Relatórios gerenciais dos canais envolvidos no processo de atendimento, que contenham informações sobre as soluções para as demandas e manifestações dos beneficiários e o cumprimento dos prazos internamente acordados. Os relatórios deverão igualmente identificar as áreas e assuntos mais demandados, histórico de manifestações por natureza, prestação de serviço mais deficitária, comparação com períodos anteriores, motivos das insatisfações e do não atendimento dos objetivos e expectativas dos beneficiários e proposta de soluções.
+• Relatórios gerenciais dos canais envolvidos no processo de atendimento, que contenham informações sobre as soluções para as demandas e manifestações dos beneficiários e o cumprimento dos prazos internamente acordados. Os relatórios deverão igualmente identificar as áreas e assuntos mais demandados, histórico de manifestações por natureza, prestação de serviço mais deficitária, comparação com períodos anteriores, motivos das insatisfações e do não atendimento dos objetivos e expectativas dos beneficiários e proposta de soluções.
 
- Disseminação da prática: entrevista com os atendentes para verificar as informações prestadas pelos canais de comunicação; cliente oculto.
+• Disseminação da prática: entrevista com os atendentes para verificar as informações prestadas pelos canais de comunicação; cliente oculto.
 
- Monitoramento da efetividade (consistência, resolutividade) e o tempo médio das respostas por meio de indicadores (taxa de inconsistência - respostas incompletas e incorretas sobre o total de respostas, taxa de resposta, taxa de satisfação, taxa de resolutividade; taxa de abandono de ligações, taxa de contato de retorno para confirmação de solução da demanda, dentre outros).
+• Monitoramento da efetividade (consistência, resolutividade) e o tempo médio das respostas por meio de indicadores (taxa de inconsistência - respostas incompletas e incorretas sobre o total de respostas, taxa de resposta, taxa de satisfação, taxa de resolutividade; taxa de abandono de ligações, taxa de contato de retorno para confirmação de solução da demanda, dentre outros).
 
 4.2.2
 
@@ -4408,23 +4408,23 @@ Os serviços de atendimento ao cliente como SAC,*Call Center*, pontos de venda e
 
 São atribuições da Ouvidoria:
 
- Receber, analisar e dar resposta às reclamações, sugestões, consultas e elogios registrados pelo beneficiário em relação à prestação de serviço da operadora de planos privados de assistência saúde, bem como de sua rede prestadora, quando não forem solucionadas no âmbito do primeiro atendimento;
+• Receber, analisar e dar resposta às reclamações, sugestões, consultas e elogios registrados pelo beneficiário em relação à prestação de serviço da operadora de planos privados de assistência saúde, bem como de sua rede prestadora, quando não forem solucionadas no âmbito do primeiro atendimento;
 
- Encaminhar às áreas internas da operadora as manifestações recebidas, acompanhando as providências adotadas e assegurando para que a resposta seja devidamente encaminhada ao beneficiário;
+• Encaminhar às áreas internas da operadora as manifestações recebidas, acompanhando as providências adotadas e assegurando para que a resposta seja devidamente encaminhada ao beneficiário;
 
- Mediar os eventuais conflitos entre o beneficiário e a operadora;
+• Mediar os eventuais conflitos entre o beneficiário e a operadora;
 
- Organizar e interpretar o conjunto de manifestações recebidas e monitorar o desempenho da operadora a partir delas;
+• Organizar e interpretar o conjunto de manifestações recebidas e monitorar o desempenho da operadora a partir delas;
 
- Elaborar relatório estatístico e analítico;
+• Elaborar relatório estatístico e analítico;
 
- Apresentar à alta direção da operadora os relatórios com as principais manifestações e ações de melhoria;
+• Apresentar à alta direção da operadora os relatórios com as principais manifestações e ações de melhoria;
 
- Propor a correção de eventuais falhas no atendimento ou no processo interno de trabalho;
+• Propor a correção de eventuais falhas no atendimento ou no processo interno de trabalho;
 
- Responder aos órgãos de defesa do consumidor, quando demandada, sobre as manifestações recebidas; e
+• Responder aos órgãos de defesa do consumidor, quando demandada, sobre as manifestações recebidas; e
 
- Encaminhar o relatório anual para a Ouvidoria da Agência Nacional de Saúde Suplementar - ANS.
+• Encaminhar o relatório anual para a Ouvidoria da Agência Nacional de Saúde Suplementar - ANS.
 
 A Ouvidoria de uma operadora é uma fonte de oportunidades, visto que permite identificar pontos de estrangulamento na atuação da instituição e procedimentos inadequados, corrigindo-os a fim de que os serviços sejam aperfeiçoados. Além disso pode servir de instrumento de resolução de problemas, evitando a judicialização da questão e, consequentemente, reduzindo eventuais custos de um processo judicial. Outro ponto a ser destacado é que, possuindo uma Ouvidoria eficiente, a operadora passa a mensagem para seus beneficiários de que se preocupa em solucionar os problemas ocorridos, valorizando a imagem da Empresa.
 
@@ -4456,13 +4456,13 @@ O acesso ao atendimento 24 horas e 7 dias por semana busca favorecer a relação
 
 Possíveis Formas de Obtenção de Evidência:
 
- Verificar se a operadora fornece protocolo para todos os atendimentos; soluciona os problemas do usuário ou direciona a ligação para o setor competente sem que haja necessidade de múltiplos contatos com a operadora.
+• Verificar se a operadora fornece protocolo para todos os atendimentos; soluciona os problemas do usuário ou direciona a ligação para o setor competente sem que haja necessidade de múltiplos contatos com a operadora.
 
- Verificar se a operadora possui sistema de informação facilmente acessado por seus colaboradores da área de atendimento, contendo informações detalhadas acerca dos itens contratuais dos beneficiários (ex.: carência, coparticipação, franquia e outros mecanismos de regulação), bem como dos canais adequados para recebimento de sugestões e reclamações.
+• Verificar se a operadora possui sistema de informação facilmente acessado por seus colaboradores da área de atendimento, contendo informações detalhadas acerca dos itens contratuais dos beneficiários (ex.: carência, coparticipação, franquia e outros mecanismos de regulação), bem como dos canais adequados para recebimento de sugestões e reclamações.
 
- Para verificação de conformidade do item sugere-se ligação do auditor ao canal, como cliente potencial ou cliente oculto.
+• Para verificação de conformidade do item sugere-se ligação do auditor ao canal, como cliente potencial ou cliente oculto.
 
- Pode ser confirmada, ainda, a existência de registro contratual entre a operadora com a empresa de telefonia para verificar se a condição de atendimento 24h foi estipulada no contrato e está implementada.
+• Pode ser confirmada, ainda, a existência de registro contratual entre a operadora com a empresa de telefonia para verificar se a condição de atendimento 24h foi estipulada no contrato e está implementada.
 
 4.2.4
 
@@ -4486,17 +4486,17 @@ Possíveis Formas de Obtenção de Evidência:
 
 Para análise de conformidade do item pode ser verificado se existe na operadora:
 
- Mapeamento das reclamações e dos motivos de cancelamento dos contratos, demora nas informações solicitadas; avaliação do serviço recebido (satisfatório, inaceitável, ideal).
+• Mapeamento das reclamações e dos motivos de cancelamento dos contratos, demora nas informações solicitadas; avaliação do serviço recebido (satisfatório, inaceitável, ideal).
 
- Guia de procedimentos para evitar o abandono, focando na qualidade da atenção e no atendimento.
+• Guia de procedimentos para evitar o abandono, focando na qualidade da atenção e no atendimento.
 
- Documentos que demonstrem a participação de gestores e/ou demais colaboradores em treinamentos visando à retenção de beneficiários, programa de combate à evasão dos beneficiários, devidamente documentado e alinhado com o Documento de Planejamento Estratégico da Operadora.
+• Documentos que demonstrem a participação de gestores e/ou demais colaboradores em treinamentos visando à retenção de beneficiários, programa de combate à evasão dos beneficiários, devidamente documentado e alinhado com o Documento de Planejamento Estratégico da Operadora.
 
- Monitoramento das etapas de relacionamento com os beneficiários (matriz SWOT do relacionamento com o beneficiário).
+• Monitoramento das etapas de relacionamento com os beneficiários (matriz SWOT do relacionamento com o beneficiário).
 
- Estratégia de antecipação das necessidades dos beneficiários (*marketing*de relacionamento).
+• Estratégia de antecipação das necessidades dos beneficiários (*marketing*de relacionamento).
 
- Estratégias de reorientação da percepção da qualidade dos serviços prestados a partir da utilização para a melhoria das condições de saúde dos beneficiários, por exemplo, promoção de estilos de vida saudáveis entre os beneficiários.
+• Estratégias de reorientação da percepção da qualidade dos serviços prestados a partir da utilização para a melhoria das condições de saúde dos beneficiários, por exemplo, promoção de estilos de vida saudáveis entre os beneficiários.
 
 4.2.5
 
@@ -4562,13 +4562,13 @@ As operadoras devem possuir em seus portais na internet, espaço com acesso rest
 
 A ampliação das funcionalidades no Portal de Informações do Beneficiário da Saúde Suplementar (PIN-SS), com a disponibilização de informações adicionais, possibilita que o usuário resolva suas demandas com maior agilidade e autonomia.
 
- O componente cadastral do PIN-SS compreende a relação mínima de dados do beneficiário, do plano contratado e da operadora, como nome, data de nascimento, data de contratação do plano, prazo máximo previsto para carência, regras para a aplicação da coparticipação e franquia, dentre outros, quando couber.
+• O componente cadastral do PIN-SS compreende a relação mínima de dados do beneficiário, do plano contratado e da operadora, como nome, data de nascimento, data de contratação do plano, prazo máximo previsto para carência, regras para a aplicação da coparticipação e franquia, dentre outros, quando couber.
 
- O componente de utilização dos serviços do PIN-SS deve apresentar histórico de todos os procedimentos (consultas, exames, terapias e internações) realizados pelo beneficiário na rede própria, contratada ou referenciada, ou fora de rede (quando houver cobertura para reembolso), com data de realização e valor correspondente, bem como os demonstrativos de coparticipação. (ANS, 2015a)
+• O componente de utilização dos serviços do PIN-SS deve apresentar histórico de todos os procedimentos (consultas, exames, terapias e internações) realizados pelo beneficiário na rede própria, contratada ou referenciada, ou fora de rede (quando houver cobertura para reembolso), com data de realização e valor correspondente, bem como os demonstrativos de coparticipação. (ANS, 2015a)
 
- A eventual inclusão de serviços operacionais abrangeria questões financeiras e administrativas, tais como: emissão de boleto, recepção de boleto via e-mail, alteração da forma de pagamento (via boleto bancário, cartão de crédito, débito automático), alteração da data de vencimento, alterações cadastrais, troca de plano (produto), cancelamento do contrato, etc. (BRASIL, 2004).
+• A eventual inclusão de serviços operacionais abrangeria questões financeiras e administrativas, tais como: emissão de boleto, recepção de boleto via e-mail, alteração da forma de pagamento (via boleto bancário, cartão de crédito, débito automático), alteração da data de vencimento, alterações cadastrais, troca de plano (produto), cancelamento do contrato, etc. (BRASIL, 2004).
 
- O percentual do último reajuste apurado, já aplicado ou ainda a ser aplicado a depender do aniversário do plano/contrato, e sua motivação (reajuste anual ou por faixa-etária) devem ser disponibilizados para que o beneficiário possa compreender e acompanhar a evolução de preços de seu plano de saúde, e verificar se as cláusulas de reajuste estão sendo aplicadas de acordo com o estabelecido contratualmente.
+• O percentual do último reajuste apurado, já aplicado ou ainda a ser aplicado a depender do aniversário do plano/contrato, e sua motivação (reajuste anual ou por faixa-etária) devem ser disponibilizados para que o beneficiário possa compreender e acompanhar a evolução de preços de seu plano de saúde, e verificar se as cláusulas de reajuste estão sendo aplicadas de acordo com o estabelecido contratualmente.
 
 Essa divulgação deve ser realizada para todos os tipos de planos e contratos na modalidade de preço preestabelecido: Coletivo empresarial, por adesão e individual.
 
@@ -4658,9 +4658,9 @@ No que se refere às barreiras nas comunicações e na informação, elas abrang
 
 De acordo com a Lei Brasileira de Inclusão, é obrigatória a acessibilidade nos sítios da internet para uso da pessoa com deficiência, garantindo-lhe acesso às informações disponíveis, conforme as melhores práticas e diretrizes de acessibilidade adotadas internacionalmente, contemplando:
 
- Símbolo de acessibilidade em destaque,
+• Símbolo de acessibilidade em destaque,
 
- Os canais de comercialização virtual e os anúncios publicitários veiculados devem disponibilizar recursos de acessibilidade como a subtitulação por meio de legenda oculta, janela com intérprete da Libras e audiodescrição, quando aplicável.
+• Os canais de comercialização virtual e os anúncios publicitários veiculados devem disponibilizar recursos de acessibilidade como a subtitulação por meio de legenda oculta, janela com intérprete da Libras e audiodescrição, quando aplicável.
 
 (BRASIL, 2004; BRASIL, 2009; BRASIL, 2015, ANS, 2015a, IBGE, 2012).
 
@@ -4684,9 +4684,9 @@ Possíveis Formas de Obtenção de Evidência:
 
 Verificar se existem:
 
- relatórios contendo o histórico de solicitações dos beneficiários relacionando as datas dos pedidos de autorização negados e de envio da justificativa de negativa.
+• relatórios contendo o histórico de solicitações dos beneficiários relacionando as datas dos pedidos de autorização negados e de envio da justificativa de negativa.
 
- manuais ou documentos formais com procedimentos definindo os prazos de resposta e as metodologias de apuração do cumprimento da regra.
+• manuais ou documentos formais com procedimentos definindo os prazos de resposta e as metodologias de apuração do cumprimento da regra.
 
 Realizar cruzamento entre informações sobre a data do pedido de autorização efetuado pelo beneficiário e a resposta da operadora, por exemplo, por meio de e-mails ou correspondência enviados aos beneficiários, contendo as justificativas da não cobertura.
 
@@ -5132,35 +5132,35 @@ O objetivo do programa de acreditação é a qualificação da prestação dos s
 
 São objetivos específicos do Programa de Acreditação de Operadoras:
 
- induzir à melhoria contínua da qualidade das operadoras de planos de saúde;
+• induzir à melhoria contínua da qualidade das operadoras de planos de saúde;
 
- incentivar a mudança do modelo de atenção, com vistas a torná-lo integral, com alta coordenação do cuidado e centrado no paciente;
+• incentivar a mudança do modelo de atenção, com vistas a torná-lo integral, com alta coordenação do cuidado e centrado no paciente;
 
- permitir a redução de riscos, com ganhos para a sustentabilidade da organização;
+• permitir a redução de riscos, com ganhos para a sustentabilidade da organização;
 
- ampliar a satisfação dos beneficiários com os serviços prestados;
+• ampliar a satisfação dos beneficiários com os serviços prestados;
 
- garantir a informação para a escolha qualificada das operadoras pelos beneficiários e potenciais consumidores;
+• garantir a informação para a escolha qualificada das operadoras pelos beneficiários e potenciais consumidores;
 
- melhorar a reputação da operadora perante a sociedade e seus clientes, aumentando a vantagem competitiva da operadora;
+• melhorar a reputação da operadora perante a sociedade e seus clientes, aumentando a vantagem competitiva da operadora;
 
- induzir à competição do setor baseada em valor;
+• induzir à competição do setor baseada em valor;
 
- tornar mais transparente as informações sobre o setor de saúde suplementar para a sociedade em geral.
+• tornar mais transparente as informações sobre o setor de saúde suplementar para a sociedade em geral.
 
- Reduzir a assimetria de informação, facilitando a escolha qualificado do beneficiário ou contratante na hora de escolher uma operadora ou trocar de plano de saúde.
+• Reduzir a assimetria de informação, facilitando a escolha qualificado do beneficiário ou contratante na hora de escolher uma operadora ou trocar de plano de saúde.
 
 1.3 Objetivos do Manual de Acreditação de Operadoras Exclusivamente Odontológicas
 
- Considerar as especificidades de atuação das operadoras odontológicas em todos os aspectos: organizacionais, de gestão da rede, de gestão da atenção à saúde bucal e da relação com os beneficiários.
+• Considerar as especificidades de atuação das operadoras odontológicas em todos os aspectos: organizacionais, de gestão da rede, de gestão da atenção à saúde bucal e da relação com os beneficiários.
 
- Estabelecer itens e requisitos aderentes com as práticas específicas da atenção à saúde bucal.
+• Estabelecer itens e requisitos aderentes com as práticas específicas da atenção à saúde bucal.
 
- Induzir à melhoria contínua da qualidade das operadoras do segmento exclusivamente odontológico.
+• Induzir à melhoria contínua da qualidade das operadoras do segmento exclusivamente odontológico.
 
- Ampliar a satisfação dos beneficiários com os serviços prestados pelas operadoras exclusivamente odontológicas.
+• Ampliar a satisfação dos beneficiários com os serviços prestados pelas operadoras exclusivamente odontológicas.
 
- Garantir a informação para a escolha qualificada para os beneficiários e potenciais consumidores do segmento odontológico.
+• Garantir a informação para a escolha qualificada para os beneficiários e potenciais consumidores do segmento odontológico.
 
 II - CRITÉRIOS PARA RECONHECIMENTO DAS ENTIDADES ACREDITADORAS (EA)
 
@@ -5306,23 +5306,23 @@ As avaliações das operadoras exclusivamente odontológicas realizadas pelas En
 
 A equipe de auditores deverá ter uma conformação mínima de modo a abarcar a diversidade de temas abordados no Manual. Deverá ser composta por, no mínimo, 3 (três) auditores, com diferentes formações universitárias, devendo ser obedecido o seguinte:
 
- 1 Auditor com formação na área de saúde;
+• 1 Auditor com formação na área de saúde;
 
- 1 Auditor com formação na área de gestão organizacional;
+• 1 Auditor com formação na área de gestão organizacional;
 
- 1 Auditor com formação em odontologia.
+• 1 Auditor com formação em odontologia.
 
 As especificações da área de formação de cada Auditor encontram-se descritas abaixo:
 
- Saúde
+• Saúde
 
 1 (um) auditor com formação universitária, com pós-graduação em uma das seguintes áreas: gestão em saúde, saúde coletiva, saúde pública, administração hospitalar ou auditoria em saúde ou experiência mínima de 5 (cinco) anos em acreditação em saúde ou auditoria em saúde;
 
- Gestão Organizacional
+• Gestão Organizacional
 
 1 (um) auditor com formação universitária, ou pós-graduação, em uma das seguintes áreas: administração, economia, engenharia de produção, gestão de negócios, controladoria, finanças, auditoria empresarial, economia empresarial, ciências contábeis, ciências atuariais, gerenciamento de risco corporativo ou experiência mínima de 5 (cinco) anos em auditoria empresarial ou controladoria.
 
- Formação Universitária em Odontologia - Cirurgião-Dentista
+• Formação Universitária em Odontologia - Cirurgião-Dentista
 
 1 (um) auditor com formação universitária em odontologia.
 
@@ -5398,9 +5398,9 @@ A EA deverá enviar à DIDES/ANS, além do Relatório de Auditoria da acreditaç
 
 A verificação das Práticas Mínimas de Governança Corporativa por meio do processo de acreditação servirá para duas finalidades:
 
- Atestar o cumprimento de informação periódica prevista na RN nº 518/2022; e
+• Atestar o cumprimento de informação periódica prevista na RN nº 518/2022; e
 
- Obter a redução do fator para o cálculo do capital regulatório conforme descrito no Anexo IV da RN nº 569/2022.
+• Obter a redução do fator para o cálculo do capital regulatório conforme descrito no Anexo IV da RN nº 569/2022.
 
 Para operadoras acreditadas, o envio do relatório de práticas mínimas de Governança Corporativa é sempre obrigatório para todos os portes ou modalidades de operadora, diferentemente das exceções definidas nas regras de envio de PPA previstas na RN 518/2022.
 
@@ -5422,13 +5422,13 @@ Entretanto, quando a operadora inicia a adesão ao processo de acreditação pel
 
 Para estar regular com a informação periódica da RN 518/2022, essa operadora deve ter enviado o PPA da DIOPE até o prazo limite de envio do DIOPS do 1º trimestre de 2023.
 
- Assim, nesse caso particular, em 2024, para que permaneça fazendo jus aos fatores reduzidos de capital, a operadora deverá comprovar a manutenção do cumprimento integral das práticas mínimas de governança corporativa quando da auditoria de manutenção, que deverá ser realizada até 15 de junho de 2024 (a data-base da acreditação).
+• Assim, nesse caso particular, em 2024, para que permaneça fazendo jus aos fatores reduzidos de capital, a operadora deverá comprovar a manutenção do cumprimento integral das práticas mínimas de governança corporativa quando da auditoria de manutenção, que deverá ser realizada até 15 de junho de 2024 (a data-base da acreditação).
 
- Ou seja, a partir dos anos subsequentes à acreditação, a EA deverá reenviar anualmente o parecer de cumprimento das práticas mínimas de governança corporativa na mesma data-base da acreditação, 15 de junho.
+• Ou seja, a partir dos anos subsequentes à acreditação, a EA deverá reenviar anualmente o parecer de cumprimento das práticas mínimas de governança corporativa na mesma data-base da acreditação, 15 de junho.
 
- Caso a operadora renove a acreditação sem descontinuidade, a data-base é mantida.
+• Caso a operadora renove a acreditação sem descontinuidade, a data-base é mantida.
 
- Entretanto, caso não renove a acreditação, a operadora deverá voltar a cumprir o calendário do PPA previsto pela DIOPE.
+• Entretanto, caso não renove a acreditação, a operadora deverá voltar a cumprir o calendário do PPA previsto pela DIOPE.
 
 A data-base para o envio do relatório do cumprimento da adoção de práticas mínimas de Governança Corporativa pelas operadoras (PPA) só se flexibiliza após a acreditação da operadora. Neste caso, a data-base do envio, válida para a DIOPE, será a data da acreditação.
 
@@ -5532,11 +5532,11 @@ Cabe ao gestor organizar os processos internos (fluxo de trabalho e informaçõe
 
 Possíveis Formas de Obtenção de Evidências:
 
- Verificar os relatórios (regulares) de acompanhamento (por exemplo: operacionais, financeiros e assistenciais), bem como a execução do cronograma definido;
+• Verificar os relatórios (regulares) de acompanhamento (por exemplo: operacionais, financeiros e assistenciais), bem como a execução do cronograma definido;
 
- Verificar se o monitoramento é realizado com base nos mesmos indicadores utilizados no documento de planejamento estratégico.
+• Verificar se o monitoramento é realizado com base nos mesmos indicadores utilizados no documento de planejamento estratégico.
 
- Comprovar a realização de reuniões (atas formalizadas ou ações deliberadas) bem como de discussões realizadas (por exemplo: e-mails e comunicações).
+• Comprovar a realização de reuniões (atas formalizadas ou ações deliberadas) bem como de discussões realizadas (por exemplo: e-mails e comunicações).
 
 1.1.5
 
@@ -5768,17 +5768,17 @@ O relatório da administração é uma prestação de contas para com os sócios
 
 O Relatório de Administração deve ser uma das principais fontes de informações da operadora e deve refletir os seguintes aspectos:
 
- Descrição e explicação do desempenho financeiro da operadora no período;
+• Descrição e explicação do desempenho financeiro da operadora no período;
 
- Os principais riscos e incertezas enfrentados pela operadora;
+• Os principais riscos e incertezas enfrentados pela operadora;
 
- Enfatizar os resultados da operadora no período e seu alinhamento com a estratégia da operadora;
+• Enfatizar os resultados da operadora no período e seu alinhamento com a estratégia da operadora;
 
- Ser aprovado pelo Conselho da operadora;
+• Ser aprovado pelo Conselho da operadora;
 
- Ser claro, realista e conter todos os principais destaques da operadora no período, tanto positivos quanto adversos;
+• Ser claro, realista e conter todos os principais destaques da operadora no período, tanto positivos quanto adversos;
 
- Informações sobre o andamento do negócio, desempenho e expectativas para curto, médio e longo prazo;
+• Informações sobre o andamento do negócio, desempenho e expectativas para curto, médio e longo prazo;
 
 Como as informações contidas no texto se originam de diferentes áreas elas devem ser apresentadas e
 
@@ -6290,15 +6290,15 @@ Os programas de incentivo à inovação e manifestação de ideias, devem ser ba
 
 Tais programas, podem considerar as seguintes ações elencadas a seguir:
 
- Canal de sugestões de colaboradores e Programa de ideias;
+• Canal de sugestões de colaboradores e Programa de ideias;
 
- Fluxo de análise de sugestões;
+• Fluxo de análise de sugestões;
 
- Programa de incentivos à Criatividade;
+• Programa de incentivos à Criatividade;
 
- Realização de concurso interno para Prêmios em Inovação entre os colaboradores;
+• Realização de concurso interno para Prêmios em Inovação entre os colaboradores;
 
- Formação de Grupos de Trabalho ou comitês para o tratamento das manifestações encaminhadas.
+• Formação de Grupos de Trabalho ou comitês para o tratamento das manifestações encaminhadas.
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -6618,13 +6618,13 @@ A decisão por terceirizar serviços deve ser precedida por uma rigorosa anális
 
 Particularmente na terceirização de serviços como, por exemplo, serviços de Tecnologia da Informação, as operadoras de planos privados de assistência à saúde devem implementar medidas que visem a mitigar os riscos envolvidos, como por exemplo:
 
- contratar empresas idôneas e com capacidade e conhecimento adequados ao trabalho a ser executado;
+• contratar empresas idôneas e com capacidade e conhecimento adequados ao trabalho a ser executado;
 
- definir quais processos de trabalho devem efetivamente ser terceirizados;
+• definir quais processos de trabalho devem efetivamente ser terceirizados;
 
- implementar mecanismos que permitam manter o controle sobre os processos de trabalho, como exigência de documentação, relatórios operacionais, estabelecimento de níveis mínimos de qualidade;
+• implementar mecanismos que permitam manter o controle sobre os processos de trabalho, como exigência de documentação, relatórios operacionais, estabelecimento de níveis mínimos de qualidade;
 
- elaborar contrato de prestação de serviços que defina de forma completa e objetiva todas as obrigações a serem cumpridas pela empresa terceirizada, em especial, cláusulas referentes à obrigação de manter o sigilo e confidencialidade das informações, à continuidade dos serviços, e à exigência de cumprimento de níveis de qualidade preestabelecidos.
+• elaborar contrato de prestação de serviços que defina de forma completa e objetiva todas as obrigações a serem cumpridas pela empresa terceirizada, em especial, cláusulas referentes à obrigação de manter o sigilo e confidencialidade das informações, à continuidade dos serviços, e à exigência de cumprimento de níveis de qualidade preestabelecidos.
 
 Especificamente no caso de Operadoras e Administradora de Benefícios, esta relação deverá estar estabelecida em contrato e em tal contrato deverá prever o estabelecido neste item.
 
@@ -6658,19 +6658,19 @@ Especificamente no caso de Operadoras e Administradoras de Benefícios:
 
 A cláusula/termo de confidencialidade das informações obtidas em razão da atividade desempenhada pela administradora de benefícios deverá contemplar os seguintes aspectos, dentre outros:
 
- Informações relativas aos dados cadastrais de beneficiários;
+• Informações relativas aos dados cadastrais de beneficiários;
 
- Informações relativas à condição de saúde de beneficiários;
+• Informações relativas à condição de saúde de beneficiários;
 
- Informações relativas aos dados cadastrais das pessoas jurídicas contratantes dos planos;
+• Informações relativas aos dados cadastrais das pessoas jurídicas contratantes dos planos;
 
- Informações cadastrais dos associados das pessoas jurídicas contratantes;
+• Informações cadastrais dos associados das pessoas jurídicas contratantes;
 
- Informações referentes aos aspectos operacionais dos planos;
+• Informações referentes aos aspectos operacionais dos planos;
 
- Dados e informações referentes à gestão dos benefícios;
+• Dados e informações referentes à gestão dos benefícios;
 
- Dados de movimentação cadastral, faturas e cobranças; e
+• Dados de movimentação cadastral, faturas e cobranças; e
 
 Dados estratégicos, de competitividade e de mercado da operadora.
 
@@ -6692,29 +6692,29 @@ A Gestão de Riscos Corporativos permite que a alta administração e os gestore
 
 A Gestão de Riscos Corporativos é composta por princípios, estrutura e processos desenhados para identificar e responder a eventos que possam afetar os objetivos da operadora. Além disso, a Gestão de Riscos Corporativos deve atender alguns princípios, entre eles:
 
- Proteger e criar valor para operadora;
+• Proteger e criar valor para operadora;
 
- Ser parte integrante de todos os processos organizacionais;
+• Ser parte integrante de todos os processos organizacionais;
 
- Ser considerada no processo de tomada de decisão;
+• Ser considerada no processo de tomada de decisão;
 
- Abordar explicitamente a incerteza;
+• Abordar explicitamente a incerteza;
 
- Basear-se nas melhores informações disponíveis;
+• Basear-se nas melhores informações disponíveis;
 
- Estar alinhada com os contextos internos e externos da operadora e com o perfil do risco, além de considerar os fatores humanos e culturais;
+• Estar alinhada com os contextos internos e externos da operadora e com o perfil do risco, além de considerar os fatores humanos e culturais;
 
- Ser transparente, inclusiva, interativa e capaz de reagir às mudanças;
+• Ser transparente, inclusiva, interativa e capaz de reagir às mudanças;
 
- Permitir a melhoria contínua dos processos da operadora.
+• Permitir a melhoria contínua dos processos da operadora.
 
 A Gestão de Riscos Corporativos deve ter por objetivo:
 
- Uniformizar o conhecimento entre os administradores da operadora quanto aos principais riscos das suas atividades;
+• Uniformizar o conhecimento entre os administradores da operadora quanto aos principais riscos das suas atividades;
 
- Conduzir tomadas de decisões que possam dar tratamento e monitoramento dos riscos e consequentemente aperfeiçoar os processos organizacionais e controles internos da operadora; e
+• Conduzir tomadas de decisões que possam dar tratamento e monitoramento dos riscos e consequentemente aperfeiçoar os processos organizacionais e controles internos da operadora; e
 
- Promover a garantia do cumprimento da missão da operadora, sua continuidade e sustentabilidade alinhada aos seus objetivos estratégicos.
+• Promover a garantia do cumprimento da missão da operadora, sua continuidade e sustentabilidade alinhada aos seus objetivos estratégicos.
 
 O modelo de Gestão de Riscos Corporativos deve buscar quantificar as incertezas envolvidas na fase de planejamento e projetar os resultados da operadora em cenários alternativos (simulações). Deve passar pela identificação de cada fator que pode afetar o desempenho da operadora e pela determinação de seus impactos no resultado.
 
@@ -6772,11 +6772,11 @@ A metodologia deve ainda levar em consideração a complexidade da operação, a
 
 Para efeitos desta resolução normativa, não foi estabelecido um modelo específico de gestão de risco a ser adotado pela operadora, como por exemplo o estabelecido pela ISO 31000 ou o modelo de*Enterprise Risk Management -*ERM estabelecido pelo*Committee of Sponsoring Organizations of the Treadway Commission*- COSO. De todo modo, a metodologia deve prever:
 
- Identificação dos riscos: Definição do conjunto de eventos, internos e/ou externos que podem impactar os objetivos da operadora.
+• Identificação dos riscos: Definição do conjunto de eventos, internos e/ou externos que podem impactar os objetivos da operadora.
 
- Classificação dos riscos: A classificação deve considerar as características de cada operadora e contemplar suas particularidades. Uma forma de categorização dos riscos consiste na elaboração de uma matriz de riscos que considere a origem dos eventos (interno/externo), a natureza dos riscos (estratégico/operacional/financeiro) e a tipificação dos mesmos (macroeconômico/tecnológico/legal/conformidade; entre outros).
+• Classificação dos riscos: A classificação deve considerar as características de cada operadora e contemplar suas particularidades. Uma forma de categorização dos riscos consiste na elaboração de uma matriz de riscos que considere a origem dos eventos (interno/externo), a natureza dos riscos (estratégico/operacional/financeiro) e a tipificação dos mesmos (macroeconômico/tecnológico/legal/conformidade; entre outros).
 
- Monitoramento dos riscos: É a avaliação contínua da adequação e da eficácia da metodologia de gestão de riscos e deve ocorrer de forma sistemática/periódica conforme definição previamente estabelecida na metodologia.
+• Monitoramento dos riscos: É a avaliação contínua da adequação e da eficácia da metodologia de gestão de riscos e deve ocorrer de forma sistemática/periódica conforme definição previamente estabelecida na metodologia.
 
 No caso de a operadora pertencer a um grupo de sociedades de fato e de direito, a metodologia de Gestão de Riscos Corporativos poderá ser estabelecida e executada pela estrutura de Gestão de Riscos Corporativos vinculada à controladora. Entretanto, deverá haver um responsável pela gestão de risco na operadora, que fará a interface com a controladora considerando o estabelecido nos itens de verificação, bem como as especificidades da operadora e da regulamentação aplicável ao setor de saúde suplementar. A mesma recomendação se aplica ao caso das Cooperativas Odontológicas que utilizem a estrutura de suas Federações.
 
@@ -6798,15 +6798,15 @@ O Gestor de Risco é o profissional que atua com independência dentro da operad
 
 Dentre as atribuições e responsabilidades de um Gestor de Riscos pode-se destacar as seguintes:
 
- Monitoramento do Perfil de Risco e os níveis de exposição da operadora, verificando seu alinhamento com o apetite a Risco definido para a operadora;
+• Monitoramento do Perfil de Risco e os níveis de exposição da operadora, verificando seu alinhamento com o apetite a Risco definido para a operadora;
 
- Avaliação periódica sobre a adequação da estrutura operacional e de controles internos da operadora para verificação da efetividade da política de Gestão de Riscos Corporativos adotada;
+• Avaliação periódica sobre a adequação da estrutura operacional e de controles internos da operadora para verificação da efetividade da política de Gestão de Riscos Corporativos adotada;
 
- Avaliação da metodologia e ferramentas utilizadas para a Gestão de Riscos Corporativos;
+• Avaliação da metodologia e ferramentas utilizadas para a Gestão de Riscos Corporativos;
 
- Acompanhamento da implementação de plano de ação ou medidas corretivas que visem sanar as deficiências apontadas;
+• Acompanhamento da implementação de plano de ação ou medidas corretivas que visem sanar as deficiências apontadas;
 
- Obrigação de reportar à alta direção da operadora, de forma periódica e sempre que entender necessário, os resultados das análises da sua atuação, bem como qualquer inadequação ou irregularidade observada na estrutura de Gestão de Riscos Corporativos da operadora.
+• Obrigação de reportar à alta direção da operadora, de forma periódica e sempre que entender necessário, os resultados das análises da sua atuação, bem como qualquer inadequação ou irregularidade observada na estrutura de Gestão de Riscos Corporativos da operadora.
 
 A Gestão de Riscos Corporativos é tema sensível e de extrema importância em qualquer organização, em especial para as Operadoras de Planos Privados de Assistência à Saúde. Assim, mesmo que a Operadora pertença a um grupo de sociedades de fato e de direito que ofereça a estrutura, expertise técnica e execute operacionalmente a Gestão de Riscos Corporativos, entende-se necessária a nomeação formal de um gestor responsável na operadora. Tal gestor será o interlocutor que terá o conhecimento específico da Operação de Planos Privados de Assistência à saúde, do Setor de Saúde Suplementar e das especificidades da operadora (por exemplo: seus procedimentos de governança, sua estratégia geral de negócios e seus procedimentos operacionais). A mesma recomendação também se aplica ao caso das Cooperativas Odontológicas que utilizam para determinados processos de trabalho a estrutura de suas Federações.
 
@@ -7686,17 +7686,17 @@ A operadora deve registrar em documento técnico a forma de dimensionamento quan
 
 Assim, entre os parâmetros que podem ser adotados pelas operadoras estão:
 
- análise do perfil demográfico e epidemiológico dos beneficiários;
+• análise do perfil demográfico e epidemiológico dos beneficiários;
 
- série histórica da quantidade de consultas com cirurgiões-dentistas integrantes da rede da operadora, clínico geral e por especialidades, como por exemplo endodontia, periodontia e odontopediatria;
+• série histórica da quantidade de consultas com cirurgiões-dentistas integrantes da rede da operadora, clínico geral e por especialidades, como por exemplo endodontia, periodontia e odontopediatria;
 
- proporção entre o número de cirurgiões-dentistas integrantes da rede da operadora e o número de beneficiários, considerando as proporções de cirurgião-dentista clínico geral e por especialidades, como por exemplo endodontia, periodontia e odontopediatria (neste caso, considerar a faixa etária dos beneficiários);
+• proporção entre o número de cirurgiões-dentistas integrantes da rede da operadora e o número de beneficiários, considerando as proporções de cirurgião-dentista clínico geral e por especialidades, como por exemplo endodontia, periodontia e odontopediatria (neste caso, considerar a faixa etária dos beneficiários);
 
- reclamações de beneficiários junto à operadora, no Serviço de Atendimento ao Cliente e na Ouvidoria, por exemplo;
+• reclamações de beneficiários junto à operadora, no Serviço de Atendimento ao Cliente e na Ouvidoria, por exemplo;
 
- número de reembolsos realizados;
+• número de reembolsos realizados;
 
- Notificação de Investigação Preliminar - NIP, junto à ANS, quando cabível.
+• Notificação de Investigação Preliminar - NIP, junto à ANS, quando cabível.
 
 Nesse sentido, considerando o Rol de Procedimentos e Eventos em Saúde de cobertura obrigatória, é relevante que a operadora realize estudos que avaliem a suficiência de rede a partir de análises sobre volumes de reclamações, de reembolsos ou qualquer outra metodologia que objetive identificar necessidade de adequação de prestadores ao volume de demanda.
 
@@ -7730,7 +7730,7 @@ Os atributos de qualificação do QUALISS são critérios qualitativos de avalia
 
 Os atributos de qualidade abrangidos no QUALISS são os seguintes:
 
- Para os profissionais de saúde ou pessoas jurídicas que prestam serviços em consultórios isolados (quando houver):
+• Para os profissionais de saúde ou pessoas jurídicas que prestam serviços em consultórios isolados (quando houver):
 
 a) Notificação de eventos adversos pelo NOTIVISA/ANVISA;
 
@@ -7752,7 +7752,7 @@ i) Certificado ABNT NBR ISO 9001 - Sistema de Gestão de Qualidade, emitido por 
 
 j) Mestrado em saúde reconhecido pelo MEC.
 
- Para serviços auxiliares de diagnóstico e terapia e clínicas ambulatoriais (quando houver):
+• Para serviços auxiliares de diagnóstico e terapia e clínicas ambulatoriais (quando houver):
 
 a) Certificado de Acreditação emitido pelas Entidades Acreditadoras de Serviços de Saúde ou pelo INMETRO;
 
@@ -7882,19 +7882,19 @@ Cabe à operadora garantir a qualidade dos serviços prestados por sua rede pres
 
 Constam nos normativos da ANS atributos de qualificação, como os previstos no Programa QUALISS (RN 510/2022), mencionados abaixo, que podem ser adotados pela operadora como exemplos para a definição dos critérios para priorização na seleção de prestadores para integrar a sua rede:
 
- Selos de qualidade: Acreditação e Certificação;
+• Selos de qualidade: Acreditação e Certificação;
 
- Indicadores de Qualidade;
+• Indicadores de Qualidade;
 
- Participação em projetos de indução da qualidade da ANS;
+• Participação em projetos de indução da qualidade da ANS;
 
- Qualificação profissional;
+• Qualificação profissional;
 
- Horas de Capacitação anual por profissional;
+• Horas de Capacitação anual por profissional;
 
- Efetivo envio de notificações - NOTIVISA, no caso das clínicas odontológicas;
+• Efetivo envio de notificações - NOTIVISA, no caso das clínicas odontológicas;
 
- Uso regular da última versão do Padrão TISS.
+• Uso regular da última versão do Padrão TISS.
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -8144,57 +8144,57 @@ Na prática odontológica, o profissional de saúde e o paciente encontram-se ex
 
 Dentre as diferentes medidas que devem ser adotadas na assistência a todos os pacientes, podem ser destacadas:
 
- Utilizar Equipamentos de Proteção Individual - EPIs (tanto o profissional de saúde quanto o paciente);
+• Utilizar Equipamentos de Proteção Individual - EPIs (tanto o profissional de saúde quanto o paciente);
 
- Higienizar adequadamente as mãos;
+• Higienizar adequadamente as mãos;
 
- Manusear de maneira cuidadosa e apropriada os materiais perfurocortantes;
+• Manusear de maneira cuidadosa e apropriada os materiais perfurocortantes;
 
- Adotar processos para desinfecção e esterilização de equipamentos e materiais;
+• Adotar processos para desinfecção e esterilização de equipamentos e materiais;
 
- Efetuar o correto descarte dos resíduos; e
+• Efetuar o correto descarte dos resíduos; e
 
- Identificação inequívoca dos pacientes.
+• Identificação inequívoca dos pacientes.
 
 Para o cumprimento deste item, a operadora deve estabelecer em seus contratos a necessidade do cumprimento dos seguintes critérios, por exemplo:
 
- O cirurgião-dentista deve utilizar os Equipamentos de Proteção Individual - EPIs (luvas, máscaras, óculos, touca e avental/jaleco impermeável) durante o atendimento ao paciente (CFO, 2020). Deve ser disponibilizado óculos de proteção ao paciente, principalmente para evitar acidentes com produtos químicos (ANVISA, 2006).
+• O cirurgião-dentista deve utilizar os Equipamentos de Proteção Individual - EPIs (luvas, máscaras, óculos, touca e avental/jaleco impermeável) durante o atendimento ao paciente (CFO, 2020). Deve ser disponibilizado óculos de proteção ao paciente, principalmente para evitar acidentes com produtos químicos (ANVISA, 2006).
 
- Na rotina de consultório, para proteção do paciente, o profissional de odontologia deve higienizar as mãos considerando os produtos, técnicas e momentos orientados por entidades de referência (ANVISA, 2006; WHO, 2009; Brasil, 2013; 2021; CFO, 2020).
+• Na rotina de consultório, para proteção do paciente, o profissional de odontologia deve higienizar as mãos considerando os produtos, técnicas e momentos orientados por entidades de referência (ANVISA, 2006; WHO, 2009; Brasil, 2013; 2021; CFO, 2020).
 
- O manuseio e a utilização cuidadosa dos materiais perfurocortantes é essencial para a diminuição dos riscos de transmissão por sangue e outros fluídos orgânicos. Nesse sentido, não se deve reencapar, entortar, quebrar ou retirar as agulhas das seringas, por exemplo.
+• O manuseio e a utilização cuidadosa dos materiais perfurocortantes é essencial para a diminuição dos riscos de transmissão por sangue e outros fluídos orgânicos. Nesse sentido, não se deve reencapar, entortar, quebrar ou retirar as agulhas das seringas, por exemplo.
 
- Entre os requisitos de boas práticas, estão ainda os processos de desinfecção e esterilização de equipamentos e materiais. A desinfecção é definida como um processo físico ou químico que elimina a maioria dos microorganismos patogênicos de objetos inanimados e superfícies, podendo ser classificada como de baixo, médio e alto nível, a depender do artigo a ser tratado.A esterilização é o processo que visa destruir ou eliminar todas as formas de vida microbiana presentes, por meio de processos físicos ou químicos (ANVISA, 2006).
+• Entre os requisitos de boas práticas, estão ainda os processos de desinfecção e esterilização de equipamentos e materiais. A desinfecção é definida como um processo físico ou químico que elimina a maioria dos microorganismos patogênicos de objetos inanimados e superfícies, podendo ser classificada como de baixo, médio e alto nível, a depender do artigo a ser tratado.A esterilização é o processo que visa destruir ou eliminar todas as formas de vida microbiana presentes, por meio de processos físicos ou químicos (ANVISA, 2006).
 
- No que se refere ao descarte de resíduos, devem ser adotados procedimentos como o descarte de todo material perfuro cortante, sem desconectá-las ou reencapá-las, mesmo que estéril, em recipiente com tampa e resistente a perfuração; e a colocação de coletores específicos para descarte de material perfuro cortante próximo ao local onde é realizado o procedimento (CFO, 2020). Os resíduos contendo mercúrio (Hg) devem ser acondicionados em recipientes sob selo d'água e encaminhados para recuperação (ANVISA, 2006).
+• No que se refere ao descarte de resíduos, devem ser adotados procedimentos como o descarte de todo material perfuro cortante, sem desconectá-las ou reencapá-las, mesmo que estéril, em recipiente com tampa e resistente a perfuração; e a colocação de coletores específicos para descarte de material perfuro cortante próximo ao local onde é realizado o procedimento (CFO, 2020). Os resíduos contendo mercúrio (Hg) devem ser acondicionados em recipientes sob selo d'água e encaminhados para recuperação (ANVISA, 2006).
 
 Seguem possíveis fontes de referência sobre a temática:
 
- Protocolos básicos de segurança do paciente:
+• Protocolos básicos de segurança do paciente:
 
 A Portaria MS/GM nº 529/2013 estabelece que um conjunto de protocolos básicos, definidos pela OMS, deva ser elaborados e implantados. A Portaria GM/MS nº 1.377, de 9 de julho de 2013, e a Portaria nº 2.095, de 24 de setembro de 2013, aprovam os protocolos básicos de segurança do paciente: (a) identificação do paciente; (b) prevenção de úlceras por pressão; (c) prevenção de quedas; (d) higienizaçãos das mãos; (e) cirurgia segura; (f) uso e segurança na administração de medicamentos e materiais. O conjunto de protocolos encontra-se dispoível em https://www.gov.br/saude/pt-br/composicao/saes/dahu/pnsp/protocolos-basicos
 
 Entre os protocolos de maior interesse para a prática odontológica destacam-se:
 
- Cirurgia segura: https://www.gov.br/saude/pt-br/composicao/saes/dahu/pnsp/protocolos-basicos/protocolo-cirurgia-segura.pdf/view
+• Cirurgia segura: https://www.gov.br/saude/pt-br/composicao/saes/dahu/pnsp/protocolos-basicos/protocolo-cirurgia-segura.pdf/view
 
- Higiene das mãos: https://www.gov.br/saude/pt-br/composicao/saes/dahu/pnsp/protocolos-basicos/protocolo-higiene-das-maos.pdf/view
+• Higiene das mãos: https://www.gov.br/saude/pt-br/composicao/saes/dahu/pnsp/protocolos-basicos/protocolo-higiene-das-maos.pdf/view
 
- Publicações do Ministério da Saúde e da ANVISA:
+• Publicações do Ministério da Saúde e da ANVISA:
 
- Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. Guia de orientações para atenção odontológica no contexto da Covid-19 [recurso eletrônico] / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2021. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/guia\_orientacoes\_odontologica\_covid19.pdf
+• Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. Guia de orientações para atenção odontológica no contexto da Covid-19 [recurso eletrônico] / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2021. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/guia\_orientacoes\_odontologica\_covid19.pdf
 
- Brasil. Ministério da Saúde. Agência Nacional de Vigilância Sanitária. Serviços Odontológicos: Prevenção e Controle de Riscos / Ministério da Saúde, Agência Nacional de Vigilância Sanitária. - Brasília: Ministério da Saúde, 2006.
+• Brasil. Ministério da Saúde. Agência Nacional de Vigilância Sanitária. Serviços Odontológicos: Prevenção e Controle de Riscos / Ministério da Saúde, Agência Nacional de Vigilância Sanitária. - Brasília: Ministério da Saúde, 2006.
 
- Manual de Boas Práticas em Biossegurança para Ambientes Odontológicos, lançado pelo Conselho Federal de Odontologia - CFO, em 2020, e disponível em: https://website.cfo.org.br/wp-content/uploads/2020/04/cfo-lanc%CC%A7a-Manual-de-Boas-Pra%CC%81ticas-em-Biosseguranc%CC%A7a-para-Ambientes-Odontologicos.pdf
+• Manual de Boas Práticas em Biossegurança para Ambientes Odontológicos, lançado pelo Conselho Federal de Odontologia - CFO, em 2020, e disponível em: https://website.cfo.org.br/wp-content/uploads/2020/04/cfo-lanc%CC%A7a-Manual-de-Boas-Pra%CC%81ticas-em-Biosseguranc%CC%A7a-para-Ambientes-Odontologicos.pdf
 
- Publicação "Segurança do Paciente na Saúde Bucal" elaborada pela Secretaria Municipal da Saúde de São Paulo/SP, disponível em: https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/saude/seguranca\_paciente\_saude\_bucal\_2023.pdf
+• Publicação "Segurança do Paciente na Saúde Bucal" elaborada pela Secretaria Municipal da Saúde de São Paulo/SP, disponível em: https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/saude/seguranca\_paciente\_saude\_bucal\_2023.pdf
 
- Manual de Prescrição Medicamentosa em Odontologia, da Universidade Federal de Juiz de Fora: https://www2.ufjf.br/odontologiagv/wp-content/uploads/sites/377/2024/02/MANUAL-DE-PRESCRICAO-1.pdf
+• Manual de Prescrição Medicamentosa em Odontologia, da Universidade Federal de Juiz de Fora: https://www2.ufjf.br/odontologiagv/wp-content/uploads/sites/377/2024/02/MANUAL-DE-PRESCRICAO-1.pdf
 
- "Manual de Procedimentos Operacionais Padrão - POP - Odontologia", da Secretaria Municipal da Saúde de Ribeirão Preto/SP: https://www.ribeiraopreto.sp.gov.br/portal/pdf/saude642202203.pdf
+• "Manual de Procedimentos Operacionais Padrão - POP - Odontologia", da Secretaria Municipal da Saúde de Ribeirão Preto/SP: https://www.ribeiraopreto.sp.gov.br/portal/pdf/saude642202203.pdf
 
- Cursos e materiais disponibilizados pela Agência Nacional de Vigilância Sanitária (Anvisa) em: https://aprendizagem.anvisa.gov.br/course/view.php?id=479
+• Cursos e materiais disponibilizados pela Agência Nacional de Vigilância Sanitária (Anvisa) em: https://aprendizagem.anvisa.gov.br/course/view.php?id=479
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -8214,27 +8214,27 @@ Os protocolos e diretrizes clínicas devem ser pensados de acordo com as especia
 
 Caso a operadora exclusivamente odontológica não disponha de protocolos e diretrizes clínicas no contexto dos serviços odontológicos, recomenda-se a consulta e utilização, com as adaptações necessárias conforme perfil dos serviços ofertados, de diferentes referências existentes, tais como:
 
- Publicações do Ministério da Saúde:
+• Publicações do Ministério da Saúde:
 
- Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Guia de Atenção à Saúde Bucal da Pessoa com Deficiência / Ministério da Saúde, Secretaria de Atenção Especializada à Saúde Departamento de Atenção Especializada e Temática Secretaria de Atenção Primária à Saúde Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2019. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/guia\_atencao\_saude\_bucal\_pessoa\_deficiencia.pdf
+• Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Guia de Atenção à Saúde Bucal da Pessoa com Deficiência / Ministério da Saúde, Secretaria de Atenção Especializada à Saúde Departamento de Atenção Especializada e Temática Secretaria de Atenção Primária à Saúde Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2019. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/guia\_atencao\_saude\_bucal\_pessoa\_deficiencia.pdf
 
- Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família e Comunidade. Diretriz para a prática clínica odontológica na Atenção Primária à Saúde: Condutas para diagnóstico das desordens orais potencialmente malignas e do câncer de boca [recurso eletrônico] / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família e Comunidade. - Brasília: Ministério da Saúde, 2023. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/diretriz\_pratica\_odontologica\_aps\_cancer.pdf
+• Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família e Comunidade. Diretriz para a prática clínica odontológica na Atenção Primária à Saúde: Condutas para diagnóstico das desordens orais potencialmente malignas e do câncer de boca [recurso eletrônico] / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família e Comunidade. - Brasília: Ministério da Saúde, 2023. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/diretriz\_pratica\_odontologica\_aps\_cancer.pdf
 
-Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. Diretriz para a prática clínica odontológica na Atenção Primária à Saúde: tratamento em gestantes / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2022. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/pratica\_clinica\_odontologica\_atencao\_primaria\_gestantes.pdf
+•Brasil. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. Diretriz para a prática clínica odontológica na Atenção Primária à Saúde: tratamento em gestantes / Ministério da Saúde, Secretaria de Atenção Primária à Saúde, Departamento de Saúde da Família. - Brasília: Ministério da Saúde, 2022. Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/pratica\_clinica\_odontologica\_atencao\_primaria\_gestantes.pdf
 
- Orientações/Protocolos do Projeto Sorrir - ANS
+• Orientações/Protocolos do Projeto Sorrir - ANS
 
 No âmbito do Projeto Sorrir, desenvolvido pela ANS em 2017, foram elaboradas orientações/protocolos com a participação de especialistas nas seguintes áreas:
 
- Cirurgia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolo\_cirurgia.pdf
+• Cirurgia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolo\_cirurgia.pdf
 
- Dentística: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolos\_em\_promocao\_de\_saude\_dentistica.pdf
+• Dentística: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolos\_em\_promocao\_de\_saude\_dentistica.pdf
 
- Periodontia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolo\_periodontia\_versao\_2.pdf
+• Periodontia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto\_sorrir\_protocolo\_periodontia\_versao\_2.pdf
 
- Radiologia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto-sorrir-protocolo-radiologia.pdf
+• Radiologia: https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/camaras-e-grupos-tecnicos/camaras-e-grupos-tecnicos-anteriores/grupo-tecnico-lab-dides-odontologia-laboratorio-de-desenvolvimento-sustentabilidade-e-inovacao-setorial/projeto-sorrir/projeto-sorrir-protocolo-radiologia.pdf
 
- Manual de Emergências Médicas em Odontologia do CRO-MG: https://issuu.com/cromgoficial/docs/emerge\_ncias\_me\_dicas\_para\_o\_cirurgia\_o\_dentista
+• Manual de Emergências Médicas em Odontologia do CRO-MG: https://issuu.com/cromgoficial/docs/emerge\_ncias\_me\_dicas\_para\_o\_cirurgia\_o\_dentista
 
 Possíveis Formas de Obtenção de Evidências:
 
@@ -8340,25 +8340,25 @@ Interpretação:
 
 Para pontuar neste item, independente do(s) modelo(s) de remuneração adotado(s), a operadora deve estabelecer componente de remuneração diferenciado para prestadores, considerando pelo menos um dos seguintes aspectos:
 
- Valorização da experiência profissional, considerando fatores como o tempo decorrido desde a conclusão da graduação;
+• Valorização da experiência profissional, considerando fatores como o tempo decorrido desde a conclusão da graduação;
 
- Título de especialização, mestrado, doutorado e/ou acreditação/certificação;
+• Título de especialização, mestrado, doutorado e/ou acreditação/certificação;
 
- Participação em capacitações, incluindo extensão, atualização e aperfeiçoamento;
+• Participação em capacitações, incluindo extensão, atualização e aperfeiçoamento;
 
- Documentação cadastral atualizada, como, por exemplo, o Alvará de Funcionamento; Alvará Sanitário, registro no CRO e CNES;
+• Documentação cadastral atualizada, como, por exemplo, o Alvará de Funcionamento; Alvará Sanitário, registro no CRO e CNES;
 
- Envio regular de dados para o monitoramento e a avaliação dos resultados em saúde (pay-for-reporting);
+• Envio regular de dados para o monitoramento e a avaliação dos resultados em saúde (pay-for-reporting);
 
- Adesão a protocolos e diretrizes clínicas;
+• Adesão a protocolos e diretrizes clínicas;
 
- Satisfação do Beneficiário (utilizando indicadores como o Net Promoter Score - NPS, por exemplo);
+• Satisfação do Beneficiário (utilizando indicadores como o Net Promoter Score - NPS, por exemplo);
 
- Atendimento multiespecialidades, considerando a jornada e experiência do cliente, evitando deslocamentos desnecessários e fragmentação do cuidado odontológico;
+• Atendimento multiespecialidades, considerando a jornada e experiência do cliente, evitando deslocamentos desnecessários e fragmentação do cuidado odontológico;
 
- Uso regular da última versão do Padrão TISS;
+• Uso regular da última versão do Padrão TISS;
 
- Desempenho, verificado a partir do monitoramento de indicadores (pay-for-performance ou P4P).
+• Desempenho, verificado a partir do monitoramento de indicadores (pay-for-performance ou P4P).
 
 Diferentes modelos de remuneracao existentes podem contemplar um componente de pagamento ajustado, no qual os prestadores de servicos são remunerados de acordo com critérios estabelecidos.
 
@@ -8840,19 +8840,19 @@ Possíveis Formas de Obtenção de Evidência:
 
 Verificar as seguintes práticas nos distintos canais de atendimento (central telefônica, cartas, formulário via site, e-mail, presencial, ouvidoria, redes sociais, aplicativos, etc.):
 
- Políticas, procedimentos ou documentos formais para registrar, analisar, responder e encaminhar as reclamações dos beneficiários, efetuadas por qualquer canal de comunicação - presencial, telefônico e digital (via internet/*web*, e-mail, redes sociais e aplicativos).
+• Políticas, procedimentos ou documentos formais para registrar, analisar, responder e encaminhar as reclamações dos beneficiários, efetuadas por qualquer canal de comunicação - presencial, telefônico e digital (via internet/*web*, e-mail, redes sociais e aplicativos).
 
- Relatórios que contenham fluxogramas, rotinas implementadas, atribuições dos colaboradores envolvidos, método de processamento e classificação das manifestações dos beneficiários (solicitações, consultas, reclamações, elogios, denúncias, outros).
+• Relatórios que contenham fluxogramas, rotinas implementadas, atribuições dos colaboradores envolvidos, método de processamento e classificação das manifestações dos beneficiários (solicitações, consultas, reclamações, elogios, denúncias, outros).
 
- Manuais,*script*de computador, cartilhas, treinamento, informações sistêmicas, árvore temática utilizados pelos colaboradores da operadora para o atendimento, contendo informações detalhadas acerca dos assuntos mais demandados. Por exemplo: cobertura, franquia, coparticipação, reembolso, reajuste por faixa etária etc.
+• Manuais,*script*de computador, cartilhas, treinamento, informações sistêmicas, árvore temática utilizados pelos colaboradores da operadora para o atendimento, contendo informações detalhadas acerca dos assuntos mais demandados. Por exemplo: cobertura, franquia, coparticipação, reembolso, reajuste por faixa etária etc.
 
- Canais adequados para recebimento de sugestões e reclamações.
+• Canais adequados para recebimento de sugestões e reclamações.
 
- Relatórios gerenciais dos canais envolvidos no processo de atendimento, que contenham informações sobre as soluções para as demandas e manifestações dos beneficiários e o cumprimento dos prazos internamente acordados. Os relatórios deverão igualmente identificar as áreas e assuntos mais demandados, histórico de manifestações por natureza, prestação de serviço mais deficitária, comparação com períodos anteriores, motivos das insatisfações e do não atendimento dos objetivos e expectativas dos beneficiários e proposta de soluções.
+• Relatórios gerenciais dos canais envolvidos no processo de atendimento, que contenham informações sobre as soluções para as demandas e manifestações dos beneficiários e o cumprimento dos prazos internamente acordados. Os relatórios deverão igualmente identificar as áreas e assuntos mais demandados, histórico de manifestações por natureza, prestação de serviço mais deficitária, comparação com períodos anteriores, motivos das insatisfações e do não atendimento dos objetivos e expectativas dos beneficiários e proposta de soluções.
 
- Disseminação da prática: entrevista com os atendentes para verificar as informações prestadas pelos canais de comunicação; cliente oculto.
+• Disseminação da prática: entrevista com os atendentes para verificar as informações prestadas pelos canais de comunicação; cliente oculto.
 
- Monitoramento da efetividade (consistência, resolutividade) e o tempo médio das respostas por meio de indicadores (taxa de inconsistência - respostas incompletas e incorretas sobre o total de respostas, taxa de resposta, taxa de satisfação, taxa de resolutividade; taxa de abandono de ligações, taxa de contato de retorno para confirmação de solução da demanda, dentre outros).
+• Monitoramento da efetividade (consistência, resolutividade) e o tempo médio das respostas por meio de indicadores (taxa de inconsistência - respostas incompletas e incorretas sobre o total de respostas, taxa de resposta, taxa de satisfação, taxa de resolutividade; taxa de abandono de ligações, taxa de contato de retorno para confirmação de solução da demanda, dentre outros).
 
 4.2.2
 
@@ -8870,25 +8870,25 @@ Vale ressaltar que, para as operadoras exclsuivamente odontológicas, com númer
 
 São atribuições da Ouvidoria:
 
- Receber, analisar e dar resposta às reclamações, sugestões, consultas e elogios registrados pelo beneficiário em relação à prestação de serviço da operadora de planos privados de assistência saúde, bem como de sua rede prestadora, quando não forem solucionadas no âmbito do primeiro atendimento;
+• Receber, analisar e dar resposta às reclamações, sugestões, consultas e elogios registrados pelo beneficiário em relação à prestação de serviço da operadora de planos privados de assistência saúde, bem como de sua rede prestadora, quando não forem solucionadas no âmbito do primeiro atendimento;
 
- Encaminhar às áreas internas da operadora as manifestações recebidas, acompanhando as providências adotadas e assegurando para que a resposta seja devidamente encaminhada ao beneficiário;
+• Encaminhar às áreas internas da operadora as manifestações recebidas, acompanhando as providências adotadas e assegurando para que a resposta seja devidamente encaminhada ao beneficiário;
 
- Mediar os eventuais conflitos entre o beneficiário e a operadora;
+• Mediar os eventuais conflitos entre o beneficiário e a operadora;
 
- Organizar e interpretar o conjunto de manifestações recebidas e monitorar o desempenho da operadora a partir delas;
+• Organizar e interpretar o conjunto de manifestações recebidas e monitorar o desempenho da operadora a partir delas;
 
-Elaborar relatório estatístico e analítico;
+•Elaborar relatório estatístico e analítico;
 
- Apresentar à alta direção da operadora os relatórios com as principais manifestações e ações de melhoria;
+• Apresentar à alta direção da operadora os relatórios com as principais manifestações e ações de melhoria;
 
- Propor a correção de eventuais falhas no atendimento ou no processo interno de trabalho;
+• Propor a correção de eventuais falhas no atendimento ou no processo interno de trabalho;
 
- Responder aos órgãos de defesa do consumidor, quando demandada, sobre as manifestações recebidas; e
+• Responder aos órgãos de defesa do consumidor, quando demandada, sobre as manifestações recebidas; e
 
- Encaminhar o relatório anual para a Ouvidoria da Agência Nacional de Saúde Suplementar - ANS.
+• Encaminhar o relatório anual para a Ouvidoria da Agência Nacional de Saúde Suplementar - ANS.
 
- A Ouvidoria de uma operadora é uma fonte de oportunidades, visto que permite identificar pontos de estrangulamento na atuação da instituição e procedimentos inadequados, corrigindo-os a fim de que os serviços sejam aperfeiçoados. Além disso pode servir de instrumento de resolução de problemas, evitando a judicialização da questão e, consequentemente, reduzindo eventuais custos de um processo judicial. Outro ponto a ser destacado é que, possuindo uma Ouvidoria eficiente, a operadora passa a mensagem para seus beneficiários de que se preocupa em solucionar os problemas ocorridos, valorizando a imagem da Empresa.
+• A Ouvidoria de uma operadora é uma fonte de oportunidades, visto que permite identificar pontos de estrangulamento na atuação da instituição e procedimentos inadequados, corrigindo-os a fim de que os serviços sejam aperfeiçoados. Além disso pode servir de instrumento de resolução de problemas, evitando a judicialização da questão e, consequentemente, reduzindo eventuais custos de um processo judicial. Outro ponto a ser destacado é que, possuindo uma Ouvidoria eficiente, a operadora passa a mensagem para seus beneficiários de que se preocupa em solucionar os problemas ocorridos, valorizando a imagem da Empresa.
 
 É imprescindível a apuração quanto à garantia de acesso da Ouvidoria/Ouvidor às informações necessárias para a elaboração de resposta independente e adequada às demandas recebidas e quanto à real disponibilidade e acessibilidade do canal ao beneficiário.
 
@@ -8916,13 +8916,13 @@ O acesso ao atendimento 24 horas e 7 dias por semana busca favorecer a relação
 
 Possíveis Formas de Obtenção de Evidência:
 
- Verificar se a operadora fornece protocolo para todos os atendimentos; soluciona os problemas do usuário ou direciona a ligação para o setor competente sem que haja necessidade de múltiplos contatos com a operadora.
+• Verificar se a operadora fornece protocolo para todos os atendimentos; soluciona os problemas do usuário ou direciona a ligação para o setor competente sem que haja necessidade de múltiplos contatos com a operadora.
 
- Verificar se a operadora possui sistema de informação facilmente acessado por seus colaboradores da área de atendimento, contendo informações detalhadas acerca dos itens contratuais dos beneficiários (ex: carência, coparticipação, franquia e outros mecanismos de regulação), bem como dos canais adequados para recebimento de sugestões e reclamações.
+• Verificar se a operadora possui sistema de informação facilmente acessado por seus colaboradores da área de atendimento, contendo informações detalhadas acerca dos itens contratuais dos beneficiários (ex: carência, coparticipação, franquia e outros mecanismos de regulação), bem como dos canais adequados para recebimento de sugestões e reclamações.
 
- Para verificação de conformidade do item sugere-se ligação do auditor ao canal, como cliente potencial ou cliente oculto.
+• Para verificação de conformidade do item sugere-se ligação do auditor ao canal, como cliente potencial ou cliente oculto.
 
- Pode ser confirmada, ainda, a existência de registro contratual entre a operadora com a empresa de telefonia para verificar se a condição de atendimento 24h foi estipulada no contrato e está implementada.
+• Pode ser confirmada, ainda, a existência de registro contratual entre a operadora com a empresa de telefonia para verificar se a condição de atendimento 24h foi estipulada no contrato e está implementada.
 
 4.2.4
 
@@ -8944,17 +8944,17 @@ Possíveis Formas de Obtenção de Evidência:
 
 Para análise de conformidade do item pode ser verificado se existe na operadora:
 
- Mapeamento das reclamações e dos motivos de cancelamento dos contratos, demora nas informações solicitadas; avaliação do serviço recebido (satisfatório, inaceitável, ideal).
+• Mapeamento das reclamações e dos motivos de cancelamento dos contratos, demora nas informações solicitadas; avaliação do serviço recebido (satisfatório, inaceitável, ideal).
 
- Guia de procedimentos para evitar o abandono, focando na qualidade da atenção e no atendimento.
+• Guia de procedimentos para evitar o abandono, focando na qualidade da atenção e no atendimento.
 
- Documentos que demonstrem a participação de gestores e/ou demais colaboradores em treinamentos visando à retenção de beneficiários, programa de combate à evasão dos beneficiários, devidamente documentado e alinhado com o Documento de Planejamento Estratégico da Operadora.
+• Documentos que demonstrem a participação de gestores e/ou demais colaboradores em treinamentos visando à retenção de beneficiários, programa de combate à evasão dos beneficiários, devidamente documentado e alinhado com o Documento de Planejamento Estratégico da Operadora.
 
- Monitoramento das etapas de relacionamento com os beneficiários (matriz SWOT do relacionamento com o beneficiário).
+• Monitoramento das etapas de relacionamento com os beneficiários (matriz SWOT do relacionamento com o beneficiário).
 
- Estratégia de antecipação das necessidades dos beneficiários (marketing de relacionamento).
+• Estratégia de antecipação das necessidades dos beneficiários (marketing de relacionamento).
 
- Estratégias de reorientação da percepção da qualidade dos serviços prestados a partir da utilização para a melhoria das condições de saúde dos beneficiários, por exemplo, promoção de estilos de vida saudáveis entre os beneficiários.
+• Estratégias de reorientação da percepção da qualidade dos serviços prestados a partir da utilização para a melhoria das condições de saúde dos beneficiários, por exemplo, promoção de estilos de vida saudáveis entre os beneficiários.
 
 4.2.5
 
@@ -9030,7 +9030,7 @@ O Programa de Qualificação dos Prestadores de Serviços na Saúde Suplementar 
 
 No caso da rede assistencial de operadoras exclusivamente odontológicas, os prestadores de serviços de saúde devem enviar, quando possuírem, as informações relativas aos atributos de qualidade, tais como:
 
- Para os profissionais de saúde ou pessoas jurídicas que prestam serviços em consultórios isolados (quando houver):
+• Para os profissionais de saúde ou pessoas jurídicas que prestam serviços em consultórios isolados (quando houver):
 
 a) Notificação de eventos adversos pelo NOTIVISA/ANVISA;
 
@@ -9048,7 +9048,7 @@ g) Certificado ou documento equivalente emitido pelas Entidades Gestoras de Outr
 
 h) Mestrado em saúde reconhecido pelo MEC.
 
- Para serviços auxiliares de diagnóstico e terapia e clínicas ambulatoriais (quando houver):
+• Para serviços auxiliares de diagnóstico e terapia e clínicas ambulatoriais (quando houver):
 
 a) Certificado de Acreditação emitido pelas Entidades Acreditadoras de Serviços de Saúde ou pelo INMETRO;
 
@@ -9090,9 +9090,9 @@ No que se refere às barreiras nas comunicações e na informação, elas abrang
 
 De acordo com a Lei Brasileira de Inclusão, é obrigatória a acessibilidade nos sítios da internet para uso da pessoa com deficiência, garantindo-lhe acesso às informações disponíveis, conforme as melhores práticas e diretrizes de acessibilidade adotadas internacionalmente, contemplando:
 
- Símbolo de acessibilidade em destaque;
+• Símbolo de acessibilidade em destaque;
 
- Os canais de comercialização virtual e os anúncios publicitários veiculados devem disponibilizar recursos de acessibilidade como a subtitulação por meio de legenda oculta, janela com intérprete da Libras e audiodescrição, quando aplicável.
+• Os canais de comercialização virtual e os anúncios publicitários veiculados devem disponibilizar recursos de acessibilidade como a subtitulação por meio de legenda oculta, janela com intérprete da Libras e audiodescrição, quando aplicável.
 
 (BRASIL, 2004 ; BRASIL, 2009 ; BRASIL, 2015, ANS, 2015a, IBGE, 2012).
 
@@ -9112,11 +9112,11 @@ As operadoras devem possuir em seus portais na internet, espaço com acesso rest
 
 A ampliação das funcionalidades no Portal de Informações do Beneficiário da Saúde Suplementar (PIN-SS), com a disponibilização de informações adicionais, possibilita que o usuário resolva suas demandas com maior agilidade e autonomia.
 
- O componente cadastral do PIN-SS compreende a relação mínima de dados do beneficiário, do plano contratado e da operadora, como nome, data de nascimento, data de contratação do plano, prazo máximo previsto para carência, regras para a aplicação da coparticipação e franquia, dentre outros, quando couber.
+• O componente cadastral do PIN-SS compreende a relação mínima de dados do beneficiário, do plano contratado e da operadora, como nome, data de nascimento, data de contratação do plano, prazo máximo previsto para carência, regras para a aplicação da coparticipação e franquia, dentre outros, quando couber.
 
- O componente de utilização dos serviços do PIN-SS deve apresentar histórico de todos os procedimentos realizados pelo beneficiário na rede própria, contratada ou referenciada ou fora de rede (quando houver cobertura para reembolso), com data de realização e valor correspondente, bem como os demonstrativos de coparticipação.(ANS, 2015a)
+• O componente de utilização dos serviços do PIN-SS deve apresentar histórico de todos os procedimentos realizados pelo beneficiário na rede própria, contratada ou referenciada ou fora de rede (quando houver cobertura para reembolso), com data de realização e valor correspondente, bem como os demonstrativos de coparticipação.(ANS, 2015a)
 
- A eventual inclusão de serviços operacionais abrangeria questões financeiras e administrativas, tais como: emissão de boleto, recepção de boleto via e-mail, alteração da forma de pagamento (via boleto bancário, cartão de crédito, débito automático), alteração da data de vencimento, alterações cadastrais, troca de plano (produto), cancelamento do contrato, etc. (BRASIL, 2004).
+• A eventual inclusão de serviços operacionais abrangeria questões financeiras e administrativas, tais como: emissão de boleto, recepção de boleto via e-mail, alteração da forma de pagamento (via boleto bancário, cartão de crédito, débito automático), alteração da data de vencimento, alterações cadastrais, troca de plano (produto), cancelamento do contrato, etc. (BRASIL, 2004).
 
 O percentual do último reajuste apurado, já aplicado ou ainda a ser aplicado a depender do aniversário do plano/contrato, e sua motivação (reajuste anual ou por faixa-etária) devem ser disponibilizados para que o beneficiário possa compreender e acompanhar a evolução de preços de seu plano de saúde, e verificar se as cláusulas de reajuste estão sendo aplicadas de acordo com o estabelecido contratualmente.
 
@@ -9136,11 +9136,11 @@ Também poderá ser verificado se as informações disponibilizadas no PIN-SS s�
 
 Outros componentes do PIN-SS poderão ser analisados. Tais como:
 
- A forma como os procedimentos realizados pelos beneficiários são apresentados e se estes estão agrupados por categoria de despesa (consultas, exames/terapias, internação, outras despesas e odontologia).
+• A forma como os procedimentos realizados pelos beneficiários são apresentados e se estes estão agrupados por categoria de despesa (consultas, exames/terapias, internação, outras despesas e odontologia).
 
- A relação individualizada dos procedimentos realizados, especialmente os que se referem ao reembolso de despesas e à coparticipação, de modo a facilitar a compreensão pelo beneficiário.
+• A relação individualizada dos procedimentos realizados, especialmente os que se referem ao reembolso de despesas e à coparticipação, de modo a facilitar a compreensão pelo beneficiário.
 
- Se as funcionalidades operacionais existentes são acessíveis, facilmente identificáveis e de simples utilização.
+• Se as funcionalidades operacionais existentes são acessíveis, facilmente identificáveis e de simples utilização.
 
 4.3.5
 

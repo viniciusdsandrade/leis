@@ -151,7 +151,7 @@ Projeto: Monitoramento e Resgate Arqueológico do Palácio de Cristal
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município de Petrópolis, estado do Rio de Janeiro
 
@@ -313,7 +313,7 @@ Arqueólogo de Campo: Luís Vinícius Sanches Alvarenga
 
 Apoio Institucional: Laboratório de Arqueologia do Museu de Ciências e Tecnologia (LA-MCT), Pontifícia Universidade Católica do Rio Grande do Sul (PUC/RS)
 
-Área de Abrangência: Municípios de Santa Maria, Dilermando de Aguiar, São Gabriel, Rosário do Sul, SantAna do Livramento e Cacequi, estado do Rio Grande do Sul
+Área de Abrangência: Municípios de Santa Maria, Dilermando de Aguiar, São Gabriel, Rosário do Sul, Sant’Ana do Livramento e Cacequi, estado do Rio Grande do Sul
 
 Prazo de Validade: 09 (nove) meses
 

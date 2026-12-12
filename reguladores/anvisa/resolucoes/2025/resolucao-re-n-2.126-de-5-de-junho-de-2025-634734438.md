@@ -942,7 +942,7 @@ Vital Signs Circuito Respiratório Tubo com Filtro
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0069080259
 
-Vital Signs® Circuito Respiratório para anestesia Limb-O
+Vital Signs® Circuito Respiratório para anestesia Limb-O™
 
 25351.094936/2016-17 / 80102511603
 

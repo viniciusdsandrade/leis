@@ -223,7 +223,7 @@ Valor Aprovado: R$ 429.459,53
 
 Prazo de Captação: 14/07/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto prevê a realização de apresentações do espetáculo teatral "Lycalopex  Mistério na Floresta", oficinas práticas sobre teatro e educação ambiental, palestras sobre saberes ancestrais, mostras comunitárias com apresentações escolares e talentos locais, além da produção e distribuição gratuita de uma cartilha educativa com abordagem cultural, voltada à difusão da linguagem teatral como instrumento de sensibilização, expressão e mediação artística no ambiente escolar e comunitário
+Resumo do Projeto: O projeto prevê a realização de apresentações do espetáculo teatral "Lycalopex – Mistério na Floresta", oficinas práticas sobre teatro e educação ambiental, palestras sobre saberes ancestrais, mostras comunitárias com apresentações escolares e talentos locais, além da produção e distribuição gratuita de uma cartilha educativa com abordagem cultural, voltada à difusão da linguagem teatral como instrumento de sensibilização, expressão e mediação artística no ambiente escolar e comunitário
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 

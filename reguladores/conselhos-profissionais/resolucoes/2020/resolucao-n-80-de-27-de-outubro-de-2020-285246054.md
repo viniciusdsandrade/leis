@@ -27,9 +27,9 @@ CONSIDERANDO que a Resolução COFFITO nº 8, de 20 de fevereiro de 1978, embora
 
 **Art. 1º** Os documentos de identificação civil expressamente previstos na Lei nº 12.037, de 1º de outubro de 2009, e na Lei nº 5.553, de 6 de dezembro de 1968, ou em lei que venha a alterá-las ou substituí-las, quando a sua apresentação pelo Fisioterapeuta ou Terapeuta Ocupacional for imprescindível para a realização de quaisquer procedimentos administrativos, previstos em Resoluções do Conselho Federal de Fisioterapia Ocupacional ou do Conselho Regional de Fisioterapia e Terapia Ocupacional da 8ª Região, serão, sempre que possível, imediatamente devolvidos ao seu exibidor, após a extração dos dados necessários.
 
-1º Na hipótese de haver necessidade de o original do documento acompanhar qualquer pedido protocolizado administrativamente, será devolvido ao seu titular em prazo não superior a 5 (cinco) dias.
+§1º Na hipótese de haver necessidade de o original do documento acompanhar qualquer pedido protocolizado administrativamente, será devolvido ao seu titular em prazo não superior a 5 (cinco) dias.
 
-2º Para fins do disposto no caput deste artigo, são considerados documentos válidos para fins de identificação civil, dentre outros não especificados, os seguintes:
+§2º Para fins do disposto no caput deste artigo, são considerados documentos válidos para fins de identificação civil, dentre outros não especificados, os seguintes:
 
 I - carteira de identidade (RG);
 
@@ -57,7 +57,7 @@ XII - comprovante de naturalização; e
 
 XIII - outro documento público que permita a identificação do interessado.
 
-3º Os documentos de identificação civil a que se refere o 2º deste dispositivo, quando não disporem de foto e de assinatura de seu titular, deverão se fazer acompanhar de outro documento oficial, emitido por órgão da administração pública federal, estadual, municipal ou distrital, que contemple tais elementos.
+§3º Os documentos de identificação civil a que se refere o §2º deste dispositivo, quando não disporem de foto e de assinatura de seu titular, deverão se fazer acompanhar de outro documento oficial, emitido por órgão da administração pública federal, estadual, municipal ou distrital, que contemple tais elementos.
 
 **Art. 2º** A carteira de identidade profissional, o cartão de identificação profissional, o certificado de registro de empresa e a declaração de regularidade de funcionamento, quando exigida a sua apresentação para fins de baixa de registro de pessoa física ou de pessoa jurídica, serão cancelados mediante a aposição de carimbo e disponibilizada a sua devolução ao respectivo titular.
 

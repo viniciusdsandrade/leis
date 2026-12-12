@@ -543,9 +543,9 @@ A Capacitação Anual corresponderá a até 20 pontos (equivalente a 20% da nota
 
 Cálculo da Pontuação
 
- Cada hora de capacitação concluída valerá 0,35 (trinta e cinco centésimos) pontos, até o limite máximo de 20 (vinte) pontos no ano.
+• Cada hora de capacitação concluída valerá 0,35 (trinta e cinco centésimos) pontos, até o limite máximo de 20 (vinte) pontos no ano.
 
- Fórmula: Pontuação = (Horas comprovadas de capacitação x 0,35), limitado a 20 (vinte) pontos.
+• Fórmula: Pontuação = (Horas comprovadas de capacitação x 0,35), limitado a 20 (vinte) pontos.
 
 Observações Complementares
 

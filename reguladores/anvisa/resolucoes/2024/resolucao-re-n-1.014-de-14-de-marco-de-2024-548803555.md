@@ -1061,13 +1061,13 @@ Aparelho auditivo Phonak Audéo P-R
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-EnSite Precision Surface Electrode Kit
+EnSite Precision™ Surface Electrode Kit
 
 25351.508072/2022-65 / 10332349020
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0163360243
 
-EnSite X EP System Surface Electrode Kit
+EnSite™ X EP System Surface Electrode Kit
 
 25351.280510/2022-15 / 10332349019
 

@@ -102,7 +102,7 @@ Bluem Gel
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Sistema de Acesso Watchman TruSeal - Double Curve
+Sistema de Acesso Watchman™ TruSeal - Double Curve
 
 25351.574666/2020-01 / 10341350983
 

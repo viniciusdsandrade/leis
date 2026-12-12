@@ -149,7 +149,7 @@ Cidade: Maringá - PR;
 
 Prazo de Captação: 19/02/2024 à 31/03/2024
 
-222205 - DUO SANTORO - O compositor Ã© vivo!
+222205 - DUO SANTORO - O compositor é vivo!
 
 CINTIA PEREIRA PRODUCAO & CULTURA LTDA - EPP
 

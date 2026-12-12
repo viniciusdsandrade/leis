@@ -238,7 +238,7 @@ CAMPO DE MESA CIRÚRGICO ESTÉRIL IMPERMEAVEL MOUJAVE
 
 Cath-Care Indústria importação exportação e comércio de produtos para saúde ltda. / 27.055.841/0001-52
 
-LERNA Skin Protectant Prep Pad
+LERNA™ Skin Protectant Prep Pad
 
 25351.029869/2026-24 / 81626449018
 
@@ -718,7 +718,7 @@ Braquete Ortodôntico Mico One
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0164211268
 
-HIDIP MEIO MAC-CLED-BILE ESCULINA
+HIDIP™ MEIO MAC-CLED-BILE ESCULINA
 
 25351.008761/2026-06 / 81504790542
 
@@ -736,13 +736,13 @@ Cerâmica Vítrea Dentária Reforçada
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0170604268
 
-HIDIP MEIO ÁGAR PCA-MACCONKEY
+HIDIP™ MEIO ÁGAR PCA-MACCONKEY
 
 25351.008791/2026-12 / 81504790544
 
 80197 - IVD - Notificação de produto Classe I / 0044069260
 
-HIDIP MEIO ITU MAC-HICROME
+HIDIP™ MEIO ITU MAC-HICROME
 
 25351.008790/2026-60 / 81504790543
 

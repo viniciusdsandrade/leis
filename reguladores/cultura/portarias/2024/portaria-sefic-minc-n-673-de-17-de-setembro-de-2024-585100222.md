@@ -1039,7 +1039,7 @@ Resumo do Projeto: O projeto Percurso Instrumental tem como produto principal, a
 
 ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )
 
-247759 - Mostra AmazÃ´nia(s)
+247759 - Mostra Amazônia(s)
 
 INTRO PICTURES PRODUCOES CINEMATOGRAFICAS LTDA
 

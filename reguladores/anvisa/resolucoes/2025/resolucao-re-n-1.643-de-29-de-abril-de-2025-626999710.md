@@ -188,13 +188,13 @@ PONTA ULTRASONICA INSURG BONE SCRAPING
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Tubo traqueal RAE oral com manguito TaperGuard Olho de Murphy
+Tubo traqueal RAE oral com manguito TaperGuard™ Olho de Murphy
 
 25351.055088/2025-12 / 10349009047
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0496171259
 
-Tubo traqueal RAE nasal com manguito TaperGuard Olho de Murphy
+Tubo traqueal RAE nasal com manguito TaperGuard™ Olho de Murphy
 
 25351.055044/2025-84 / 10349009046
 
@@ -334,7 +334,7 @@ Lençol de borracha sem Látex
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-OptiCross 35 Cateter Ecográfico Periférico
+OptiCross™ 35 Cateter Ecográfico Periférico
 
 25351.052257/2025-54 / 10341359019
 
@@ -634,7 +634,7 @@ FuthroughTM Endovascular Needle System
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0507831250
 
-Futhrough Balloon Catheter
+Futhrough™ Balloon Catheter
 
 25351.056392/2025-79 / 81487669006
 

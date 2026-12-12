@@ -54,7 +54,7 @@ Sistema de implantes para reparo do tendão de Aquiles
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-RotarexS 10F
+Rotarex™S 10F
 
 25351.413728/2024-24 / 80689090259
 
@@ -74,7 +74,7 @@ Família de Reagente, Calibradores e Controles Access Toxo IgM II
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD OneFlow BCP-ALL T1
+BD OneFlow™ BCP-ALL T1
 
 25351.036926/2026-21 / 10033430914
 
@@ -86,7 +86,7 @@ BD OneFlow AML T4
 
 8433 - IVD - Registro de produto / 0201103265
 
-FAMÍLIA BD OneFlow AML
+FAMÍLIA BD OneFlow™ AML
 
 25351.036891/2026-21 / 10033430912
 
@@ -294,7 +294,7 @@ CEPTRE Âncora PLDLA+ß-TCP com sutura em UHMWPE com nós
 
 R3A MEDICAL INDUSTRIA E COMERCIO DE PRODUTOS HOSPITALARES LTDA / 14.697.578/0001-53
 
-SPINEW Disc System for Endoscopic Discectomy
+SPINEW™ Disc System for Endoscopic Discectomy
 
 25351.037769/2026-71 / 80989250039
 

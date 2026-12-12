@@ -29,9 +29,9 @@ O SUPERINTENDENTE DE PADRÕES OPERACIONAIS, no uso da atribuição que lhe confe
 
 **Art. 3º** O arquivo eletrônico deverá:
 
-I - estar no formato de planilha, extensão xlsx e conforme modelo disponibilizado em formato editável no sítio da ANAC na rede mundial de computadores, no endereço eletrônico https://www.gov.br/anac/pt-br/assuntos/regulados/empresas-aereas/modelos-e-formularios; e
+I - estar no formato de planilha, extensão “xlsx” e conforme modelo disponibilizado em formato editável no sítio da ANAC na rede mundial de computadores, no endereço eletrônico https://www.gov.br/anac/pt-br/assuntos/regulados/empresas-aereas/modelos-e-formularios; e
 
-II - receber a nomeação SGSOAAAAMMEEE.xlsx, onde:
+II - receber a nomeação “SGSOAAAAMMEEE.xlsx”, onde:
 
 a) AAAA representa os 4 (quatro) dígitos do ano;
 

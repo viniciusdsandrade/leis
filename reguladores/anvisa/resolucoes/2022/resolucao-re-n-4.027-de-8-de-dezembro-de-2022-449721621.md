@@ -471,7 +471,7 @@ LENTE INTRAOCULAR MULTIFOCAL ACRÍLICA TECNIS TORIC 1-PIECE
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 4977711224
 
-LENTES INTRAOCULARES com SMARTLOAD Delivery Technology
+LENTES INTRAOCULARES com SMARTLOAD™ Delivery Technology
 
 25351.738910/2019-28 / 80147060186
 
@@ -549,7 +549,7 @@ CANETA PARA FACOEMULSIFICAÇÃO ELLIPS PHACO
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 4977685221
 
-VERITAS VISION SYSTEM
+VERITAS™ VISION SYSTEM
 
 25351.233647/2021-08 / 80147060188
 
@@ -653,7 +653,7 @@ Instrumentos Cirúrgicos Não Articulados Não Cortantes Impla
 
 Medela Brasil Produtos Médicos Ltda / 23.371.106/0001-05
 
-Harmony
+Harmony™
 
 25351.802230/2018-94 / 81480160000
 
@@ -683,7 +683,7 @@ curativos flexíveis missner
 
 NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA / 82.277.955/0001-55
 
-NovoPen Echo
+NovoPen Echo™
 
 25351.544245/2011-74 / 80151210022
 

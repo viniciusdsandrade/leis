@@ -23,7 +23,7 @@ O Gerente-Geral Substituto de Medicamentos e ProdutosBiológicos no uso das atri
 
 **Art. 2º** Mais informações devem ser consultadas no site daAnvisa - www.anvisa.gov.br;
 
-Art. 3Âº Esta Resolução entra em vigor na data de suapublicação.
+Art. 3º Esta Resolução entra em vigor na data de suapublicação.
 
 VARLEY DIAS SOUSA
 

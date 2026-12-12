@@ -37,7 +37,7 @@ Diretor-Geral
 
 ## ANEXO I
 
- Meta Global 1: Fiscalizar e acompanhar a execução das atividades integrantes da indústria do petróleo, do gás natural e dos biocombustíveis.
+• Meta Global 1: Fiscalizar e acompanhar a execução das atividades integrantes da indústria do petróleo, do gás natural e dos biocombustíveis.
 
 Fórmula do Indicador: Média de (número de ações de fiscalização das UORGs/ meta de ações de fiscalização das UORGs) x 100%
 
@@ -45,7 +45,7 @@ Fórmula do Indicador: Média de (número de ações de fiscalização das UORGs
 
 Meta Intermediária: Fiscalizar o abastecimento nacional de combustíveis.
 
- Meta Global 2: Atender aos pedidos de informações da sociedade, do mercado e de outros órgãos públicos, e demais demandas externas à ANP.
+• Meta Global 2: Atender aos pedidos de informações da sociedade, do mercado e de outros órgãos públicos, e demais demandas externas à ANP.
 
 Fórmula do Indicador: (Manifestações respondidas pela Central de Atendimentos da Ouvidoria no ato do atendimento/ total de manifestações recebidas) x 100%
 

@@ -326,7 +326,7 @@ SISTEMA DE PROGRAMAÇÃO LATITUDE
 
 80217 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração de software (novas indicações e funcionalidades) / 0097830259
 
-Captivator EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400187/2016-01 / 10341350898
 
@@ -774,7 +774,7 @@ SISTEMA DE PLACA GANCHO 3,5MM PARA OLÉCREANO SYNTHES
 
 80164 - MATERIAL ORTOPEDIA- Revalidação de registro de sistema de material implantável em ortopedia / 1613344244
 
-HARMONIC 700
+HARMONIC™ 700
 
 25351.436993/2024-81 / 80145901972
 

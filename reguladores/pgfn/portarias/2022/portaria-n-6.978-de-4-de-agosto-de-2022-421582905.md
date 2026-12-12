@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 PORTARIA Nº 6.978, DE 4 DE AGOSTO DE 2022
 
-O PROCURADOR-GERAL DA FAZENDA NACIONAL, no uso das atribuições que lhe conferem o art. 10, inciso V, alínea b, do Decreto-Lei nº 147, de 3 de fevereiro de 1967, o art. 1º, inciso VIII, alínea d, do Regimento Interno da Procuradoria-Geral da Fazenda Nacional, aprovado pela Portaria MF nº 36, de 24 de janeiro de 2014, do então Ministro de Estado da Fazenda, atual Ministro da Economia, o Decreto nº 11.152, de 27 de julho de 2022, bem como os artigos 18, § 3º, e 57 do Decreto nº 2.594, de 15 de maio de 1998, resolve:
+O PROCURADOR-GERAL DA FAZENDA NACIONAL, no uso das atribuições que lhe conferem o art. 10, inciso V, alínea “b”, do Decreto-Lei nº 147, de 3 de fevereiro de 1967, o art. 1º, inciso VIII, alínea “d”, do Regimento Interno da Procuradoria-Geral da Fazenda Nacional, aprovado pela Portaria MF nº 36, de 24 de janeiro de 2014, do então Ministro de Estado da Fazenda, atual Ministro da Economia, o Decreto nº 11.152, de 27 de julho de 2022, bem como os artigos 18, § 3º, e 57 do Decreto nº 2.594, de 15 de maio de 1998, resolve:
 
 DELEGAR Competência ao Presidente da empresa pública federal BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES, para, na qualidade de gestor do Fundo Nacional de Desestatização, alienar a participação acionária da União na Autoridade Portuária de Santos S.A. - SPA, depositada no Programa Nacional de Desestatização, nos termos do Decreto nº 11.152, de 27 de julho de 2022.
 

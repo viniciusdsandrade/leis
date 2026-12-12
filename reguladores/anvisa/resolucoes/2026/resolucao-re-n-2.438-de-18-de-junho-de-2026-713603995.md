@@ -800,7 +800,7 @@ SISTEMA PARA QUADRIL DE REVISÃO ECOFIT
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-HIDIP MEIO ITU MAC-HICROME
+HIDIP™ MEIO ITU MAC-HICROME
 
 25351.008790/2026-60 / 81504790543
 
@@ -896,7 +896,7 @@ N LATEX BETA2-MICROGLOBULINA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
@@ -908,7 +908,7 @@ Enxerto aórtico valvado Masters Series com tecnologia de enxerto HemashieldTM
 
 8032 - MATERIAL - Revalidação de Registro de Família / 0543459268
 
-OPTIS Mobile Next
+OPTIS™ Mobile Next
 
 25351.527035/2022-56 / 10332340482
 
@@ -960,7 +960,7 @@ PARAFUSOS
 
 80251 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências e/ou precauções / 1638445257
 
-ORTHOLOC 3DI - SISTEMA ANKLE FUSION
+ORTHOLOC™ 3DI - SISTEMA ANKLE FUSION
 
 25351.419187/2021-03 / 80005430643
 
@@ -984,7 +984,7 @@ RESTORATION MODULAR REVISÃO DE QUADRIL NÃO CIMENTADA
 
 80251 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências e/ou precauções / 1631656252
 
-ORTHOLOC  3Di - SISTEMA ANKLE FRACTURE
+ORTHOLOC ™ 3Di - SISTEMA ANKLE FRACTURE
 
 25351.419298/2021-10 / 80005430649
 

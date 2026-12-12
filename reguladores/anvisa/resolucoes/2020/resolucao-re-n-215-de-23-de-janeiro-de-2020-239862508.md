@@ -345,7 +345,7 @@ HIV 1/2
 
 ECOMED COMERCIO DE PRODUTOS MEDICOS LTDA / 29.992.682/0001-48
 
-Cânula de biópsia full core BioPince Ultra
+Cânula de biópsia full core BioPince™ Ultra
 
 25351.475227/2019-74 / 10337850133
 
@@ -975,7 +975,7 @@ Aparelho Auditivo D Moxi
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sensor Enabled Ablation Connection Cable
+Sensor Enabled™ Ablation Connection Cable
 
 25351.738850/2019-43 / 10332340456
 

@@ -182,7 +182,7 @@ HINDENBURGO CHATEAUBRIAND PEREIRA DINIZ FILHO
 | Resende | 2 |  |
 | São Gonçalo/Itaboraí/Magé | 4 |  |
 | São João de Meriti/Nova Iguaçu/Duque de Caxias | 6 |  |
-| São Pedro D Aldeia | 2 |  |
+| São Pedro D’ Aldeia | 2 |  |
 | Volta Redonda/Barra do Piraí | 4 | 89 |
 | RIO GRANDE DO NORTE |  |  |
 | Natal/Ceará Mirim/Caicó | 14 |  |
@@ -381,7 +381,7 @@ HINDENBURGO CHATEAUBRIAND PEREIRA DINIZ FILHO
 | Resende | 2 |  |
 | São Gonçalo/Itaboraí/Magé | 4 |  |
 | São João de Meriti/Nova Iguaçu/Duque de Caxias | 6 |  |
-| São Pedro D Aldeia | 2 |  |
+| São Pedro D’ Aldeia | 2 |  |
 | Volta Redonda/Barra do Piraí | 4 | 89 |
 | RIO GRANDE DO NORTE |  |  |
 | Natal/Ceará Mirim/Caicó | 14 |  |

@@ -140,19 +140,19 @@ CENTRIFUGA DIGITAL PARA ANÁLISE
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Vercise GEVIA  - Sistema de Estimulação Cerebral Profunda
+Vercise GEVIA ™ - Sistema de Estimulação Cerebral Profunda
 
 25351.571952/2017-19 / 10341350931
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0505097265
 
-Precision Montage MRI
+Precision Montage™ MRI
 
 25351.030152/2017-01 / 10341350915
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0505331268
 
-Precision Novi
+Precision Novi™
 
 25351.177763/2016-64 / 10341350869
 
@@ -584,7 +584,7 @@ PRG Barrier Coat
 
 STRYKER DO BRASIL LTDA / 02.966.317/0001-02
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA HALLUX
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA HALLUX
 
 25351.801431/2021-70 / 80005430709
 

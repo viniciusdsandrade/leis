@@ -66,7 +66,7 @@ CATETER DE ABLAÇÃO BLAZER
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 0243643268
 
-Captivator EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400194/2016-08 / 10341350899
 

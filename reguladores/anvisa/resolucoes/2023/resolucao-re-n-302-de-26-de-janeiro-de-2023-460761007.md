@@ -93,7 +93,7 @@ INSTRUMENTAIS CIRÚRGICOS COM CONEXÃO PARA ENDOSCOPIA SHENDA
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-Site~Rite 8
+Site~Rite™ 8
 
 25351.143001/2022-11 / 80689099019
 
@@ -469,7 +469,7 @@ Família OR1
 
 KOVALENT DO BRASIL LTDA / 04.842.199/0001-56
 
-Food Detective
+Food Detective™
 
 25351.516444/2009-43 / 80115310141
 
@@ -479,7 +479,7 @@ Food Detective
 
 KTRFIOS IMPORTACAO E EXPORTACAO LTDA / 07.428.876/0003-44
 
-Criossonda IceCure
+Criossonda IceCure™
 
 25351.105617/2022-85 / 82155249001
 
@@ -1019,7 +1019,7 @@ Unidade de força de teto
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0030147239
 
-Cama Hospitalar Centuris Pro
+Cama Hospitalar Centuris™ Pro
 
 25351.311338/2019-53 / 80102512279
 

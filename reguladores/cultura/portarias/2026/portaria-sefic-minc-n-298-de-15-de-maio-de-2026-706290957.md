@@ -512,7 +512,7 @@ Resumo do Projeto: O projeto "Resenha de Casa: Do Quintal ao Palco" contempla a 
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-263097 - Feira de MÃºsica Independente de Paraty - Feira MIP 2026
+263097 - Feira de Música Independente de Paraty - Feira MIP 2026
 
 ZENITHA PRODUCOES ARTISTICAS E CULTURAIS LTDA
 

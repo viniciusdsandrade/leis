@@ -85,7 +85,7 @@ BD VACUTAINER PUSH BUTTON BLOOD COLLECTION SETS
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1381552234
 
-BD OneFlow Setup Beads
+BD OneFlow™ Setup Beads
 
 25351.619704/2022-15 / 10033430858
 
@@ -707,7 +707,7 @@ Instrumentais para o Sistema CLAW II
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1371724237
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA MIDFOOT/FLATFOOT
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA MIDFOOT/FLATFOOT
 
 25351.802115/2021-15 / 80005430712
 
@@ -835,7 +835,7 @@ OneCath Hydrophilic Intermittent Urinary Catheter (Sachet)
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Allplex Genital Ulcer Assay
+Allplex™ Genital Ulcer Assay
 
 25351.580420/2018-45 / 80102512183
 

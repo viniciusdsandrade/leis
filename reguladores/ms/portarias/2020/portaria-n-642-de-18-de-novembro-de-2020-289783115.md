@@ -63,7 +63,7 @@ V - pronunciar-se acerca de eventual justificativa/defesa de cunho técnico rela
 
 VI - verificar a arrecadação dos valores recolhidos por meio da Guia de Recolhimento da União - GRU, e, na hipótese de quitação do débito objeto de cobrança, emitir Parecer de Aprovação com Impropriedade, com vistas ao arquivamento do procedimento;
 
-VII - elaborar parecer conclusivo opinando pela aprovação, aprovação com ressalvas ou não aprovação, devidamente submetido à SEMS/UF, ao DGIP e SE com encaminhamento ao Senhor Ministro de Estado da Saúde, nos termos do Inciso II, 10 do Artigo 10 do Decreto nº 6.170, de 25 de julho de 2007;
+VII - elaborar parecer conclusivo opinando pela aprovação, aprovação com ressalvas ou não aprovação, devidamente submetido à SEMS/UF, ao DGIP e SE com encaminhamento ao Senhor Ministro de Estado da Saúde, nos termos do Inciso II, §10 do Artigo 10 do Decreto nº 6.170, de 25 de julho de 2007;
 
 VIII - revisar os pareceres emitidos pelas Superintendências Estaduais do Ministério da Saúde - SEMS, que se mostrarem necessários;
 

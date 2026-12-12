@@ -363,13 +363,13 @@ ANGIOJET SOLENT DISTA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0830355251
 
-ANGIOJET AVX
+ANGIOJET™ AVX™
 
 25351.119925/2016-19 / 10341350867
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0833635255
 
-AngioJet ZelanteDVT
+AngioJet™ ZelanteDVT™
 
 25351.047929/2016-18 / 10341350860
 
@@ -709,13 +709,13 @@ Agulha de Aspiração por Ultrassom Endoscópico Adapt
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0865959251
 
-ProTrap Luma coletor de pólipos e bandeja de amostra
+ProTrap Luma™ coletor de pólipos e bandeja de amostra
 
 25351.410684/2024-81 / 81245760006
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0891252258
 
-Dispositivo de Clipagem com tração elástica SureTrac
+Dispositivo de Clipagem com tração elástica SureTrac™
 
 25351.687199/2023-12 / 81245769006
 
@@ -1707,7 +1707,7 @@ Conjunto de Válvula de Transferência de Múltiplos Fluidos
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Válvula Cardíaca Mecânica Masters Series Rotável Aórtica
+Válvula Cardíaca Mecânica Masters Series™ Rotável Aórtica
 
 25351.188216/2008-02 / 10332340230
 
@@ -1793,7 +1793,7 @@ Kit INstrumental Gamma3 Estéril
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0912098252
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA ANKLE
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA ANKLE
 
 25351.169014/2021-21 / 80005430721
 

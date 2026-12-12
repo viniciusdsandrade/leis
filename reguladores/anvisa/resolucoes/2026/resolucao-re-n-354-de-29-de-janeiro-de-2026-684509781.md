@@ -314,13 +314,13 @@ SISTEMA DE BALÃO INTRAGÁSTRICO BIB
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0055549268
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1653490250
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
@@ -972,7 +972,7 @@ Conjunto de Infusão Subcutânea Cleo
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1604972254
 
-Extensão CADD com conector NRFit
+Extensão CADD com conector NRFit™
 
 25351.297778/2020-24 / 80228990184
 
@@ -1112,7 +1112,7 @@ VICRYL\* PLUS
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0056929269
 
-VICRYL
+VICRYL™
 
 25351.613088/2022-99 / 81245800019
 

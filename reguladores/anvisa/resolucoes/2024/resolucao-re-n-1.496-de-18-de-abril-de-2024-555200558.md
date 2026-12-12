@@ -257,7 +257,7 @@ Audiometro Diagnóstico
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0311538240
 
-Audiômetro e Analisador de Aparelhos auditivos Callisto  II
+Audiômetro e Analisador de Aparelhos auditivos Callisto ™ II
 
 25351.639747/2021-36 / 10356029018
 
@@ -449,19 +449,19 @@ KIT CÂNULA PARA OSTEOPLASTIA - HCS
 
 HEMOCAT COMERCIO E IMPORTACAO LTDA / 02.993.016/0001-78
 
-CATETER XCELA PICC HÍBRIDO COM TECNOLOGIA DE VÁLVULA PASV
+CATETER XCELA™ PICC HÍBRIDO COM TECNOLOGIA DE VÁLVULA PASV™
 
 25351.540261/2014-97 / 80208360053
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0472656244
 
-Cateter BioFlo MidLine Com Tecnologia Endexo - Kit MST-45
+Cateter BioFlo MidLine Com Tecnologia Endexo™ - Kit MST-45
 
 25351.119680/2018-12 / 80208360063
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0472661248
 
-Cateter BioFlo MidLine Com Tecnologia Endexo - Kit MST-45
+Cateter BioFlo MidLine Com Tecnologia Endexo™ - Kit MST-45
 
 25351.119677/2018-07 / 80208360062
 
@@ -473,19 +473,19 @@ CATETER XCELA PICC COM TECNOLOGIA DE VÁLVULA PASV
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0472657241
 
-CATETER BIOFLO PICC COM TECNOLOGIA DE VÁLVULA ENDEXO E PASV
+CATETER BIOFLO™ PICC COM TECNOLOGIA DE VÁLVULA ENDEXO™ E PASV™
 
 25351.491911/2014-34 / 80208360052
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0472837249
 
-CATETER BIOFLO PICC COM TECNOLOGIA DE VÁLVULA ENDEXO E PASV - DUPLO LUMEN
+CATETER BIOFLO™ PICC COM TECNOLOGIA DE VÁLVULA ENDEXO™ E PASV™ - DUPLO LUMEN
 
 25351.149868/2015-71 / 80208360057
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0472658247
 
-PICC DE INJECÇÃO MECÂNICA XCELA
+PICC DE INJECÇÃO MECÂNICA XCELA™
 
 25351.218710/2009-61 / 80208360031
 
@@ -913,7 +913,7 @@ Videoendoscópio Gastroscópio Inferior PENTAX Medical
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-Watch-PAT300
+Watch-PAT™300
 
 25351.440773/2021-17 / 10178019039
 
@@ -1103,7 +1103,7 @@ EDTA TRISSÓDICO GEL
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-SISTEMA DE CAMA BARIÁTRICA COMPELLA
+SISTEMA DE CAMA BARIÁTRICA COMPELLA™
 
 25351.185412/2017-76 / 80102511782
 

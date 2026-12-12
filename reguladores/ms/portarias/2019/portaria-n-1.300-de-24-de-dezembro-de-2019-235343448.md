@@ -253,7 +253,7 @@ Município/UF: Porto Alegre/RS
 
 Valor solicitado: R$ 334.553,32 (trezentos e trinta e quatro mil, quinhentos e cinquenta e três reais e trinta e dois centavos).
 
-Extrato do projeto (resumo): Inferir a rede regulatória de tumores pediátricos (meduloblastoma, glioblastoma e rabdomiossarcoma) baseado em dados transcricionais disponíveis em bases de dados públicas como o banco GEO do NCBI (Gene Expression Omnibus - National Center of Biotechnology Information) e o banco ArrayExpress do EMBL-EBI (Europes Flagship Laboratory for the life sciences - European Bioinformatics Institute). Uma vez essa rede regulatória inferida, conduziremos a análise de reguladores mestres (MRs), de modo a identificar os fatores de transcrição enriquecidos para cada um dos tumores pediátricos, isto é, identificar os MRs responsáveis pelo fenótipo oncogênico de cada um dos tumores pediátricos (meduloblastoma, glioblastoma, rabdomiossarcoma e outros).
+Extrato do projeto (resumo): Inferir a rede regulatória de tumores pediátricos (meduloblastoma, glioblastoma e rabdomiossarcoma) baseado em dados transcricionais disponíveis em bases de dados públicas como o banco GEO do NCBI (Gene Expression Omnibus - National Center of Biotechnology Information) e o banco ArrayExpress do EMBL-EBI (Europe’s Flagship Laboratory for the life sciences - European Bioinformatics Institute). Uma vez essa rede regulatória inferida, conduziremos a análise de reguladores mestres (MRs), de modo a identificar os fatores de transcrição enriquecidos para cada um dos tumores pediátricos, isto é, identificar os MRs responsáveis pelo fenótipo oncogênico de cada um dos tumores pediátricos (meduloblastoma, glioblastoma, rabdomiossarcoma e outros).
 
 XVII - NUP: 25000.012347/2019-44
 

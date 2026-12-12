@@ -129,7 +129,7 @@ Projeto: Diagnostico Arqueológico - Rua Monte caseiros 1105 - Petrópolis (RJ)
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município de Petrópolis, estado do Rio de Janeiro
 

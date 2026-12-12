@@ -100,7 +100,7 @@ UV-HEROES
 
 AQUINOSITE COMERCIO E SERVICOS LTDA-ME / 12.259.723/0001-99
 
-Nose Clips with Foam Pads Vitalograph
+Nose Clips with Foam Pads™ Vitalograph
 
 25351.125642/2026-17 / 82531170005
 
@@ -178,7 +178,7 @@ FAMÍLIA WASPLAB®
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-Família ichroma Microalbumin
+Família ichroma™ Microalbumin
 
 25351.118654/2026-87 / 10350840499
 

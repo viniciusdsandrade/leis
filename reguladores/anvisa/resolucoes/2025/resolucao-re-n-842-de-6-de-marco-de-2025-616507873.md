@@ -176,7 +176,7 @@ Chemoset Universal
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0269681256
 
-Chemoset Universal RondelO Conector Neutro Bolus
+Chemoset Universal RondelO™ Conector Neutro Bolus
 
 25351.029159/2025-13 / 80299889067
 
@@ -200,13 +200,13 @@ Chemoset Linha Auxiliar Livre de DEHP
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0269676252
 
-Chemoset Universal RondelO Conector Neutro
+Chemoset Universal RondelO™ Conector Neutro
 
 25351.029154/2025-91 / 80299889063
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0269674250
 
-Chemoset Universal RondelO
+Chemoset Universal RondelO™
 
 25351.029152/2025-00 / 80299889061
 
@@ -230,7 +230,7 @@ Chemoset Linha Auxiliar com Filtro 0,2um, Livre de PVC/DEHP
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0269624252
 
-Chemoset Universal RondelO Bolus
+Chemoset Universal RondelO™ Bolus
 
 25351.029153/2025-46 / 80299889062
 

@@ -299,29 +299,29 @@ Dados da Avaliação:
 
 ## ANEXO II — DOCUMENTAÇÃO PARA REGISTRO CONTÁBIL
 
- Memorial Descritivo
+• Memorial Descritivo
 
- Laudo de Avaliação
+• Laudo de Avaliação
 
- Demonstrativo de lançamento
+• Demonstrativo de lançamento
 
- Nota de Empenho
+• Nota de Empenho
 
- Ordem Bancária
+• Ordem Bancária
 
- Matrícula ou Registro do Cartório de Registro de Imóveis
+• Matrícula ou Registro do Cartório de Registro de Imóveis
 
- Portaria de criação do projeto de assentamento
+• Portaria de criação do projeto de assentamento
 
- Planilha de Preços Referenciais de terras (PPR) ou referencial alternativo
+• Planilha de Preços Referenciais de terras (PPR) ou referencial alternativo
 
 ## ANEXO III — DOCUMENTAÇÃO NECESSÁRIA AO REGISTRO CONTÁBIL DAS GLEBAS PÚBLICAS FEDERAIS CERTIFICADAS NO SPIUNET
 
- Memorial descritivo ou identificação da certificação
+• Memorial descritivo ou identificação da certificação
 
- Matrícula ou Registro do Cartório de Registro de Imóveis
+• Matrícula ou Registro do Cartório de Registro de Imóveis
 
- Planilha de Preços Referenciais de terras (PPR) ou referencial alternativo
+• Planilha de Preços Referenciais de terras (PPR) ou referencial alternativo
 
 ## ANEXO IV — ESTIMATIVA DO VTN ATUALIZADO
 

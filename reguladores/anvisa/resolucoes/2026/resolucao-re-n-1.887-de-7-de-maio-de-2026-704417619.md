@@ -294,7 +294,7 @@ Injection Gold Probe - Cateter para Eletro-Hemostasia Bipolar
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0364069261
 
-GOLD PROBE
+GOLD PROBE™
 
 25351.048317/2004-18 / 10341350350
 
@@ -754,7 +754,7 @@ Cadeira de Exames Ginecológicos Graciella
 
 MANDALA BRASIL IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTO MÉDICO HOSPITALAR LTDA / 09.117.476/0001-81
 
-L.u.m.i.s.
+L.u.m.i.s.™
 
 25351.468471/2017-19 / 80686360197
 
@@ -772,13 +772,13 @@ Ureterorrenoscópio de Vídeo Flexível Reutilizável
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0361486260
 
-U.L.I.S
+U.L.I.S™
 
 25351.445833/2017-05 / 80686360171
 
 80261 - MATERIAL ORTOPEDIA - Alteração de registro - Implementação imediata - Razão social de empresa estrangeira fabricante legal ou unidade fabril / 0431638268
 
-L.u.m.i.s.
+L.u.m.i.s.™
 
 25351.468471/2017-19 / 80686360197
 
@@ -1114,7 +1114,7 @@ Solventum Fio em Níquel Titânio para Ortodontia
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 

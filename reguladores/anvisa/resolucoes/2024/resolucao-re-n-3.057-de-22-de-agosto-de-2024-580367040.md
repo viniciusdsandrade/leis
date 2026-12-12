@@ -1029,7 +1029,7 @@ Prelude Roadster Bainha Guia
 
 MOLNLYCKE HEALTH CARE VENDA DE PRODUTOS MEDICOS LTDA / 12.600.168/0001-17
 
-Molnlycke Tortoise - Sistema de Posicionamento
+Molnlycke Tortoise™ - Sistema de Posicionamento
 
 25351.323927/2017-97 / 80733280002
 
@@ -1239,7 +1239,7 @@ Renasys Go Terapia de Pressão Negativa para Feridas - Portátil
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-OPTIS Mobile Next
+OPTIS™ Mobile Next
 
 25351.527035/2022-56 / 10332340482
 
@@ -1403,7 +1403,7 @@ Grampeador Linear Cortante Endóscopico Articulado Motorizado Descartável e Rec
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0913175242
 
-Cânula Arterial PureFlex
+Cânula Arterial PureFlex™
 
 25351.368337/2021-03 / 80102512899
 

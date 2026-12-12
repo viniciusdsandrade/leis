@@ -737,13 +737,13 @@ APLICADOR ENDOSCOPICO DE MULTIPLOS CLIPS
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0002-84
 
-VICRYL Rapid
+VICRYL™ Rapid
 
 25351.613090/2022-68 / 81245800020
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 1281656259
 
-VICRYL
+VICRYL™
 
 25351.613088/2022-99 / 81245800019
 
@@ -1193,7 +1193,7 @@ Válvula Cardíaca Mecânica Masters Series Rotável Mitral
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 1306105251
 
-Válvula Cardíaca Mecânica Masters Series Rotável Aórtica
+Válvula Cardíaca Mecânica Masters Series™ Rotável Aórtica
 
 25351.188216/2008-02 / 10332340230
 
@@ -1497,7 +1497,7 @@ Campos Cirúrgicos Plásticos
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0790672251
 
-Vital Signs® Circuito Respiratório com Filtro Limb-O
+Vital Signs® Circuito Respiratório com Filtro Limb-O™
 
 25351.159738/2016-69 / 80102511632
 

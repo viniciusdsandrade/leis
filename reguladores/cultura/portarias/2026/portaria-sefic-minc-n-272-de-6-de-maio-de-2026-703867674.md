@@ -1030,7 +1030,7 @@ Valor Aprovado: R$ 89.100,00
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto Bloquinho do Tote Barreto Kids consiste na realização de um espetáculo musical infantil gratuito em formato de trio elétrico, no município de Tenente Ananias/RN, voltado a crianças de 02 a 12 anos e suas famílias. A proposta inclui apresentação artística interativa com repertório infantil e personagens lúdicos, com estimativa de público de 3.000 pessoas, promovendo acesso à cultura, lazer e inclusão social.
+Resumo do Projeto: O projeto ‘Bloquinho do Tote Barreto Kids’ consiste na realização de um espetáculo musical infantil gratuito em formato de trio elétrico, no município de Tenente Ananias/RN, voltado a crianças de 02 a 12 anos e suas famílias. A proposta inclui apresentação artística interativa com repertório infantil e personagens lúdicos, com estimativa de público de 3.000 pessoas, promovendo acesso à cultura, lazer e inclusão social.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1534,7 +1534,7 @@ Valor Aprovado: R$ 1.493.387,50
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: O objetivo do projetoCarolina Maria de Jesus:Do Cinema à Exposição - Uma Experiência de Memória, Escrita e Resistência é realizar uma exposição do cenário e figurino do filme, que retrata a vida cotidiana da escritora, além de contar com com 10 obras comissionadas.
+Resumo do Projeto: O objetivo do projeto‘’Carolina Maria de Jesus:Do Cinema à Exposição - Uma Experiência de Memória, Escrita e Resistência’’ é realizar uma exposição do cenário e figurino do filme, que retrata a vida cotidiana da escritora, além de contar com com 10 obras comissionadas.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
@@ -1948,7 +1948,7 @@ Valor Aprovado: R$ 239.901,75
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: Neste livro, O Rios de Sangues, nos debruçaremos sobre temas que exigem de nós não apenas leitura, mas também uma imersão. Cada capítulo foi pensado para provocar, questionar e, acima de tudo, inspirar. Questiona o mau uso que algumas linhas religiosas fazem da palavra de deus, usando para enriquecer indevidamente.Quero que você, leitor, se sinta parte dessa conversa como se estivéssemos sentados em uma mesa de café, conversando sobre a vida, os desafios e as vitórias.À medida que folheamos as páginas, refletiremos sobre a importância de saber quem somos e qual o nosso papel neste mundo tão cheio de distrações e desvio de propósitos. O Brasil, nossa nação, se encontra em um momento crucial; e você, assim como eu, temos um papel a desempenhar nessa história.Prepare-se para uma leitura que irá cutucar suas certezas, trazer à tona questionamentos há muito esquecidos e talvez desafiar algumas de suas crenças mais arraigadas. É em momentos assim que crescemos  quando somos desafiados. Sinta-se à vontade para parar, refletir e, quem sabe, anotar algumas ideias. Espero que, ao final desta experiência, você saia inspirado e renovado, pronto para agir. Cada um de nós é uma peça fundamental neste grande quebra-cabeça da vida.
+Resumo do Projeto: Neste livro, O Rios de Sangues, nos debruçaremos sobre temas que exigem de nós não apenas leitura, mas também uma imersão. Cada capítulo foi pensado para provocar, questionar e, acima de tudo, inspirar. Questiona o mau uso que algumas linhas religiosas fazem da palavra de deus, usando para enriquecer indevidamente.Quero que você, leitor, se sinta parte dessa conversa como se estivéssemos sentados em uma mesa de café, conversando sobre a vida, os desafios e as vitórias.À medida que folheamos as páginas, refletiremos sobre a importância de saber quem somos e qual o nosso papel neste mundo tão cheio de distrações e desvio de propósitos. O Brasil, nossa nação, se encontra em um momento crucial; e você, assim como eu, temos um papel a desempenhar nessa história.Prepare-se para uma leitura que irá cutucar suas certezas, trazer à tona questionamentos há muito esquecidos e talvez desafiar algumas de suas crenças mais arraigadas. É em momentos assim que crescemos — quando somos desafiados. Sinta-se à vontade para parar, refletir e, quem sabe, anotar algumas ideias. Espero que, ao final desta experiência, você saia inspirado e renovado, pronto para agir. Cada um de nós é uma peça fundamental neste grande quebra-cabeça da vida.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2128,7 +2128,7 @@ Valor Aprovado: R$ 123.337,50
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto consiste na edição , publicação e lançamento da obra literária de ficção intitulada "DurockCity" , de autoria de Kalebe Vargas. Trata-se de uma narrativa de ficção especulativa e distopia rural ambientada no interior do Rio Grande do Sul, valorizando o sotaque regional e a identidade cultural sulista. A proposta prevê uma tiragem de 1.000 exemplares físicos, além de versão em e-book acessível e audiolivro. O projeto promove a democratização do acesso e o fomento à leitura por meio de 10 oficinas de escrita criativa e 10 palestras em escolas da rede pública, utilizando a trajetória do autor  egresso do sistema público  como ferramenta de incentivo ao protagonismo jovem.
+Resumo do Projeto: O projeto consiste na edição , publicação e lançamento da obra literária de ficção intitulada "DurockCity" , de autoria de Kalebe Vargas. Trata-se de uma narrativa de ficção especulativa e distopia rural ambientada no interior do Rio Grande do Sul, valorizando o sotaque regional e a identidade cultural sulista. A proposta prevê uma tiragem de 1.000 exemplares físicos, além de versão em e-book acessível e audiolivro. O projeto promove a democratização do acesso e o fomento à leitura por meio de 10 oficinas de escrita criativa e 10 palestras em escolas da rede pública, utilizando a trajetória do autor — egresso do sistema público — como ferramenta de incentivo ao protagonismo jovem.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2182,7 +2182,7 @@ Valor Aprovado: R$ 153.311,40
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: Produção e circulação do livro artístico "PERSONA  Os Mascarados", integrado a experiências culturais como exposição, leitura performática e encontros com o público. A proposta promove acesso gratuito à cultura e reflexão sobre identidade e emoções. Contempla edição, impressão, versão digital e distribuição em escolas e espaços culturais.
+Resumo do Projeto: Produção e circulação do livro artístico "PERSONA — Os Mascarados", integrado a experiências culturais como exposição, leitura performática e encontros com o público. A proposta promove acesso gratuito à cultura e reflexão sobre identidade e emoções. Contempla edição, impressão, versão digital e distribuição em escolas e espaços culturais.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2434,7 +2434,7 @@ Valor Aprovado: R$ 1.162.903,50
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: Projeto de circulação do espetáculo musical Mesmo Caminho, do Avesso + Tributo a Belchior, do artista Fabio Allex, com 8 apresentações gratuitas em São Luís/MA, Fortaleza/CE, Sobral/CE, Belém/PA, Brasília/DF, São Paulo/SP, Rio de Janeiro/RJ e Porto Alegre/RS. Prevê registro audiovisual de uma apresentação em São Luís/MA e disponibilização gratuita na internet. Inclui medidas de acessibilidade e ações de comunicação acessível.
+Resumo do Projeto: Projeto de circulação do espetáculo musical ‘Mesmo Caminho, do Avesso + Tributo a Belchior’, do artista Fabio Allex, com 8 apresentações gratuitas em São Luís/MA, Fortaleza/CE, Sobral/CE, Belém/PA, Brasília/DF, São Paulo/SP, Rio de Janeiro/RJ e Porto Alegre/RS. Prevê registro audiovisual de uma apresentação em São Luís/MA e disponibilização gratuita na internet. Inclui medidas de acessibilidade e ações de comunicação acessível.
 
 ÁREA: 3 Música (Artigo 26 , § 1º )
 
@@ -2578,4 +2578,4 @@ Valor Aprovado: R$ 386.055,45
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: A proposta consiste na criação, produção e distribuição gratuita de uma revista em quadrinhos comemorativa aos 20 anos do Prêmio LOréal-UNESCO-Associação Brasileira de Ciência "Para Mulheres na Ciência". Por meio de uma narrativa visual ágil e acessível, a obra adaptará, na linguagem quadrinística, a trajetória de cientistas laureadas, destacando suas descobertas em áreas como Ciências da Vida, Física e Engenharias, além de abordar os desafios da equidade de gênero e a maternidade na carreira científica. Com tiragem de 50.000 exemplares, a HQ será distribuída em escolas da rede pública e bibliotecas, servindo como ferramenta pedagógica para incentivar meninas a seguirem carreiras em STEM (Ciência, Tecnologia, Engenharia e Matemática). O projeto democratiza o acesso ao conhecimento científico, transforma pesquisadoras em ícones da cultura pop brasileira e celebra o patrimônio intelectual feminino do país, unindo arte sequencial, divulgação científica e promoção da cultura científica.
+Resumo do Projeto: A proposta consiste na criação, produção e distribuição gratuita de uma revista em quadrinhos comemorativa aos 20 anos do Prêmio L’Oréal-UNESCO-Associação Brasileira de Ciência "Para Mulheres na Ciência". Por meio de uma narrativa visual ágil e acessível, a obra adaptará, na linguagem quadrinística, a trajetória de cientistas laureadas, destacando suas descobertas em áreas como Ciências da Vida, Física e Engenharias, além de abordar os desafios da equidade de gênero e a maternidade na carreira científica. Com tiragem de 50.000 exemplares, a HQ será distribuída em escolas da rede pública e bibliotecas, servindo como ferramenta pedagógica para incentivar meninas a seguirem carreiras em STEM (Ciência, Tecnologia, Engenharia e Matemática). O projeto democratiza o acesso ao conhecimento científico, transforma pesquisadoras em ícones da cultura pop brasileira e celebra o patrimônio intelectual feminino do país, unindo arte sequencial, divulgação científica e promoção da cultura científica.

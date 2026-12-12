@@ -44,7 +44,7 @@ V - tecnologia da informação e inovação; e
 
 VI - cooperação internacional.
 
-**Art. 3º** Os projetos de investimento em obras ou serviços de engenharia financiados, total ou parcialmente, com recursos de emendas parlamentares, individuais ou coletivas, devem estar registrados no Cadastro Integrado de Projetos de Investimento  Obrasgov.br, como condição de execução, nos termos do art. 165, § 15, da Constituição Federal.
+**Art. 3º** Os projetos de investimento em obras ou serviços de engenharia financiados, total ou parcialmente, com recursos de emendas parlamentares, individuais ou coletivas, devem estar registrados no Cadastro Integrado de Projetos de Investimento — Obrasgov.br, como condição de execução, nos termos do art. 165, § 15, da Constituição Federal.
 
 #### CAPÍTULO II — DAS PROGRAMAÇÕES ORÇAMENTÁRIAS ORIUNDAS DE EMENDAS PARLAMENTARES INDIVIDUAIS DE EXECUÇÃO OBRIGATÓRIA
 
@@ -187,7 +187,7 @@ DEFINIÇÃO DOS EIXOS TEMÁTICOS
 | 6) Cooperação internacional | 6.1) Proteção dos direitos humanos: fortalecimento do compromisso nacional com a promoção e a proteção dos direitos humanos por meio das sessões da Corte Interamericana de Direitos Humanos (Corte IDH). |
 |  | 6.2) Combate à corrupção transnacional: fortalecimento do protagonismo brasileiro na governança jurídica global e no combate à corrupção transnacional, com foco no desenvolvimento da Plataforma de Comunicação Segura da Rede GlobE (UNODC), por meio da AGU. |
 
-## ANEXO II — OBJETIVOS PREVISTOS PARA A ADVOCACIA-GERAL DA UNIÃO NA LEI Nº 14.802, DE 10 DE JANEIRO DE 2024 (PLANO PLURIANUAL  PPA)
+## ANEXO II — OBJETIVOS PREVISTOS PARA A ADVOCACIA-GERAL DA UNIÃO NA LEI Nº 14.802, DE 10 DE JANEIRO DE 2024 (PLANO PLURIANUAL — PPA)
 
 | 1) Objetivos estratégicos | Aperfeiçoar o sistema de justiça para ampliação do acesso e exercício de direitos. |
 | --- | --- |

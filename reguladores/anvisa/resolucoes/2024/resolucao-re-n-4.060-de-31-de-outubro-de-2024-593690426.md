@@ -279,7 +279,7 @@ CATETER DE SUPORTE ANGULADO TRAILBLAZER
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Ultra-Fine Seringa para Insulina com agulha
+BD Ultra-Fine™ Seringa para Insulina com agulha
 
 25000.017276/92-12 / 10033430026
 
@@ -1271,13 +1271,13 @@ MACA HOSPITALAR GYNNIE
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 1231584246
 
-ORTHOLOC 3DI - SISTEMA MIDFOOT / FLATFOOT
+ORTHOLOC™ 3DI - SISTEMA MIDFOOT / FLATFOOT
 
 25351.419211/2021-04 / 80005430644
 
 80262 - MATERIAL ORTOPEDIA - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1465449248
 
-ORTHOLOC 3DI - SISTEMA ANKLE FUSION
+ORTHOLOC™ 3DI - SISTEMA ANKLE FUSION
 
 25351.419187/2021-03 / 80005430643
 

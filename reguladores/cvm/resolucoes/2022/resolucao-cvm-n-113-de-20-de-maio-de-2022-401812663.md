@@ -189,7 +189,7 @@ Resultado diluído por ação
 
 31\. Para a finalidade de calcular o resultado diluído por ação, a companhia deve ajustar o lucro ou o prejuízo atribuível aos titulares de ações ordinárias (capital próprio ordinário) da companhia, bem como o número médio ponderado de ações totais em poder dos acionistas (em circulação), para refletir os efeitos de todas as ações ordinárias potenciais diluidoras.
 
-32\. O objetivo do resultado diluído por ação é consistente com o do resultado básico por ação  fornecer uma medida da participação de cada ação ordinária no desempenho da companhia  e, ao mesmo tempo, refletir os efeitos de todas as ações ordinárias potenciais diluidoras em circulação durante o período. Como resultado:
+32\. O objetivo do resultado diluído por ação é consistente com o do resultado básico por ação — fornecer uma medida da participação de cada ação ordinária no desempenho da companhia — e, ao mesmo tempo, refletir os efeitos de todas as ações ordinárias potenciais diluidoras em circulação durante o período. Como resultado:
 
 (a) o lucro ou o prejuízo atribuível aos titulares de capital próprio ordinário da companhia deve ser aumentado pelo valor após tributos sobre dividendos e participação (se houver) reconhecidos no período em relação às ações ordinárias potenciais diluidoras, e deve ser ajustado por quaisquer outras alterações nas receitas ou despesas que resultariam da conversão das ações ordinárias potenciais diluidoras; e
 

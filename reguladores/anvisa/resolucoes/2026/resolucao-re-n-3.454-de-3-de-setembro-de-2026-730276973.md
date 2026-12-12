@@ -122,13 +122,13 @@ Sistema HiResolution Bionic Ear
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-HYDRATOME RX Esfincterótomo para Canulação
+HYDRATOME™ RX Esfincterótomo para Canulação
 
 25351.100457/2019-82 / 10341350960
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0891652264
 
-TRUETOME ESFINCTERÓTOMO PARA CANULAÇÃO
+TRUETOME™ ESFINCTERÓTOMO PARA CANULAÇÃO
 
 25351.311204/2013-31 / 10341350760
 
@@ -140,7 +140,7 @@ CATETER COM AGULHA PARA TERAPIA POR INJECAO INTERJECT
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0879958260
 
-RescueNet Dispositivo de Extração
+RescueNet™ Dispositivo de Extração
 
 25351.666778/2020-89 / 10341350981
 
@@ -622,7 +622,7 @@ MEDIX BRASIL Conector valvulado sistema fechado
 
 MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO LTDA / 03.580.620/0001-35
 
-Fassier-Duval Telescopic IM System
+Fassier-Duval Telescopic IM System™
 
 25351.663527/2023-95 / 80047300889
 
@@ -826,7 +826,7 @@ SISTEMA DUPLO T BARAKA BLF
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 

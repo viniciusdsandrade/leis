@@ -618,6 +618,6 @@ COMPONENTES DE OMBRO REVERSO EQUINOXE
 
 80164 - MATERIAL ORTOPEDIA- Revalidação de registro de sistema de material implantável em ortopedia / 1400377242
 
-Cateter Diagnóstico para Cardiologia Intervencionista ALVISION 
+Cateter Diagnóstico para Cardiologia Intervencionista ALVISION ™
 
 25351.749671/2013-40 / 80102511409

@@ -386,11 +386,11 @@ viii) O cristal de magnésio (cada ciclo de produção gera cerca de 2 t de cris
 
 78\. A fim de corroborar tal entendimento, a indústria doméstica apresentou os seguintes documentos, entre outros:
 
-a. Comission Staff Working Document on Significant Distortions in the Economy of the Peoples Republic of China for the Purposes of Trade Defense Investigations;
+a. Comission Staff Working Document on Significant Distortions in the Economy of the People’s Republic of China for the Purposes of Trade Defense Investigations;
 
 b. Work Plan for Stable Growth of the Non-ferrous Metals Industry (2025-2026);
 
-c. Magnesium Metal from the Peoples Republic of China, caso A-570-896;
+c. Magnesium Metal from the People’s Republic of China, caso A-570-896;
 
 d. relatório da International Magnesium Association - IMA;
 
@@ -402,7 +402,7 @@ g. Magnesium Industry Annual Report 2025; e
 
 h. International Magnesium Association da CM Group.
 
-79\. Baseando-se no Comission Staff Working Document on Significant Distortions in the Economy of the Peoples Republic of China for the Purposes of Trade Defense Investigations, elaborado pela Comissão Europeia e atualizado em abril de 2024, doravante denominado "relatório europeu", a peticionária destacou que a análise da economia chinesa deveria abranger não apenas preços finais, mas também a formação dos custos e a alocação dos fatores de produção.
+79\. Baseando-se no Comission Staff Working Document on Significant Distortions in the Economy of the People’s Republic of China for the Purposes of Trade Defense Investigations, elaborado pela Comissão Europeia e atualizado em abril de 2024, doravante denominado "relatório europeu", a peticionária destacou que a análise da economia chinesa deveria abranger não apenas preços finais, mas também a formação dos custos e a alocação dos fatores de produção.
 
 80\. Conforme argumento, o documento citado examina a economia chinesa em três níveis complementares: características estruturais, incluindo o conceito de "economia socialista de mercado", o papel do PCC na economia, o sistema de planejamento econômico, a atuação das empresas estatais, o sistema financeiro, as compras públicas e os mecanismos de triagem de investimentos - ou seja, todo o contexto institucional; distorções nos fatores de produção, incluindo terra, energia, capital, matérias-primas e mão de obra - ou seja, a forma pela qual a alocação e a precificação dos fatores são influenciadas sobremaneira pelo Estado; e distorções em setores específicos, de modo a identificar regras, dinâmicas e políticas setoriais que reforçam as distorções estruturais.
 
@@ -452,7 +452,7 @@ h) modificação da estrutura do mercado por meio do incentivo a fusões de gran
 
 95\. Segundo análise prospectiva da CM Group trazida pela peticionária, há continuidade nos investimentos para concentração chinesa e expansão dessa capacidade. A China manteria projetos relevantes em fases de planejamento, construção ou desenvolvimento, incluindo empreendimentos de grande escala em Mongólia Interior, Shaanxi, Shanxi e Xinjiang. Entre os projetos identificados, destacam-se Inner Mongolia Zhengneng, com capacidade prevista de 300.000 toneladas por ano, Yulin Magnesium Group, com 200.000 toneladas por ano, Shanxi Guowei, com 200.000 toneladas por ano, e RSM Wutai (Baosteel), com 100.000 toneladas por ano e status de construção.
 
-96\. A peticionária também citou a análise institucional dos EUA, que, no âmbito de investigação antidumping sobre magnésio metálico (Magnesium Metal from the Peoples Republic of China, caso A-570-896), teria tratado a China como país de economia não de mercado para fins de apuração do valor normal. Na investigação, o U.S. Department of Commerce teria aplicado à metodologia a seleção de país substituto para valorar os fatores de produção.
+96\. A peticionária também citou a análise institucional dos EUA, que, no âmbito de investigação antidumping sobre magnésio metálico (Magnesium Metal from the People’s Republic of China, caso A-570-896), teria tratado a China como país de economia não de mercado para fins de apuração do valor normal. Na investigação, o U.S. Department of Commerce teria aplicado à metodologia a seleção de país substituto para valorar os fatores de produção.
 
 97\. Adicionalmente, a peticionária argumentou que o DECOM já teria reconhecido a não prevalência de condições de mercado no setor de metais não ferrosos na China, e o magnésio metálico se inseriria nesse status. Tal reconhecimento, segundo a Rima, deu-se não pela ponderação de mera política pública existente naquele país, mas pelo caráter diretivo e mandatório do planejamento governamental para o setor privado em uma abordagem top-down que limita as decisões privadas de investimento e as operações das empresas do setor.
 

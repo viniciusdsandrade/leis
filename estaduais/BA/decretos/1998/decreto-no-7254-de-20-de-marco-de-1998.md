@@ -36,19 +36,19 @@ D E C R E T A
 
 **Art. 4º** - Fica a Secretaria da Educação autorizada a celebrar convênios e expedir as instruções complementares necessárias à execução do presente Decreto.
 
-Â§ 1º - Poderá ser colocado à disposição do Município conveniado, com ônus para o Estado, mediante ato do Secretário da Educação, pessoal docente e de apoio escolar, das Escolas Municipalizadas, sem prejuízo da remuneração e das demais vantagens do cargo.
+§ 1º - Poderá ser colocado à disposição do Município conveniado, com ônus para o Estado, mediante ato do Secretário da Educação, pessoal docente e de apoio escolar, das Escolas Municipalizadas, sem prejuízo da remuneração e das demais vantagens do cargo.
 
-Â§ 1º acrescido pelo art. 1º do Decreto nº 7.685, de 08 de outubro de 1999 .
+§ 1º acrescido pelo art. 1º do Decreto nº 7.685, de 08 de outubro de 1999 .
 
-Â§ 2º - A Secretaria da Educação fará, anualmente, avaliações das necessidades de pessoal docente nas escolas estaduais, com a finalidade de utilização dos servidores mencionados no parágrafo anterior.
+§ 2º - A Secretaria da Educação fará, anualmente, avaliações das necessidades de pessoal docente nas escolas estaduais, com a finalidade de utilização dos servidores mencionados no parágrafo anterior.
 
-Â§ 2º acrescido pelo art. 1º do Decreto nº 7.685, de 08 de outubro de 1999 .
+§ 2º acrescido pelo art. 1º do Decreto nº 7.685, de 08 de outubro de 1999 .
 
 **Art. 5º** - Este Decreto entrará em vigor na data de sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 20 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 20 de março de 1998.
 
 PAULO SOUTO
 

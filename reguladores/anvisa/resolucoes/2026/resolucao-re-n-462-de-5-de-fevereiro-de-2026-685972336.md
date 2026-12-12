@@ -306,7 +306,7 @@ Cadeira de Transferência Manual Winner Med
 
 Waters Technologies do Brasil LTDA. / 00.158.141/0001-37
 
-Família MassTrak Vitamin D Kit
+Família MassTrak™ Vitamin D Kit
 
 25351.856778/2018-54 / 81531370001
 

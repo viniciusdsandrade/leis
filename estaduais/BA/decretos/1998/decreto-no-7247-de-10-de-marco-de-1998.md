@@ -30,7 +30,7 @@ D E C R E T A
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 10 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 10 de março de 1998.
 
 PAULO SOUTO
 

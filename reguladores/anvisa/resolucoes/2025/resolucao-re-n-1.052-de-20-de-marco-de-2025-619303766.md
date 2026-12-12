@@ -1102,7 +1102,7 @@ SOLUÇÃO DE LIMPEZA CLEANAC 710
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 1523078243
 
-Cleanac3 MEK-620
+Cleanac•3 MEK-620
 
 25351.767318/2014-42 / 80914690019
 

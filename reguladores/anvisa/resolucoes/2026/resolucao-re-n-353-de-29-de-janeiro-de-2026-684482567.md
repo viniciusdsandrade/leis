@@ -578,19 +578,19 @@ ROMO VAC SEC
 
 MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO LTDA / 03.580.620/0001-35
 
-Cateter de dilatação com balão de escorificação periférico D·Kutting LL
+Cateter de dilatação com balão de escorificação periférico D·Kutting™ LL
 
 25351.012668/2026-98 / 80047309251
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0065317262
 
-Cateter de dilatação com balão de escorificação periférico - D·Kutting
+Cateter de dilatação com balão de escorificação periférico - D·Kutting™
 
 25351.012677/2026-89 / 80047309252
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0065338260
 
-Cateter de Dilatação por Balão de Alta Pressão PTA D·Kaptain
+Cateter de Dilatação por Balão de Alta Pressão PTA D·Kaptain™
 
 25351.012689/2026-11 / 80047309253
 

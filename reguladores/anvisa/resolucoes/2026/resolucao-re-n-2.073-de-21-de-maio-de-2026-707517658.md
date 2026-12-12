@@ -74,7 +74,7 @@ Ventilador MV-150
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-AspirexS 8F
+Aspirex™S 8F
 
 25351.240093/2025-11 / 80689090260
 
@@ -340,7 +340,7 @@ Gerador Ultrassônico Bipolar - NEXERA Scitech
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-AVEIR AR 2 Leadless Pacemaker System
+AVEIR™ AR 2 Leadless Pacemaker System
 
 25351.056492/2026-86 / 10332340530
 

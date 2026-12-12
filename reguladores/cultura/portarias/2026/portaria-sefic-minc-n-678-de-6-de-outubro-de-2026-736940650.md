@@ -206,7 +206,7 @@ Resumo do Projeto: Realizar uma turnê no Brasil, em 2027, do Imperial Russian B
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-268602 - ExperiÃªncias Natalinas no Bosque AlemÃ£o
+268602 - Experiências Natalinas no Bosque Alemão
 
 CURITIBA ARTE-INSTITUTO CURITIBA DE ARTE E CULTURA
 

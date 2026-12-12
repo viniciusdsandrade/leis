@@ -138,7 +138,7 @@ IMPLANTE PARA COLUNA CLYDESDALE
 
 80162 - MATERIAL ORTOPEDIA - Revalidação de registro de família de material implantável em ortopedia / 0245678263
 
-Dispositivo de Embolização Pipeline Vantage com Shield Technology
+Dispositivo de Embolização Pipeline™ Vantage com Shield Technology™
 
 25351.511299/2021-15 / 10349001284
 
@@ -188,7 +188,7 @@ PowerPICC SV Duplo Lúmen
 
 80239 - MATERIAL - Alteração de registro - Aprovação requerida - Composição química/matéria-prima / 0879284251
 
-PowerPICC 3CG Triplo Lúmen
+PowerPICC™ 3CG Triplo Lúmen
 
 25351.416680/2022-44 / 80689090239
 
@@ -212,13 +212,13 @@ PowerPICC SV Mono Lúmen
 
 80239 - MATERIAL - Alteração de registro - Aprovação requerida - Composição química/matéria-prima / 0879484250
 
-PowerPICC SV TLS Mono Lúmen
+PowerPICC™ SV TLS Mono Lúmen
 
 25351.416683/2022-88 / 80689090200
 
 80237 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de apresentação comercial / 0879587253
 
-PowerPICC 3CG Triplo Lúmen
+PowerPICC™ 3CG Triplo Lúmen
 
 25351.416680/2022-44 / 80689090239
 
@@ -460,7 +460,7 @@ CATETER DE DILATACAO DE BALAO PTA
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1235420256
 
-CATETER DE DIAGNÓSTICO CORDIS INFINITI
+CATETER DE DIAGNÓSTICO CORDIS INFINITI™
 
 25351.103379/2023-54 / 81576620022
 
@@ -1364,7 +1364,7 @@ ACTIN FS REAGENTE TTP ATIVADO
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Aveir Leadless Pacemaker System
+Aveir™ Leadless Pacemaker System
 
 25351.383873/2024-73 / 10332340501
 

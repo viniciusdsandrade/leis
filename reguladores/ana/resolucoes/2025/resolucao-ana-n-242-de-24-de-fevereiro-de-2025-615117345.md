@@ -1926,7 +1926,7 @@ VIII - instruir e acompanhar os processos de delegação da outorga aos estados 
 
 **Art. 95.** À Superintendência de Regulação de Serviços Hídricos e Segurança de Barragens - SRB compete:
 
-I - propor atos normativos relacionados aos serviços públicos de irrigação, se em regime de concessão, e aos serviços de adução de água bruta, quando envolverem corpos dágua de domínio da União, inclusive mediante a fixação de padrões de eficiência e das tarifas para prestação do respectivo serviço;
+I - propor atos normativos relacionados aos serviços públicos de irrigação, se em regime de concessão, e aos serviços de adução de água bruta, quando envolverem corpos d’água de domínio da União, inclusive mediante a fixação de padrões de eficiência e das tarifas para prestação do respectivo serviço;
 
 II - propor atos normativos relacionados com segurança de barragens sob responsabilidade da ANA;
 

@@ -188,7 +188,7 @@ SISTEMA DE ADMINISTRAÇÃO CADD COM FILTRO
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1530527252
 
-Extensão CADD com Filtro e conector NRFit
+Extensão CADD com Filtro e conector NRFit™
 
 25351.297784/2020-81 / 80228990163
 

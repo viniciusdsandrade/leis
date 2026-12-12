@@ -41,10 +41,10 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1109036/23-0</p>
   <p class="dou-paragraph" >--------------------------------------</p>
   <p class="dou-paragraph" >ARCOM S/A / 25.769.266/0001-24</p>
-  <p class="dou-paragraph" >BANANA BOAT® GENTLE PROTECT SENSITIVE LOCIÓN PROTECTORA SOLAR UVA/UVB FPS 50</p>
+  <p class="dou-paragraph" >BANANA BOAT® GENTLE PROTECT™ SENSITIVE LOCIÓN PROTECTORA SOLAR UVA/UVB FPS 50</p>
   <p class="dou-paragraph" >25351.352894/2022-85 /</p>
   <p class="dou-paragraph" >2871 - REG. COSMÉTICOS - Registro de Produto - Importado / 4649615/22-4</p>
-  <p class="dou-paragraph" >BANANA BOAT® GENTLE PROTECT SENSITIVE FACIAL LOCIÓN PROTECTORA SOLAR UVA/UVB FPS 50</p>
+  <p class="dou-paragraph" >BANANA BOAT® GENTLE PROTECT™ SENSITIVE FACIAL LOCIÓN PROTECTORA SOLAR UVA/UVB FPS 50</p>
   <p class="dou-paragraph" >25351.353195/2022-52 /</p>
   <p class="dou-paragraph" >2871 - REG. COSMÉTICOS - Registro de Produto - Importado / 4649929/22-9</p>
   <p class="dou-paragraph" >--------------------------------------</p>

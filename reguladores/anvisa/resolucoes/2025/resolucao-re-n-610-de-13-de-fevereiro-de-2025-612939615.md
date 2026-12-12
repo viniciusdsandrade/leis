@@ -466,7 +466,7 @@ SISTEMA ACETABULAR DE CIRURGIA DE QUADRIL
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-m-prep
+m-prep™
 
 25351.511739/2022-15 / 82444370002
 
@@ -706,13 +706,13 @@ Família Zinco
 
 KTR GROUP IMPORTACAO E EXPORTACAO LTDA / 07.428.876/0003-44
 
-Chip de Teste RevDx
+Chip de Teste RevDx™
 
 25351.498564/2023-16 / 82155240002
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 1686767242
 
-RevDx
+RevDx™
 
 25351.498053/2023-02 / 82155240001
 

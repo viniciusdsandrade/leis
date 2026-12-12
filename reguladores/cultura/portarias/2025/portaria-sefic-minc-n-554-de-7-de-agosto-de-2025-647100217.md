@@ -107,6 +107,6 @@ FERRARA DESIGN LTDA
 
 CNPJ/CPF: 21.110.215/0001-35
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/08/2025 à 30/11/2025

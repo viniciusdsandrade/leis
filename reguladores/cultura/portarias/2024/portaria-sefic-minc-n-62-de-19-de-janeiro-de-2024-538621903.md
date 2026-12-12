@@ -29,7 +29,7 @@ ODECIR LUIZ PRATA DA COSTA
 
 ÁREA: 1 ARTES CÊNICAS (Artigo 18 , § 1º )
 
-223842 - Mostra Cultural SÃ³ em Cena
+223842 - Mostra Cultural Só em Cena
 
 Rachel de Oliveira Coelho
 

@@ -97,7 +97,7 @@ Filtro Bacteriano HME
 
 ARGOSLAB DISTRIBUIDORA DE PRODUTOS PARA LABORATÓRIOS LTDA / 09.377.976/0001-52
 
-QuickProfile Influenza A+B Test CARD (FLU A+B)
+QuickProfile™ Influenza A+B Test CARD (FLU A+B)
 
 25351.505074/2020-31 / 80464810700
 
@@ -179,7 +179,7 @@ SENTiFIT 270 Analyser
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Lotus Edge Valve System - Prótese de Válvula Aórtica Transcateter Pré-montada no Sistema Introdutor
+Lotus Edge™ Valve System - Prótese de Válvula Aórtica Transcateter Pré-montada no Sistema Introdutor
 
 25351.017697/2020-51 / 10341350979
 

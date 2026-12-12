@@ -602,7 +602,7 @@ Resumo do Projeto: Resumo da Proposta Cultural A Copa Contestado de Bandas e Fan
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-265838 - Cantata de Natal de ItaipulÃ¢ndia
+265838 - Cantata de Natal de Itaipulândia
 
 48.102.599 LUCIDIA CALIXTO ROCHA SOBRINHO
 

@@ -800,7 +800,7 @@ Cânula Nasal Almofadada Com Tubo AIRLIFE
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0060312254
 
-Circuito respiratório para ventilador AirLife
+Circuito respiratório para ventilador AirLife™
 
 25351.436309/2012-14 / 80102511125
 

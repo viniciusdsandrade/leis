@@ -771,7 +771,7 @@ B18. Seguem-se exemplos de contratos que são contratos de seguro, caso a transf
 
 (c) seguro de vida e planos de funeral pré-pagos (embora a morte seja certa, é incerto o momento de ocorrência da morte ou, para alguns tipos de seguros, se a morte vai ocorrer durante o período coberto pelo seguro);
 
-(d) anuidades e pensões contingentes à vida (isto é, contratos que proporcionam compensação pelo evento futuro incerto  a sobrevivência do segurado ou do pensionista  para ajudar o segurado ou o pensionista a manter um determinado padrão de vida, que, de outra forma, poderia ser adversamente afetado pela sua sobrevivência);
+(d) anuidades e pensões contingentes à vida (isto é, contratos que proporcionam compensação pelo evento futuro incerto — a sobrevivência do segurado ou do pensionista — para ajudar o segurado ou o pensionista a manter um determinado padrão de vida, que, de outra forma, poderia ser adversamente afetado pela sua sobrevivência);
 
 (e) invalidez e cobertura médica;
 

@@ -77,7 +77,7 @@ ROBERTO DE AVILA MIRANDA
 
 CNPJ/CPF: \*\*\*.851.318-\*\*
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Valor Reduzido: R$ 155,10
 

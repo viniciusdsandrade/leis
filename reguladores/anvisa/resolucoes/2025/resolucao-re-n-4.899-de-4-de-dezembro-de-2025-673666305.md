@@ -173,7 +173,7 @@ Kit Cânula de Bloqueio Ecogênica com Estimulação - NBlock
 
 Agilent technologies brasil ltda / 03.290.250/0001-00
 
-Artisan 50x Wash Solution
+Artisan™ 50x Wash Solution
 
 25351.551612/2016-89 / 80000230045
 
@@ -517,7 +517,7 @@ Andadores Dellamed
 
 DOC MED COMERCIO IMPORTACAO E EXPORTACAO LTDA / 66.877.184/0001-80
 
-Família Merilyzer AutoQuant 
+Família Merilyzer AutoQuant ™
 
 25351.722367/2023-23 / 10360810070
 
@@ -745,13 +745,13 @@ BOMBA DE INFUSÃO CADD
 
 80230 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Exclusão de modelos, componentes do sistema, acessórios, partes, indicação de uso, método de esterilização / 1492854255
 
-Agulha de Bloqueio de Nervo Periférico EchoGlo Injeção Contínua
+Agulha de Bloqueio de Nervo Periférico EchoGlo™ Injeção Contínua
 
 25351.166500/2021-97 / 80228990186
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 1458512258
 
-Agulha de Bloqueio de Nervo Periférico EchoGlo Injeção Contínua
+Agulha de Bloqueio de Nervo Periférico EchoGlo™ Injeção Contínua
 
 25351.166500/2021-97 / 80228990186
 

@@ -160,7 +160,7 @@ INTERLOCK - SISTEMA DE OCLUSÃO IDC EM FIBRA
 
 8032 - MATERIAL - Revalidação de Registro de Família / 0704469251
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 

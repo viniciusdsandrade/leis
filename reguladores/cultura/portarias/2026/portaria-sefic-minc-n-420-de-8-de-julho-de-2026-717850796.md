@@ -692,7 +692,7 @@ Resumo do Projeto: Realização da 5ª edição do Festival Internacional de Má
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-264851 - XVII Festival de Quadrilhas Juninas do Jardim AmÃ©rica
+264851 - XVII Festival de Quadrilhas Juninas do Jardim América
 
 INSTITUTO AJA
 
@@ -782,7 +782,7 @@ Resumo do Projeto: Montagem e temporada do espetáculo de teatro musical "Maríl
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-264856 - PÃ© na Estrada: Etapa 2027
+264856 - Pé na Estrada: Etapa 2027
 
 DNIZE CASTRO
 

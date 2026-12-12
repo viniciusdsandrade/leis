@@ -165,7 +165,7 @@ Parâmetro: nacional (análise dos valores divididos em tercis)
 
 Ps: Perda de Seguimento, em porcentagem
 
-Numerador: número de pacientes informados como perda de seguimento no SIG após 2 anos da realização do transplante (Pseg)
+Numerador: número de pacientes informados como “perda de seguimento” no SIG após 2 anos da realização do transplante (Pseg)
 
 Denominador: total de pacientes transplantados e acompanhados pela equipe no mesmo período (Tpac)
 

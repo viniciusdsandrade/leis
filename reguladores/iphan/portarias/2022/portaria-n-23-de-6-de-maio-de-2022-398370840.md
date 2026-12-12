@@ -499,7 +499,7 @@ Arqueólogo Coordenador: Giovani Scaramella
 
 Arqueóloga de Campo: Vera Lúcia Erthal Rocha
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município do Rio de Janeiro, estado do Rio de Janeiro
 

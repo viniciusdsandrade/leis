@@ -103,7 +103,7 @@ Motivo: Publicado deferimento, subsidiado por informações provenientes de auto
 
 Fabricante: Global Biomedica s.r.o.
 
-Endereço: Jablunkovská 855/48, Ceský Teín, 737 01 - Republica Tcheca
+Endereço: Jablunkovská 855/48, Ceský Tešín, 737 01 - Republica Tcheca
 
 Solicitante: Attis Medical Comércio e Representação Ltda. CNPJ: 09.217.325/0001-03
 

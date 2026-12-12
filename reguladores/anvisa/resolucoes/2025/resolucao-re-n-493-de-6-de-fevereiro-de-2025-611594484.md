@@ -178,7 +178,7 @@ Kit Cânula Multiportal
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-TECNIS PureSee Toric II IOL with TECNIS Simplicity Delivery System
+TECNIS PureSee™ Toric II IOL with TECNIS Simplicity™ Delivery System
 
 25351.155670/2024-99 / 80147060196
 

@@ -53,9 +53,9 @@ INQUÉRITO CIVIL PÚBLICO
 
 Interessados
 
- Itapemirim Transportes Aéreos Ltda. (Investigada);
+• Itapemirim Transportes Aéreos Ltda. (Investigada);
 
- Consumidores lesados (vítimas).
+• Consumidores lesados (vítimas).
 
 Fatos Objeto da Investigação
 

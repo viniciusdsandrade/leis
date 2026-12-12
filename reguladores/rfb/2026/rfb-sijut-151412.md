@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151412
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151412/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151412"
-sha256_texto: "f0896c94f9d220361f56703a08f7a580710707cc1f4b6b0e3a39340ec9cbfef5"
+sha256_texto: "9584a6bc37d75e0e02f680b80cfd9ec9287cbbc4f6f792f2ba38a4f4a58bf0dc"
 baixado_em: "2026-10-15"
 ocr: "Tesseract português; anexo original preservado na fonte e no cache"
 vigente_fonte: true
@@ -223,7 +223,7 @@ Fatos da Transação
 
 11\. Com a finalidade de determinar a base para o cálculo do imposto sobre a renda, ICO utilizou o método do custo mais lucro na declaração de imposto de renda, conforme resumido abaixo:
 
-Preço de importação arms length = custo base x (1 + margem de lucro)
+Preço de importação arm’s length = custo base x (1 + margem de lucro)
 
 A margem de lucro = lucro bruto / custo base pertinente.
 
@@ -249,7 +249,7 @@ A margem de lucro = lucro bruto / custo base pertinente.
 
 (e) todas as empresas compravam matérias-primas de terceiros fornecedores e exerciam suas atividades sem utilizar ativos arrendados; e
 
-(f) o intervalo arms length (interquartil) das margens de lucro obtidas pelas empresas comparáveis situava-se entre 15% - 25%, com uma mediana de 20% (o cálculo baseou-se nos preços FOB).
+(f) o intervalo arm’s length (interquartil) das margens de lucro obtidas pelas empresas comparáveis situava-se entre 15% - 25%, com uma mediana de 20% (o cálculo baseou-se nos preços FOB).
 
 13\. No momento em que a Aduana realizou sua auditoria, constatou-se que, neste caso específico, ICO não havia feito quaisquer ajustes de preços de transferência. Confirmou-se que não houve variações significativas nos custos ao longo do período anual em que os custos médios ponderados foram incorridos. A esse respeito, ICO esclareceu que, dado que as transações haviam sido realizadas com empresas situadas em países com economia estável e moeda forte, as condições de mercado não se alteraram e não ocorreram distorções mensais relevantes.
 
@@ -281,7 +281,7 @@ Análise da Primeira Questão
 
 23\. Por conseguinte, essas empresas comparáveis foram consideradas adequadas para o exame das circunstâncias da venda para fins de valoração aduaneira.
 
-24\. De acordo com o EPT, o intervalo interquartil arms length das margens de lucro obtidas pelas empresas comparáveis no ano de 2021 situava-se entre 15% - 25%, com uma mediana de 20%.
+24\. De acordo com o EPT, o intervalo interquartil arm’s length das margens de lucro obtidas pelas empresas comparáveis no ano de 2021 situava-se entre 15% - 25%, com uma mediana de 20%.
 
 25\. Com base nas informações fornecidas na seção "Fatos da Transação" acima (ver especialmente os parágrafos 11 e 12), o preço FOB para uma única unidade das mercadorias produzidas e exportadas por XCO era de 10 u.m. e o custo médio ponderado de produção dessa unidade era de 15 u.m.; assim, a margem de lucro obtida por XCO era negativa. O cálculo pode ser demonstrado abaixo:
 
@@ -295,7 +295,7 @@ Margem de lucro de XCO = lucro bruto / custo de produção = (-5)/15 = -33,33%.
 
 28\. Portanto, XCO apresentou uma margem de lucro negativa nas transações com ICO, que ficou abaixo do intervalo interquartil da margem de lucro obtida pelas empresas comparáveis e, além disso, o preço de uma única unidade das mercadorias importadas não era suficiente para recuperar todos os custos mais um lucro, sem que fosse feito um ajuste compensatório.
 
-29\. O terceiro parágrafo da Nota Interpretativa do Artigo 1, parágrafo 2, do Anexo I do Acordo fornece exemplos de como um exame das circunstâncias da venda pode demonstrar que o preço não foi influenciado pela vinculação entre o comprador e o vendedor. Por exemplo: "... se o preço tivesse sido determinado de maneira compatível com as práticas normais de fixação de preços do setor industrial em questão, isto demonstraria que o preço não foi influenciado pela vinculação". Neste caso, as empresas comparáveis identificadas no EPT podem estabelecer uma prática normal de preços do setor industrial em questão. No entanto, uma vez que a margem de lucro de XCO não se situava dentro do intervalo arms length e não foi feito qualquer ajuste compensatório por ICO, não é possível estabelecer que a venda entre XCO e ICO foi liquidada de acordo com as práticas normais de preços do setor industrial.
+29\. O terceiro parágrafo da Nota Interpretativa do Artigo 1, parágrafo 2, do Anexo I do Acordo fornece exemplos de como um exame das circunstâncias da venda pode demonstrar que o preço não foi influenciado pela vinculação entre o comprador e o vendedor. Por exemplo: "... se o preço tivesse sido determinado de maneira compatível com as práticas normais de fixação de preços do setor industrial em questão, isto demonstraria que o preço não foi influenciado pela vinculação". Neste caso, as empresas comparáveis identificadas no EPT podem estabelecer uma prática normal de preços do setor industrial em questão. No entanto, uma vez que a margem de lucro de XCO não se situava dentro do intervalo arm’s length e não foi feito qualquer ajuste compensatório por ICO, não é possível estabelecer que a venda entre XCO e ICO foi liquidada de acordo com as práticas normais de preços do setor industrial.
 
 30\. Em outro exemplo fornecido no terceiro parágrafo da Nota Interpretativa Artigo 1, parágrafo 2, do Anexo I do Acordo se estabelece que: "... quando ficar demonstrado que o preço é suficiente para cobrir todos os custos e assegurar um lucro representativo do lucro global obtido pela firma durante um período de tempo também representativo (por exemplo anual), em vendas de mercadorias da mesma classe ou espécie, estará comprovado que o preço não foi influenciado pela vinculação." Neste caso, uma análise das informações contidas no EPT, apoiada nos livros e registros de XCO, estabeleceu que XCO vendeu o produto por um preço inferior ao custo de produção. Assim, o preço pago por ICO não era suficiente para que XCO recuperasse todos os custos mais um lucro.
 

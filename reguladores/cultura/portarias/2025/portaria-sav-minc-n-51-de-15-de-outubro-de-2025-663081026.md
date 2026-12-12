@@ -155,7 +155,7 @@ Resumo do Projeto: O projeto "PrograMaria Pod Tudo" propõe a criação de um po
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
-258401 - O Segredo das Crianças de Ouro  Média-Metragem de Ficção
+258401 - O Segredo das Crianças de Ouro – Média-Metragem de Ficção
 
 TANDIE PIE PRODUCOES CULTURAIS LTDA
 
@@ -245,7 +245,7 @@ Resumo do Projeto: "Por Onde Flor! Espalhe amor " é um filme média metragem qu
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
-258409 - Oscar Niemeyer para o Mundo  Da Pampulha ao Futuro - Documentário histórico, ensaístico e autoral
+258409 - Oscar Niemeyer para o Mundo – Da Pampulha ao Futuro - Documentário histórico, ensaístico e autoral
 
 MOURA PROJETOS ARTISTICOS E CULTURAIS LTDA
 

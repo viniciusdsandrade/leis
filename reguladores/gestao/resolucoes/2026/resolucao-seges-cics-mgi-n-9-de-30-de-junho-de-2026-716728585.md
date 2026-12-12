@@ -373,8 +373,8 @@ Observações:
 
 Organização: as linhas estão agrupadas por capítulo NCM em ordem crescente. Dentro de cada capítulo, preservam-se a ordem e o conteúdo originais das linhas do Anexo I da Resolução nº 8/2025; a linha da Minuta FINAME (fundo laranja-claro) encabeça o capítulo a que se refere.
 
- Itens em fundo laranja-claro = produtos acrescentados pela v1 da Minuta FINAME (margem de preferência por capítulo NCM, condicionada a código CFI ativo no Catálogo CFI do BNDES). Capítulos 82, 83, 88 e 89 são inteiramente novos; nos capítulos 84, 85, 87 e 90 a margem por capítulo se sobrepõe a itens já listados na Resolução nº 8.
+• Itens em fundo laranja-claro = produtos acrescentados pela v1 da Minuta FINAME (margem de preferência por capítulo NCM, condicionada a código CFI ativo no Catálogo CFI do BNDES). Capítulos 82, 83, 88 e 89 são inteiramente novos; nos capítulos 84, 85, 87 e 90 a margem por capítulo se sobrepõe a itens já listados na Resolução nº 8.
 
- Reproduzidas fielmente as grafias da fonte, inclusive aparentes erros materiais: NCM "853.64" (leia-se 8536.4) e NCM 9013.80.10 com descrição de 9013.80.00.
+• Reproduzidas fielmente as grafias da fonte, inclusive aparentes erros materiais: NCM "853.64" (leia-se 8536.4) e NCM 9013.80.10 com descrição de 9013.80.00.
 
- Convenções: CFI = código CFI; CFI-A = código CFI-A; CFI ou PPB = código CFI ou Processo Produtivo Básico; MedNac = margem de preferência normal; MedIFANac = margem de preferência adicional; portaria DesIn = regra de qualificação por portaria.
+• Convenções: CFI = código CFI; CFI-A = código CFI-A; CFI ou PPB = código CFI ou Processo Produtivo Básico; MedNac = margem de preferência normal; MedIFANac = margem de preferência adicional; portaria DesIn = regra de qualificação por portaria.

@@ -159,31 +159,31 @@ Access® sTfR
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD BACTEC Peds Plus/F Culture Vials
+BD BACTEC™ Peds Plus™/F Culture Vials
 
 25351.120642/2017-09 / 10033430739
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0336827245
 
-BD Bactec Standard/10 Aerobic /F Culture Vials
+BD Bactec™ Standard/10 Aerobic /F Culture Vials
 
 25351.440627/2017-24 / 10033430746
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0339644249
 
-BD BACTEC Mycosis IC/F Culture Vials
+BD BACTEC™ Mycosis IC/F Culture Vials
 
 25351.181788/2022-19 / 10033430853
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0333219244
 
-BD BACTEC Standard Anaerobic/F Culture Vials
+BD BACTEC™ Standard Anaerobic/F Culture Vials
 
 25351.451692/2017-58 / 10033430747
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0339902248
 
-BD BACTEC Plus Anaerobic/F Culture Vials
+BD BACTEC™ Plus Anaerobic/F Culture Vials
 
 25351.120402/2017-01 / 10033430737
 

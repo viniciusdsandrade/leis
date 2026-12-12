@@ -123,7 +123,7 @@ Prazo de Captação: 05/12/2019 à 31/12/2019
 
 Resumo do Projeto: Realizar show com Grupo de Dança Kadima e Danças Machol Misgav que vem ao Brasil para atividades de dança israeli, trocas de experiências, novas técnicas com o que há de mais moderno atualmente em dança folclórica israeli, valorizando a história e a cultura judaica. Troca de ensinamentos pelos coreógrafos de ambos os grupos de dança , ensaios em grande grupo e exercícios coreógraficos, aberto ao público.
 
-193477 - Meu Jardim Â- Teatro para Bebês
+193477 - Meu Jardim - Teatro para Bebês
 
 LUIZ ANDRE BRASIL CHERUBINI
 
@@ -315,7 +315,7 @@ Valor Aprovado: R$ 199.867,80
 
 Prazo de Captação: 05/12/2019 à 31/12/2019
 
-Resumo do Projeto:  Proporcionar as práticas de música instrumental voltadas à formação de Banda Musical a alunos regularmente matriculados no 2º Colégio Militar do Paraná, visando a disseminação da educação musical no ambiente acadêmico como forma de complementação à educação formal.
+Resumo do Projeto: • Proporcionar as práticas de música instrumental voltadas à formação de Banda Musical a alunos regularmente matriculados no 2º Colégio Militar do Paraná, visando a disseminação da educação musical no ambiente acadêmico como forma de complementação à educação formal.
 
 193513 - Orquestra nas Escolas 2020
 
@@ -415,7 +415,7 @@ Prazo de Captação: 05/12/2019 à 31/12/2019
 
 Resumo do Projeto: Realizar mostras de trabalhos de artistas mineiros reconhecidos e artistas jovens, através da montagem de exposições de pinturas, esculturas e fotografias.Realizar palestras/workshops com o objetivo de conscientizar para a importância da divulgação da arte e da cultura por intermédio das exposições do projeto. Possibilitar oportunidade de divulgação de trabalhos artisticos inéditos, contribuindo para difusão das artes no cenário cultural nacional e mineiro valorizando suas raízes.
 
-193493 - Exposição Â"Diálogo semântico: olhar fotográfico sobre a poesia de Arnaldo AntunesÂ"
+193493 - Exposição "Diálogo semântico: olhar fotográfico sobre a poesia de Arnaldo Antunes"
 
 HELENA NELY BARBOSA ROSA DE ARAUJO
 
@@ -839,7 +839,7 @@ Prazo de Captação: 05/12/2019 à 31/12/2019
 
 Resumo do Projeto: O projeto consiste na 2ª edição do Festival Mulheres do Mundo, versão brasileira do Women of the World Festival (WOW). O festival é dividido em 4 eixos de programação (artístico-cultural, ativismo, empreendedorismo, diálogos) e inclui a realização de diversas atividades tais como palestras, debates, apresentações teatrais e musicais, exposições de trabalhos de coletivos, oficinas, performances, ações em escolas, assim como um livro com registro fotográfico e textos.
 
-193492 - LABORATÓRIO FABER SAPIENS Â- HOMEM, CULTURA E CIÊNCIA
+193492 - LABORATÓRIO FABER SAPIENS - HOMEM, CULTURA E CIÊNCIA
 
 JOÃO EDUARDO KEIBER ME
 

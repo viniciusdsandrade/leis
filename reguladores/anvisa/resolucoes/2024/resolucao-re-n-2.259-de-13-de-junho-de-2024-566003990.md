@@ -241,13 +241,13 @@ EQUIPO MACROGOTAS COM INJETOR LATERAL
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-FAMÍLIA BD BACTEC MGIT Mycobacteria Growth Indicator Tubes
+FAMÍLIA BD BACTEC™ MGIT™ Mycobacteria Growth Indicator Tubes
 
 25351.264029/2005-81 / 10033430437
 
 80199 - IVD - Alteração de registro - Implementação imediata - Exclusão de produto em família / 0652360246
 
-FAMÍLIA BD BACTEC MGIT Mycobacteria Growth Indicator Tubes
+FAMÍLIA BD BACTEC™ MGIT™ Mycobacteria Growth Indicator Tubes
 
 25351.264029/2005-81 / 10033430437
 
@@ -1643,7 +1643,7 @@ Micro Guia Hidrofílica
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter Circular de Mapeamento Advisor FL SE
+Cateter Circular de Mapeamento Advisor™ FL SE™
 
 25351.107113/2017-07 / 10332340411
 
@@ -1765,7 +1765,7 @@ ERIGO
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0551717246
 
-INNO-LIA HCV Score &lt;20T,CE> (80538)
+INNO-LIA™ HCV Score &lt;20T,CE> (80538)
 
 25351.631260/2020-24 / 80102512528
 
@@ -1783,7 +1783,7 @@ MAGLUMI IGG DE RUBÉOLA (CLIA)
 
 8009 - IVD - Alteração de registro - Implementação imediata - Apresentação comercial de produtos ou partes e acessórios de instrumentos / 1430960230
 
-INNO-LIA HIV I/II Score &lt;20T,CE> (80540)
+INNO-LIA™ HIV I/II Score &lt;20T,CE> (80540)
 
 25351.631205/2020-34 / 80102512522
 

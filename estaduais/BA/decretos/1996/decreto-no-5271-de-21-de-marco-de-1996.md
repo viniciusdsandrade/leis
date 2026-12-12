@@ -26,7 +26,7 @@ D E C R E T A
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
 
 PAULO SOUTO
 

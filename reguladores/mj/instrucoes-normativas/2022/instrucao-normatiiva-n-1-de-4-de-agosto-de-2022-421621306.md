@@ -53,7 +53,7 @@ V - não ter sido condenado na Justiça Comum ou Militar por decisão transitada
 
 VI - possuir Carteira Nacional de Habilitação válida, no mínimo na categoria B, devendo permanecer com o documento válido durante todo o período que durar a inscrição.
 
-2.3. No ato da inscrição, o interessado deverá preencher declaração on line confirmando que tem ciência, aceita e atende às condições de inscrição previstas no item 2.2, comprometendo-se a apresentar os documentos comprobatórios, quando convocado, se for o caso.
+2.3. No ato da inscrição, o interessado deverá preencher declaração “on line” confirmando que tem ciência, aceita e atende às condições de inscrição previstas no item 2.2, comprometendo-se a apresentar os documentos comprobatórios, quando convocado, se for o caso.
 
 2.4. Se a documentação de que trata o item 2.3. quando apresentada, não for condizente com o informado, o interessado terá sua inscrição invalidada e excluída do banco de dados.
 

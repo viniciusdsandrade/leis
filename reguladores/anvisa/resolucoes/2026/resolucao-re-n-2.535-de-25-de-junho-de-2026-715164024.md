@@ -96,7 +96,7 @@ Quiosque de Autoatendimento MyVue
 
 DIASORIN LTDA / 01.896.764/0001-70
 
-Simplexa Influenza A H1N1 (2009)
+Simplexa™ Influenza A H1N1 (2009)
 
 25351.810624/2018-16 / 10339840514
 

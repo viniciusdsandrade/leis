@@ -1,6 +1,6 @@
 ---
 titulo: "PORTARIA   nº 22, DE 13 DE MARÇO DE 2020"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA  2ª REGIÃO"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA – 2ª REGIÃO"
 tipo: "Portaria"
 numero: "22"
 data: 2020-03-13

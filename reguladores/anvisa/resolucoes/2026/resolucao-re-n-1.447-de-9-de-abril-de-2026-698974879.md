@@ -698,7 +698,7 @@ COLETOR PREVINE CLEAR
 
 LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTDA / 63.067.904/0001-54
 
-KingFisher Apex Dx Purification Instrument
+KingFisher™ Apex Dx Purification Instrument
 
 25351.030961/2026-37 / 10358940141
 
@@ -936,7 +936,7 @@ HAEMOCHEK TUBO DE COLETA DE SANGUE
 
 80197 - IVD - Notificação de produto Classe I / 0186082266
 
-Tampa Protetora Zero Residual
+Tampa Protetora Zero Residual™
 
 25351.054124/2026-01 / 81504790555
 
@@ -972,7 +972,7 @@ Família de Centrífugas Ventiladas Séries X e S
 
 PHAREBEE DIAGNOSTICOS COMERCIO IMPORTACAO E EXPORTACAO DE PRODUTOS LTDA / 64.128.853/0001-96
 
-ScheBo®  Pancreas Elastase 1 Quick stool test
+ScheBo® • Pancreas Elastase 1 Quick™ stool test
 
 25351.029927/2026-10 / 80213250747
 

@@ -382,11 +382,11 @@ TÉRMINO: \_\_\_\_:\_\_\_\_ h
 
 PAUTA:
 
- Apresentação dos procedimentos administrativos de reconhecimento do uso e ocupação tradicional e de regularização fundiária em área de floresta pública federal não destinada.
+• Apresentação dos procedimentos administrativos de reconhecimento do uso e ocupação tradicional e de regularização fundiária em área de floresta pública federal não destinada.
 
- Contrato de Concessão de Direito Real de Uso - CCDRU.
+• Contrato de Concessão de Direito Real de Uso - CCDRU.
 
- Declaração de concordância do povo ou comunidade tradicional.
+• Declaração de concordância do povo ou comunidade tradicional.
 
 RELATO:
 

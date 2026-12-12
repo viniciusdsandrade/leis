@@ -252,7 +252,7 @@ Polidores Odontológicos American Burrs
 
 ARTHREX DO BRASIL IMPORTACAO E COMERCIO DE EQUIPAMENTOS MÉDICOS LTDA / 18.272.616/0001-87
 
-Kit para preparação de enxerto GraftPro - AR-2950DS
+Kit para preparação de enxerto GraftPro™ - AR-2950DS
 
 25351.222961/2017-10 / 80978563695
 
@@ -434,19 +434,19 @@ CATETER URETERAL FLEXIMA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0503088269
 
-HYDRATOME RX Esfincterótomo para Canulação
+HYDRATOME™ RX Esfincterótomo para Canulação
 
 25351.100457/2019-82 / 10341350960
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0829067264
 
-HYDRATOME RX Esfincterótomo para Canulação
+HYDRATOME™ RX Esfincterótomo para Canulação
 
 25351.100457/2019-82 / 10341350960
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0829064265
 
-TRUETOME ESFINCTERÓTOMO PARA CANULAÇÃO
+TRUETOME™ ESFINCTERÓTOMO PARA CANULAÇÃO
 
 25351.311204/2013-31 / 10341350760
 

@@ -26,13 +26,13 @@ PRd=PR0+iPPId-2-diferenciald-2
 
 em que:
 
- PRd: preço de referência calculado para o dia "d", para a região "b", para o agente "a", conforme Tabela I, à vista e sem tributos, em R$/litro com quatro casas decimais;
+• PRd: preço de referência calculado para o dia "d", para a região "b", para o agente "a", conforme Tabela I, à vista e sem tributos, em R$/litro com quatro casas decimais;
 
- PR0: preço de referência publicado na Portaria Normativa MME nº 127, de 19/3/26, para a região "b", para o tipo de agente "a", conforme previsto nos artigos 1º e 2º;
+• PR0: preço de referência publicado na Portaria Normativa MME nº 127, de 19/3/26, para a região "b", para o tipo de agente "a", conforme previsto nos artigos 1º e 2º;
 
 iPPI: variação da média ponderada por volume dos Preços de Paridade de Importação diários, dos pontos selecionados para cada região "b", conforme Tabela II, publicados pela S&P Global Energy Platts, entre o 12/3/2026 e o dia "d-2", conforme Tabela III;
 
- diferencial: média do spread do diesel DAP (delivered at place) da origem USGC versus "todas as origens", para os pontos de Aratu, Belém, Itaqui, Paranaguá, Santos e Suape, fornecido pela S&P Global Energy Platts, referente ao dia "d-2", convertido da unidade volumétrica de galões para litros por meio do fator 3,78541, e para reais por meio da cotação venda do dólar norte-americano, publicada pelo Banco Central do Brasil, no dia "d-2".
+• diferencial: média do spread do diesel DAP (delivered at place) da origem USGC versus "todas as origens", para os pontos de Aratu, Belém, Itaqui, Paranaguá, Santos e Suape, fornecido pela S&P Global Energy Platts, referente ao dia "d-2", convertido da unidade volumétrica de galões para litros por meio do fator 3,78541, e para reais por meio da cotação venda do dólar norte-americano, publicada pelo Banco Central do Brasil, no dia "d-2".
 
 Tabela I: Agentes
 

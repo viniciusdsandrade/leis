@@ -308,7 +308,7 @@ Cateter de Diagnóstico com Curva Fixa - Viking
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1177108259
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
@@ -1122,13 +1122,13 @@ PLASMA PADRAO HUMANO
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1305731255
 
-Quadra Assura MP MRI
+Quadra Assura MP™ MRI
 
 25351.151634/2016-40 / 10332340393
 

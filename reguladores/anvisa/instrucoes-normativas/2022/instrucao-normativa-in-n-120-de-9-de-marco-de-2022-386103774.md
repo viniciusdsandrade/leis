@@ -29,7 +29,7 @@ A Diretoria Colegiada da Agência Nacional de Vigilância Sanitária, no uso da 
 
 I - A caracterização de um medicamento como isento de prescrição ocorre para um produto com o mesmo IFA (ou associação), forma farmacêutica, indicação(ões) terapêutica(s) e com concentração igual ou inferior àqueles indicados em cada linha da LMIP;
 
-II - A coluna concentração máxima refere-se à dose do insumo farmacêutico ativo presente na forma farmacêutica, não se referindo à dose posológica.
+II - A coluna ‘concentração máxima’ refere-se à dose do insumo farmacêutico ativo presente na forma farmacêutica, não se referindo à dose posológica.
 
 **§3º** Para fins da LMIP constante do Anexo II, considera-se que a caracterização de um fitoterápico como isento de prescrição ocorre para um produto com a mesma espécie, parte empregada e indicação(ões) terapêutica(s) tendo por base cada linha da LMIP.
 

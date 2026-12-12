@@ -141,7 +141,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )
 
-230366 - JOSÃÂ ROBERTO AGUILAR - VIDA
+230366 - JOSÉ ROBERTO AGUILAR - VIDA
 
 Relacionarte Marketing e Produções Culturais Ltda.
 

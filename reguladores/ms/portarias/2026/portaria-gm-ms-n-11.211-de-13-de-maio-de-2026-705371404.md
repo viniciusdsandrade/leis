@@ -46,7 +46,7 @@ e) óbitos fetais (notificação imediata para Secretaria Estadual de Saúde/ Se
 
 **Art. 4º** Ficam alteradas as nomenclaturas das seguintes doenças na Lista Nacional de Notificação Compulsória de doenças, agravos e eventos de saúde pública, nos serviços de saúde públicos e privados em todo o território nacional:
 
-I - "Doença Invasiva por Haemophilus Influenza", passa a ser "Doença Invasiva por Haemophilus influenzae";
+I - "Doença Invasiva por ‘Haemophilus Influenza’", passa a ser "Doença Invasiva por ‘Haemophilus influenzae’";
 
 II - "Poliomielite por poliovírus selvagem", passa a ser "Poliomielite";
 

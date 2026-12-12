@@ -406,7 +406,7 @@ SISTEMA DE MOTORES MICROAIRE - SÉRIE 5000
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 0870293265
 
-MicroAire Série 5000 - Solo Driver 5995U
+MicroAire Série 5000 - Solo™ Driver 5995U
 
 25351.653024/2015-11 / 80020729002
 

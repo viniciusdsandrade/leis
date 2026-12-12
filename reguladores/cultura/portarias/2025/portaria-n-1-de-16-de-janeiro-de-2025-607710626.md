@@ -36,7 +36,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-205149 - Moda Brasileira II Â- 2005 Â- 2020
+205149 - Moda Brasileira II - 2005 - 2020
 
 Ruth Slinger
 
@@ -1076,7 +1076,7 @@ Cidade: Coremas - PB;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2316735 - Média-Documentário Â"A vida secreta do PalhaçoÂ"
+2316735 - Média-Documentário "A vida secreta do Palhaço"
 
 CASSIANO MATHEUS PREARO MOCO
 
@@ -1156,7 +1156,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2317142 - DOCUMENTÁRIO MÉDIA-METRAGEM Â- LGBTQIAPN+: PRA DIZER E SE CALA
+2317142 - DOCUMENTÁRIO MÉDIA-METRAGEM - LGBTQIAPN+: PRA DIZER E SE CALA
 
 BIANCHINI CONSULTORIA E PROJETOS LTDA
 
@@ -1256,7 +1256,7 @@ Cidade: Feira de Santana - BA;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2317333 - Â"Preservadores no Brasil - PantanalÂ"
+2317333 - "Preservadores no Brasil - Pantanal"
 
 GARAGEM FILMES LTDA - ME
 
@@ -1606,7 +1606,7 @@ Cidade: Urussanga - SC;
 
 Prazo de Captação: 01/01/2025 à 30/06/2025
 
-2317449 - BdF Entrevista Â- Cinema de direitos humanos
+2317449 - BdF Entrevista - Cinema de direitos humanos
 
 CENTRO POPULAR DE MIDIAS CPMIDIAS
 
@@ -2146,7 +2146,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 28/02/2025
 
-232830 - Olhares Cariocas Â- Oficinas Audiovisuais
+232830 - Olhares Cariocas - Oficinas Audiovisuais
 
 ALOHA CONSULTORIA & EVENTOS LTDA
 
@@ -2846,7 +2846,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/01/2025
 
-234504 - CINE EM CENA BRASIL Â- FASE 4
+234504 - CINE EM CENA BRASIL - FASE 4
 
 Ibirajá Produções Artísticas LTDA.
 
@@ -4156,7 +4156,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-239539 - NEW SCHOOL Â- DOCUMENTÁRIO CAPTAÇÃO DE RECURSOS E VENDAS
+239539 - NEW SCHOOL - DOCUMENTÁRIO CAPTAÇÃO DE RECURSOS E VENDAS
 
 NEW SCHOOL SERVICOS DIGITAIS LTDA
 
@@ -5086,7 +5086,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/03/2025
 
-240380 - Média-metragem Â"DAVIÂ"
+240380 - Média-metragem "DAVI"
 
 RAFAEL CHAVES LESSA DE CASTRO
 
@@ -5216,7 +5216,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-240437 - Batuques do Passado Â- Recontando o Carnaval de Rua de Lajeado/RS
+240437 - Batuques do Passado - Recontando o Carnaval de Rua de Lajeado/RS
 
 33.538.598 ANA PAULA TAGO
 
@@ -5418,7 +5418,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 240736 - BOI NINA RODRIGUES: Cantando a Balaiada
 
-Associação Artistica e Cultural Â"Brilho da BalaiadaÂ" Â- Bumba-Meu-Boi de Nina Rodrigues.
+Associação Artistica e Cultural "Brilho da Balaiada" - Bumba-Meu-Boi de Nina Rodrigues.
 
 CNPJ/CPF: 06.221.120/0001-03
 
@@ -5466,7 +5466,7 @@ Cidade: Encantado - RS;
 
 Prazo de Captação: 01/01/2025 à 28/02/2025
 
-240878 - Mostra Cine Garimpo Â- 1ª edição
+240878 - Mostra Cine Garimpo - 1ª edição
 
 Paralello Consultoria e Gestão de Negócios Ltda
 
@@ -5506,7 +5506,7 @@ Cidade: São Bento do Sul - SC;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-240895 - Cinco Continentes Â- Expedição México
+240895 - Cinco Continentes - Expedição México
 
 ALLEGRO PRODUCOES LTDA
 
@@ -5646,7 +5646,7 @@ Cidade: Niterói - RJ;
 
 Prazo de Captação: 01/01/2025 à 02/04/2025
 
-240999 - Desvendando a caixa-preta Â- Da glória ao descaso, a história do Aeroclube de Sorocaba
+240999 - Desvendando a caixa-preta - Da glória ao descaso, a história do Aeroclube de Sorocaba
 
 José Carlos Fineis
 
@@ -6666,7 +6666,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-241176 - OFICINAS DE FORMAÇÃO AUDIOVISUAL ONDA VERDE Â- 2ª edição
+241176 - OFICINAS DE FORMAÇÃO AUDIOVISUAL ONDA VERDE - 2ª edição
 
 ENTIDADE AMBIENTALISTA ONDA VERDE
 
@@ -7166,7 +7166,7 @@ Cidade: Cataguases - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2412181 - Brasil no Japão, Japão no Brasil Â- Um olhar bilateral pelas lentes do cinema
+2412181 - Brasil no Japão, Japão no Brasil - Um olhar bilateral pelas lentes do cinema
 
 FERNANDA BULHOES CAMARGO KOSA
 
@@ -7206,7 +7206,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2025 à 31/10/2025
 
-2412187 - Documentário Â"Vidas Deslocadas
+2412187 - Documentário "Vidas Deslocadas
 
 OUTRA ONDA CONTEUDO CULTURAL LTDA
 
@@ -7246,7 +7246,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2412191 - Festival de Cinema Mario Peixoto Â- Mangaratiba
+2412191 - Festival de Cinema Mario Peixoto - Mangaratiba
 
 VFC/RIO MARKETING CULTURAL LTDA
 
@@ -7726,7 +7726,7 @@ Cidade: Londrina - PR;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2413246 - O CARNIÇA Â- ANIMAÇÃO STOP MOTION
+2413246 - O CARNIÇA - ANIMAÇÃO STOP MOTION
 
 RICARDO FERNANDES RODRIGUES LTDA
 
@@ -7946,7 +7946,7 @@ Cidade: Resende - RJ;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2413418 - Brasil Â- Traços da China
+2413418 - Brasil - Traços da China
 
 LIQUID MEDIA LAB PRODUCOES LTDA
 
@@ -7956,7 +7956,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2413419 - Mapas Afetivos Â- Ao Redor
+2413419 - Mapas Afetivos - Ao Redor
 
 LIQUID MEDIA LAB PRODUCOES LTDA
 
@@ -8546,7 +8546,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2025 à 30/05/2025
 
-2417049 - As Aventuras de PLATENILDO Â- Descobrindo Segredos do Teatro
+2417049 - As Aventuras de PLATENILDO - Descobrindo Segredos do Teatro
 
 ANDRE MATTOS PRODUCOES ARTISTICAS LTDA
 
@@ -8636,7 +8636,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2025 à 03/10/2025
 
-2417085 - DVD Â"BAXA AGÚIA QUE A MODA É MUITO BOAÂ" VOL. 1
+2417085 - DVD "BAXA AGÚIA QUE A MODA É MUITO BOA" VOL. 1
 
 MARCELLO FABBIAN TEODORO
 
@@ -8786,7 +8786,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2417104 - Documentário Â- De Volta À Antártica
+2417104 - Documentário - De Volta À Antártica
 
 LAS RAMBLAS EDITORA E PRODUCOES ARTISTICAS LTDA
 
@@ -9106,7 +9106,7 @@ Cidade: Barueri - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-2417136 - Desafio VapeOff Â- Jovens em Cena
+2417136 - Desafio VapeOff - Jovens em Cena
 
 FUNDACAO ARY FRAUZINO PARA PESQUISA E CONTROLE DO CANCER
 
@@ -9126,7 +9126,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-241984 - PROJETO DE FORMAÇÃO E QUALIFICAÇÃO LIVRE EM AUDIOVISUAL Â- CORES DA VIDA: DOCUMENTANDO A DIVERSIDADE
+241984 - PROJETO DE FORMAÇÃO E QUALIFICAÇÃO LIVRE EM AUDIOVISUAL - CORES DA VIDA: DOCUMENTANDO A DIVERSIDADE
 
 BIANCHINI CONSULTORIA E PROJETOS LTDA
 
@@ -9636,7 +9636,7 @@ Cidade: São José dos Pinhais - PR;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-242928 - NASCI NA RESERVA NONOAI - as decisões e suas consequências no impacto da vida dos Indígenas e Colonizadores por Melhores Condições de VidaÂ".
+242928 - NASCI NA RESERVA NONOAI - as decisões e suas consequências no impacto da vida dos Indígenas e Colonizadores por Melhores Condições de Vida".
 
 ROBERTO CARLOS VALICHESKI
 
@@ -9816,7 +9816,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-243253 - III Festival Nacional de Curtas Flávio Migliaccio Â- FESTFLÁVIO 2025
+243253 - III Festival Nacional de Curtas Flávio Migliaccio - FESTFLÁVIO 2025
 
 ENSINOEMCENA-ENSINOEMCINE PRODUCOES ARTISTICAS LTDA
 
@@ -9946,7 +9946,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-243792 - DARKSLATE & CORNFLOWER Â- CURTAMETRAGEM
+243792 - DARKSLATE & CORNFLOWER - CURTAMETRAGEM
 
 MAURILIO ARRAIS MAIA NETO
 
@@ -10486,7 +10486,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-244367 - Â"Preservadores no Brasil - CaatingaÂ"
+244367 - "Preservadores no Brasil - Caatinga"
 
 GARAGEM FILMES LTDA - ME
 
@@ -10556,7 +10556,7 @@ Cidade: Maricá - RJ;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-244404 - Â"Podcast Programa Profissões da Aviação CivilÂ",
+244404 - "Podcast Programa Profissões da Aviação Civil",
 
 GG COMUNICACAO MARKETING E REPRESENTACOES LTDA
 
@@ -10646,7 +10646,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2025 à 31/10/2025
 
-244534 - Â"Café: Uma Jornada DiáriaÂ"
+244534 - "Café: Uma Jornada Diária"
 
 MoV8 Produções
 
@@ -10846,7 +10846,7 @@ Cidade: Feira de Santana - BA;
 
 Prazo de Captação: 01/01/2025 à 31/03/2025
 
-245083 - Â"Raízes de Araxá: A Força dos Vulcões e a Era dos GigantesÂ"
+245083 - "Raízes de Araxá: A Força dos Vulcões e a Era dos Gigantes"
 
 Juliano Costa Guerra
 
@@ -11336,7 +11336,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2025 à 03/03/2025
 
-245819 - CLIPE Â"VOU BEBER EM OUTRO BARÂ"
+245819 - CLIPE "VOU BEBER EM OUTRO BAR"
 
 WALISSON GERALDO DA SILVA
 
@@ -11376,7 +11376,7 @@ Cidade: Cuiabá - MT;
 
 Prazo de Captação: 01/01/2025 à 10/11/2025
 
-245863 - FORMAÇÃO E QUALIFICAÇÃO LIVRE EM AUDIOVISUAL Â- LUZ, CÂMERA, SUSTENTABILIDADE!
+245863 - FORMAÇÃO E QUALIFICAÇÃO LIVRE EM AUDIOVISUAL - LUZ, CÂMERA, SUSTENTABILIDADE!
 
 BIANCHINI CONSULTORIA E PROJETOS LTDA
 
@@ -11556,7 +11556,7 @@ Cidade: Bragança Paulista - SP;
 
 Prazo de Captação: 01/01/2025 à 27/11/2025
 
-245888 - GAMESCOM LATAM / BIG FESTIVAL Â- ONLINE
+245888 - GAMESCOM LATAM / BIG FESTIVAL - ONLINE
 
 GAMESCOM LATAM LTDA
 
@@ -12876,7 +12876,7 @@ Cidade: SAO PAULO - SP;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-247265 - Â"Sob o óleo: o músculo mais forteÂ" - Trajetória do atleta fisioculturista Geraldo Magela Aleixo.
+247265 - "Sob o óleo: o músculo mais forte" - Trajetória do atleta fisioculturista Geraldo Magela Aleixo.
 
 GERALDO MAGELA ALEIXO
 
@@ -13446,7 +13446,7 @@ Cidade: Guapimirim - RJ;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-248090 - PROJETO MARANIME 4 Â- FESTIVAL MARANHENSE DE ANIMAÇÃO E GAMES
+248090 - PROJETO MARANIME 4 - FESTIVAL MARANHENSE DE ANIMAÇÃO E GAMES
 
 FORMACAO - CENTRO DE APOIO A EDUCACAO BASICA
 
@@ -13966,7 +13966,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 30/06/2025
 
-248511 - Questão de Controle Â- O Filme
+248511 - Questão de Controle - O Filme
 
 ODIN CULTURA ENTRETENIMENTO E PUBLICIDADE LTDA
 
@@ -14096,7 +14096,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2025 à 30/04/2025
 
-248639 - NOVO CINEMA CEARENSE Â- CAPACITAÇÃO TÉCNICA AUDIOVISUAL
+248639 - NOVO CINEMA CEARENSE - CAPACITAÇÃO TÉCNICA AUDIOVISUAL
 
 FUNDACAO CEARENSE DE PESQUISA E CULTURA
 
@@ -14416,7 +14416,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2025 à 19/12/2025
 
-249179 - Documentário - Pilotos de Terra Â- Automobilismo Catarinense
+249179 - Documentário - Pilotos de Terra - Automobilismo Catarinense
 
 RAFAEL HENRIQUE DE SOUZA
 
@@ -14856,7 +14856,7 @@ Cidade: Santo André - SP;
 
 Prazo de Captação: 01/01/2025 à 31/07/2025
 
-249696 - Workshop e Websérie Â"RELATOS DE UM DOADORÂ"
+249696 - Workshop e Websérie "RELATOS DE UM DOADOR"
 
 Ronie Rodrigues Campos (Ronie Lucca)
 
@@ -14986,7 +14986,7 @@ Cidade: Joinville - SC;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-249787 - Bonito CineSur Â- Festival de Cinema Sul-americano de Bonito - 2025
+249787 - Bonito CineSur - Festival de Cinema Sul-americano de Bonito - 2025
 
 ASSOCIACAO AMIGOS DO CINEMA E DA CULTURA
 
@@ -14998,7 +14998,7 @@ Prazo de Captação: 01/01/2025 à 03/10/2025
 
 249788 - lll FESTIVAL DE CINEMA DE MARACANGALHA
 
-ASSOCIAÃÂÃÂO BENEFICENTE TERRAMOR
+ASSOCIAÇÃO BENEFICENTE TERRAMOR
 
 CNPJ/CPF: 12.491.805/0001-64
 
@@ -15206,7 +15206,7 @@ Cidade: Aparecida de Goiânia - GO;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-249824 - O Mundo Que Sei Â- Territórios de Crianças: Casa Cidade e Planeta
+249824 - O Mundo Que Sei - Territórios de Crianças: Casa Cidade e Planeta
 
 CONTENIDOS PRODUCOES E EVENTOS LTDA
 
@@ -15376,7 +15376,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-249930 - BICHOS DO PANTANAL Â- ÁLBUM AUDIOVISUAL
+249930 - BICHOS DO PANTANAL - ÁLBUM AUDIOVISUAL
 
 GIRASSOL PRODUCOES LTDA
 
@@ -15486,7 +15486,7 @@ Cidade: Ourinhos - SP;
 
 Prazo de Captação: 01/01/2025 à 17/10/2025
 
-249942 - IV AFRONTE Â- Festival de Cinema da Diversidade Racial, Sexual e de Gênero
+249942 - IV AFRONTE - Festival de Cinema da Diversidade Racial, Sexual e de Gênero
 
 CABORE PRODUTORES ASSOCIADOS LTDA
 
@@ -15586,7 +15586,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2025 à 31/12/2025
 
-249954 - Produção Curta-Metragem Reino de Azúlia Â- Um Príncipe em Fuga
+249954 - Produção Curta-Metragem Reino de Azúlia - Um Príncipe em Fuga
 
 REINO DE AZULIA LTDA
 
@@ -16738,7 +16738,7 @@ Cidade: Atibaia - SP;
 
 Prazo de Captação: 01/01/2025 à 26/09/2025
 
-245881 - JOGADA GENIAL Â- WEBSÉRIE e LIVRO - Título Provisório
+245881 - JOGADA GENIAL - WEBSÉRIE e LIVRO - Título Provisório
 
 KIWI EVENTOS LTDA
 
@@ -16770,7 +16770,7 @@ Prazo de Captação: 01/01/2025 à 25/07/2025
 
 246239 - Pequena Mari Viajante
 
-M. M. PRODUCOES ARTISTICAS LTDA Â- ME
+M. M. PRODUCOES ARTISTICAS LTDA - ME
 
 CNPJ/CPF: 20.229.013/0001-44
 

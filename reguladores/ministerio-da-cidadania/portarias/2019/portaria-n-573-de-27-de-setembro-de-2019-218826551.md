@@ -91,7 +91,7 @@ Prazo de Captação: 30/09/2019 à 31/12/2019
 
 Resumo do Projeto: Concepção, produção e apresentação da peça "O Meu Sangue Ferve Por Você", obra de teatro musical sobre a vida e a obra do artista Sidney Magal. Classificação livre.
 
-192577 - A ARTE DE PERTENCER Â- 3ª Edição
+192577 - A ARTE DE PERTENCER - 3ª Edição
 
 CLUBE SOCIAL PERTENCE LTDA - ME
 
@@ -175,7 +175,7 @@ Resumo do Projeto: Propõe a continuidade do Projeto Ritmos Brasileiros de ofici
 
 192600 - Natal de Guaíba
 
-AcÃºstica Som e Luz Ltda
+Acústica Som e Luz Ltda
 
 CNPJ/CPF: 18.709.895/0001-01
 
@@ -239,7 +239,7 @@ Prazo de Captação: 30/09/2019 à 31/12/2019
 
 Resumo do Projeto: O projeto compreende nas obras do Museu do Ipiranga,preparando-o para ser reaberto em 2022, em comemoração ao Bicentenário da Independência do Brasil, organizadas em duas ações principais: 1 - Restauraçãodo Edifício Monumento com a modernização das instalações, do transporte vertical, da acessibilidade e da cobertura. Após as obras, o museu poderá ampliar de forma significativa a sua visitação pública, podendo passar a receber um público acima de 500.000 visitantes/ano.
 
-192592 - Â"Aulas de Língua e Cultura TalianÂ"
+192592 - "Aulas de Língua e Cultura Talian"
 
 FEDERACAO DE ENTIDADES ITALO-BRASILEIRAS DO MEIO OESTE E PLANALTO CATARINENSE
 
@@ -257,7 +257,7 @@ Resumo do Projeto: Ministrar cursos de Língua Talian, para crianças, jovens, a
 
 ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )
 
-192591 - Â"MUSEU FLORESTAL OCTÁVIO VECCHIÂ"
+192591 - "MUSEU FLORESTAL OCTÁVIO VECCHI"
 
 PERFIL CULTURAL LTDA ME
 
@@ -355,7 +355,7 @@ Prazo de Captação: 30/09/2019 à 31/12/2019
 
 Resumo do Projeto: O projeto "Música e Poesia", a ser executado pela artista Sirley dos Santos, foi criado para realizar a gravação de CD e apresentações musicais cantadas com intuito de fomentar o cenário artístico regional, dando oportunidade para a artista e para profissionais apresentarem o seu trabalho através de obras com temáticas que levam à reflexão e o apoio a mulheres em momentos de adversidades.
 
-192595 - Carnaval de Rua Â- Bloco da Ose
+192595 - Carnaval de Rua - Bloco da Ose
 
 JOSE NOVAES COSTA
 

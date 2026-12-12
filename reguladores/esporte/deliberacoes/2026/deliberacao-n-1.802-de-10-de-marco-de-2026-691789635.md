@@ -638,7 +638,7 @@ Período de Captação até: 15/01/2028
 
 Proponente: Instituto Alcancar
 
-Título: The Fighters Dream
+Título: The Fighter’s Dream
 
 Registro: 2504575
 

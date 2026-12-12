@@ -27,19 +27,19 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o item 11 ao campo referente ao Estado da Bahia:
 
-
+“
 
 <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>15.373.711/0001-89</p></td>      <td rowspan="1" colspan="1"><p>100.396.939</p></td>      <td rowspan="1" colspan="1"><p>PETROLINKED EQUIPAMENTOS E SERVICOS LTDA</p></td>     </tr>    </tbody>   </table>
 
-;
+”;
 
 II - os itens 23 a 27 ao campo referente ao Estado do Rio Grande do Norte:
 
-
+“
 
 <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0003-06</p></td>      <td rowspan="1" colspan="1"><p>20.620.705-0</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0004-97</p></td>      <td rowspan="1" colspan="1"><p>20.618.192-2</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0005-78</p></td>      <td rowspan="1" colspan="1"><p>20.623.390-6</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0006-59</p></td>      <td rowspan="1" colspan="1"><p>20.619.750-0</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>44.186.763/0007-30</p></td>      <td rowspan="1" colspan="1"><p>20.642.709-3</p></td>      <td rowspan="1" colspan="1"><p>3R POTIGUAR S.A.</p></td>     </tr>    </tbody>   </table>
 
-.
+”.
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

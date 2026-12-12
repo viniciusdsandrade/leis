@@ -368,7 +368,7 @@ Kit Cânula Dynamical ArthrOzone
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 
@@ -446,7 +446,7 @@ Família LOAA-M Powerbox System
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0140614265
 
-Bainha-Guia Sailwire
+Bainha-Guia Sailwire™
 
 25351.042209/2026-39 /
 

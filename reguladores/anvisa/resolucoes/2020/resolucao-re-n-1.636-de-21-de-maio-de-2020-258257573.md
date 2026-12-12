@@ -247,7 +247,7 @@ MÁSCARA CIRÚRGICA TRIPA DESCARTÁVEL COM ELÁSTICO
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Vercise GEVIA  - Sistema de Estimulação Cerebral Profunda
+Vercise GEVIA ™ - Sistema de Estimulação Cerebral Profunda
 
 25351.571952/2017-19 / 10341350931
 
@@ -631,7 +631,7 @@ HSV 1&2 IgM
 
 GUERBET IMAGEM DO BRASIL LTDA / 30.153.811/0001-93
 
-Microcateter SequrE® e Drakon
+Microcateter SequrE® e Drakon™
 
 25351.112244/2019-01 / 80136710211
 

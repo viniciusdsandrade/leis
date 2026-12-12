@@ -103,7 +103,7 @@ CPMH - Comércio e Indústria de Produtos Médico-Hospitalares e Odontológicos 
 
 DOC MED COMERCIO IMPORTACAO E EXPORTACAO LTDA / 66.877.184/0001-80
 
-Sistema de Substituição de Prótese de Quadril Latitud Não Cimentado
+Sistema de Substituição de Prótese de Quadril Latitud™ Não Cimentado
 
 25351.103945/2020-85 /
 
@@ -209,7 +209,7 @@ Proc
 
 Medical Log Comercio de Produtos Medicos Ltda - EPP / 20.541.898/0001-12
 
-SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS
+SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS™
 
 25351.038722/2020-30 / 81325540001
 

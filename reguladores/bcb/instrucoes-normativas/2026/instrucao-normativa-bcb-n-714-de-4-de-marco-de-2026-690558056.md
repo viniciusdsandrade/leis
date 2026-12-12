@@ -472,15 +472,15 @@ Detalhamentos das Informações Necessárias
 
 I - o propósito do arranjo, na forma do disposto no art. 8º.
 
- Definição do propósito do arranjo (compra ou transferência).
+• Definição do propósito do arranjo (compra ou transferência).
 
- Definição da modalidade de relacionamento dos usuários finais com a instituição participante do arranjo (conta de pagamento pré-paga, conta de
+• Definição da modalidade de relacionamento dos usuários finais com a instituição participante do arranjo (conta de pagamento pré-paga, conta de
 
 II - a modalidade de relacionamento dos usuários finais com a instituição participante, na forma do disposto no art. 9º.
 
 pagamento pós-paga, conta de depósito ou relacionamento eventual).
 
- Definição da abrangência territorial do arranjo de pagamento (doméstico ou transfronteiriço). O arranjo transfronteiriço não engloba o arranjo doméstico. Se um instrumento puder ser utilizado tanto no âmbito doméstico quanto no transfronteiriço, esse instrumento dá acesso a dois arranjos de pagamento distintos.
+• Definição da abrangência territorial do arranjo de pagamento (doméstico ou transfronteiriço). O arranjo transfronteiriço não engloba o arranjo doméstico. Se um instrumento puder ser utilizado tanto no âmbito doméstico quanto no transfronteiriço, esse instrumento dá acesso a dois arranjos de pagamento distintos.
 
 Nota(s):
 
@@ -492,7 +492,7 @@ O enquadramento pelo instituidor em mais de um tipo de propósito, em mais de um
 
 IV - os tipos de instrumentos de pagamento utilizados para iniciar cada transação de pagamento em todas as formas previstas no processo
 
- Detalhamento de cada instrumento de pagamento aceito para iniciar uma transação de pagamento em um arranjo, contemplando, no mínimo:
+• Detalhamento de cada instrumento de pagamento aceito para iniciar uma transação de pagamento em um arranjo, contemplando, no mínimo:
 
 \- procedimentos de utilização;
 
@@ -508,7 +508,7 @@ de autorização no âmbito do arranjo.
 
 V - as regras para o uso da marca.
 
- Descrição dos requisitos, direitos, deveres, restrições ou proibições de uso, regras de proteção e de exceção, aplicáveis aos participantes e a arranjos com os quais haja acordos de interoperabilidade.
+• Descrição dos requisitos, direitos, deveres, restrições ou proibições de uso, regras de proteção e de exceção, aplicáveis aos participantes e a arranjos com os quais haja acordos de interoperabilidade.
 
 Nota(s):
 
@@ -516,27 +516,27 @@ O regulamento deve abranger todas as marcas de propriedade do instituidor relaci
 
 VI - a previsão das modalidades de participantes, especificando as atribuições de cada modalidade, os critérios e requisitos de participação,
 
- Descrição de todas as modalidades de participação, conforme estabelece o art. 11 do Anexo I à Resolução BCB nº 150, de 2021, especificando para cada modalidade os critérios e requisitos de participação, que podem incluir, entre outras, exigências de capital mínimo, padrões tecnológicos de acesso, infraestrutura mínima exigida, certificados e avaliações emitidos por terceiros.
+• Descrição de todas as modalidades de participação, conforme estabelece o art. 11 do Anexo I à Resolução BCB nº 150, de 2021, especificando para cada modalidade os critérios e requisitos de participação, que podem incluir, entre outras, exigências de capital mínimo, padrões tecnológicos de acesso, infraestrutura mínima exigida, certificados e avaliações emitidos por terceiros.
 
- Descrição dos direitos, deveres e eventuais restrições impostas aos participantes.
+• Descrição dos direitos, deveres e eventuais restrições impostas aos participantes.
 
- Descrição dos critérios de adesão e de exclusão objetivamente definidos e não discriminatórios entre participantes, assegurando tratamento isonômico
+• Descrição dos critérios de adesão e de exclusão objetivamente definidos e não discriminatórios entre participantes, assegurando tratamento isonômico
 
 suspensão e exclusão de participantes.
 
 entre participantes de mesma modalidade.
 
- Procedimentos homologatórios de novos participantes contemplando:
+• Procedimentos homologatórios de novos participantes contemplando:
 
- os procedimentos para a solicitação de participação no arranjo, com a indicação do prazo para a manifestação do instituidor sobre a adequação do pedido;
+• os procedimentos para a solicitação de participação no arranjo, com a indicação do prazo para a manifestação do instituidor sobre a adequação do pedido;
 
- os procedimentos prévios à efetiva participação, com o prazo para a manifestação do instituidor sobre a realização desses procedimentos;
+• os procedimentos prévios à efetiva participação, com o prazo para a manifestação do instituidor sobre a realização desses procedimentos;
 
- a especificação e o detalhamento de cada etapa de testes de homologação, indicando a forma e os parâmetros para a realização dos testes, e os prazos para a realização de cada etapa de testes e para a manifestação do instituidor sobre o resultado dos testes realizados;
+• a especificação e o detalhamento de cada etapa de testes de homologação, indicando a forma e os parâmetros para a realização dos testes, e os prazos para a realização de cada etapa de testes e para a manifestação do instituidor sobre o resultado dos testes realizados;
 
- os critérios que definem a ordem de início dos procedimentos homologatórios, se houver pedidos simultâneos de participação; e
+• os critérios que definem a ordem de início dos procedimentos homologatórios, se houver pedidos simultâneos de participação; e
 
- o prazo e os critérios para o início das atividades, pelo participante, após sua homologação.
+• o prazo e os critérios para o início das atividades, pelo participante, após sua homologação.
 
 Nota(s)
 
@@ -544,7 +544,7 @@ Os direitos, deveres e responsabilidades devem ser proporcionais e coerentes com
 
 VII - a descrição detalhada do processo de autorização da transação de pagamento, contemplando os critérios aplicáveis, a atribuição de
 
- Descrição detalhada do processo de autorização da transação de pagamento e seu fluxo informacional (particularizado por arranjo), contemplando:
+• Descrição detalhada do processo de autorização da transação de pagamento e seu fluxo informacional (particularizado por arranjo), contemplando:
 
 \- os critérios e procedimentos para registro da transação de pagamento, a comunicação entre as partes envolvidas, a confirmação, a autenticação e a aceitação da transação de pagamento;
 
@@ -556,33 +556,33 @@ responsabilidades entre participantes e a definição do momento em que a transa
 
 VIII - a identificação dos motivos de devolução das transações de pagamento e a descrição do respectivo processo.
 
- Descrição dos critérios de autorização da transação de pagamento, situações em que a transação não é autorizada (rejeição) e as situações, em que sendo autorizada, ela é estornada ou revertida, nos casos que envolvem ou não disputa entres os usuários finais (pagador e recebedor).
+• Descrição dos critérios de autorização da transação de pagamento, situações em que a transação não é autorizada (rejeição) e as situações, em que sendo autorizada, ela é estornada ou revertida, nos casos que envolvem ou não disputa entres os usuários finais (pagador e recebedor).
 
- Definição dos tipos de eventos que podem ocorrer após a autorização de uma transação de pagamento que resultam no processo de devolução da transação, com o objetivo de evitar equívocos de interpretação entre os participantes. Exemplos de eventos a serem definidos: rejeição, devolução, estorno e reversão. Para cada tipo de evento descrever objetivamente o fato gerador, o fluxo informacional entre os agentes envolvidos a cada etapa do processo e
+• Definição dos tipos de eventos que podem ocorrer após a autorização de uma transação de pagamento que resultam no processo de devolução da transação, com o objetivo de evitar equívocos de interpretação entre os participantes. Exemplos de eventos a serem definidos: rejeição, devolução, estorno e reversão. Para cada tipo de evento descrever objetivamente o fato gerador, o fluxo informacional entre os agentes envolvidos a cada etapa do processo e
 
 as eventuais cobranças financeiras.
 
 IX - a definição do sistema de compensação e de liquidação utilizado na liquidação entre diferentes instituições participantes do arranjo,
 
- Identificação do sistema de compensação e de liquidação escolhido conforme os critérios estabelecidos no art. 30 do Anexo I à Resolução BCB nº 150, de 2021.
+• Identificação do sistema de compensação e de liquidação escolhido conforme os critérios estabelecidos no art. 30 do Anexo I à Resolução BCB nº 150, de 2021.
 
- Detalhamento dos procedimentos específicos do processo de compensação e liquidação, quando aplicável, particularizando por arranjo.
+• Detalhamento dos procedimentos específicos do processo de compensação e liquidação, quando aplicável, particularizando por arranjo.
 
- Determinação explícita da obrigatoriedade de que todos subcredenciadores participantes do arranjo liquidem de forma centralizada (§5º-A do art. 30 do Anexo I à Resolução BCB nº 150, de 2021).
+• Determinação explícita da obrigatoriedade de que todos subcredenciadores participantes do arranjo liquidem de forma centralizada (§5º-A do art. 30 do Anexo I à Resolução BCB nº 150, de 2021).
 
 respeitadas disposições específicas sobre o tema previstas neste Regulamento.
 
- Descrição dos mecanismos que garantem o repasse informacional de participantes ao sistema de compensação e liquidação das obrigações liquidadas de forma não centralizada e das penalidades em caso de eventual descumprimento (§§ 11 e 12 do art. 30 do Anexo I à Resolução BCB nº 150, de 2021).
+• Descrição dos mecanismos que garantem o repasse informacional de participantes ao sistema de compensação e liquidação das obrigações liquidadas de forma não centralizada e das penalidades em caso de eventual descumprimento (§§ 11 e 12 do art. 30 do Anexo I à Resolução BCB nº 150, de 2021).
 
 X - a definição dos prazos máximos para envio da transação de pagamento ao sistema de compensação e de liquidação e para a
 
- Descrição dos prazos máximos dos vários fluxos entre os participantes e o sistema de compensação e liquidação adotado pelo instituidor (particularizado por arranjo):
+• Descrição dos prazos máximos dos vários fluxos entre os participantes e o sistema de compensação e liquidação adotado pelo instituidor (particularizado por arranjo):
 
- prazos de envio da transação de pagamento autorizada ao sistema de compensação e de liquidação;
+• prazos de envio da transação de pagamento autorizada ao sistema de compensação e de liquidação;
 
- prazos para envio dos recursos pelos participantes ao próximo elo da cadeia de pagamento; e
+• prazos para envio dos recursos pelos participantes ao próximo elo da cadeia de pagamento; e
 
- prazo máximo para a disponibilização de recursos para livre movimentação pelo recebedor da transação de pagamento.
+• prazo máximo para a disponibilização de recursos para livre movimentação pelo recebedor da transação de pagamento.
 
 disponibilização de recursos para livre movimentação pelo recebedor da transação de pagamento.
 
@@ -594,7 +594,7 @@ As transações de aporte devem ocorrer exclusivamente por meio de arranjos com 
 
 XI - a identificação dos riscos nos quais os participantes e o próprio instituidor incorrem em função das regras e dos procedimentos que disciplinam
 
- Descrição detalhada do tratamento dado a todos os riscos previstos no art. 32 do Anexo I à Resolução BCB nº 150, de 2021, incluindo, no mínimo:
+• Descrição detalhada do tratamento dado a todos os riscos previstos no art. 32 do Anexo I à Resolução BCB nº 150, de 2021, incluindo, no mínimo:
 
 \- os critérios e o modelo de avaliação e de classificação de risco (rating) dos participantes em relação ao risco financeiro que esses participantes representam para a prestação do serviço de pagamento do arranjo;
 
@@ -616,31 +616,31 @@ execução e ao papel do instituidor e dos participantes nesse processo em confo
 
 \- a forma de integração das regras e dos procedimentos para tratamento de falhas de obrigações de liquidação entre participantes já definidos no regulamento do sistema de compensação e de liquidação estabelecido no arranjo como mecanismo de gerenciamento de riscos.
 
- Descrição detalhada dos controles e procedimentos com o objetivo de detectar e corrigir preventivamente potenciais falhas no cumprimento de
+• Descrição detalhada dos controles e procedimentos com o objetivo de detectar e corrigir preventivamente potenciais falhas no cumprimento de
 
 responsabilidades associadas.
 
 obrigações entre participantes.
 
- Regras e procedimentos para recomposição de garantias individuais de participantes e dos outros mecanismos de gestão de riscos financeiros, assim como do fundo de garantia do instituidor em caso de utilização desses recursos, a serem recompostos em prazo não superior a trinta dias.
+• Regras e procedimentos para recomposição de garantias individuais de participantes e dos outros mecanismos de gestão de riscos financeiros, assim como do fundo de garantia do instituidor em caso de utilização desses recursos, a serem recompostos em prazo não superior a trinta dias.
 
- Descrição dos mecanismos capazes de assegurar o repasse de recursos entre os participantes do arranjo destinados ao pagamento ao usuário final recebedor, nos termos dos arts. 12-A, 12-B e 12-C da Lei nº 12.865, de 9 de outubro de 2013.
+• Descrição dos mecanismos capazes de assegurar o repasse de recursos entre os participantes do arranjo destinados ao pagamento ao usuário final recebedor, nos termos dos arts. 12-A, 12-B e 12-C da Lei nº 12.865, de 9 de outubro de 2013.
 
- Identificação dos mecanismos de proteção e de segurança da informação, de redes, de sites, de servidores e de canais de comunicação.
+• Identificação dos mecanismos de proteção e de segurança da informação, de redes, de sites, de servidores e de canais de comunicação.
 
- Identificação dos mecanismos de rastreamento das transações de pagamento.
+• Identificação dos mecanismos de rastreamento das transações de pagamento.
 
- Identificação dos mecanismos de detecção e acompanhamento de fraudes e golpes e de transações de pagamento suspeitas.
+• Identificação dos mecanismos de detecção e acompanhamento de fraudes e golpes e de transações de pagamento suspeitas.
 
- Descrição dos procedimentos de monitoramento das falhas de segurança.
+• Descrição dos procedimentos de monitoramento das falhas de segurança.
 
- Descrição dos mecanismos de contingência quando da indisponibilidade de sistemas.
+• Descrição dos mecanismos de contingência quando da indisponibilidade de sistemas.
 
- Descrição das rotinas e procedimentos de monitoramento e auditoria dos participantes a serem realizados no âmbito dos arranjos instituídos, estabelecendo, no mínimo, os critérios e a metodologia utilizados; especificando, quando aplicável, os parâmetros, certificações, limites, condições e definindo os requisitos técnicos, operacionais e de segurança.
+• Descrição das rotinas e procedimentos de monitoramento e auditoria dos participantes a serem realizados no âmbito dos arranjos instituídos, estabelecendo, no mínimo, os critérios e a metodologia utilizados; especificando, quando aplicável, os parâmetros, certificações, limites, condições e definindo os requisitos técnicos, operacionais e de segurança.
 
- Previsão de vedação à exigência de garantias entre participantes.
+• Previsão de vedação à exigência de garantias entre participantes.
 
- Previsão de que o instituidor responderá pela liquidação integral das transações autorizadas, inclusive com recursos próprios caso os mecanismos de
+• Previsão de que o instituidor responderá pela liquidação integral das transações autorizadas, inclusive com recursos próprios caso os mecanismos de
 
 proteção e gestão de riscos por ele adotados se mostrem insuficientes.
 
@@ -672,7 +672,7 @@ As regras e as metodologias estabelecidas referentes a gestão de riscos finance
 
 XII - a estrutura das tarifas e outras formas de remuneração, regulares e eventuais, incluindo as cobradas pelo instituidor e as
 
- Descrição das estruturas de tarifas e outras formas de remuneração em seção específica (art. 42, parágrafo único do Anexo I à Resolução BCB nº 150, de 2021), com informações suficientes para permitir aos participantes identificar de forma clara, direta e objetiva cada uma das tarifas e outras formas de cobrança de valores que remuneram, direta ou indiretamente, o instituidor ou outros participantes do arranjo, incluindo, no mínimo:
+• Descrição das estruturas de tarifas e outras formas de remuneração em seção específica (art. 42, parágrafo único do Anexo I à Resolução BCB nº 150, de 2021), com informações suficientes para permitir aos participantes identificar de forma clara, direta e objetiva cada uma das tarifas e outras formas de cobrança de valores que remuneram, direta ou indiretamente, o instituidor ou outros participantes do arranjo, incluindo, no mínimo:
 
 \- nome, descrição, fato gerador e identificador da tarifa;
 
@@ -688,15 +688,15 @@ tarifas cobradas entre os participantes do arranjo, bem como as metodologias de 
 
 \- forma de cobrança (periódica ou no fluxo de liquidação).
 
- O regulamento deve vedar o estabelecimento, entre participantes, de outras formas de tarifa ou remuneração que não as expressamente previstas no regulamento do arranjo (art. 39, parágrafo único, inciso II, do Anexo I a esta Resolução).
+• O regulamento deve vedar o estabelecimento, entre participantes, de outras formas de tarifa ou remuneração que não as expressamente previstas no regulamento do arranjo (art. 39, parágrafo único, inciso II, do Anexo I a esta Resolução).
 
- No caso de arranjos domésticos, as tarifas, penalidades e outras formas de remuneração, devem ser expressas em reais, sem indexação a outras moedas (art. 19, §8º, do Anexo I à Resolução BCB nº 150, de 2021).
+• No caso de arranjos domésticos, as tarifas, penalidades e outras formas de remuneração, devem ser expressas em reais, sem indexação a outras moedas (art. 19, §8º, do Anexo I à Resolução BCB nº 150, de 2021).
 
- O instituidor disponibilizará gratuitamente aos participantes, em periodicidade definida no regulamento, relatórios auditáveis que permitam conciliação
+• O instituidor disponibilizará gratuitamente aos participantes, em periodicidade definida no regulamento, relatórios auditáveis que permitam conciliação
 
 financeira, rastreabilidade e monitoramento das transações, incluindo métricas e trilhas de auditoria.
 
- A contratação de serviços facultativos deve exigir adesão voluntária, expressa e contratual específica, vedada a vinculação automática.
+• A contratação de serviços facultativos deve exigir adesão voluntária, expressa e contratual específica, vedada a vinculação automática.
 
 Nota(s)
 
@@ -704,21 +704,21 @@ Nota(s)
 
 XIII - a delimitação de responsabilidades entre o instituidor e seus participantes;
 
- Delimitação detalhada das responsabilidades entre o instituidor e os seus participantes (e entre os participantes do arranjo), relativos ao equilíbrio das relações, ao acesso não discriminatório e à proporcionalidade dos requisitos de participação, direitos, deveres e responsabilidades próprias dos participantes ou a eles atribuídas em decorrência de seus relacionamentos com terceiros contratados;
+• Delimitação detalhada das responsabilidades entre o instituidor e os seus participantes (e entre os participantes do arranjo), relativos ao equilíbrio das relações, ao acesso não discriminatório e à proporcionalidade dos requisitos de participação, direitos, deveres e responsabilidades próprias dos participantes ou a eles atribuídas em decorrência de seus relacionamentos com terceiros contratados;
 
 XIV - a delimitação de responsabilidades entre os participantes do arranjo.
 
- Delimitação detalhada das responsabilidades por modalidade de participação, conforme estabelece o art. 11 do Anexo I à Resolução BCB nº 150, de 2021, individualmente e com relação a outros participantes, a exemplo de padrões operacionais mínimos, segurança de informação, mensageria, captura e transmissão das informações pertinentes, em formato e prazo estabelecidos, evitando riscos indevidos para outros participantes.
+• Delimitação detalhada das responsabilidades por modalidade de participação, conforme estabelece o art. 11 do Anexo I à Resolução BCB nº 150, de 2021, individualmente e com relação a outros participantes, a exemplo de padrões operacionais mínimos, segurança de informação, mensageria, captura e transmissão das informações pertinentes, em formato e prazo estabelecidos, evitando riscos indevidos para outros participantes.
 
- Descrição clara das obrigações de pagamento de um participante para o próximo participante da cadeia de pagamentos.
+• Descrição clara das obrigações de pagamento de um participante para o próximo participante da cadeia de pagamentos.
 
 XV - a governança dos processos decisórios no âmbito do arranjo, observado o disposto na Seção VI do Capítulo IV.
 
- Detalhamento da governança dos processos decisórios no âmbito do arranjo, contemplando as políticas e os procedimentos para a tomada de decisões que impactem as regras de funcionamento do arranjo, assim como a descrição dos processos e dos canais de comunicação estabelecidos para participantes e para associações representativas.
+• Detalhamento da governança dos processos decisórios no âmbito do arranjo, contemplando as políticas e os procedimentos para a tomada de decisões que impactem as regras de funcionamento do arranjo, assim como a descrição dos processos e dos canais de comunicação estabelecidos para participantes e para associações representativas.
 
 XVI - as regras para resolução de disputas entre os participantes e entre os participantes e o instituidor.
 
- Detalhamento de todas as formas de disputa, inclusive de chargeback, incluindo:
+• Detalhamento de todas as formas de disputa, inclusive de chargeback, incluindo:
 
 \- os direitos, as obrigações e as responsabilidades do instituidor e de cada parte no processo;
 
@@ -730,7 +730,7 @@ XVI - as regras para resolução de disputas entre os participantes e entre os p
 
 \- os prazos máximos de chargeback e a respectiva responsabilidade financeira dos participantes e/ou do instituidor, quando aplicável.
 
- Vedação à incidência de chargeback nos casos em que a disputa decorrer de desacordos comerciais entre os usuários finais derivados de decretação de falência ou de insolvência civil do usuário final recebedor.
+• Vedação à incidência de chargeback nos casos em que a disputa decorrer de desacordos comerciais entre os usuários finais derivados de decretação de falência ou de insolvência civil do usuário final recebedor.
 
 Nota(s):
 
@@ -742,7 +742,7 @@ As regras para resolução de disputa devem que atender às seguintes premissas 
 
 XVII - as penalidades, inclusive pecuniárias, aplicáveis aos participantes quando do descumprimento das regras contratuais de negócio,
 
- Descrição das penalidades com informações suficientes para permitir aos participantes identificar de forma clara, direta e objetiva cada uma das penalidades a que estão sujeitos, incluindo, no mínimo:
+• Descrição das penalidades com informações suficientes para permitir aos participantes identificar de forma clara, direta e objetiva cada uma das penalidades a que estão sujeitos, incluindo, no mínimo:
 
 \- nome, descrição, tipificação da conduta (fato gerador) e identificador da penalidade;
 
@@ -768,13 +768,13 @@ No caso de arranjos domésticos, as tarifas, penalidades e outras formas de remu
 
 XVIII - os critérios e as condições para terceirização de atividades pelos participantes e as regras para evitar que um terceirizado
 
- Descrição dos critérios e das condições para terceirização de atividades pelos participantes do arranjo de pagamento, contemplando a identificação daquelas passíveis de terceirização pelo instituidor, incluindo a obrigação do participante contratante de garantir a aderência do terceiro às regras dos arranjos de pagamento e a de cadastrar o terceiro junto ao instituidor, quando aplicável.
+• Descrição dos critérios e das condições para terceirização de atividades pelos participantes do arranjo de pagamento, contemplando a identificação daquelas passíveis de terceirização pelo instituidor, incluindo a obrigação do participante contratante de garantir a aderência do terceiro às regras dos arranjos de pagamento e a de cadastrar o terceiro junto ao instituidor, quando aplicável.
 
 possa restringir a competição no mercado em que atua o participante contratante.
 
 XIX - os padrões mínimos relativos a requisitos operacionais a serem adotados pelos participantes do arranjo, de que trata o art. 4º, inciso I
 
- Descrição dos padrões mínimos relativos a requisitos operacionais a serem adotados pelas instituições participantes do arranjo, relacionados, entre outros, a:
+• Descrição dos padrões mínimos relativos a requisitos operacionais a serem adotados pelas instituições participantes do arranjo, relacionados, entre outros, a:
 
 \- prevenção a ilícitos cambiais, lavagem de dinheiro e combate ao financiamento do terrorismo e da proliferação de armas de destruição em massa;
 
@@ -808,9 +808,9 @@ Os requisitos operacionais mínimos podem incluir, entre outros:
 
 XX - as regras e os mecanismos de interoperabilidade entre os participantes do arranjo.
 
- Descrição dos mecanismos de interoperabilidade entre os participantes do arranjo, contemplando a identificação, a descrição das regras, dos procedimentos e das tecnologias que viabilizem que participantes de um mesmo arranjo de pagamento se relacionem de forma não discriminatória.
+• Descrição dos mecanismos de interoperabilidade entre os participantes do arranjo, contemplando a identificação, a descrição das regras, dos procedimentos e das tecnologias que viabilizem que participantes de um mesmo arranjo de pagamento se relacionem de forma não discriminatória.
 
- Previsão de vedação de que credenciadores e subcredenciadores possam restringir ou discriminar transações que envolvam emissores regularmente habilitados nos arranjos de pagamento (art. 35-F do Anexo I à Resolução BCB nº 150, de 2021).
+• Previsão de vedação de que credenciadores e subcredenciadores possam restringir ou discriminar transações que envolvam emissores regularmente habilitados nos arranjos de pagamento (art. 35-F do Anexo I à Resolução BCB nº 150, de 2021).
 
 Nota(s)
 
@@ -818,7 +818,7 @@ Nota(s)
 
 XXI - as regras e os mecanismos de interoperabilidade com outros arranjos, incluindo a previsão de transferência de recursos
 
- Descrição dos mecanismos de interoperabilidade que viabilizem, por meio de regras, procedimentos e tecnologias compatíveis o fluxo de recursos entre usuários finais de diferentes arranjos de pagamento, formalizado por modelo de contrato de interoperabilidade, nas situações exigidas por norma, de forma não discriminatória, contemplando no mínimo:
+• Descrição dos mecanismos de interoperabilidade que viabilizem, por meio de regras, procedimentos e tecnologias compatíveis o fluxo de recursos entre usuários finais de diferentes arranjos de pagamento, formalizado por modelo de contrato de interoperabilidade, nas situações exigidas por norma, de forma não discriminatória, contemplando no mínimo:
 
 \- os requisitos operacionais e técnicos dos arranjos de pagamentos e dos instituidores que podem participar da interoperabilidade, como, por exemplo, certificações ou serviços de pagamentos específicos;
 
@@ -830,7 +830,7 @@ entre eles.
 
 XXII - a delimitação de responsabilidades entre o instituidor e seus participantes relativamente à gestão do atendimento prestado ao
 
- Estabelecimento claro das obrigações com relação aos usuários pagadores, contemplando no mínimo:
+• Estabelecimento claro das obrigações com relação aos usuários pagadores, contemplando no mínimo:
 
 \- procedimentos e requerimentos para atuação dos participantes no seu arranjo, que contemplem o atendimento prestado ao usuário pagador, incluindo a mediação de conflitos;
 

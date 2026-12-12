@@ -261,7 +261,7 @@ Di Paolo, N., Gaggiotti, E. & Galli, F. Extracorporeal blood oxygenation and ozo
 
 EIGA. European industrial gases association AISBL. Comparison of European, US & Japanese pharmacopoeia monographs for medicinal gases. MGC Doe 152/11/E Revision of Doe 152/08. Avenue des Arts 3-5 B 1210 Brussels. www.eiga.eu IRevised 07/06/20131. (2011).
 
-El Hadary, A.A.,Yassin, H.H., Mekhemer. S.T. Holmes, J.C.& Grootve d, M. Evaluation of the effect of ozonated plant oils on the quality of osseointegration of dental implants under the influence of cyclosporin a: an in vivo study.J Oral lmplantol 37.247-57 (2011).
+El Hadary, A.A.,Yassin, H.H., Mekhemer. S.T.• Holmes, J.C.& Grootve d, M. Evaluation of the effect of ozonated plant oils on the quality of osseointegration of dental implants under the influence of cyclosporin a: an in vivo study.J Oral lmplantol 37.247-57 (2011).
 
 European Union Directive 2002/95/EC on the restriction of the use of certain hazardous substan- ces in electrical and electronic equipment CEEE> is referred to as RoHS 1{27 January 2003): and the recast Directive 2011/65/EU is referred to as RoHS 2. lt carne into force on the 21st July 2011. http:// www.conformance.eo.uk/adirectives/doku.php?id=rohs. in Official Journal of the European Union (ed. Communities, T.C.o.t.E.) (2003).
 
@@ -319,7 +319,7 @@ Mayer, C., Soyka, M. & Naber, D. !Paranoid hallucinatory psychoses in an HIV inf
 
 McKenna, D.F., Borzabadi-Farahani,A. & Lynch, E. The effect of subgingival ozone and/or hydro­ gen peroxide on the development of peri-implant mucositis: a double-blind randomized centro- Lled trial. lnt J Oral Maxi lofac lmplants 28, 1483-9 (2013).
 
-Menéndez, s. González, R. & Ledea, O. Ozono. aspectos básicos y aplicaciones clínicas, CCENIC, La Habana, 2008).
+Menéndez, s.• González, R. & Ledea, O. Ozono. aspectos básicos y aplicaciones clínicas, CCENIC, La Habana, 2008).
 
 Menzel. D.B. Ozone: an overview of its toxicity in man and animals. J Toxicol Environ Health 13, 183-204 (1984).
 

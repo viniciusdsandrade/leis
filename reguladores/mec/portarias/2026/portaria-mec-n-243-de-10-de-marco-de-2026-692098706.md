@@ -138,47 +138,47 @@ Dados Estruturados extraídos da PNP para cálculo da Matrícula Total
 
 Alunos Matriculados por Ciclo destacando os seguintes itens:
 
- UF do Instituto;
+• UF do Instituto;
 
- Município do Campus;
+• Município do Campus;
 
- Nome do Instituto - Nome do Campus;
+• Nome do Instituto - Nome do Campus;
 
- Modalidade de Ensino (presencial ou a distância);
+• Modalidade de Ensino (presencial ou a distância);
 
- Área ou Eixo do Curso;
+• Área ou Eixo do Curso;
 
- Tipo do Curso (ensino básico, ensino fundamental, ensino médio, técnico, tecnológico, licenciatura, graduação, especialização, mestrado profissional, mestrado, doutorado, formação inicial e continuada);
+• Tipo do Curso (ensino básico, ensino fundamental, ensino médio, técnico, tecnológico, licenciatura, graduação, especialização, mestrado profissional, mestrado, doutorado, formação inicial e continuada);
 
- Proeja (sim ou não);
+• Proeja (sim ou não);
 
- Nome do Curso;
+• Nome do Curso;
 
- Peso do Curso (baseado em levantamento efetuado pela Comissão de Pesos e Bonificação);
+• Peso do Curso (baseado em levantamento efetuado pela Comissão de Pesos e Bonificação);
 
- Curso de Agropecuária - sim ou não (baseado em levantamento efetuado pela Comissão de Pesos e Bonificação);
+• Curso de Agropecuária - sim ou não (baseado em levantamento efetuado pela Comissão de Pesos e Bonificação);
 
- Código do Ciclo;
+• Código do Ciclo;
 
- Nome do Ciclo;
+• Nome do Ciclo;
 
- Financiamento Externo (sim ou não);
+• Financiamento Externo (sim ou não);
 
- Data Inicial do Período Analisado;
+• Data Inicial do Período Analisado;
 
- Data Final do Período Analisado;
+• Data Final do Período Analisado;
 
- Data do Início do Ciclo;
+• Data do Início do Ciclo;
 
- Data do Fim do Ciclo;
+• Data do Fim do Ciclo;
 
- Carga Horária do Ciclo;
+• Carga Horária do Ciclo;
 
- Número de Vagas Ofertadas por Ciclo (ou matrículas iniciais);
+• Número de Vagas Ofertadas por Ciclo (ou matrículas iniciais);
 
- Número de Matrículas Ativas no Período Analisado; e
+• Número de Matrículas Ativas no Período Analisado; e
 
- Número de Matrículas de Alunos que Concluíram o Curso (formados).
+• Número de Matrículas de Alunos que Concluíram o Curso (formados).
 
 Cálculo da Matrícula Total com base na PNP
 
@@ -470,41 +470,41 @@ MTM08 = Matrículas Totais dos Cursos MOOC
 
 Critérios utilizados como referência para os pesos dos curso
 
- Número de laboratórios profissionalizantes previstos para cada curso técnico conforme Catálogo Nacional de Cursos Técnicos - CNCT 2022.
+• Número de laboratórios profissionalizantes previstos para cada curso técnico conforme Catálogo Nacional de Cursos Técnicos - CNCT 2022.
 
- 1 laboratório: Peso 1,0;
+• 1 laboratório: Peso 1,0;
 
- 2 laboratórios: Peso 1,5;
+• 2 laboratórios: Peso 1,5;
 
- 3 laboratórios: Peso 2,0; e
+• 3 laboratórios: Peso 2,0; e
 
- 4 ou mais laboratórios: Peso 2,5.
+• 4 ou mais laboratórios: Peso 2,5.
 
- Divisão dos Pesos:
+• Divisão dos Pesos:
 
- Cursos de Formação Inicial e Continuada: Peso 1,0;
+• Cursos de Formação Inicial e Continuada: Peso 1,0;
 
- Ensino Básico: Peso 2,0;
+• Ensino Básico: Peso 2,0;
 
- Ensino Fundamental I: Peso 2,0;
+• Ensino Fundamental I: Peso 2,0;
 
- Ensino Fundamental II: Peso 1,5 (em função dos laboratórios propedêuticos);
+• Ensino Fundamental II: Peso 1,5 (em função dos laboratórios propedêuticos);
 
- Ensino Médio: Peso 1,5 (em função dos laboratórios propedêuticos);
+• Ensino Médio: Peso 1,5 (em função dos laboratórios propedêuticos);
 
- Cursos Técnicos: Peso de acordo com critério de referência. Cursos integrados terão no mínimo Peso 1,5 (em função dos laboratórios propedêuticos); e
+• Cursos Técnicos: Peso de acordo com critério de referência. Cursos integrados terão no mínimo Peso 1,5 (em função dos laboratórios propedêuticos); e
 
- Cursos Proeja: Peso 2,5.
+• Cursos Proeja: Peso 2,5.
 
- Cursos Superiores:
+• Cursos Superiores:
 
- Tecnologia e Bacharelados: Verticalização a partir do critério de referência;
+• Tecnologia e Bacharelados: Verticalização a partir do critério de referência;
 
- Licenciaturas: Todos os cursos com peso 2,5;
+• Licenciaturas: Todos os cursos com peso 2,5;
 
- Pós-Graduação Lato Sensu: indicação de peso a partir dos critérios de referência; e
+• Pós-Graduação Lato Sensu: indicação de peso a partir dos critérios de referência; e
 
- Pós-Graduação Stricto Sensu: Peso 2,5 mais bonificação de 50% = Peso 3,75.
+• Pós-Graduação Stricto Sensu: Peso 2,5 mais bonificação de 50% = Peso 3,75.
 
 2 - CÁLCULOS DO BLOCO QUALIDADE E EFICIÊNCIA
 
@@ -587,11 +587,11 @@ Tabela 5 - Faixas do EJA para o IAML
 
 Para se calcular o IAML Equalizado, são atribuídos pesos aos respectivos cursos:
 
- Cursos Técnicos - Peso 7;
+• Cursos Técnicos - Peso 7;
 
- Formação de Professores - Peso 2; e
+• Formação de Professores - Peso 2; e
 
- Educação de Jovens e Adultos - Peso 1.
+• Educação de Jovens e Adultos - Peso 1.
 
 Destaca-se que as peculiaridades do Cefet/MG, Cefet/RJ e CPII serão consideradas na aplicação dos indicadores, em especial do IAML; e, no caso do CPII, há considerações também da RAPP, de modo que outras formas de distribuição orçamentária poderão ser avaliadas, caso essa venha a gerar algum tipo de prejuízo para essas Instituições.
 

@@ -297,7 +297,7 @@ Positive Airway Pressure Device Series 7
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 1478400251
 
-MiSeqDx Reagent Kit v3
+MiSeq™Dx Reagent Kit v3
 
 25351.402451/2023-23 / 80117581060
 

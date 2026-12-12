@@ -473,7 +473,7 @@ g) adotar providências administrativas para organizar e atualizar os conteúdos
 
 **Art. 21.** Compete às Consultorias Jurídicas da União nos Estados e no Município de São José dos Campos:
 
-I - prestar assessoramento jurídico aos órgãos da Administração Federal direta, sem prejuízo da competência das consultorias jurídicas junto aos Ministérios e órgãos equivalentes, respeitando o mecanismo de distribuição processual via e-CJUs;
+I - prestar assessoramento jurídico aos órgãos da Administração Federal direta, sem prejuízo da competência das consultorias jurídicas junto aos Ministérios e órgãos equivalentes, respeitando o mecanismo de distribuição processual via e-CJU’s;
 
 II - fixar a interpretação da Constituição, das leis e dos demais atos normativos, quando não houver posicionamento vinculante;
 

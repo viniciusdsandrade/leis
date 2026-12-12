@@ -225,7 +225,7 @@ I - parte da bolsa plástica deve permanecer visível e livre de marcações, pa
 
 II - as informações impressas no rótulo devem se manter legíveis durante todo o tempo de uso;
 
-III - o rótulo deve permitir anotações em tinta permanente, atóxica e à prova dágua;
+III - o rótulo deve permitir anotações em tinta permanente, atóxica e à prova d’água;
 
 IV - o adesivo, quando usado, deve ser atóxico, não podendo permitir ou favorecer o crescimento de microrganismos e não podendo causar deterioração na bolsa plástica ou no seu conteúdo;
 

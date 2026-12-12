@@ -47,7 +47,7 @@ CONSIDERANDO a Convenção 155 sobre Segurança e Saúde dos Trabalhadores da Or
 
 CONSIDERANDO a necessidade de avaliar os impactos de longo prazo da pandemia de Covid-19, inclusive sobre a saúde do trabalhador e da trabalhadora nos próximos anos, com possíveis mudanças na frequência dos agravos à saúde, nas formas de sua apresentação; e de buscar respostas a essas mudanças, resolve:
 
-**Art. 1º** Convocar a 5ª Conferência Nacional de Saúde do Trabalhador e da Trabalhadora (5ª CNSTT), que tem por tema Saúde do Trabalhador e da Trabalhadora como Direito Humano.
+**Art. 1º** Convocar a 5ª Conferência Nacional de Saúde do Trabalhador e da Trabalhadora (5ª CNSTT), que tem por tema “Saúde do Trabalhador e da Trabalhadora como Direito Humano”.
 
 **Art. 2º** A 5ª CNSTT terá os seguintes eixos:
 

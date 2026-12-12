@@ -294,7 +294,7 @@ PENETRO
 
 MICROPORT SCIENTIFIC VASCULAR BRASIL LTDA / 29.182.018/0001-33
 
-Cateter Diagnóstico de Curva Dirigível EasyFinder
+Cateter Diagnóstico de Curva Dirigível EasyFinder™
 
 25351.694926/2018-31 / 81667100004
 

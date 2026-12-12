@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/1837"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/media/sapl/public/normajuridica/2018/1837/emenda_a_lei_organica_no_01.2018.pdf"
 sha256_fonte: "0c1549785cd677ffecaa4c0d09cbbd6cee2aca30f4784c94aa263bf1b95d2bcb"
-sha256_texto: "e52e5c1b3a59d0e6d60302522522a4ccb2e514fb4162d420eddaf1b1aaf52eb9"
+sha256_texto: "4f444ea2093957c9993309b9f246150b59b0d7a77a4a3160cd1d7e681af757b1"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,9 @@ o ;
 
 CAMARA MUNICIPAL DE DORES DO INDAIÁ-MG E
 
-CNPJ: 04. 228. 760/0001- 01 Fone: (37) 3551-2371 
+CNPJ: 04. 228. 760/0001- 01 Fone: (37) 3551-2371 —
 
-35.610-000 nua Distrito Federal; 444 B Osvaldo de Araújo CEP:  
+35.610-000 nua Distrito Federal; 444 B Osvaldo de Araújo CEP: — —
 
 E-mail: podertegistativodidemal. com
 

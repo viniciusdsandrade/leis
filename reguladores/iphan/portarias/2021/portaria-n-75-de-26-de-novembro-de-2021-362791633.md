@@ -655,7 +655,7 @@ Arqueólogo Coordenador: Marcos Victor Gomes de Oliveira
 
 Arqueóloga de Campo: Dayse Oliveira de Carvalho
 
-Área de Abrangência: Areia de Baraúnas, Catingueira, Cacimba de Areia, Cacimbas, Imaculada, Mãe DÁgua, Passagem, Salgadinho e Taperoá, estado da Paraíba
+Área de Abrangência: Areia de Baraúnas, Catingueira, Cacimba de Areia, Cacimbas, Imaculada, Mãe D’Água, Passagem, Salgadinho e Taperoá, estado da Paraíba
 
 Prazo de Validade: 05 (cinco) meses
 
@@ -673,7 +673,7 @@ Arqueólogo Coordenador: Marcos Victor Gomes de Oliveira
 
 Arqueóloga de Campo: Dayse Oliveira de Carvalho
 
-Área de Abrangência: Areia de Baraúnas, Catingueira, Cacimba de Areia, Cacimbas, Imaculada, Mãe DÁgua, Passagem, Salgadinho e Taperoá, estado da Paraíba
+Área de Abrangência: Areia de Baraúnas, Catingueira, Cacimba de Areia, Cacimbas, Imaculada, Mãe D’Água, Passagem, Salgadinho e Taperoá, estado da Paraíba
 
 Prazo de Validade: 02 (dois) meses
 
@@ -805,7 +805,7 @@ Processo: 01502.002332/2016-14
 
 Projeto: Avaliação de Impacto ao Patrimônio Arqueológico para o Empreendimento Mineração Estrela
 
-Arqueólogo Coordenador: Gilmar DOliveira Silva
+Arqueólogo Coordenador: Gilmar D’Oliveira Silva
 
 Arqueólogo de Campo: Cláudio César de Souza e Silva
 

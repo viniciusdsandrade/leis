@@ -114,7 +114,7 @@ SODA CLORADA ASFER
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Neuroestimulador Implantável Percept PC com Tecnologia BrainSense
+Neuroestimulador Implantável Percept™ PC com Tecnologia BrainSense™
 
 25351.779782/2020-14 / 10349000969
 
@@ -254,7 +254,7 @@ Sistema Rezum
 
 80040 - EQUIPAMENTO - Retificação - Correção pela ANVISA / 0190605260
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
@@ -620,7 +620,7 @@ LUBRIFICANTE E HIDRATANTE INTIMO ANAL
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-SpermFreeze Solution
+SpermFreeze Solution™
 
 25351.064803/2024-19 / 82592930009
 
@@ -640,13 +640,13 @@ SISTEMA STERNALOCK BLU
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-TECNIS Odyssey IOL with TECNIS SIMPLICITY Delivery System
+TECNIS Odyssey™ IOL with TECNIS SIMPLICITY™ Delivery System
 
 25351.304424/2024-77 / 80147060197
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1089154259
 
-TECNIS Odyssey Toric II IOL with TECNIS SIMPLICITY Delivery System
+TECNIS Odyssey™ Toric II IOL with TECNIS SIMPLICITY™ Delivery System
 
 25351.363555/2024-96 / 80147060198
 
@@ -1110,13 +1110,13 @@ Solução Aditiva de Plaquetas - T-PAS+
 
 TERUMO MEDICAL DO BRASIL LTDA. / 03.129.105/0001-33
 
-DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL VIP (6F)
+DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL™ VIP (6F)
 
 25351.497377/2017-03 / 80012280198
 
 80237 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de apresentação comercial / 0873030257
 
-DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL VIP (8F)
+DISPOSITIVO PARA SELAMENTO DE PUNÇÃO HEMOSTÁTICA ANGIO-SEAL™ VIP (8F)
 
 25351.497349/2017-09 / 80012280197
 

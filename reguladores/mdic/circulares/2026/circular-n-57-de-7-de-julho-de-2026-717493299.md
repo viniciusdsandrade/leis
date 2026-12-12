@@ -2317,13 +2317,13 @@ as medidas impostas pelo governo em 2009, onde os preços dos fios para protens�
 
 A opção da AWA pelo produto importado decorre do fato de que o mercado interno não atende à demanda de maneira comercialmente adequada, conforme avaliações e opiniões formadas com base em comentários de seus próprios clientes. Os produtores nacionais, por serem os únicos fornecedores, estabelecem regras de mercado incompatíveis com o momento atual, caracterizadas por:
 
- falhas logísticas;
+• falhas logísticas;
 
- demora e atraso nas entregas;
+• demora e atraso nas entregas;
 
- entraves na aprovação cadastral;
+• entraves na aprovação cadastral;
 
- aplicação de tabelas de preços diferenciadas para distintos clientes.
+• aplicação de tabelas de preços diferenciadas para distintos clientes.
 
 Dessa forma, o suprimento parcial da demanda por meio da importação trouxe maior competitividade comercial, alinhada às melhores práticas de mercado entre cliente e fornecedor.
 

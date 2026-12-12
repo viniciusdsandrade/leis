@@ -28,15 +28,15 @@ D E C R E T A
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Universidade Estadual de Santa Cruz - UESC, o crédito suplementar que será consignado à seguinte atividade:
 
-Â§ 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
+§ 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-Â§ 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade à seguinte atividade:
+§ 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade à seguinte atividade:
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
 
 PAULO SOUTO
 

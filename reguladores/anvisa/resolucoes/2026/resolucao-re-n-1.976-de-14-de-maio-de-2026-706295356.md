@@ -740,7 +740,7 @@ PLUS® PIVOT LINK UNIVERSAL SYSTEM SPINE VISION ®
 
 80262 - MATERIAL ORTOPEDIA - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0436003261
 
-U.L.I.S
+U.L.I.S™
 
 25351.445833/2017-05 / 80686360171
 
@@ -870,7 +870,7 @@ Seringa Medallion modelo ergonômico
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0312243260
 
-SplashWire
+SplashWire™
 
 25351.242912/2021-31 / 80740959010
 

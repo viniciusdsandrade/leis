@@ -399,7 +399,7 @@ Resumo do Projeto: Espetáculos gratuitos de música instrumental em cidades de 
 
 242403 - Parklet Móvel
 
-SOUL URBANISMO COMERCIO DE MOVEIS E SERVIÃÂOS LTDA
+SOUL URBANISMO COMERCIO DE MOVEIS E SERVIÇOS LTDA
 
 CNPJ/CPF: 21.427.864/0001-64
 

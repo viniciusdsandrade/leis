@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 1.181, DE 28 DE dezembro DE 2023
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea d do inciso I do art. 16 do Decreto nº 11.241, de 18 de outubro de 2022, e considerando as manifestações técnicas exaradas no Processo nº 44011.008541/2023-27, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “d” do inciso I do art. 16 do Decreto nº 11.241, de 18 de outubro de 2022, e considerando as manifestações técnicas exaradas no Processo nº 44011.008541/2023-27, resolve:
 
 **Art. 1º** Aprovar a alteração do convênio de adesão celebrado entre a empresa J6 Energia Renovável SA, CNPJ nº 04.407.406/0001-44, na condição de patrocinadora do Plano de Benefícios JMALUCELLI, CNPB nº 2005.0008-92, e o FUNDO DE PREVIDÊNCIA MAIS FUTURO, CNPJ nº 07.136.451/0001-08, na condição de entidade fechada de previdência complementar responsável pela administração do referido plano.
 

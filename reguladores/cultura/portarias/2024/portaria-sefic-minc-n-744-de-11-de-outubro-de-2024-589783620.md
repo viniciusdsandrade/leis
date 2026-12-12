@@ -191,7 +191,7 @@ Resumo do Projeto: O projeto objetiva realizar espetáculos de teatro musical de
 
 ÁREA: 3 MÚSICA (Artigo 18 , § 1º )
 
-248786 - 6Âª POMER BROOD FEST
+248786 - 6ª POMER BROOD FEST
 
 ASSOCIACAO OFICINA DA VIDA - ONG
 

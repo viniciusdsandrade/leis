@@ -521,7 +521,7 @@ CNPJ/CPF: \*\*\*.368.429-\*\*
 
 Processo: 01400022819202544
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 399.465,00
 
@@ -851,7 +851,7 @@ Valor Aprovado: R$ 3.918.289,52
 
 Prazo de Captação: 06/08/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto "Save The Planet" consiste em um concerto musical multimídia, espetáculo ao vivo, gratuito ao público, que conta, através de sons e imagens, a histÃ³ria do Planeta Terra, a partir da recriação e adaptação da obra As Quatro Estações, de Antonio Vivaldi, executada por orquestra sinfônica, sincronizada com imagens da natureza em seus ciclos climáticos.
+Resumo do Projeto: O projeto "Save The Planet" consiste em um concerto musical multimídia, espetáculo ao vivo, gratuito ao público, que conta, através de sons e imagens, a história do Planeta Terra, a partir da recriação e adaptação da obra As Quatro Estações, de Antonio Vivaldi, executada por orquestra sinfônica, sincronizada com imagens da natureza em seus ciclos climáticos.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1013,7 +1013,7 @@ Valor Aprovado: R$ 1.994.160,00
 
 Prazo de Captação: 06/08/2025 à 31/12/2025
 
-Resumo do Projeto: ESCOLA DO PALCO É um projeto sociocultural de formação e artística e empreendedorismo cultural futuros profissionais da economia criativa para estudantes das escolas pÃºblicas, jovens de comunidades carentes ou periféricas e PCDs.
+Resumo do Projeto: ESCOLA DO PALCO É um projeto sociocultural de formação e artística e empreendedorismo cultural futuros profissionais da economia criativa para estudantes das escolas públicas, jovens de comunidades carentes ou periféricas e PCDs.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1139,7 +1139,7 @@ Valor Aprovado: R$ 999.240,00
 
 Prazo de Captação: 06/08/2025 à 31/12/2025
 
-Resumo do Projeto: Realizar a XXXII Cavalgada à Pedra do Reino nos dias 21, 22, 23 e 24 de maio de 2026, em São José do Belmonte-PE, com shows de artistas regionais e nacionais, promovendo e valorizando a cultura nordestina. a XXXI Cavalgada à Pedra do Reino é um evento dedicado à celebração da música regional nordestina, enraizado na cultura vibrante e na história fascinante do sertão pernambucano. Realizado em São José do Belmonte, cidade marcada pelo misticismo da Pedra do Reino - palco das lendas que inspiraram Ariano Suassuna , o festival busca fortalecer a identidade cultural da região, valorizando os sons autênticos do Nordeste e promovendo o intercâmbio artístico. O Festival Pedra do Reino reunirá grandes nomes da música regional, desde mestres do forró pé-de-serra, coco, xaxado e repente até jovens talentos que reinventam a tradição.
+Resumo do Projeto: Realizar a XXXII Cavalgada à Pedra do Reino nos dias 21, 22, 23 e 24 de maio de 2026, em São José do Belmonte-PE, com shows de artistas regionais e nacionais, promovendo e valorizando a cultura nordestina. a XXXI Cavalgada à Pedra do Reino é um evento dedicado à celebração da música regional nordestina, enraizado na cultura vibrante e na história fascinante do sertão pernambucano. Realizado em São José do Belmonte, cidade marcada pelo misticismo da Pedra do Reino - palco das lendas que inspiraram Ariano Suassuna —, o festival busca fortalecer a identidade cultural da região, valorizando os sons autênticos do Nordeste e promovendo o intercâmbio artístico. O Festival Pedra do Reino reunirá grandes nomes da música regional, desde mestres do forró pé-de-serra, coco, xaxado e repente até jovens talentos que reinventam a tradição.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 

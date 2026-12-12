@@ -834,7 +834,7 @@ Prazo de Captação: 08/01/2025 à 31/12/2025
 
 Resumo do Projeto: O projeto consiste na produção do curta-metragem de animação 3D "Deus se revela na natureza" que aborda temas de desenvolvimento infantil e interação lúdica através da música e da fala. O filme será formatado em HD com resolução HD, destacando uma narrativa envolvente e educativa, que busca estimular a comunicação, a coordenação motora e a afetividade nas crianças.
 
-250127 - Nosso Brasil  Arquitetura  Título Provisório
+250127 - Nosso Brasil – Arquitetura – Título Provisório
 
 KIWI EVENTOS LTDA
 
@@ -850,7 +850,7 @@ Prazo de Captação: 08/01/2025 à 31/12/2025
 
 Resumo do Projeto: O Projeto Nosso Brasil tem como objetivo difundir a cultura brasileira em seus mais diversos espectros, incluindo arte, produção literária, regionalismo, povos, fauna e flora, arquitetura, fotografia, educação e capacitações. Utilizando uma linguagem acessível, o projeto busca proporcionar a todos a oportunidade de conhecer e vivenciar a riqueza cultural do Brasil. Este segmento do projeto, denominado Nosso Brasil - Arquitetura, foca especificamente na arquitetura brasileira. Seu propósito é disseminar conhecimento e conteúdo para fomentar e capacitar aqueles que não têm acesso a essas informações de forma simples e acessível. Através de um podcast com sete episódios, um livro e palestras, o projeto apresentará um breve relato da história da arquitetura brasileira, destacando as principais obras e técnicas utilizadas. O conteúdo será organizado de forma lúdica e baseado em pesquisas realizadas ao longo do projeto.
 
-250128 - Nosso Brasil 2º edição Aleijadinho: Arte e Legado  Título Provisório
+250128 - Nosso Brasil 2º edição– Aleijadinho: Arte e Legado – Título Provisório
 
 KIWI EVENTOS LTDA
 
@@ -882,7 +882,7 @@ Prazo de Captação: 08/01/2025 à 31/12/2025
 
 Resumo do Projeto: O projeto The Smart Soul - Curta Metragem visa a produção de um curta metragem que aborda e reflete sobre dramas escolares no Brasil no século 21.
 
-250130 - Empreendedorismo Social e Cultural  Título Provisório
+250130 - Empreendedorismo Social e Cultural – Título Provisório
 
 KIWI EVENTOS LTDA
 

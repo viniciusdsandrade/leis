@@ -258,7 +258,7 @@ Agulha de segurança para caneta com proteções automáticas duplas
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-miLab Cartridge BCM
+miLab™ Cartridge BCM
 
 25351.053963/2025-13 / 82444370242
 

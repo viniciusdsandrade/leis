@@ -53,7 +53,7 @@ Projeto: Projeto de Prospecção, Resgate e Monitoramento Arqueológico: Centro 
 
 Arqueólogo Coordenador de Campo: Henrique Vences Barros
 
-Apoio Institucional: Instituto DOrbigny
+Apoio Institucional: Instituto D’Orbigny
 
 Área de Abrangência: Municípios do Rio de Janeiro, Estado do Rio de Janeiro
 
@@ -379,7 +379,7 @@ Projeto: Projeto de avaliação de impacto ao patrimônio arqueológico na área
 
 Arqueóloga Coordenadora: Rúbia de Almeida Silva
 
-Arqueólogo de Campo: Marcellus dAlmeida de Almeida
+Arqueólogo de Campo: Marcellus d’Almeida de Almeida
 
 Apoio Institucional: Museu Histórico da Serra
 

@@ -158,13 +158,13 @@ Família ichroma hsCRP
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Captivator EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400187/2016-01 / 10341350898
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0043658253
 
-Captivator EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Large - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400187/2016-01 / 10341350898
 

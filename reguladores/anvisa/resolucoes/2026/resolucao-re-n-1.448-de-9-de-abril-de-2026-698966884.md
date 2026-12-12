@@ -328,7 +328,7 @@ FAMÍLIA DE ANALISADORES AUTOMÁTICOS DE BIOQUÍMICA
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-ichroma IGRA-TB Tube
+ichroma™ IGRA-TB Tube
 
 25351.367127/2024-32 / 10350840470
 
@@ -380,7 +380,7 @@ Equipo para alimentação enteral não estéril E-PUMP Kangaroo
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0180210262
 
-Bomba de alimentação enteral Kangaroo OMNI
+Bomba de alimentação enteral Kangaroo OMNI™
 
 25351.124861/2025-90 / 81356119018
 
@@ -982,7 +982,7 @@ PROCESSADORES DE IMAGEM DE ENDOSCÓPIO
 
 LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTDA / 63.067.904/0001-54
 
-Hi-Di Formamide
+Hi-Di™ Formamide
 
 25351.624193/2014-98 / 10358940024
 
@@ -1656,7 +1656,7 @@ FONTE DE LUZ L10 STRYKER
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0258991267
 
-Superfície de apoio de gel IsoTour com ISOTOUR PUMP
+Superfície de apoio de gel IsoTour™ com ISOTOUR PUMP
 
 25351.461332/2024-93 / 80005439076
 

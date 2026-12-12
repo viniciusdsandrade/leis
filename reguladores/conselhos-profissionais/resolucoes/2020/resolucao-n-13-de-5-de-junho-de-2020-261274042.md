@@ -157,15 +157,15 @@ Existem outros critérios que podem auxiliar a classificação da prioridade de 
 
 Alguns exemplos são:
 
-Proteína C reativa maior que 100 mg/l
+•Proteína C reativa maior que 100 mg/l
 
-Linfopenia menor que 1500/μl
+•Linfopenia menor que 1500/μl
 
-Aumento dos níveisséricos de LDH
+•Aumento dos níveisséricos de LDH
 
-Aumento dos níveisséricos de D-dímeros
+•Aumento dos níveisséricos de D-dímeros
 
-Doenças crônicas como fatores de má evolução: doença cardíacaprévia, doenças pulmonares crônicas, diabete melito, hipertensão arterial, câncer sólido ou hematológico
+•Doenças crônicas como fatores de má evolução: doença cardíacaprévia, doenças pulmonares crônicas, diabete melito, hipertensão arterial, câncer sólido ou hematológico
 
 Estes critérios estarão disponíveis em um número pequeno dos casos. São de natureza técnica, e do ponto de vista pragmático tornam o processo de avaliação do paciente mais objetivo.
 

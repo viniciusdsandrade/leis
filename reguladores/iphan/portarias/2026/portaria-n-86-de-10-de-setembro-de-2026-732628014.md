@@ -174,7 +174,7 @@ Prazo de Validade: 24 (vinte e quatro) meses
 
 Empreendedor: Agrocity Mineração Ltda.
 
-Empreendimento: Ampliação do Empreendimento de Mineração de Gnaisse e Britagem  Fazenda Rio do Peixe
+Empreendimento: Ampliação do Empreendimento de Mineração de Gnaisse e Britagem — Fazenda Rio do Peixe
 
 Processo n.º 01514.001063/2025-12
 
@@ -336,7 +336,7 @@ Projeto: Avaliação de Impacto ao Patrimônio Arqueológico - PAIPA do empreend
 
 Arqueóloga Coordenadora: Rúbia de Almeida Silva
 
-Arqueólogo Coordenador de Campo: Marcellus dAlmeida de Almeida
+Arqueólogo Coordenador de Campo: Marcellus d’Almeida de Almeida
 
 Área de Abrangência: Município de Anchieta, Estado do Espírito Santo
 

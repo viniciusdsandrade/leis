@@ -416,7 +416,7 @@ Valor Aprovado: R$ 954.318,75
 
 Prazo de Captação: 05/08/2026 à 31/12/2026
 
-Resumo do Projeto: A 5A Mostra de Cinema CineMarias é composta por: Mostras Competitivas:  Nacional: 6 curtas-metragens  Estadual: 6 curtas-metragens Sessão especial: 6 curtas selecionados pela curadoria + 2 longas convidados Sessão especial CineMarias: Exibição do filme realizado pelas alunas do Lab Audiovisual Palestras e Rodas de debate sobre a Lei Maria da Penha e 2 masterclasses  Homenagem a uma grande artista / pensadora brasileira e Premiação de melhor filme nacional e local Encerramento: 3 shows musicais/ apresentação musical nos dois dias de festival. \*Formação: laboratório de produção de filme-poesia com bolsa para até 20 identidades femininas (preferencialmente, pretas e pertencentes a territórios vulnerabilizados do Espírito Santo, a partir de 18 anos ou inscritas no CADúnico).
+Resumo do Projeto: A 5A Mostra de Cinema CineMarias é composta por: Mostras Competitivas: • Nacional: 6 curtas-metragens • Estadual: 6 curtas-metragens Sessão especial: 6 curtas selecionados pela curadoria + 2 longas convidados Sessão especial CineMarias: Exibição do filme realizado pelas alunas do Lab Audiovisual •Palestras e Rodas de debate sobre a Lei Maria da Penha e 2 masterclasses • Homenagem a uma grande artista / pensadora brasileira e Premiação de melhor filme nacional e local• Encerramento: 3 shows musicais/ apresentação musical nos dois dias de festival. \*Formação: laboratório de produção de filme-poesia com bolsa para até 20 identidades femininas (preferencialmente, pretas e pertencentes a territórios vulnerabilizados do Espírito Santo, a partir de 18 anos ou inscritas no CADúnico).
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 

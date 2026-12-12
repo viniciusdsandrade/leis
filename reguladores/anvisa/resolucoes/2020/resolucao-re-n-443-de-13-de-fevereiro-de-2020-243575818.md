@@ -549,7 +549,7 @@ DISPOSITIVO DE BIÓPSIA MAMÁRIA ATEC
 
 80027 - EQUIPAMENTO - Cadastro de Família de Equipamentos para Saúde / 0304380201
 
-Unidade de Acionamento Lapmor
+Unidade de Acionamento Lapmor™
 
 25351.085193/2020-63 / 81504790108
 
@@ -621,7 +621,7 @@ CÂNULA MIRROR
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 

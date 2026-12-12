@@ -213,7 +213,7 @@ d) Talão: parte mais rígida do pneu, formada por um filamento de aço, respons
 
 e) Liner: nos pneus sem câmara, constitui uma camada de borracha feita com materiais especiais e impermeáveis para evitar o vazamento de ar. Nos pneus com câmara, apresenta um composto especial que protege o pneu do contato com a câmara de ar.
 
-31\. Observa-se que a parte cinturas não faz parte dos pneus diagonais, produto objeto da avaliação de interesse público.
+31\. Observa-se que a parte ‘’cinturas’’ não faz parte dos pneus diagonais, produto objeto da avaliação de interesse público.
 
 32\. Destaca-se, ainda, que os pneus destinados a empilhadeiras, carrinho de golfe, para veículos utilitários Gator, para uso em máquinas mineradoras, bem como os pneus radiais não estão incluídos no escopo da investigação. Esses tipos de pneus somente deverão ser considerados objeto de investigação se forem diagonais e se enquadrarem nas dimensões especificadas na tabela de medidas dos pneus agrícolas objeto de investigação.
 

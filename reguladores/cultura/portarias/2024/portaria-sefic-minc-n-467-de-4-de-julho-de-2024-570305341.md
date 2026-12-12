@@ -835,7 +835,7 @@ Resumo do Projeto: Este projeto visa a conservação das fachadas e esquadrias e
 
 ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )
 
-245284 - Livro: Vinho verde Ã© verde?
+245284 - Livro: Vinho verde é verde?
 
 CECILIA OGLIARI SCHAEFER
 

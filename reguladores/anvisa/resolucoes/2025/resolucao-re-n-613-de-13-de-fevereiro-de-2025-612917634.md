@@ -142,7 +142,7 @@ Tigela de mistura, espátula - Open Bowl
 
 8024 - EQUIPAMENTO - Notificação de Dispositivo Médico Classe II / 1691714241
 
-Sistema de Mistura e Aplicação de cimento Ósseo - HiVac 7 & HiVac Syringe
+Sistema de Mistura e Aplicação de cimento Ósseo - HiVac™ 7 & HiVac Syringe
 
 25351.454642/2024-51 /
 
@@ -154,7 +154,7 @@ Pistola de administração de cimento ósseo
 
 8024 - EQUIPAMENTO - Notificação de Dispositivo Médico Classe II / 1690917245
 
-Misturador de Cimento Ósseo - HiVac Bowl
+Misturador de Cimento Ósseo - HiVac™ Bowl
 
 25351.454590/2024-13 /
 

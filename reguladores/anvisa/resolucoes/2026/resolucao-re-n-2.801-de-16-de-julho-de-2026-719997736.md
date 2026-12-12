@@ -256,7 +256,7 @@ Sonda de Aspiração Traqueal
 
 CARL ZEISS DO BRASIL LTDA / 33.131.079/0001-49
 
-CIRRUS HD-OCT
+CIRRUS™ HD-OCT
 
 25351.432071/2014-11 / 10332030087
 
@@ -266,7 +266,7 @@ CIRRUS HD-OCT
 
 CENTRO AUDITIVO TELEX LTDA / 33.060.302/0001-04
 
-EQUIPAMENTO DE EMISSÕES OTOACÚSTICAS OTOREAD
+EQUIPAMENTO DE EMISSÕES OTOACÚSTICAS OTOREAD™
 
 25351.121352/2021-81 / 10356029016
 
@@ -980,13 +980,13 @@ Eletrodo de Implante SlimTipTM DRG
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0647277263
 
-Sensor Enabled Ablation Connection Cable
+Sensor Enabled™ Ablation Connection Cable
 
 25351.738850/2019-43 / 10332340456
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0624680266
 
-Sensor Enabled Diagnostic Catheter Cable
+Sensor Enabled™ Diagnostic Catheter Cable
 
 25351.731719/2019-55 / 10332340455
 

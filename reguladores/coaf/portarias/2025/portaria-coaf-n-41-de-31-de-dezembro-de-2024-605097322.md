@@ -208,11 +208,11 @@ Este protocolo foi elaborado com base no "Guia Lilás: Orientações para preven
 
 O que é assédio moral, sexual e discriminação?
 
- Assédio moral: toda conduta abusiva, a exemplo de gestos, palavras e atitudes que se repitam de forma sistemática, atingindo a dignidade ou integridade psíquica ou física de uma pessoa;
+• Assédio moral: toda conduta abusiva, a exemplo de gestos, palavras e atitudes que se repitam de forma sistemática, atingindo a dignidade ou integridade psíquica ou física de uma pessoa;
 
- Assédio sexual: a conduta de natureza sexual, manifestada fisicamente, por palavras, gestos ou outros meios, propostas ou impostas a pessoas contra sua vontade, causando-lhe constrangimento e violando a sua liberdade sexual;
+• Assédio sexual: a conduta de natureza sexual, manifestada fisicamente, por palavras, gestos ou outros meios, propostas ou impostas a pessoas contra sua vontade, causando-lhe constrangimento e violando a sua liberdade sexual;
 
- Discriminação: toda distinção, exclusão, restrição ou preferência baseada em sexo, gênero, idade, orientação sexual, características físicas, deficiência, crença religiosa, convicção filosófica ou política, raça, cor, descendência ou origem nacional ou étnica, que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada.
+• Discriminação: toda distinção, exclusão, restrição ou preferência baseada em sexo, gênero, idade, orientação sexual, características físicas, deficiência, crença religiosa, convicção filosófica ou política, raça, cor, descendência ou origem nacional ou étnica, que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada.
 
 O que fazer diante de uma situação de assédio ou discriminação?
 

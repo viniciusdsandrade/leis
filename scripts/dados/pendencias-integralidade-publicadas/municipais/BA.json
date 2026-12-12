@@ -3151,7 +3151,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9624-2022-dom-8231-lo-9624.md",
-      "sha256_md": "1051c48e82110f53f06ea4573b8d60b8540a839d48cca70f9c3c7ef6a132e211",
+      "sha256_md": "795e1afcd898e12ece8e1adc7f56b34562383cf38a4d7b77ee98bef1ca142de4",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {

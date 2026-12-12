@@ -234,7 +234,7 @@ Agulha para Cardioplegia AndoCor
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-G-2 PLUS
+G-2™ PLUS
 
 25351.383856/2024-36 / 82592930034
 

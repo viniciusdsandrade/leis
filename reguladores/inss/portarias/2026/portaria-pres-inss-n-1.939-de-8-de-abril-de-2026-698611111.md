@@ -4956,11 +4956,11 @@ ANEXO IILISTA DOS IMÓVEIS NÃO OPERACIONAIS DO FRGPS cadastrados na spu
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12404-17-12381-8 | CATETE DO R N 338 | 00022 | CATETE | RIO DE JANEIRO | RJ | 6001061145000 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12406-17-12381-6 | CATETE DO R N 338 | 00024 | CATETE | RIO DE JANEIRO | RJ | 6001061245004 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12409-17-12381-3 | CATETE DO R N 338 | TEATR | CATETE | RIO DE JANEIRO | RJ | 6001061265005 |
-| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12437-17-00000-1 | RUA CONDE DE IRAJÁ N 385 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058835009 |
-| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12436-17-00000-2 | RUA CONDE DE IRAJÁ N 395 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058795007 |
+| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12437-17-00000-1 | RUA CONDE DE IRAJÁ N 385 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058835009 |
+| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12436-17-00000-2 | RUA CONDE DE IRAJÁ N 395 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058795007 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12433-17-00000-5 | RUA VOLUNTÁRIOS DA PÁTRIA N 403 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058815008 |
-| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12434-17-00000-4 | RUA VOLUNTÁRIOS DA PÁTRIA N 405 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001059975009 |
-| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12435-17-00000-3 | RUA VOLUNTÁRIOS DA PÁTRIA N 409 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058775006 |
+| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12434-17-00000-4 | RUA VOLUNTÁRIOS DA PÁTRIA N 405 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001059975009 |
+| Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 12435-17-00000-3 | RUA VOLUNTÁRIOS DA PÁTRIA N 409 |  | BOTAFOGO | RIO DE JANEIRO | RJ | 6001058775006 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 11622-17-00000-6 | MEXICO RUA N 158 |  | CENTRO | RIO DE JANEIRO | RJ | 6001058715003 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 10095-17-00000-5 | AV. PASSOS QD E - ENTRE R. GONÇALVES LED |  | CENTRO | RIO DE JANEIRO | RJ | 6001058855000 |
 | Superintendência Regional Sudeste III | Rio de Janeiro - Centro | 11572-17-11572-1 | AVENIDA PRESIDENTE VARGAS N 529 3º PAV. |  | CENTRO | RIO DE JANEIRO | RJ | 6001058425005 |
@@ -5021,9 +5021,9 @@ ANEXO IILISTA DOS IMÓVEIS NÃO OPERACIONAIS DO FRGPS cadastrados na spu
 | Superintendência Regional Sul | Blumenau | 10678-20-00000-7 | Rua Curitibanos |  | Vila Nova | Blumenau | SC | 8047001095005 |
 | Superintendência Regional Sul | Porto Alegre | 10358-19-00000-9 | RUA PROF. LOUZADA S/N |  | JARDIM CAMAQUÃ | PORTO ALEGRE | RS | 8801011455007 |
 | Superintendência Regional Sul | Porto Alegre | 10357-19-00000-0 | ESTR.VILA MARIA X DANTE G GUIMARAES |  | CAMAQUA | PORTO ALEGRE | RS | 8801011285004 |
-| Superintendência Regional Sul | Porto Alegre | 10360-19-00000-7 | RUA PROF. DANTE GABRIEL GUIMARÃES |  | CAMAQUA | PORTO ALEGRE | RS | 8801011235007 |
+| Superintendência Regional Sul | Porto Alegre | 10360-19-00000-7 | RUA PROF. DANTE GABRIEL GUIMARÃES |  | CAMAQUA | PORTO ALEGRE | RS | 8801011235007 |
 | Superintendência Regional Sul | Porto Alegre | 10063-19-00000-1 | RUA HERMANO WOLF X ORÍGENES LESSA |  | VILA SAFIRA | PORTO ALEGRE | RS | 8801011265003 |
-| Superintendência Regional Sul | Porto Alegre | 10361-19-00000-6 | RUA PROF. JORGE BAHLIS AR1XV.MARIA |  | CAMAQUÃ | PORTO ALEGRE | RS | 8801011375003 |
+| Superintendência Regional Sul | Porto Alegre | 10361-19-00000-6 | RUA PROF. JORGE BAHLIS AR1XV.MARIA |  | CAMAQUÃ | PORTO ALEGRE | RS | 8801011375003 |
 | Superintendência Regional Sul | Porto Alegre | 10364-19-00000-3 | ESTRADA VILA MARIA S/N |  | CAMAQUA | PORTO ALEGRE | RS | 8801011395004 |
 | Superintendência Regional Sul | Porto Alegre | 10461-19-00000-7 | ESTRADA VILA MARIA S/Nº |  | JARDIM CAMAQUÃ | PORTO ALEGRE | RS | 8801011415005 |
 | Superintendência Regional Sul | Porto Alegre | 10363-19-00000-4 | LIBERAL R XJOAO MORA |  | CAMAQUA | PORTO ALEGRE | RS | 8801011435006 |

@@ -76,7 +76,7 @@ LIMITES MÍNIMOS INCLUÍDOS E ALTERADOS NA "LISTA DE LIMITES MÍNIMOS DE NUTRIEN
 
 | **Probióticos** | **Unidades** | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** |  GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
 | Associação de*Limosilactobacillus reuteri*(*Lactobacillus reuteri*) (DSM 17938) e*Limosilactobacillus reuteri*(*Lactobacillus reuteri*) (ATCC PTA 6475) | UFC | NA | NA | NA | NA | NA | 2 x 10 8 , sendo 1 x 10 8 de cada linhagem. | NA | NA |
 | *Lactiplantibacillus plantarum*(*Lactobacillus plantarum*) 299V (DSM 9843) | UFC | NA | NA | NA | NA | NA | 1 x 10 10 | NA | NA |
 | *Lactobacillus fermentum*(CECT 5716) | UFC | NA | NA | NA | NA | NA | NA | NA | 3 x 10 9 |
@@ -88,7 +88,7 @@ LIMITES MÁXIMOS INCLUÍDOS E ALTERADOS NA "LISTA DOS LIMITES MÁXIMOS DE NUTRIE
 
 | **Probióticos** | **Unidades** | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** |  GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
 | Associação de*Limosilactobacillus reuteri*(*Lactobacillus reuteri*) (DSM 17938) e*Limosilactobacillus reuteri*(*Lactobacillus reuteri*) (ATCC PTA 6475) | UFC | NA | NA | NA | NA | NA | NE | NA | NA |
 | *Lactiplantibacillus plantarum*(*Lactobacillus plantarum*) 299V (DSM 9843) | UFC | NA | NA | NA | NA | NA | NE | NA | NA |
 | *Lactobacillus fermentum*(CECT 5716) | UFC | NA | NA | NA | NA | NA | NA | NA | NE |

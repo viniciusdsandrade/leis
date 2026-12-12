@@ -72,7 +72,7 @@ II - Diretor-Presidente da Companhia de Engenharia Rural da Bahia S.A. - CERB, o
 
 III - Diretor Geral do Centro de Recursos Ambientais - CRA, ou seu representante;
 
-IV - Diretor-Presidente da Empresa Baiana de Ãguas e Saneamento S.A. - EMBASA, ou seu representante;
+IV - Diretor-Presidente da Empresa Baiana de Águas e Saneamento S.A. - EMBASA, ou seu representante;
 
 V - Coordenador da Coordenação de Irrigação - CIR, ou seu representante;
 
@@ -114,13 +114,13 @@ VI - acompanhar, avaliar e controlar, direta ou indiretamente, a execução de t
 
 **Art. 10** - Para o exercício de suas atribuições, a SRH, através da UGP, terá condições especiais de organização e funcionamento que garantam maior flexibilidade administrativa e recursos financeiros especialmente alocados.
 
-Â§ 1º - A organização e funcionamento especiais da UGP serão assegurados por:
+§ 1º - A organização e funcionamento especiais da UGP serão assegurados por:
 
 I - cooperação e intercâmbio com entidades de pesquisa e desenvolvimento tecnológico nacionais e internacionais;
 
 II - atribuição ao seu quadro técnico de adicionais a título de incremento à produção, na forma e condições que forem aprovadas pelo CIRH, segundo as condições proporcionadas pelo respectivo Acordo de Empréstimo, vedada a utilização de Recursos do Tesouro do Estado para tal fim.
 
-Â§ 2º - Os recursos a serem utilizados pela SRH serão compostos por:
+§ 2º - Os recursos a serem utilizados pela SRH serão compostos por:
 
 I - Receita Própria obtida pela análise e processamento das outorgas de direitos de uso de recursos hídricos, na forma da Lei nº.6.855, de 12 de maio de 1995, e sua regulamentação;
 
@@ -140,7 +140,7 @@ V - parte do financiamento do BIRD, destinada ao fortalecimento institucional da
 
 **Art. 13** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1997.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1997.
 
 PAULO SOUTO
 

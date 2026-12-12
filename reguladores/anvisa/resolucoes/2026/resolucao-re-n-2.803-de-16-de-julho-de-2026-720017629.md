@@ -966,7 +966,7 @@ Eletrodo para monitorização cardíaca Red Dot
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Assert-IQ
+Assert-IQ™
 
 25351.365418/2024-96 / 10332340505
 

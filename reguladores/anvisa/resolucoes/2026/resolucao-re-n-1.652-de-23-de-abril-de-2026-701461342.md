@@ -170,13 +170,13 @@ ESCOVA PARA CITOLOGIA BILIAR
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0189368268
 
-STENT URETERAL PERCUFLEX  PLUS COM FIO GUIA SENSOR 
+STENT URETERAL PERCUFLEX ™ PLUS COM FIO GUIA SENSOR ™
 
 25351.464728/2011-68 / 10341350655
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0364151269
 
-STENT URETERAL POLARIS ULTRA
+STENT URETERAL POLARIS™ ULTRA
 
 25351.467971/2011-84 / 10341350673
 

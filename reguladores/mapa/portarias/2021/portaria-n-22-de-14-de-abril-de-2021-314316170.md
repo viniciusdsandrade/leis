@@ -57,7 +57,7 @@ I - Ciclo médio e fases representativas
 
 a. Ciclo anual de produção: Considerou-se 5 Grupos, que separam os citros em função da duração do ciclo de desenvolvimento do fruto. Sendo estes:
 
-Grupo I = lima ácida Tahiti e limões com ciclos muito precoces;
+Grupo I = lima ácida ‘Tahiti’ e limões com ciclos muito precoces;
 
 Grupo II = limas, laranjas, limões e tangerinas de ciclos precoces;
 

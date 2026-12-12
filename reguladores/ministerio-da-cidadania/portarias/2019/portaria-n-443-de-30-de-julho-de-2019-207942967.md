@@ -543,7 +543,7 @@ Valor Aprovado: R$ 199.999,80
 
 Prazo de Captação: 31/07/2019 à 31/12/2019
 
-Resumo do Projeto: \* Realizar 02 (dois) shows musicais com a inclusão de deficientes físicos, como surdo-mudo e cegos.  Inclusão de deficientes nos shows como cadeirantes, interprete de libras, em todas as regiões brasileiras, no período de um ano, em espaços culturais a serem definidos posteriormente. Em contra partidasocial será realizada uma palestra com deficientes físicos.
+Resumo do Projeto: \* Realizar 02 (dois) shows musicais com a inclusão de deficientes físicos, como surdo-mudo e cegos. • Inclusão de deficientes nos shows como cadeirantes, interprete de libras, em todas as regiões brasileiras, no período de um ano, em espaços culturais a serem definidos posteriormente. Em contra partidasocial será realizada uma palestra com deficientes físicos.
 
 191449 - NATAL ALEGRIA, PAZ E AMOR - Saldanha Marinho/RS
 

@@ -204,7 +204,7 @@ Equipamento para diagnóstico auditivo Affinity Compact
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0080035264
 
-Audiômetro e Analisador de Aparelhos auditivos Callisto  II
+Audiômetro e Analisador de Aparelhos auditivos Callisto ™ II
 
 25351.639747/2021-36 / 10356029018
 
@@ -460,19 +460,19 @@ Família VIASURE SARS-CoV-2, Flu & RSV Real Time PCR Detection Kit
 
 8451 - IVD - Alteração de registro - Implementação imediata - Interferentes e Limitações / 1625010257
 
-InstaDNA Penta Card
+InstaDNA™ Penta Card
 
 25351.201607/2025-12 / 82149920152
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0094507261
 
-InstaDNA Cards
+InstaDNA™ Cards
 
 25351.201561/2025-31 / 82149920150
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0094459266
 
-InstaDNA Quadri Card
+InstaDNA™ Quadri Card
 
 25351.201600/2025-09 / 82149920151
 
@@ -678,7 +678,7 @@ LCP PARA PEQUENOS E GRANDES FRAGMENTOS EM TITANIO
 
 K.C.I. BRASIL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS PARA A SAÚDE LTDA / 10.918.419/0001-80
 
-SISTEMA DE CONTROLE DE INCISÕES PREVENA
+SISTEMA DE CONTROLE DE INCISÕES PREVENA™
 
 25351.271081/2013-72 / 80624960010
 
@@ -1350,7 +1350,7 @@ TORNIER FLEX Shoulder System Instruments 1
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0074683268
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA HALLUX
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA HALLUX
 
 25351.801431/2021-70 / 80005430709
 

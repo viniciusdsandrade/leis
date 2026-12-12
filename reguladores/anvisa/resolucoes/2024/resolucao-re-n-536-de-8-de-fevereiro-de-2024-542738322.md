@@ -121,7 +121,7 @@ Marcapasso Condicional para RM de Câmara Dupla - Astra
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-PureWick
+PureWick™
 
 25351.416709/2022-98 / 80689099023
 

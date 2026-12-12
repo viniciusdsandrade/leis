@@ -40,7 +40,7 @@ Para fins deste RAC, são adotados os documentos complementares a seguir, comple
 | --- | --- |
 | ABNT NBR 8130:2004 | Aquecedor de água a gás tipo instantâneo - Requisitos e métodos de ensaio |
 | ABNT NBR 10542:2015 | Aquecedores de água a gás tipo acumulação - Ensaios |
-| ABNT NBR 13103:2024 | Instalação de aparelhos a gásRequisitos |
+| ABNT NBR 13103:2024 | Instalação de aparelhos a gás—Requisitos |
 | ABNT NBR 14177:2008 Versão Corrigida 2018 | Tubo flexível metálico para instalações de gás combustível de baixa pressão |
 | ABNT NBR NM ISO7-1:2000 | Rosca para tubos onde a junta de vedação sob pressão é feita pela rosca - Parte 1: Dimensões, tolerâncias e designação |
 | IEC 60335-1:2016 (Ed. 5.2) | Household and similar electrical appliances - Safety - Part 1: General Requirements |

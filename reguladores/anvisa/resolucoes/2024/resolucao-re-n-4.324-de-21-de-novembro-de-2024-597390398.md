@@ -191,7 +191,7 @@ Instrumentais Reutilizáveis V Arthrex
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Veritor Plus Analyzer
+BD Veritor™ Plus Analyzer
 
 25351.346822/2020-37 / 10033430811
 
@@ -311,7 +311,7 @@ Sódio Enzimático
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509843/2020-70 / 10341350987
 

@@ -208,7 +208,7 @@ GERADOR DE PUNÇÃO POR RADIOFREQUÊNCIA
 
 80215 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Acréscimo de equipamento em família de equipamentos de médio e pequeno portes / 0922413266
 
-X-tack - Sistema Endoscópico de Sutura Helix
+X-tack™ - Sistema Endoscópico de Sutura Helix
 
 25351.700799/2023-83 / 10341351028
 
@@ -220,13 +220,13 @@ Sistema WaveWriter Alpha
 
 80040 - EQUIPAMENTO - Retificação - Correção pela ANVISA / 0943975263
 
-X-tack - Sistema Endoscópico de Sutura Helix
+X-tack™ - Sistema Endoscópico de Sutura Helix
 
 25351.700799/2023-83 / 10341351028
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0801764254
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 
@@ -244,7 +244,7 @@ Fios-Guia Sentai Fighter
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0425105253
 
-Bainha Transseptal Torflex
+Bainha Transseptal Torflex™
 
 25351.405543/2024-46 / 10341351043
 

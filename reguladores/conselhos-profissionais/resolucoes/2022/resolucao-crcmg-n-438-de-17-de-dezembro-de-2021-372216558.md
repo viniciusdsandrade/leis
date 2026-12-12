@@ -25,7 +25,7 @@ Considerando o Decreto n.º 9.637, de 26 de dezembro de 2018, que instituiu a Po
 
 Considerando o Decreto n.º 10.222, de 5 de fevereiro de 2020, que aprova a Estratégia Nacional de Segurança Cibernética;
 
-Considerando as normas técnicas ABNT NBR ISO/IEC 27001:2013 Tecnologia da informação  Técnicas de segurança  Sistemas de gestão da segurança da informação  Requisitos, ABNT NBR ISO/IEC 27002:2013  Tecnologia da informação  Técnicas de segurança  Código de prática para controles de segurança da informação e ABNT NBR ISO/IEC 27003:2020  Tecnologia da informação  Técnicas de segurança  Sistemas de gestão da segurança da informação  Orientações;
+Considerando as normas técnicas ABNT NBR ISO/IEC 27001:2013 Tecnologia da informação — Técnicas de segurança — Sistemas de gestão da segurança da informação — Requisitos, ABNT NBR ISO/IEC 27002:2013 — Tecnologia da informação — Técnicas de segurança — Código de prática para controles de segurança da informação e ABNT NBR ISO/IEC 27003:2020 — Tecnologia da informação — Técnicas de segurança — Sistemas de gestão da segurança da informação — Orientações;
 
 Considerando que o Planejamento Estratégico do Sistema CFC/CRCs estabelece os objetivos estratégicos de "Assegurar adequada infraestrutura e suporte logístico às necessidades do Sistema CFC/CRCs" e "Ampliar e integrar o uso da Tecnologia da Informação no Sistema CFC/CRCs"; e
 

@@ -265,7 +265,7 @@ Projeto: Avaliação de Impacto ao Patrimônio Arqueológico da Estação Auxili
 
 Arqueóloga Coordenadora: Lúcia de Jesus Cardoso Oliveira Juliani
 
-Arqueólogo de Campo: Marcellus Dalmeida de Almeida
+Arqueólogo de Campo: Marcellus D’almeida de Almeida
 
 Apoio Institucional: Fundação de Cultura de Barra Mansa - Prefeitura Municipal de Barra Mansa
 

@@ -419,7 +419,7 @@ Notas Técnicas:
 
 1\. Um 'conjunto de guiamento' integra o processo de medição e computação de posição e velocidade de um veículo (ex.: navegação) com o da computação e envia comandos para o sistema de controle de voo do veículo para corrigir a trajetória;
 
-2\. No Item 2.A.1.d., CEP (Erro Circular Provável ou Círculo de Igual Probabilidade) é uma medida de "precisão", definido como o raio do círculo centrado no alvo, para um "alcance" específico, no qual atingem 50% das "cargas pagas" lançadas.
+2\. No Item 2.A.1.d., ‘CEP’ (Erro Circular Provável ou Círculo de Igual Probabilidade) é uma medida de "precisão", definido como o raio do círculo centrado no alvo, para um "alcance" específico, no qual atingem 50% das "cargas pagas" lançadas.
 
 e. Subsistemas para controle do vetor empuxo, utilizáveis nos sistemas especificados em 1.A., exceto conforme a Nota abaixo do Item 2.A.1. para aqueles projetados para sistemas de foguetes que não os especificados em 1.A.;
 
@@ -499,41 +499,41 @@ ITEM 3 - EQUIPAMENTOS E COMPONENTES DE PROPULSÃO
 
 a. Motores que tenham todas as seguintes características:
 
-1\. Capacidade máxima de empuxo superior a 400 N excluindo motores civis certificados com capacidade máxima de empuxo superior a 8,89 kN;
+1\. ‘Capacidade máxima de empuxo’ superior a 400 N excluindo motores civis certificados com ‘capacidade máxima de empuxo’ superior a 8,89 kN;
 
 2\. Consumo específico de combustível igual ou inferior a 0,15 kg N -1 h -1 ;
 
-3\. Peso seco inferior a 750 kg; e
+3\. ‘Peso seco’ inferior a 750 kg; e
 
-4\. Diâmetro do rotor do primeiro estágio inferior a 1 m.
+4\. ‘Diâmetro do rotor do primeiro estágio’ inferior a 1 m.
 
 Notas Técnicas:
 
-1\. Capacidade máxima de empuxo é o empuxo máximo demonstrado pelo fabricante para o tipo de motor não instalado, ao nível do mar e nas condições estáticas de atmosfera padrão definida pela OACI. O valor do empuxo com certificação civil será igual ou menor ao empuxo máximo demonstrado pelo fabricante para os motores deste tipo não instalados.
+1\. ‘Capacidade máxima de empuxo’ é o empuxo máximo demonstrado pelo fabricante para o tipo de motor não instalado, ao nível do mar e nas condições estáticas de atmosfera padrão definida pela OACI. O valor do empuxo com certificação civil será igual ou menor ao empuxo máximo demonstrado pelo fabricante para os motores deste tipo não instalados.
 
 2\. O consumo específico de combustível é determinado no empuxo contínuo máximo para o tipo de motor não instalado, ao nível do mar e nas condições estáticas de atmosfera padrão definida pela OACI.
 
 3\. 'Peso seco' é o peso do motor sem fluidos (combustível, fluido hidráulico, óleo etc.) e não inclui a nacele (invólucro).
 
-4\. Diâmetro do rotor do primeiro estágio é o diâmetro do primeiro estágio rotativo do motor, seja uma hélice (fan) ou um compressor, medido no bordo de ataque das pontas das pás.
+4\. ‘Diâmetro do rotor do primeiro estágio’ é o diâmetro do primeiro estágio rotativo do motor, seja uma hélice (fan) ou um compressor, medido no bordo de ataque das pontas das pás.
 
-b. Motores projetados ou modificados para sistemas especificados em 1.A. ou 19.A.2., independente do empuxo, do consumo específico de combustível, peso seco ou diâmetro do rotor do primeiro estágio.
+b. Motores projetados ou modificados para sistemas especificados em 1.A. ou 19.A.2., independente do empuxo, do consumo específico de combustível, ‘peso seco’ ou ‘diâmetro do rotor do primeiro estágio’.
 
 Nota:
 
 Os motores especificados em 3.A.1. podem ser exportados como parte de aeronave tripulada ou em quantidades apropriadas para peças de reposição para uma aeronave tripulada.
 
-3.A.2. Motores ramjet, scramjet, pulsojato, de detonação, ou de ciclos combinados, incluindo dispositivos reguladores de combustão, e componentes especialmente projetados para tal fim, utilizáveis nos sistemas especificados em 1.A. ou 19.A.2.
+3.A.2. Motores ramjet, scramjet, pulsojato, de detonação, ou ‘de ciclos combinados’, incluindo dispositivos reguladores de combustão, e componentes especialmente projetados para tal fim, utilizáveis nos sistemas especificados em 1.A. ou 19.A.2.
 
 Notas Técnicas:
 
-1\. No Item 3.A.2., motor 'de ciclos combinados é o motor que emprega dois ou mais ciclos dos seguintes tipos de motores: turbina a gás (turbojato, turboélice, turbofan e turboeixo), ramjet (motores estatojatos), scramjet (motores estatojatos de combustão supersônica), pulsojatos, de detonação ou motores-foguetes (a propelente liquido, gel, sólido e híbrido).
+1\. No Item 3.A.2., motor 'de ciclos combinados’ é o motor que emprega dois ou mais ciclos dos seguintes tipos de motores: turbina a gás (turbojato, turboélice, turbofan e turboeixo), ramjet (motores estatojatos), scramjet (motores estatojatos de combustão supersônica), pulsojatos, de detonação ou motores-foguetes (a propelente liquido, gel, sólido e híbrido).
 
 2\. No Item 3.A.2, motores de detonação utilizam detonação para produzir um aumento na pressão efetiva através da câmara de combustão. Exemplos de motores de detonação incluem motores de detonação pulsada, motores de detonação rotativa ou motores de detonação por ondas contínuas.
 
 3.A.3. Envelopes-motores de foguetes, componentes isolantes térmicos e tubeiras para motores foguetes a propelente sólido ou híbridos, utilizáveis nos subsistemas especificados em 2.A.1.c.1. ou 20.A.1.b.1.
 
-N.B. Para material isolante térmico em forma bruta ou em forma de folhas, ver o Item 3.C.2.
+N.B. Para material ‘isolante térmico’ em forma bruta ou em forma de folhas, ver o Item 3.C.2.
 
 Nota:
 
@@ -581,11 +581,11 @@ c. Uma largura entre 10 e 20 mm.
 
 3.A.8. Tanques para propelente líquido ou gel, especialmente projetados para os propelentes controlados no Item 4.C. ou outros propelentes líquidos ou gel usados nos sistemas especificados em 1.A.1.
 
-3.A.9. Sistemas de motores turboélices especialmente projetados para os sistemas em 1.A.2. ou 19.A.2., e componentes especialmente projetados para tal fim, possuindo uma potência máxima superior a 10 kW (obtida com motor não instalado, ao nível do mar e em condições estáticas, considerando a atmosfera padrão definida pela OACI), excluindo motores com certificação civil.
+3.A.9. ‘Sistemas de motores turboélices’ especialmente projetados para os sistemas em 1.A.2. ou 19.A.2., e componentes especialmente projetados para tal fim, possuindo uma potência máxima superior a 10 kW (obtida com motor não instalado, ao nível do mar e em condições estáticas, considerando a atmosfera padrão definida pela OACI), excluindo motores com certificação civil.
 
 Nota Técnica:
 
-Para os propósitos do Item 3.A.9., um sistema de motor turboélice incorpora todas as seguintes características:
+Para os propósitos do Item 3.A.9., um ‘sistema de motor turboélice’ incorpora todas as seguintes características:
 
 a. Motor turboeixo; e
 
@@ -611,11 +611,11 @@ Máquinas que combinem as funções de repuxo rotativo (spin-forming) e de extru
 
 3.C. MATERIAIS
 
-3.C.1. Material de revestimento interno utilizável em envelopes-motores de foguetes nos subsistemas especificados em 2.A.1.c.1. ou especialmente projetado para subsistemas especificados em 20.A.1.b.1.
+3.C.1. ‘Material de revestimento interno’ utilizável em envelopes-motores de foguetes nos subsistemas especificados em 2.A.1.c.1. ou especialmente projetado para subsistemas especificados em 20.A.1.b.1.
 
 Nota Técnica:
 
-No Item 3.C.1., o material de revestimento interno adequado para fazer a interface de colagem entre o propelente sólido e o envelope-motor ou o revestimento de isolamento térmico é usualmente um polímero líquido baseado na dispersão de materiais de isolamento ou refratários, por exemplo, HTPB com carbono disperso ou outro polímero com agentes de cura pulverizados ou espalhados uniformemente sobre o interior do envelope-motor.
+No Item 3.C.1., o ‘material de revestimento interno’ adequado para fazer a interface de colagem entre o propelente sólido e o envelope-motor ou o revestimento de isolamento térmico é usualmente um polímero líquido baseado na dispersão de materiais de isolamento ou refratários, por exemplo, HTPB com carbono disperso ou outro polímero com agentes de cura pulverizados ou espalhados uniformemente sobre o interior do envelope-motor.
 
 3.C.2. Material isolante térmico em forma bruta utilizável em envelopes-motores de foguetes nos subsistemas especificados em 2.A.1.c.1. ou especialmente projetado para subsistemas especificados em 20.A.1.b.1.
 
@@ -669,11 +669,11 @@ a. Misturadores/maceradores de batelada tendo todas as seguintes característica
 
 3\. Uma capacidade volumétrica total igual ou superior a 110 litros; e
 
-4\. Pelo menos um eixo misturador/amassador' montado fora do centro.
+4\. Pelo menos um ‘eixo misturador/amassador' montado fora do centro.
 
 Nota:
 
-No Item 4.B.3.a.4., o termo eixo misturador/amassador' não se refere a desaglomeradores ou hastes com facas.
+No Item 4.B.3.a.4., o termo ‘eixo misturador/amassador' não se refere a desaglomeradores ou hastes com facas.
 
 b. Misturadores/maceradores contínuos tendo todas as seguintes características:
 
@@ -917,9 +917,9 @@ Dibutil ferroceno (CAS 1274-08-4);
 
 Dihexil ferroceno (CAS 93894-59-8);
 
-Acetil ferroceno (CAS 1271-55-2) / 1,1- diacetil ferroceno (CAS 1273-94-5);
+Acetil ferroceno (CAS 1271-55-2) / 1,1’- diacetil ferroceno (CAS 1273-94-5);
 
-Ácido carboxílico ferroceno (CAS 1271-42-7) / 1,1-ácido dicarboxílico ferroceno (CAS 1293-87-4);
+Ácido carboxílico ferroceno (CAS 1271-42-7) / 1,1’-ácido dicarboxílico ferroceno (CAS 1293-87-4);
 
 Butaceno (CAS 125856-62-4);
 
@@ -961,11 +961,11 @@ e. Estabilizadores, como segue:
 
 N-metil-paranitroanilina (CAS 100-15-2).
 
-4.C.7. Propelentes Gel especialmente projetados para uso nos sistemas especificados em 1.A., 19.A.1. ou 19.A.2.
+4.C.7. ‘Propelentes Gel’ especialmente projetados para uso nos sistemas especificados em 1.A., 19.A.1. ou 19.A.2.
 
 Nota Técnica:
 
-Um propelente gel é uma formulação combustível ou oxidante, utilizando um gelificante como silicato, caulim (argila), carbono ou qualquer polímero gelificante.
+Um ‘propelente gel’ é uma formulação combustível ou oxidante, utilizando um gelificante como silicato, caulim (argila), carbono ou qualquer polímero gelificante.
 
 N.B. Os números CAS incluídos no Item 4.C. são Notas Técnicas. Para o uso de números CAS nesta Lista, consulte o Capítulo 1 -Introdução, Seção (f).
 
@@ -999,19 +999,19 @@ b. Utilizáveis nos sistemas especificados em 1.A. ou 19.A.1.
 
 6.B.1. Equipamentos para a "produção" de compósitos estruturais, fibras, pré-impregnados ou preformas, utilizáveis nos sistemas especificados em 1.A., 19.A.1. ou 19.A.2., como segue, e componentes especialmente projetados e acessórios para tal fim:
 
-a. Máquinas de bobinar filamentos ou máquinas de deposição de fibras/feixes, cujos movimentos de posicionamento, enrolamento, e bobinagem de fibras podem ser coordenados e programados em três ou mais eixos, projetadas para fabricar estruturas em materiais compósitos ou laminados de materiais fibrosos ou filamentosos, e seus controles de coordenação de posicionamento e programação;
+a. Máquinas de bobinar filamentos ou ‘máquinas de deposição de fibras/feixes’, cujos movimentos de posicionamento, enrolamento, e bobinagem de fibras podem ser coordenados e programados em três ou mais eixos, projetadas para fabricar estruturas em materiais compósitos ou laminados de materiais fibrosos ou filamentosos, e seus controles de coordenação de posicionamento e programação;
 
-b. Máquinas de bobinagem de fitas, cujos movimentos de posicionamento e colocação das fitas podem ser coordenados e programados em dois ou mais eixos, projetadas para fabricar estruturas aeronáuticas e de mísseis em materiais compósitos;
+b. ‘Máquinas de bobinagem de fitas’, cujos movimentos de posicionamento e colocação das fitas podem ser coordenados e programados em dois ou mais eixos, projetadas para fabricar estruturas aeronáuticas e de mísseis em materiais compósitos;
 
 Notas Técnicas:
 
-1\. Uma faixa de filamentos é uma fita, um feixe ou uma fibra, parcial ou totalmente impregnada de resina, com largura única e contínua. Faixas de filamentos, parcial ou totalmente impregnadas de resinas, incluem aquelas revestidas com pó seco, que se prende com aquecimento.
+1\. Uma ‘faixa de filamentos’ é uma fita, um feixe ou uma fibra, parcial ou totalmente impregnada de resina, com largura única e contínua. ‘Faixas de filamentos’, parcial ou totalmente impregnadas de resinas, incluem aquelas revestidas com pó seco, que se prende com aquecimento.
 
-2\. Máquinas de deposição de fibras/feixes e máquinas de bobinagem de fitas são máquinas que desempenham processos similares, que usam cabeçotes comandados por computador para depositar uma ou várias faixas de filamentos em um molde para criar uma peça ou uma estrutura. Essas máquinas têm a habilidade de cortar e reiniciar o percurso de 'faixas de filamentos' individuais durante o processo de deposição.
+2\. ‘Máquinas de deposição de fibras/feixes’ e ‘máquinas de bobinagem de fitas’ são máquinas que desempenham processos similares, que usam cabeçotes comandados por computador para depositar uma ou várias ‘faixas de filamentos’ em um molde para criar uma peça ou uma estrutura. Essas máquinas têm a habilidade de cortar e reiniciar o percurso de 'faixas de filamentos' individuais durante o processo de deposição.
 
-3\. Máquinas de deposição de fibras/feixes têm a habilidade de depositar uma ou mais faixas de filamentos com larguras menores ou iguais a 25,4 milímetros. Isso se refere à largura mínima de material que a máquina pode depositar, independentemente da capacidade total da máquina.
+3\. ‘Máquinas de deposição de fibras/feixes’ têm a habilidade de depositar uma ou mais ‘faixas de filamentos’ com larguras menores ou iguais a 25,4 milímetros. Isso se refere à largura mínima de material que a máquina pode depositar, independentemente da capacidade total da máquina.
 
-4\. Máquinas de bobinagem de fitas têm a habilidade de depositar uma ou mais faixas de filamentos com larguras menores ou iguais a 304,8 milímetros, mas que não podem depositar faixas de filamentos menores ou iguais a 25,4 milímetros. Isso se refere à largura mínima de material que a máquina pode depositar, independentemente da capacidade total da máquina.
+4\. ‘Máquinas de bobinagem de fitas’ têm a habilidade de depositar uma ou mais ‘faixas de filamentos’ com larguras menores ou iguais a 304,8 milímetros, mas que não podem depositar faixas de filamentos menores ou iguais a 25,4 milímetros. Isso se refere à largura mínima de material que a máquina pode depositar, independentemente da capacidade total da máquina.
 
 c. Máquinas de tecer multidirecionais, multidimensionais ou máquinas de entrelaçar, incluindo adaptadores e kits de modificação para tecer, entrelaçar ou trançar fibras para fabricar estruturas em materiais compósitos.
 
@@ -1085,15 +1085,15 @@ a. Cerâmica sem tratamento térmico, usinável, reforçada com carbeto de silí
 
 b. Compostos cerâmicos reforçados de carbeto de silício utilizáveis para ogivas/coifas, veículos de reentrada, flaps de tubeiras, utilizáveis nos sistemas especificados em 1.A. ou 19.A.1.;
 
-c. Materiais compósitos cerâmicos usináveis constituídos por uma matriz de Cerâmica de Ultra Alta Temperatura com um ponto de fusão igual ou superior a 3000°C e reforçada com fibras ou filamentos, utilizável para componentes de mísseis (como ogivas, veículos de reentrada, bordos de ataque, defletores de gases de escape, superfícies de controle ou inserções de garganta de tubeira de motor-foguete) nos sistemas especificados em 1.A., 19.A.1. ou 19.A.2.
+c. Materiais compósitos cerâmicos usináveis constituídos por uma matriz de ‘Cerâmica de Ultra Alta Temperatura’ com um ponto de fusão igual ou superior a 3000°C e reforçada com fibras ou filamentos, utilizável para componentes de mísseis (como ogivas, veículos de reentrada, bordos de ataque, defletores de gases de escape, superfícies de controle ou inserções de garganta de tubeira de motor-foguete) nos sistemas especificados em 1.A., 19.A.1. ou 19.A.2.
 
 Nota:
 
-O Item 6.C.6.c. não controla Cerâmicas de Ultra Alta Temperatura' em forma não compósita.
+O Item 6.C.6.c. não controla ‘Cerâmicas de Ultra Alta Temperatura' em forma não compósita.
 
 Nota Técnica:
 
-Cerâmicas de Ultra Alta Temperatura' incluem:
+‘Cerâmicas de Ultra Alta Temperatura' incluem:
 
 1\. Diboreto de titânio (TiB2);
 
@@ -1261,7 +1261,7 @@ Nota Técnica:
 
 'Equipamentos ou sistemas de medição inercial' especificados em 9.A.6. incorporam acelerômetros e giroscópios para medir alterações na velocidade e na orientação, a fim de determinar ou manter rumo ou posição sem requerer referência externa, uma vez alinhados.
 
-9.A.7. 'Sistemas integrados de navegação' projetados ou modificados para os sistemas especificados em 1.A., 19.A.1. ou 19.A.2. e capazes de propiciar uma precisão de navegação igual ou inferior a 200m de CEP.
+9.A.7. 'Sistemas integrados de navegação' projetados ou modificados para os sistemas especificados em 1.A., 19.A.1. ou 19.A.2. e capazes de propiciar uma precisão de navegação igual ou inferior a 200m de ‘CEP’.
 
 Notas Técnicas:
 
@@ -1273,7 +1273,7 @@ b. Um ou mais sensores externos para atualização periódica ou contínua, dura
 
 c. Hardware e "software" de integração.
 
-2\. No Item 9.A.7., CEP (Círculo de Erro Provável ou Círculo de Igual Probabilidade) é uma medida de "precisão", definido como o raio do círculo dentro do qual há 50% de probabilidade de uma medição individual estar localizada.
+2\. No Item 9.A.7., ‘CEP’ (Círculo de Erro Provável ou Círculo de Igual Probabilidade) é uma medida de "precisão", definido como o raio do círculo dentro do qual há 50% de probabilidade de uma medição individual estar localizada.
 
 NB. Para "software" de integração, veja Item 9.D.4.
 
@@ -1553,11 +1553,11 @@ a. Gravímetros tendo todas as seguintes características:
 
 1\. Precisão estática ou operacional igual ou menor (melhor) que 0,7 mGal; e
 
-2\. Tempo de registro para o estado estacionário igual ou inferior a 2 minutos;
+2\. ‘Tempo de registro para o estado estacionário’ igual ou inferior a 2 minutos;
 
 Nota Técnica:
 
-No item 12.A.3.a.2 tempo de registro para o estado estacionário (também referenciado como tempo de resposta do gravímetro) é o tempo necessário para que perturbações provocadas pela aceleração induzida pela plataforma (ruído de alta frequência) sejam reduzidas.
+No item 12.A.3.a.2 ‘tempo de registro para o estado estacionário’ (também referenciado como tempo de resposta do gravímetro) é o tempo necessário para que perturbações provocadas pela aceleração induzida pela plataforma (ruído de alta frequência) sejam reduzidas.
 
 b. Gradiômetros de gravidade.
 
@@ -1691,21 +1691,21 @@ Nenhum.
 
 15.B.1. Equipamentos para testes de vibração, utilizáveis para os sistemas especificados em 1.A., 19.A.1. ou 19.A.2. ou os subsistemas especificados em 2.A. ou 20.A., e componentes para tal fim, como segue:
 
-a. Sistemas de testes de vibração incorporando um controlador digital e que empregam técnicas de realimentação ou de malha fechada, capazes de vibrar um sistema a uma aceleração igual ou superior a 10 g rms na faixa de frequência compreendida entre 20 Hz e 2 kHz enquanto aplica forças iguais ou superiores a 50 kN, medidas a mesa vazia;
+a. ‘Sistemas de testes de vibração incorporando um controlador digital’ e que empregam técnicas de realimentação ou de malha fechada, capazes de vibrar um sistema a uma aceleração igual ou superior a 10 g rms na faixa de frequência compreendida entre 20 Hz e 2 kHz enquanto aplica forças iguais ou superiores a 50 kN, medidas a ‘mesa vazia’;
 
 Nota Técnica:
 
-No Item 15.B.1.a., sistemas de teste de vibração que incorporam um controlador digital são aqueles cujas funções são, parcial ou integralmente, controladas automaticamente por sinais elétricos armazenados e codificados de modo digital.
+No Item 15.B.1.a., ‘sistemas de teste de vibração que incorporam um controlador digital’ são aqueles cujas funções são, parcial ou integralmente, controladas automaticamente por sinais elétricos armazenados e codificados de modo digital.
 
-b. Controladores digitais, combinados com "software" de teste de vibração especialmente projetado, com uma largura de banda de controle em tempo real superior a 5 kHz, e projetados para uso com sistemas especificados em 15.B.1.a.;
+b. Controladores digitais, combinados com "software" de teste de vibração especialmente projetado, com uma ‘largura de banda de controle em tempo real’ superior a 5 kHz, e projetados para uso com sistemas especificados em 15.B.1.a.;
 
 Nota Técnica:
 
-No Item 15.B.1.b., largura de banda de controle em tempo real é definida como a máxima taxa em que o controlador pode executar ciclos completos de amostragem, processamento de dados e transmissão de sinais de controle.
+No Item 15.B.1.b., ‘largura de banda de controle em tempo real’ é definida como a máxima taxa em que o controlador pode executar ciclos completos de amostragem, processamento de dados e transmissão de sinais de controle.
 
-c. Vibradores (shaker units) com ou sem amplificadores associados, capazes de aplicar forças iguais ou superiores a 50 kN, medidas a mesa vazia, e utilizáveis em sistemas especificados em 15.B.1.a.;
+c. Vibradores (shaker units) com ou sem amplificadores associados, capazes de aplicar forças iguais ou superiores a 50 kN, medidas a ‘mesa vazia’, e utilizáveis em sistemas especificados em 15.B.1.a.;
 
-d. Estruturas de fixação de corpos de prova e unidades eletrônicas projetadas para combinar múltiplas unidades vibratórias em um sistema vibratório completo capaz de fornecer uma força combinada efetiva igual ou superior a 50 kN, medida a mesa vazia, e utilizáveis em sistemas especificados em 15.B.1.a.
+d. Estruturas de fixação de corpos de prova e unidades eletrônicas projetadas para combinar múltiplas unidades vibratórias em um sistema vibratório completo capaz de fornecer uma força combinada efetiva igual ou superior a 50 kN, medida a ‘mesa vazia’, e utilizáveis em sistemas especificados em 15.B.1.a.
 
 15.B.2. Instalações de ensaios aerodinâmicos para velocidades iguais ou superiores a Mach 0,9, utilizáveis para sistemas especificados em 1.A. ou 19.A. ou subsistemas especificados em 2.A. ou 20.A.
 
@@ -1713,11 +1713,11 @@ Notas:
 
 1\. O Item 15.B.2 inclui túneis de vento e túneis de choque para o estudo do fluxo de ar sobre objetos.
 
-2\. O Item 15.B.2. não controla túneis de vento para velocidades iguais ou menores que Mach 3 com tamanho de seção transversal de ensaio igual ou menor que 250 mm.
+2\. O Item 15.B.2. não controla túneis de vento para velocidades iguais ou menores que Mach 3 com ‘tamanho de seção transversal de ensaio’ igual ou menor que 250 mm.
 
 Nota Técnica:
 
-O tamanho de seção transversal de ensaio significa o diâmetro do círculo, ou o lado do quadrado, ou o maior lado do retângulo, ou o maior eixo da elipse na localização em que a seção transversal de ensaio é maior. A seção transversal de ensaio é a seção perpendicular à direção de fluxo.
+O ‘tamanho de seção transversal de ensaio’ significa o diâmetro do círculo, ou o lado do quadrado, ou o maior lado do retângulo, ou o maior eixo da elipse na localização em que a ‘seção transversal de ensaio’ é maior. A ‘seção transversal de ensaio’ é a seção perpendicular à direção de fluxo.
 
 15.B.3. Bancos ou bancadas de ensaio, utilizáveis para os sistemas especificados em 1.A., 19.A.1. ou 19.A.2. ou os subsistemas especificados em 2.A. ou 20.A., que têm capacidade para suportar foguetes a propelente sólido ou líquido, motores com empuxo superior a 68 kN ou que são capazes de medir simultaneamente as três componentes do empuxo axial.
 
@@ -1767,7 +1767,7 @@ O item 15.B.6. inclui instalações de arco de jato de plasma e túneis de vento
 
 Nota Técnica:
 
-No Item 15.B., mesa vazia significa mesa plana, ou superfície, sem instalações ou acessórios.
+No Item 15.B., ‘mesa vazia’ significa mesa plana, ou superfície, sem instalações ou acessórios.
 
 15.C. MATERIAIS
 
@@ -1967,4 +1967,4 @@ Nenhum.
 
 20.E.1. "Tecnologia", de acordo com a Nota Geral sobre Tecnologia, para o "desenvolvimento", "produção" ou "uso" dos equipamentos ou "software" especificados em 20.A., 20.B. ou 20.D.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADES, CONSTANTES, ACRÔNIMOS E ABREVIATURAS</p><p>USADAS NESTA LISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABEC</p></td>      <td rowspan="1" colspan="1"><p>Comitê de Engenheiros de Rolamentos Anulares da ABMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABMA</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Fabricantes Americanos de Rolamentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANSI</p></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional Americano de Padrões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angstrom</p></td>      <td rowspan="1" colspan="1"><p>10 <sup>-10</sup> metro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASTM</p></td>      <td rowspan="1" colspan="1"><p>Sociedade Americana para Testes e Materiais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>bar</p></td>      <td rowspan="1" colspan="1"><p>unidade de pressão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>°C</p></td>      <td rowspan="1" colspan="1"><p>grau Celsius</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>cc</p></td>      <td rowspan="1" colspan="1"><p>centímetro cúbico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS</p></td>      <td rowspan="1" colspan="1"><p>Chemical Abstracts Service (Serviço de Resumos de Produtos Químicos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP</p></td>      <td rowspan="1" colspan="1"><p>Erro Circular Provável ou Círculo de Igual Probabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dB</p></td>      <td rowspan="1" colspan="1"><p>decibel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g</p></td>      <td rowspan="1" colspan="1"><p>grama; ou também, aceleração devido à gravidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GHz</p></td>      <td rowspan="1" colspan="1"><p>gigahertz, ou 10 <sup>6</sup> ciclos por segundo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GNSS</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Navegação Global por Satélite, por exemplo:</p><p>BeiDou</p><p>Galileo</p><p>GLONASS - Globalnaya Navigatsionnaya Sputnikovaya Sistema</p><p>GPS - Global Positioning System</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hz</p></td>      <td rowspan="1" colspan="1"><p>hertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HTPB</p></td>      <td rowspan="1" colspan="1"><p>Polibutadieno com Hidroxilas Terminais (PBHT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICAO</p></td>      <td rowspan="1" colspan="1"><p>Organização Internacional de Aviação Civil (OACI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEEE</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Engenheiros Eletricistas e Eletrônicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IR</p></td>      <td rowspan="1" colspan="1"><p>Infravermelho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISO</p></td>      <td rowspan="1" colspan="1"><p>Organização Internacional para Padronização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>J</p></td>      <td rowspan="1" colspan="1"><p>joule, unidade de energia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JIS</p></td>      <td rowspan="1" colspan="1"><p>Padrão Industrial Japonês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>K</p></td>      <td rowspan="1" colspan="1"><p>Kelvin, unidade de temperatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>quilograma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kHz</p></td>      <td rowspan="1" colspan="1"><p>quilohertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>km</p></td>      <td rowspan="1" colspan="1"><p>quilômetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kN</p></td>      <td rowspan="1" colspan="1"><p>quilonewton</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kPa</p></td>      <td rowspan="1" colspan="1"><p>quilopascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kW</p></td>      <td rowspan="1" colspan="1"><p>quilowatt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m</p></td>      <td rowspan="1" colspan="1"><p>metro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MeV</p></td>      <td rowspan="1" colspan="1"><p>milhão de elétrons-volt ou mega elétrons-volt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MHz</p></td>      <td rowspan="1" colspan="1"><p>megahertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mGal</p></td>      <td rowspan="1" colspan="1"><p>10 <sup>-5</sup> m/s <sup>2</sup> (também chamado de miliGal, mgal ou miligalileo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mm</p></td>      <td rowspan="1" colspan="1"><p>milímetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mmHg</p></td>      <td rowspan="1" colspan="1"><p>milímetro de mercúrio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MPa</p></td>      <td rowspan="1" colspan="1"><p>megapascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mrad</p></td>      <td rowspan="1" colspan="1"><p>miliradiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ms</p></td>      <td rowspan="1" colspan="1"><p>milisegundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>μm</p></td>      <td rowspan="1" colspan="1"><p>micrometro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>Newton</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pa</p></td>      <td rowspan="1" colspan="1"><p>Pascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ppm</p></td>      <td rowspan="1" colspan="1"><p>partes por milhão (10- <sup>6</sup> )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rads (Si)</p></td>      <td rowspan="1" colspan="1"><p>dose absorvida de radiação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RF</p></td>      <td rowspan="1" colspan="1"><p>radiofrequência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rms</p></td>      <td rowspan="1" colspan="1"><p>valor eficaz ou raiz do valor quadrático médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RNSS</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Navegação Regional por Satélite, por exemplo:</p><p>'NavIC' - Sistema Indiano de Navegação Regional por Satélite</p><p>'QZSS' - Sistema de Satélite Quasi Zenith</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rpm</p></td>      <td rowspan="1" colspan="1"><p>rotações por minuto ou revoluções por minuto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RV</p></td>      <td rowspan="1" colspan="1"><p>Veículos de Reentrada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>s</p></td>      <td rowspan="1" colspan="1"><p>segundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tg</p></td>      <td rowspan="1" colspan="1"><p>Temperatura de transição vítrea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tyler</p></td>      <td rowspan="1" colspan="1"><p>Escala de malha Tyler, ou peneira padrão série Tyler</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UV</p></td>      <td rowspan="1" colspan="1"><p>Ultravioleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANT</p></td>      <td rowspan="1" colspan="1"><p>Veículo Aéreo Não Tripulado</p></td>     </tr>    </tbody>   </table>
+<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADES, CONSTANTES, ACRÔNIMOS E ABREVIATURAS</p><p>USADAS NESTA LISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABEC</p></td>      <td rowspan="1" colspan="1"><p>Comitê de Engenheiros de Rolamentos Anulares da ABMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABMA</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Fabricantes Americanos de Rolamentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANSI</p></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional Americano de Padrões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angstrom</p></td>      <td rowspan="1" colspan="1"><p>10 <sup>-10</sup> metro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASTM</p></td>      <td rowspan="1" colspan="1"><p>Sociedade Americana para Testes e Materiais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>bar</p></td>      <td rowspan="1" colspan="1"><p>unidade de pressão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>°C</p></td>      <td rowspan="1" colspan="1"><p>grau Celsius</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>cc</p></td>      <td rowspan="1" colspan="1"><p>centímetro cúbico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS</p></td>      <td rowspan="1" colspan="1"><p>Chemical Abstracts Service (Serviço de Resumos de Produtos Químicos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP</p></td>      <td rowspan="1" colspan="1"><p>Erro Circular Provável ou Círculo de Igual Probabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dB</p></td>      <td rowspan="1" colspan="1"><p>decibel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g</p></td>      <td rowspan="1" colspan="1"><p>grama; ou também, aceleração devido à gravidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GHz</p></td>      <td rowspan="1" colspan="1"><p>gigahertz, ou 10 <sup>6</sup> ciclos por segundo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GNSS</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Navegação Global por Satélite, por exemplo:</p><p>BeiDou</p><p>Galileo</p><p>GLONASS - Global’naya Navigatsionnaya Sputnikovaya Sistema</p><p>GPS - Global Positioning System</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h</p></td>      <td rowspan="1" colspan="1"><p>hora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hz</p></td>      <td rowspan="1" colspan="1"><p>hertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HTPB</p></td>      <td rowspan="1" colspan="1"><p>Polibutadieno com Hidroxilas Terminais (PBHT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICAO</p></td>      <td rowspan="1" colspan="1"><p>Organização Internacional de Aviação Civil (OACI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEEE</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Engenheiros Eletricistas e Eletrônicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IR</p></td>      <td rowspan="1" colspan="1"><p>Infravermelho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISO</p></td>      <td rowspan="1" colspan="1"><p>Organização Internacional para Padronização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>J</p></td>      <td rowspan="1" colspan="1"><p>joule, unidade de energia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JIS</p></td>      <td rowspan="1" colspan="1"><p>Padrão Industrial Japonês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>K</p></td>      <td rowspan="1" colspan="1"><p>Kelvin, unidade de temperatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kg</p></td>      <td rowspan="1" colspan="1"><p>quilograma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kHz</p></td>      <td rowspan="1" colspan="1"><p>quilohertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>km</p></td>      <td rowspan="1" colspan="1"><p>quilômetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kN</p></td>      <td rowspan="1" colspan="1"><p>quilonewton</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kPa</p></td>      <td rowspan="1" colspan="1"><p>quilopascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>kW</p></td>      <td rowspan="1" colspan="1"><p>quilowatt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m</p></td>      <td rowspan="1" colspan="1"><p>metro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MeV</p></td>      <td rowspan="1" colspan="1"><p>milhão de elétrons-volt ou mega elétrons-volt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MHz</p></td>      <td rowspan="1" colspan="1"><p>megahertz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mGal</p></td>      <td rowspan="1" colspan="1"><p>10 <sup>-5</sup> m/s <sup>2</sup> (também chamado de miliGal, mgal ou miligalileo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mm</p></td>      <td rowspan="1" colspan="1"><p>milímetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mmHg</p></td>      <td rowspan="1" colspan="1"><p>milímetro de mercúrio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MPa</p></td>      <td rowspan="1" colspan="1"><p>megapascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mrad</p></td>      <td rowspan="1" colspan="1"><p>miliradiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ms</p></td>      <td rowspan="1" colspan="1"><p>milisegundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>μm</p></td>      <td rowspan="1" colspan="1"><p>micrometro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>Newton</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pa</p></td>      <td rowspan="1" colspan="1"><p>Pascal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ppm</p></td>      <td rowspan="1" colspan="1"><p>partes por milhão (10- <sup>6</sup> )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rads (Si)</p></td>      <td rowspan="1" colspan="1"><p>dose absorvida de radiação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RF</p></td>      <td rowspan="1" colspan="1"><p>radiofrequência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rms</p></td>      <td rowspan="1" colspan="1"><p>valor eficaz ou raiz do valor quadrático médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RNSS</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Navegação Regional por Satélite, por exemplo:</p><p>'NavIC' - Sistema Indiano de Navegação Regional por Satélite</p><p>'QZSS' - Sistema de Satélite Quasi Zenith</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>rpm</p></td>      <td rowspan="1" colspan="1"><p>rotações por minuto ou revoluções por minuto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RV</p></td>      <td rowspan="1" colspan="1"><p>Veículos de Reentrada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>s</p></td>      <td rowspan="1" colspan="1"><p>segundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tg</p></td>      <td rowspan="1" colspan="1"><p>Temperatura de transição vítrea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tyler</p></td>      <td rowspan="1" colspan="1"><p>Escala de malha Tyler, ou peneira padrão série Tyler</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UV</p></td>      <td rowspan="1" colspan="1"><p>Ultravioleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANT</p></td>      <td rowspan="1" colspan="1"><p>Veículo Aéreo Não Tripulado</p></td>     </tr>    </tbody>   </table>

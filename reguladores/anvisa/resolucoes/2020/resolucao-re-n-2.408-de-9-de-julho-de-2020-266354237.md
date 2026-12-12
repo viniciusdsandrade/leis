@@ -435,7 +435,7 @@ MÁSCARAS ECADIL EC - N95
 
 EDWARDS LIFESCIENCES COMÉRCIO DE PRODUTOS MÉDICO-CIRÚRGICOS LTDA / 05.944.604/0001-00
 
-VÁLVULA AÓRTICA INSPIRIS RESILIA
+VÁLVULA AÓRTICA INSPIRIS™ RESILIA™
 
 25351.534824/2017-86 / 80219050170
 
@@ -961,7 +961,7 @@ PressureWire Aeris
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 2119094201
 
-Confirm Rx
+Confirm Rx™
 
 25351.276834/2017-96 / 10332340417
 
@@ -973,7 +973,7 @@ Proclaim MDT
 
 80217 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração de software (novas indicações e funcionalidades) / 2105279204
 
-PressureWire X
+PressureWire™ X
 
 25351.020981/2018-90 / 10332340433
 

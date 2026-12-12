@@ -31,7 +31,7 @@ ALEXANDRE SILVEIRA
 
 ## ANEXO
 
-DECRETO Nº [], DE [] DE [] DE 202[]
+DECRETO Nº [•], DE [•] DE [•] DE 202[•]
 
 Regulamenta o Programa Nacional de Combustível Sustentável de Aviação - ProBioQAV, de que trata a Lei nº 14.993, de 8 de outubro de 2024.
 

@@ -152,7 +152,7 @@ Instrumentais Reutilizáveis III Arthrex
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-DISCO CERVICAL PRESTIGE LP
+DISCO CERVICAL PRESTIGE LP™
 
 25351.377695/2020-18 / 10349000946
 
@@ -172,7 +172,7 @@ PEHA - HAFT
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-Marcador de tecido mamário UltraClip II
+Marcador de tecido mamário UltraClip™ II
 
 25351.206370/2017-74 / 80689090142
 
@@ -182,13 +182,13 @@ Marcador de tecido mamário UltraClip II
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Nexiva
+BD Nexiva™
 
 25351.328690/2010-51 / 10033430637
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0222475269
 
-BD Microtainer® Quikheel Lancet
+BD Microtainer® Quikheel™ Lancet
 
 25351.338717/2005-95 / 10033430442
 
@@ -224,13 +224,13 @@ TECHNOLAS TENEO
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Bainha Dirigível SureFlex
+Bainha Dirigível SureFlex™
 
 25351.405462/2024-46 / 10341351051
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0334612268
 
-Bainha Transseptal Torflex
+Bainha Transseptal Torflex™
 
 25351.405543/2024-46 / 10341351043
 
@@ -242,13 +242,13 @@ SISTEMA DE STENT PRÉ-MONTADO EXPRESS SD VASCULAR
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0380829266
 
-ADVANIX STENT BILIAR
+ADVANIX™ STENT BILIAR
 
 25351.319924/2011-34 / 10341350651
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0380862263
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 
@@ -428,7 +428,7 @@ Posicionador e Extrator Ortodôntico
 
 Domo Salute Consultoria Regulatória Ltda / 26.263.959/0001-03
 
-RBfracture
+RBfracture™
 
 25351.330735/2024-91 / 81464750151
 
@@ -1142,7 +1142,7 @@ POTENZA ABRASIONE
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-Watch-PAT300
+Watch-PAT™300
 
 25351.440773/2021-17 / 10178019039
 

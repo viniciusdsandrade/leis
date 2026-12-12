@@ -800,7 +800,7 @@ Resumo do Projeto: O projeto ELA \_ Empodere-se, Liberte-se e Ame-se tem como pr
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-267258 - MARIA-FACEIRA FESTA LITERÃRIA - 2027
+267258 - MARIA-FACEIRA FESTA LITERÁRIA - 2027
 
 ASSOCIACAO OTROPORTO INDUSTRIA CRIATIVA
 

@@ -712,7 +712,7 @@ Resumo do Projeto: Formação, desenvolvimento técnico-vocal e circulação do 
 
 267829 - Projeto Cultural: Música e Inclusão Social - Oficinas de Percussão e Cordas Dedilhadas para Jovens
 
-Marcos JosÃ© Santos MendonÃ§a Junior
+Marcos José Santos Mendonça Junior
 
 CNPJ/CPF: \*\*\*.743.277-\*\*
 
@@ -872,7 +872,7 @@ Resumo do Projeto: O projeto se resume em uma Turnê e Gravação de DVD Guilher
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-267877 - MANAUS OKTOBERFEST 2026, FESTIVAL DE TRADIÃÃO E CULTURA
+267877 - MANAUS OKTOBERFEST 2026, FESTIVAL DE TRADIÇÃO E CULTURA
 
 PLAY EVENTOS E SHOWS LTDA
 
@@ -1358,7 +1358,7 @@ Resumo do Projeto: "Caiolândia na Tailândia" é uma obra literária biográfic
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-267886 - Colcha de Saberes: LaboratÃ³rios de CriaÃ§Ã£o Coletiva
+267886 - Colcha de Saberes: Laboratórios de Criação Coletiva
 
 ARAM SOCIAL LTDA
 

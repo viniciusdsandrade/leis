@@ -45,7 +45,7 @@ Resumo do Projeto: O projeto consiste na contação de histórias de clássicos 
 
 201667 - Programa Educativo Cultural Artístico
 
-ECOTRANSFORMA PRODUÃÂÃÂES ARTÃÂSTICAS LTDA
+ECOTRANSFORMA PRODUÇÕES ARTÍSTICAS LTDA
 
 CNPJ/CPF: 16.928.750/0001-68
 
@@ -767,7 +767,7 @@ Prazo de Captação: 31/03/2020 à 30/09/2020
 
 Resumo do Projeto: O projeto prevê uma exposição, com 30 fotografias em diferentes suportes e dimensões, de artistas PCDs com duração de 01 mês.
 
-201714 - EXPOSIÇÃO Â- MILITARES ARTISTAS e CONVIDADOS
+201714 - EXPOSIÇÃO - MILITARES ARTISTAS e CONVIDADOS
 
 Carlos Augusto Furtado Moreira
 
@@ -849,7 +849,7 @@ Prazo de Captação: 31/03/2020 à 31/12/2020
 
 Resumo do Projeto: Edição do DICIONÁRIO DOSTOEIVSKY E TOLSTÓI - uma viagem pelos caminhos da alma. Este é o 16° livro da Coleção Dicionários que constitui-se em um dos mais consistentes projetos editoriais do Rio Grande do Sul. Serão impressos 1000 exemplares do livro, 1000 CDs de acessibilidade e realizado um recital literário. Apresenta-se em livro e CD aproximadamente 1000 verbetes sobre a obra dos autores Russos DOSTOIEVSKY E TOLSTOI que constituem-se em majestosos pulares da literatura russa e universal. Criadores definitivos dos contos e romances contemporâneos, que explicitam a sentença que os coloca no mais alto patamar da literatura. Os autores em questão são russos em seu contexto narrativo, porém universais na edificação de suas obras.
 
-201712 - Nerival Rodrigues Â- 50 anos de Pintura
+201712 - Nerival Rodrigues - 50 anos de Pintura
 
 Capella Editorial Ltda - ME
 
@@ -931,7 +931,7 @@ Prazo de Captação: 31/03/2020 à 31/12/2020
 
 Resumo do Projeto: O projeto é a primeira edição de uma série de shows musicais no CAMINHO DE CORA CORALINA , com a CARAVANA ARAGUAIA, grupo formado por artistas goianos de MPB. Mais que um projeto para cultura, é um projeto de cidadania, que visa reunir as famílias interiorana, em seus finais de semana, para apreciação do que tem de melhor produzido no setor musical de Goiás, com continuidade e sempre com intercâmbio junto aos artistas da região e alunos das escolas publicas.
 
-201678 - GUILHERME HUGO Â- APRESENTAÇÕES INÉDITAS E GRAVAÇÃO DE CD
+201678 - GUILHERME HUGO - APRESENTAÇÕES INÉDITAS E GRAVAÇÃO DE CD
 
 GUILHERME DE OLIVEIRA
 

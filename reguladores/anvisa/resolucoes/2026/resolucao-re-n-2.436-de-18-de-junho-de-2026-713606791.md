@@ -432,7 +432,7 @@ EQUIPAMENTO AUTOMATIZADO PARA HEMOCULTURA BACTEC-F
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0508287260
 
-Família BD Vacutainer SST II Advance
+Família BD Vacutainer SST™ II Advance
 
 25351.049256/2026-11 / 10033430910
 
@@ -522,7 +522,7 @@ Família Etest
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-STENT URETERAL POLARIS LOOP COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ LOOP COM FIO GUIA ZIPWIRE™
 
 25351.467604/2011-11 / 10341350671
 
@@ -990,7 +990,7 @@ Sistema de Administração CADD com bolsa ponta spike, sítio de injeção e fil
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1535501251
 
-Reservatórios para Medicação CADD com conector NRFit
+Reservatórios para Medicação CADD com conector NRFit™
 
 25351.297777/2020-80 / 80228990164
 
@@ -1324,13 +1324,13 @@ Componentes para Ortodontia
 
 MANDALA BRASIL IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTO MÉDICO HOSPITALAR LTDA / 09.117.476/0001-81
 
-Instrumental L.U.M.I.S
+Instrumental L.U.M.I.S™
 
 25351.560573/2018-02 / 80686360199
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0429057261
 
-Instrumental U.L.I.S
+Instrumental U.L.I.S™
 
 25351.397846/2018-01 / 80686360202
 
@@ -1864,7 +1864,7 @@ INSTRUMENTAL PARA ARTROPLASTIA DE JOELHO STRYKER
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1189827255
 
-INSTRUMENTAIS INBONE
+INSTRUMENTAIS INBONE™
 
 25351.770810/2021-19 / 80005430706
 

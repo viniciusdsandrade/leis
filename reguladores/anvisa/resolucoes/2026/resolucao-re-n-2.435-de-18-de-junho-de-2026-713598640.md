@@ -196,13 +196,13 @@ Protetores de mandíbula SURG-I-PAW - Scanlan
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0578567261
 
-Coberturas de Clamp SOFT-GRIP - Scanlan
+Coberturas de Clamp SOFT-GRIP™ - Scanlan
 
 25351.103352/2026-12 / 81987069024
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0578566265
 
-Protetores de mandíbula de instrumento SUTURE BOOT- Scanlan
+Protetores de mandíbula de instrumento SUTURE BOOT™- Scanlan
 
 25351.103354/2026-01 / 81987069026
 
@@ -262,7 +262,7 @@ Eletrolaringe Provox TruTone Emote
 
 CONMED DO BRASIL COMERCIO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 23.351.545/0001-48
 
-Infinity AIM Cortador de Sutura
+Infinity AIM™ Cortador de Sutura
 
 25351.101942/2026-01 / 81544229033
 
@@ -486,7 +486,7 @@ CLEARFIL MAJESTY ES Flow
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearSheath Introducer Sheath With Dilator & Kit
+ClearSheath™ Introducer Sheath With Dilator & Kit
 
 25351.098830/2026-57 / 80898209026
 

@@ -74,7 +74,7 @@ AFIAS Dengue NS1 Ag
 
 CONMED DO BRASIL COMERCIO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 23.351.545/0001-48
 
-Implante de Reforço BioBrace
+Implante de Reforço BioBrace™
 
 25351.034234/2025-68 / 81544220099
 
@@ -160,7 +160,7 @@ Belotero® Revive
 
 MICROPORT SCIENTIFIC VASCULAR BRASIL LTDA / 29.182.018/0001-33
 
-Gerador de Ablação por Campo Pulsado PulseMagic
+Gerador de Ablação por Campo Pulsado PulseMagic™
 
 25351.129375/2026-49 / 81667100086
 
@@ -228,7 +228,7 @@ Seringa de Descarga Pré-Enchida
 
 Penumbra Latin America Distribuidora de Equipamentos e Produtos Médicos Ltda / 21.873.761/0001-28
 
-Penumbra System - Thunderbolt
+Penumbra System™ - Thunderbolt™
 
 25351.100047/2026-61 / 81248520047
 
@@ -284,7 +284,7 @@ Enxerto Vascular de Colágeno Artegraft
 
 VISAO IMPORTADORA E DISTRIBUIDORA DE MATERIAIS MEDICOS UNIPESSOAL LTDA / 30.049.016/0001-50
 
-CraniSeal Dural Sealant
+CraniSeal™ Dural Sealant
 
 25351.232130/2025-17 / 81666770008
 

@@ -29,7 +29,7 @@ MARCUS AURÉLIO MIRANDA DE ARAÚJO
 
 Empresa: REVVITY DO BRASIL LTDA - CNPJ: 00.351.210/0001-24
 
-Produto - (Lote): Dengucheck - WB - PN 502010010 (LOTES A PARTIR DE 07/10/2024);
+Produto - (Lote): Dengucheck™ - WB - PN 502010010 (LOTES A PARTIR DE 07/10/2024);
 
 Tipo de Produto: Produtos para Saúde (Correlatos)
 

@@ -330,7 +330,7 @@ Valor Aprovado: R$ 879.387,31
 
 Prazo de Captação: 02/07/2026 à 31/12/2026
 
-Resumo do Projeto: ROSA DOS VENTOS: 4 PIANOS BRASILEIROS EM CONCERTO reúne 4 pianistas brasileiros em uma sinfonia inédita para 4 pianos e orquestra, com realização na cidade de São Paulo. Inclui:  2 concertos + 4 oficinas (3 masterclasses e 1 sensorial)  Ação social com customização de 2 carroças (Pimp My Carroça)  30% da receita dos ingressos para cooperativas de reciclagem  Contrapartidas de marca para a Empresa Patrocinadora e Governo Federal
+Resumo do Projeto: ROSA DOS VENTOS: 4 PIANOS BRASILEIROS EM CONCERTO reúne 4 pianistas brasileiros em uma sinfonia inédita para 4 pianos e orquestra, com realização na cidade de São Paulo. Inclui: • 2 concertos + 4 oficinas (3 masterclasses e 1 sensorial) • Ação social com customização de 2 carroças (Pimp My Carroça) • 30% da receita dos ingressos para cooperativas de reciclagem • Contrapartidas de marca para a Empresa Patrocinadora e Governo Federal
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 

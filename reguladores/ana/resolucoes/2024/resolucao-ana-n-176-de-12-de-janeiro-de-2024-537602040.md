@@ -727,21 +727,21 @@ EBASAMENTO LEGAL
 
 1\. Constituição Federal - 1988
 
-2\. Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.
+2\. “Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.”
 
 3\. Código Penal - Falsidade Ideológica
 
-4\. Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. Pena: Reclusão, de 01 (um) a 05 (cinco) anos, e multa, se o documento é público, e reclusão de 01 (um) a 03 (três) anos, e multa, se o documento é particular.
+4\. “Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. Pena: Reclusão, de 01 (um) a 05 (cinco) anos, e multa, se o documento é público, e reclusão de 01 (um) a 03 (três) anos, e multa, se o documento é particular.
 
 5\. Parágrafo único: Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte.
 
 6\. Súmula Vinculante STF nº13
 
-7\. A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal.
+7\. “A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal.”
 
 8\. Decreto nº7.203, de 4.6.2010
 
-9\. Dispõe sobre a vedação do nepotismo no âmbito da administração pública federal.
+9\. “Dispõe sobre a vedação do nepotismo no âmbito da administração pública federal.
 
 ...Art.2 o Para os fins deste Decreto considera-se:
 
@@ -795,7 +795,7 @@ c) os Ministérios;
 
 31\. Art.7 o Os editais de licitação para a contratação de empresa prestadora de serviço terceirizado, assim como os convênios e instrumentos equivalentes para contratação de entidade que desenvolva projeto no âmbito de órgão ou entidade da administração pública federal, deverão estabelecer vedação de que familiar de agente público preste serviços no órgão ou entidade em que este exerça cargo em comissão ou função de confiança.
 
-32\. Art.8º Os casos omissos ou que suscitem dúvidas serão disciplinados e dirimidos pela Controladoria-Geral da União....
+32\. Art.8º Os casos omissos ou que suscitem dúvidas serão disciplinados e dirimidos pela Controladoria-Geral da União....”
 
 ## ANEXO II — MODELO DE EXTRATO DE REUNIÃO / AUDIÊNCIA
 
@@ -847,7 +847,7 @@ c)Perfil profissional
 
 DA INSCRIÇÃO
 
-Os interessados deverão inscrever-se no período de XXXXXXXXXXX, utilizando-se da caixa corporativa cggep@ana.gov.br, assunto Processo Seletivo Interno nº xxxx ".
+Os interessados deverão inscrever-se no período de XXXXXXXXXXX, utilizando-se da caixa corporativa cggep@ana.gov.br, assunto “Processo Seletivo Interno nº xxxx ".
 
 Os candidatos deverão anexar seus currículos e demais documentos comprobatórios dos critérios gerais e específicos.
 

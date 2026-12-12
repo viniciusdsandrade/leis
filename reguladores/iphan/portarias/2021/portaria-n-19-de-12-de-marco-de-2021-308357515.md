@@ -607,7 +607,7 @@ Arqueólogo de Campo: Marcos Rogério Ribeiro de Carvalho
 
 Apoio Institucional: Museu Municipal José Raphael Toscano - Prefeitura de Jahu
 
-Área de Abrangência: Município de Santa Bárbara DOeste, estado de São Paulo
+Área de Abrangência: Município de Santa Bárbara D’Oeste, estado de São Paulo
 
 Prazo de Validade: 03 (três) meses
 
@@ -627,7 +627,7 @@ Arqueólogo de Campo: Marcos Rogério Ribeiro de Carvalho
 
 Apoio Institucional: Museu Municipal José Raphael Toscano - Prefeitura de Jahu
 
-Área de Abrangência: Município de Santa Bárbara DOeste, estado de São Paulo
+Área de Abrangência: Município de Santa Bárbara D’Oeste, estado de São Paulo
 
 Prazo de Validade: 03 (três) meses
 
@@ -703,7 +703,7 @@ Projeto: Avaliação de Impacto ao Patrimônio Arqueológico na Área de Implant
 
 Arqueólogo Coordenador: Cláudio César de Souza e Silva
 
-Arqueólogo de Campo: Gilmar DOliveira Silva
+Arqueólogo de Campo: Gilmar D’Oliveira Silva
 
 Apoio Institucional: Museu Antropológico - Universidade Federal de Goiás (UFG)
 

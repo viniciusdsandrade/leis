@@ -466,7 +466,7 @@ TC 200 - Sistema de gerenciamento de temperatura
 
 MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO LTDA / 03.580.620/0001-35
 
-Instrumental para o Sistema Pediátrico de Placa de Osteotomia com Bloqueio (LolliPOP)
+Instrumental para o Sistema Pediátrico de Placa de Osteotomia com Bloqueio (LolliPOP™)
 
 25351.201224/2024-63 / 80047300843
 
@@ -680,19 +680,19 @@ SOL-M FIXADOR DE CATETER IV COM BORDA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Agilis NxT Steerable Introducer
+Agilis™ NxT Steerable Introducer
 
 25351.380951/2007-87 / 10332340207
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 1776752244
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1643042246
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 PORTARIA MCOM Nº 6.149, DE 11 DE JULHO DE 2022
 
-O MINISTRO DE ESTADO DAS COMUNICAÇÕES SUBSTITUTO EVENTUAL, designado por Decreto de 21 de julho de 2022, publicado no DOU de 22 de julho de 2022, no uso de suas atribuições, observado o disposto no art. 21, inciso XII, alínea a, da Constituição Federal, e, tendo em vista o que consta do Processo nº 53115.042320/2021-49, resolve:
+O MINISTRO DE ESTADO DAS COMUNICAÇÕES SUBSTITUTO EVENTUAL, designado por Decreto de 21 de julho de 2022, publicado no DOU de 22 de julho de 2022, no uso de suas atribuições, observado o disposto no art. 21, inciso XII, alínea “a”, da Constituição Federal, e, tendo em vista o que consta do Processo nº 53115.042320/2021-49, resolve:
 
 **Art. 1º** Consignar à Empresa Brasil de Comunicação S.A. - EBC o canal 35 (trinta e cinco), classe B, do Plano Básico de Distribuição de Canais de Radiodifusão de Sons e Imagens Digital - PBTVD, na cidade de São José do Rio Preto/SP, para execução do serviço de Radiodifusão de Sons e Imagens Digital, com fins exclusivamente educativos.
 

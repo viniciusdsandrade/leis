@@ -661,7 +661,7 @@ FORMULÁRIO INDIVIDUAL DE DADOS PARA CREDENCIAMENTO - FIDC
 
 ÓRGÃO DE REGISTRO NÍVEL 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTRUÇÕES PARA O PREENCHIMENTO:</p><p> Responda de forma precisa às questões apresentadas;</p><p> Digite os dados diretamente no Formulário ou preencha o mesmo em letras de forma com caneta azul ou preta;</p><p> Se não tiver resposta a dar a alguma(s) questão(ões), escreva a expressão "NADA A RELATAR"; e</p><p> Os dados informados são considerados pessoais.</p></td>      <td rowspan="1" colspan="1"><p>Foto 3x4</p><p>Rosto Frontal</p><p>e</p><p>Fundo Branco</p></td>     </tr>    </tbody>   </table>
+<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTRUÇÕES PARA O PREENCHIMENTO:</p><p>• Responda de forma precisa às questões apresentadas;</p><p>• Digite os dados diretamente no Formulário ou preencha o mesmo em letras de forma com caneta azul ou preta;</p><p>• Se não tiver resposta a dar a alguma(s) questão(ões), escreva a expressão "NADA A RELATAR"; e</p><p>• Os dados informados são considerados pessoais.</p></td>      <td rowspan="1" colspan="1"><p>Foto 3x4</p><p>Rosto Frontal</p><p>e</p><p>Fundo Branco</p></td>     </tr>    </tbody>   </table>
 
 1\. DADOS PESSOAIS:
 

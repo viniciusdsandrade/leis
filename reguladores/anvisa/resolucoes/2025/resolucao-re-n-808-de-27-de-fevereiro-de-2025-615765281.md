@@ -160,7 +160,7 @@ DUO LYME IgG+IgM-CHECK-1
 
 FIRST MEDICAL SERVICE LTDA / 02.629.588/0001-72
 
-Clipe de Hemostasia Reposicionável Lockado
+Clipe de Hemostasia Reposicionável Lockado™
 
 25351.160424/2024-59 / 81245760010
 

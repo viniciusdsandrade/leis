@@ -1220,7 +1220,7 @@ OTOPLAN
 
 MEDCORP SAUDE TECNOLOGIA LTDA / 67.630.541/0001-74
 
-Kit de Cobertura Estéril para Transdutor Soft PullUp
+Kit de Cobertura Estéril para Transdutor Soft PullUp™
 
 25351.551115/2022-22 / 10312210091
 
@@ -1232,7 +1232,7 @@ Kit de Cobertura Estéril para Transdutor Soft Dobrada
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0950933261
 
-Kit de Cobertura Estéril para Transdutor Clear PullUp
+Kit de Cobertura Estéril para Transdutor Clear PullUp™
 
 25351.551122/2022-24 / 10312210094
 
@@ -1244,7 +1244,7 @@ Kit de Cobertura Estéril para Transdutor Clear Dobrada
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0950728268
 
-Kit Prov Access Clear PullUp
+Kit Prov Access Clear PullUp™
 
 25351.551127/2022-57 / 10312210095
 
@@ -1834,7 +1834,7 @@ PROVA DE INSTRUMENTAL EM TITÂNIO PARA QUADRIL STRYKER
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0943774268
 
-Superfície de apoio de gel IsoTour com ISOTOUR PUMP
+Superfície de apoio de gel IsoTour™ com ISOTOUR PUMP
 
 25351.461332/2024-93 / 80005439076
 

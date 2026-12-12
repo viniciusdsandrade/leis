@@ -189,7 +189,7 @@ Na resposta foi também afirmado que o custo de produção da batata temperada s
 
 4\. 9. Respostas recebidas voluntariamente
 
-As empresas a seguir enviaram, espontaneamente, suas observações a respeito dos questionamentos suscitados: Lamb Weston, Agristo N.V. (apresentada juntamente com a Agristo B.V. no tópico anterior), Barts Potato Company e Aviko BV.
+As empresas a seguir enviaram, espontaneamente, suas observações a respeito dos questionamentos suscitados: Lamb Weston, Agristo N.V. (apresentada juntamente com a Agristo B.V. no tópico anterior), Bart’s Potato Company e Aviko BV.
 
 A Aviko, em sua resposta voluntária protocolada dia 3 de agosto de 2020, informou que classifica os produtos em duas categorias principais: regular e com cobertura. Dentro dessas categorias principais a empresa informou que possui diversos produtos que podem variar em parâmetros como tamanho, corte, umidade, dentre outros.
 
@@ -203,11 +203,11 @@ Segundo a empresa, a adição de cúrcuma proporciona um produto temperado. E ta
 
 Com relação ao custo, a LambWeston informou que [CONFIDENCIAL].
 
-A Barts protocolou sua resposta no SDD no dia 3 de agosto de 2020. Nessa ocasião, informou que vende dois tipos de batatas temperadas, [CONFIDENCIAL], para o Brasil, mas que ambos não se enquadrariam como produto objeto da avaliação de escopo
+A Bart’s protocolou sua resposta no SDD no dia 3 de agosto de 2020. Nessa ocasião, informou que vende dois tipos de batatas temperadas, [CONFIDENCIAL], para o Brasil, mas que ambos não se enquadrariam como produto objeto da avaliação de escopo
 
 Segundo a empresa, a adição de cúrcuma classificaria a batata como temperada, pois a cúrcuma é uma especiaria com um sabor, valor nutricional, aroma e cor distintos.
 
-Sobre a possibilidade de se produzir batata sem cobertura e temperada, a Barts afirmou que é um erro confundir o uso de amido (cobertura) com a adição de especiarias nas batatas. A finalidade da cobertura é deixar o produto mais crocante, enquanto a adição de tempero visa dar sabor ou colorir o produto final, sendo mais fácil aumentar o sabor quando este tempero é aplicado diretamente sobre a batata sem cobertura.
+Sobre a possibilidade de se produzir batata sem cobertura e temperada, a Bart’s afirmou que é um erro confundir o uso de amido (cobertura) com a adição de especiarias nas batatas. A finalidade da cobertura é deixar o produto mais crocante, enquanto a adição de tempero visa dar sabor ou colorir o produto final, sendo mais fácil aumentar o sabor quando este tempero é aplicado diretamente sobre a batata sem cobertura.
 
 O custo da batata temperada, de acordo com informações trazidas pela empresa, [CONFIDENCIAL].
 
@@ -293,9 +293,9 @@ Adicionalmente, a empresa relatou que teria ficado surpresa com a menção, dura
 
 Por fim, a Aviko entende que a presença de temperos, exceto o sal, seria suficiente para classificar a batata como temperada, já que esse teria sido o critério utilizado pela autoridade investigadora à época da investigação original.
 
-Sobre a definição de tempero constante da Resolução Anvisa 276/2005, a Barts afirmou que não seria função desse órgão se envolver com as definições de produto sob investigação de defesa comercial. Adicionalmente, a empresa reconhece que o processo de cobertura resulta, normalmente, em um produto com qualidade superior, que se mantém crocante por mais tempo. Mas ressaltou que acredita fortemente que sera possível adicionar temperos sem que as batatas tenham que ser submetidas à etapa de adição de cobertura.
+Sobre a definição de tempero constante da Resolução Anvisa 276/2005, a Bart’s afirmou que não seria função desse órgão se envolver com as definições de produto sob investigação de defesa comercial. Adicionalmente, a empresa reconhece que o processo de cobertura resulta, normalmente, em um produto com qualidade superior, que se mantém crocante por mais tempo. Mas ressaltou que acredita fortemente que sera possível adicionar temperos sem que as batatas tenham que ser submetidas à etapa de adição de cobertura.
 
-Dando continuidade à sua manifestação, a Barts afirmou que a intenção da peticionária seria moldar a opinião da SDCOM de modo a convencer a autoridade investigadora de que o processo de adição de cobertura seria a única maneira de se produzir batata temperada. A empresa também mencionou sua dificuldade em entender a conexão entre a interpretação da definição de escopo da Anvisa e o processo de delimitação de escopo de um direito antidumping, considerando que a autoridade investigadora já definiu o alcance da exclusão com base na presença de tempero.
+Dando continuidade à sua manifestação, a Bart’s afirmou que a intenção da peticionária seria moldar a opinião da SDCOM de modo a convencer a autoridade investigadora de que o processo de adição de cobertura seria a única maneira de se produzir batata temperada. A empresa também mencionou sua dificuldade em entender a conexão entre a interpretação da definição de escopo da Anvisa e o processo de delimitação de escopo de um direito antidumping, considerando que a autoridade investigadora já definiu o alcance da exclusão com base na presença de tempero.
 
 A empresa Clarebout afirmou que a definição de tempero da Anvisa seria irrelevante para a avaliação de escopo, pois a autoridade investigadora, que possui a competência de avaliar as práticas ilegais (sic) de comércio, teria definido precisamente os produtos que estão ou não no escopo da investigação, definição esta que se encontra baseada na presença ou não de tempero no produto.
 
@@ -397,7 +397,7 @@ As partes interessadas que acreditam que o produto analisado está dentro do esc
 
 A respeito de parte dessas importações, a peticionária salientou a inadequação de certas embalagens, que não conteriam todos os ingredientes listados no lugar correto.
 
-Por outro lado, as partes interessadas que consideram que o produto objeto da avaliação não está incluído no escopo da aplicação da medida antidumping, Agristo, Bergia, Farm Frites, Lamb Weston, Barts, Mydibel, ABBA, IFB, União Europeia, Copacol, Clarebout e Aviko, argumentam que o processo de coating, ou seja, de colocação da cobertura na batata congelada, não seria necessário para produzir batata temperada. O objetivo principal desse processo seria a obtenção de um produto mais crocante.
+Por outro lado, as partes interessadas que consideram que o produto objeto da avaliação não está incluído no escopo da aplicação da medida antidumping, Agristo, Bergia, Farm Frites, Lamb Weston, Bart’s, Mydibel, ABBA, IFB, União Europeia, Copacol, Clarebout e Aviko, argumentam que o processo de coating, ou seja, de colocação da cobertura na batata congelada, não seria necessário para produzir batata temperada. O objetivo principal desse processo seria a obtenção de um produto mais crocante.
 
 Adicionalmente, as empresas afirmam que, nas verificações in loco realizadas na investigação original, todas as batatas temperadas teriam sido excluídas das bases de cálculo, sem ter sido levada em consideração a presença/ausência de cobertura ou a natureza do tempero adicionado. Defendem ainda que a Resolução Anvisa nº 276, de 2005, não seria a norma correta para definir batata temperada.
 

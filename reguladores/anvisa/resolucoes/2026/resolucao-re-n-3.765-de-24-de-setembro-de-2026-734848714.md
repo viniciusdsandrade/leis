@@ -320,7 +320,7 @@ Instrumentos de Referência para Navegação Cirúrgica - Orthokey
 
 CONMED DO BRASIL COMERCIO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 23.351.545/0001-48
 
-Pinça Katana Flush Cutter
+Pinça Katana™ Flush Cutter
 
 25351.149030/2026-10 / 81544220101
 

@@ -346,7 +346,7 @@ Broca e Fresa para Perfuração Óssea
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-miLab Platform
+miLab™ Platform
 
 25351.054003/2025-71 / 82444370246
 

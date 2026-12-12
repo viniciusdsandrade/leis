@@ -87,13 +87,13 @@ Simpass HP-NC RX Cateter Balão para PTCA
 
 ARTHREX DO BRASIL IMPORTACAO E COMERCIO DE EQUIPAMENTOS LTDA / 18.272.616/0001-87
 
-Kit para FiberTak, Flexível 1.8 mm - AR-3600ND-2
+Kit para FiberTak™, Flexível 1.8 mm - AR-3600ND-2
 
 25351.702738/2019-74 / 80978563745
 
 80090 - MATERIAL - Cadastro de Conjunto de Materiais de Uso Médico / 3361785196
 
-Kit para FiberTak, Flexível 1.7 mm - AR-3600ND-3
+Kit para FiberTak™, Flexível 1.7 mm - AR-3600ND-3
 
 25351.702739/2019-19 / 80978563746
 

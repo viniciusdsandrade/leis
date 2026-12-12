@@ -108,7 +108,7 @@ II - os arranjos de radiofrequências e a canalização de faixas para utilizaç
 
 Fn = F 0 + BW x (n-1)
 
-Fn = F 0 + ED + BW x (n-1)
+F’n = F 0 + ED + BW x (n-1)
 
 Onde,
 

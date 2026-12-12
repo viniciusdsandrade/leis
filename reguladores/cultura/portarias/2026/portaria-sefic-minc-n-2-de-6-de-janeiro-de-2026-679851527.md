@@ -5426,7 +5426,7 @@ Prazo de Captação: 01/01/2026 à 30/09/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-244675 - I FESTEAR - FESTIVAL DE TEATRO ARTE E RUA DE ARAXÃ
+244675 - I FESTEAR - FESTIVAL DE TEATRO ARTE E RUA DE ARAXÁ
 
 LEANDRO DA SILVA PORTO ME
 
@@ -10982,7 +10982,7 @@ Prazo de Captação: 01/01/2026 à 31/07/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-250761 - DANÃA ENTRE RODAS
+250761 - DANÇA ENTRE RODAS
 
 INSTITUTO ENTRE RODAS E BATOM
 
@@ -20666,7 +20666,7 @@ Prazo de Captação: 01/01/2026 à 30/04/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-2512080 - SEREIAS DA GUANABARA Â- CORPO, MAR E CIDADE
+2512080 - SEREIAS DA GUANABARA - CORPO, MAR E CIDADE
 
 INSTITUTO IBERO-AMERICANO DE PROMOCOES CULTURAIS LTDA
 
@@ -29750,7 +29750,7 @@ Prazo de Captação: 01/01/2026 à 15/12/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-251585 - Mocidade Independente da Nova CorumbÃ¡ - Carnaval 2026
+251585 - Mocidade Independente da Nova Corumbá - Carnaval 2026
 
 LUIZ BOSCO DA SILVA DELGADO
 
@@ -30362,7 +30362,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-251611 - ESPETÃCULO CIÃNCIA DO POVO
+251611 - ESPETÁCULO CIÊNCIA DO POVO
 
 ASSOCIACAO CULTURAL ESPORTIVA E SOCIAL FILHOS DO SERTAO - ACESFS
 
@@ -33578,7 +33578,7 @@ Prazo de Captação: 01/01/2026 à 10/12/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-252778 - FALA FALADA - PROGRAMA CULTURAL DE LINGUAGEM PARA INDIVÃDUOS USUÃRIOS DE IMPLANTE COCLEAR
+252778 - FALA FALADA - PROGRAMA CULTURAL DE LINGUAGEM PARA INDIVÍDUOS USUÁRIOS DE IMPLANTE COCLEAR
 
 INSTITUTO SETAS SAUDE, EDUCACAO, TRABALHO E ASSISTENCIA SOCIAL
 
@@ -37394,7 +37394,7 @@ Prazo de Captação: 01/01/2026 à 25/10/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-254101 - CIRCULAÃÃO 2026 - FAVELINHA NA ESTRADA
+254101 - CIRCULAÇÃO 2026 - FAVELINHA NA ESTRADA
 
 CENTRO CULTURAL LA DA FAVELINHA
 
@@ -40804,7 +40804,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 242403 - Parklet Móvel
 
-SOUL URBANISMO COMERCIO DE MOVEIS E SERVIÃOS LTDA
+SOUL URBANISMO COMERCIO DE MOVEIS E SERVIÇOS LTDA
 
 CNPJ/CPF: 21.427.864/0001-64
 
@@ -49334,7 +49334,7 @@ Prazo de Captação: 01/01/2026 à 01/02/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-2510944 - CARNAFOLIA CULTURAL Â- Carnaval de Barra do Corda 2026
+2510944 - CARNAFOLIA CULTURAL - Carnaval de Barra do Corda 2026
 
 CARVALHO SERVICOS LTDA
 
@@ -60722,7 +60722,7 @@ Prazo de Captação: 01/01/2026 à 20/11/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-2514207 - FESTA JULINA DO VALE DO ANHANGABAÃ - SP 2026
+2514207 - FESTA JULINA DO VALE DO ANHANGABAÚ - SP 2026
 
 AWS ENTRETENIMENTO BRASIL LTDA
 
@@ -65558,7 +65558,7 @@ Prazo de Captação: 01/01/2026 à 30/09/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-251685 - Velhas CanÃ§Ãμes no Novo Mundo
+251685 - Velhas Canções no Novo Mundo
 
 GERALDO FARINA & FILHOS PRODUCOES ARTISTICAS LTDA
 
@@ -66530,7 +66530,7 @@ Prazo de Captação: 01/01/2026 à 31/07/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-252177 - FESTIVAL INTERNACIONAL DE MÃSICA LATINA - PARATY LATINO
+252177 - FESTIVAL INTERNACIONAL DE MÚSICA LATINA - PARATY LATINO
 
 MISSISSIPI PRODUCOES LTDA
 
@@ -67730,7 +67730,7 @@ Prazo de Captação: 01/01/2026 à 01/10/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-252628 - CANTASUL Â- luz sobre os palcos Paraenses
+252628 - CANTASUL - luz sobre os palcos Paraenses
 
 ASSOCIACAO DOS PEQUENOS E MICRO PRODUTORES RURAIS DO VALE DO KARAPANA
 
@@ -70634,7 +70634,7 @@ Prazo de Captação: 01/01/2026 à 16/08/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-253814 - FANFEST Â- RIO CAPITAL DO CARNAVAL 2026
+253814 - FANFEST - RIO CAPITAL DO CARNAVAL 2026
 
 CENOGRAFOS ASSOCIADOS CONSULTORIA LTDA
 
@@ -78578,7 +78578,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-2512210 - Pingo de Fortaleza Â- 45 Anos Fazendo Chover Arte (1981-2026)
+2512210 - Pingo de Fortaleza - 45 Anos Fazendo Chover Arte (1981-2026)
 
 JOAO WANDERLEY ROBERTO MILITAO
 
@@ -78770,7 +78770,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-2512662 - Festival Internacional da CerÃ¢mica de Cunha
+2512662 - Festival Internacional da Cerâmica de Cunha
 
 INSTITUTO CULTURAL DA CERAMICA DE CUNHA
 
@@ -84470,7 +84470,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-2515654 - The Bloom - Fashion  Music  Model
+2515654 - The Bloom - Fashion • Music • Model
 
 CASTING PROMOCOES E EVENTOS CORPORATIVOS, CULTURAIS E ESPORTIVOS LTDA.
 
@@ -109310,7 +109310,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-253993 - LETRAS VIAJANTES - 4Âª EDIÃÃO
+253993 - LETRAS VIAJANTES - 4ª EDIÇÃO
 
 J NICOLAU PRODUCOES LTDA
 
@@ -109478,7 +109478,7 @@ Prazo de Captação: 01/01/2026 à 31/10/2026
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-254069 - Curitiba: a capital do Natal, como tudo comeÃ§ou..
+254069 - Curitiba: a capital do Natal, como tudo começou..
 
 MARIALICE AVELAR E SILVA
 
@@ -116810,7 +116810,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 6 Humanidades (Artigo 26 , § 1º )
 
-2417160 - CENTRO CULTURAL BEIT CHABAD DE BRASÃLIA
+2417160 - CENTRO CULTURAL BEIT CHABAD DE BRASÍLIA
 
 ASSOCIACAO CULTURAL BENEFICENTE BEIT CHABAD DE BRASILIA
 
@@ -119366,7 +119366,7 @@ Prazo de Captação: 01/01/2026 à 30/11/2026
 
 ÁREA: 6 Humanidades (Artigo 26 , § 1º )
 
-252867 - I Festival Cultural e GastronÃ´mico do Coco
+252867 - I Festival Cultural e Gastronômico do Coco
 
 GIGI BORGES COMUNICACAO CRIATIVA LTDA
 

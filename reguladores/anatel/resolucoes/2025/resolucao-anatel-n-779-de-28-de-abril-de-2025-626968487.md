@@ -184,7 +184,7 @@ XXIII - Área de Numeração - AN: área geográfica do território nacional uti
 
 XXIV - Área de Prestação: área geográfica onde o serviço de telecomunicações pode ser explorado conforme condições preestabelecidas pela Anatel;
 
-XXV - Área de Proteção (para efeitos de estações de monitoramento da Anatel): área definida com 1.000m (um mil metros) de largura, contígua ao limite do Sítio de uma Estação de Monitoramento, incluindo faixas de terra, massas dagua e espaço aéreo assim delimitado;
+XXV - Área de Proteção (para efeitos de estações de monitoramento da Anatel): área definida com 1.000m (um mil metros) de largura, contígua ao limite do Sítio de uma Estação de Monitoramento, incluindo faixas de terra, massas d’agua e espaço aéreo assim delimitado;
 
 XXVI - Área de Registro - AR: área geográfica contínua, definida pela Anatel, onde é prestado o Serviço Móvel Pessoal - SMP tendo o mesmo limite geográfico de uma Área de Numeração onde a estação móvel do serviço é registrada;
 

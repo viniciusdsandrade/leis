@@ -106,7 +106,7 @@ Prazo de Captação: 16/01/2025 à 29/08/2025
 
 Resumo do Projeto: O projeto propõe a realização de um curso de introdução à animação 2D Cut Out, que contará com 16 aulas, realizadas duas vezes por semana, com duração de 2h cada, totalizando 32h de aula. O curso será oferecido gratuitamente, de forma presencial, na cidade de São Paulo, para um total de 20 alunos, contando com 100% das vagas reservadas para jovens que concluíram os estudos em escolas públicas.
 
-250198 - Festival ENTRETODOS  Filmes Curtos e Direitos Humanos
+250198 - Festival ENTRETODOS – Filmes Curtos e Direitos Humanos
 
 LENIRA BRANDAO SILVA GRINSPUM-PRODUCOES
 

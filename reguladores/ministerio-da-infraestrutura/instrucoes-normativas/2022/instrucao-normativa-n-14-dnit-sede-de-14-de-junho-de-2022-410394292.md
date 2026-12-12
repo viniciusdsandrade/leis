@@ -483,11 +483,11 @@ Com o objetivo de garantir a calibração dos sistemas, realizou-se a medida dos
 
 Tabela 1: Offsets inseridos no software de processamento - embarcação XXXX.
 
-Para determinar o valor de imersão (draft) do ecobatímetro, foi utilizada a distância do ponto de referência da haste à linha dágua. As medidas de draft foram realizadas a cada dia do levantamento, em condições climáticas adequadas (ventos e correntes). As medidas do Draft foram inseridas no software de processamento dos dados.
+Para determinar o valor de imersão (draft) do ecobatímetro, foi utilizada a distância do ponto de referência da haste à linha d’água. As medidas de draft foram realizadas a cada dia do levantamento, em condições climáticas adequadas (ventos e correntes). As medidas do Draft foram inseridas no software de processamento dos dados.
 
 Tabela 2: Draft do transdutor a cada dia do LH a bordo da embarcação XXXX.
 
-Para corrigir os possíveis erros no cálculo da profundidade devido às variações de temperatura e salinidade, foi utilizado um perfilador de velocidade do som. As perfilagens foram planejadas de acordo com as áreas de sondagem e as condições meteorológicas predominantes durante o levantamento. Após a coleta do perfil de velocidade do som na coluna dágua, foi realizada a média harmônica dos dados e inserção do resultado durante a aquisição.
+Para corrigir os possíveis erros no cálculo da profundidade devido às variações de temperatura e salinidade, foi utilizado um perfilador de velocidade do som. As perfilagens foram planejadas de acordo com as áreas de sondagem e as condições meteorológicas predominantes durante o levantamento. Após a coleta do perfil de velocidade do som na coluna d’água, foi realizada a média harmônica dos dados e inserção do resultado durante a aquisição.
 
 Tabela 3: Perfilagens da velocidade do som.
 
@@ -869,7 +869,7 @@ RM - 18 - MODELO DE DIAGRAMA DE CONTROLE FLUVIOMÉTRICO
 
 Apresentar uma tabela com tantas colunas quanto a quantidade de dias do mês vigente e três linhas: uma para indicar o dia do mês e uma para cada um dos turnos identificados como "manhã" e "tarde".
 
-Utilizar a convenção abaixo para preencher cada célula da tabela com a situação do nível da lâmina dágua na hidrovia a cada turno:
+Utilizar a convenção abaixo para preencher cada célula da tabela com a situação do nível da lâmina d’água na hidrovia a cada turno:
 
 .Acima da Média Histórica - A;
 

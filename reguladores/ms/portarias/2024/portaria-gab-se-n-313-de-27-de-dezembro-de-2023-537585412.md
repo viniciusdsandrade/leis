@@ -29,7 +29,7 @@ CNPJ: 08.745.680/0001-84.
 
 Município/UF: São Paulo/SP.
 
-Título do projeto: Karatê - Saúde pelo esporte.
+Título do projeto: “Karatê - Saúde pelo esporte”.
 
 Órgão responsável pela análise: Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (SAES/MS).
 

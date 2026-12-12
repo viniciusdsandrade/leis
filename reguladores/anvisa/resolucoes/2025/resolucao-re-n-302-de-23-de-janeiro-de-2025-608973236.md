@@ -142,13 +142,13 @@ Lentes de contato Fanfilcon A
 
 CORDIS MEDICAL BRASIL LTDA / 27.548.227/0001-22
 
-CATETER DE DIAGNÓSTICO CORDIS INFINITI
+CATETER DE DIAGNÓSTICO CORDIS INFINITI™
 
 25351.103379/2023-54 / 81576620022
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0071774254
 
-CATETER DE DIAGNÓSTICO CORDIS INFINITI
+CATETER DE DIAGNÓSTICO CORDIS INFINITI™
 
 25351.103379/2023-54 / 81576620022
 
@@ -290,7 +290,7 @@ CATETER SOUNDSTAR 3D
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0002-84
 
-VICRYL Rapid
+VICRYL™ Rapid
 
 25351.613090/2022-68 / 81245800020
 
@@ -566,7 +566,7 @@ Cateter de Ablação FlexAbility
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1670399249
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 
@@ -584,7 +584,7 @@ Cateter de Ablação FlexAbility
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 1670597245
 
-EnSite X System Catheter Connector Cable
+EnSite™ X System Catheter Connector Cable
 
 25351.269679/2021-33 / 10332349013
 

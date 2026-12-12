@@ -274,7 +274,7 @@ Ponta Diamantada
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-Arctic Sun Articgel Pads Neonatal (Almofadas Neonatais ArcticGel)
+Arctic Sun Articgel Pads Neonatal (Almofadas Neonatais ArcticGel™)
 
 25351.195688/2017-72 / 80689090154
 
@@ -440,7 +440,7 @@ CATETER DE DILATACAO BILIAR POR BALAO HURRICANE RX RAPID EXCHANGE
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0637941268
 
-NaviGuide Agulha de acesso percutâneo
+NaviGuide™ Agulha de acesso percutâneo
 
 25351.564432/2019-11 / 10341350966
 
@@ -672,13 +672,13 @@ Ultipor 100 Filtro para Sistema Respiratório - Porta de Monitoramento
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0529872269
 
-Filtro de seringa Pall PharmAssure 32 mm com membrana Supor com baixa ligação a proteínas
+Filtro de seringa Pall PharmAssure™ 32 mm com membrana Supor™ com baixa ligação a proteínas
 
 25351.172511/2023-78 / 10175859007
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0530453266
 
-Filtro de seringa Pall PharmAssure 25 mm com com membrana Supor com baixa ligação a proteínas
+Filtro de seringa Pall PharmAssure™ 25 mm com com membrana Supor™ com baixa ligação a proteínas
 
 25351.155429/2023-89 / 10175859005
 
@@ -1152,7 +1152,7 @@ Cateter em PTFE para punçao arterial MICROSELD
 
 ICU MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Tubo de traqueostomia Pediátrico Bivona® TTS FlexTend Plus
+Tubo de traqueostomia Pediátrico Bivona® TTS™ FlexTend™ Plus
 
 25351.426297/2020-32 / 80228999013
 
@@ -2496,61 +2496,61 @@ Solventum Tegaderm+Pad Filme com compressa não aderente
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0726925268
 
-FlexNav Delivery System Large
+FlexNav™ Delivery System Large
 
 25351.375877/2020-54 / 10332340466
 
 80259 - MATERIAL - Alteração de registro - Implementação imediata - Exclusão de modelos, apresentações comerciais, componentes, acessórios; exclusão de indicação de uso; exclusão de método de esterilização / 0774929260
 
-FlexNav Delivery System Large
+FlexNav™ Delivery System Large
 
 25351.375877/2020-54 / 10332340466
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0774931264
 
-FlexNav Delivery System Large
+FlexNav™ Delivery System Large
 
 25351.375877/2020-54 / 10332340466
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0774932261
 
-FlexNav Delivery System Small
+FlexNav™ Delivery System Small
 
 25351.375941/2020-05 / 10332340467
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0774928263
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0726917265
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
 80230 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Exclusão de modelos, componentes do sistema, acessórios, partes, indicação de uso, método de esterilização / 0726806269
 
-FlexNav Delivery System Small
+FlexNav™ Delivery System Small
 
 25351.375941/2020-05 / 10332340467
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0774930268
 
-FlexNav Delivery System Small
+FlexNav™ Delivery System Small
 
 25351.375941/2020-05 / 10332340467
 
 80259 - MATERIAL - Alteração de registro - Implementação imediata - Exclusão de modelos, apresentações comerciais, componentes, acessórios; exclusão de indicação de uso; exclusão de método de esterilização / 0774951265
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
@@ -2876,13 +2876,13 @@ Família Analisador Totalmente Automático de Imunoensaio por Quimiluminescênci
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0694757268
 
-Kit Introdutor Brilliant Aço Inoxidável
+Kit Introdutor Brilliant™ Aço Inoxidável
 
 25351.104767/2026-03 / 80102519426
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0724044264
 
-Kit Introdutor Brilliant Hidrofílico (com cateter intravascular)
+Kit Introdutor Brilliant™ Hidrofílico (com cateter intravascular)
 
 25351.104721/2026-86 / 80102519423
 

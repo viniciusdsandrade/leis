@@ -351,7 +351,7 @@ Resumo do Projeto: O projeto fomenta reformular o Desfile do Carnaval de Rua de 
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-259211 - Carnaval 2026 - IFÃ LONAN LUKUMI
+259211 - Carnaval 2026 - IFÁ LONAN LUKUMI
 
 G R ESCOLA DE SAMBA PARAISO DO TUIUTI
 

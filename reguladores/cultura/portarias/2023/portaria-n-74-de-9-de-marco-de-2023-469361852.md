@@ -27,7 +27,7 @@ HENILTON PARENTE DE MENEZES
 
 ## ANEXO I — ÁREA: 1 ARTES CÊNICAS (Artigo 18, § 1º)
 
-230978 - 2Âº FESTIVAL DE TEATRO DE CATAS ALTAS - ARTE MOVI
+230978 - 2º FESTIVAL DE TEATRO DE CATAS ALTAS - ARTE MOVI
 
 ADRIANA MARTINS DE CASTRO
 
@@ -509,7 +509,7 @@ Prazo de Captação: 10/03/2023 à 31/12/2023
 
 Resumo do Projeto: O presente projeto prevê a execução do Plano Anual de Atividades da Orquestra Filarmônica do Instituto de Biociências de Botucatu (OFIBB), através de ensaios, ações formativas, aulas de instrumentos e concertos. O Plano Anual contará com a aquisição de instrumentos musicais, equipamentos audiovisuais, bens móveis, realização de apresentações musicais. O Plano terá coordenações artística, pedagógica, de produção, comunicação e captação de recursos além da participação de musicistas distribuídos entre os naipes de cordas, sopros metais, sopros madeiras e percussão.
 
-230992 - Turnê Orquestras do Sul - 2Âª Edição
+230992 - Turnê Orquestras do Sul - 2ª Edição
 
 EMERSON JOAO MAICA - ME
 

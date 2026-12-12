@@ -753,13 +753,13 @@ Kit de Curativos RENASYS Abdominal Soft Port
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-OPTIS Mobile Next
+OPTIS™ Mobile Next
 
 25351.527035/2022-56 / 10332340482
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0351510249
 
-Navitor Transcatheter Heart Valve
+Navitor™ Transcatheter Heart Valve
 
 25351.373535/2021-81 / 10332340484
 
@@ -873,7 +873,7 @@ Audiômetro
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0266515240
 
-Cama Hospitalar Centuris Pro
+Cama Hospitalar Centuris™ Pro
 
 25351.311338/2019-53 / 80102512279
 

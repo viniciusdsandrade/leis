@@ -149,25 +149,25 @@ Dados quantitativos são bastante valiosos, como as estimativas do número de fa
 
 Exemplos de fontes de informações para diagnóstico da busca ativa (para mais detalhes, ver Anexo II):
 
- Informações sobre o perfil do público e suas particularidades;
+• Informações sobre o perfil do público e suas particularidades;
 
- Base e sistemas do Cadastro Único;
+• Base e sistemas do Cadastro Único;
 
- Dados demográficos de pesquisas oficiais;
+• Dados demográficos de pesquisas oficiais;
 
- Ferramentas da SAGICAD;
+• Ferramentas da SAGICAD;
 
- Censo SUAS;
+• Censo SUAS;
 
- Estudos realizados pelo município;
+• Estudos realizados pelo município;
 
- Trabalhos acadêmicos de pesquisadores que estudaram determinados públicos;
+• Trabalhos acadêmicos de pesquisadores que estudaram determinados públicos;
 
- Informações dos parceiros;
+• Informações dos parceiros;
 
- Informações advindas de atendimentos em outros equipamentos públicos, como cozinhas solidárias e postos de saúde;
+• Informações advindas de atendimentos em outros equipamentos públicos, como cozinhas solidárias e postos de saúde;
 
- Consulta direta à comunidade.
+• Consulta direta à comunidade.
 
 Diagnósticos participativos complementam e atualizam informações qualitativas dos territórios, trazendo importantes insumos sobre a cultura local e percepção dos moradores e das redes intersetoriais sobre as situações de desproteções vividas nos territórios.
 
@@ -191,15 +191,15 @@ O MDS pode apoiar os estados nas ações de identificação, mobilização e art
 
 Algumas sugestões de atividades para a realização da mobilização no território são:
 
- Divulgação de atividades nas Unidades do SUAS e em instituições nas comunidades que irão receber as equipes de busca ativa, como centros sociais, igrejas, escolas, centros de saúde, entre outros;
+• Divulgação de atividades nas Unidades do SUAS e em instituições nas comunidades que irão receber as equipes de busca ativa, como centros sociais, igrejas, escolas, centros de saúde, entre outros;
 
- Disseminação de informação sobre as ações em rede social, por meio de WhatsApp, carros de som, programas de rádio, entre outros;
+• Disseminação de informação sobre as ações em rede social, por meio de WhatsApp, carros de som, programas de rádio, entre outros;
 
- Informação para os Conselhos e para as lideranças comunitárias para que possam divulgar as ações;
+• Informação para os Conselhos e para as lideranças comunitárias para que possam divulgar as ações;
 
- Divulgação em equipamentos públicos de outras políticas, como Unidades de Pronto Atendimento (UPA) da saúde, escolas, entre outros;
+• Divulgação em equipamentos públicos de outras políticas, como Unidades de Pronto Atendimento (UPA) da saúde, escolas, entre outros;
 
- Presença e incursões em eventos no território para divulgação das ações.
+• Presença e incursões em eventos no território para divulgação das ações.
 
 4.3 Construção do plano de ação
 
@@ -225,17 +225,17 @@ Pode ser realizada em diversos formatos, os mais utilizados são: "Acolhida Part
 
 Algumas sugestões de atividades para a realização da busca ativa são:
 
- Descentralização do atendimento do CRAS - instalação de estruturas provisórias de atendimento, como tendas ou veículos (vans e ônibus) do CRAS em localidades e espaços estratégicos na comunidade, como praças, escolas, ginásios, praias, margem de rios, entre outros, com a atuação itinerante ou volante das equipes;
+• Descentralização do atendimento do CRAS - instalação de estruturas provisórias de atendimento, como tendas ou veículos (vans e ônibus) do CRAS em localidades e espaços estratégicos na comunidade, como praças, escolas, ginásios, praias, margem de rios, entre outros, com a atuação itinerante ou volante das equipes;
 
- Ações comunitárias integradas com outras políticas públicas;
+• Ações comunitárias integradas com outras políticas públicas;
 
- Mutirões de cadastramento;
+• Mutirões de cadastramento;
 
- Campanhas;
+• Campanhas;
 
- Rodas de Conversa;
+• Rodas de Conversa;
 
- Atividades socioeducativas.
+• Atividades socioeducativas.
 
 No âmbito desta Resolução, os parceiros são entendidos como órgãos e entidades que auxiliam nas ações de busca ativa, com modelos diversos de articulação com a gestão municipal, sendo definidos como tais por realizarem as atividades conjuntamente com a gestão, sem necessidade de estabelecimento de nenhum vínculo jurídico específico. A busca ativa nas comunidades ou localidade onde estão as famílias podem ocorrer de duas formas, sem prejuízo de outras possibilidades a serem acordadas entre os parceiros envolvidos: 1. Parceiro acompanhado pela equipe da Gestão Municipal; 2. Parceiro realizando as ações de inclusão e de atualização cadastral após a devida formalização com a Gestão Municipal e o estabelecimento dos Planos de Ação.
 
@@ -243,13 +243,13 @@ a) Parceiro acompanhado pela equipe de entrevistadores do município
 
 Neste caso, o parceiro e a Gestão Municipal devem estabelecer um cronograma de visitas, preferencialmente em periodicidade regular (por exemplo: trimestral, mensal, quinzenal etc.), à comunidade ou localidade onde estão as famílias, para que os profissionais do município possam realizar as ações de atendimento da Assistência Social e de inclusão e atualização cadastral:
 
- o Gestor Municipal organiza com o parceiro o cronograma e a forma de deslocamento à comunidade ou à localidade onde estão as famílias;
+• o Gestor Municipal organiza com o parceiro o cronograma e a forma de deslocamento à comunidade ou à localidade onde estão as famílias;
 
- na comunidade ou localidade onde estão as famílias, o parceiro identifica as famílias que possuem o perfil para inclusão no Cadastro Único e encaminha ao entrevistador, que estará junto na ação, para que sejam realizadas a inclusão e a atualização cadastral dessas famílias;
+• na comunidade ou localidade onde estão as famílias, o parceiro identifica as famílias que possuem o perfil para inclusão no Cadastro Único e encaminha ao entrevistador, que estará junto na ação, para que sejam realizadas a inclusão e a atualização cadastral dessas famílias;
 
- os entrevistadores do município realizam a inclusão e a atualização cadastral das famílias; e
+• os entrevistadores do município realizam a inclusão e a atualização cadastral das famílias; e
 
- as Equipes Volantes da Assistência Social realizam a oferta de serviços e benefícios socioassistenciais.
+• as Equipes Volantes da Assistência Social realizam a oferta de serviços e benefícios socioassistenciais.
 
 b) Parceiro no cadastramento
 
@@ -308,7 +308,7 @@ Em todos os casos, além das regras obrigatórias específicas para cada tipo de
 
 ## ANEXO II — Fontes de informação para realizar o diagnóstico e para a construção do plano de ação
 
- Dados demográficos de pesquisas oficiais:
+• Dados demográficos de pesquisas oficiais:
 
 Página do Censo IBGE 2022:
 
@@ -322,7 +322,7 @@ Página MUNIC - Pesquisa de Informações Básicas Municipais:
 
 https://www.ibge.gov.br/estatisticas/sociais/educacao/10586-pesquisa-de-informacoes-basicas-municipais.html
 
- Ferramentas da SAGICAD:
+• Ferramentas da SAGICAD:
 
 CECAD:
 
@@ -340,25 +340,25 @@ Mapa de Oportunidades e de Serviços Públicos:
 
 https://aplicacoes.mds.gov.br/sagi/mops/
 
- Informações advindas de atendimentos em outros equipamentos públicos:
+• Informações advindas de atendimentos em outros equipamentos públicos:
 
 Lista de postos de saúde:
 
 https://www.gov.br/saude/pt-br/assuntos/coronavirus/servicos-de-saude/postos-de-saude.pdf/view
 
- Observatório de Protocolos Autônomos
+• Observatório de Protocolos Autônomos
 
 Mapa com a indicação de comunidades que já possuem protocolos de consulta:
 
 https://observatorio.direitosocioambiental.org/
 
- Plataforma de Territórios Tradicionais
+• Plataforma de Territórios Tradicionais
 
 Mapa e informações sobre territórios tradicionais:
 
 https://territoriostradicionais.mpf.mp.br/#/inicial
 
- Fundação Cultural Palmares
+• Fundação Cultural Palmares
 
 Lista de comunidades quilombolas:
 
@@ -564,27 +564,27 @@ CPF nº:
 
 Legislação aplicável:
 
- Lei Orgânica da Assistência Social - LOAS (Lei n. 8,742, de 7 de dezembro de 1993):
+• Lei Orgânica da Assistência Social - LOAS (Lei n. 8,742, de 7 de dezembro de 1993):
 
 https://www.planalto.gov.br/ccivil\_03/leis/l8742.htm
 
- Norma Operacional Básica do Sistema Único de Assistência Social (NOB-SUAS/2012):
+• Norma Operacional Básica do Sistema Único de Assistência Social (NOB-SUAS/2012):
 
 https://www.mds.gov.br/webarquivos/public/NOBSUAS\_2012.pdf
 
- Decreto do Cadastro Único - Decreto n. 11.016, de 29 de março de 2022:
+• Decreto do Cadastro Único - Decreto n. 11.016, de 29 de março de 2022:
 
 https://www.planalto.gov.br/ccivil\_03/\_ato2019-2022/2022/decreto/d11016.htm
 
- Portaria do Cadastro Único - Portaria n. 810, de 14 de setembro de 2022:
+• Portaria do Cadastro Único - Portaria n. 810, de 14 de setembro de 2022:
 
 https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao/portaria/portaria-mc-no-810-de-14-de-setembro-de-2022
 
- Resolução CNAS nº 20, de 20 de novembro de 2020 - Dispõe sobre acesso de famílias pertencentes a Povos Indígenas aos benefícios e serviços ofertados no âmbito da Rede Socioassistencial:
+• Resolução CNAS nº 20, de 20 de novembro de 2020 - Dispõe sobre acesso de famílias pertencentes a Povos Indígenas aos benefícios e serviços ofertados no âmbito da Rede Socioassistencial:
 
 https://www.blogcnas.com/\_files/ugd/7f9ee6\_bfc5685c447247ee9fe10f789b5a edcf.pdf
 
- Toda a Legislação dos programas e ações do MDS pode ser acessada aqui:
+• Toda a Legislação dos programas e ações do MDS pode ser acessada aqui:
 
 https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao
 
@@ -592,16 +592,16 @@ https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao
 
 O esclarecimento de dúvidas pode ser realizado pela Central de Atendimento do MDS
 
- Telefone 121 - Por Telefone: funciona com atendimento humano de segunda a sexta-feira, de 07h às 19h; e nos fins de semana durante o Calendário de Pagamento do Programa Bolsa Família, de 10h às 16h. O atendimento digital funciona 24h, sete dias por semana, por meio do telefone 121.
+• Telefone 121 - Por Telefone: funciona com atendimento humano de segunda a sexta-feira, de 07h às 19h; e nos fins de semana durante o Calendário de Pagamento do Programa Bolsa Família, de 10h às 16h. O atendimento digital funciona 24h, sete dias por semana, por meio do telefone 121.
 
- WhatsApp - Pelo aplicativo de mensagens WhatsApp (de segunda a sexta-feira, das 07h às 19h e atendimento eletrônico 24h), através do telefone +55 61 4042-1552 ou pelo link: https://wa.me/556140421552. Essa opção conta também, com o atendimento em Libras.
+• WhatsApp - Pelo aplicativo de mensagens WhatsApp (de segunda a sexta-feira, das 07h às 19h e atendimento eletrônico 24h), através do telefone +55 61 4042-1552 ou pelo link: https://wa.me/556140421552. Essa opção conta também, com o atendimento em Libras.
 
- Telegram - Acesse o aplicativo do Telegram e busque a Ouvidoria do MDS: https://t.me/ouvidoria\_cidadania\_bot.
+• Telegram - Acesse o aplicativo do Telegram e busque a Ouvidoria do MDS: https://t.me/ouvidoria\_cidadania\_bot.
 
- Chat - chat (de segunda a sexta-feira, das 07h às 19h), o acesso pode ser feito diretamente pelo link: (https://falemds.centralit.com.br/atendimento/chatmds/index.html)
+• Chat - chat (de segunda a sexta-feira, das 07h às 19h), o acesso pode ser feito diretamente pelo link: (https://falemds.centralit.com.br/atendimento/chatmds/index.html)
 
- Formulário Eletrônico - Registre aqui sua manifestação: https://falemds.centralit.com.br/formulario/
+• Formulário Eletrônico - Registre aqui sua manifestação: https://falemds.centralit.com.br/formulario/
 
- Manifestações de Ouvidoria - Este canal é destinado ao recebimento de manifestações de Ouvidoria. Os tipos de manifestações que você pode registrar são: sugestão, denúncia, comunicação, reclamação, elogio, solicitação de providência e demanda de simplificação de serviços públicos. Acesse: https://falabr.cgu.gov.br/web/home
+• Manifestações de Ouvidoria - Este canal é destinado ao recebimento de manifestações de Ouvidoria. Os tipos de manifestações que você pode registrar são: sugestão, denúncia, comunicação, reclamação, elogio, solicitação de providência e demanda de simplificação de serviços públicos. Acesse: https://falabr.cgu.gov.br/web/home
 
- Perguntas Frequentes - Para auxiliar os estados e municípios, um conjunto de perguntas frequentes também ficará permanentemente disponível no site do MDS (https://www.gov.br/mds/pt-br/acesso-a-informacao/perguntas\_frequentes). Periodicamente, as informações serão atualizadas, para que as principais dúvidas observadas ao longo dos processos sejam sanadas e divulgadas.
+• Perguntas Frequentes - Para auxiliar os estados e municípios, um conjunto de perguntas frequentes também ficará permanentemente disponível no site do MDS (https://www.gov.br/mds/pt-br/acesso-a-informacao/perguntas\_frequentes). Periodicamente, as informações serão atualizadas, para que as principais dúvidas observadas ao longo dos processos sejam sanadas e divulgadas.

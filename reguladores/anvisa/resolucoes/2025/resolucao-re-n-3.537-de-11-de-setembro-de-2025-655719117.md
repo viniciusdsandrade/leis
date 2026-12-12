@@ -57,19 +57,19 @@ MULTIBITE PINCA PARA BIOPSIA DE MÚLTIPLAS AMOSTRAS
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1158892250
 
-ORISE Sistema de Retração de Tecidos
+ORISE™ Sistema de Retração de Tecidos
 
 25351.658875/2018-83 / 10341350949
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1158617259
 
-Compliance EndoKit
+Compliance EndoKit™
 
 25351.738854/2019-21 / 10341350973
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1158937253
 
-Cateter com Balão de Dilatação Biliar Max Force
+Cateter com Balão de Dilatação Biliar Max Force™
 
 25351.035246/2004-85 / 10341350326
 
@@ -81,7 +81,7 @@ OPTIFLO CATETER PARA HEMOSTASIA
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 1158663251
 
-ORCAPOD - CONJUNTO DESCARTÁVEL DE VÁLVULAS DE AR/ÁGUA, SUCÇÃO E BIÓPSIA
+ORCAPOD™ - CONJUNTO DESCARTÁVEL DE VÁLVULAS DE AR/ÁGUA, SUCÇÃO E BIÓPSIA
 
 25351.475250/2019-69 / 10341350965
 

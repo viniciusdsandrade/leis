@@ -47,7 +47,7 @@ IX - Renata Silva Pires de Carvalho, representante da carreira de Procurador Fed
 
 **Art. 3º** A Comissão é responsável pela definição do conteúdo do Programa de Mentoria, bem como pelo treinamento dos membros das carreiras jurídicas da AGU que atuarão como mentores.
 
-**Art. 4º** A Comissão apresentará, ao Diretor da ESAGU, material didático intitulado "Manual da Mentoria de Ingresso na AGU", em que serão detalhados os objetivos do Programa de Mentoria e a metodologia a ser utilizada na interação entre mentores e mentorados, no prazo a ser estabelecido na primeira reunião da Comissão.
+**Art. 4º** A Comissão apresentará, ao Diretor da ESAGU, material didático intitulado “"Manual da Mentoria de Ingresso na AGU", em que serão detalhados os objetivos do Programa de Mentoria e a metodologia a ser utilizada na interação entre mentores e mentorados, no prazo a ser estabelecido na primeira reunião da Comissão.
 
 **Art. 5º** Os trabalhos da Comissão terão duração de 3 (três) meses, podendo ser prorrogados a critério do Diretor da ESAGU.
 

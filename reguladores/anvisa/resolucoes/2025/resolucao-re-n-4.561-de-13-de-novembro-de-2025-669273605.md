@@ -427,7 +427,7 @@ PureVision® 2 Lentes de Contato de Tonalidade Visível (Balafilcon A)
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-FIO GUIA FATHOM
+FIO GUIA FATHOM™
 
 25351.425404/2010-63 / 10341350572
 
@@ -669,7 +669,7 @@ FAMÍLIA QUIMICAL - CÁLCIO
 
 ECOMED COMERCIO DE PRODUTOS MEDICOS LTDA / 29.992.682/0001-48
 
-Cânula Grid AccuCARE
+Cânula Grid AccuCARE™
 
 25351.178239/2022-59 / 10337850143
 
@@ -905,7 +905,7 @@ SONDA ENDOTRANQUEAL PORTEX POLAR SUL COM BALÃO SOFT SEAL
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1187979252
 
-Tubo de traqueostomia Pediátrico Bivona® TTS FlexTend Plus
+Tubo de traqueostomia Pediátrico Bivona® TTS™ FlexTend™ Plus
 
 25351.426297/2020-32 / 80228999013
 
@@ -1725,7 +1725,7 @@ CAREFIX TUBO
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1323580255
 
-Cochlear Osia® OSI200 Implant
+Cochlear™ Osia® OSI200 Implant
 
 25351.261172/2020-51 / 10178010302
 
@@ -2087,7 +2087,7 @@ Barras de alumínio para Fixador Externo Trauson
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0813559251
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA HALLUX
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA HALLUX
 
 25351.801431/2021-70 / 80005430709
 

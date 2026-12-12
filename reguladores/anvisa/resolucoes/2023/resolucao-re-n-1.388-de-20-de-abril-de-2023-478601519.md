@@ -627,7 +627,7 @@ MAGLUMI 25-OH Vitamina D (CLIA)
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0311109233
 
-Oclusor Cera PFO
+Oclusor Cera™ PFO
 
 25351.899728/2020-86 / 80102512666
 
@@ -645,13 +645,13 @@ MAGLUMI PRG (CLIA)
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0309237238
 
-BALÃO DE DIMENSIONAMENTO ACUMARK
+BALÃO DE DIMENSIONAMENTO ACUMARK™
 
 25351.479872/2014-88 / 80102511372
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0374875235
 
-BALÃO DE DIMENSIONAMENTO ACUMARK
+BALÃO DE DIMENSIONAMENTO ACUMARK™
 
 25351.479872/2014-88 / 80102511372
 
@@ -669,7 +669,7 @@ MAGLUMI PRG (CLIA)
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0310541239
 
-Sistema de Enxerto de Stent TAA Ankura
+Sistema de Enxerto de Stent TAA Ankura™
 
 25351.064514/2018-71 / 80102512322
 

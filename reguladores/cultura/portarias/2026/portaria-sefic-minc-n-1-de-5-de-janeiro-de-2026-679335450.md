@@ -5932,7 +5932,7 @@ Prazo de Captação: 01/01/2026 à 28/02/2026
 
 2317035 - Espetáculo As meninas e o Quase Bebê
 
-Castilho & Silva ProduÃ§Ãμes Artisticas LTDA
+Castilho & Silva Produções Artisticas LTDA
 
 CNPJ/CPF: 35.581.498/0001-08
 
@@ -9220,7 +9220,7 @@ Prazo de Captação: 01/01/2026 à 01/10/2026
 
 234127 - Candeeiro da Amizade: dançando a tradição
 
-DFS Imagem & ReputaÃ§Ã£o Ltda
+DFS Imagem & Reputação Ltda
 
 CNPJ/CPF: 42.017.450/0001-37
 
@@ -9304,7 +9304,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 234212 - Projeto: Luzes de Natal do Rio Grande, Centro Histórico
 
-DFS Imagem & ReputaÃ§Ã£o Ltda
+DFS Imagem & Reputação Ltda
 
 CNPJ/CPF: 42.017.450/0001-37
 
@@ -9808,7 +9808,7 @@ Prazo de Captação: 01/01/2026 à 16/10/2026
 
 234702 - TRIBALISTAS - O Musical
 
-ANDREA MOTA PRODUÃÃES EIRELI
+ANDREA MOTA PRODUÇÕES EIRELI
 
 CNPJ/CPF: 23.039.756/0001-40
 
@@ -10264,7 +10264,7 @@ Prazo de Captação: 01/01/2026 à 02/11/2026
 
 235105 - TRAJETÓRIA DO CAIPIRA BARNABÉ
 
-JOSÃ FERREIRA DE MELO 41952324815
+JOSÉ FERREIRA DE MELO 41952324815
 
 CNPJ/CPF: 22.274.761/0001-74
 
@@ -11236,7 +11236,7 @@ Prazo de Captação: 01/01/2026 à 01/12/2026
 
 236043 - ABRACADABRA
 
-ORQUESTRA DE REPERTÃ"RIO LTDA
+ORQUESTRA DE REPERTÓRIO LTDA
 
 CNPJ/CPF: 42.718.842/0001-23
 
@@ -14908,7 +14908,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 239807 - VAPOR CÊNICO
 
-Wallace GonÃ§alves de Barros
+Wallace Gonçalves de Barros
 
 CNPJ/CPF: 47.652.633/0001-48
 
@@ -41452,7 +41452,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 234812 - MAPA
 
-JoÃ£o Pacca
+João Pacca
 
 CNPJ/CPF: 18.280.508/0001-56
 
@@ -48374,7 +48374,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )
 
-2411141 - Valorização do Patrimônio Imaterial - Saberes e TradiçÃμes do Estado do PA
+2411141 - Valorização do Patrimônio Imaterial - Saberes e Tradições do Estado do PA
 
 INSTITUTO CHEIRO DE GENTE
 

@@ -149,7 +149,7 @@ Projeto: Monitoramento Arqueológico: Sistema de Tratamento de Esgoto - Rua Trez
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio institucional: Instituto dOrbigny
+Apoio institucional: Instituto d’Orbigny
 
 Área de abrangência: Municípios de Petrópolis, estado do Rio de Janeiro
 
@@ -503,7 +503,7 @@ Arqueólogo de Campo: Robson Rogério Ravani
 
 Apoio Institucional: Museu Regional de Arqueologia de Rondônia - Prefeitura Municipal de Presidente Médici
 
-Área de Abrangência: Município de Alta Floresta DOeste, estado do Rondônia
+Área de Abrangência: Município de Alta Floresta D’Oeste, estado do Rondônia
 
 Prazo de Validade: 04 (quatro) meses
 
@@ -959,7 +959,7 @@ Arqueólogo Coordenador: Almir do Carmo Bezerra
 
 Arqueóloga de Campo: Camila Ferreira dos Santos
 
-Área de Abrangência: Arapiraca, Craíbas, Major Izidoro, Jacaré dos Homens, Batalha, Monteirópolis, Olho Dágua das Flores, São José da Tapera, Piranhas, Olho Dágua do Casado e Delmiro Gouveia, estado de Alagoas
+Área de Abrangência: Arapiraca, Craíbas, Major Izidoro, Jacaré dos Homens, Batalha, Monteirópolis, Olho D’água das Flores, São José da Tapera, Piranhas, Olho D’água do Casado e Delmiro Gouveia, estado de Alagoas
 
 Prazo de Validade: 24 (vinte e quatro) meses
 

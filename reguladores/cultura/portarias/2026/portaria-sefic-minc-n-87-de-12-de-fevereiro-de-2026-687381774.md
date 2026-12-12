@@ -1052,7 +1052,7 @@ Resumo do Projeto: Coletânea de 10 (dez) fonogramas autorais de música popular
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-260209 - Tim  Hyldon  Cassiano - Velhos Camaradas em Samba
+260209 - Tim • Hyldon • Cassiano - Velhos Camaradas em Samba
 
 ORUN ESTRATEGIA, CAPITAL E CULTURA LTDA
 

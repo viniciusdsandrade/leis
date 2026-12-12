@@ -36,7 +36,7 @@ V - Secretaria da Cultura e Turismo.
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1996.
 
 PAULO SOUTO
 

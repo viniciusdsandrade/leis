@@ -82,7 +82,7 @@ LIMITES MÍNIMOS INCLUÍDOS NA "LISTA DE LIMITES MÍNIMOS DE NUTRIENTES, SUBSTÂ
 
 | **Substâncias bioativas** | **Unidades** | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** |  GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
 | 6-metoxi-2-benzoxazolinona (6-MBOA) | mg | NA | NA | NA | NA | NA | 0,5 | NA | NA |
 | Esqualeno | mg | NA | NA | NA | NA | NA | 200 | NA | NA |
 | Peptídeos bioativos de colágeno hidrolisado com peso molecular médio de 3kDa | g | NA | NA | NA | NA | NA | 5 | NA | NA |
@@ -93,7 +93,7 @@ LIMITES MÁXIMOS INCLUÍDOS E ALTERADOS NA "LISTA DOS LIMITES MÁXIMOS DE NUTRIE
 
 | **Substâncias bioativas** | **Unidades** | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** |  GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gestantes** | **Lactantes** |
 | 6-metoxi-2-benzoxazolinona (6-MBOA) | mg | NA | NA | NA | NA | NA | 1,5 | NA | NA |
 | Esqualeno | mg | NA | NA | NA | NA | NA | 637 | NA | NA |
 | Glicosaminoglicanos | mg | NA | NA | NA | NA | NA | 22,5 | NA | NA |

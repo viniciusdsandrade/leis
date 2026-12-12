@@ -1188,49 +1188,49 @@ Família Analisador de hemoglobina (HPLC)
 
 8437 - IVD - Notificação de produtos em família Classe II / 0546952267
 
-Kit Introdutor Brilliant Nitinol (com agulha introdutora)
+Kit Introdutor Brilliant™ Nitinol (com agulha introdutora)
 
 25351.104758/2026-12 / 80102519425
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0587415266
 
-Kit Introdutor Brilliant Aço Inoxidável
+Kit Introdutor Brilliant™ Aço Inoxidável
 
 25351.104767/2026-03 / 80102519426
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0587447265
 
-Kit Introdutor Brilliant Nitinol (completo)
+Kit Introdutor Brilliant™ Nitinol (completo)
 
 25351.105768/2026-67 / 80102519428
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0592702260
 
-Kit Introdutor Brilliant Aço Inoxidável (completo)
+Kit Introdutor Brilliant™ Aço Inoxidável (completo)
 
 25351.105815/2026-72 / 80102519430
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0592868265
 
-Kit Introdutor Brilliant Nitinol
+Kit Introdutor Brilliant™ Nitinol
 
 25351.104722/2026-21 / 80102519424
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0587258268
 
-Kit Introdutor Brilliant Hidrofílico (com cateter intravascular)
+Kit Introdutor Brilliant™ Hidrofílico (com cateter intravascular)
 
 25351.104721/2026-86 / 80102519423
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0587247266
 
-Kit Introdutor Brilliant Hidrofílico
+Kit Introdutor Brilliant™ Hidrofílico
 
 25351.104840/2026-39 / 80102519427
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0587770261
 
-Kit Introdutor Brilliant Hidrofílico (completo)
+Kit Introdutor Brilliant™ Hidrofílico (completo)
 
 25351.105814/2026-28 / 80102519429
 

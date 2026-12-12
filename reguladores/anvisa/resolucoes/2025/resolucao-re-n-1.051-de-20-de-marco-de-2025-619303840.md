@@ -256,13 +256,13 @@ Alça de Polipectomia
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0255708254
 
-INGEVITY+ Eletrodo de Estimulação/Detecção
+INGEVITY™+ Eletrodo de Estimulação/Detecção
 
 25351.651016/2021-69 / 10341350989
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0277531250
 
-LumiCoil Marcador Fiducial de Platina
+LumiCoil™ Marcador Fiducial de Platina
 
 25351.018381/2020-86 / 10341350972
 
@@ -1270,7 +1270,7 @@ BIOGELIS GLOBAL WITH LIDOCAINE
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-Processador de Som Cochlear Osia® 2
+Processador de Som Cochlear™ Osia® 2
 
 25351.110052/2021-77 / 10178019038
 
@@ -1478,7 +1478,7 @@ Endurity MRI
 
 8060 - EQUIPAMENTO - Revalidação de Registro de Equipamento de Médio e Pequeno Porte / 1649099240
 
-AMPLATZER SIZING BALLOON II
+AMPLATZER™ SIZING BALLOON II
 
 25351.788698/2014-04 / 10332340378
 
@@ -1704,7 +1704,7 @@ LISE M-23 MINDRAY
 
 8420 - IVD - Retificação - Correção pela ANVISA / 1565208242
 
-CATETER BIOFLO PICC COM TECNOLOGIA DE VÁLVULA ENDEXO E PASV - DUPLO LUMEN
+CATETER BIOFLO™ PICC COM TECNOLOGIA DE VÁLVULA ENDEXO™ E PASV™ - DUPLO LUMEN
 
 25351.248470/2024-89 / 80102513248
 

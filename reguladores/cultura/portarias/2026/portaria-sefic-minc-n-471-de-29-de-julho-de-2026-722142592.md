@@ -310,7 +310,7 @@ Valor Aprovado: R$ 3.471.679,03
 
 Prazo de Captação: 30/07/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto As 7 Caras da Verdade realizará a montagem inédita e circulação nacional da ópera cômica brasileira de autoria de Nico Nicolaiewsky, reunindo teatro, música e recursos multimídia em nova encenação contemporânea. O produto principal consiste na produção e apresentação do espetáculo em sete capitais brasileiras  Curitiba, Porto Alegre, São Paulo, Rio de Janeiro, Brasília, Fortaleza e Belém  totalizando 112 récitas. O produto secundário compreende ações de democratização do acesso e formação cultural, incluindo oficinas gratuitas, ensaios abertos, debates com o público, sessões educativas acessíveis e conteúdos digitais formativos. O projeto promove circulação nacional, preservação da memória artística brasileira e ampliação do acesso às artes cênicas.
+Resumo do Projeto: O projeto As 7 Caras da Verdade realizará a montagem inédita e circulação nacional da ópera cômica brasileira de autoria de Nico Nicolaiewsky, reunindo teatro, música e recursos multimídia em nova encenação contemporânea. O produto principal consiste na produção e apresentação do espetáculo em sete capitais brasileiras — Curitiba, Porto Alegre, São Paulo, Rio de Janeiro, Brasília, Fortaleza e Belém — totalizando 112 récitas. O produto secundário compreende ações de democratização do acesso e formação cultural, incluindo oficinas gratuitas, ensaios abertos, debates com o público, sessões educativas acessíveis e conteúdos digitais formativos. O projeto promove circulação nacional, preservação da memória artística brasileira e ampliação do acesso às artes cênicas.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 

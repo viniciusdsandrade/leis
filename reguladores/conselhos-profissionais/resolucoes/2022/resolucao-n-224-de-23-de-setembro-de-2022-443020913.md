@@ -35,15 +35,15 @@ Considerando a necessidade de revisão das disposições que tratam da conduçã
 
 "Seção III - Do Tempo da Infração
 
-Art. 4º-A Considera-se praticada a infração no momento da conduta (ação ou omissão), ainda que outro seja o momento do resultado.
+‘Art. 4º-A Considera-se praticada a infração no momento da conduta (ação ou omissão), ainda que outro seja o momento do resultado.
 
 **§1º** O momento consumativo das infrações de natureza permanente se prolonga no tempo.
 
-**§2º** Considera-se consumada a infração, quando nela se reúnem todos os elementos de sua definição normativa."
+**§2º** Considera-se consumada a infração, quando nela se reúnem todos os elementos de sua definição normativa.’"
 
 "Seção IV - Da Relevância da Omissão
 
-Art. 4º-B A omissão será disciplinarmente relevante quando o profissional devia e podia agir para evitar o resultado.
+‘Art. 4º-B A omissão será disciplinarmente relevante quando o profissional devia e podia agir para evitar o resultado.
 
 **Parágrafo único.** O dever de agir incumbe a quem:
 
@@ -69,7 +69,7 @@ III - a instauração, a instrução e o julgamento dos processos ético-discipl
 
 **§ 3°** Inexistindo Comissão de Ética e Disciplina na estrutura organizacional do CAU/UF, a condução do processo ético-disciplinar, quanto às competências previstas no caput, caberá à comissão competente em razão da matéria.
 
-**§ 4º** Nos CAU/UF em que o número de conselheiros da CED/UF for igual ou superior à metade do número de conselheiros do respectivo Plenário, a competência para julgar o processo ético-disciplinar será do próprio Plenário do CAU/UF, cabendo à CED/UF as competências para admissão, instauração, instrução e aprovação de relatório e voto fundamentado com sugestão de julgamento." (NR)
+**§ 4º** Nos CAU/UF em que o número de conselheiros da CED/UF for igual ou superior à metade do número de conselheiros do respectivo Plenário, a competência para julgar o processo ético-disciplinar será do próprio Plenário do CAU/UF, cabendo à CED/UF as competências para admissão, instauração, instrução e aprovação de relatório e voto fundamentado com sugestão de julgamento.’" (NR)
 
 "Art. 6° Compete aos Plenários dos CAU/UF o julgamento dos recursos interpostos contra as decisões da CED-CAU/UF de inadmissão de denúncias e de julgamento dos processos ético-disciplinares, nos termos desta Resolução." (NR)
 
@@ -105,11 +105,11 @@ II - o julgamento dos recursos interpostos contra as decisões da CED-CAU/BR pro
 
 "Subseção II - Da Instauração por meio de Denúncia
 
-Art. 11. ................................................................................................
+‘Art. 11. ................................................................................................
 
 I - a identificação do denunciante, com nome, profissão, CPF, endereço, correio eletrônico (e-mail), incluindo, se possível, telefone;
 
-......................................................................................" (NR)
+......................................................................................’" (NR)
 
 "Art. 11-A. A denúncia, depois de registrada, deverá ser encaminhada na forma dos artigos 18 e seguintes."
 
@@ -139,7 +139,7 @@ I - a identificação do denunciante, com nome, profissão, CPF, endereço, corr
 
 "Subseção IV-A - Da Instauração por meio de Denúncia Anônima
 
-Art. 13-A. A instauração, de ofício, do processo ético-disciplinar, por meio de denúncia anônima, decorrerá da análise de fato levado ao conhecimento do CAU/UF por meio de denúncia em que a identidade do denunciante não é registrada nem conhecida.
+‘Art. 13-A. A instauração, de ofício, do processo ético-disciplinar, por meio de denúncia anônima, decorrerá da análise de fato levado ao conhecimento do CAU/UF por meio de denúncia em que a identidade do denunciante não é registrada nem conhecida.
 
 **§ 1º** A denúncia anônima, depois de registrada, deverá ser imediatamente encaminhada à unidade organizacional responsável pelas atividades de fiscalização do CAU/UF para providências iniciais (art. 18, § 2º), a se realizarem no prazo máximo de 10 (dez) dias úteis, findo o qual deverá ser encaminhada à respectiva CED/UF.
 
@@ -147,13 +147,13 @@ I - a identificação do denunciante, com nome, profissão, CPF, endereço, corr
 
 **§ 3°** Recebida a denúncia anônima pela CED/UF, caberá ao coordenador designar, por ordem de distribuição, um relator dentre os membros da comissão para apresentar parecer de admissibilidade e presidir a instrução processual, nos moldes dos artigos 19 e seguintes desta Resolução.
 
-**§ 4º** Aplicam-se ao procedimento de instauração do processo ético-disciplinar por meio de denúncia anônima as disposições constantes dos §§ 3º e 4º do art. 18.
+**§ 4º** Aplicam-se ao procedimento de instauração do processo ético-disciplinar por meio de denúncia anônima as disposições constantes dos §§ 3º e 4º do art. 18.’
 
-Art. 13-B. A denúncia anônima deverá conter narração clara dos fatos que a motivam, com elementos probatórios suficientes à verificação da existência, em tese, de infração ético-disciplinar.
+‘Art. 13-B. A denúncia anônima deverá conter narração clara dos fatos que a motivam, com elementos probatórios suficientes à verificação da existência, em tese, de infração ético-disciplinar.
 
 **§ 1º** A admissão de denúncia anônima fica condicionada à verificação cautelosa dos fatos denunciados, na forma do art. 10, vedada a aplicação de sanção ético-disciplinar fundamentada exclusivamente em provas apresentadas pelo denunciante anônimo.
 
-**§ 2º** Instaurado o processo ético-disciplinar por meio de denúncia anônima, caberá ao próprio relator, de ofício, a determinação de produção de provas e contraprovas, sendo vedada a extinção do processo sob o fundamento de não ser possível a intimação do denunciante anônimo para produção de outras provas e contraprovas."
+**§ 2º** Instaurado o processo ético-disciplinar por meio de denúncia anônima, caberá ao próprio relator, de ofício, a determinação de produção de provas e contraprovas, sendo vedada a extinção do processo sob o fundamento de não ser possível a intimação do denunciante anônimo para produção de outras provas e contraprovas.’"
 
 "Art. 14. A instauração, de ofício, do processo ético-disciplinar, por meio de outra fonte idônea decorrerá da análise de fato legitimamente levado ao conhecimento do CAU/UF ou do qual tenha tomado conhecimento diretamente.
 
@@ -273,7 +273,7 @@ II - possuem legitimidade para responder a processo ético-disciplinar os arquit
 
 ##### Seção I - Do Relatório e Voto Fundamentado
 
-Art. 49-A. Apresentadas as alegações finais ou transcorrido o prazo sem sua apresentação pelas partes, o relator elaborará relatório e voto fundamentado sobre o processo ético-disciplinar, em até 30 (trinta) dias.
+‘Art. 49-A. Apresentadas as alegações finais ou transcorrido o prazo sem sua apresentação pelas partes, o relator elaborará relatório e voto fundamentado sobre o processo ético-disciplinar, em até 30 (trinta) dias.
 
 **§ 1°** O relatório deverá conter os nomes das partes, o resumo dos fatos narrados na denúncia e das alegações apresentadas na defesa, bem como o registro das principais ocorrências havidas no andamento do processo.
 
@@ -283,15 +283,15 @@ II - possuem legitimidade para responder a processo ético-disciplinar os arquit
 
 **§ 4º** Após elaboração do relatório e voto, na forma do caput, o relator deverá encaminhá-lo imediatamente para CED/UF.
 
-**§ 5º** O relatório e voto a que se refere o caput deverá ser disponibilizado para conhecimento dos conselheiros da CED/UF com antecedência mínima de 7 (sete) dias da data de julgamento.
+**§ 5º** O relatório e voto a que se refere o caput deverá ser disponibilizado para conhecimento dos conselheiros da CED/UF com antecedência mínima de 7 (sete) dias da data de julgamento.’
 
 ##### Seção II - Do Julgamento pela CED/UF
 
-Art. 49-B. O julgamento do processo ético-disciplinar será conduzido pelo coordenador da CED/UF, na forma do art. 49-C.
+‘Art. 49-B. O julgamento do processo ético-disciplinar será conduzido pelo coordenador da CED/UF, na forma do art. 49-C.
 
-**Parágrafo único.** O coordenador da CED/UF zelará pela observância das regras procedimentais, cabendo-lhe emitir voto de qualidade, quando for o caso.
+**Parágrafo único.** O coordenador da CED/UF zelará pela observância das regras procedimentais, cabendo-lhe emitir voto de qualidade, quando for o caso.’
 
-Art. 49-C. O julgamento deverá obedecer ao seguinte rito:
+‘Art. 49-C. O julgamento deverá obedecer ao seguinte rito:
 
 I - o responsável pela condução da reunião dará início à sessão de julgamento e questionará sobre a existência de conselheiro impedido ou suspeito, na forma dos arts. 109 e 110;
 
@@ -313,17 +313,17 @@ VII - havendo pedido de vista, o julgamento fica adiado para reunião subsequent
 
 **§ 3°** O conselheiro que dolosamente ocultar impedimento responderá a processo disciplinar, podendo resultar a perda do mandato.
 
-**§ 4°** As partes e seus procuradores poderão acompanhar a sessão de julgamento do processo ético-disciplinar mesmo quando não desejarem fazer uso da voz.
+**§ 4°** As partes e seus procuradores poderão acompanhar a sessão de julgamento do processo ético-disciplinar mesmo quando não desejarem fazer uso da voz.’
 
-Art. 49-D. A CED/UF deverá julgar o processo ético-disciplinar no prazo de até 60 (sessenta) dias, contados da data do recebimento do relatório e voto fundamentado encaminhado pelo relator na forma do § 4º do art. 49-A, excluído o prazo regimental do pedido de vista.
+‘Art. 49-D. A CED/UF deverá julgar o processo ético-disciplinar no prazo de até 60 (sessenta) dias, contados da data do recebimento do relatório e voto fundamentado encaminhado pelo relator na forma do § 4º do art. 49-A, excluído o prazo regimental do pedido de vista.’
 
-Art. 49-E. As partes serão intimadas sobre a decisão da CED/UF e a possibilidade de interposição de recurso ao Plenário do CAU/UF, nos termos do art. 50.
+‘Art. 49-E. As partes serão intimadas sobre a decisão da CED/UF e a possibilidade de interposição de recurso ao Plenário do CAU/UF, nos termos do art. 50.
 
 **Parágrafo único.** Caso não seja interposto recurso pelas partes no prazo regulamentar, a unidade organizacional do CAU/UF responsável pelo assessoramento da CED/UF certificará o trânsito em julgado da decisão, devendo:
 
 I - intimar as partes da extinção do processo, no caso de não restar aplicada sanção ao denunciado;
 
-II - encaminhar o processo à unidade organizacional responsável pelos atos de execução para as providências previstas no art. 77, § 1º, no caso de restar aplicada sanção ao denunciado."
+II - encaminhar o processo à unidade organizacional responsável pelos atos de execução para as providências previstas no art. 77, § 1º, no caso de restar aplicada sanção ao denunciado.’"
 
 "CAPÍTULO V - DO RECURSO CONTRA DECISÃO DA CED/UF
 
@@ -385,11 +385,11 @@ II - encaminhar o processo à unidade organizacional responsável pelos atos de 
 
 ................................................................................................
 
-Art. 55. ................................................................................................
+‘Art. 55. ................................................................................................
 
 ................................................................................................
 
-**§ 8°** Os atos de análise dos critérios de admissibilidade recursal e de intimação do recorrido para apresentação das contrarrazões serão conduzidos pela unidade organizacional do CAU/UF responsável pelo assessoramento do respectivo Plenário." (NR)
+**§ 8°** Os atos de análise dos critérios de admissibilidade recursal e de intimação do recorrido para apresentação das contrarrazões serão conduzidos pela unidade organizacional do CAU/UF responsável pelo assessoramento do respectivo Plenário.’" (NR)
 
 ................................................................................................
 
@@ -441,7 +441,7 @@ II - encaminhar o processo à unidade organizacional responsável pelos atos de 
 
 I - intimar as partes da extinção do processo, no caso de não restar aplicada sanção ao denunciado;
 
-II - encaminhar o processo à unidade organizacional responsável pelos atos de execução para as providências previstas no art. 77, § 1º, no caso de restar aplicada sanção ao denunciado." (NR)
+II - encaminhar o processo à unidade organizacional responsável pelos atos de execução para as providências previstas no art. 77, § 1º, no caso de restar aplicada sanção ao denunciado.’" (NR)
 
 "Art. 67. A multa é sanção ético-disciplinar que consiste em punição pecuniária, podendo ser aplicada cumulativamente com as demais sanções, nos termos do art. 19, § 4° da Lei n° 12.378, de 2010, e desta Resolução."
 
@@ -583,7 +583,7 @@ V - no caso de ter sido aplicada multa, a obrigatoriedade de emitir o boleto ban
 
 "CAPÍTULO IX-A - DO TERMO DE AJUSTAMENTO DE CONDUTA (TAC)
 
-Art. 91-A. Caso os fatos apurados em procedimento ou processo ético-disciplinar instaurado de ofício versem sobre matéria de interesse coletivo, suscetível de acordo para adequar condutas às normas ético-disciplinares da Arquitetura e Urbanismo e prevenir infrações futuras de mesma natureza, o relator poderá propor, antes da decisão de admissibilidade ou no curso da instrução, a designação de audiência para celebração de termo de ajustamento de conduta (TAC).
+‘Art. 91-A. Caso os fatos apurados em procedimento ou processo ético-disciplinar instaurado de ofício versem sobre matéria de interesse coletivo, suscetível de acordo para adequar condutas às normas ético-disciplinares da Arquitetura e Urbanismo e prevenir infrações futuras de mesma natureza, o relator poderá propor, antes da decisão de admissibilidade ou no curso da instrução, a designação de audiência para celebração de termo de ajustamento de conduta (TAC).
 
 **§ 1º** O TAC deve conter as seguintes cláusulas:
 
@@ -609,7 +609,7 @@ V - a declaração expressa de renúncia ao direito de recurso.
 
 **§ 7°** A celebração de TAC poderá ocorrer a qualquer tempo e grau de jurisdição desde que a matéria seja suscetível de adequação da conduta e não tenha ocorrido o trânsito em julgado da decisão.
 
-**§ 8º** Os TAC celebrados deverão ser registrados no SICCAU de modo a viabilizar consulta futura e terão caráter público."
+**§ 8º** Os TAC celebrados deverão ser registrados no SICCAU de modo a viabilizar consulta futura e terão caráter público.’"
 
 "Art. 92. ................................................................................................
 

@@ -1529,7 +1529,7 @@ CNPJ/CPF: \*\*\*.836.157-\*\*
 
 Processo: 01400018661202516
 
-Cidade: TeresÃ³polis - RJ;
+Cidade: Teresópolis - RJ;
 
 Valor Aprovado: R$ 499.810,30
 

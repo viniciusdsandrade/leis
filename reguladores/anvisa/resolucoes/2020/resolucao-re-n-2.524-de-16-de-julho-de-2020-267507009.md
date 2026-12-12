@@ -839,7 +839,7 @@ Aparelho auditivo retroauricular Vista T
 
 Spectrun Bio Engenharia Médica Hospitalar Ltda. / 54.446.810/0001-03
 
-Família LensHooke Semen Test Cassette
+Família LensHooke™ Semen Test Cassette
 
 25351.693849/2019-82 / 10318390117
 
@@ -865,13 +865,13 @@ Dispositivo Cinch
 
 8419 - MATERIAL - Retificação - Correção pela ANVISA / 2102877190
 
-OverStitch Sistema de Sutura Endoscópica
+OverStitch™ Sistema de Sutura Endoscópica
 
 25351.256937/2017-04 / 81115919003
 
 8419 - MATERIAL - Retificação - Correção pela ANVISA / 2098258195
 
-Overstitch Sx Sistema de Sutura Endoscópica
+Overstitch Sx™ Sistema de Sutura Endoscópica
 
 25351.099288/2019-21 / 81115910003
 
@@ -991,7 +991,7 @@ SISTEMA DE PLANEJAMENTO TRIDIMENSIONAL PARA RADIOTERAPIA ECLIPSE
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Sistema de Recuperação de Tecido Anchor by CONMED
+Sistema de Recuperação de Tecido Anchor™ by CONMED
 
 25351.426618/2019-65 / 80102512291
 

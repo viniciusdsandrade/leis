@@ -265,7 +265,7 @@ T-mixer colibri plus breakable
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 4973107226
 
-Ponta misturadora T-Mixer Colibri
+Ponta misturadora T-Mixer Colibri™
 
 25351.234540/2020-98 / 81966280004
 
@@ -733,7 +733,7 @@ INSTRUMENTAL PARA ANEL DE ANULOPLASTIA CARBOMEDICS
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 4961165228
 
-Allplex GI-Bacteria (I) Assay
+Allplex™ GI-Bacteria (I) Assay
 
 25351.274162/2018-61 / 80102512073
 

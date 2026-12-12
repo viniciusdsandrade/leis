@@ -218,13 +218,13 @@ Tri Stage Venous Return Cannula
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0806888253
 
-EasyFlow Aortic Cannula
+EasyFlow™ Aortic Cannula
 
 25351.100336/2025-89 / 80483300059
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0806875259
 
-RAP Femoral Venous Cannula
+RAP™ Femoral Venous Cannula
 
 25351.100339/2025-12 / 80483300060
 

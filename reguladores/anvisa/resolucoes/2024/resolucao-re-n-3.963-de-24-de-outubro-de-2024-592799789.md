@@ -181,13 +181,13 @@ MAXON - SUTURA CIRURGICA SINTETICA ABSORVIVEL DE POLIGLICONATO MONOFILAMENTOSA C
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1418409243
 
-MICRA - MARCAPASSO TRANSCATETER SEM ELETRODOS
+MICRA™ - MARCAPASSO TRANSCATETER SEM ELETRODOS
 
 25351.375938/2020-83 / 10349000903
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1310253242
 
-MICRA - MARCAPASSO TRANSCATETER SEM ELETRODOS DUPLA CÂMARA
+MICRA™ - MARCAPASSO TRANSCATETER SEM ELETRODOS DUPLA CÂMARA
 
 25351.564605/2021-16 / 10349001255
 

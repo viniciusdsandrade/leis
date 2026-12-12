@@ -61,7 +61,7 @@ CÂNULA DE TRAQUEOSTOMIA DE SILICONE PROVOX LARYTUBE, COM FENESTRAS
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Affinity NT Oxigenador com biossuperfície Balance e reservatório de cardiotomia/venoso
+Affinity NT™ Oxigenador com biossuperfície Balance™ e reservatório de cardiotomia/venoso
 
 25351.049049/2020-63 / 10349000870
 

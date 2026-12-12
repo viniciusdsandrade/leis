@@ -187,7 +187,7 @@ d) cópias de documento oficial de identificação e de CPF ou CNPJ, conforme o 
 
 **§ 2º** No caso de pessoa jurídica com domicílio ou sede no exterior desobrigada de inscrição no CNPJ, na forma definida pela Secretaria Especial da Receita Federal do Brasil, devem ser coletadas no mínimo, para efeito de cumprimento do disposto nesta Seção, as informações de nome, endereço, inclusive eletrônico, e número de identificação ou registro no país de origem.
 
-**§ 3º** No caso de companhias abertas e cooperativas, devem ser coletadas, para os específicos fins da alínea b do inciso I e da alínea e do inciso II do caput, informações, dados ou documentos, conforme o caso, dos sócios controladores e dos administradores, bem como do(s) representante(s), procurador(es) ou preposto(s) que se envolva(m) no contexto da operação associada à pessoa jurídica cliente.
+**§ 3º** No caso de companhias abertas e cooperativas, devem ser coletadas, para os específicos fins da alínea “b” do inciso I e da alínea “e” do inciso II do caput, informações, dados ou documentos, conforme o caso, dos sócios controladores e dos administradores, bem como do(s) representante(s), procurador(es) ou preposto(s) que se envolva(m) no contexto da operação associada à pessoa jurídica cliente.
 
 **Art. 14.** As empresas referidas no art. 1º devem adotar procedimentos que permitam qualificar seus clientes, abrangendo providências voltadas à:
 

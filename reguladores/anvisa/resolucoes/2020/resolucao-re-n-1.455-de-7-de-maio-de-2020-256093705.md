@@ -83,7 +83,7 @@ STENT AUTO-EXPANSÍVEL EM NITINOL PROTEGE GPS
 
 80003 - MATERIAL - Alteração/Inclusão/Exclusão da indicação de uso, contraindicações e precauções em registro. / 0016008196
 
-Microcateter Rebar
+Microcateter Rebar™
 
 25351.481319/2014-16 / 10349000460
 

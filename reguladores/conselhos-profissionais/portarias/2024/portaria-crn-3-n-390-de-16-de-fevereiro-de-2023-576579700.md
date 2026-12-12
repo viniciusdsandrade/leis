@@ -21,13 +21,13 @@ Dispõe sobre a regulamentação dos Contratos de Trabalho dos Empregados que oc
 
 A Presidente do Conselho Regional de Nutricionistas 3ª Região, no uso de suas atribuições legais e, considerando:
 
-as competências previstas nos artigos 6º inciso III e XI, 15 incisos II e III, 34, 39 e 41 do Regimento Interno - Resolução CFN nº 356/2004;
+•as competências previstas nos artigos 6º inciso III e XI, 15 incisos II e III, 34, 39 e 41 do Regimento Interno - Resolução CFN nº 356/2004;
 
-que aos empregados do CRN-3, aplica-se o Regime Jurídico da Consolidação das Leis do Trabalho - CLT, conforme artigo 22 da Lei nº 6583/1978;
+•que aos empregados do CRN-3, aplica-se o Regime Jurídico da Consolidação das Leis do Trabalho - CLT, conforme artigo 22 da Lei nº 6583/1978;
 
-a necessidade de regulamentação dos Contratos de Trabalho dos Empregados do CRN-3 que ocupam Cargos de Confiança, independentemente das formas de contratação e jornadas de trabalho previstas na Resolução CFN nº 622/2019 nos artigos 2°, 3º incisos I (efetivo) e II (livre provimento e demissão), e 21, inciso I (admitidos até 18 de maio de 2001, em conformidade com o Acórdão n° 341/2004-Plenário, do Tribunal de Contas da União);
+•a necessidade de regulamentação dos Contratos de Trabalho dos Empregados do CRN-3 que ocupam Cargos de Confiança, independentemente das formas de contratação e jornadas de trabalho previstas na Resolução CFN nº 622/2019 nos artigos 2°, 3º incisos I (efetivo) e II (livre provimento e demissão), e 21, inciso I (admitidos até 18 de maio de 2001, em conformidade com o Acórdão n° 341/2004-Plenário, do Tribunal de Contas da União);
 
-a necessidade de regulamentar a dispensa de controle de pontos destes empregados que ocupam Cargos de Confiança com Funções de Gestão, nos termos do artigo 62, inciso II da CLT que dizem:
+•a necessidade de regulamentar a dispensa de controle de pontos destes empregados que ocupam Cargos de Confiança com Funções de Gestão, nos termos do artigo 62, inciso II da CLT que dizem:
 
 "Art. 62 - Não são abrangidos pelo regime previsto neste capítulo: (Redação dada pela Lei nº 8.966, de 27.12.1994)
 
@@ -35,9 +35,9 @@ A Presidente do Conselho Regional de Nutricionistas 3ª Região, no uso de suas 
 
 II - Os gerentes, assim considerados os exercentes de cargos de gestão, aos quais se equiparam, para efeito do disposto neste artigo, os diretores e chefes de departamento ou filial (Incluído pela Lei nº 8.966, de 27.12.1994)";
 
-que os empregados do CRN-3 exercentes de cargos de confiança são detentores de funções de alta responsabilidade e confiança dos gestores, que são os Conselheiros que integram o Plenário e Diretoria do CRN-3;
+•que os empregados do CRN-3 exercentes de cargos de confiança são detentores de funções de alta responsabilidade e confiança dos gestores, que são os Conselheiros que integram o Plenário e Diretoria do CRN-3;
 
-a necessidade e deixar regulamentada a autonomia desses empregados para o cumprimento da jornada de trabalho contratada, sem vínculos a horários preestabelecidos que possam caracterizar a fiscalização e controle de horários por parte do CRN-3 resolve:
+•a necessidade e deixar regulamentada a autonomia desses empregados para o cumprimento da jornada de trabalho contratada, sem vínculos a horários preestabelecidos que possam caracterizar a fiscalização e controle de horários por parte do CRN-3 resolve:
 
 **Artigo 1º** - Designar os CARGOS DE CONFIANÇA DO CRN-3 nos quais os empregados ocupantes exercem funções de gestão do CRN-3:
 

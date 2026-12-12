@@ -548,7 +548,7 @@ Resumo do Projeto: O espetáculo TEIA vai retratar a condição da mulher e seus
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-268739 - ÁIKA E AS ÁGUAS DE LAKAR  Oficinas de Formação, Teatro, Desfile e Exposição de Arte
+268739 - ÁIKA E AS ÁGUAS DE LAKAR — Oficinas de Formação, Teatro, Desfile e Exposição de Arte
 
 36.494.338 MANOEL MESSIAS SILVEIRA MACIEL
 
@@ -584,7 +584,7 @@ Resumo do Projeto: O projeto visa promover o acesso a arte e a cultura para o p�
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-268607 - DA LAMA AO CAIS Festival Cultural do Porto do Recife Arte  Memória  Cultura  Patrimônio
+268607 - DA LAMA AO CAIS Festival Cultural do Porto do Recife Arte • Memória • Cultura • Patrimônio
 
 FOGO NO PAIOL MUSIC HUB LTDA
 
@@ -670,7 +670,7 @@ Valor Aprovado: R$ 199.640,00
 
 Prazo de Captação: 08/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto FORRÓ NAS FEIRAS DO PAJEÚ realizará uma circulação de shows de forró pé de serra, patrimônio imaterial do Brasil, nas feiras livres de cinco cidades do Sertão do Pajeú, em Pernambuco: Serra Talhada, Santa Cruz da Baixa Verde, Triunfo, Afogados da Ingazeira e São José do Egito. As apresentações musicais regionais serão protagonizadas por Assisão, mestre da cultura popular e Patrimônio Vivo de PE, Henrique Brandão, Monique Dângelo e Natália Gomes. A iniciativa visa salvaguardar a música e a poesia regional em espaços tradicionais, garantindo 100% de acessibilidade e acesso gratuito, fortalecendo a identidade cultural no interior por meio de shows que celebram a tradição e a rica herança popular do Nordeste.
+Resumo do Projeto: O projeto FORRÓ NAS FEIRAS DO PAJEÚ realizará uma circulação de shows de forró pé de serra, patrimônio imaterial do Brasil, nas feiras livres de cinco cidades do Sertão do Pajeú, em Pernambuco: Serra Talhada, Santa Cruz da Baixa Verde, Triunfo, Afogados da Ingazeira e São José do Egito. As apresentações musicais regionais serão protagonizadas por Assisão, mestre da cultura popular e Patrimônio Vivo de PE, Henrique Brandão, Monique D’ângelo e Natália Gomes. A iniciativa visa salvaguardar a música e a poesia regional em espaços tradicionais, garantindo 100% de acessibilidade e acesso gratuito, fortalecendo a identidade cultural no interior por meio de shows que celebram a tradição e a rica herança popular do Nordeste.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1246,7 +1246,7 @@ Valor Aprovado: R$ 2.119.542,00
 
 Prazo de Captação: 08/10/2026 à 31/12/2026
 
-Resumo do Projeto: Realizar o YU  Festival Brasil × China de Inovação, festival cultural de artes visuais que promove o encontro entre Brasil e China a partir do diálogo entre cultura, inovação e sustentabilidade. Com duração de dois dias, o festival reunirá programação artística e cultural, instalações e experiências imersivas e interativas, oficinas, apresentações, intervenções e feira de empreendedores gastronômicos. A proposta aproxima tradições, saberes e expressões contemporâneas dos dois países, proporcionando ao público uma experiência gratuita de intercâmbio cultural e ampliando o conhecimento sobre as relações entre Brasil e China. (O termo "intercâmbio cultural", utilizado no projeto, refere-se ao diálogo e à aproximação entre referências, manifestações e conteúdos culturais brasileiros e chineses no âmbito da programação realizada no Brasil, não constituindo produto específico de intercâmbio, programa de mobilidade ou atividade que envolva viagens ou deslocamentos internacionais.)
+Resumo do Projeto: Realizar o YU — Festival Brasil × China de Inovação, festival cultural de artes visuais que promove o encontro entre Brasil e China a partir do diálogo entre cultura, inovação e sustentabilidade. Com duração de dois dias, o festival reunirá programação artística e cultural, instalações e experiências imersivas e interativas, oficinas, apresentações, intervenções e feira de empreendedores gastronômicos. A proposta aproxima tradições, saberes e expressões contemporâneas dos dois países, proporcionando ao público uma experiência gratuita de intercâmbio cultural e ampliando o conhecimento sobre as relações entre Brasil e China. (O termo "intercâmbio cultural", utilizado no projeto, refere-se ao diálogo e à aproximação entre referências, manifestações e conteúdos culturais brasileiros e chineses no âmbito da programação realizada no Brasil, não constituindo produto específico de intercâmbio, programa de mobilidade ou atividade que envolva viagens ou deslocamentos internacionais.)
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
@@ -1372,7 +1372,7 @@ Valor Aprovado: R$ 1.499.976,50
 
 Prazo de Captação: 08/10/2026 à 31/12/2026
 
-Resumo do Projeto: Implantar e executar um projeto cultural voltado ao público neurodivergente e atípico, estruturado como uma Escola Modelo para Superdotação e Altas Habilidades, fundamentada na metodologia STEAM. A iniciativa integra arte, cultura e tecnologia em um ambiente inovador, prevendo a implementação de uma sede cenográfica equipada com laboratórios criativos  incluindo musica, robótica, desenvolvimento de games, artes visuais, artes plásticas e prototipagem  além da oferta de atendimento educacional especializado e atuação de equipe técnica multidisciplinar.
+Resumo do Projeto: Implantar e executar um projeto cultural voltado ao público neurodivergente e atípico, estruturado como uma Escola Modelo para Superdotação e Altas Habilidades, fundamentada na metodologia STEAM. A iniciativa integra arte, cultura e tecnologia em um ambiente inovador, prevendo a implementação de uma sede cenográfica equipada com laboratórios criativos — incluindo musica, robótica, desenvolvimento de games, artes visuais, artes plásticas e prototipagem — além da oferta de atendimento educacional especializado e atuação de equipe técnica multidisciplinar.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
@@ -1430,7 +1430,7 @@ Resumo do Projeto: Consolidado como uma das principais vitrines da arte urbana n
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-268682 - CIRCULAÍ  Laboratório Criativo e Galeria de Arte e Design Sustentável
+268682 - CIRCULAÍ — Laboratório Criativo e Galeria de Arte e Design Sustentável
 
 Daniele Vieira Azenha
 
@@ -1466,7 +1466,7 @@ Resumo do Projeto: Territórios Transcendentes é um circuito nacional e gratuit
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-268688 - ECOS  Natureza em Movimento
+268688 - ECOS — Natureza em Movimento
 
 KG SOLUTIONS LTDA
 
@@ -1480,7 +1480,7 @@ Valor Aprovado: R$ 439.967,00
 
 Prazo de Captação: 08/10/2026 à 31/12/2026
 
-Resumo do Projeto: ECOS  Natureza em Movimento é uma experiência cultural gratuita de artes visuais que combina video mapping, arte digital e projeção imersiva para abordar água, biodiversidade, polinização e a relação entre cidade e natureza. O projeto realizará em Curitiba uma projeção mapeada de abertura em fachada, cinco Aparições de Luz em pontos urbanos, três intervenções audiovisuais internas e a experiência imersiva Jardim Vivo, acompanhadas de ações de mediação cultural. Público estimado: 2.500 pessoas.
+Resumo do Projeto: ECOS — Natureza em Movimento é uma experiência cultural gratuita de artes visuais que combina video mapping, arte digital e projeção imersiva para abordar água, biodiversidade, polinização e a relação entre cidade e natureza. O projeto realizará em Curitiba uma projeção mapeada de abertura em fachada, cinco Aparições de Luz em pontos urbanos, três intervenções audiovisuais internas e a experiência imersiva Jardim Vivo, acompanhadas de ações de mediação cultural. Público estimado: 2.500 pessoas.
 
 ÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )
 
@@ -1714,7 +1714,7 @@ Valor Aprovado: R$ 199.057,50
 
 Prazo de Captação: 08/10/2026 à 31/12/2026
 
-Resumo do Projeto: Realização da "OGUATÁ NHEẼ \_ Feira Literária Indígena", com programação gratuita de 3 dias em Ilha Comprida, incluindo contação de histórias, palestras, rodas de conversa com autores indígenas, slam com premiação e saraus literários. O projeto contempla feira de livros e artesanato indígena e ações formativas para educadores da rede pública, com produção de material pedagógico digital e registro audiovisual acessível.
+Resumo do Projeto: Realização da "OGUATÁ NHE’Ẽ \_ Feira Literária Indígena", com programação gratuita de 3 dias em Ilha Comprida, incluindo contação de histórias, palestras, rodas de conversa com autores indígenas, slam com premiação e saraus literários. O projeto contempla feira de livros e artesanato indígena e ações formativas para educadores da rede pública, com produção de material pedagógico digital e registro audiovisual acessível.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 

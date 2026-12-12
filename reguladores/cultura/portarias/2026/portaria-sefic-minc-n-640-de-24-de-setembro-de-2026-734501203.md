@@ -148,7 +148,7 @@ Valor Aprovado: R$ 981.695,00
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: Circulação Amazônia Motirô: Águas em Movimento" é um projeto de circulação nacional do espetáculo de dança contemporânea multimídia "Amazônia Motirô", que integra dança, música ao vivo e projeções audiovisuais com imagens reais da Amazônia para sensibilizar opúblico sobre a preservação dos rios amazônicos. Com direção artística de Ana Unger, trilha original de Thiago DAlbuquerque e cenários virtuais com fotografias de Marcos Hermes, o espetáculo estreou na programação oficial da COP30, em Belém. O projeto prevê seis apresentações a preços populares, com temporada dupla por 3 estados diferentes, acompanhadas, em cada cidade, de oficina gratuita de construção de instrumentos com materiais recicláveis e de ensaio geral aberto a estudantes de escolas públicas.
+Resumo do Projeto: Circulação Amazônia Motirô: Águas em Movimento" é um projeto de circulação nacional do espetáculo de dança contemporânea multimídia "Amazônia Motirô", que integra dança, música ao vivo e projeções audiovisuais com imagens reais da Amazônia para sensibilizar opúblico sobre a preservação dos rios amazônicos. Com direção artística de Ana Unger, trilha original de Thiago D’Albuquerque e cenários virtuais com fotografias de Marcos Hermes, o espetáculo estreou na programação oficial da COP30, em Belém. O projeto prevê seis apresentações a preços populares, com temporada dupla por 3 estados diferentes, acompanhadas, em cada cidade, de oficina gratuita de construção de instrumentos com materiais recicláveis e de ensaio geral aberto a estudantes de escolas públicas.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -220,7 +220,7 @@ Valor Aprovado: R$ 393.727,25
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: Construção e apresentação de um carro alegórico temático  "Carro do Suco de Cana"  e de um grupo de apresentação com figurino, coreografia e trajes típicos, para participação nos desfiles oficiais da Oktoberfest Blumenau/SC. O projeto resgata a história dos engenhos de açúcar e farinha luso-brasileiros existentes na região antes da colonização germânica.
+Resumo do Projeto: Construção e apresentação de um carro alegórico temático — "Carro do Suco de Cana" — e de um grupo de apresentação com figurino, coreografia e trajes típicos, para participação nos desfiles oficiais da Oktoberfest Blumenau/SC. O projeto resgata a história dos engenhos de açúcar e farinha luso-brasileiros existentes na região antes da colonização germânica.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -296,7 +296,7 @@ Resumo do Projeto: O projeto objetiva realizar desfiles de cortejos pelas ruas d
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-268065 - EMBAIXADORES DA ALEGRIA  DESFILE CARNAVAL 2027
+268065 - EMBAIXADORES DA ALEGRIA — DESFILE CARNAVAL 2027
 
 ASSOCIACAO ESCOLA DE SAMBA EMBAIXADORES DA ALEGRIA
 
@@ -310,7 +310,7 @@ Valor Aprovado: R$ 567.722,93
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto Embaixadores da Alegria  Desfile Carnaval 2027 (Produzir o desfile da Escola de Samba Embaixadores da Alegria (PRODUTO PRICIPAL-Desfiles festivos de carater musical e cenico), manifestação artística integrante da cultura carnavalesca brasileira, utilizando o samba, a música, a dança, a performance, a criação visual, as fantasias, os adereços e os elementos cenográficos como linguagens de expressão cultural.
+Resumo do Projeto: O projeto Embaixadores da Alegria — Desfile Carnaval 2027 (Produzir o desfile da Escola de Samba Embaixadores da Alegria (PRODUTO PRICIPAL-Desfiles festivos de carater musical e cenico), manifestação artística integrante da cultura carnavalesca brasileira, utilizando o samba, a música, a dança, a performance, a criação visual, as fantasias, os adereços e os elementos cenográficos como linguagens de expressão cultural.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -512,7 +512,7 @@ Resumo do Projeto: O projeto Trilhas Encantadas \_ Concerto consiste na realiza�
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-267939 - Gravação, Difusão e Lançamento do Álbum Inédito  Grupo Adon
+267939 - Gravação, Difusão e Lançamento do Álbum Inédito — Grupo Adon
 
 VINICIUS GONCALVES FERREIRA
 
@@ -1070,7 +1070,7 @@ Resumo do Projeto: Série Instrumental é uma iniciativa dedicada à valorizaç�
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-268035 - Arte & Montanhas  Talentos nas Montanhas Capixabas
+268035 - Arte & Montanhas — Talentos nas Montanhas Capixabas
 
 COLAF ASSESSORIA E CONTABILIDADE LTDA
 
@@ -1984,7 +1984,7 @@ Valor Aprovado: R$ 944.510,40
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto Reentrâncias pretende preservar e transmitir a cultura e os saberes tradicionais das comunidades do maretório amazônico  território onde o ciclo das marés molda a vida, a economia e a identidade de povos pesqueiros e extrativistas, por meio da publicação de um livro fotográfico bilíngue e realização de uma exposição, do fotógrafo e ativista Enrico Marone; um documentário de curta-metragem que amplifica as vozes das comunidades retratadas; e um curso de formação em audiovisual para jovens dessas mesmas comunidades, que passam a documentar e narrar seu próprio território.
+Resumo do Projeto: O projeto Reentrâncias pretende preservar e transmitir a cultura e os saberes tradicionais das comunidades do maretório amazônico — território onde o ciclo das marés molda a vida, a economia e a identidade de povos pesqueiros e extrativistas, por meio da publicação de um livro fotográfico bilíngue e realização de uma exposição, do fotógrafo e ativista Enrico Marone; um documentário de curta-metragem que amplifica as vozes das comunidades retratadas; e um curso de formação em audiovisual para jovens dessas mesmas comunidades, que passam a documentar e narrar seu próprio território.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2218,7 +2218,7 @@ Valor Aprovado: R$ 1.442.677,50
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: Esta obra biográfica nasce não de um projeto previamente estruturado, mas da espontaneidade viva de encontros, conversas e confidências ao longo de meses com Frei Hans Stapel  uma das figuras mais emblemáticas e influentes da Igreja e da sociedade brasileira contemporânea. Mais do que uma simples narrativa cronológica, o livro mergulha no coração de um homem cuja vida se tornou sinônimo de acolhimento, sabedoria e compromisso radical com os valores evangélicos. Frei Hans não é apenas um conselheiro respeitado, mas um exemplo vivo, cuja trajetória ressoa na vida de milhares de pessoas tocadas por suas palavras, gestos e testemunho.
+Resumo do Projeto: Esta obra biográfica nasce não de um projeto previamente estruturado, mas da espontaneidade viva de encontros, conversas e confidências ao longo de meses com Frei Hans Stapel — uma das figuras mais emblemáticas e influentes da Igreja e da sociedade brasileira contemporânea. Mais do que uma simples narrativa cronológica, o livro mergulha no coração de um homem cuja vida se tornou sinônimo de acolhimento, sabedoria e compromisso radical com os valores evangélicos. Frei Hans não é apenas um conselheiro respeitado, mas um exemplo vivo, cuja trajetória ressoa na vida de milhares de pessoas tocadas por suas palavras, gestos e testemunho.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2366,7 +2366,7 @@ Resumo do Projeto: Produção de uma coletânea musical inédita composta por 20
 
 ÁREA: 3 Música (Artigo 26 , § 1º )
 
-267979 - VELHO VINIL  REVIVA A TRILHA SONORA DA SUA VIDA
+267979 - VELHO VINIL — REVIVA A TRILHA SONORA DA SUA VIDA
 
 ROBERTO MARINHO DOS SANTOS
 
@@ -2380,7 +2380,7 @@ Valor Aprovado: R$ 198.502,08
 
 Prazo de Captação: 25/09/2026 à 31/12/2026
 
-Resumo do Projeto: VELHO VINIL  REVIVA A TRILHA SONORA DA SUA VIDA é um projeto de circulação musical da Banda Velho Vinil, grupo formado no interior do Estado de São Paulo e dedicado à música popular, ao pop rock, rock nacional e internacional e aos flashbacks que marcaram diferentes gerações. A proposta prevê a realização de 6 apresentações musicais em 3 municípios paulistas, com duração aproximada de 2 horas cada, proporcionando ao público uma experiência cultural baseada na música ao vivo, na nostalgia e na memória afetiva. O projeto busca democratizar o acesso à cultura por meio de apresentações gratuitas ou acessíveis, contemplando medidas de acessibilidade e ações de formação cultural. A iniciativa também contribuirá para a geração de trabalho e renda para músicos, técnicos e demais profissionais da cadeia produtiva da cultura, fortalecendo a circulação artística e a produção musical no interior paulista.
+Resumo do Projeto: VELHO VINIL — REVIVA A TRILHA SONORA DA SUA VIDA é um projeto de circulação musical da Banda Velho Vinil, grupo formado no interior do Estado de São Paulo e dedicado à música popular, ao pop rock, rock nacional e internacional e aos flashbacks que marcaram diferentes gerações. A proposta prevê a realização de 6 apresentações musicais em 3 municípios paulistas, com duração aproximada de 2 horas cada, proporcionando ao público uma experiência cultural baseada na música ao vivo, na nostalgia e na memória afetiva. O projeto busca democratizar o acesso à cultura por meio de apresentações gratuitas ou acessíveis, contemplando medidas de acessibilidade e ações de formação cultural. A iniciativa também contribuirá para a geração de trabalho e renda para músicos, técnicos e demais profissionais da cadeia produtiva da cultura, fortalecendo a circulação artística e a produção musical no interior paulista.
 
 ÁREA: 6 Humanidades (Artigo 26 , § 1º )
 

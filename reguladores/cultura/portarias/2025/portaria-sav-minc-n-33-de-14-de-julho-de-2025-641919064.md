@@ -97,7 +97,7 @@ CNPJ/CPF: 22.191.544/0001-10
 
 Processo: 01400020706202512
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 521.797,90
 

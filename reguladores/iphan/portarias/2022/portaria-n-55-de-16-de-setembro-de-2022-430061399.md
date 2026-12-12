@@ -147,7 +147,7 @@ Projeto: Avaliação de Impacto ao Patrimônio Arqueológico para o empreendimen
 
 Arqueólogo Coordenador: Cláudio César de Souza e Silva
 
-Arqueólogo de Campo: Gilmar DOliveira Silva
+Arqueólogo de Campo: Gilmar D’Oliveira Silva
 
 Área de Abrangência: Municípios de Caetité, Igaporã e Tanque Novo, estado da Bahia
 

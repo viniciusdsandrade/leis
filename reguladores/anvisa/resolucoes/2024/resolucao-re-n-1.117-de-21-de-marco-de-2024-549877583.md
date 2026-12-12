@@ -189,7 +189,7 @@ ULTRAVERSE 035
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0276270240
 
-Site~Rite 8
+Site~Rite™ 8
 
 25351.143001/2022-11 / 80689099019
 
@@ -199,7 +199,7 @@ Site~Rite 8
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Microtainer® Quikheel Lancet
+BD Microtainer® Quikheel™ Lancet
 
 25351.338717/2005-95 / 10033430442
 
@@ -325,7 +325,7 @@ RESCAN 700
 
 CENTRO AUDITIVO TELEX LTDA / 33.060.302/0001-04
 
-EQUIPAMENTO DE EMISSÕES OTOACÚSTICAS OTOREAD
+EQUIPAMENTO DE EMISSÕES OTOACÚSTICAS OTOREAD™
 
 25351.121352/2021-81 / 10356029016
 
@@ -487,7 +487,7 @@ PP120
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0211868248
 
-Wolf Lumitip Dissector
+Wolf™ Lumitip™ Dissector
 
 25351.046969/2022-91 / 80117589053
 

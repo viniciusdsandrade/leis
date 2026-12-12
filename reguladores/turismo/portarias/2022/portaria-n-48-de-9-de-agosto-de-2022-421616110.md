@@ -137,7 +137,7 @@ Valor Aprovado: R$ 486.726,00
 
 Prazo de Captação: 10/08/2022 à 31/12/2022
 
-Resumo do Projeto: Produção de um média-metragem (45 minutos), formatoFull HD (1920x1080p), gênero documentário, que vai contar a história real de integrantes do projeto Lugar de Escuta, uma roda de conversa em que homens se reúnem para compartilhar experiências de vida e seus conflitos, com o objetivo de gerar possibilidades de mudanças culturais e de comportamento. A pergunta central do documentário é: Está nascendo um novo homem?. O projeto será realizado em 12 meses, incluindo a produção do filme, os lançamentos presenciais e a posterior disponibilidade em plataforma digital gratuita.
+Resumo do Projeto: Produção de um média-metragem (45 minutos), formatoFull HD (1920x1080p), gênero documentário, que vai contar a história real de integrantes do projeto Lugar de Escuta, uma roda de conversa em que homens se reúnem para compartilhar experiências de vida e seus conflitos, com o objetivo de gerar possibilidades de mudanças culturais e de comportamento. A pergunta central do documentário é: “Está nascendo um novo homem?”. O projeto será realizado em 12 meses, incluindo a produção do filme, os lançamentos presenciais e a posterior disponibilidade em plataforma digital gratuita.
 
 220638 - Curta Vitória a Minas III
 
@@ -209,4 +209,4 @@ Valor Aprovado: R$104.944,40
 
 Prazo de Captação: 10/08/2022 à 31/12/2022
 
-Resumo do Projeto: Produção de uma Websérie de histórias ambientadas em um território fictício do Nordeste do Brasil chamado Engenho Mané Pedro, dos personagens raros, de fatos reais, inventados, folclorizados, mistificados e inusitados da odisseia do povo das brenhas desta região culturalmente rica. Trata-se de 24 Webisódios de 6 a 8 minutos cada, a serem exibidos quinzenalmente ao longo de 12 meses, em resolução FULL HD via web.
+Resumo do Projeto: Produção de uma Websérie de histórias ambientadas em um território fictício do Nordeste do Brasil chamado Engenho Mané Pedro, dos personagens raros, de fatos reais, inventados, “folclorizados”, “mistificados” e inusitados da odisseia do povo das brenhas desta região culturalmente rica. Trata-se de 24 Webisódios de 6 a 8 minutos cada, a serem exibidos quinzenalmente ao longo de 12 meses, em resolução FULL HD via web.

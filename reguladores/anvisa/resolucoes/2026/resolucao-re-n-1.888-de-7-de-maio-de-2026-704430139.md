@@ -94,7 +94,7 @@ Sistema de raios-X por tomografia computadorizada
 
 EMERGO BRAZIL IMPORT IMPORTACAO E DISTRIBUICAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 04.967.408/0001-98
 
-Magpie Valvuloplasty Balloon Dilatation Catheter
+Magpie™ Valvuloplasty Balloon Dilatation Catheter
 
 25351.457902/2024-41 / 80117581288
 

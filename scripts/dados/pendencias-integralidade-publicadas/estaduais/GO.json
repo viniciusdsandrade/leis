@@ -59234,7 +59234,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1933/dec-3751-1933-id71706.md",
-      "sha256_md": "b169cfcc2b0a88c1103c56a419ee37fad537053c05f7baecc53d12716c6326c0",
+      "sha256_md": "0046cca4afaabfdbcc481299f0bffde77926ae37801d59d93f6c5dc9c05aaecd",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
       "evidencia": {
@@ -155800,7 +155800,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2004/dec-5981-2004-id61176.md",
-      "sha256_md": "51755a96162bdb8162741f0f7875922134fedd0d5978a5f9a50c6d9dc62830fc",
+      "sha256_md": "2dff64ed72596bee58fbfdd1411488507a8d3668254db6babd24f5359ef67461",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -156155,7 +156155,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2009/dec-6926-2009-id63774.md",
-      "sha256_md": "5126a2052665ae5495866ffb10496acc1a69e63b73008a7682fb76e9537b1e8d",
+      "sha256_md": "5b249e6c96f3f8a3036dea466127cff246bd385589b9153d92e3b860683fc95a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -156391,7 +156391,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2014/dec-8108-2014-id66990.md",
-      "sha256_md": "9252f459bbcc871a633cf1810891035ca9d147e460be73aeb4539943611e37fd",
+      "sha256_md": "9802e4921b689738ecb3ba17aa7a2c7f734992460e29f0c113c8de576f57847d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -156547,7 +156547,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2014/dec-8215-2014-id67212.md",
-      "sha256_md": "02853c321b6c46cda450cf444348474c7c6562c92bdf7b89baa71a49cc452154",
+      "sha256_md": "5d100730072dfe30afc9f505c4eb2b501f7128872e78139967b1ef40685e744d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -156573,7 +156573,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2014/dec-8236-2014-id67237.md",
-      "sha256_md": "caf16a13a6852391b362ca4e0d7a5eb35456c4d4d261f3874630f3ef394c0687",
+      "sha256_md": "1414fa46dbe09a03ae705596db6dc14c3657ccc5a1c29eee0cd3797d3a28ab27",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -156625,7 +156625,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2014/dec-8264-2014-id67265.md",
-      "sha256_md": "96d2a6a992c76af3a757c0f09ec884eec88941431378cea7d58ee825f866c8c8",
+      "sha256_md": "6160ff5e4084cb8f9273239fd6d9324023f51395247e81fd0c1975401af7524a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -350779,7 +350779,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/2009/lei-16706-2009-id88417.md",
-      "sha256_md": "d5239808006c2b0963635301b6f0c1ed858931158b2027097ee0dc1e420390fa",
+      "sha256_md": "54a475cb7f51cb32735117838aba9bdd0d6b35e4c9074c317c43b746f778b6e0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {
@@ -350831,7 +350831,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/2011/lei-17252-2011-id89241.md",
-      "sha256_md": "49da010a523dfc37398b0af9dbaa1d3ed26446eade008279f9c571a5b58ff52f",
+      "sha256_md": "dca20b02133bf375d0e12a0c35e80bf1bd27378032dd3e6012b34c59189fbc80",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {

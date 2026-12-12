@@ -565,17 +565,17 @@ DADOS DA VIAGEM
 
 Observação: Ao assinar este documento o proposto declara ciência nos seguintes termos:
 
- Após a emissão dos bilhetes não é possível alteração da viagem;
+• Após a emissão dos bilhetes não é possível alteração da viagem;
 
- A não utilização dos bilhetes implica prejuízo ao erário, sendo obrigação do proposto informar com antecedência sua não utilização com vistas ao procedimento de cancelamento e possibilidade de reembolso. A informação, devidamente justificada e comprovada, será objeto de análise quanto ao ressarcimento ao erário.
+• A não utilização dos bilhetes implica prejuízo ao erário, sendo obrigação do proposto informar com antecedência sua não utilização com vistas ao procedimento de cancelamento e possibilidade de reembolso. A informação, devidamente justificada e comprovada, será objeto de análise quanto ao ressarcimento ao erário.
 
- A prestação de contas deverá ser entregue contendo os seguintes documentos OBRIGATÓRIOS:
+• A prestação de contas deverá ser entregue contendo os seguintes documentos OBRIGATÓRIOS:
 
 I - Relatório de Viagem - no prazo de 5 (cinco) dias contados a partir da conclusão da viagem;
 
 II - Bilhetes ou canhotos dos cartões de embarque, em original ou segunda via, ou recibo do passageiro obtido quando da realização do check in via internet, ou a declaração fornecida pela companhia aérea.
 
- Constitui ato de improbidade administrativa, deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades, conforme dispõe a Lei 8.429/1992.
+• Constitui ato de improbidade administrativa, deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades, conforme dispõe a Lei 8.429/1992.
 
 Documento assinado eletronicamente
 

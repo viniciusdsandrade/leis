@@ -697,7 +697,7 @@ ADESIVO DE BRAQUETES SSWHITE
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sensor Enabled Diagnostic Catheter Cable
+Sensor Enabled™ Diagnostic Catheter Cable
 
 25351.731719/2019-55 / 10332340455
 

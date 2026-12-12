@@ -77,13 +77,13 @@ PONTA DIAMANTADA INVICTA
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Neuroestimulador Implantável Percept PC com Tecnologia BrainSense
+Neuroestimulador Implantável Percept™ PC com Tecnologia BrainSense™
 
 25351.779782/2020-14 / 10349000969
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0413192245
 
-Sistema de Grampeamento Signia
+Sistema de Grampeamento Signia™
 
 25351.168583/2017-07 / 10349000584
 
@@ -569,13 +569,13 @@ Conjunto de Corte Descartável CarboClear
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.336019/2022-56 / 81504790344
 
 80226 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração do nome comercial e/ou denominação nome/código (part number) do modelo comercial, componente, parte ou acessório; ou da identidade visual do software / 0439093244
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.335892/2022-21 / 81504790340
 
@@ -775,7 +775,7 @@ CATETER BARTY
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter Circular de Mapeamento Advisor FL SE
+Cateter Circular de Mapeamento Advisor™ FL SE™
 
 25351.107113/2017-07 / 10332340411
 

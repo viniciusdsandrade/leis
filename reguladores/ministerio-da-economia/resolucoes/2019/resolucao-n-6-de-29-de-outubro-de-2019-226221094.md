@@ -27,51 +27,51 @@ CONSIDERANDO os termos do parecer técnico nº 3/2019/COATE/CGTEC/SAP constante 
 
 I. Núcleo de Conservação e Sustentabilidade João Derickx:
 
- Localização: município de Carauari - AM / Bauana.
+• Localização: município de Carauari - AM / Bauana.
 
- Reserva de Desenvolvimento Sustentável: Uacari.
+• Reserva de Desenvolvimento Sustentável: Uacari.
 
 II. Núcleo de Conservação e Sustentabilidade Agnelo Bittencourt
 
- Município/Comunidade: Iranduba-AM/Tumbira
+• Município/Comunidade: Iranduba-AM/Tumbira
 
- Reserva de Desenvolvimento Sustentável: Rio Negro.
+• Reserva de Desenvolvimento Sustentável: Rio Negro.
 
 III. Núcleo de Conservação e Sustentabilidade Uatumã:
 
- Município/Comunidade: Itapiranga-AM/São Francisco do Caribi;
+• Município/Comunidade: Itapiranga-AM/São Francisco do Caribi;
 
- Reserva de Desenvolvimento Sustentável: Uatumã.
+• Reserva de Desenvolvimento Sustentável: Uatumã.
 
 IV. Núcleo de Conservação e Sustentabilidade José Marcio Correa Ayres:
 
- Município/Comunidade: Uarini-AM/Punã;
+• Município/Comunidade: Uarini-AM/Punã;
 
- Reserva de Desenvolvimento Sustentável: Mamirauá.
+• Reserva de Desenvolvimento Sustentável: Mamirauá.
 
 V. Núcleo de Conservação e Sustentabilidade Assy Manana:
 
- Município/Comunidade: Manaus-AM/Três Unidos;
+• Município/Comunidade: Manaus-AM/Três Unidos;
 
- Área de Proteção Ambiental Rio Negro.
+• Área de Proteção Ambiental Rio Negro.
 
 VI. Núcleo de Conservação e Sustentabilidade Samuel Benchimol:
 
- Município/Comunidade: Novo Aripuanã-AM;
+• Município/Comunidade: Novo Aripuanã-AM;
 
- Boa Frente Reserva de Desenvolvimento Sustentável Juma.
+• Boa Frente Reserva de Desenvolvimento Sustentável Juma.
 
 VII. Núcleo de Conservação e Sustentabilidade Victor Civita:
 
- Município/Comunidade: Novo Aripuanã-AM/Abelha;
+• Município/Comunidade: Novo Aripuanã-AM/Abelha;
 
- Reserva de Desenvolvimento Sustentável: Juma.
+• Reserva de Desenvolvimento Sustentável: Juma.
 
 VIII. Núcleo de Conservação e Sustentabilidade Bertha Becker:
 
- Município/Comunidade: Carauari-AM/Campina;
+• Município/Comunidade: Carauari-AM/Campina;
 
- Reserva de Desenvolvimento Sustentável: Uacari
+• Reserva de Desenvolvimento Sustentável: Uacari
 
 **Art. 2º** O inciso II do Art. 2° da Resolução n° 01, de 25 de março de 2013 passa a vigorar com a seguinte redação:
 

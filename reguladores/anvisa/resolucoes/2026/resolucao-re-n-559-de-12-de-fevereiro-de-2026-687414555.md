@@ -1220,7 +1220,7 @@ CONCENTRADOR DE OXIGÊNIO PORTÁTIL
 
 SOLVENTUM DO BRASIL LTDA. / 53.986.675/0004-60
 
-Solventum Filtek Easy Match Flowable Restorative
+Solventum™ Filtek™ Easy Match Flowable Restorative
 
 25351.025307/2026-10 / 83255939011
 

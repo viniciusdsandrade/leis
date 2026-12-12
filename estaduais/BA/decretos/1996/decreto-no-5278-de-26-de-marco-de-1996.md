@@ -48,7 +48,7 @@ II - o contribuinte não se utilize da manutenção de crédito prevista no arti
 
 **Art. 7º** - Este Decreto entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 26 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 26 de março de 1996.
 
 PAULO SOUTO
 

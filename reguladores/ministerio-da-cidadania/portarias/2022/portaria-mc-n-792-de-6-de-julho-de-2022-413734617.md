@@ -659,7 +659,7 @@ PARÁGRAFO PRIMEIRO: O Ministério da Cidadania, sem necessidade de prévia noti
 
 PARÁGRAFO SEGUNDO: Além de submeter-se às inspeções acima referidas, a autorizada fica obrigada a facilitar o acesso dos servidores no exercício de suas atribuições e atendendo prontamente às exigências que lhe forem formuladas.
 
-CLÁUSULA QUINTA DA RESCISÃO E DAS PENALIDADES
+CLÁUSULA QUINTA— DA RESCISÃO E DAS PENALIDADES
 
 Caracteriza-se como infração administrativa, afora outras penalidades previstas na legislação específica, o descumprimento das obrigações assumidas em razão do presente Termo ou da Autorização de Uso, sujeitando-se à aplicação das seguintes sanções, após prazo de defesa de 15 (quinze) dias, contados da efetiva ciência da notificação administrativa:
 

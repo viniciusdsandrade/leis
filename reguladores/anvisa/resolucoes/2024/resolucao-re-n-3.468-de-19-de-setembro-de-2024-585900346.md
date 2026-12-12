@@ -311,7 +311,7 @@ instrumentais nao articulados nao cortantes integra
 
 Intermedic Technology Importação e Exportação Ltda / 01.390.500/0001-40
 
-Instrumentais para Discectomia Lateral MD-Vue
+Instrumentais para Discectomia Lateral MD-Vue™
 
 25351.006424/2024-12 / 80094170110
 
@@ -453,7 +453,7 @@ Esparadrapo Impermeável Fanomed
 
 NEUROTECHS COMERCIAL LTDA / 65.890.170/0001-34
 
-Nebulizer
+Nebulizer™
 
 25351.039277/2019-91 / 80014440007
 
@@ -551,7 +551,7 @@ Controle interno Chagas
 
 PROMEDON DO BRASIL PRODUTOS MEDICO HOSPITALARES LTDA / 00.028.682/0001-40
 
-Selante Dural DuraSeal Integra®
+Selante Dural DuraSeal™ Integra®
 
 25351.303394/2015-79 / 10306840137
 
