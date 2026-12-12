@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16604",
+  "data": "2017-04-04",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.604, de 4 de abril de 2017",
+  "slug": "decretos-16604-2017",
+  "arquivo_sil": "dec16604.doc",
+  "ementa_sil": "Dispõe sobre a transferência, a utilização e a prestação de contas de recursos financeiros destinados às Caixas Escolares da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16604/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765b343655015b3e043fdc0013",
+  "sil_id_doc_da_norma": "2c907f765b343655015b3e043fdc0013",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2017/decretos-16604-2017.md",
+  "sha256": "18bd66062013e180e770e7ea1265042b61392985eb9551565a0ed2492002c5c0",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16604-2017.doc",
+  "sha256_fonte": "35d40df1ea79baf3c8063bf4c171068e470d65942bb68e010d006e2cac181836",
+  "sha256_corpo": "580d3c8321bd73db612b616695c7d5ac58d0ddcb5b2df2291bba54e145905c20",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:09:47.605476",
+  "anexos": [
+    {
+      "nome": "dec16604-anexo.doc",
+      "sil_id_doc_da_norma": "2c907f765b343655015b3e0470d90015",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765b343655015b3e0470d90015",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16604-anexo.doc",
+      "sha256_fonte": "25506e241b8d601899b427b4d4bf096ae57a4d00379b1a1fab63746a6f04ddad",
+      "bytes": 683008
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

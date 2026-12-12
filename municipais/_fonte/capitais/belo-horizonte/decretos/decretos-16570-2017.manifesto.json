@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16570",
+  "data": "2017-02-08",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.570, de 8 de fevereiro de 2017",
+  "slug": "decretos-16570-2017",
+  "arquivo_sil": "dec16570.doc",
+  "ementa_sil": "Dispõe sobre a transferência, a utilização e a prestação de contas de recursos financeiros destinados às Caixas Escolares da Rede Municipal de Educação da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16570/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7659d23032015a22dc5cb8013e",
+  "sil_id_doc_da_norma": "2c907f7659d23032015a22dc5cb8013e",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2017/decretos-16570-2017.md",
+  "sha256": "53f4fc8110e80b579e3a7a693ce6884134ae0ee2c3f1fb2ed4fa4cf8a696080b",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16570-2017.doc",
+  "sha256_fonte": "d7b375e2d9d373ed92d4baae35c6273e408fee49f2ba56291ec3f16806d0ee57",
+  "sha256_corpo": "5239c419b5ea6e2eb2c51187dd9465b15d21819142ff155ce6a4d200a913b634",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:15:27.654920",
+  "anexos": [
+    {
+      "nome": "dec16570-anexo.doc",
+      "sil_id_doc_da_norma": "2c907f7659d23032015a22dcf4210140",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7659d23032015a22dcf4210140",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16570-anexo.doc",
+      "sha256_fonte": "7512dc4955da006c5a232909cc13ca707e78c5989d469716445c8dcebfce7b27",
+      "bytes": 848384
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

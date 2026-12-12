@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16637",
+  "data": "2017-06-23",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.637, de 23 de junho de 2017",
+  "slug": "decretos-16637-2017",
+  "arquivo_sil": "dec16637.doc",
+  "ementa_sil": "Dispõe sobre a transferência, a utilização e a prestação de contas de recursos financeiros destinados às Caixas Escolares da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16637/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e1549e6015e195a0b670013",
+  "sil_id_doc_da_norma": "2c907f765e1549e6015e195a0b670013",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2017/decretos-16637-2017.md",
+  "sha256": "160effe0fa29d2b5145d55060a7dfb5835a0eecd38aac5970f0377841e5a6825",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16637-2017.doc",
+  "sha256_fonte": "8ddc991fb45b660be4e0fdefb45c3714a8d24770d1c845f966e9c039d3622f57",
+  "sha256_corpo": "8d40b6a6d593bbae3bb05589b98d9324a87365ac0f8d0615930fd0e77bf5847f",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:04:17.745948",
+  "anexos": [
+    {
+      "nome": "dec16637-anexo-atual.doc",
+      "sil_id_doc_da_norma": "2c907f765e2e80f6015e37c69b1c0018",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e2e80f6015e37c69b1c0018",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16637-anexo-atual.doc",
+      "sha256_fonte": "d8640bcafcd41600cc79c6ae2beef7b5ac6c92a69c0c9c48390e144198ea4a39",
+      "bytes": 788480
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
