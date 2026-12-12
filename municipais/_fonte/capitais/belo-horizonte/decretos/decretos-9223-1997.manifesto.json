@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "9223",
+  "data": "1997-05-20",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 9.223, de 20 de maio de 1997",
+  "slug": "decretos-9223-1997",
+  "arquivo_sil": "dec9223-atual.doc",
+  "ementa_sil": "Estabelece os prazos de guarda e a destinação de documentos estabelecidos na Tabela de Temporalidade e Destinação de Documentos de Arquivo da Prefeitura de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/9223/1997",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7655c6abd40155e48e1c420159",
+  "sil_id_doc_da_norma": "2c907f7655c6abd40155e48e1c420159",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/1997/decretos-9223-1997.md",
+  "sha256": "d33bfa19f5bcbf6e0b9283a715e80679f2e59e7259895847ed6a3833b5360886",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-9223-1997.doc",
+  "sha256_fonte": "77c86d4d647a186e506b029a03f89c2568a0b06031a77220fb1a5985c686148a",
+  "sha256_corpo": "70403fae1996e3f1a6a609a249b662a044981e14c0078d6227ad0d07144786e7",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T17:47:22.123446",
+  "anexos": [
+    {
+      "nome": "dec9223-tabela-compactado.pdf",
+      "sil_id_doc_da_norma": "2c907f763dc3046d013dc61466f30003",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763dc3046d013dc61466f30003",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec9223-tabela-compactado.pdf",
+      "sha256_fonte": "1e547c0dc869a64f4049123adafae6711d96be97571e1dd465d765f5718c5776",
+      "bytes": 4829619
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

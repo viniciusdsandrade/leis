@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "9477",
+  "data": "1997-12-31",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 9.477, de 31 de dezembro de 1997",
+  "slug": "decretos-9477-1997",
+  "arquivo_sil": "dec9477.doc",
+  "ementa_sil": "Aprova o Mapa de Valores Genéricos destinado à apuração do valor venal de imóveis para efeito de lançamento do IPTU do exercício de 1998, e fixa normas para o lançamento e o recolhimento do imposto e das taxas que com ele são cobradas.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/9477/1997",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7621687a160121cb7c08bf0802",
+  "sil_id_doc_da_norma": "2c907f7621687a160121cb7c08bf0802",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/1997/decretos-9477-1997.md",
+  "sha256": "35ef855e58f2571f4da239ff7c8e1af7ab3070ad9c2a62d5f45ae96388ad90b3",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-9477-1997.doc",
+  "sha256_fonte": "22b10f5df7250a300a3c6b5b847a047392281051c1d5a6abe88ffd17ad2ddedc",
+  "sha256_corpo": "d8c27276341791c86a658ee274cb0f9a610d20ebdd0137e9901a4fe1f8cfb1cd",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T17:05:07.487487",
+  "anexos": [
+    {
+      "nome": "dec9477 anexos-compactados.doc",
+      "sil_id_doc_da_norma": "2c907f7621687a160121cb7c4a760804",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7621687a160121cb7c4a760804",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec9477-anexos-compactados.doc",
+      "sha256_fonte": "ced3be889e22af9205b845f3e1bbb8fc6aad843d09e1e9063bc893101689bba9",
+      "bytes": 19990016
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
