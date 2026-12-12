@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "18012",
+  "data": "2022-07-01",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 18.012, de 1 de julho de 2022",
+  "slug": "decretos-18012-2022",
+  "arquivo_sil": "dec18012.doc",
+  "ementa_sil": "Altera o Decreto nº 14.060, de 6 de agosto de 2010, que regulamenta a Lei nº 8.616/03, que \"Contém o Código de Posturas do Município de Belo Horizonte\", e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/18012/2022",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768190b89d0181c99613d300d9",
+  "sil_id_doc_da_norma": "2c907f768190b89d0181c99613d300d9",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2022/decretos-18012-2022.md",
+  "sha256": "0202833c950c07448919395cce6eb2a22d38d648d47b5e8f71e8ace4080590da",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-18012-2022.doc",
+  "sha256_fonte": "b07d84c1772826b230c4732486541d2075ee4e8750f57de73cd4ee3acb45ff8c",
+  "sha256_corpo": "a18a4bf6461c5cb335a113e2995f1276034b31c518c367c663fc465836d3c668",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T17:10:38.405238",
+  "anexos": [
+    {
+      "nome": "dec18012-anexoI.pdf",
+      "sil_id_doc_da_norma": "2c907f768190b89d0181c996363100db",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768190b89d0181c996363100db",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec18012-anexoi.pdf",
+      "sha256_fonte": "646e36173bffe3f0e82761f2caf5875da8e8a63d26820776b78c6c6e925ae7ce",
+      "bytes": 90614
+    },
+    {
+      "nome": "dec18012-anexoII.pdf",
+      "sil_id_doc_da_norma": "2c907f768190b89d0181c996d25800dd",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768190b89d0181c996d25800dd",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec18012-anexoii.pdf",
+      "sha256_fonte": "9865b4f8ebac8cfb1f08d7e0e007ef5d203750a27c61f1a8a0f9d4185891124d",
+      "bytes": 91270
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
