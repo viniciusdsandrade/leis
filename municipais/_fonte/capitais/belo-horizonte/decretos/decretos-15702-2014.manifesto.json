@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15702",
+  "data": "2014-10-03",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.702, de 3 de outubro de 2014",
+  "slug": "decretos-15702-2014",
+  "arquivo_sil": "dec15702-atual.doc",
+  "ementa_sil": "Altera o Decreto nº 12.610/2007.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15702/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7648cb30700148e6166a9b008a",
+  "sil_id_doc_da_norma": "2c907f7648cb30700148e6166a9b008a",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2014/decretos-15702-2014.md",
+  "sha256": "1c479ac6cad620e8a6c6c2ff6d5db7678406881849d503c7d36967b89697f994",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15702-2014.doc",
+  "sha256_fonte": "3a04b054e1dd6953128f15f8c222a2ac267c005f65760c1b8dda05753d3504dc",
+  "sha256_corpo": "6065cd5384254d951a2d7aa6498a45364e47f1d800ba0e6c4c8d9ffbcd0b3276",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T23:44:02.300656",
+  "anexos": [
+    {
+      "nome": "Dec15702-Anexo 1.pdf",
+      "sil_id_doc_da_norma": "2c907f7648cb30700148e616f257008e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7648cb30700148e616f257008e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec15702-anexo-1.pdf",
+      "sha256_fonte": "c85dbe5dffb0943809c0454c468cfa1e15dc4eba44ad011837476ae8607fafbc",
+      "bytes": 107092
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

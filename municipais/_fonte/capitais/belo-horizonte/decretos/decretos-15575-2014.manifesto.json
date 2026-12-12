@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15575",
+  "data": "2014-05-23",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.575, de 23 de maio de 2014",
+  "slug": "decretos-15575-2014",
+  "arquivo_sil": "dec15575.doc",
+  "ementa_sil": "Regulamenta o art. 8º da Lei 10.689/2013, que dispõe sobre medidas relativas à Copa das Confederações Fifa 2013 e a Copa do Mundo Fifa 2014 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15575/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7645f696f6014639a27fe90132",
+  "sil_id_doc_da_norma": "2c907f7645f696f6014639a27fe90132",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2014/decretos-15575-2014.md",
+  "sha256": "fe469475e6e948cc06bf950429b5b62e8e51fa00b501d6a904965d389f663254",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15575-2014.doc",
+  "sha256_fonte": "d86ec156622796200e53719d6736b5952b9f544f91c1b9e74958cf39acc62de4",
+  "sha256_corpo": "acf77945fdbad29a870662e5e8e3a40f4c2c0f52035d10d0466f9dfee021d25a",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T00:05:14.164725",
+  "anexos": [
+    {
+      "nome": "dec15575 - Anexo Único.pdf",
+      "sil_id_doc_da_norma": "2c907f7645f696f6014638ef56dd0128",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7645f696f6014638ef56dd0128",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec15575-anexo-unico.pdf",
+      "sha256_fonte": "e31bfb6092cb3f7e3ef57624f76b51d7991592e5114efa9023bde73458e7fb8c",
+      "bytes": 6960687
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
