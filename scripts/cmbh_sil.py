@@ -614,9 +614,14 @@ def data_por_extenso(iso):
     return f"{dia} de {MESES[mes - 1]} de {ano}"
 
 
-def cache_anexo(nome):
+def cache_anexo(nome, slug_norma="", numero=None):
+    """Nome do anexo no cache. O que não cita o número da norma ("Anexo Único.pdf") leva o slug dela: normas diferentes usam o
+    mesmo nome no SIL, e o `baixar` daria à segunda o arquivo da primeira."""
     raiz, ext = os.path.splitext(nome)
-    return slugify(normalizar_chave(raiz).replace(" ", "-")) + ext.lower()
+    arquivo = slugify(normalizar_chave(raiz).replace(" ", "-")) + ext.lower()
+    if slug_norma and not re.search(rf"(?<!\d){numero}(?!\d)", arquivo.replace(".", "")):
+        return f"{slug_norma}-{arquivo}"
+    return arquivo
 
 
 def data_iso_br(s):
@@ -1124,7 +1129,7 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
             for doc in ficha.get("docs") or []:
                 if doc["id"] == principal["id"]:
                     continue
-                arq = pasta_fonte / cache_anexo(doc["nome"])
+                arq = pasta_fonte / cache_anexo(doc["nome"], slug_md, n)
                 try:
                     binario = baixar(rede, doc["url"], arq, timeout=300)
                 except Exception as e:

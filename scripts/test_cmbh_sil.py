@@ -60,6 +60,15 @@ class CmbhSil(unittest.TestCase):
         self.assertEqual(data_por_extenso("2019-08-08"), "8 de agosto de 2019")
         self.assertTrue(cache_anexo("lei11181 - Anexo I - Mapa.pdf").endswith(".pdf"))
         self.assertNotIn(" ", cache_anexo("lei11181 - Anexo I - Mapa.pdf"))
+
+    def test_anexo_sem_o_numero_da_norma_leva_o_slug_dela(self):
+        """O 15.117/2013 e o 15.444/2014 têm, cada um, o seu "Anexo Único.pdf": com o mesmo nome no cache, um ficava com o do outro."""
+        um = cache_anexo("Anexo único.pdf", "decretos-15117-2013", 15117)
+        outro = cache_anexo("Anexo Único.pdf", "decretos-15444-2014", 15444)
+        self.assertEqual((um, outro), ("decretos-15117-2013-anexo-unico.pdf", "decretos-15444-2014-anexo-unico.pdf"))
+        self.assertEqual(cache_anexo("dec13680 - Anexo Único.pdf", "decretos-13680-2009", 13680),
+                         cache_anexo("dec13680 - Anexo Único.pdf"))
+        self.assertTrue(cache_anexo("dec113680 - Mapa.pdf", "decretos-13680-2009", 13680).startswith("decretos-13680-2009-"))
         self.assertEqual(data_iso_br("28/04/2026"), "2026-04-28")
         self.assertIsNone(data_iso_br("promulgada"))
         self.assertEqual(numero_br(12000), "12.000")
