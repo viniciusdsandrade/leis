@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "13824",
+  "data": "2009-12-28",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 13.824, de 28 de dezembro de 2009",
+  "slug": "decretos-13824-2009",
+  "arquivo_sil": "dec13824-atual.doc",
+  "ementa_sil": "Regulamenta a notificação, concessão de benefícios e recolhimento do Imposto Sobre a Propriedade Predial e Territorial Urbana - IPTU do exercício de 2010, da Taxa de Coleta de Resíduos Sólidos Urbanos - TCR, da Taxa de Fiscalização de Aparelhos de Transporte - TFAT e da Contribuição para o Custeio dos Serviços de Iluminação Pública - CCIP, que com ele são cobradas.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/13824/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d246d66019d776b62b20285",
+  "sil_id_doc_da_norma": "2c907f769d246d66019d776b62b20285",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2009/decretos-13824-2009.md",
+  "sha256": "066d84b4d3f4072900b8293066c88c9d24e19bad7fb46f422390d996de630579",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-13824-2009.doc",
+  "sha256_fonte": "7d33f9389ba877b65227f21bc034132020bf81b8a6df12cf22d97a59238df5de",
+  "sha256_corpo": "692dbceeeebfbe67ec465e1b2ccf5a2ac3b025ef7d071689e054f94c38c53879",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T04:57:52.865951",
+  "anexos": [
+    {
+      "nome": "dec13824-anexo I e II[1].pdf",
+      "sil_id_doc_da_norma": "2c907f762d524303012d713405b20063",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012d713405b20063",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13824-anexo-i-e-ii-1.pdf",
+      "sha256_fonte": "5a9df7ba6a4b1afb2a2bbc0690cb656ff7581632e4e8127be3b70379ad7f8092",
+      "bytes": 74752
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

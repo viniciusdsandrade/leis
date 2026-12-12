@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "13740",
+  "data": "2009-10-05",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 13.740, de 5 de outubro de 2009",
+  "slug": "decretos-13740-2009",
+  "arquivo_sil": "dec13740.doc",
+  "ementa_sil": "Dispõe sobre a transferência e utilização dos recursos financeiros às Caixas Escolares da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/13740/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762425f1cb01242b48962901fc",
+  "sil_id_doc_da_norma": "2c907f762425f1cb01242b48962901fc",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2009/decretos-13740-2009.md",
+  "sha256": "f1a63c3b989b69c997c1b80d0ffd06e00488615364a5c7b2c811b0afb44b0b14",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-13740-2009.doc",
+  "sha256_fonte": "05564eafd868cc76446056779314d0d27c6112b4a8490a21d740f35a623d4b5c",
+  "sha256_corpo": "1e2c4f53b56eff86b7811d65875b13da2d55a5c603f516f4faa57aaa8f1d2fc3",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T05:11:52.649879",
+  "anexos": [
+    {
+      "nome": "dec13740 - anexo único.pdf",
+      "sil_id_doc_da_norma": "2c907f762425f1cb01242aa55fae014a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762425f1cb01242aa55fae014a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13740-anexo-unico.pdf",
+      "sha256_fonte": "7e2beb352e00a7aeaa43dbc001050b23825462bf57978c2de8ed75b569a917aa",
+      "bytes": 114544
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

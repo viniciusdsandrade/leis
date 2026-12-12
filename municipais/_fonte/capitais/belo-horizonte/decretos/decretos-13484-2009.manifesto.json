@@ -1,0 +1,100 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "13484",
+  "data": "2009-01-09",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 13.484, de 9 de janeiro de 2009",
+  "slug": "decretos-13484-2009",
+  "arquivo_sil": "dec13484.doc",
+  "ementa_sil": "Atualiza os componentes das Receitas e Despesas dos orçamentos aprovados para o exercício de 2009.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/13484/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacbcf3501e1",
+  "sil_id_doc_da_norma": "2c907f761eb76767011ecacbcf3501e1",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2009/decretos-13484-2009.md",
+  "sha256": "c78a42ca5c8f648d45f343c46d6ffa5d28c49e53be6d3afbeb6ce5c56ce29a0b",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-13484-2009.doc",
+  "sha256_fonte": "733d569d11f40fbc2f58b1b23802f6f5127e80174746757c83c04612c31adfdb",
+  "sha256_corpo": "38139d49d21046bcff893ab65cc872c853ae9f7cc14f8a7ecc71bed6954bb881",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T05:54:35.012663",
+  "anexos": [
+    {
+      "nome": "dec13484-anexoI.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecb617ddf0201",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecb617ddf0201",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexoi.pdf",
+      "sha256_fonte": "0d96fdd6b180743a0d37dfafbde839df9420f4ee4fc3822eaa845f34b8b15fc0",
+      "bytes": 31596
+    },
+    {
+      "nome": "dec13484-anexoII.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecacc6d4601e7",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacc6d4601e7",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexoii.pdf",
+      "sha256_fonte": "77ea918626e3b499dc5fcfc2ab0589d7a4de78b9d6830282b621aacb36c2ed18",
+      "bytes": 35337
+    },
+    {
+      "nome": "dec13484-anexoIII.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecaccb74701e9",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecaccb74701e9",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexoiii.pdf",
+      "sha256_fonte": "dd6d902b59ed2d634e1a0c962556722a00ef15a26a9d9fb7d46c6fad72849eec",
+      "bytes": 26483
+    },
+    {
+      "nome": "dec13484-anexoIV.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecaccd6c201eb",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecaccd6c201eb",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexoiv.pdf",
+      "sha256_fonte": "d98f4e83d2e02a98e9bf44155b0ff65e6e8350182a570ae5911e4da1e538f4b2",
+      "bytes": 26994
+    },
+    {
+      "nome": "dec13484-anexoVI-A.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecaccf27301ed",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecaccf27301ed",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexovi-a.pdf",
+      "sha256_fonte": "168a2aef201cbd2fef9390b79e0c367dba2a595b4a74e7df99c48e42f1e2cfc6",
+      "bytes": 1203443
+    },
+    {
+      "nome": "dec13484-anexoVI-B.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecacd10bb01ef",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacd10bb01ef",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexovi-b.pdf",
+      "sha256_fonte": "3062334d25fa9eeff349450ecd6849db71e9255d960bda01ea1f2030a857441e",
+      "bytes": 65263
+    },
+    {
+      "nome": "dec13484-anexoVI-C.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecacd294901f1",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacd294901f1",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexovi-c.pdf",
+      "sha256_fonte": "45c850585e0cc622f592dd2502f36e1ed91401085e6253f65398577fdc37157e",
+      "bytes": 93455
+    },
+    {
+      "nome": "dec13484-anexoVI-D.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecacd412c01f3",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacd412c01f3",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexovi-d.pdf",
+      "sha256_fonte": "acdd77a81ffc2a944634e43d2ec3a5f1493e4fed3e6be1c1ceae4d1c7dde0ea8",
+      "bytes": 134910
+    },
+    {
+      "nome": "dec13484-anexoVII.pdf",
+      "sil_id_doc_da_norma": "2c907f761eb76767011ecacd5c8a01f5",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761eb76767011ecacd5c8a01f5",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13484-anexovii.pdf",
+      "sha256_fonte": "c0e0dc24dcd14854c675051d021aa1e19fec2eb00ae8b188ad9df0420ef01e3f",
+      "bytes": 61669
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

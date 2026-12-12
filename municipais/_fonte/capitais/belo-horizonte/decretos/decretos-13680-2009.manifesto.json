@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "13680",
+  "data": "2009-08-25",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 13.680, de 25 de agosto de 2009",
+  "slug": "decretos-13680-2009",
+  "arquivo_sil": "dec13680.doc",
+  "ementa_sil": "Institui o Estandarte da Guarda Municipal de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/13680/2009",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea4193012357158a44158b",
+  "sil_id_doc_da_norma": "2c907f7622ea4193012357158a44158b",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2009/decretos-13680-2009.md",
+  "sha256": "ef39ef56ce28f7882eaa6450ee115df840a3c2f46ed7fbeb62dbe24f63da4cdd",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-13680-2009.doc",
+  "sha256_fonte": "09ba9040f696378521cc8144fd5088328943b42bcad0a179b5e4bc21aacf2634",
+  "sha256_corpo": "4c9e150c340a0ab87bafe1425ed7988ce593f39dea4e84d21cf2f56d9cae5c5a",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T05:21:52.575995",
+  "anexos": [
+    {
+      "nome": "Dec13680 - anexo único.pdf",
+      "sil_id_doc_da_norma": "2c907f7622ea419301235746c9c715c4",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea419301235746c9c715c4",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13680-anexo-unico.pdf",
+      "sha256_fonte": "49a6a0c44bd386db6800dffe08c2835c02108715fcffc2bc629efe8076e24588",
+      "bytes": 49508
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
