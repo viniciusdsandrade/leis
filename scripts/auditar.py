@@ -28,8 +28,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 BASES = ("federal", "estaduais", "reguladores", "jurisprudencia", "tratados", "municipais")
 CAMPOS = {"titulo", "tipo", "numero", "data", "versao_texto", "fonte", "baixado_em"}
 # controle C0 (o pdftotext devolve o número do glifo quando a fonte não traz o mapa de caracteres), área de uso privado (a
-# letra ou o símbolo de uma fonte sem esse mapa, que scripts/uso_privado.py lê quando dá) e U+FFFD (acento perdido)
-SEM_LEITURA = re.compile("[\x00-\x08\x0b\x0e-\x1f\x7f\ue000-\uf8ff\ufffd]")
+# letra ou o símbolo de uma fonte sem esse mapa, que scripts/uso_privado.py lê quando dá), U+FFFD (acento perdido) e controle C1
+# (pontuação do Windows-1252 que scripts/windows1252.py não pôde ler)
+SEM_LEITURA = re.compile("[\x00-\x08\x0b\x0e-\x1f\x7f-\x9f\ue000-\uf8ff\ufffd]")
 LIMITE_SEM_LEITURA = 20
 ILEGIVEL = f"texto ilegível: {LIMITE_SEM_LEITURA} ou mais caracteres de controle, de uso privado ou U+FFFD"
 OUTRA_VERSAO = "o registro de pendências de integralidade traz o hash de outra versão do documento"

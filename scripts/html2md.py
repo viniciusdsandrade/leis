@@ -3,6 +3,8 @@ import re
 import html
 from html.parser import HTMLParser
 
+import windows1252
+
 BLOCK_TAGS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "div", "blockquote"}
 SKIP_TAGS = {"head", "style", "script", "title", "xml"}
 
@@ -378,7 +380,7 @@ def convert(html_text, *, exclude_struck=False):
                 content = "\\" + content
             out.append(content.replace("\n", "  \n"))
         i += 1
-    return "\n\n".join(out).strip() + "\n"
+    return windows1252.ler("\n\n".join(out).strip() + "\n")
 
 
 def convert_file(path, *, exclude_struck=False):

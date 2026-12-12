@@ -28,6 +28,7 @@ import numeracao_word
 import planilha_word
 import tabelas_word
 import uso_privado
+import windows1252
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
 DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
@@ -88,6 +89,8 @@ def decodificar(dados, content_type=""):
     if isinstance(cs, bytes):
         cs = cs.decode("ascii", "ignore")
     for enc in filter(None, [cs, "utf-8"]):
+        if enc.lower() in windows1252.ROTULOS:
+            return windows1252.decodificar(dados)
         try:
             return dados.decode(enc)
         except (LookupError, UnicodeDecodeError):
@@ -249,6 +252,8 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
+    meta = [(k, windows1252.ler(v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
+    corpo_md = windows1252.ler(corpo_md)
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:
         f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))
