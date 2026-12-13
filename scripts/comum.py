@@ -226,12 +226,27 @@ def caminhos(uf, pasta, ano, slug):
 
 DE_TEXTO = {"titulo", "ementa", "versao_texto", "publicacao"}
 LIGADURAS = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi", "\ufb04": "ffl"}
+# o PDF com a ligadura em fonte própria sai com um espaço depois dela: "Ofi cial", "fi cam". Só radicais que não são palavra
+_LIGADURA_PARTIDA = re.compile(
+    r"\b((?i:(?:in|hipo)?(?:ofi|defi|especifi|específi|classifi|gratifi|defl|sufi|profi|benefi|identifi|chefi|verifi|edifi|certifi|notifi|"
+    r"justifi|qualifi|confi|efi|cartográfi|geográfi|hidrográfi|científi|cientifi|modifi|refl|infl|confl|gráfi|retifi|ratifi|simplifi|"
+    r"unifi|artifi|difi|codifi|tráfi|intensifi|signifi|diversifi|quantifi))) (?=[a-zà-ú]{2})"
+    r"|\b([Ff]i) (?=(?:m|ns|ca|cam|car|cará|carão|cando|cou|que|quem|nal|nais|xa|xo|zer|zerem|lhos?|lhas?|el|nan[cç]\w+|nalidades?|"
+    r"scal\w*|scais|xad[oa]s?|xar|xação|rmad[oa]s?)\b)"
+    r"|\b([Ff]l) (?=(?:uxos?|ora|ores|oresta\w*|uvial)\b)")
 DE_LINHA = {"a", "b", "i", "u", "em", "strong", "font", "span", "sup", "sub", "small"}
 DE_BLOCO = {"p", "br", "hr", "div", "table", "thead", "tbody", "tr", "td", "th", "ul", "ol", "li", "html", "head", "body", "title", "meta",
             "link", "img", "o:p", "vlibraswidget"}
 ENTIDADE = re.compile(r"&(#\d+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);")
 LIGACAO = re.compile(r"<a\b[^>]*?\bhref=[\"']?([^\"'\s>]*)[^>]*>(.*?)</a>", re.I | re.S)
 MARCACAO = re.compile(r"</?(%s)(?:\s[^<>]*)?/?>" % "|".join(sorted(DE_LINHA | DE_BLOCO)), re.I)
+
+
+def sem_ligaduras(texto):
+    """"fi", "fl" e "ff" em letras comuns, e a palavra inteira quando a extração do PDF deixa um espaço depois da ligadura."""
+    for ligadura, letras in LIGADURAS.items():
+        texto = texto.replace(ligadura, letras)
+    return _LIGADURA_PARTIDA.sub(lambda m: m[1] or m[2] or m[3], texto)
 
 
 def sem_html(valor):
@@ -283,8 +298,8 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
-    meta = [(k, windows1252.ler(sem_html(v) if k in DE_TEXTO else v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
-    corpo_md = windows1252.ler(corpo_md)
+    meta = [(k, windows1252.ler(sem_ligaduras(sem_html(v)) if k in DE_TEXTO else v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
+    corpo_md = sem_ligaduras(windows1252.ler(corpo_md))
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:
         f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))
@@ -2019,7 +2034,7 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
         if m:
             p = f"**{m.group(1)}**{p[len(m.group(1)):]}"
         out.append(p)
-    return "\n\n".join(out) + "\n"
+    return sem_ligaduras("\n\n".join(out)) + "\n"
 
 
 OCR_BIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bin", "ocr")
