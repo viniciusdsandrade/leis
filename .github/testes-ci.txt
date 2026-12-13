@@ -37,6 +37,7 @@ test_comum_retencao_word.py
 test_numeracao_word.py
 test_planilha_word.py
 test_uso_privado.py
+test_colunas_pdf.py
 test_windows1252.py
 test_tabelas_word.py
 test_contexto_completo_ta.py

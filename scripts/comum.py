@@ -27,6 +27,7 @@ from html2md import HEADINGS, LABEL, convert
 import numeracao_word
 import planilha_word
 import tabelas_word
+import colunas_pdf
 import uso_privado
 import windows1252
 
@@ -1792,6 +1793,8 @@ def html_do_docx_ou_rtf(src):
 def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
+    A página do PDF em duas colunas é lida coluna a coluna (colunas_pdf).
+
     O .doc do Word passa por html_do_doc_word, e o .docx e o RTF, por html_do_docx_ou_rtf, que corrigem o que o
     textutil cola, repete ou deixa de fora. Quando não dá para corrigir com segurança, ou quando o textutil não daria o
     documento como o Word o mostra (comentários de revisão; notas no Word 6 e 95; imagem, objeto embutido e caixa de
@@ -1805,6 +1808,12 @@ def extrair_texto(bruto, url="", content_type=""):
             open(pdf, "wb").write(bruto)
             r = subprocess.run(["pdftotext", "-q", "-layout", "-enc", "UTF-8", pdf, "-"], capture_output=True, timeout=300)
             texto = r.stdout.decode("utf-8", "replace")
+            if texto.strip():
+                try:
+                    em_colunas, quantas = colunas_pdf.texto(pdf)
+                except (subprocess.SubprocessError, AttributeError):  # o pdftotext falha na página, ou não dá as posições
+                    quantas = 0
+                texto = em_colunas if quantas else texto
         return None, texto
     if ext in (".doc", ".docx", ".odt", ".rtf") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf" or bruto.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
         with tempfile.TemporaryDirectory() as tmp:
