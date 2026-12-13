@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/26993"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/4525/text"
 sha256_fonte: "574439ac57719dd3f0f5cb96bd0c6f9ec8af44b304b4e0bf809fdaf793c93cf1"
-sha256_texto: "ba9fa685d0d54f74766a06193863a986bb899b7e067b96ed1ea5190b31554257"
+sha256_texto: "9184dcaddc2c8e52ab3d0c74be0d34cb2575c9bb667c4fbf346512b05f58161e"
 capturado_em_fonte: "2026-10-21T04:05:16.056956-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -48,7 +48,7 @@ As políticas relacionadas nesta Lei poderão ser complementadas e desenvolvidas
 
 § 3º
 
-Para o dinamismo da política aqui instituída, serão empreendidos esforços para atuação conjunta entre diferentes órgãos municipais, estaduais e federais, bem como entidades nãogovernamentais, da sociedade civil e da iniciativa.
+Para o dinamismo da política aqui instituída, serão empreendidos esforços para atuação conjunta entre diferentes órgãos municipais, estaduais e federais, bem como entidades não-governamentais, da sociedade civil e da iniciativa.
 
 
 Art. 2º.

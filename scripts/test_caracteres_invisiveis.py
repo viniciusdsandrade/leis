@@ -25,6 +25,10 @@ class NoHtml(unittest.TestCase):
         self.assertEqual(limpar("assegu\u200brados, Anexo\u200bI\ufeff"), "assegurados, Anexo I")
         self.assertEqual(limpar("até uma \u2028afloração\u2028\n"), "até uma afloração\n")
 
+    def test_hifen_opcional_do_word(self):
+        self.assertEqual(limpar("suas atri\x02buições, COVID\x0219, 1\x02 2"), "suas atribuições, COVID-19, 1\x02 2")
+        self.assertEqual(limpar("\x01\x02A\x02KA)\x05"), "\x01\x02A\x02KA)\x05")  # fonte sem mapa de caracteres
+
     def test_sem_invisivel_fica_igual(self):
         t = "Decreto\u2011lei  e\u00a0o resto - aqui"
         self.assertIs(limpar(t), t)

@@ -7,7 +7,9 @@ import re
 
 HIFEN = "­"
 LARGURA_ZERO = "​‌‍⁠﻿‎‏‪‫‬‭‮"
-_INVISIVEIS = re.compile(f"[{HIFEN}{LARGURA_ZERO}  ]")
+OPCIONAL_DO_WORD = "\x02"  # o hífen opcional do Word, que alguns portais publicam cru no meio da palavra
+_INVISIVEIS = re.compile(f"[{HIFEN}{LARGURA_ZERO}{OPCIONAL_DO_WORD}\u2028\u2029]")
+_OUTRO_CONTROLE = re.compile(r"[\x01\x03-\x08\x0e-\x1f]")
 _PALAVRA = r"[^\W\d_ºª¹²³]"
 _EM_PALAVRA = re.compile(rf"{_PALAVRA}+(?:{HIFEN}{_PALAVRA}+)+")
 _PARTIDA = re.compile(rf"({_PALAVRA}+){HIFEN} ({_PALAVRA}+)")
@@ -56,6 +58,9 @@ def limpar(texto, traco_visivel=False, vocabulario=None, compostos=None):
     if not _INVISIVEIS.search(texto):
         return texto
     vocabulario, compostos = vocabulario or {}, compostos or {}
+    if not _OUTRO_CONTROLE.search(texto):  # com outros códigos por perto, é fonte sem mapa de caracteres, e não hífen
+        texto = re.sub(f"(?<={_PALAVRA}){OPCIONAL_DO_WORD}(?={_PALAVRA})", HIFEN, texto)
+        texto = re.sub(rf"(?<={_PALAVRA}{{3}}){OPCIONAL_DO_WORD}(?=\d)", "-", texto)  # "COVID-19"
     texto = re.sub(f"({_PALAVRA}*[a-zà-ú])[{LARGURA_ZERO}]+(?=[A-ZÀ-Ú])", r"\1 ", texto)
     texto = re.sub(f"[{LARGURA_ZERO}]+", "", texto)
     texto = re.sub("(?m)[ \t]*[  ]+[ \t]*$|^[ \t]*[  ]+[ \t]*", "", texto)
