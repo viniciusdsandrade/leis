@@ -39,7 +39,7 @@ VI - entidade regulada: pessoa física, jurídica ou consórcio de empresas ao q
 
 VII – gestão de estoque regulatório: instrumento de exame periódico dos atos normativos de responsabilidade do órgão ou da entidade competente, com vistas a averiguar a pertinência de sua manutenção ou a necessidade de sua alteração ou revogação;
 
-VIII – modicidade tarifária: valor justo de tarifa, que assegure a saúde econômica e financeira das concessionárias, permissionárias e autorizadas, as quais possam obter recursos sufi cientes para cobrir seus custos de operação e manutenção, bem como remunerar o capital investido, com vista a manter a continuidade e a qualidade do serviço prestado;
+VIII – modicidade tarifária: valor justo de tarifa, que assegure a saúde econômica e financeira das concessionárias, permissionárias e autorizadas, as quais possam obter recursos suficientes para cobrir seus custos de operação e manutenção, bem como remunerar o capital investido, com vista a manter a continuidade e a qualidade do serviço prestado;
 
 IX – permissão de serviço público: a delegação de serviços públicos, a título precário e revogável, mediante licitação da prestação do serviço público, a pessoa física ou jurídica, que demonstre capacidade para o seu desempenho, por sua conta e risco, é formalizada por meio de um contrato de adesão, observados os termos da Lei Federal nº 8.987, de 1995 e suas alterações, bem como as demais normas regulamentares pertinentes instituídas pela ARSAL;
 
@@ -521,7 +521,7 @@ V – produto da venda de publicações, material técnico, inclusive para fins 
 
 VI – recursos provenientes de convênios, acordos ou contratos celebrados com entidades, organismos ou empresas, públicos ou privados, nacionais ou internacionais.
 
-**§ 1º** Em atendimento ao disposto no inciso II do caput deste artigo, o Estado de Alagoas reservará dotação orçamentária e recursos sufi cientes com vistas às despesas decorrentes desta Lei.
+**§ 1º** Em atendimento ao disposto no inciso II do caput deste artigo, o Estado de Alagoas reservará dotação orçamentária e recursos suficientes com vistas às despesas decorrentes desta Lei.
 
 **§ 2º** A realização das despesas explicitadas na Lei Orçamentária Anual não dependerá de autorização de quaisquer outros órgãos de administração direta ou indireta.
 

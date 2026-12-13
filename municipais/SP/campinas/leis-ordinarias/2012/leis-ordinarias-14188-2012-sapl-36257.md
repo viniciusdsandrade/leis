@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; UTORIA: VEREADOR LUIZ H
 fonte: "https://sapl.campinas.sp.leg.br/norma/36257"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36257/36257_texto_integral.pdf"
 sha256_fonte: "c9fde43cb9ded406178486d72e87db49c0653faf9b499e13c624b54bb655e8d9"
-sha256_texto: "d4f34b3ade1617efa67e4346946a8307c724f14fd1638e8183f2c3019b36c2c2"
+sha256_texto: "5bd3915ab72c0cda8dc5c8668bc419a4895d2de9139d40ab2be647fefe8a2ff6"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 a) contra e economia popular, a fé pública, a administração pública e o patrimônio público;
 
-b) contra o patrimônio privado, o sistema ﬁ nanceiro, o mercado de capitais e os previstos na lei que regula a falência;
+b) contra o patrimônio privado, o sistema financeiro, o mercado de capitais e os previstos na lei que regula a falência;
 
 c) contra o meio ambiente e a saúde pública;
 
@@ -37,7 +37,7 @@ e) de abuso de autoridade, nos casos em que houver condenação à perda do carg
 
 f) de lavagem ou ocultação de bens, direitos e valores;
 
-g) de tráﬁco de entorpecentes e drogas aﬁns, racismo, tortura, terrorismo e hediondos;
+g) de tráfico de entorpecentes e drogas afins, racismo, tortura, terrorismo e hediondos;
 
 h) de redução à condição análoga à de escravo;
 
@@ -49,7 +49,7 @@ k) os que forem condenados, em decisão transitada em julgado ou proferida por �
 
 l) os que forem condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou proferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe lesão ao patrimônio público e enriquecimento ilícito;
 
-m) os que forem excluídos do exercício da proﬁssão, por decisão sancionatória do órgão proﬁssional competente, em decorrência de infração ético-proﬁssional, salvo se o ato houver sido anulado ou suspenso pelo Poder Judiciário.
+m) os que forem excluídos do exercício da profissão, por decisão sancionatória do órgão profissional competente, em decorrência de infração ético-profissional, salvo se o ato houver sido anulado ou suspenso pelo Poder Judiciário.
 
 **Art. 2º** - Aplica-se o disposto no art. 1º aos cargos providos em comissão pertencentes à Câmara Municipal de Campinas.
 

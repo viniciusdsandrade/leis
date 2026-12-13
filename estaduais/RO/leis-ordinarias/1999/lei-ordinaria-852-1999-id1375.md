@@ -29,7 +29,7 @@ Faço saber que Assembléia Legislativa do Estado de Rondônia
 
 decretou, o Governador do Estado de Rondônia sancionou, e eu, Silvemani Santos, Pre sidente da Assembléia Legislativa, nos termos dos §§ 3o e 7o, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. Io - Fica instituída a obrigatoriedade do fornecimento de equi pamentos de segurança, pela Secretaria de Estado da Segurança Pública e Polícia Militar, aos integrantes das Polícias Civil e Militar quando em exercício de suas funções específi cas.
+Art. Io - Fica instituída a obrigatoriedade do fornecimento de equi pamentos de segurança, pela Secretaria de Estado da Segurança Pública e Polícia Militar, aos integrantes das Polícias Civil e Militar quando em exercício de suas funções específicas.
 
 **Art. 2o** - São considerados equipamentos de segurança para os fins desta lei armas de fogo. munições, algemas e coletes à prova de balas.
 
@@ -57,7 +57,7 @@ Faço saber que Assembléia Legislativa do Estado de Rondônia
 
 decretou, o Governador do Estado de Rondônia sancionou, e eu, Sifvemani Santos, Pre sidente da Assembléia Legislativa, nos termos dos §§ 3o e7o, do Art. 42 da Constituição Estadual, promulgo a seguinteLei:
 
-Art. Io- Fica instituída a obrigatoriedade do fornecimento de equi pamentos de segurança, pela Secretaria de Estado da Segurança Pública e Polícia Militar, aos integrantes das Polícias Civil e Militar quando em exercido de suas funções específi cas.
+Art. Io- Fica instituída a obrigatoriedade do fornecimento de equi pamentos de segurança, pela Secretaria de Estado da Segurança Pública e Polícia Militar, aos integrantes das Polícias Civil e Militar quando em exercido de suas funções específicas.
 
 **Art. 2o** - São considerados equipamentos de segurança para os fins desta lei armas defogo, munições, algemas e coletes à prova de balas.
 

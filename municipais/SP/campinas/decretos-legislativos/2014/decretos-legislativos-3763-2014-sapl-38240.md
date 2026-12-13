@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38240"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38240/38240_texto_integral.pdf"
 sha256_fonte: "06d8b35c68bbce99924704df42c892c6fa0796a08ddeb177161c0dc06be6f3d9"
-sha256_texto: "9d4f389983da92e7ec2770e9555febe23d2f557208476f22e40aa4976b4003dc"
+sha256_texto: "4367167ee8c140fe0fa6e952b7076cfac0e4f042821361ab5a4b0ea73f2a90da"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Honra ao Mérito ao Sindicato dos Despachantes Aduaneiros de São Paulo – SINDASP.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

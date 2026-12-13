@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/38494"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38494/38494_texto_integral.pdf"
 sha256_fonte: "814cff2bb54b1e0b9cca18059615c5303d4021f266ff0891b54a799aaca3e8ab"
-sha256_texto: "0cafdfeed71422133299f4edc840e0433004ff3abc89749d442cfc54a9b783c2"
+sha256_texto: "051aec7027d01ce2d0d4a44e527c2934323c970477f70ad37fceb3223acea25b"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** Se constatada a continuidade da atividade, será reaplicada multa constante no parágrafo anterior deste artigo e concomitante encaminhamento à Secretaria Municipal de Assuntos Jurídicos para que sejam adotadas as medidas judiciais cabíveis.
 
-**Art. 22** Serão consideradas infrações, qualquer inobservância ás normas desta Lei, fi cando o infrator sujeito às seguintes penalidades:
+**Art. 22** Serão consideradas infrações, qualquer inobservância ás normas desta Lei, ficando o infrator sujeito às seguintes penalidades:
 
 I - intimação para cumprimento da presente Lei ou para saneamento das irregularidades, no prazo não superior a 05 (cinco) dias úteis;
 

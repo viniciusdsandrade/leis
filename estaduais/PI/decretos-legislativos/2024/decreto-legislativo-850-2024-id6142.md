@@ -47,7 +47,7 @@ Senhor Francisco de Assis de Moraes Sousa (Mão Santa),
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo que, acolhendo proposição da Deputada Gracinha Mão Santa, a Assembleia Legislativa do Estado do Piauí aprovou com base na Resolução nº 386, de 14 de junho de 2006, atribuir-lhe a Medalha "Petrônio Portela”, materializada através do Decreto Legislativo nº 850, de 30 de abril de 2024, via original anexa, em razão dos relevantes serviços prestados à política, à defesa da democracia e ao povo piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

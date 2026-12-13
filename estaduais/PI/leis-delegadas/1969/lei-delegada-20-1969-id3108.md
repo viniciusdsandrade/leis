@@ -65,7 +65,7 @@ VIII- quadros demonstrativos da receita e plano de aplicação dos fun dos espec
 
 IX- quadro demonstrativo do programa anual de trabalho do Govérno, em térmos de realizações de obras e prestação de serviços;
 
-X- especificação dos programas especiais de trabalho custeados ' por dotações globais em têrmos de metas visadas decompostas em afirnativa do custo das 'obras a realizar e dos serviços a prestar, acompanhadas de justifi cação econômica, financeira, social e administrativa;
+X- especificação dos programas especiais de trabalho custeados ' por dotações globais em têrmos de metas visadas decompostas em afirnativa do custo das 'obras a realizar e dos serviços a prestar, acompanhadas de justificação econômica, financeira, social e administrativa;
 
 XI- o programa anual atualizado dos investimentos, inversões finan ceiras e transferências previstas no orçamento plurianual de despesas de ca- pital (quadro de recursos e aplicação de capital);
 
@@ -97,7 +97,7 @@ VIII- quadros demonstrativos da receita e plano de aplicação dos fun dos espec
 
 IX- quadro demonstrativo do programa anual de trabalho do Govêrno, em têrnos de realizações de obras e prestação de serviços;
 
-X- especificação dos programas especiais de trabalho custeados ' por dotações globais em têrmos de metas visadas decompostas em afirmativa do custo das obras a realizar e dos serviços a prestar, acompanhadas de justifi cação econômica, financeira, social e administrativa;
+X- especificação dos programas especiais de trabalho custeados ' por dotações globais em têrmos de metas visadas decompostas em afirmativa do custo das obras a realizar e dos serviços a prestar, acompanhadas de justificação econômica, financeira, social e administrativa;
 
 XI- o programa anual atualizado dos investimentos, inversões finan ceiras e transferencias previstas no orçamento plurianual de despesas de ca- pital ( uadro de recursos e aplicaçao de capital);
 

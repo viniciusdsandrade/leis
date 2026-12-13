@@ -47,7 +47,7 @@ i) - um cargo de Depositário Público Judicial. .:;8-
 
 Civ il
 
-Art. 2Q - O atua l Car tóri o de Reg istro ões defi nida s no ar inte grar á a nova Com arca , com as atri buiç ação Jud iciá ria do tigo 187, letr a "b", do Cód igo de Org aniz lion ato. Esta do, exc luíd a a com petê ncia de tabe
+Art. 2Q - O atua l Car tóri o de Reg istro ões definida s no ar inte grar á a nova Com arca , com as atri buiç ação Jud iciá ria do tigo 187, letr a "b", do Cód igo de Org aniz lion ato. Esta do, exc luíd a a com petê ncia de tabe
 
 data
 

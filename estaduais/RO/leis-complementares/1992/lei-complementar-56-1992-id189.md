@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 Lei Complementar n° 54, de 06 de janeiro de 1992, passa a vigorar com a seguinte redação: "Art. 20 - A Gratificação de Incenti vo ao Magistério é concedida aos Professores habilitados e leigos, Supervisores Escolares, Orientadores Escolares, Administradores Es colares, devidamente habilitados, que se encontrem em efetivo exer cício nas escolas da rede pública de ensino, e nas escolas confes sionais, comunitárias ou filantrópicas, sem fins lucrativos, nas se guintes funções:"
 
-**Art. 2°** - Esta Lei Complementar en tra em vigor na data de sua publicação, retroagindo seus efeitos fi nanceiros a partir de lo de março do corrente ano.
+**Art. 2°** - Esta Lei Complementar en tra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a partir de lo de março do corrente ano.
 
 **Art. 30** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1040 da República. donia, em junho de
 

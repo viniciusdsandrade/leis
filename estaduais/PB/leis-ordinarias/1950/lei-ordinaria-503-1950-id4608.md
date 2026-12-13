@@ -177,7 +177,7 @@ ESPECIFICAÇÃO DA DESFESA
 
 ESFECIFICAÇÃO DA DESPESA
 
-8) - Soc. União Operaria e Benefi cente Elisio de Souza, de J. Pessoa....•...•.. 1.200 9) - Soç. S. Vicente de Paulo, de 6.000 Joao Pessoa... 10) - Instituto de Proteção e AS sistencia a Infancia, de ￾J¿ Pessoa •.•• 36.000 ..... .. 11) - Associaçao dos Trabalhadores Sindicalizados, de Je Pessos 6.000 12) - As. P. de Cirurgião Dentis 3.000 tas, de Joao Pessoa. 13) - Cruz Vermelha Brasileira, Sec da Paraíba... ... •. 36-00oł 14) - Soc. Art. • Ope Mecânicos Liberais de Joao Pessoa. 2.400 15) - As, de Proteção e Assistên • 60.000 cia a Infancia de C. Grande. 16) - Asilo Deus E Caridade, de C. Grande... ••. 50.000 ... .. ..... 17) - Casa de Caridade Padre Ibia- 4.000 pina, de Areia... ... .0g 18) - Casa de Caridade Santa Fe, de 3.600 Arara••• 19) - Orfanato São José, de P. Iag 16.000 bot... 20) - Grêmio Artfético Cajazeiren- 6.000 21) - Cireulo operário de quarabi- 6.000 0 80 000 22) - CoA.8. Cẩnego Machado, de P. tos o.. 6.000 000 000 000 0008 25) - Soc. Beneficente S. Vicente 6.000 de Paulo, .de P. isagel...... 24) - U.B. Artista e Operarios, de 5.000 Patos• •••0 .... ••. ..... 25) - Circulo Operario Catolico, de Patos... 5.000 26) - SoBe Artistas e operários, de Pombal 6.000 ... 72.000 27) - Gyarda Noturna de J. Pessoa. 28) - Circ. Operario de Cajazeiras 6.000 29) - Circulo Operario Catolico, de Catole do Rocha... 6.000 ... • 30) - Soc.Beneficente Dr. Silva Ma riz, de souza... 6.000 31) - Soc. S. Vicente de Paulo, de 6.000 Bonito ... 32) - Soc. 8. Vicente de Paulo, de 6.000 Teixeira , S. Vicente de Paulo, de 55). - 800¢ 6.000 Sabirito Santo . 34) - 800. de 819. Pau 0o Saperand 6.000 35) - Soc. de S. Vicente de Paulo, de Soledade 3.000 36) - 8oc. de S. Vicente de Paulo, Antenor Navarro.. 10.000 37) - Soc. de S. Vicente de Paulo, 6.000 Bananeiras... 38) - Soc. de 8. Vicente de Paulo: ... de Santa Rita 10:000
+8) - Soc. União Operaria e Beneficente Elisio de Souza, de J. Pessoa....•...•.. 1.200 9) - Soç. S. Vicente de Paulo, de 6.000 Joao Pessoa... 10) - Instituto de Proteção e AS sistencia a Infancia, de ￾J¿ Pessoa •.•• 36.000 ..... .. 11) - Associaçao dos Trabalhadores Sindicalizados, de Je Pessos 6.000 12) - As. P. de Cirurgião Dentis 3.000 tas, de Joao Pessoa. 13) - Cruz Vermelha Brasileira, Sec da Paraíba... ... •. 36-00oł 14) - Soc. Art. • Ope Mecânicos Liberais de Joao Pessoa. 2.400 15) - As, de Proteção e Assistên • 60.000 cia a Infancia de C. Grande. 16) - Asilo Deus E Caridade, de C. Grande... ••. 50.000 ... .. ..... 17) - Casa de Caridade Padre Ibia- 4.000 pina, de Areia... ... .0g 18) - Casa de Caridade Santa Fe, de 3.600 Arara••• 19) - Orfanato São José, de P. Iag 16.000 bot... 20) - Grêmio Artfético Cajazeiren- 6.000 21) - Cireulo operário de quarabi- 6.000 0 80 000 22) - CoA.8. Cẩnego Machado, de P. tos o.. 6.000 000 000 000 0008 25) - Soc. Beneficente S. Vicente 6.000 de Paulo, .de P. isagel...... 24) - U.B. Artista e Operarios, de 5.000 Patos• •••0 .... ••. ..... 25) - Circulo Operario Catolico, de Patos... 5.000 26) - SoBe Artistas e operários, de Pombal 6.000 ... 72.000 27) - Gyarda Noturna de J. Pessoa. 28) - Circ. Operario de Cajazeiras 6.000 29) - Circulo Operario Catolico, de Catole do Rocha... 6.000 ... • 30) - Soc.Beneficente Dr. Silva Ma riz, de souza... 6.000 31) - Soc. S. Vicente de Paulo, de 6.000 Bonito ... 32) - Soc. 8. Vicente de Paulo, de 6.000 Teixeira , S. Vicente de Paulo, de 55). - 800¢ 6.000 Sabirito Santo . 34) - 800. de 819. Pau 0o Saperand 6.000 35) - Soc. de S. Vicente de Paulo, de Soledade 3.000 36) - 8oc. de S. Vicente de Paulo, Antenor Navarro.. 10.000 37) - Soc. de S. Vicente de Paulo, 6.000 Bananeiras... 38) - Soc. de 8. Vicente de Paulo: ... de Santa Rita 10:000
 
 ESFECIFICAÇÃO DA DESPESA
 
@@ -975,7 +975,7 @@ I - Datilografo ref. II • 6.600 16 - Gratificação por serviços ex- traordin
 
 ESPECIFICAÇÃO DA DESPESA
 
-35 - Livros e Impressos pela I. Ofi cial • • 25.00ął 35.00o 1.312.832 Soma 631. RECEBEDORIA DE JOÃO PESSOA I. Pessoal 8110
+35 - Livros e Impressos pela I. Oficial • • 25.00ął 35.00o 1.312.832 Soma 631. RECEBEDORIA DE JOÃO PESSOA I. Pessoal 8110
 
 OI - Vencimentos: 1 - Diretor padrão mom 42.00ęłŚ ] - talista dias 23.52ął 23.520ł 2 - Oficiais Administrativos clas 47.040ł 2 - Oficiais Administrativos cles 7 - Of1olais Administrativos clas 47.040 se '¡" . 147.84șîęśŚ
 
@@ -1061,7 +1061,7 @@ I - Procurador padrão "pn 48.000
 
 I - Escriturário classe "c" : 18.72฿
 
-I - Escriturario classe #F 16.32łął 83.040 8132 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio- 2.500 7.000 9.500 8133 3. MATI 30 - Artigos de expediente e esco- lares • • 1.500 35 - Livros e Impressos pal I. 'ofi cial 2.200 3.700 ...... 8134 4. DESPESAS DIVERSAS
+I - Escriturario classe #F 16.32łął 83.040 8132 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio- 2.500 7.000 9.500 8133 3. MATI 30 - Artigos de expediente e esco- lares • • 1.500 35 - Livros e Impressos pal I. 'oficial 2.200 3.700 ...... 8134 4. DESPESAS DIVERSAS
 
 ESFECIFICAÇÃO DA DESPESA
 

@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. 2" As informações de que trata o artigo anterior deverão estar também inseridas em todos os contratos finnados c boletas resultantes das operações de crédito.
 
-**Art. 3°** As placas ou cartazes de que trata o art. \ o, deverão ser afixados dentro das instituições financeiras e demais estabelecimentos quc operam com fi nanciamento, crédito, empréstimos e/ou outras operações em local visível ao público, para que possa ser lido à distância, ficando obrigadas as referidas instituições a confeccionarem a placa ou cartaz.
+**Art. 3°** As placas ou cartazes de que trata o art. \ o, deverão ser afixados dentro das instituições financeiras e demais estabelecimentos quc operam com financiamento, crédito, empréstimos e/ou outras operações em local visível ao público, para que possa ser lido à distância, ficando obrigadas as referidas instituições a confeccionarem a placa ou cartaz.
 
 **Art. 4°** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
 

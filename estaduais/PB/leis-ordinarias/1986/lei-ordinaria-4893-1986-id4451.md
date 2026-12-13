@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O terreno de que trata o artigo precedente , fica doado ao outorgado "Clube dos Engenheiros de Campina Grande", com objetivo específico de construção e implantação do seu Clube Social , para formar seu próprio patrimônio, com prestação de serviços adequa dos à Categoria Profissional de Engenheiros do Estado da Paraíba.
 
-**Art. 3º** - O terreno ora doado, com a transferência defi nitiva do domínio, uso e posse, efetivar-se-á mediante escritura públi ca e registro da doação, tornando-se nula de pleno direito, se o obje
+**Art. 3º** - O terreno ora doado, com a transferência definitiva do domínio, uso e posse, efetivar-se-á mediante escritura públi ca e registro da doação, tornando-se nula de pleno direito, se o obje
 
 PUBLIC RO D. CECIAL 106/12 / 1386 SECRETAKIA LO GOVERNO Poduo
 

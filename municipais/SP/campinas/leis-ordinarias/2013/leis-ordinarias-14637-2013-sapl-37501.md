@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARMO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37501"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37501/37501_texto_integral.pdf"
 sha256_fonte: "d45e278c51be60f15bb39252a189a679264bcd4c7bc19154a0771f235c544b08"
-sha256_texto: "941c0d7a7e4f15e3c97a3a2b76c6c4b2d48aa805d40519b9257e26f9497b83c2"
+sha256_texto: "60a842ba2970947d288a256ba3fb1b0fac3cd6b17e29f0f314778cf79aee5b23"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ INSTITUI NO CALENDÁRIO DO MUNICÍPIO DE CAMPINAS, O DIA DO FARMACÊUTICO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica instituído no Calendário Oﬁcial do Município de Campinas, o “Dia do Farmacêutico”, a ser comemorado anualmente no dia 20 de janeiro.
+Art. 1º- Fica instituído no Calendário Oficial do Município de Campinas, o “Dia do Farmacêutico”, a ser comemorado anualmente no dia 20 de janeiro.
 
 Art. 2º- As despesas com a execução da presente Lei correrão por conta de verbas próprias do orçamento.
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mercedes.pr.leg.br/norma/1476"
 fonte_texto: "https://sapl.mercedes.pr.leg.br/media/sapl/public/normajuridica/1993/1476/lei_organica_do_municipio.pdf"
 sha256_fonte: "d0f5af1d4a5ba1c1a76c010d1f94b7dd1956268ea23a5ca51939f9107d78b84b"
-sha256_texto: "611568c29055cbab3c0ae5d26d377f1af6fa556d9d5779062a2cf9769e716b3d"
+sha256_texto: "057bfcc87a0bd66f4682dbbeb8aca1b823a14562470f91f687e827c0010c21a5"
 baixado_em: "2026-10-15"
 ---
 
@@ -1840,7 +1840,7 @@ c) estímulos fiscais e financeiros;
 
 d) serviços de suporte informativo ou de mercado.
 
-Parágrafo Único. As microempresas e as empresas de pequeno porte, assim deﬁnidas em lei, receberão do Município tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simpliﬁcação de suas obrigações administrativas, tributárias e creditícias, por meio da lei. (Texto introduzido pela Emenda à LOM n.º 012/2013)
+Parágrafo Único. As microempresas e as empresas de pequeno porte, assim definidas em lei, receberão do Município tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simplificação de suas obrigações administrativas, tributárias e creditícias, por meio da lei. (Texto introduzido pela Emenda à LOM n.º 012/2013)
 
 **Art. 146** – É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delegação ao setor privado para esse fim.
 

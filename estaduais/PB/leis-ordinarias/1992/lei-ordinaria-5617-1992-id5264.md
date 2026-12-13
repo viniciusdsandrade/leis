@@ -215,7 +215,7 @@ a) determ inação do índice de refraç ão no soro cu- prico;
 
 b) determ inação do Índice criosc ópico .
 
-**Art. 32** - SÓ pode ser benef iciado o leite de ca- bra consid erado norma l, sendo proibi do o benefi ciame nto do leite que:
+**Art. 32** - SÓ pode ser benef iciado o leite de ca- bra consid erado norma l, sendo proibi do o beneficiame nto do leite que:
 
 a) proven ha de propri edade interd itadas ;
 
@@ -247,7 +247,7 @@ I - assistência técnica através dos órgãos of i- ciais;
 
 II - controle sistemático das doenças infecto-con tagiosas;
 
-III - apoio para credenciamento junto aos Órgãos fi nanciadores oficiais e privados para opera- ções de custeio e investimentos na exploração leiteira caprina (produção e beneficiamento) através de linha de crédito especial;
+III - apoio para credenciamento junto aos Órgãos financiadores oficiais e privados para opera- ções de custeio e investimentos na exploração leiteira caprina (produção e beneficiamento) através de linha de crédito especial;
 
 IV - comercialização do produto estimulada pelo Go verno do Estado;
 

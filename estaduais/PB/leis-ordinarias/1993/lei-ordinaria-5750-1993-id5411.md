@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - A representacão dos cargos comissionados classificados nos símbolos SE-2, SE-3 e SE-4 e dos dirigentes de Autarquias, Õrgãos de Regime Especial e Fundacões são as constan- tes do anexo a esta Lei.
 
-Parágrafo Onico - As remuneracões dos cargos de dirigentes em Empresas Públicas e Sociedades de Economia Mista, atendido o disposto no art. 173 da Constituicão Federal, serão fi xadas por proposta do Governador do Estado, através de seu repre- sentante, à respectiva Assembléia Geral ou Conselho, conforme o caso.
+Parágrafo Onico - As remuneracões dos cargos de dirigentes em Empresas Públicas e Sociedades de Economia Mista, atendido o disposto no art. 173 da Constituicão Federal, serão fixadas por proposta do Governador do Estado, através de seu repre- sentante, à respectiva Assembléia Geral ou Conselho, conforme o caso.
 
 Art. 2Q - Os vencimentos dos cargos em comissão re feridos nesta Lei deverão ser ajustados ao limite estabelecido na
 

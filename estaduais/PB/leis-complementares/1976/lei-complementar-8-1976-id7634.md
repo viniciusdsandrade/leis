@@ -93,7 +93,7 @@ III - outros, cujo provimento, em virtude de lei, dependa da confiança pessoal.
 
 **Art. 15** - Compete à autoridade a que ficar subor dínado o funcionário designado para a função gratificada, dar-lhe exercício imediato, no prazo maximo de trinta (30) dias, indepen dentemente de posse.
 
-**Art. 16** - I vedado o exercício de função gratifi cada por funcionário aposentado. T 1 TU L O III Do Provimento CAPITULO I Disposições Preliminares
+**Art. 16** - I vedado o exercício de função gratificada por funcionário aposentado. T 1 TU L O III Do Provimento CAPITULO I Disposições Preliminares
 
 **Art. 17** - Os cargos públicos serão providos por:
 
@@ -149,7 +149,7 @@ III - em comissão, quando se tratar de cargo que, em virtude de lei, assim deva
 
 **Art. 28** - Posse é o ato que completa a inves- tidura em cargo público.
 
-Parágrafo Único - Não haverá posse nos casos de promoção, acesso, reintegração e designação para função gratifi cada.
+Parágrafo Único - Não haverá posse nos casos de promoção, acesso, reintegração e designação para função gratificada.
 
 **Art. 29** - são requisitos para a posse:
 
@@ -1259,7 +1259,7 @@ X - falta relacionada no artigo 211, quando natureza grave, a juízo da autorida
 
 **§ 1º** - Considera-se abandono de cargo a ausência ao serviço, sem justa causa, por trinta (30) dias consecutivos;
 
-**§ 2º** - Será ainda demitido o funcionário que, du rante o período de doze (12) meses, faltar ao serviço, injustifi cadamente, por sessenta (60) dias intercalados.
+**§ 2º** - Será ainda demitido o funcionário que, du rante o período de doze (12) meses, faltar ao serviço, injustificadamente, por sessenta (60) dias intercalados.
 
 **§ 3º** - Ausência ao serviço com justa causa, será considerada não somente aquela autorizada na forma da legislação vigente, como a que assim for entendida, após a devida comprova- ção em inquérito administrativo.
 

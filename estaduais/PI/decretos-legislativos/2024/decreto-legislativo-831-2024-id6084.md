@@ -51,7 +51,7 @@ Senhor Mário Lúcio Pereira,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Dr. Marcus Vinicius Kalume, o Plenário deste Poder Legislativo decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do seu Regimento Interno, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 831, de 09 de abril de 2024, desta Casa Legislativa, via original anexa, pelos relevantes serviços prestados ao povo piauiense junto à área do agronegócio e empreedorismo.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

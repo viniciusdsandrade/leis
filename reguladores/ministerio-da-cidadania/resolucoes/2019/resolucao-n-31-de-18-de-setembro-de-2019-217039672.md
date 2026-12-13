@@ -45,7 +45,7 @@ II - propor a normatização de ações e regulamentação de prestação das of
 
 III - propor a normatização da representação da sociedade civil e do governo nos Conselhos de Assistência Social;
 
-IV - acompanhar, monitorar e subsidiar a ﬁscalização do processo de certiﬁcação de entidades beneficentes de assistência social no âmbito do Ministério da Cidadania - MC;
+IV - acompanhar, monitorar e subsidiar a fiscalização do processo de certificação de entidades beneficentes de assistência social no âmbito do Ministério da Cidadania - MC;
 
 V - monitorar o desenvolvimento do sistema de registro de informações das entidades e organizações de assistência social, bem como das ofertas, dos serviços, dos programas, dos projetos e dos benefícios no âmbito do Sistema Único de Assistência Social - SUAS; e
 
@@ -53,7 +53,7 @@ VI - subsidiar as instâncias de controle social da assistência social sobre o 
 
 **Art. 4º** A Comissão de Normas da Assistência Social é paritária e composta por 12 (doze) Conselheiros, dentre titulares e suplentes do CNAS.
 
-**Parágrafo único.** A composição será paritária e deﬁnida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
+**Parágrafo único.** A composição será paritária e definida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
 
 **Art. 5º** As reuniões da Comissão de Normas da Assistência Social serão convocadas pelo CNAS e serão realizadas de forma presencial e mensal, conforme calendário aprovado pelo CNAS.
 
@@ -67,7 +67,7 @@ VI - subsidiar as instâncias de controle social da assistência social sobre o 
 
 **Art. 8º** A Comissão instalar-se-á e discutirá as matérias que lhe forem pertinentes, com a presença da maioria absoluta de seus membros.
 
-**§1°** O Conselheiro, quando convocado, deverá conﬁrmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para a referida reunião.
+**§1°** O Conselheiro, quando convocado, deverá confirmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para a referida reunião.
 
 **§2°** Não havendo quórum na forma do caput no prazo estipulado no §1º, a Secretaria Executiva, com a anuência do respectivo Coordenador, cancelará a reunião.
 

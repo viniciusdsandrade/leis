@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/37307"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37307/37307_texto_integral.pdf"
 sha256_fonte: "d55c2a72bfbdf200d31bcf60594db0094c55d5d6d89e3076839a6622383e42f9"
-sha256_texto: "0f53538fc3be1430b9a324aaf4e7eb288fce101f3e0fb070e41dd9397d8f915c"
+sha256_texto: "83ff5e12b24e698116a92da40c36e491cf5f452628ec6ea98feadc0a46205b33"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica o Poder Executivo autorizado a conceder ao empregado e ao servidor público municipal, prêmio por participação em Campanhas Nacionais de Vacinação, no valor correspondente a R$ 180,00 (cento e oitenta reais).
 
-**§ 1º** Ao servidor e ao empregado público que participar de campanha de combate a endemia ou epidemia ﬁca assegurado o pagamento de prêmio no valor de R$ 48,90 (quarenta e oito reais e noventa centavos) por dia de participação.
+**§ 1º** Ao servidor e ao empregado público que participar de campanha de combate a endemia ou epidemia fica assegurado o pagamento de prêmio no valor de R$ 48,90 (quarenta e oito reais e noventa centavos) por dia de participação.
 
 **§ 2º** A escala de servidores e empregados será feita pela Secretaria Municipal de Saúde, podendo ser estendida a servidores das demais secretarias e outros órgãos das Administrações Direta e Indireta, convocados pelo Executivo, ou que voluntariamente se ofereçam para participar da campanha.
 

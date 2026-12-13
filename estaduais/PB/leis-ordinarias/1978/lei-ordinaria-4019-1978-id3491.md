@@ -51,7 +51,7 @@ h) por outros bens por ela adquiridos;
 
 Parágrafo Único - Os bens, rendas e serviços da Fundação"Epitácio Pessoa"são isentos de tributos estaduais.
 
-**Art. 49-A** Fundação Epitacio Pessoa tem por fi nalidade:
+**Art. 49-A** Fundação Epitacio Pessoa tem por finalidade:
 
 a) congregar e coordenar Juízes e Promoto- res, visando a uma unidade de ação no sentido da solução dos problemas comuns;
 

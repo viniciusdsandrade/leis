@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38268"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38268/38268_texto_integral.pdf"
 sha256_fonte: "242494d8967ab50362c23a096062df5ffb8c7f8072dbad173b0e48a0e12f3e97"
-sha256_texto: "7dc3c0aeb0d2dde03d1ee9e47b9fe5d014ecf9a8eac4bde304416b2eb6e1897e"
+sha256_texto: "9f58b631634deb07cd54be098b2a696fb84d4e258ba6626fde8ecfa1c738fa39"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DENOMINA PRAÇA MARIA CONCEIÇÃO ARRUDA TOLEDO UMA PRAÇA PÚBLICA DO MUNICÍPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica denominada PRAÇA MARIA CONCEIÇÃO ARRUDA TOLEDO , a Praça 102, com área de 5.252,69 m² (Qt. 9.600; Código Cartográfi co 3244.5196.0001), pertencente ao loteamento ALPHAVILLE CAMPINAS, localizada entre a Avenida Jorge Rafful Kanawaty (Av. 01 - pista 2), Avenida Alaor Faria de Barros (Av. 05 – pistas 1 e 2) e Rua 85, no mesmo loteamento.
+**Art. 1º** - Fica denominada PRAÇA MARIA CONCEIÇÃO ARRUDA TOLEDO , a Praça 102, com área de 5.252,69 m² (Qt. 9.600; Código Cartográfico 3244.5196.0001), pertencente ao loteamento ALPHAVILLE CAMPINAS, localizada entre a Avenida Jorge Rafful Kanawaty (Av. 01 - pista 2), Avenida Alaor Faria de Barros (Av. 05 – pistas 1 e 2) e Rua 85, no mesmo loteamento.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

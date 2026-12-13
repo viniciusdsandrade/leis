@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; RETIFICACAO PUBLICADA N
 fonte: "https://sapl.campinas.sp.leg.br/norma/45040"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45040/45040_texto_integral.pdf"
 sha256_fonte: "68f7609e2445a475881db8d39b605ce5adeb15dd401591a68c13e61289135bb0"
-sha256_texto: "c1b007189c9d98b025dba25250c571bd84624e3184d5ad61223f8dfcd175dbfd"
+sha256_texto: "718f507d5934ba11d1cfe2d522a38c81f2ed5b3cc30b82e2c6fdc6e471dbb947"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,7 +71,7 @@ VI - excepcionalmente, desde que não haja professores substitutos, os titulares
 
 **Art. 2º** Fica acrescido o Anexo VII à Lei nº 12.988, de 28 de junho de 2007, com a seguinte redação:
 
-\*\* O Trabalho Docente entre Pares (TDEP) do Professor de Educação Profissional e Professor Substituto de Educação Profi ssional compreende as reuniões entre os docentes do mesmo curso/área/eixo/disciplina para planejamento e organização do trabalho pedagógico. “
+\*\* O Trabalho Docente entre Pares (TDEP) do Professor de Educação Profissional e Professor Substituto de Educação Profissional compreende as reuniões entre os docentes do mesmo curso/área/eixo/disciplina para planejamento e organização do trabalho pedagógico. “
 
 **Art. 3º** A Lei nº 12.988, de 28 de junho de 2007, deverá ser republicada em até sessenta dias, de forma consolidada, de acordo com as alterações promovidas por esta Lei Complementar.
 

@@ -57,7 +57,7 @@ d) assistência psicossocial: garantir o acesso das famílias em situação de v
 
 e) parcerias com organizações da sociedade civil: estabelecer parcerias com organizações da sociedade civil, como instituições de caridade e entidades assistenciais, para ampliar a oferta de serviços e recursos destinados ao apoio às famílias em situação de vulnerabilidade, possibilitando uma abordagem integrada e abrangente.
 
-III – para a diretriz de incentivo à parentalidade responsável, que terá como objetivo promover a parentalidade responsável, estimulando a participação ativa dos pais no cuidado, na educação e na formação dos fi lhos, e ao mesmo tempo oferecer suporte, informações e recursos adequados, visando fortalecer os laços familiares e proporcionar um ambiente propício para o desenvolvimento saudável e equilibrado das crianças e dos adolescentes:
+III – para a diretriz de incentivo à parentalidade responsável, que terá como objetivo promover a parentalidade responsável, estimulando a participação ativa dos pais no cuidado, na educação e na formação dos filhos, e ao mesmo tempo oferecer suporte, informações e recursos adequados, visando fortalecer os laços familiares e proporcionar um ambiente propício para o desenvolvimento saudável e equilibrado das crianças e dos adolescentes:
 
 a) campanhas de conscientização: realizar campanhas de conscientização sobre a importância da parentalidade responsável, abordando temas como planejamento familiar, cuidados com a saúde física e emocional dos filhos, educação afetiva e práticas de disciplina positiva;
 
@@ -71,7 +71,7 @@ e) incentivo à participação dos pais na educação: estimular a participaçã
 
 IV – para a diretriz de promoção dos princípios cristãos, que terá como objetivo promover a vivência e a disseminação dos princípios cristãos, buscando valorizar a ética, a solidariedade e a justiça social, de modo a contribuir para a construção de uma sociedade mais humana, fraterna e baseada em valores positivos:
 
-a) realização de eventos inter-religiosos: promover eventos inter-religiosos que estimulem o diálogo, a troca de experiências e a compreensão entre as diferentes religiões, buscando ressaltar os valores e princípios cristãos como base para a convivência pacífi ca e o respeito mútuo;
+a) realização de eventos inter-religiosos: promover eventos inter-religiosos que estimulem o diálogo, a troca de experiências e a compreensão entre as diferentes religiões, buscando ressaltar os valores e princípios cristãos como base para a convivência pacífica e o respeito mútuo;
 
 b) programas de solidariedade e ação social: estabelecer programas de solidariedade e ação social em parceria com instituições religiosas, visando atender às necessidades da comunidade e promover a prática dos princípios cristãos de amor ao próximo, justiça social e cuidado com os mais vulneráveis;
 

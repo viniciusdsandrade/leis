@@ -41,7 +41,7 @@ Art . 12 - Todos os proprietários de equinos e muares domiciliados no
 Município de Tamandaré deverão efetuar cadastro perante a Secretaria
 de Agricultura.
 Parágrafo Primeiro - no ato do cadastramento, os animais serão
-devidamente identifi cados com um número de registro e característ
+devidamente identificados com um número de registro e característ
 icasdo animal, seus proprietários serão devidamente orientados quanto
 ao cadastro.
 Parágrafo Segundo - o proprietário do animal receberá um cartão de

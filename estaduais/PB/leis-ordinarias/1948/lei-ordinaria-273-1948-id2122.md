@@ -23,7 +23,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 18** - Fica o Poder Executivo autorizado a in cluir no plano de obras do atual exercício a construção de um prédio destinado ao Grupo Escolar do bairro do Prado, da cida- de de Patos•
 
-Parágrafo Único - O prédio mencionado sera edifi cado em terreno a ser doado pela Prefeitura Municipal de Patoso
+Parágrafo Único - O prédio mencionado sera edificado em terreno a ser doado pela Prefeitura Municipal de Patoso
 
 **Art. 28** - Para ocorrer à despesa decorrente da referida construção, concede-se ao Govêrno do Estado a autori- zação para abrir, no presente exercício, o crédito especial de @$ 200.000,00 ( Duzentos m11 cruzeiros ).
 

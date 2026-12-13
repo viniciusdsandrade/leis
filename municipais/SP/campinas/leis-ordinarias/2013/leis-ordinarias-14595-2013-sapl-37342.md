@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37342"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37342/37342_texto_integral.pdf"
 sha256_fonte: "9d02167a6b90d4bf3658ddc99db6299aacf7da86eaffe3c5e2757e59e3bfb995"
-sha256_texto: "705fdaf9d8ba1aae3ab87d884f271315cb4004a2e13495645917e7be13fefc1d"
+sha256_texto: "5d4f65ac5ba2627f9bbfcf57cc8c29dc4d70c35d88352ba73b474e92679ed8cd"
 baixado_em: "2026-10-21"
 ---
 
@@ -41,7 +41,7 @@ IV - de outubro a dezembro de cada exercício.
 
 § 4º- A importância referente à Parcela de Desempenho Fazendário - PDF será paga ao Agente Auxiliar de Arrecadação nos termos do disposto no “caput” do art. 3º (NR)”.
 
-Art. 2º- Esta lei entra em vigor na data de sua publicação, com efeitos retroativos a 1º de janeiro de 2013, inclusive, para ﬁns de pagamento da importância referente à Parcela de Desempenho Fazendário - PDF relativa ao trimestre de outubro a dezembro de 2012.
+Art. 2º- Esta lei entra em vigor na data de sua publicação, com efeitos retroativos a 1º de janeiro de 2013, inclusive, para fins de pagamento da importância referente à Parcela de Desempenho Fazendário - PDF relativa ao trimestre de outubro a dezembro de 2012.
 
 Art. 3º- Ficam revogadas as disposições em contrário.
 

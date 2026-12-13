@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o P
 
 "Art. 63-D. .........................................................
 
-**Parágrafo único.** Findo o prazo ﬁxado neste artigo e, havendo mais de um candidato à remoção, será removido o mais antigo na categoria e, ocorrendo empate, sucessivamente, o mais antigo na carreira, o mais idoso e o mais bem classiﬁcado no concurso para ingresso na Defensoria Pública." (NR)
+**Parágrafo único.** Findo o prazo fixado neste artigo e, havendo mais de um candidato à remoção, será removido o mais antigo na categoria e, ocorrendo empate, sucessivamente, o mais antigo na carreira, o mais idoso e o mais bem classificado no concurso para ingresso na Defensoria Pública." (NR)
 
 **Art. 2º** O art. 98, da Lei Complementar nº 59, de 2005, passa a vigorar com as seguintes alterações:
 

@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.100, de 07 de maio de 2010
 
-Certifico. para os devidos fi m;, '-l ·'·' U=I foi public3da no DOE, ne~la D
+Certifico. para os devidos fim;, '-l ·'·' U=I foi public3da no DOE, ne~la D
 
 . '. , <1"""';. 'i •. ~ ..,..<!:' O rM!:: ffd(?' U Gcrénc:a Execuliva de P.egisi.r, I~e A l eg, sla~a.CD.sa. Civil do GOVõi'nZ
 

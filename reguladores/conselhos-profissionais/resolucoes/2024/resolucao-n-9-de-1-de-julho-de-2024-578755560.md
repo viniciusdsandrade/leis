@@ -193,7 +193,7 @@ DISPOSIÇÕES GERAIS
 
 **Art. 27** - A liberação de auxilio representação, jetons, Diárias e passagens fica condicionada à regularização de pendências anteriores, atendendo aos dispositivos contidos nesta Resolução.
 
-Parágrafo Único - É de inteira responsabilidade da autoridade que autorizar a concessão destas verbas indenizatórias, na hipótese de ﬂexibilização ao disposto no caput deste artigo.
+Parágrafo Único - É de inteira responsabilidade da autoridade que autorizar a concessão destas verbas indenizatórias, na hipótese de flexibilização ao disposto no caput deste artigo.
 
 **Art. 28** - Devem ser restituídas pelo beneficiário, no prazo de 5 (cinco) dias contados da data do encerramento do deslocamento, as diárias nacionais ou internacionais recebidas em excesso.
 

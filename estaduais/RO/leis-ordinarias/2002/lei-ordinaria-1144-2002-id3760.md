@@ -99,7 +99,7 @@ IX - promover o desenvolvimento sustentável.
 
 **Art. 5o** O SEUC/RO será regido por diretrizes que:
 
-I - assegurem que no conjunto de unidades de conservação, estejam representadas amostras signifi cativas e ecologicamente viáveis de diferentes populações, habitais e ecossistemas do território estadual e das águas jurisdicionais, salvaguardando o patrimônio biológico existente;
+I - assegurem que no conjunto de unidades de conservação, estejam representadas amostras significativas e ecologicamente viáveis de diferentes populações, habitais e ecossistemas do território estadual e das águas jurisdicionais, salvaguardando o patrimônio biológico existente;
 
 II - assegurem a integridade física das unidades de conservação;
 
@@ -293,7 +293,7 @@ II - a visitação pública com fins turísticos, recreativos e educacionais.
 
 **Art. 21.** As unidades de conservação estaduais são criadas por ato do Poder Público, obedecidas as prescrições desta Lei.
 
-§ Io A criação de uma unidade de conservação deve ser precedida de estudos técnicos, que justifi quem sua implantação e consulta pública, que permitam identificar a localização, a dimensão e os limites mais adequados para a unidade, conforme se dispuser em regulamento.
+§ Io A criação de uma unidade de conservação deve ser precedida de estudos técnicos, que justifiquem sua implantação e consulta pública, que permitam identificar a localização, a dimensão e os limites mais adequados para a unidade, conforme se dispuser em regulamento.
 
 § 2o No processo de consulta pública que trata o § Io, o Poder Público é obrigado a fornecer infor mações adequadas e inteligíveis à população local e outras partes interessadas.
 
@@ -459,7 +459,7 @@ capítulo vn DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
 **Art. 46.** A pessoa jurídica, de/naturezà pública ou privada, responsável pelo abastecimento de água ou que exerça qualquer outra atividade comercial e/ou industrial, utilizando-se de recursos hídricos, bene-
 
-fíciário da proteção proporcionada às unidades de conservação, de qualquer espécie, deve contribuir fi nanceiramente para a implementação, administração e proteção da própria unidade a que se acha subme tido em razão de sua localização, em conformidade com as disposições contidas na Lei Complementar n° 255, de 25 de janeiro de 2002 e demais legislações específicas.
+fíciário da proteção proporcionada às unidades de conservação, de qualquer espécie, deve contribuir financeiramente para a implementação, administração e proteção da própria unidade a que se acha subme tido em razão de sua localização, em conformidade com as disposições contidas na Lei Complementar n° 255, de 25 de janeiro de 2002 e demais legislações específicas.
 
 **Art. 47.** A instalação de redes de abastecimento de água, esgoto, energia e infra-estrutura urbana em geral, em unidades de conservação onde estes equipamentos são admitidos, depende de prévia aprovação do órgão responsável por sua administração, sem prejuízo da necessidade de elaboração de estudos de impacto ambiental e outras exigências legais.
 

@@ -81,7 +81,7 @@ d) o Escrivão, o Escrevente e o Oficial de Justiça por militar de isual cradua
 
 **Art. 15** - Se os acusados forem Oficiais e Praças, responderão todos perante o Conselho Especial em virtude da cone- xão da causa.
 
-**Art. 16** - No caso de falta ou insuficiência de Ofi ciais nos aquartelamentos da Capital serão sorteados os que servi rem nas Unidades mais próximas da séde, os quais ficarão à dispo- sição do Auditor pelo tempo necessário ao julgamento do processo.
+**Art. 16** - No caso de falta ou insuficiência de Oficiais nos aquartelamentos da Capital serão sorteados os que servi rem nas Unidades mais próximas da séde, os quais ficarão à dispo- sição do Auditor pelo tempo necessário ao julgamento do processo.
 
 **Art. 17** - Quando, sem o justificar, faltar à ses- são o Oficial Juiz do Conselho, perderá a gratificação instituída no art. 13, mediante comunicação do Auditor ao Comandante da Polí cia Militar. No caso de reincidência, ser-lhe-a ainda aplicada punição disciplinar prevista no Regulamento Militar.
 

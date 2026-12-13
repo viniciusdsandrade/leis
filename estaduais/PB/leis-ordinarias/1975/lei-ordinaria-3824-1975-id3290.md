@@ -71,7 +71,7 @@ XIII - Auxílios e subvenções internacionais.
 
 **Art. 5º** - A EMATER-PB reger-se-á por esta Lei, pe- los Estatutos a serem aprovados por decreto do Poder Executivo e, subsidiariamente, pelas normas de direito aplicáveis.
 
-Parágrafo Único - Dos Estatutos de que trata este artigo constarão, além dos objetivos, do capital e dos recursos fi nanceiros, na forma do disposto nesta lei, a composição da adminis tração e do órgão de fiscalização da EMATER-PB, as respectivas a- tribuições, as competências de seus dirigentes e demais condições legais pertinentes.
+Parágrafo Único - Dos Estatutos de que trata este artigo constarão, além dos objetivos, do capital e dos recursos financeiros, na forma do disposto nesta lei, a composição da adminis tração e do órgão de fiscalização da EMATER-PB, as respectivas a- tribuições, as competências de seus dirigentes e demais condições legais pertinentes.
 
 **Art. 6°** - O Poder Executivo expedira os Estatutos da EMATER-PB no prazo de 30 (trinta) dias, a partir da publicação desta Lei.
 

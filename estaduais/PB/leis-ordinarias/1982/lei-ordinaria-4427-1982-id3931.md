@@ -763,7 +763,7 @@ VII - Lavrar auto de infração para início do proces so administrativo. Parág
 
 LEI N° 4.427, de 14 de setembro de 1982 legalmente habilitado, cuja presença será obrigatória durante todo o horário de funcionamento do estabelecimento, devendo possuir ins talações e equipamentos adequados.
 
-**Art. 148** - Para controle, escrituração e guarda de entorpecentes e de substâncias que produzam dependência física ou psíquica as farmácias e as drogarias deverão possuir, também, co fres e/ou armários que ofereçam segurança, com chave, livros ou fi chas para escrituração do movimento, de entrada e saída, e estoque daqueles produtos, conforme modelos aprovados pelo órgão federal competente.
+**Art. 148** - Para controle, escrituração e guarda de entorpecentes e de substâncias que produzam dependência física ou psíquica as farmácias e as drogarias deverão possuir, também, co fres e/ou armários que ofereçam segurança, com chave, livros ou fichas para escrituração do movimento, de entrada e saída, e estoque daqueles produtos, conforme modelos aprovados pelo órgão federal competente.
 
 **Art. 149** - Sera obrigatória a existência nas far- mácias e drogarias de um exemplar, atualizado, da Farmacopéia Bra- sileira.
 
@@ -1217,7 +1217,7 @@ LEI N° 4.427, de de 1982
 
 **Art. 234** - O auto de infração será lavrado na sede da repartição competente ou no local em que for verificada a infra ção, pela autoridade sanitária que a houver constatado, devendo con ter:
 
-I - Nome do infrator, seu domicílio e residência bem como os demais elementos necessários à sua qualificação e identifi cação civil.
+I - Nome do infrator, seu domicílio e residência bem como os demais elementos necessários à sua qualificação e identificação civil.
 
 II - Local, data e hora da lavratura onde a infração foi verificada.
 

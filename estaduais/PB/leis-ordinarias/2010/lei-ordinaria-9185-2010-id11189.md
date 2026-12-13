@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.185, de 09 de julho de 2010
 
-Certifi co. püra os devidos fms. , qUt" t~st
+Certifico. püra os devidos fms. , qUt" t~st
 
 LEI foi publica0'" 110 DOE, nesta Dal"
 

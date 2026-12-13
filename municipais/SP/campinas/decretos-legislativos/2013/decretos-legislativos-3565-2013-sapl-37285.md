@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARMO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37285"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37285/37285_texto_integral.pdf"
 sha256_fonte: "72020006379cda2e2e694141387af50ce775c6b5b916e591fbfc7a3882a714be"
-sha256_texto: "8b716f9aa18eac1c92542f7d5775f7599a3cdc00ffbfc4722be4d06bbc3de3da"
+sha256_texto: "572ddec5d22426c6d468ad7dff97f7e70c7e529388920a7d28b44774dc0a6782"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Literário 'José Paranhos de Siqueira' a Romilda Aparecida Cazissi Baldin, pelos relevantes serviços prestados no campo da literatura no Município de Campinas.
 
-**Art. 2º** À homenageada será entregue diploma conforme especiﬁcações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

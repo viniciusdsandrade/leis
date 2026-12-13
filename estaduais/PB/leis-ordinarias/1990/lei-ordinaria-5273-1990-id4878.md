@@ -33,7 +33,7 @@ JIF.JCA I/. ) ;). OFICIAL DF::.: .).,TA 1-\_t?r r ,(/b\_ \_\_\_ j 19"'° QAJIINJ
 
 t•l11Jo Ja '/Jtr•lb11 Assembldia eeg1slalioa Casa de .fp;/dcio Pessoa
 
-**Art. 22** - A isenç ão de que trata o artig o anter ior e exten siva aos moto ristas profi ssion ais de trans porte s indiv iduai s de passa geiro s (Taxi ) que, na data da publi cação desta lei, exerç am comp rovad amen te, ativi dade em veicu lo de terce iros, desde que a aquis ição se desti ne ~quela final idade e que o inter essad o obten ha a autor izaçã o do poder conce dente .
+**Art. 22** - A isenç ão de que trata o artig o anter ior e exten siva aos moto ristas profission ais de trans porte s indiv iduai s de passa geiro s (Taxi ) que, na data da publi cação desta lei, exerç am comp rovad amen te, ativi dade em veicu lo de terce iros, desde que a aquis ição se desti ne ~quela final idade e que o inter essad o obten ha a autor izaçã o do poder conce dente .
 
 **Art. 32** - Ficam igual ment e isent os do ICMS, os veicu los autom otore s que se desti narem ao uso exclu sivo de parap légic os ou de pesso as porta doras de defei tos fÍsic os que as impo ssibi litem r de utili zar os veicu los comu ns, desde que tenha m renda mens al nao - supe rior ao valor de três mil BÔnus do Tesou ro Nacio nal = BTN - ou suced âneo.
 

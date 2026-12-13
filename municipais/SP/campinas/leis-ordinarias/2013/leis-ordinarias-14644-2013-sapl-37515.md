@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37515"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37515/37515_texto_integral.pdf"
 sha256_fonte: "f8cf3402b4a3ccef85927ad482e19731f6251d4a26511b8d254216a944a32bb3"
-sha256_texto: "95d6e0ddb87c8597d6fc9e33e789fb5977933386e6923f2a398598a31b64a61e"
+sha256_texto: "ecc952f529c09b13eac7ec9e7eb0dfcc7ee5ae74222a786473cad3a0e546ddee"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica acrescida ao Anexo da Lei nº 13.971, de 22 de dezembro de 2010, a Unidade Gestora nº 237100 - Fundo de Recuperação, Manutenção e Preservação do Meio Ambiente - PROAMB, contendo 1 (um) Programa e 3 (três) Ações.
 
-**Art. 2º** - O Programa e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** - O Programa e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 

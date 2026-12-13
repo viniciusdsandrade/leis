@@ -1621,7 +1621,7 @@ Demonstrativo 7 ESTIMATIVA E COMPENSAÇÃO DA RENÚNCIA DE RECEITA
 
 § 2°, inciso V, do art. 4° da Lei de Responsabilidade Fiscal - LRF
 
-De acordo com o artigo 14º, § 1º, da LRF, a renúncia de receita compreende anistia, remissão, subsídio, crédito presumido e outros benefícios que correspondam a tratamento diferenciado. Esse instituto implica em cálculo na redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado com a ﬁnalidade de demonstrar aos setores econômicos capacidade de incentivo à atividade da iniciativa privada. A Tabela a seguir apresenta os benefícios concedidos no último ano (2022), assim como os valores projetados até 2026, conforme segue abaixo:
+De acordo com o artigo 14º, § 1º, da LRF, a renúncia de receita compreende anistia, remissão, subsídio, crédito presumido e outros benefícios que correspondam a tratamento diferenciado. Esse instituto implica em cálculo na redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado com a finalidade de demonstrar aos setores econômicos capacidade de incentivo à atividade da iniciativa privada. A Tabela a seguir apresenta os benefícios concedidos no último ano (2022), assim como os valores projetados até 2026, conforme segue abaixo:
 
 AMF - Demonstrativo 7 (LRF, art. 4°, § 2°, inciso V) R$ 1,00
 

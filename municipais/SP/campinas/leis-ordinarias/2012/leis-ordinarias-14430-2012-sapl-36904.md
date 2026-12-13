@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36904"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36904/36904_texto_integral.pdf"
 sha256_fonte: "1aa7e9ec22f0c6bead05f297a7661555e286c55a8f3a4185ee1b0ae5e5adc5d2"
-sha256_texto: "5f3fdb888aeca633b3184204e7be4b74aaa200e7a96d407deaa11ea2dadef9eb"
+sha256_texto: "5601d03bdd53da7d68c13c09d68d232f06b9b0e3c65a21468af3639e3c4b1236"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** Os prêmios deverão ser, preferencialmente, livros ou material escolar.
 
-**Art. 3º** Os melhores trabalhos poderão ser publicados no Diário Oﬁcial, a critério do Poder Executivo.
+**Art. 3º** Os melhores trabalhos poderão ser publicados no Diário Oficial, a critério do Poder Executivo.
 
 **Art. 4º** As despesas decorrentes da presente Lei correrão por conta de verbas próprias, consignadas em orçamento e suplementadas se necessário.
 

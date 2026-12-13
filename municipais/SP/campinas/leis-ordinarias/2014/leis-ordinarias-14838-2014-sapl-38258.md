@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/38258"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38258/38258_texto_integral.pdf"
 sha256_fonte: "9335d2430ccab536c9cd4a93e1ec3bfe98c6159588402085dd4460a6c7c208eb"
-sha256_texto: "503e8ece95897bccdc2c5ce005fe2b0bd0f28a01d2cd393ae0a3984d171b8f34"
+sha256_texto: "9942e338e645ea04b7bb5a91d545d2b546d608b07a67ef779e04c41ccf7d1704"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DENOMINA PRAÇA BELIZARIO PEREIRA DE SOUZA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica denominada PRAÇA BELIZARIO PEREIRA DE SOUZA, a Praça 01, com área de 7.016,83m² (Qt. 1862; Código Cartográfi co 3431.1461.0724), pertencente ao loteamento RESIDENCIAL PARQUE DA FAZENDA, localizada entre a Rua Oséas Cappelette (Rua 06), Avenida Dr. Libarit Sarian (Av.01) e Área Verde 02, todos no mesmo loteamento, e com a Praça 03 do loteamento Jardim Roseira.
+**Art. 1º** - Fica denominada PRAÇA BELIZARIO PEREIRA DE SOUZA, a Praça 01, com área de 7.016,83m² (Qt. 1862; Código Cartográfico 3431.1461.0724), pertencente ao loteamento RESIDENCIAL PARQUE DA FAZENDA, localizada entre a Rua Oséas Cappelette (Rua 06), Avenida Dr. Libarit Sarian (Av.01) e Área Verde 02, todos no mesmo loteamento, e com a Praça 03 do loteamento Jardim Roseira.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

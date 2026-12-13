@@ -17,13 +17,13 @@ Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI Nº 1.915, DE 18 DE JANEIRO DE 2024.
 
-Estima a Receita e ﬁxa a Despesa do Estado para o exercício financeiro de 2024.
+Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2024.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** Esta Lei estima a receita e ﬁxa a despesa do Estado para o Exercício Financeiro de 2024, nos termos do art. 112, da Constituição Estadual e da
+**Art. 1º** Esta Lei estima a receita e fixa a despesa do Estado para o Exercício Financeiro de 2024, nos termos do art. 112, da Constituição Estadual e da
 
 Lei Complementar nº 066, de 23 de abril de 2003, compreendendo:
 
@@ -67,7 +67,7 @@ TOTAL GERAL 7.148.393.344,00 Nota: O valor total por fontes de recursos, no mont
 
 ##### Seção II Da fixação da despesa
 
-**Art. 3º** A Despesa Orçamentária está ﬁxada no montante de R$ 7.548.618.595,00 (sete bilhões, quinhentos e quarenta e oito milhões, seiscentos e dezoitos mil, quinhentos e noventa e cinco reais), já considerado o valor de R$ 527.107.715,00 (quinhentos e vinte e sete milhões, cento e sete mil, setecentos e quinze reais) destinados a contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, e distribui-se entre os órgãos orçamentários, conforme Quadro
+**Art. 3º** A Despesa Orçamentária está fixada no montante de R$ 7.548.618.595,00 (sete bilhões, quinhentos e quarenta e oito milhões, seiscentos e dezoitos mil, quinhentos e noventa e cinco reais), já considerado o valor de R$ 527.107.715,00 (quinhentos e vinte e sete milhões, cento e sete mil, setecentos e quinze reais) destinados a contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, e distribui-se entre os órgãos orçamentários, conforme Quadro
 
 III - Distribuição da Despesa por Poder e Unidade Orçamentária, desdobrada nos seguintes agregados:
 
@@ -101,7 +101,7 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11443864 SEI 13101.0000002/2024.33 / 
 
 **Art. 4º** Fica o Poder Executivo autorizado a:
 
-I - abrir créditos suplementares, com a ﬁnalidade de atender a insuﬁciência de dotações orçamentárias, até o limite de 30% (trinta por cento) da despesa orçamentária ﬁxada no art. 3º desta Lei, mediante a utilização de recursos provenientes:
+I - abrir créditos suplementares, com a finalidade de atender a insuficiência de dotações orçamentárias, até o limite de 30% (trinta por cento) da despesa orçamentária fixada no art. 3º desta Lei, mediante a utilização de recursos provenientes:
 
 a) da reserva de contingência;
 
@@ -109,7 +109,7 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11443864 SEI 13101.0000002/2024.33 / 
 
 b) do excesso de arrecadação, nos termos do art. 43, § 3º, da Lei nº 4.320, de 17 de março de 1964;
 
-c) do superávit ﬁnanceiro do Estado, apurado no balanço patrimonial do Exercício de 2023, nos termos do art. 43, § 2º, da Lei nº 4.320, de 17 de março de 1964;
+c) do superávit financeiro do Estado, apurado no balanço patrimonial do Exercício de 2023, nos termos do art. 43, § 2º, da Lei nº 4.320, de 17 de março de 1964;
 
 d) do produto de operações de crédito e das respectivas variações monetária e cambial, até o limite autorizado por esta Lei;
 
@@ -141,17 +141,17 @@ X - alterações orçamentárias previstas no art. 51 da Lei nº 1.720, de 29 de
 
 #### CAPÍTULO IV DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
-**Art. 5º** Em cumprimento ao disposto no art. 32, § 1°, I, da Lei de Responsabilidade Fiscal, ﬁca autorizada a contratação de operações de crédito, até o limite das despesas de capital.
+**Art. 5º** Em cumprimento ao disposto no art. 32, § 1°, I, da Lei de Responsabilidade Fiscal, fica autorizada a contratação de operações de crédito, até o limite das despesas de capital.
 
 #### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
 **Art. 6º** Fica o Poder Executivo autorizado a adotar medidas necessárias para ajustar a programação das despesas durante a execução orçamentária, dentro dos limites constitucionais e legais.
 
-**Art. 7º** As modiﬁcações promovidas na Lei Orçamentária Anual referente ao Exercício de 2024 e em seus créditos adicionais são consideradas realizadas na programação constante do Plano Plurianual – 2024/2027.
+**Art. 7º** As modificações promovidas na Lei Orçamentária Anual referente ao Exercício de 2024 e em seus créditos adicionais são consideradas realizadas na programação constante do Plano Plurianual – 2024/2027.
 
 **Art. 8º** A inclusão ou acréscimo de dotações constantes da programação orçamentária em decorrência de emendas parlamentares poderá ser efetivada em quaisquer grupos de natureza da despesa, ressalvados os impedimentos constitucionais e legais.
 
-**Art. 9º** Nos termos do art. 7º da Lei Federal nº 4.320, de 17 de março de 1964, a cobertura do déﬁcit orçamentário previsto para o Exercício Financeiro de 2024 poderá ser buscada por meio de receitas adicionais e controle de despesas no âmbito do Poder Executivo, bem como adesão a programas federais de recuperação fiscal.
+**Art. 9º** Nos termos do art. 7º da Lei Federal nº 4.320, de 17 de março de 1964, a cobertura do déficit orçamentário previsto para o Exercício Financeiro de 2024 poderá ser buscada por meio de receitas adicionais e controle de despesas no âmbito do Poder Executivo, bem como adesão a programas federais de recuperação fiscal.
 
 **Art. 10.** Os recursos acrescidos ao orçamento da Assembleia Legislativa do Estado de Roraima, Tribunal de Contas do Estado de Roraima, Tribunal de Justiça do Estado de Roraima, Ministério Público do Estado de Roraima, Defensoria Pública do Estado de Roraima e Ministério Público de Contas do Estado de Roraima para o Exercício de 2024, decorrentes de emendas parlamentares, não deverão ser considerados como referência de programação orçamentária para os exercícios seguintes.
 

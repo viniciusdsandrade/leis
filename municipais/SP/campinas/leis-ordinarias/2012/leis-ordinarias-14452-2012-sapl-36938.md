@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36938"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36938/36938_texto_integral.pdf"
 sha256_fonte: "ce835143a11cb160b9beb36e0070b9c5db0e5c880607a9c303bcf4a978042e7a"
-sha256_texto: "4b39fdb22fb865e3c0b09a5d0a6a46e96429073f20a9c1ad98b82f29c5708660"
+sha256_texto: "de263131cd9795d9d5ff17d43641bf476fe07753afcd795fedc0b1beb998741d"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** Neste dia será prestada homenagem, através da Câmara Municipal, a um(a) cidadão(ã) ou a uma Entidade do Município que tenha feito algum trabalho de grande valia em prol da promoção da Cultura da Paz.
 
-**Art. 2º** O Dia Municipal da Cultura da Paz passa a integrar o Calendário Oﬁcial do Município de Campinas.
+**Art. 2º** O Dia Municipal da Cultura da Paz passa a integrar o Calendário Oficial do Município de Campinas.
 
 **Art. 3º** Neste dia deverão ser realizadas atividades nos espaços públicos, especialmente nas escolas e demais instituições de ensino, objetivando a promoção e discussão da Cultura da Paz no ambiente escolar e na sociedade.
 

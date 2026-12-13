@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cachoeirinha.pe.leg.br/norma/1"
 fonte_texto: "https://sapl.cachoeirinha.pe.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica.pdf"
 sha256_fonte: "fb0a911f575844a02b8f7494e0851cc2d681e85240e2794491abb027de1ff7f7"
-sha256_texto: "42ee7763b71247ed993290ce9d555d482803719378d52cd244c2d67dd619d570"
+sha256_texto: "95b0203017034b83a467c2736fb160c8bcbdbc77bcdb67fba06ad4584e8cc426"
 baixado_em: "2026-10-15"
 ---
 
@@ -1257,7 +1257,7 @@ CASA VEREADOR CÍCERO CINTRA
 
 Praça Preaiderrte Kennedy, 126 Cacho eir in ha - PE
 
-I - quanto a variação de custos for inferior ou igual ao~ indices oficiais de atualização monetária, poderá ser realizada men salmentei 11 - quando a variação de custos for superior àqueles indi ces, a atualização poderá ser feita mensalmente até esse limite, fi cando o percentual restante para ser atualizado por meio de lei, que deverá estar em vigor antes do inicio do exercicio subsequente.
+I - quanto a variação de custos for inferior ou igual ao~ indices oficiais de atualização monetária, poderá ser realizada men salmentei 11 - quando a variação de custos for superior àqueles indi ces, a atualização poderá ser feita mensalmente até esse limite, ficando o percentual restante para ser atualizado por meio de lei, que deverá estar em vigor antes do inicio do exercicio subsequente.
 
 **Art. 86** - É faculdade de poderes Executivo e Legislativo a iniciativa da concessão de isenção de tributos municipais. parágrafo Único - As isenções serão especificas e depend~ ' rao de prévia autorização por 2/3 (dois terços) dos membros da Câma ra Municipal.
 
@@ -1603,7 +1603,7 @@ CAMARA MUNICIPAL DE CACHOEIRINHA CASA VEREADOR CÍCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cacho<,iril1ha - PE
 
-que autoridades, técnicos de planejamento, executores e representa~ tes da sociedade civil participem do debate sobre os problemas I' cais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar conflitos. Art. 141 - O planejamento municipal deverá orientar-se p~ los seguintes princípios básicos: r democracia e transparência no acesso as informações ' disponíveis; rr - eficiência e eficácia na utilização dos recursos fi nanceiros, técnicos e humanos disponíveis; rrr - complementariedade e integração de políticas, planos' e programas setoriais; rv - viabilidade técnica e econômica das proposições, ava liada a partir do interesse social da solução e dos benefícios p~ - blicos; v - respeito e adequação à realidade local e regional em consonância com os planos e programas estaduais e federais existen- tes. Art. 142 - A elaboração e a execuçao dos planos e dos pr~ , gramas do Governo Municipal obedecerão-às diretrizes do plano dire- tor e terão acompanhamento e ~valiação permanentes, de modo a gara~ tir o seu êxito e assegurar sua continuidade no horizonte de tempo' necessário. Art. 143 - O planejamento das atividades do Governo Munici- pal obedecerá as diretrizes deste capítulo e será feito por meio de elaboração e manutenção atualizada, entre outros, dos seguintes instrumentos: r - plano diretor; rr - plano de governo; rrr - lei de diretrizes orçamentárias; rv - orçamento anual; V - plano plurianual.
+que autoridades, técnicos de planejamento, executores e representa~ tes da sociedade civil participem do debate sobre os problemas I' cais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar conflitos. Art. 141 - O planejamento municipal deverá orientar-se p~ los seguintes princípios básicos: r democracia e transparência no acesso as informações ' disponíveis; rr - eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos disponíveis; rrr - complementariedade e integração de políticas, planos' e programas setoriais; rv - viabilidade técnica e econômica das proposições, ava liada a partir do interesse social da solução e dos benefícios p~ - blicos; v - respeito e adequação à realidade local e regional em consonância com os planos e programas estaduais e federais existen- tes. Art. 142 - A elaboração e a execuçao dos planos e dos pr~ , gramas do Governo Municipal obedecerão-às diretrizes do plano dire- tor e terão acompanhamento e ~valiação permanentes, de modo a gara~ tir o seu êxito e assegurar sua continuidade no horizonte de tempo' necessário. Art. 143 - O planejamento das atividades do Governo Munici- pal obedecerá as diretrizes deste capítulo e será feito por meio de elaboração e manutenção atualizada, entre outros, dos seguintes instrumentos: r - plano diretor; rr - plano de governo; rrr - lei de diretrizes orçamentárias; rv - orçamento anual; V - plano plurianual.
 
 **Art. 144** - Os instrumentos de planejamento municipal meneio nados no artigo anterior deverão incorporar as propostas constantes dos planos e dos programas setoriais do Município, dadas as suas im plicações para o desenvolvimento local.
 

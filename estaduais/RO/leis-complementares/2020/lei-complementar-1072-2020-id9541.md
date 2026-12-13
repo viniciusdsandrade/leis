@@ -53,13 +53,13 @@ Hospital de Campanha da Zona Leste - Subordinado à SESAU
 
 Diretor-Geral 1 CDS-09 Assessor 1 CDS-06 Assessor da Diretoria da Clínica 1 CDS-07 Chefe do Núcleo de Enfermagem 1 CDS-05 Chefe de Núcleo de Receb. de Medicamentos e Material Penso 1 CDS-03 TOTAL 05 -
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16851214&infra\_s… 2/3
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015046904 e o código CRC 096F7A46.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015046904 e o código CRC 096F7A46.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0036.248955/2020-91 SEI nº 0015046904
 

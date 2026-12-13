@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ALBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/37316"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37316/37316_texto_integral.pdf"
 sha256_fonte: "2a9aa99370b0dea1ce2440f53894ac94daf9dc8a9a2a07385a526603f4566547"
-sha256_texto: "1a972ce560afe161f19ba11e8ffdb08dcdec0b58feac950f337dfeb9a4db6c83"
+sha256_texto: "5bc12e86179c976703d9508a97b11df853031100ed7224e49bfcd3d96aa8a2cb"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** A Semana “Expo Gospel” tem por objetivo a apresentação de trabalhos evangélicos.
 
-**Art. 2º** O evento integrará o calendário oﬁcial de eventos do município.
+**Art. 2º** O evento integrará o calendário oficial de eventos do município.
 
 **Art. 3º** VETADO
 

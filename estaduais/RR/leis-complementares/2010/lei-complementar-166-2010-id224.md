@@ -39,7 +39,7 @@ Aro. 2" A ('rrcira ao 1° C compesta ite 1I00 (trezentos) cargos de Agente Penit
 
 Arit. 3" Cs ocunmmic dra; \_rreirti de A',:;ente Penitenciário do Estado dc Roraima são lotados ;ia Seu et adtril de Justiça e da 'idadania, com exercício nas Unidades do Sistema Penitenciário do Estado dc R;aaiia.
 
-ArL 4° O ingresso iiii carao dei ai P,1 mciário do Estado de Roraima dar-se-á no Nível 1 da Classe A da Tabela de 1cniowinclite ,:e- }i'::in lte do Anexo Único desta Lei, mediant - apresentação de certi fi cado de conclusáe de '.;ia no N'ft:',:lie, ou habilitação legal equivalente, emitido pok instituição autorizada por ;',1-gáo ca'iaia l, O .Jpiov;w:-in em co;1010,50 i -,áblico,
+ArL 4° O ingresso iiii carao dei ai P,1 mciário do Estado de Roraima dar-se-á no Nível 1 da Classe A da Tabela de 1cniowinclite ,:e- }i'::in lte do Anexo Único desta Lei, mediant - apresentação de certificado de conclusáe de '.;ia no N'ft:',:lie, ou habilitação legal equivalente, emitido pok instituição autorizada por ;',1-gáo ca'iaia l, O .Jpiov;w:-in em co;1010,50 i -,áblico,
 
 Praça do Centro Cívico shr CEP: 0"):Ot Fone / Fax: 0'195) 2121-7920/2121-e
 

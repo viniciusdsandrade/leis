@@ -146,7 +146,7 @@ IV - prova de inscrição no cadastro de contribuintes, estadual e/ou municipal,
 
 V - declaração de conhecimento acerca da regulamentação técnica metrológica vigente e das condições técnicas a que está sujeita, devendo, por isso, assumir inteira e total responsabilidade por ações ou omissões contrárias a quaisquer das obrigações instituídas e apuradas em ato normativo pertinente expedido pelo Conmetro e pelo Inmetro no âmbito da metrologia legal;
 
-VI - termos de confidencialidade e de isenção de conﬂitos de interesses, explicitando que a empresa solicitante do serviço de verificação volumétrica de veículo tanque não realiza e não realizará serviços de construção, manutenção ou qualquer tipo de atividade no(s) tanque(s) envolvido(s) no serviço de verificação volumétrica de veículo tanque;
+VI - termos de confidencialidade e de isenção de conflitos de interesses, explicitando que a empresa solicitante do serviço de verificação volumétrica de veículo tanque não realiza e não realizará serviços de construção, manutenção ou qualquer tipo de atividade no(s) tanque(s) envolvido(s) no serviço de verificação volumétrica de veículo tanque;
 
 VII - termo de compromisso para a realização do serviço de verificação volumétrica de veículo tanque;
 

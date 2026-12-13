@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 59** - As despesas decorrentes da aplicação desta
 
-Lei correrao a conta das dotações próprias consignadas no Orçamento do Ministério Público, ficando o Poder Executivo autorizado a abrir no corrente exercício financeiro, os créditos suplementares que se fi zerem necessários.
+Lei correrao a conta das dotações próprias consignadas no Orçamento do Ministério Público, ficando o Poder Executivo autorizado a abrir no corrente exercício financeiro, os créditos suplementares que se fizerem necessários.
 
 CAE/nvs
 

@@ -45,7 +45,7 @@ III - oferta dos cursos de capacitação ou aperfeiçoamento profissional à ben
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24870391&in… 1/2
 
-**§ 2°** Caberá ao Poder Executivo, nos termos desta Lei, repassar mensalmente o valor de que trata o § 1° ao agente ﬁnanceiro para operacionalização dos pagamentos de benefícios.
+**§ 2°** Caberá ao Poder Executivo, nos termos desta Lei, repassar mensalmente o valor de que trata o § 1° ao agente financeiro para operacionalização dos pagamentos de benefícios.
 
 **§ 3°** O valor estabelecido poderá, por ato do Poder Executivo, ser atualizado monetariamente e sofrer o acréscimo de até 50% (cinquenta por cento).
 

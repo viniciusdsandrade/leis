@@ -645,7 +645,7 @@ c -120 aulas - no caso de Regime I-40 Parágrafo Unico - A apuração das faltas
 
 36. CAPITULO I Das Disposições Gerais
 
-**Art. 101** - Para firmar Convênios com o Estado, fi cam os Municípios obrigados a fazer prova de terem satisfeito OS seguintes requisitos:
+**Art. 101** - Para firmar Convênios com o Estado, ficam os Municípios obrigados a fazer prova de terem satisfeito OS seguintes requisitos:
 
 I - apresentação de planos e projetos educacionais, elaborados em consonância com as normas e metas do Plano Estadual de Educação;
 

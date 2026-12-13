@@ -33,7 +33,7 @@ O Governador do Estado da Paralba: Paço saber que o Poder Legislativo decreta e
 
 -J NO D.(! Im 8 / 3 / 1960
 
-importância equivalente ao salário de tempo integral, que será fi xado anualmente por decreto do Executivo de acôrdo con as condi - ções do nercado regional de trabalho.
+importância equivalente ao salário de tempo integral, que será fixado anualmente por decreto do Executivo de acôrdo con as condi - ções do nercado regional de trabalho.
 
 **§ 1º** - O decreto de fixação do salário de tempo inte - crel, limitará, imolmente, o número de médicos que, em ceda exer cício, poderão escolher essa forma de prestação de serviços ao Go vêrno do Estado.
 

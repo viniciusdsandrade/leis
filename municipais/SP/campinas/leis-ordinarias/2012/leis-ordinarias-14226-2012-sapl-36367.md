@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36367"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36367/36367_texto_integral.pdf"
 sha256_fonte: "bfc2bda092478d549fc3a40aaa71a45e80f719459c542346055dce861f0a8bb0"
-sha256_texto: "2cc735c406c09200a0ea94783b12f68fcb4f1366de2385a35f8451ee1b2176a4"
+sha256_texto: "1975aca6723948f38561b98d6a7d01583f06710869ef34e0d308f9b0be9354b6"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ II - após 3 (três) infrações, será aplicada multa de 10.000 (dez mil) UFIC�
 
 **Art. 4º** - Os munícipes que quiserem denunciar o descumprimento desta lei poderão fazê- lo por meio do atendimento do 156 ou pelo site da Prefeitura Municipal de Campinas.
 
-**Art. 5º** - O Executivo Municipal determinará os órgãos competentes à ﬁscalização do cumprimento dos dispositivos desta Lei.
+**Art. 5º** - O Executivo Municipal determinará os órgãos competentes à fiscalização do cumprimento dos dispositivos desta Lei.
 
 **Art. 6º** - O Poder Executivo regulamentará a presente Lei no prazo de 30 (trinta) dias, contados a partir de sua publicação.
 

@@ -23,9 +23,9 @@ O Presidente do CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 3ª R
 
 CONSIDERANDO a aproximação do término do mandato da atual gestão e a realização das eleições para o quadriênio 2025-2029;
 
-CONSIDERANDO a necessidade de deﬂagrar o processo para a eleição dos Conselheiros integrantes do CREFITO-3, na forma do art. 3º da Lei Federal nº 6.316/75;
+CONSIDERANDO a necessidade de deflagrar o processo para a eleição dos Conselheiros integrantes do CREFITO-3, na forma do art. 3º da Lei Federal nº 6.316/75;
 
-CONSIDERANDO a possibilidade de deﬂagração do processo eleitoral com prazo máximo de anterioridade de 10 (dez) meses do último dia de mandato dos Conselhos Regionais, conforme art. 1º do Anexo da Resolução COFFITO nº 519, de 13 de março de 2020;
+CONSIDERANDO a possibilidade de deflagração do processo eleitoral com prazo máximo de anterioridade de 10 (dez) meses do último dia de mandato dos Conselhos Regionais, conforme art. 1º do Anexo da Resolução COFFITO nº 519, de 13 de março de 2020;
 
 CONSIDERANDO que cabe ao Presidente do Conselho Regional instaurar o processo eleitoral em questão, por meio de Portaria devidamente publicada no Diário Oficial da União, devendo proceder à designação de dia, hora e local para a realização de sorteio público aleatório entre os profissionais residentes na cidade-sede do Crefito-3 e região metropolitana, visando à formação da Comissão Eleitoral local e eventual cadastro de reserva, conforme preconizado no art. 7º da Resolução COFFITO nº 519, de 13 de março de 2020 e Acórdão COFFITO nº 429 de 10 de agosto de 2021, decide:
 

@@ -281,7 +281,7 @@ DA AUDITORIA GERAL DO ESTADO
 
 DA VICE-GOVERNADORIA
 
-**Art. 21** - Ao Gabinete do Vice-Governa dor compete a assistência direta e imediata ao Vice-Governador, no desempenho de suas atribuições e compromissos institucionais, defi nidos na Constituição Estadual.
+**Art. 21** - Ao Gabinete do Vice-Governa dor compete a assistência direta e imediata ao Vice-Governador, no desempenho de suas atribuições e compromissos institucionais, definidos na Constituição Estadual.
 
 #### CAPÍTULO III
 
@@ -541,7 +541,7 @@ Art. 59-0 Poder Executivo regulamentará os Sistemas Estaduais de Planejamento e
 
 **Art. 60** - As entidades da Administração Indireta promoverão a adaptação dos seus Estatutos e regulamentos, ajustando-os a esta Lei Complementar, no prazo de 120 ( Cento e vinte) dias.
 
-**Art. 61** - Poderá o Chefe do Poder Executi vo instituir, no âmbito da Administração Direta, funções gratifi\_ cadas para atender a encargos de assessoramento, chefia e assis tência, previstos em regulamento ou regimento e que não justifi quem a criação de cargos.
+**Art. 61** - Poderá o Chefe do Poder Executi vo instituir, no âmbito da Administração Direta, funções gratifi\_ cadas para atender a encargos de assessoramento, chefia e assis tência, previstos em regulamento ou regimento e que não justifiquem a criação de cargos.
 
 **Art. 62** - As funções gratificadas criadas por atos do Poder Executivo que não estiverem revestidas das forma lidades legais ficam extintas.
 

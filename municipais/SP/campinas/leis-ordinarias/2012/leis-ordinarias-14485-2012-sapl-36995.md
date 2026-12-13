@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36995"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36995/36995_texto_integral.pdf"
 sha256_fonte: "1604d14fcf254cfb9397ddb2291ea98dc516643559c746f81ad5e27e6fd7f831"
-sha256_texto: "d49f9a4c9c33ee19b5ad53da92287dfb43eab14b664e0e1662e3b75fe8047133"
+sha256_texto: "e0a92d1b3779e8f8fde6bff03e9023cee809770688f43edd40187c194cf64453"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,11 +25,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** O programa tem por objetivo recuperar as nascentes de áreas degradadas e preservar as que ainda não foram deterioradas.
 
-**Art. 3º** Para a consecução dos ﬁns dispostos nesta Lei, serão realizadas as seguintes ações:
+**Art. 3º** Para a consecução dos fins dispostos nesta Lei, serão realizadas as seguintes ações:
 
 I - delimitação física da área;
 
-II - identiﬁcação da área, conforme padrão a ser estabelecido pelo órgão municipal competente contendo informações sobre:
+II - identificação da área, conforme padrão a ser estabelecido pelo órgão municipal competente contendo informações sobre:
 
 a) o nome da nascente;
 
@@ -37,7 +37,7 @@ b) a inscrição: “área de preservação permanente”;
 
 c) o nome da pessoa física ou jurídica adotante;
 
-d) dados técnicos visando o monitoramento ambiental da área referentes à água, solo, fauna e ﬂora;
+d) dados técnicos visando o monitoramento ambiental da área referentes à água, solo, fauna e flora;
 
 e) telefones para denúncias de crimes ambientais;
 
@@ -61,9 +61,9 @@ d) vigilância para prevenir ações de degradação ambiental, encaminhando as 
 
 I - o escoamento direto de águas pluviais para as nascentes;
 
-II - o lançamento de eﬂuentes;
+II - o lançamento de efluentes;
 
-III - ediﬁcação;
+III - edificação;
 
 IV - remoção de árvores;
 

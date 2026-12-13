@@ -33,9 +33,9 @@ KJ]l.UCADO NO D. OFICIA L ' D'.'5TA DATA la .\_\_ JY / H \_\_ 0 9 / 19\_\_~ e,\ 
 
 #### CAPÍTULO II DAS METAS E PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
-Artigo 59 - As metas e as priorida des para o exercíc io finance iro de 1991 serão aquelas constan tes do Plano Pluri anual, cujo Projeto de Lei deverá ser encaminh ado à Assembl éia Legi~ lativa e aprovado até o final da presente legislat ura e observa rá a classifi cação program ática, indicand o as metas físicas a nível de sub-prog ramas e as correspo ndentes necessid ades de recurso s, bem co- mo as respecti vas fontes de financia mento.
+Artigo 59 - As metas e as priorida des para o exercíc io finance iro de 1991 serão aquelas constan tes do Plano Pluri anual, cujo Projeto de Lei deverá ser encaminh ado à Assembl éia Legi~ lativa e aprovado até o final da presente legislat ura e observa rá a classificação program ática, indicand o as metas físicas a nível de sub-prog ramas e as correspo ndentes necessid ades de recurso s, bem co- mo as respecti vas fontes de financia mento.
 
-#### CAPÍTULO III DAS DIRETRIZ ES ESPECÍFI CAS DO ORÇAMENTO ANUAL
+#### CAPÍTULO III DAS DIRETRIZ ES ESPECÍFICAS DO ORÇAMENTO ANUAL
 
 Artigo 69 - O orçamen to anual compree nderá os ºE çamentos Fiscal, da Segurida de Social, dos Poderes , Fundos, Orgãos, Autarqu ias, inclusiv e as Especia is, as Fundaçõ es instituí das e manti- das pelo Poder Público , e as Empresa s Públicas e as Sociedad es de Eco nomia Mista em que o Estado, direta ou indireta mente, detenha a maio- ria do capital social com direito a voto mesmo os que sejam provenie~ tes de:
 

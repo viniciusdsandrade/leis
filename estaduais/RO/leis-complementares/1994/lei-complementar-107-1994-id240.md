@@ -49,7 +49,7 @@ III - Quadro de Provimento em Comissão compre ende os cargos demissíveis "ad n
 
 #### CAPÍTULO II DA TERMINOLOGIA
 
-**Art. 30** - Para efeitos desta Lei Complemen tar considera-se: 1 - PLANO DE CARREIRA, CARGOS E VENCIMEN TOS - é o instrumento que agrega normas e procedimentos que defi nem a estruturação dos cargos e a remuneração correspondente;
+**Art. 30** - Para efeitos desta Lei Complemen tar considera-se: 1 - PLANO DE CARREIRA, CARGOS E VENCIMEN TOS - é o instrumento que agrega normas e procedimentos que definem a estruturação dos cargos e a remuneração correspondente;
 
 II - CARREIRA - é o conjunto de segmentos de classes, de um cargo, dispostos hierarquicamente;
 
@@ -193,7 +193,7 @@ VIII - vantagens pessoais.
 
 GOVERNO DO ESTADO DE RONDÔNIA 10.
 
-**Art. 27** - A quota do salário-família é fi xada em 1% (um por cento) do menor vencimento básico da tabela de vencimento do Departamento Estadual de Estradas de Rodagem de Ron dônia-DER/RO.
+**Art. 27** - A quota do salário-família é fixada em 1% (um por cento) do menor vencimento básico da tabela de vencimento do Departamento Estadual de Estradas de Rodagem de Ron dônia-DER/RO.
 
 **Art. 28** - Fica instituído, no âmbito do ór gão, como ponto facultativo o dia 7 de janeiro, data da transfor mação do Departamento Estadual de Estradas de Rodagem de Rondonia- DER/RO, em autarquia estadual.
 

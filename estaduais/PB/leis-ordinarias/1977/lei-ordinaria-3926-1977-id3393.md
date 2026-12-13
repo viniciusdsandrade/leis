@@ -45,7 +45,7 @@ II - correspondente ao valor do vencimento do ni vel 1, do Quadro Permanente da 
 
 **Art. 79** - Os valores do vencimento do pessoal que integra o Quadro Suplementar do Magistério - Regentes de Ensino e Assistentes em Educação - são fixados na conformidade do Anexo VI, Tabelas 1 e 2.
 
-**Art. 89** - Os professores contratados ou nomeados para, em ca rater temporario, exercerem a função docente, terão o respectivo salário e venci mento correspondente ao que for fixado nos artigos 69 e 79, observada a qualifi cação prevista, para a categoria, no Estatuto do Magistério.
+**Art. 89** - Os professores contratados ou nomeados para, em ca rater temporario, exercerem a função docente, terão o respectivo salário e venci mento correspondente ao que for fixado nos artigos 69 e 79, observada a qualificação prevista, para a categoria, no Estatuto do Magistério.
 
 **Art. 99** - O vencimento dos membros do Ministério Público, dos Conselheiros e Auditores do Tribunal de Contas do Estado, dos seus Procuradores e dos da Procuradoria Geral do Estado, dos membros da Justiça Militar e os subsí dios mensais vitalícios dos ex-Governadores, fixados no art. 19 da Lei n° 3.792, de 15 de agosto de 1975, passarão a ter os valores constantes dos Anexos VII, Ta belas 1 e 2; VIII, 1, 2 e 3; IX, Tabela Única; X, Tabela Única; e XI, Tabela Uni ca.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49983"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/49983/49983_texto_integral.pdf"
 sha256_fonte: "20053213e403b7883b4d6490c25915747ca9296dfd39428c04266daf551ee0cf"
-sha256_texto: "bb09ad8187df5863c71b75cd490c848e60356ca3a7751c237e3e3ceb1cbf88b1"
+sha256_texto: "8016c8ce641d8bb07124233e8c45b85de4a6a7bd9c64f7562d2572e5832bea6e"
 baixado_em: "2026-10-21"
 ---
 
@@ -101,7 +101,7 @@ III - estimular a efetivação das receitas a que se refere o art. 2º desta Lei
 
 **Art. 5º** O órgão responsável pela execução das ações e dos serviços da Política Municipal de Trabalho, Emprego e Renda prestará contas anualmente ao Conselho do Trabalho, Emprego e Renda de Campinas, sem prejuízo da demonstração da execução das ações ao Conselho Deliberativo do Fundo de Amparo ao Trabalhador, quando solicitada.
 
-**§ 1º** Sem prejuízo do acompanhamento, do controle e da fiscalização exercidos pelo Conselho do Trabalho, Emprego e Renda de Campinas, caberá ao órgão responsável pela administração do Fundo do Trabalho de Campinas acompanhar a conformidade da aplicação dos recursos transferidos automaticamente à esfera municipal, podendo requisitar informações referentes à aplicação dos recursos transferidos, para fi ns de análise e acompanhamento de sua utilização.
+**§ 1º** Sem prejuízo do acompanhamento, do controle e da fiscalização exercidos pelo Conselho do Trabalho, Emprego e Renda de Campinas, caberá ao órgão responsável pela administração do Fundo do Trabalho de Campinas acompanhar a conformidade da aplicação dos recursos transferidos automaticamente à esfera municipal, podendo requisitar informações referentes à aplicação dos recursos transferidos, para fins de análise e acompanhamento de sua utilização.
 
 **§ 2º** A contabilidade do Fundo deve ser realizada utilizando a identificação individualizada dos recursos na escrituração das contas públicas. § 3º Poderão ser utilizados sistemas informatizados para a comprovação da devida execução dos recursos transferidos pela sistemática fundo a fundo, sendo que seu formato e metodologia deverão ser estabelecidos em regulamento.
 

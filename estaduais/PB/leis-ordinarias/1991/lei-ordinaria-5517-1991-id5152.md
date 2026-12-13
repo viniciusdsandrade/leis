@@ -57,7 +57,7 @@ V - conv ênio s com Gov erno s, inst itui çõe s gove nam enta is e outr as en
 
 dir~
 
-**Art. 69** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o defi nida no.
+**Art. 69** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o definida no.
 
 **Art. 79** - V E T A D O
 
@@ -65,7 +65,7 @@ Pará graf o únic o - V E T A D o
 
 a
 
-**Art. 89** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o defi nida s no Regi ment o Inte rno.
+**Art. 89** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o definida s no Regi ment o Inte rno.
 
 dire itos
 

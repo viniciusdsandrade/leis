@@ -25,15 +25,15 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 "Art. 43 .......................................................................................................... ....................................................................................................................
 
-**§ 1º** Os requisitos de escolaridade para investidura nos cargos de Assessor(a) de Magistrado(a), Assistente de Magistrado(a) e Oﬁcial de Gabinete, constantes no Anexo X desta Lei, passarão a ser exigidos a partir de 1º de janeiro de 2030. (NR)
+**§ 1º** Os requisitos de escolaridade para investidura nos cargos de Assessor(a) de Magistrado(a), Assistente de Magistrado(a) e Oficial de Gabinete, constantes no Anexo X desta Lei, passarão a ser exigidos a partir de 1º de janeiro de 2030. (NR)
 
-**§ 2º** Em relação aos demais cargos do Anexo X desta Lei, não listados no §1º, em que haja servidor em exercício na data de 14 de maio de 2025 sem comprovação do requisito de escolaridade exigido, ﬁca prorrogado o prazo para sua apresentação até 1º de janeiro
+**§ 2º** Em relação aos demais cargos do Anexo X desta Lei, não listados no §1º, em que haja servidor em exercício na data de 14 de maio de 2025 sem comprovação do requisito de escolaridade exigido, fica prorrogado o prazo para sua apresentação até 1º de janeiro
 
 "Art. 45 ......................................................................................................... ....................................................................................................................
 
 **§ 1º** O requisito de escolaridade para investidura no cargo de Secretário(a) de Vara, constante no Anexo X desta Lei, passará a ser exigido a partir de 1º de janeiro de 2030. (NR)
 
-**§ 2º** Em relação às demais funções do Anexo X desta Lei, não listadas no §1º, em que haja servidor em exercício na data de 14 de maio de 2025 sem comprovação do requisito de escolaridade exigido, ﬁca prorrogado o prazo para sua apresentação até 1º de janeiro
+**§ 2º** Em relação às demais funções do Anexo X desta Lei, não listadas no §1º, em que haja servidor em exercício na data de 14 de maio de 2025 sem comprovação do requisito de escolaridade exigido, fica prorrogado o prazo para sua apresentação até 1º de janeiro
 
 LEI COMPLEMENTAR 314 (018457297) SEI 00010.006874/2025-18 / pg. 1
 

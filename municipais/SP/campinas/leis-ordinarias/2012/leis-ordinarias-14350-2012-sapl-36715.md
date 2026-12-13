@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANS
 fonte: "https://sapl.campinas.sp.leg.br/norma/36715"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36715/36715_texto_integral.pdf"
 sha256_fonte: "e2a4337170cbf011a2ffb979b099f77aad7522068ff2c18b56313bf7b5c294da"
-sha256_texto: "2b815f95a104fd5a6091a520e0b698a98c7e965239190f19d73a23e20fc8cf4d"
+sha256_texto: "9df81b280a698e0ef4503be8fc1eda7cfcfcaf24bdb2475b7a5860a92d93a421"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ III - em persistindo, as sanções previstas no artigo 42 do Decreto Lei nº 3.6
 
 **Parágrafo único** O motorista ou cobrador poderá solicitar a força policial para o cumprimento desta Lei, se necessário.
 
-**Art. 3º** No interior dos ônibus, em local visível, deve ser aﬁxado placa ou cartaz com os seguintes dizeres:
+**Art. 3º** No interior dos ônibus, em local visível, deve ser afixado placa ou cartaz com os seguintes dizeres:
 
 Lei Municipal 14.350/2012 "É PROIBIDO UTILIZAR NO ÔNIBUS APARELHOS SONOROS DO TIPO RÁDIOS, CELULARES, WALKMANS, DISKMANS, IPODS, MP3, MP4 E SIMILARES. - USE FONE DE OUVIDO. O INFRATOR FICA SUJEITO AS PENAS DESTA LEI".
 

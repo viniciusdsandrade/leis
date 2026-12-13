@@ -79,7 +79,7 @@ Anexos I e II deste Decreto-lei.
 
 \ Art. 6^ - os cargos das categorias funcionais que compõem\os Grupos Ocupacionais: Auditoria, Inspe ção e Controle-TC/AIC-300, Atividades de Nível Superior-TC/NS - 400 e Apoio Operacional e Administrativo-TC/A0A/-500 são de pro vimento efetivo, mediante,concurso público ou concurso interno, com ingresso na classe inicial. •\Art. 75 - Os cargos das categorias V.. .J
 
-funcionais que compõem os Grupos Ocupacionais: Transporte Ofi cial-TC/TO-LT-600 e Serviços Auxiliares-TC/SA-LT-700 constitui rão a Tabela de Empregos do Tribunal de Contas, sendo regidos pela Consolidação das Leis do Trabalho-CLT, cujo ingresso far-se-á através de exame de seleção.
+funcionais que compõem os Grupos Ocupacionais: Transporte Oficial-TC/TO-LT-600 e Serviços Auxiliares-TC/SA-LT-700 constitui rão a Tabela de Empregos do Tribunal de Contas, sendo regidos pela Consolidação das Leis do Trabalho-CLT, cujo ingresso far-se-á através de exame de seleção.
 
 **Art. 82** - Os atuais cargos de Agente de Portaria, Auxiliar de Serviços Gerais, Motorista e Auxiliar de Controle Externo, comporão o Quadro Suplementar de que tra ta o item II do Art. I2 deste Decreto-lei e serão extintos à medida que vagarem.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2072413093/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36634"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/36634/lei_complementar_no_638.docx"
 sha256_fonte: "732258c9d6d18276eeb71cc4b97bb346a4988e8cb6f99defedc0158ac29dcfe1"
-sha256_texto: "63788a90be68ccd63e87026ad4f78484f262908b8bca9ff7987300a6e399991a"
+sha256_texto: "98a42462e8f6bceb461de1482dae13c62d0259237d1a960c11017ce69f6e9e53"
 baixado_em: "2026-10-28"
 ---
 
@@ -41,9 +41,9 @@ II – demonstrações de técnicas; e
 
 III – exposições.
 
-**§ 2º** O centro referido no inc. IV do “caput” deste artigo conterá espaço sufi ciente para a realização das atividades referidas no § 1º deste artigo, bem como para sua administração, que ficará sob responsabilidade do Sindicato dos Artesãos do Estado do Rio Grande do Sul.
+**§ 2º** O centro referido no inc. IV do “caput” deste artigo conterá espaço suficiente para a realização das atividades referidas no § 1º deste artigo, bem como para sua administração, que ficará sob responsabilidade do Sindicato dos Artesãos do Estado do Rio Grande do Sul.
 
-**§ 3º** Dentre os pontos referidos no inc. V do “caput” deste artigo, fi ca incluído 1 (um) na área da Usina do Gasômetro.
+**§ 3º** Dentre os pontos referidos no inc. V do “caput” deste artigo, fica incluído 1 (um) na área da Usina do Gasômetro.
 
 **§ 4º** Para o ponto de embarque e desembarque de passageiros de barcos de turismo existente na área do Cais Mauá, será implementada a infraestrutura e considerado 1 (um) local adequado para compra e venda de bilhetes para passeios.
 

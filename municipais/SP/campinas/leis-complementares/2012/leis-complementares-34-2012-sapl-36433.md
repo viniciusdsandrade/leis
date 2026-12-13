@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36433"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36433/36433_texto_integral.pdf"
 sha256_fonte: "bee0a5a04fbc9b84df29e38eaca7e61326b442c79bfade359c74b733a03f89cf"
-sha256_texto: "f538659446f6c0374106a7c29dce0b98a8fb3b6b6a58fb8c042dc4fc1b245660"
+sha256_texto: "bcfbb5642c526b0290fb74602619990a2e2b0122060254d1615e103e1698e641"
 baixado_em: "2026-10-21"
 ---
 
@@ -83,7 +83,7 @@ III - para edificações com área construída total superior a 500,00m2 (quinhe
 
 I - requerimento padrão assinado pelo proprietário e responsável técnico;
 
-II - peças gráficas, compostas de plantas e corte, em 3 (três) vias, constando declaração assinada pelo interessado e pelo profissional habilitado sob as penas da Lei, quanto à veracidade das informações, sobretudo da fi el configuração do terreno e das construções existentes, identificando-se as partes a regularizar e outras informações necessárias para a análise técnica da unidade competente;
+II - peças gráficas, compostas de plantas e corte, em 3 (três) vias, constando declaração assinada pelo interessado e pelo profissional habilitado sob as penas da Lei, quanto à veracidade das informações, sobretudo da fiel configuração do terreno e das construções existentes, identificando-se as partes a regularizar e outras informações necessárias para a análise técnica da unidade competente;
 
 III - ficha de informação expedida pela Secretaria de Planejamento e Desenvolvimento Urbano;
 

@@ -14,7 +14,7 @@ data_publicacao: "2017-05-25"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/336"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/5776dde4e3a46689dd5bb014be74e0fd2017.pdf"
 sha256_fonte: "0844a7522a8a848ea7d18041529078cb9abf8bcac14f0d9f2aee476ac4aa1344"
-sha256_texto: "05e2d6c11d7bf2b0b425cb8ae1bfb7d65d8f00b0f9bf6a46281839337998cab1"
+sha256_texto: "54d493e1350bd7682756a8334fa4f4011af71ba682ae13f9c2c094df27cf7879"
 baixado_em: "2026-11-15"
 ---
 
@@ -44,7 +44,7 @@ IV – Membros efetivos da Câmara Municipal no exercício da função pelo Cont
 
 **Art. 3º** - As gratificações de que trata a presente Lei visam recompensar o exercício do trabalho extraordinário desempenhado pelo servidor, em conjunto com as atribuições inerentes ao seu emprego.
 
-**Parágrafo único** - Haverá anualmente a reposição da efetiva perda do poder aquisitivo em função da inﬂação acumulada no período antecedente, apurada esta pelo IPCA – Índice Preços ao Consumidor Amplo, nos moldes da Lei Municipal nº 3.415, de 30 de dezembro de 2014.
+**Parágrafo único** - Haverá anualmente a reposição da efetiva perda do poder aquisitivo em função da inflação acumulada no período antecedente, apurada esta pelo IPCA – Índice Preços ao Consumidor Amplo, nos moldes da Lei Municipal nº 3.415, de 30 de dezembro de 2014.
 
 **Art. 4º** - As gratificações disciplinadas nesta Lei não serão incorporadas aos vencimentos do servidor em nenhuma hipótese, nem tampouco incidirá encargos sociais, possuindo, assim, caráter meramente indenizatório.
 

@@ -39,7 +39,7 @@ Parágrafo 80 - Cada cargo compreende cinco níveis verticais, de A a E, em orde
 
 I - Para o Nível A, aqueles que preencherem os requisitos para o provimento inicial;
 
-II - Para o Nível B, os que tenham 07 (sete) anos e um dia de serviço público, ou que contem com curso de a- perfeiçoamento, treinamento, curso específico em instituição ofi cial ou reconhecida, ministrada pelo Tribunal de Justiça ou à sua ordem;
+II - Para o Nível B, os que tenham 07 (sete) anos e um dia de serviço público, ou que contem com curso de a- perfeiçoamento, treinamento, curso específico em instituição oficial ou reconhecida, ministrada pelo Tribunal de Justiça ou à sua ordem;
 
 III - Para o Nível C, os que tenham 14 (qua- torze) anos e um dia de serviço público, ou que tenham obtido no desenvolvimento de suas atribuições específicas, sendo a avalia- ção de desempenho, pontuação máxima, obedecidos os seguintes cri térios:
 

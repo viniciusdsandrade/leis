@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES PAU
 fonte: "https://sapl.campinas.sp.leg.br/norma/36291"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36291/36291_texto_integral.pdf"
 sha256_fonte: "06a6ae4dee16ab4ba00871aeec9424dda17f531538419dcaea0c550884a0249d"
-sha256_texto: "ef2f36ff6967fb43f7190c7ea7fd1e4d7b7430454e214c20edd71dc6b479af02"
+sha256_texto: "282611808fc618247b3a78a55c78df457bb7264e86d57d9fc1d8eb876665475b"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ XXXI - Diploma de Mérito Odontológico."
 
 **Art. 2º** - Fica acrescido o art. 15Q na Resolução 717, de 16 de dezembro de 1999, com a seguinte redação: "Art. 15Q - O Diploma de Mérito Odontológico será outorgado aos cirurgiões-dentistas ou bacharéis em odontologia que tenham prestado relevantes serviços na área odontológica no Município de Campinas ou fora dele."
 
-**§ 1º.** - O Diploma de Mérito Odontológico será entregue aos agraciados(as) em Reunião Solene, especialmente convocada para este fi m, preferencialmente no dia 25 de outubro, Dia do Dentista.
+**§ 1º.** - O Diploma de Mérito Odontológico será entregue aos agraciados(as) em Reunião Solene, especialmente convocada para este fim, preferencialmente no dia 25 de outubro, Dia do Dentista.
 
 **§ 2º.** - A indicação de pessoa para o recebimento do Diploma de Mérito Odontológico será feita por vereador ou vereadores."
 

@@ -101,7 +101,7 @@ Reserva de Contingência 10.953
 
 TOTAL GERAL 13.569.456
 
-**Art. 49** - Durante a execução orçamentária , fi ca o Poder Executivo autorizado a:
+**Art. 49** - Durante a execução orçamentária , fica o Poder Executivo autorizado a:
 
 I - Abrir créditos Suplementare s até o limite de 25% (vinte e cinco por cento), da despesa fixada nesta
 

@@ -25,7 +25,7 @@ Art. l' - Fica c ri ado o Municipio de Santa Inês desmembrado do Municipio de C
 
 Par~grafo Único - Os limi tcs do Municlpio de Santa Inês sao os seguintes :
 
-I - Ao Norte :pelos limites in t ermunici p a is de Conce~ - partindo do Riacho do Poço Redondo, nos limi tes com o Esta- Çao, do do Cear~ , segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamandu~ e Guariba - Umbuzeiro e Santa Inês de Bai - XO, cruz a o riacho de Santa Inês e prossegue até o ponto que fi ca entre as propriedades Salsinho e Can e s Cibaúb a e Pol drinho até o Riacho Cabeças, nos .limites com Santana de Mangueira.
+I - Ao Norte :pelos limites in t ermunici p a is de Conce~ - partindo do Riacho do Poço Redondo, nos limi tes com o Esta- Çao, do do Cear~ , segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamandu~ e Guariba - Umbuzeiro e Santa Inês de Bai - XO, cruz a o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Salsinho e Can e s Cibaúb a e Pol drinho até o Riacho Cabeças, nos .limites com Santana de Mangueira.
 
 11 - Ao Leste com o Municipio de Santana de Manguei- ra, pelo Riac ho Cabeças a montanha, até s u as nascentes, na Serra Pintada, n os li mi tes com o Estado de Pernambuco.
 

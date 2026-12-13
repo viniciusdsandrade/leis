@@ -55,7 +55,7 @@ ta desta lei.
 
 **Art. 79** - Até que se opere a correção de que trata o artigo anterior, que será devida a partir do enquadra- mento a ser procedido pela Secretaria da Administração, os pro- ventos dos servidores inativos, civis e militares, ficam reajus tados en 50% (cinquenta por cento), a partir de 12 de julho, e em 50% (cinquenta por cento), a partir de 19 de novembro, toman do-se, para base de cálculo desses percentuais, o valor atual do provento.
 
-**Art. 80** - As pensões pagas è conta do Estado fi car reajustadas em 50% (cinquenta por cento), a partir de 19 de julho, e en 50% (cinquenta por cento), a partir de 12 de novem- bro, calculados sobre o valor atual da pensão.
+**Art. 80** - As pensões pagas è conta do Estado ficar reajustadas em 50% (cinquenta por cento), a partir de 19 de julho, e en 50% (cinquenta por cento), a partir de 12 de novem- bro, calculados sobre o valor atual da pensão.
 
 **Art. 90** - A gratificação de produtividade, ins- tituida pelo art. 42 da Lei nº 3.500, de 14 de novembro de 1969, será atribuída mediante o sistena de pontos, até o limite de 50 (cinquenta), correspondendo, cada un, a 0,02 (dois centésimos) do vencinento do cargo de Agente Fiscal da Fazenda Estadual, có dico TAF-501.1, nivel I.
 

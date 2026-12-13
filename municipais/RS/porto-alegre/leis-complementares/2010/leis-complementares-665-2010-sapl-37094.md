@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3003099105/201
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37094"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/37094/lei_complementar_no_665.docx"
 sha256_fonte: "ab0339f77bc572fa672b4e92cf4fbe1f610f392b5d85769aebbc6037f8d866ea"
-sha256_texto: "008947cd9f647e5d080e86da109f6f7f217ffa372451aec9e3236cef0b6712cc"
+sha256_texto: "7a1a2b65028f079066faa15559aa72ae0c180bca7e78f80dddebd5c887efd88c"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ LEI COMPLEMENTAR Nº 665, DE 29 DE DEZEMBRO DE 2010. Dispõe sobre parcelamento 
 
 **Art. 1º** Os créditos não tributários decorrentes da prestação dos serviços de abastecimento de água e remoção de esgotos, serviços complementares e multas por infrações, disciplinados pela Lei Complementar nº 170, de 31 de de zembro de 1987, e alterações posteriores, exigíveis pelo transcurso do prazo para pagamento, poderão ser parcelados conforme decreto.
 
-**§ 1º** O disposto neste artigo aplica-se aos créditos inscritos ou nã o como dívida ativa, mesmo em fase de execução fi scal já ajuizada, ou que tenham sido objeto de parcelamento anterior, não integralmente quitado, ainda que cance lado por falta de pagamento.
+**§ 1º** O disposto neste artigo aplica-se aos créditos inscritos ou nã o como dívida ativa, mesmo em fase de execução fiscal já ajuizada, ou que tenham sido objeto de parcelamento anterior, não integralmente quitado, ainda que cance lado por falta de pagamento.
 
 **§ 2º** Os débitos deverão ser confessados de forma irretratável e irrevogável.
 
@@ -29,7 +29,7 @@ LEI COMPLEMENTAR Nº 665, DE 29 DE DEZEMBRO DE 2010. Dispõe sobre parcelamento 
 
 **Art. 2º** O débito objeto do parcelamento, acrescido de todos os encargos previstos na Lei Complementar nº 170, de 1987, e alterações posteriores, bem como em sua regulamentação, será consolidado na data do seu requerimento e dividido pelo número de parcelas que forem indicadas pelo devedor, observados o valor mínimo e o número de parcelas estabelecido em decreto.
 
-**§ 1º** O débito parcelado fi cará sujeito à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE, contada da data de consolidação do débito.
+**§ 1º** O débito parcelado ficará sujeito à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE, contada da data de consolidação do débito.
 
 **§ 2º** A falta de pagamento da prestação, na data de seu vencimen to, acarretará a cobrança de multa de 2% (dois por cento) e juros de mora de 1% (um por cento) ao mês, sobre o seu valor atualizado mensalmente pelo mesmo índice utilizado para reajustamento das tarifas do DMAE até o efetivo pagamento.
 
@@ -57,9 +57,9 @@ IV – economias cadastradas no DMAE com tarifa social, nos ter mos do art. 37 d
 
 **§ 1º** O benefício de que trata o caput deste artigo incidirá somente sobre os lançamentos ainda não quitados na data do requerimento do interessado, e o saldo devedor será consolidado, nos termos do art. 50 da Lei Complementar nº 170, de 1987, e alterações posteriores.
 
-**§ 2º** O saldo terá seu valor reduzido no percentual que correspon der ao número de parcelas defi nidas pelo devedor.
+**§ 2º** O saldo terá seu valor reduzido no percentual que correspon der ao número de parcelas definidas pelo devedor.
 
-**§ 3º** O novo parcelamento fi cará limitado a 60 (sessenta) parcelas mensais, observado o valor mínimo da parcela estabelecido em decreto.
+**§ 3º** O novo parcelamento ficará limitado a 60 (sessenta) parcelas mensais, observado o valor mínimo da parcela estabelecido em decreto.
 
 **§ 4º** A opção pelo benefício de que trata o art. 3º desta Lei Com plementar exclui a concessão de quaisquer outros, revogando-se os parcelamen tos anteriormente concedidos, mantidos os benefícios anteriores nas parcelas já quitadas, admitida a transferência de seus saldos para as modalidades desta Lei Complementar.
 
@@ -69,21 +69,21 @@ IV – economias cadastradas no DMAE com tarifa social, nos ter mos do art. 37 d
 
 **Art. 8º** Os benefícios concedidos por esta Lei Complementar não conferem qualquer direito à restituição ou compensação de importâncias já pagas.
 
-**Art. 9º** Na hipótese de existência de ação judicial movida con tra o DMAE, a concessão e o gozo dos benefícios previstos no art. 3º desta Lei Complementar fi cam condicionados à desistência da ação e à renúncia a qualquer alegação de direito sobre os créditos que pretenda parcelar ou pagar, protocolando o demandante requerimento de extinção do processo com resolução de mérito ou petição de renúncia do pedido, nos termos do inc. V do caput do art. 269 da Lei Federal nº 5.869, de 11 de janeiro de 1973 – Código de Processo Civil –, e altera ções posteriores.
+**Art. 9º** Na hipótese de existência de ação judicial movida con tra o DMAE, a concessão e o gozo dos benefícios previstos no art. 3º desta Lei Complementar ficam condicionados à desistência da ação e à renúncia a qualquer alegação de direito sobre os créditos que pretenda parcelar ou pagar, protocolando o demandante requerimento de extinção do processo com resolução de mérito ou petição de renúncia do pedido, nos termos do inc. V do caput do art. 269 da Lei Federal nº 5.869, de 11 de janeiro de 1973 – Código de Processo Civil –, e altera ções posteriores.
 
 **Parágrafo único.** Ficam dispensados os honorários advocatícios em razão da extinção da ação na forma deste artigo.
 
 **Art. 10.** As demais disposições relativas ao parcelamento serão disciplinadas em decreto.
 
-**Art. 11.** Ficam alterados o caput e os §§ 1º e 2º do art. 44 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue: “Art 44. O pagamento pelos serviços complementares poderá, mediante re querimento do interessado, ser efetuado em prestações mensais e sucessivas, conforme fi xado em decreto.
+**Art. 11.** Ficam alterados o caput e os §§ 1º e 2º do art. 44 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue: “Art 44. O pagamento pelos serviços complementares poderá, mediante re querimento do interessado, ser efetuado em prestações mensais e sucessivas, conforme fixado em decreto.
 
-**§ 1º** As prestações fi carão sujeitas à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE.
+**§ 1º** As prestações ficarão sujeitas à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE.
 
 **§ 2º** A falta de pagamento da prestação na data de seu vencimento acarretará a cobrança de multa de 2% (dois por cento) e juros de mora de 1% (um por cento) ao mês, sobre o seu valor atualizado mensalmente pelo mesmo índice utilizado para reajustamento das tarifas do DMAE até o efetivo pagamento.” (NR)
 
-**Art. 12.** Ficam alterados o caput e os §§ 1º e 2º do art. 49 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue: “Art. 49. O pagamento de contas referentes a consumo extraordi nário de água e remoção de esgotos, assim entendido o superior ao dobro da média dos últimos 3 (três) meses, e de multas impostas por infrações a esta Lei Comple mentar poderá, mediante requerimento do interessado, ser efetuado em prestações mensais e sucessivas, conforme fi xado em decreto.
+**Art. 12.** Ficam alterados o caput e os §§ 1º e 2º do art. 49 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue: “Art. 49. O pagamento de contas referentes a consumo extraordi nário de água e remoção de esgotos, assim entendido o superior ao dobro da média dos últimos 3 (três) meses, e de multas impostas por infrações a esta Lei Comple mentar poderá, mediante requerimento do interessado, ser efetuado em prestações mensais e sucessivas, conforme fixado em decreto.
 
-**§ 1º** As prestações fi carão sujeitas à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE.
+**§ 1º** As prestações ficarão sujeitas à correção monetária anual, pela variação positiva do mesmo índice utilizado para reajustamento das tarifas do DMAE.
 
 **§ 2º** A falta de pagamento da prestação na data de seu vencimento acarretará a cobrança de multa de 2% (dois por cento) e juros de mora de 1% (um por cento) ao mês, sobre o seu valor atualizado mensalmente pelo mesmo índice utilizado para reajustamento das tarifas do DMAE até o efetivo pagamento.” (NR)
 

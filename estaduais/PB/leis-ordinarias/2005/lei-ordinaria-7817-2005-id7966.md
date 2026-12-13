@@ -73,7 +73,7 @@ de 2004, passa a vigorar com a seguinte redação:
 
 **Art. 4°** O artigo 4° da Lei nO 7.589, de 09 de junho de 2004, passa a vigorar com a seguinte redação:
 
-"Art. 4° O prêmio de incremento da arrecadação - PIA será considerado de forma isolada e autônoma, não sendo utilizado para fins de cômputo de qualquer vantagem ou indenização, independente de sua natureza ou denominação, e, em qualquer hipótese, não será incorporado à base de cálculo dos proventos de inatividade nem aos vencimentos dos servidores acima referenciados, inclusive a grati fi cação a que se reporta o inciso JI do art. 57 da Lei Complementar 58/03 .". r:::'1L
+"Art. 4° O prêmio de incremento da arrecadação - PIA será considerado de forma isolada e autônoma, não sendo utilizado para fins de cômputo de qualquer vantagem ou indenização, independente de sua natureza ou denominação, e, em qualquer hipótese, não será incorporado à base de cálculo dos proventos de inatividade nem aos vencimentos dos servidores acima referenciados, inclusive a gratificação a que se reporta o inciso JI do art. 57 da Lei Complementar 58/03 .". r:::'1L
 
 •
 

@@ -303,7 +303,7 @@ VI - disponibilizar as informações adequadas quanto à gestão dos riscos dos 
 
 #### CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS
 
-**Art. 13.** O Comitê de Governança, Gestão de Riscos e Controles, o Núcleo de Governança, Gestão de Riscos e Controles e os responsáveis pelo gerenciamento de riscos dos processos organizacionais deverão compartilhar informações entre si, em ﬂuxo contínuo.
+**Art. 13.** O Comitê de Governança, Gestão de Riscos e Controles, o Núcleo de Governança, Gestão de Riscos e Controles e os responsáveis pelo gerenciamento de riscos dos processos organizacionais deverão compartilhar informações entre si, em fluxo contínuo.
 
 **Art. 14.** As iniciativas relacionadas à gestão de riscos existentes no Ibram anteriormente à publicação desta Portaria, deverão ser gradualmente alinhadas à metodologia de gestão de riscos aprovada pelo Comitê de Governança, Gestão de Riscos e Controles.
 

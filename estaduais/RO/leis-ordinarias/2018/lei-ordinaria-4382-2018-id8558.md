@@ -73,11 +73,11 @@ ATENDER A SERVIDORES COM 23.030.04.122.1015.2091 3390 0100 300.000,00 AUXÍLIOS
 
 TOTAL R$ 3.132.905,70
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595406&infr… 2/3
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3121456 e o código CRC C1186AE3.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3121456 e o código CRC C1186AE3.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.341710/2018-27 SEI nº 3121456
 

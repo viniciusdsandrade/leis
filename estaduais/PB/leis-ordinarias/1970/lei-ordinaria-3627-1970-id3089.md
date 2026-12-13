@@ -269,7 +269,7 @@ II - Parccer dos órgãos internos que devam se pronunciar sôbre as contas;
 
 **Art. 37** - Das decisões sôbre a regularidade das contas dos responsáveis poderão recorrer, para o próprio Tribunal, e na for ma do Regimento, os interessados ou o representante do Ministério Pú blico, no prazo de trinta dias. Parágrafo Unico - quando o recurso fôr interposto por interessado, é obrigatória a audiência do Ministério público.
 
-**Art. 38** - Dentro do prezo de cinco anos da decisão defi nitiva sôbre a regularidade das contas, o Ministério público, o res- ponsável, seus herdeiros, sucessores e fiadores poderão requerer a ' revisão do julcado, desde que fundamentado em:
+**Art. 38** - Dentro do prezo de cinco anos da decisão definitiva sôbre a regularidade das contas, o Ministério público, o res- ponsável, seus herdeiros, sucessores e fiadores poderão requerer a ' revisão do julcado, desde que fundamentado em:
 
 I - Irro de cálculo nas contas;
 

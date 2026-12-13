@@ -35,11 +35,11 @@ CONSIDERANDO o disposto no Parecer nº 00390/2019/CONJUR-MC/CGU/AGU, de 15 de ma
 
 **Art. 2º** A Comissão de Política da Assistência Social tem caráter temporário e duração de 1(um) ano.
 
-**Art. 3º** A Comissão de Política da Assistência Social atua no assessoramento do Plenário do Conselho Nacional de Assistência Social - CNAS, tem como função a avaliação, ﬁscalização e proposição para o aperfeiçoamento do Sistema Único da Assistência Social - SUAS, em articulação com os conselhos setoriais e os conselhos de defesa de direitos e tem como competências:
+**Art. 3º** A Comissão de Política da Assistência Social atua no assessoramento do Plenário do Conselho Nacional de Assistência Social - CNAS, tem como função a avaliação, fiscalização e proposição para o aperfeiçoamento do Sistema Único da Assistência Social - SUAS, em articulação com os conselhos setoriais e os conselhos de defesa de direitos e tem como competências:
 
-I - assessorar o exercício do controle social e a ﬁscalização da Política de Assistência Social por meio do acompanhamento e da avaliação da gestão do SUAS;
+I - assessorar o exercício do controle social e a fiscalização da Política de Assistência Social por meio do acompanhamento e da avaliação da gestão do SUAS;
 
-II - subsidiar o acompanhamento e ﬁscalização da manutenção/expansão e aprimoramento dos serviços e programas da Rede Socioassistencial; e
+II - subsidiar o acompanhamento e fiscalização da manutenção/expansão e aprimoramento dos serviços e programas da Rede Socioassistencial; e
 
 III - fomentar a intersetorialidade para o fortalecimento do SUAS.
 
@@ -49,7 +49,7 @@ III - fomentar a intersetorialidade para o fortalecimento do SUAS.
 
 **Art. 4º** A composição da Comissão de Política da Assistência Social será de 8 (oito) Conselheiros, dentre titulares e suplentes do CNAS.
 
-**Parágrafo único.** A composição será paritária e deﬁnida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
+**Parágrafo único.** A composição será paritária e definida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
 
 ##### Seção II — Do Funcionamento
 
@@ -91,7 +91,7 @@ lhes forem pertinentes com a presença de, no mínimo, metade mais um de seus me
 
 **Art. 14.** A cada reunião, a Comissão de Política da Assistência Social apresentará relato das discussões dos assuntos afetos à sua temática, que será apresentado no Plenário do CNAS, para deliberação.
 
-**Parágrafo único.** O relatório ﬁnal das atividades da Comissão de Política da Assistência Social será encaminhado ao Plenário do CNAS, para conhecimento e deliberação.
+**Parágrafo único.** O relatório final das atividades da Comissão de Política da Assistência Social será encaminhado ao Plenário do CNAS, para conhecimento e deliberação.
 
 #### CAPÍTULO III — DISPOSIÇÕES FINAIS
 

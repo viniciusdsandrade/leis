@@ -45,7 +45,7 @@ pes de Ol iveira; da í seguindo caminhos de tropas até o cruzamento com a estr
 
 IV - Ao Sul, com O Municipio de Lagoa .
 
-Art . 20 - O Município de Mato Grosso fi ca integrado à Comarca de Catolé do Rocha .
+Art . 20 - O Município de Mato Grosso fica integrado à Comarca de Catolé do Rocha .
 
 Art . 30 - A instalaçã o do Município dar - se - á em 10 de j aneiro , com a posse do Prefeito , Vice - Prefe i to e Ve r eadores , eleitos em pleito d i reto e simultâneo com os demais municípios do País .
 

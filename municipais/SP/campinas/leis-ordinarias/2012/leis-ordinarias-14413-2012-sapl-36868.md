@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36868"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36868/36868_texto_integral.pdf"
 sha256_fonte: "577a1b0e7dfb9c5e7986057d43b09db705fbbef9ffbe79a04eac2401532820f6"
-sha256_texto: "044940fd377dd477fee3059c255482e0b120b37e403db44ddc0ebe198ac12d75"
+sha256_texto: "1ae923994ddb5bee1893c2ccb78c75725a130ecf99861b1f30058220109dd3df"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** Fica criada a Gratificação por Desempenho de Atividade Delegada, nos termos especificados nesta lei, a ser mensalmente paga aos integrantes da Polícia Militar e da Polícia Civil que exercem atividade municipal delegada ao Estado de São Paulo por força de convênio celebrado com o Município de Campinas.
 
-**§ 1º** O valor da gratificação por desempenho de atividade delegada será fixado pelo Executivo, mediante decreto, de acordo com a natureza e a complexidade das atividades objeto de cada convênio, respeitadas as disponibilidades orçamentárias e financeiras verifi cadas e levadas em consideração por ocasião da assinatura do ajuste ao qual se refira.
+**§ 1º** O valor da gratificação por desempenho de atividade delegada será fixado pelo Executivo, mediante decreto, de acordo com a natureza e a complexidade das atividades objeto de cada convênio, respeitadas as disponibilidades orçamentárias e financeiras verificadas e levadas em consideração por ocasião da assinatura do ajuste ao qual se refira.
 
 **§ 2º** O pagamento da gratificação é incompatível com a percepção de outras vantagens de mesma natureza.
 

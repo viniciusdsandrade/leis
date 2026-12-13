@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37339"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37339/37339_texto_integral.pdf"
 sha256_fonte: "53432aeaea53e51b8950f283feb9dc618867af19d930ce54dedfbe6e07f19946"
-sha256_texto: "01d3f55d2baa667fa9ddcd810acd5b0d3a41a2e787c021b611e6d9b49040d0d4"
+sha256_texto: "d98f51e886cb917be1964f979297ac6dd196261ac8b75fac37ff08944335e1f8"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** Fica concedido Diploma 'Ana Nery' a Edleusa Barbosa da Silva pelos relevantes serviços prestados a Campinas, especialmente na área da saúde.
 
-**Art. 2º** À homenageada será entregue medalha conforme especiﬁcações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue medalha conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

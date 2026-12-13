@@ -21,7 +21,7 @@ Auto riza a doaçã o de um terre no do Es- tado a Prefe itura Muni cipal de Jo�
 
 O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Poder Execu tivo autor izado a doar a Prefe itura Muni cipal de João Pesso a um terre no urban o, local izado na confl uênci a das aveni das D.Ped ro I com Princ esa Isabe l, nesta Capi- tal, com os limit es e dimen sões segui ntes: 39m ao sul; 48m ao norte ; 58m ao nasce nte e 65m ao poen te, total izand o 2.630 m 2 •
+Art. lQ - Fica o Poder Execu tivo autor izado a doar a Prefe itura Muni cipal de João Pesso a um terre no urban o, local izado na confluênci a das aveni das D.Ped ro I com Princ esa Isabe l, nesta Capi- tal, com os limit es e dimen sões segui ntes: 39m ao sul; 48m ao norte ; 58m ao nasce nte e 65m ao poen te, total izand o 2.630 m 2 •
 
 Art. 2Q - A área enfoc ada no artig o anter ior desti na- se à const rução , por parte da Prefe itura Muni cipal da Capi tal, de prédi o desti nado a abrig ar Secre taria s Muni cipai s.
 

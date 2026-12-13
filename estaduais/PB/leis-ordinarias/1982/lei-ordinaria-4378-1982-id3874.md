@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - As operações de auto-financiamento terão prazos de carência e de amortização de acordo com o disposto na legis- lação vigente, observadas as disponibilidades da Secretaria de Energia e Recursos Minerais do Estado da Paraíba.
 
-**Art. 3º** - 0 Estado da Paraíba vinculará recursos de suas parcelas do IC! - Imposto sobre Circulação de Mercadorias, como carantia às operações referidas no art. 19 desta Lei, em montante sufi ciente a assegurar o pagarento dos serviços e obras realizados nos ter nos deste diploma legal.
+**Art. 3º** - 0 Estado da Paraíba vinculará recursos de suas parcelas do IC! - Imposto sobre Circulação de Mercadorias, como carantia às operações referidas no art. 19 desta Lei, em montante suficiente a assegurar o pagarento dos serviços e obras realizados nos ter nos deste diploma legal.
 
 POLICADO NO D. OFICIAL DESTA DATA Em 12/Maia / 1982.
 

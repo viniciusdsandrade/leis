@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37869"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37869/37869_texto_integral.pdf"
 sha256_fonte: "aafc1f937c1dc458673598403a8ba4a6631389a1d8ece5df176c47acdb5609a7"
-sha256_texto: "67b56971b8221a09fca8bc7446ec6dbd047b525f06235b0421304b43dc464cff"
+sha256_texto: "4b7ebd97c90d3a8b448c95c9c806ff934d4a6dbbab7b19b760f2628a68f9f65e"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Fica o poder Executivo Municipal autorizado a celebrar o termo de filiação à Associação Brasileira de Municípios, entidade privada sem fins lucrativos, respectivamente inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda - CNPJ/MF sob o nº 33.970.559/0001-01, para consecução dos objetivos e finalidades previstos em seu estatuto social.
 
-Art. 2º- Fica o Poder Executivo autorizado a contribuir mensalmente para a entidade mencionada no art. 1º desta Lei os valores que forem defi nidos pela Assembleia Geral daquela associação, na forma prevista no estatuto social da entidade.
+Art. 2º- Fica o Poder Executivo autorizado a contribuir mensalmente para a entidade mencionada no art. 1º desta Lei os valores que forem definidos pela Assembleia Geral daquela associação, na forma prevista no estatuto social da entidade.
 
 **Art. 3º** - O Município consignará, obrigatoriamente, a contribuição mensal de que trata esta Lei nos orçamentos futuros.
 

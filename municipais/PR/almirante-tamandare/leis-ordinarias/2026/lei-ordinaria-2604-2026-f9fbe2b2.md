@@ -74,7 +74,7 @@ www.diariomunicipal.com.br/amp
 24
 
 Paraná , 15 de Outubro de 2026 • Diário Oficial dos Municípios do Paraná • ANO XV | Nº 3637
-seus conhecimentos e experiências proﬁssionais ou de vida, possam
+seus conhecimentos e experiências profissionais ou de vida, possam
 contribuir para a discussão dos assuntos em exame.‖
 Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas
 as disposições em contrário.

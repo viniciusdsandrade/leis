@@ -147,7 +147,7 @@ II - Na Categoria Funcional Supervisor de Ensino - Código-MAG-402:
 
 a) para a classe Supervisor de Ensino-Código MAG-402.2, os integrantes das classes Su- pervisor de Ensino MAG-402.1, que possuam curso de licenciatura plena em pedagogia, com habilitação em Supervisão Escolar;
 
-b) para a classe Supervisor de Ensino-Código MAG-402.3, os integrantes da Categoria Funcional MAG-402, que possuam curso de licenciatura plena em Pedagogia, com habi litação em Supervisão Escolar mais curso a nível de pós-graduação na área específi ca, com carga horária mínima de 360 (tre- zentas e sessenta) horas/aula;
+b) para a classe Supervisor de Ensino-Código MAG-402.3, os integrantes da Categoria Funcional MAG-402, que possuam curso de licenciatura plena em Pedagogia, com habi litação em Supervisão Escolar mais curso a nível de pós-graduação na área específica, com carga horária mínima de 360 (tre- zentas e sessenta) horas/aula;
 
 c) para a classe Supervisor de Ensino-Código MAG-402.4, os integrantes da Categoria Funcional MAG-402, que possuam curso de licenciatura plena em Pedagogia com habi- litação em Supervisão Escolar mais curso de mestrado na área específica.
 
@@ -173,7 +173,7 @@ a) para a classe Técnico em Educação- Código MAG-405.2, os integrantes da cl
 
 b) para a classe Técnico em Educação- Código MAG-405.3, os integrantes da Categoria 4 - Funcional MAG-405, portadores de curso de Pedagogia com habi- licenciatura plena em
 
-10. litação em Administração Escolar mais curso a nível de pós-graduação, na área específi ca com carga horária mínima de 360 (trezen tas e sessenta) horas/aula;
+10. litação em Administração Escolar mais curso a nível de pós-graduação, na área específica com carga horária mínima de 360 (trezen tas e sessenta) horas/aula;
 
 c) para a classe Técnico em Educação-Código MAG-405.4, os integrantes da Categoria Fun cional MAG-405, portadores de curso de li- cenciatura plena em Pedagogia com habilita ção em Administração Escolar mais curso de mestrado na area especifica.
 

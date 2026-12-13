@@ -53,7 +53,7 @@ Serviços e Transferência de Renda no âmbito do SUAS.
 
 **Art. 4º** A composição da Comissão de Acompanhamento de Benefícios e Transferência de Renda será de 8 (oito) Conselheiros, dentre titulares e suplentes do CNAS.
 
-**Parágrafo único.** A composição será paritária e deﬁnida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
+**Parágrafo único.** A composição será paritária e definida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
 
 ##### Seção II — Do Funcionamento
 
@@ -93,7 +93,7 @@ Serviços e Transferência de Renda no âmbito do SUAS.
 
 **Art. 14.** A cada reunião a Comissão de Acompanhamento de Benefícios e Transferência de Renda apresentará relato das discussões dos assuntos afetos à sua temática, que será apresentado no Plenário do CNAS para deliberação.
 
-**Parágrafo único.** O relatório ﬁnal das atividades da Comissão de Acompanhamento de Benefícios e Transferência de Renda será encaminhado ao Plenário do CNAS para conhecimento e deliberação.
+**Parágrafo único.** O relatório final das atividades da Comissão de Acompanhamento de Benefícios e Transferência de Renda será encaminhado ao Plenário do CNAS para conhecimento e deliberação.
 
 #### CAPÍTULO III — DISPOSIÇÕES FINAIS
 

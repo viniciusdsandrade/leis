@@ -51,7 +51,7 @@ VII - e-mail.
 
 \* I As empresas referidas neste artigo deverão o acessar o cadastro a fim de tomar conhecimento dos consumidores inscritos.
 
-**§2°** Enquanto vigorar a relação de consumo, as empresas que mantiverem operações econômicas com o usuário cadastrado fi cam excluídas das vedações de que trata o caput. exceto para a venda e a divulgação de novos produtos ou serviços.
+**§2°** Enquanto vigorar a relação de consumo, as empresas que mantiverem operações econômicas com o usuário cadastrado ficam excluídas das vedações de que trata o caput. exceto para a venda e a divulgação de novos produtos ou serviços.
 
 \* 3° O consumidor poderá cadastrar somente linhas telefôni cas registradas em seu nome, respeitando o limite máximo de 3 (três) números.
 

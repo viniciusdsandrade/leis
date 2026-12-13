@@ -69,7 +69,7 @@ Parágrafo umco. EST ADO DA PARAÍBA " Entende-se como crédito tributári o, o 
 
 Al't. 61. Somente o depósito em dinheiro da importância exigida, a partir de quando efetivado, evitará ou sustará a incidência dos acréscimos legais de que trata o art. 59.
 
-**Art. 62.** A incidência dos acréscimos legais sobre os débitos fi scais do falido será feita até a data da sentença declaratória da fa lência, ficando suspensa por um ano, a partir dessa data.
+**Art. 62.** A incidência dos acréscimos legais sobre os débitos fiscais do falido será feita até a data da sentença declaratória da fa lência, ficando suspensa por um ano, a partir dessa data.
 
 § r Se os débitos de que trata o "capuC' não forem liquidados até 30 (trinta) dias após o término do prazo prev isto neste artigo. os acréscimos legais serão calculados até a data do pagamento, incl ui ndo o período em que esteve suspensa a exigência.
 

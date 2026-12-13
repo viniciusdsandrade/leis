@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37689/37689_texto_integral.pdf"
 sha256_fonte: "8e561aa977a2704fb248ccd9628e1d7c0003d7b5d6722b308ca21ab374d670ec"
-sha256_texto: "a611d46f199ee98e25ce764fe3099edf33f205fa01d997dcca039528185d5784"
+sha256_texto: "f62e2a3beb9b7a0e8649e2613ec6845e3783c07f0ec1bc93f0f65ca071ea6fe6"
 baixado_em: "2026-10-21"
 ---
 
@@ -111,7 +111,7 @@ VII - reavaliar os programas em execução, no máximo a cada 02 (dois) anos, vi
 
 a) o efetivo respeito às regras e princípios do Estatuto da Criança e do Adolescente, às resoluções expedidas pelo Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, em todos os níveis referentes à modalidade de atendimento prestado;
 
-b) a qualidade e efi ciência do trabalho desenvolvido, atestadas pelo Conselho Tutelar, pelo Ministério Público e pela Justiça da Infância e da Juventude; e
+b) a qualidade e eficiência do trabalho desenvolvido, atestadas pelo Conselho Tutelar, pelo Ministério Público e pela Justiça da Infância e da Juventude; e
 
 c) em se tratando de programas de acolhimento institucional ou familiar, serão considerados os índices de sucesso na reintegração familiar ou de adaptação à família substituta, conforme seja o caso;
 
@@ -137,7 +137,7 @@ XVII - mobilizar a opinião pública no sentido da indispensável participação
 
 XVIII - incentivar a capacitação e o aperfeiçoamento de recursos humanos necessários ao adequado cumprimento da Lei Federal n. 8.069/90 podendo, para tanto, formalizar convênios.
 
-**Parágrafo único** - A gestão do Fundo Municipal para Defesa da Criança e do Adolescente - FMDCA, a que se refere o inciso II deste artigo, é de responsabilidade exclusiva do Conselho Municipal dos Direitos da Criança e do Adolescente – CMDCA, fi cando terminantemente proibida a terceirização ou privatização desta competência ou qualquer outra forma de delegação desta atribuição.
+**Parágrafo único** - A gestão do Fundo Municipal para Defesa da Criança e do Adolescente - FMDCA, a que se refere o inciso II deste artigo, é de responsabilidade exclusiva do Conselho Municipal dos Direitos da Criança e do Adolescente – CMDCA, ficando terminantemente proibida a terceirização ou privatização desta competência ou qualquer outra forma de delegação desta atribuição.
 
 **Art. 13** - O Regimento Interno a que se refere o inciso X do artigo 12 desta Lei deve prever, entre outros, os seguintes itens:
 
@@ -163,7 +163,7 @@ VI - a possibilidade de discussão de temas que não tenham sido previamente inc
 
 VII - o quórum mínimo necessário à instalação das reuniões ordinárias e extraordinárias do Conselho Municipal dos Direitos da Criança e do Adolescente – CMDCA;
 
-VIII - as situações nas quais será exigido quórum qualifi cado para a tomada de decisões, discriminando-o;
+VIII - as situações nas quais será exigido quórum qualificado para a tomada de decisões, discriminando-o;
 
 IX - a criação de comissões e grupos de trabalho que deverão ser compostos preferencialmente de forma paritária;
 
@@ -225,7 +225,7 @@ III - 07 (sete) membros titulares representando a sociedade civil, por meio de o
 
 **Art. 17** - O processo de escolha dos representantes da sociedade civil organizada junto ao Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA dar-se-á da seguinte forma:
 
-I - designação, pelo Colegiado do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, de uma comissão eleitoral, composta exclusivamente por representantes da sociedade civil, conselheiros no atual mandato e/ou colaboradores externos identifi cados pela notória legitimidade e competência, para desempenhar as funções de mobilização, organização, condução e realização do pleito;
+I - designação, pelo Colegiado do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, de uma comissão eleitoral, composta exclusivamente por representantes da sociedade civil, conselheiros no atual mandato e/ou colaboradores externos identificados pela notória legitimidade e competência, para desempenhar as funções de mobilização, organização, condução e realização do pleito;
 
 II - convocação do processo eleitoral pelo Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA em até 60 (sessenta) dias antes do término do mandato;
 

@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** O art. 3º da Lei Complementar nº 315, de 06 de junho de 2025, passa a vigorar com a seguinte redação: “Art. 3º ................................................................................................ .............................................................................................................
 
-**§ 1º** Os limites individualizados de que trata o caput serão ﬁxados da seguinte forma:
+**§ 1º** Os limites individualizados de que trata o caput serão fixados da seguinte forma:
 
 I - para os Poderes Executivo e Legislativo:
 
@@ -35,7 +35,7 @@ a) no exercício de 2027, equivalerá às dotações orçamentárias relativas �
 
 b) nos exercícios posteriores a 2027, equivalerá ao valor do limite referente ao exercício imediatamente anterior, corrigido nos termos do § 2º deste artigo.
 
-**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
+**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
 
 I - o crescimento real da despesa primária corrente não poderá ser inferior a 0,6% (seis décimos por cento) nem superior a 2,5% (dois e meio por cento) ao ano;
 

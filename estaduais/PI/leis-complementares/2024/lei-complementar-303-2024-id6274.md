@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o P
 
 "Art. 28. ........................................................................... .........................................................................................
 
-**§ 3º** O valor da indenização prevista no inciso IV será ﬁxado anualmente por ato da Presidência do Tribunal de Justiça." (NR)
+**§ 3º** O valor da indenização prevista no inciso IV será fixado anualmente por ato da Presidência do Tribunal de Justiça." (NR)
 
 **Art. 2º** O Anexo VI, da LCE nº 230, de 2017, passa a vigorar com a seguinte alteração quanto ao adicional de periculosidade:
 

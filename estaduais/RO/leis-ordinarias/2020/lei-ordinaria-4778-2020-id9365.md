@@ -59,9 +59,9 @@ APOIAR ENTIDADES PÚBLICAS E PRIVADAS 17.012.10.301.2084.0253 3350 0100 5.000.00
 
 4450 0100 2.000.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011660137 e o código CRC EE88C0C8.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011660137 e o código CRC EE88C0C8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.197476/2020-17 SEI nº 0011660137
 

@@ -330,7 +330,7 @@ III - autorização da autoridade competente da empresa pública ou sociedade de
 
 **Art. 27.** O edital de licitação para registro de preços observará o disposto neste Decreto e respectivos regulamentos, e contemplará, no mínimo:
 
-I - a especificação ou descrição do objeto, que explicitará o conjunto de elementos necessários e sufi cientes, com nível de precisão adequado para a caracterização do bem ou serviço, inclusive definindo as respectivas unidades de medida usualmente adotadas;
+I - a especificação ou descrição do objeto, que explicitará o conjunto de elementos necessários e suficientes, com nível de precisão adequado para a caracterização do bem ou serviço, inclusive definindo as respectivas unidades de medida usualmente adotadas;
 
 II - a estimativa de quantidades a serem adquiridas pela Entidade Gerenciadora e Entidades Participantes;
 
@@ -370,7 +370,7 @@ I - serão registrados na ata respectiva os preços e quantitativos do licitante
 
 II - será incluído na ata, na forma de anexo, o registro dos licitantes que aceitarem cotar os bens ou serviços com preços iguais aos do licitante vencedor na sequência da classificação do certame, assim como dos licitantes que mantiverem suas propostas originais;
 
-III - o preço registrado com indicação dos fornecedores será divulgado no Portal de Compras do Governo do Estado, na forma prevista no art. 6º deste Decreto, e fi cará disponibilizado durante a vigência da Ata de Registro de Preços; e
+III - o preço registrado com indicação dos fornecedores será divulgado no Portal de Compras do Governo do Estado, na forma prevista no art. 6º deste Decreto, e ficará disponibilizado durante a vigência da Ata de Registro de Preços; e
 
 IV - a ordem de classificação dos licitantes registrados na ata deverá ser respeitada nas contratações.
 

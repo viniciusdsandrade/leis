@@ -477,7 +477,7 @@ V - a capacidade de liderança, de iniciativa e preste- za de decisão;
 
 VI - trabalhos jurídicos publicados.
 
-**Art. 40** - Os elementos constantes do Art. 39 serão especifi cados individualmente em itens e apresentados pelo Corregedor ao Procurador Geral do Estado, que atribuirá peso de 10 (dez) a 100 (cem).
+**Art. 40** - Os elementos constantes do Art. 39 serão especificados individualmente em itens e apresentados pelo Corregedor ao Procurador Geral do Estado, que atribuirá peso de 10 (dez) a 100 (cem).
 
 Parágrafo Único - Da decisão do Procurador Geral do Estado não caberá recurso.
 

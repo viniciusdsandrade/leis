@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 6.979.253,62 (seis milhões, novecentos e setenta e nove mil, duzentos e cinquenta e três reais e sessenta e dois centavos), em favor da Unidade Orçamentária Secretaria de Estado da Agricultura - SEAGRI, para dar cobertura orçamentária às despesas correntes e de capital, no presente exercício, indicadas no Anexo Único.
 
-**Parágrafo único.** O superavit ﬁnanceiro indicado no caput deste artigo é proveniente de reprogramação do saldo ﬁnanceiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
+**Parágrafo único.** O superavit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -45,7 +45,7 @@ Lei N° 5.002, DE 20 DE MAIO DE 2021. (0018080239) SEI 0035.151514/2021-68 / pg.
 
 ESTADO DA 6.979.253,62 AGRICULTURA - SEAGRI APOIAR O 19.001.20.608.2011.2021 DESENVOLVIMENTO DA 449052 0616 3.345.691,28 AGRICULTURA FAMILIAR 449093 0616 2.402.264,34 449052 1300 228.983,28 449093 1300 2.314,72 FORTALECER O 19.001.21.631.2101.2100 PROGRAMA NACIONAL 339030 0616 120.652,00 DE CRÉDITO FUNDIÁRIO 339039 0616 714.842,00 449052 0616 164.506,00 TOTAL R$ 6.979.253,62
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018080239 e o código CRC EA9BB580.
 

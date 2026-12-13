@@ -97,7 +97,7 @@ III - Órgãos Regionais - Assessorias Fegionais de Programação e Crganento (A
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMNTO DO ESTADO (CODESE)
 
-Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 
@@ -137,7 +137,7 @@ XVII - exercer outras atividades necessarias au cumprimento de suas finali- dade
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMNTO DO ESTADO (CODESE)
 
-Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 
@@ -175,7 +175,7 @@ XVII - exercer outras atividades necessarias au cumprimento de suas finali- dade
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO (CODESE)
 
-**Art. 50** - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+**Art. 50** - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 

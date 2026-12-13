@@ -221,7 +221,7 @@ h) VETADO.
 
 i) requisitos de qualificação dos docen tes das escolas ou instituições inter as de capacitação profissional de pessoal de Administração pública Estadual. $ 10 - A correspondência das posições das carreiras a escala de vencimentos será definida em Lei especifica. $ 20 - Na organicação dos planos de car reira observar-se-á ainda o seguinte:
 
-a) nos planos de carreira serão especifi cadas as atribuições básicas das carreiras distribuídas pelas resped tivas classes observadas as normas legais e regulamentares em vigor;
+a) nos planos de carreira serão especificadas as atribuições básicas das carreiras distribuídas pelas resped tivas classes observadas as normas legais e regulamentares em vigor;
 
 b) as normas previstas no inciso V serão organizadas sob forma de Regimento de Formação, Aperfeiçoamento Pro vas e Títulos para respectivas Pecretarias de Estado, bem, domo para as autarquias e fundações públicas mantidas pelo Estado. os cursos de aperfeiçoamento de natu reza gerencial, destinados ao exercício das funções de direção referi das neste artigo, terão duração e conteúdo programático especiais.
 
@@ -379,7 +379,7 @@ Parágrafo Onico - Os funcionários de que trata o "caput" deste artigo, possuid
 
 **Art. 50** - VETADO Parágrafo Onico - VETADO.
 
-**Art. 51** - As autarquias e as fundações em seus planos de carreira próprios utilizarão como parâmetros, para fi xação dos vencimentos, os princípios estabelecidos nesta Lei Com plementar para os cargos com nivel de escolaridade corresponden- te. Parágrafo Onico - Fica autorizada a Secretaria funcioná de Estado da Administração a proceder a inclusão dos
+**Art. 51** - As autarquias e as fundações em seus planos de carreira próprios utilizarão como parâmetros, para fixação dos vencimentos, os princípios estabelecidos nesta Lei Com plementar para os cargos com nivel de escolaridade corresponden- te. Parágrafo Onico - Fica autorizada a Secretaria funcioná de Estado da Administração a proceder a inclusão dos
 
 rios do Quadro Permanente nas classes mencionadas no artigo desta Lei Complementar. Artigo 52 - Os efeitos financeiros desta Lei Complementar vigorarão a partir do mês da inclusão dos funcioná- rios por transposição nos respectivos planos de carreira.
 

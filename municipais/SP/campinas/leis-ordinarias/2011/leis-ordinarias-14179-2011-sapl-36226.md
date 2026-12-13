@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36226"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36226/36226_texto_integral.pdf"
 sha256_fonte: "8d26020ca01b3f53e0ac1305cc393283ab190b6d6ca3487d35483c325a32d8a1"
-sha256_texto: "bf31764da9f1c0eb987afbab924d6ae73d1355fd54cb761a6236273ff1644cce"
+sha256_texto: "6af5aafb112955293f3299368078d60165cf97d924327e11bab8e5d1f5657956"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ CRIA O PROGRAMA DE INCREMENTO À AGRICULTURA FAMILIAR NO MUNICÍPIO DE CAMPINAS 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica, no Município de Campinas, criado o Programa de Incremento à Agricultura Familiar, com a ﬁnalidade incentivar e incrementar a agricultura desenvolvida por pequenos produtores e grupos familiares, em terrenos públicos ou de sua propriedade, destinado ao cultivo de hortaliças, legumes, ﬂores, plantas medicinais e frutíferas.
+**Art. 1º** - Fica, no Município de Campinas, criado o Programa de Incremento à Agricultura Familiar, com a finalidade incentivar e incrementar a agricultura desenvolvida por pequenos produtores e grupos familiares, em terrenos públicos ou de sua propriedade, destinado ao cultivo de hortaliças, legumes, flores, plantas medicinais e frutíferas.
 
 **Parágrafo único** -VETADO .
 

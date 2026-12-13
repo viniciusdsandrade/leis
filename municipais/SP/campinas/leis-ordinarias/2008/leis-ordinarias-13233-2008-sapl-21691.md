@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/21691"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/21691/21691_texto_integral.pdf"
 sha256_fonte: "d96d8a2e05e4c349bea97a63ba1d7d1c0467c8eddb572fbeb986488b54709bbd"
-sha256_texto: "6276732440e77f3f85b2ddbf4fd941d222cf4e9327eeb5be6bbebb35e5667da0"
+sha256_texto: "2b3597d2da6abcfbe519056c76e2be70cc3393611787dde1ab86d50ae4042b9a"
 baixado_em: "2026-10-22"
 ---
 
@@ -25,11 +25,11 @@ DISPÕE SOBRE A PINTURA DE GRAFFITI COMO ELEMENTO CONSTITUTIVO DO MOVIMENTO HIP 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica autorizada a pintura de grafﬁti, como arte e comunicação do movimento Hip Hop, em locais previamente determinados e autorizados pela Prefeitura Municipal de Campinas, quando se tratarem de propriedade pública.
+Art. 1º- Fica autorizada a pintura de graffiti, como arte e comunicação do movimento Hip Hop, em locais previamente determinados e autorizados pela Prefeitura Municipal de Campinas, quando se tratarem de propriedade pública.
 
-**Parágrafo único** – Os locais de que trata o caput deste artigo serão deﬁnidos pela Administração Pública que os identiﬁcará e os discriminará por região administrativa, conforme critérios deﬁnidos pelo Poder Público.
+**Parágrafo único** – Os locais de que trata o caput deste artigo serão definidos pela Administração Pública que os identificará e os discriminará por região administrativa, conforme critérios definidos pelo Poder Público.
 
-**Art. 2º** – Os proprietários de bens particulares que tiverem interesse em colocar seus bens à disposição para a pintura de grafﬁti darão diretamente as devidas autorizações ao responsável pelo projeto.
+**Art. 2º** – Os proprietários de bens particulares que tiverem interesse em colocar seus bens à disposição para a pintura de graffiti darão diretamente as devidas autorizações ao responsável pelo projeto.
 
 **Art. 3º** – O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias de sua publicação.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36704"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36704/36704_texto_integral.pdf"
 sha256_fonte: "3109518682844c3931aee385c2ade63d85246303d22ba15e85cc7c633dbf2f2b"
-sha256_texto: "3deee824f54e4059c2fea009b2013e9aaf77b887b6f2b8b723e030618fb0c548"
+sha256_texto: "f2c895b2368efe712d9010c935df41859b265f7d92d6425b008196021884a167"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica alterado o art. 2º da Lei Municipal nº 13.101, de 08 de outubro de 2007, que passa a vigorar com a seguinte redação:
 
-“Art. 2º O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Proﬁssionais da Educação, ora criado, será composto por 19 (dezenove) membros titulares, e seus respectivos suplentes, na forma seguinte:
+“Art. 2º O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, ora criado, será composto por 19 (dezenove) membros titulares, e seus respectivos suplentes, na forma seguinte:
 
 I - 04 (quatro) representantes do Poder Executivo Municipal, sendo pelo menos 02 (dois) da Secretaria Municipal de Educação;
 
@@ -59,9 +59,9 @@ XI - 01 (um) representante do Conselho Tutelar.
 
 **§ 6º** - Ficam impedidos de integrar o Conselho do FUNDEB:
 
-I - cônjuge e parentes consanguíneos ou aﬁns, até terceiro grau, do Prefeito, do Vice- Prefeito e dos Secretários Municipais;
+I - cônjuge e parentes consanguíneos ou afins, até terceiro grau, do Prefeito, do Vice- Prefeito e dos Secretários Municipais;
 
-II - tesoureiro, contador ou funcionário de empresa de assessoria ou consultoria que prestem serviços relacionados à administração ou controle interno dos recursos do Fundo, bem como cônjuges, parentes consanguíneos ou aﬁns, até terceiro grau, desses proﬁssionais;
+II - tesoureiro, contador ou funcionário de empresa de assessoria ou consultoria que prestem serviços relacionados à administração ou controle interno dos recursos do Fundo, bem como cônjuges, parentes consanguíneos ou afins, até terceiro grau, desses profissionais;
 
 III - estudantes que não sejam emancipados; e
 

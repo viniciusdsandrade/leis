@@ -23,7 +23,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedida a D. Maria da Concei ção Magalhães, filha do falecido servidor público Olavo Augusto Magalhães, a pensão mensal. de ($ 500,00 (quinhentos cruzeiros)•
 
-**Parágrafo único** - Na hipótese de vir a benefi ciária a contrair núpcias ou erercer qualquer emprêgo remunerado, perderá os benefícios acima previstos.
+**Parágrafo único** - Na hipótese de vir a beneficiária a contrair núpcias ou erercer qualquer emprêgo remunerado, perderá os benefícios acima previstos.
 
 **Art. 29** - O Governador do Estado abrirá o cré dito necessário à execução desta Lei.
 

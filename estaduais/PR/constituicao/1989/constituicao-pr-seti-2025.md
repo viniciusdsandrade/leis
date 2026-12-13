@@ -50,7 +50,7 @@ IV - a garantia da aplicação da justiça, devendo prover diretamente o custeio
 
 V - a busca permanente do desenvolvimento e da justiça social;
 
-VI - a prestação eﬁciente dos serviços públicos, garantida a modicidade das tarifas;
+VI - a prestação eficiente dos serviços públicos, garantida a modicidade das tarifas;
 
 VII - o respeito incondicional à moralidade e à probidade administrativas;
 
@@ -88,9 +88,9 @@ I - as áreas, nas ilhas oceânicas e costeiras, que estiverem em seu domínio, 
 
 I - as áreas, nas ilhas oceânicas e costeiras, que estiverem em seu domínio, excluídas aquelas sob o domínio da União, dos Municípios ou de terceiros; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-II - as ilhas ﬂuviais e lacustres e as terras devolutas situadas em seu território, não pertencentes à União;
+II - as ilhas fluviais e lacustres e as terras devolutas situadas em seu território, não pertencentes à União;
 
-III - as águas superﬁciais ou subterrâneas, ﬂuentes, emergentes e em depósitos, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União;
+III - as águas superficiais ou subterrâneas, fluentes, emergentes e em depósitos, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União;
 
 IV - os rendimentos decorrentes das atividades e serviços de sua competência e da exploração dos bens imóveis de se domínio. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -98,7 +98,7 @@ IV - os rendimentos decorrentes das atividades e serviços de sua competência e
 
 **Art. 9º.** Cabe ao Estado explorar, diretamente ou mediante concessão, a ser outorgada após licitação pública, os serviços locais de gás canalizado, na forma da Lei. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**Art. 10.** Os bens imóveis do Estado não podem ser objeto de doação ou de utilização gratuita, salvo, e mediante lei, se o beneﬁciário for pessoa jurídica de direito público interno, órgão ou fundação de sua administração indireta ou entidade de assistência social sem ﬁns lucrativos, declarada de utilidade pública, ou para ﬁns de assentamentos de caráter social. (vide Lei 9538 de 16/01/1991) (vide Lei 9549 de 22/01/1991) (vide Lei 9578 de 14/03/1991) (vide Lei 9758 de 17/10/1991) (vide Lei 9757 de 17/10/1991) (vide Lei 9790 de 29/10/1991) (vide Lei 9794 de 31/10/1991) (vide Lei 9833 de 05/12/1991) (vide Lei 9861 de 20/12/1991) (vide Lei 9961 de 06/05/1992) (vide Lei 9962 de 06/05/1992) (vide Lei 10041 de 16/07/1992) (vide Lei 10062 de 16/07/1992) (vide Lei 10354 de 13/07/1993) (vide Lei 10383 de 14/07/1993) (vide Lei 10545 de 10/12/1993) (vide Lei 10764 de 09/05/1994) (vide Lei 10765 de 09/05/1994) (vide Lei 10787 de 10/05/1994) (vide Lei 10906 de 21/09/1994) (vide Lei 10907 de 21/09/1994) (vide Lei 10957 de 15/12/1994) (vide Lei 10975 de 27/12/1994) (vide Lei 11023 de 29/12/1994) (vide Lei 11024 de 29/12/1994) (vide Lei 11624 de 06/12/1996) (vide Lei 12017 de 07/01/1998) (vide Lei 12110 de 06/04/1998) (vide Lei 13234 de 18/07/2001) (vide Lei 15469 de 29/03/2007)
+**Art. 10.** Os bens imóveis do Estado não podem ser objeto de doação ou de utilização gratuita, salvo, e mediante lei, se o beneficiário for pessoa jurídica de direito público interno, órgão ou fundação de sua administração indireta ou entidade de assistência social sem fins lucrativos, declarada de utilidade pública, ou para fins de assentamentos de caráter social. (vide Lei 9538 de 16/01/1991) (vide Lei 9549 de 22/01/1991) (vide Lei 9578 de 14/03/1991) (vide Lei 9758 de 17/10/1991) (vide Lei 9757 de 17/10/1991) (vide Lei 9790 de 29/10/1991) (vide Lei 9794 de 31/10/1991) (vide Lei 9833 de 05/12/1991) (vide Lei 9861 de 20/12/1991) (vide Lei 9961 de 06/05/1992) (vide Lei 9962 de 06/05/1992) (vide Lei 10041 de 16/07/1992) (vide Lei 10062 de 16/07/1992) (vide Lei 10354 de 13/07/1993) (vide Lei 10383 de 14/07/1993) (vide Lei 10545 de 10/12/1993) (vide Lei 10764 de 09/05/1994) (vide Lei 10765 de 09/05/1994) (vide Lei 10787 de 10/05/1994) (vide Lei 10906 de 21/09/1994) (vide Lei 10907 de 21/09/1994) (vide Lei 10957 de 15/12/1994) (vide Lei 10975 de 27/12/1994) (vide Lei 11023 de 29/12/1994) (vide Lei 11024 de 29/12/1994) (vide Lei 11624 de 06/12/1996) (vide Lei 12017 de 07/01/1998) (vide Lei 12110 de 06/04/1998) (vide Lei 13234 de 18/07/2001) (vide Lei 15469 de 29/03/2007)
 
 **Art. 10.** Os bens imóveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional 53 de 14/12/2022)
 
@@ -128,7 +128,7 @@ III - áreas de domínio do Estado para a realização de eventos de natureza re
 
 IV - o uso de imóveis para a instalação e a consolidação de ambientes promotores da inovação, diretamente as empresas e as Instituições Cientificas, Tecnológicas e de Inovação interessadas ou por meio de entidade com ou sem fins lucrativos que tenha por missão institucional a gestão de parques e polos tecnológicos e de incubadora de empresas, mediante contrapartida obrigatória, financeira ou não financeira, na forma da lei. (Incluído pela Emenda Constitucional 53 de 14/12/2022)
 
-**Parágrafo único.** A alienação, a título oneroso, de bens imóveis do Estado dependerá de autorização prévia da Assembléia Legislativa e será precedida de concorrência pública, a qual será dispensada quando o adquirente for uma das pessoas jurídicas de direito público interno, referidas neste artigo, ou para ﬁns de assentamentos de caráter social. (vide Lei 12963 de 25/10/2000)
+**Parágrafo único.** A alienação, a título oneroso, de bens imóveis do Estado dependerá de autorização prévia da Assembléia Legislativa e será precedida de concorrência pública, a qual será dispensada quando o adquirente for uma das pessoas jurídicas de direito público interno, referidas neste artigo, ou para fins de assentamentos de caráter social. (vide Lei 12963 de 25/10/2000)
 
 **Parágrafo único.** A alienação onerosa de bens imóveis do Estado dependerá de avaliação prévia, autorização legislativa e será precedida de licitação pública, ressalvadas as hipóteses de dispensa ou inexigibilidade de licitação definidas em lei. (Redação dada pela Emenda Constitucional 53 de 14/12/2022)
 
@@ -140,7 +140,7 @@ IV - o uso de imóveis para a instalação e a consolidação de ambientes promo
 
 I - zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrimônio público;
 
-II - cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deﬁciência;
+II - cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência;
 
 III - proteger os documentos, as obras e outros bens de valor histórico, artístico e cultural, os monumentos, as paisagens naturais notáveis e os sítios arqueológicos;
 
@@ -152,7 +152,7 @@ VI - proteger o meio ambiente e combater a poluição em qualquer de suas formas
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 3/87
 
-VII - preservar as ﬂorestas, a fauna e a ﬂora;
+VII - preservar as florestas, a fauna e a flora;
 
 VIII - fomentar a produção agropecuária e organizar o abastecimento alimentar;
 
@@ -160,15 +160,15 @@ IX - promover programas de construção de moradias e a melhoria das condições
 
 X - combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos;
 
-XI - registrar, acompanhar e ﬁscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seu território;
+XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seu território;
 
 XII - estabelecer e implantar política de educação para a segurança do trânsito.
 
-**Parágrafo único.** A cooperação entre o Estado, a União e os Municípios será deﬁnida em lei complementar e visará ao equilíbrio do desenvolvimento e do bem-estar no âmbito estadual e municipal.
+**Parágrafo único.** A cooperação entre o Estado, a União e os Municípios será definida em lei complementar e visará ao equilíbrio do desenvolvimento e do bem-estar no âmbito estadual e municipal.
 
 **Art. 13.** Compete ao Estado, concorrentemente com a União, legislar sobre:
 
-I - direito tributário, ﬁnanceiro, penitenciário, econômico e urbanístico;
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico;
 
 II - orçamento;
 
@@ -178,7 +178,7 @@ IV - custas dos serviços forenses;
 
 V - produção e consumo;
 
-VI - ﬂorestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção ao meio ambiente e controle da poluição;
+VI - florestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção ao meio ambiente e controle da poluição;
 
 VII - proteção do patrimônio histórico, cultural, artístico, turístico e paisagístico;
 
@@ -194,7 +194,7 @@ XII - previdência social, proteção e defesa da saúde;
 
 XIII - assistência jurídica e defensoria pública;
 
-XIV - proteção e integração social das pessoas portadoras de deﬁciência;
+XIV - proteção e integração social das pessoas portadoras de deficiência;
 
 XV - proteção à infância e à juventude;
 
@@ -206,7 +206,7 @@ XVI - organização, garantias, direitos e deveres da Polícia Civil.
 
 **§ 2º.** Inexistindo lei federal sobre as normas gerais, o Estado poderá exercer competência legislativa plena para atender às suas peculiaridades. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 3º.** A superveniência de lei federal sobre normas gerais suspende a eﬁcácia da lei estadual, no que lhe for contrário.
+**§ 3º.** A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
 
 XVII - organização, garantias, direitos e deveres da Polícia Penal. (Incluído pela Emenda Constitucional 50 de 25/10/2021)
 
@@ -266,13 +266,13 @@ m) mínimo de quarenta e dois e máximo de cinqüenta e cinco nos municípios de
 
 n) de seis milhões e um ou mais habitantes, cinqüenta e cinco Vereadores. (Revogado pela Emenda Constitucional 7 de 24/04/2000)
 
-V - remuneração do Prefeito, do Vice-Prefeito e dos Vereadores ﬁxada pela Câmara Municipal, em cada legislatura, para a subseqüente, observado o disposto nos arts. 37, XX, 150, II, 153, III e 153, §2º, I, da Constituição Federal;
+V - remuneração do Prefeito, do Vice-Prefeito e dos Vereadores fixada pela Câmara Municipal, em cada legislatura, para a subseqüente, observado o disposto nos arts. 37, XX, 150, II, 153, III e 153, §2º, I, da Constituição Federal;
 
-VI - remuneração do Prefeito, do Vice-Prefeito e dos Vereadores ﬁxada pela Câmara Municipal, em cada legislatura, para a subseqüente, observado o disposto nos arts. 37, XX, 150, II, 153, III e 153, §2º, I, da Constituição Federal; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+VI - remuneração do Prefeito, do Vice-Prefeito e dos Vereadores fixada pela Câmara Municipal, em cada legislatura, para a subseqüente, observado o disposto nos arts. 37, XX, 150, II, 153, III e 153, §2º, I, da Constituição Federal; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 5/87
 
-VI - subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais ﬁxados por lei de iniciativa da Câmara Municipal, observado o que dispõem os arts. 37, XI, 39, §4°, 150, II, 153, III e 153, §2º, I, da Constituição Federal; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+VI - subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais fixados por lei de iniciativa da Câmara Municipal, observado o que dispõem os arts. 37, XI, 39, §4°, 150, II, 153, III e 153, §2º, I, da Constituição Federal; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 VII - subsídio dos Vereadores fixado por lei de iniciativa da Câmara Municipal, na razão de 75% (setenta e cinco por cento), daquele estabelecido, em espécie, para os Deputados Estaduais, observado o que dispõem os arts. 39, §4°, 57, §7°, 150, II, 153, III, e 153, §2°, I, da Constituição Federal; (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -290,17 +290,17 @@ VIII - julgamento do Prefeito perante o Tribunal de Justiça;
 
 XI - julgamento do Prefeito perante o Tribunal de Justiça; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
-IX - organização das funções legislativas e ﬁscalizadoras da Câmara Municipal;
+IX - organização das funções legislativas e fiscalizadoras da Câmara Municipal;
 
-XII - organização das funções legislativas e ﬁscalizadoras da Câmara Municipal; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+XII - organização das funções legislativas e fiscalizadoras da Câmara Municipal; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 X - cooperação das associações representativas no planejamento municipal;
 
 XIII - cooperação das associações representativas no planejamento municipal; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
-XI - iniciativa popular de projetos de Lei de interesse especíﬁco do Município, da cidade ou de bairros, através de manifestações de, pelo menos, cinco por cento do eleitorado;
+XI - iniciativa popular de projetos de Lei de interesse específico do Município, da cidade ou de bairros, através de manifestações de, pelo menos, cinco por cento do eleitorado;
 
-XIV - iniciativa popular de projetos de Lei de interesse especíﬁco do Município, da cidade ou de bairros, através de manifestações de, pelo menos, cinco por cento do eleitorado; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+XIV - iniciativa popular de projetos de Lei de interesse específico do Município, da cidade ou de bairros, através de manifestações de, pelo menos, cinco por cento do eleitorado; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 XIV - iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros, através de, pelo menos, cinco por cento do eleitorado; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -318,7 +318,7 @@ I - legislar sobre assuntos de interesse local;
 
 II - suplementar a legislação federal e a estadual no que couber;
 
-III - instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos ﬁxados em lei;
+III - instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei;
 
 IV - criar, organizar e suprimir distritos, observada em lei estadual;
 
@@ -328,27 +328,27 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 V - organizar e prestar, diretamente ou sob o regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial;
 
-VI - manter, com a cooperação técnica e ﬁnanceira da União e do Estado, programas de educação pré-escolar, de educação especial e de ensino fundamental;
+VI - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar, de educação especial e de ensino fundamental;
 
-VII - prestar, com a cooperação técnica e ﬁnanceira da União e do Estado, serviços de atendimento à saúde da população;
+VII - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;
 
 VIII - promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano;
 
-IX - promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação ﬁscalizadora federal e estadual;
+IX - promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual;
 
 X - garantir a defesa do meio ambiente e da qualidade de vida;
 
 XI - instituir guardas municipais incumbidas da proteção de seus bens, serviços e instalações, na forma da lei.
 
-**Art. 18.** A ﬁscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
+**Art. 18.** A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
 
 **§ 1º.** O controle externo da Câmara Municipal será exercido com o auxílio do Tribunal de Contas do Estado, competindo-lhe, no que couber, o disposto no art. 75 desta Constituição.
 
 **§ 2º.** O parecer prévio, emitido pelo órgão competente, sobre as contas que o Prefeito deve anualmente prestar, só deixará de prevalecer por decisão de dois terços da Câmara Municipal.
 
-**§ 3º.** As contas dos Municípios ﬁcarão, a cada ano, durante sessenta dias, nas Câmaras Municipais, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhe a legitimidade, nos termos da lei.
+**§ 3º.** As contas dos Municípios ficarão, a cada ano, durante sessenta dias, nas Câmaras Municipais, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhe a legitimidade, nos termos da lei.
 
-**§ 3º.** As contas dos Municípios ﬁcarão, a cada ano, durante sessenta dias, nas Câmaras Municipais, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+**§ 3º.** As contas dos Municípios ficarão, a cada ano, durante sessenta dias, nas Câmaras Municipais, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 **§ 4º.** É vedada a criação de tribunais, conselhos ou órgãos de contas municipais.
 
@@ -388,7 +388,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 4º.** A aprovação do eleitorado, prevista no § 1°, II, deste artigo, dar-se-á pelo voto da maioria simples, exigindo-se o comparecimento da maioria absoluta do eleitorado.
 
-**§ 5º.** Se o comparecimento do eleitorado não tiver sido suﬁciente ou o resultado do plebiscito for desfavorável à proposição, esta não poderá ser renovada na mesma sessão legislativa.
+**§ 5º.** Se o comparecimento do eleitorado não tiver sido suficiente ou o resultado do plebiscito for desfavorável à proposição, esta não poderá ser renovada na mesma sessão legislativa.
 
 **§ 6º.** As Câmaras Municipais elegerão o órgão oficial do Município para publicação das leis. (Revogado pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -426,11 +426,11 @@ decreto interventivo, para bem e lealmente desempenhar as funções de seu encar
 
 **Art. 23.** É facultada a criação, mediante lei, de órgãos ou entidades de apoio técnico de âmbito regional, para organizar, planejar e executar as funções públicas de interesse comum.
 
-**Art. 24.** Para a organização, planejamento e execução das funções públicas de interesse comum, no âmbito das regiões metropolitanas, aglomerações urbanas e microrregiões, serão destinados recursos ﬁnanceiros do Estado e dos Municípios integrantes, previstos nos respectivos orçamentos anuais.
+**Art. 24.** Para a organização, planejamento e execução das funções públicas de interesse comum, no âmbito das regiões metropolitanas, aglomerações urbanas e microrregiões, serão destinados recursos financeiros do Estado e dos Municípios integrantes, previstos nos respectivos orçamentos anuais.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 8/87
 
-**Art. 25.** Poderão os Municípios, com anuência e ﬁscalização das respectivas Câmaras Municipais, tendo em vista interesses mútuos, associar-se e conceder serviço público, para utilização conjunta, a qualquer entidade com personalidade jurídica própria, direção autônoma e ﬁnalidade especíﬁca.
+**Art. 25.** Poderão os Municípios, com anuência e fiscalização das respectivas Câmaras Municipais, tendo em vista interesses mútuos, associar-se e conceder serviço público, para utilização conjunta, a qualquer entidade com personalidade jurídica própria, direção autônoma e finalidade específica.
 
 **Art. 25.** Poderão os municípios do mesmo complexo geoeconômico e social, com a anuência e fiscalização das respectivas Câmaras Municipais, associarem-se uns aos outros, mediante convênio, para a gestão, sob planejamento, de funções públicas ou serviços de interesse comum, de forma permanente ou transitória. (Redação dada pela Emenda Constitucional 41 de 12/12/2018)
 
@@ -466,7 +466,7 @@ XI - estimular e promover o intercâmbio técnico-administrativo no plano interm
 
 **§ 3º.** A associação entre municípios poderá ocorrer em casos de desastres humanos ou naturais, sendo possível a cessão de bens entre os associados. (Incluído pela Emenda Constitucional 46 de 17/12/2019)
 
-**Art. 26.** Serão instituídos, por lei complementar, mecanismos de compensação ﬁnanceira para os Municípios que sofrerem diminuição ou perda da receita, por atribuições e funções decorrentes do planejamento regional.
+**Art. 26.** Serão instituídos, por lei complementar, mecanismos de compensação financeira para os Municípios que sofrerem diminuição ou perda da receita, por atribuições e funções decorrentes do planejamento regional.
 
 **§ 1º** Os Municípios que, através de norma esta­dual, receberem restrições ao seu desenvolvimento socioeconômico, limitações ambientais ou urbanísticas, em virtude de possuírem mananciais de água potável que abastecem outros Municípios, ou por serem depo­sitários finais de resíduos sólidos metropolitanos, absorvendo aterros sanitários, terão direito à compen­sação financeira mensal. (Incluído pela Emenda Constitucional 28 de 31/08/2010)
 
@@ -494,7 +494,7 @@ I - os cargos, empregos e funções públicas são acessíveis aos brasileiros q
 
 I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, respeitada a ordem de classiﬁcação, ressalvadas as nomeações para cargo em comissão, declarados em lei de livre nomeação e exoneração; (vide Lei 9531 de 08/01/1991)
+II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, respeitada a ordem de classificação, ressalvadas as nomeações para cargo em comissão, declarados em lei de livre nomeação e exoneração; (vide Lei 9531 de 08/01/1991)
 
 II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e complexidade do cargo ou emprego, na forma prevista em lei, respeitada a ordem de classificação, ressalvadas as nomeações para cargo em comissão; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -504,7 +504,7 @@ IV - durante o prazo previsto no edital de convocação, respeitado o disposto n
 
 IV - durante o prazo previsto no edital de convocação, respeitado o disposto no item anterior, os aprovados em concurso público de provas ou de provas e títulos serão convocados, com prioridade sobre novos concursados para assumir cargo ou emprego; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-V - os cargos em comissão e as funções de conﬁança serão exercidos, preferencialmente, por servidores ocupantes de cargo de carreira técnica ou profissional, nos casos e condições previstos em lei;
+V - os cargos em comissão e as funções de confiança serão exercidos, preferencialmente, por servidores ocupantes de cargo de carreira técnica ou profissional, nos casos e condições previstos em lei;
 
 V - as funções de confiança exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela
 
@@ -514,13 +514,13 @@ VI - é garantido ao servidor civil, estadual e municipal, o direito à livre as
 
 VI - é garantido ao servidor público civil, estadual e municipal, o direito à livre associação sindical; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-VII - o direito de greve será exercido nos termos e nos limites deﬁnidos em lei complementar federal; https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 10/87
+VII - o direito de greve será exercido nos termos e nos limites definidos em lei complementar federal; https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 10/87
 
-VII - o direito de greve será exercido nos termos e nos limites deﬁnidos em lei específica; (Redação dada pela
+VII - o direito de greve será exercido nos termos e nos limites definidos em lei específica; (Redação dada pela
 
 Emenda Constitucional 7 de 24/04/2000)
 
-VIII - a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deﬁciência e deﬁnirá os critérios de sua admissão;
+VIII - a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;
 
 IX - a lei estabelecerá os casos de contratação, por tempo determinado, para atender a necessidade temporária de excepcional interesse público, atendidos os seguintes princípios:
 
@@ -550,9 +550,9 @@ XIII - é vedada a vinculação ou equiparação de vencimentos, para efeito de 
 
 XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratória para o efeito de remuneração de pessoal do serviço público; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para ﬁns de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento; (vide Lei 9788 de 29/10/1991)
+XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento; (vide Lei 9788 de 29/10/1991)
 
-XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para ﬁns de concessão de acréscimos ulteriores; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 11/87
+XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 11/87
 
 XV - os vencimentos dos servidores públicos, civis e militares, são irredutíveis e a remuneração observará o disposto nos arts. 37, XI e XII, 150, II, e 153, III e 153, § 2º, I, da Constituição Federal;
 
@@ -564,7 +564,7 @@ XVI - é vedada a acumulação remunerada de cargos públicos, exceto quando hou
 
 a) a de dois cargos de professor;
 
-b) a de um cargo de professor com outro técnico ou cientíﬁco;
+b) a de um cargo de professor com outro técnico ou científico;
 
 c) a de dois cargos privativos de médico;
 
@@ -572,17 +572,17 @@ XVII - a proibição de acumular estende-se a empregos e funções e abrange aut
 
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações e empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades controladas, direta ou indiretamente, pelo Poder Público; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei Complementar 108 de 18/05/2005)
 
-XVIII - somente por lei especíﬁca poderão ser criadas empresas públicas, sociedades de economia mista, autarquias e fundações públicas;
+XVIII - somente por lei específica poderão ser criadas empresas públicas, sociedades de economia mista, autarquias e fundações públicas;
 
-XVIII - somente por lei especíﬁca poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+XVIII - somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 XIX - depende de autorização legislativa a transformação, fusão, cisão, incorporação, extinção e privatização e, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
-XX - ressalvados os casos especiﬁcados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, a qual permitirá somente as exigências de qualiﬁcação técnico-econômica indispensáveis à garantia do cumprimento das obrigações;
+XX - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, a qual permitirá somente as exigências de qualificação técnico-econômica indispensáveis à garantia do cumprimento das obrigações;
 
 XXI - além dos requisitos mencionados no inciso anterior, o órgão licitante deverá, nos processos licitatórios, estabelecer preço máximo das obras, serviços, compras e alienações a serem contratados;
 
-XXII - as obras, serviços, compras e alienações contratados de forma parcelada, com o ﬁm de burlar a obrigatoriedade do processo de licitação pública, serão considerados atos fraudulentos, passíveis de anulação, por eles respondendo os autores, civil, administrativa e criminalmente, na forma da lei;
+XXII - as obras, serviços, compras e alienações contratados de forma parcelada, com o fim de burlar a obrigatoriedade do processo de licitação pública, serão considerados atos fraudulentos, passíveis de anulação, por eles respondendo os autores, civil, administrativa e criminalmente, na forma da lei;
 
 XXIII - a admissão nas empresas públicas, sociedades de economia mista, fundações e autarquias da administração indireta estadual depende de aprovação prévia em concurso público de provas ou de provas e
 
@@ -590,9 +590,9 @@ títulos.
 
 **§ 1º.** A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
-**§ 2º.** Semestralmente, a administração direta, indireta e fundacional, publicará, no Diário Oﬁcial, relatório das despesas realizadas com a propaganda e publicidade dos atos, programas, obras, serviços e campanhas, especiﬁcando os nomes dos veículos publicitários.
+**§ 2º.** Semestralmente, a administração direta, indireta e fundacional, publicará, no Diário Oficial, relatório das despesas realizadas com a propaganda e publicidade dos atos, programas, obras, serviços e campanhas, especificando os nomes dos veículos publicitários.
 
-**§ 2º.** Semestralmente, a administração direta, indireta e fundacional, publicará, no Diário Oﬁcial, relatório das despesas realizadas com a propaganda e a publicidade dos atos, programas, obras, serviços e campanhas, especiﬁcando os nomes dos veículos publicitários. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+**§ 2º.** Semestralmente, a administração direta, indireta e fundacional, publicará, no Diário Oficial, relatório das despesas realizadas com a propaganda e a publicidade dos atos, programas, obras, serviços e campanhas, especificando os nomes dos veículos publicitários. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 **§ 3º.** A não-observância do disposto nos incisos II, III, IV, VIII, IX e XXII deste artigo implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.
 
@@ -620,9 +620,9 @@ lei federal, sem prejuízo da ação penal cabível. (Redação dada pela Emenda
 
 **§ 8º.** A sonegação e o fornecimento incompleto ou incorreto ou a demora na prestação de informações públicas importam em responsabilidade, punível na forma da lei.
 
-**§ 9º.** As contas da administração pública direta, fundações, autarquias, empresas públicas e sociedades de economia mista ﬁcarão, durante sessenta dias, anualmente, em local próprio da Assembléia Legislativa, à disposição, para exame e apreciação, de qualquer contribuinte, o qual poderá questionar-lhe a legitimidade, nos termos da lei.
+**§ 9º.** As contas da administração pública direta, fundações, autarquias, empresas públicas e sociedades de economia mista ficarão, durante sessenta dias, anualmente, em local próprio da Assembléia Legislativa, à disposição, para exame e apreciação, de qualquer contribuinte, o qual poderá questionar-lhe a legitimidade, nos termos da lei.
 
-**§ 9º.** As contas da administração pública direta, fundações, autarquias, empresas públicas e sociedades de economia mista ﬁcarão, durante sessenta dias, anualmente, em local próprio da Assembléia Legislativa, à disposição, para exame e apreciação, de qualquer contribuinte, o qual poderá questionar-lhes a legitimidade, nos termos da lei. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+**§ 9º.** As contas da administração pública direta, fundações, autarquias, empresas públicas e sociedades de economia mista ficarão, durante sessenta dias, anualmente, em local próprio da Assembléia Legislativa, à disposição, para exame e apreciação, de qualquer contribuinte, o qual poderá questionar-lhes a legitimidade, nos termos da lei. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 **§ 10.** O servidor aposentado, no exercício de mandato eletivo, de cargo em comissão ou quando contratado para prestação de serviços públicos, poderá perceber a remuneração dessas atividades cumulada com os proventos da aposentadoria.
 
@@ -698,7 +698,7 @@ III - as peculiaridades dos cargos; (Redação dada pela Emenda Constitucional 7
 
 IV - sistema de méritos objetivamente apurados para ingresso no serviço e desenvolvimento na carreira;
 
-V - remuneração adequada à complexidade e responsabilidade das tarefas e à capacitação proﬁssional;
+V - remuneração adequada à complexidade e responsabilidade das tarefas e à capacitação profissional;
 
 VI - tratamento uniforme aos servidores públicos, no que se refere à concessão de índices de reajuste ou outros tratamentos remuneratórios ou desenvolvimento nas carreiras. (vide Lei 9197 de 18/01/1990)
 
@@ -760,9 +760,9 @@ XI - licença à gestante, sem prejuízo do emprego e dos vencimentos e com a du
 
 XI - licença à gestante, sem prejuízo do cargo ou emprego e dos vencimentos ou subsídios, com a duração de cento e vinte dias; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 16176 de 14/07/2009) (vide ADI 7.528) O STF, julgou o pedido parcialmente procedente para: i) declarar a nulidade parcial, sem redução do texto, do inciso XI do art. 34 e o § 4º do inciso III do art.60 da Constituição do Estado,bem como do art. 1º, caput, e parágrafo único da Lei estadual nº 16.176/2009 e dos incisos V e VI do art. 393 do Decreto estadual nº 7.339/2010 e, assim, garantir ao pai solo, biológico ou adotante, o mesmo período de afastamento concedido para a licença- maternidade no respectivo regime; e ii) reconhecer o direito das servidoras temporárias e das comissionadas ao gozo da licença-maternidade de acordo com os respectivos regimes jurídicos.
 
-XII - licença-paternidade, nos termos ﬁxados em lei;
+XII - licença-paternidade, nos termos fixados em lei;
 
-XIII - proteção do mercado de trabalho da mulher, mediante incentivos especíﬁcos, nos termos da lei;
+XIII - proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos termos da lei;
 
 XIV - redução dos riscos inerentes ao trabalho por meio de normas de saúde, higiene e segurança;
 
@@ -820,9 +820,9 @@ Emenda Constitucional 7 de 24/04/2000)
 
 Emenda Constitucional 45 de 04/12/2019)
 
-I - por invalidez permanente, sendo os proventos integrais, quando a mesma for decorrente de acidente em serviço, moléstia proﬁssional ou doença grave, contagiosa ou incurável, especiﬁcadas em lei, e proporcionais nos demais casos;
+I - por invalidez permanente, sendo os proventos integrais, quando a mesma for decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificadas em lei, e proporcionais nos demais casos;
 
-I - por invalidez permanente, sendo os proventos proporcionais ao tempo de contribuição, exceto se decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especiﬁcada em lei; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+I - por invalidez permanente, sendo os proventos proporcionais ao tempo de contribuição, exceto se decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificada em lei; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 I - Por incapacidade ou invalidez permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma da lei; (Redação dada pela Emenda Constitucional 45 de 04/12/2019)
 
@@ -962,9 +962,9 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§ 2º.** Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 3º.** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ﬁcará em disponibilidade remunerada, até seu adequado aproveitamento em outro cargo.
+**§ 3º.** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade remunerada, até seu adequado aproveitamento em outro cargo.
 
-**§ 3º.** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ﬁcará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 16823 de 08/06/2011)
+**§ 3º.** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 16823 de 08/06/2011)
 
 **§ 4º.** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (Incluído pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 13666 de 05/07/2002) (vide Lei 13803 de 23/09/2002) (vide Lei 14678 de 06/04/2005)
 
@@ -1044,15 +1044,15 @@ transferência para a reserva, sendo depois de dois anos de afastamento, contín
 
 **§ 3º.** São vedadas ao militar estadual a sindicalização, a greve e, enquanto em efetivo serviço, a filiação a partido político. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 4º.** São vedadas ao servidor público militar a sindicalização, a greve e, enquanto em efetivo serviço, a ﬁliação a partido político.
+**§ 4º.** São vedadas ao servidor público militar a sindicalização, a greve e, enquanto em efetivo serviço, a filiação a partido político.
 
 **§ 4º.** O oficial da Polícia Militar só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão do tribunal competente, em tempo de paz, ou de tribunal especial, em tempo de guerra. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 5º.** O oﬁcial da Polícia Militar só perderá o posto e a patente se for julgado indigno do oﬁcialato ou com ele incompatível, por decisão do tribunal competente, em tempo de paz, ou de tribunal especial, em tempo de guerra.
+**§ 5º.** O oficial da Polícia Militar só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão do tribunal competente, em tempo de paz, ou de tribunal especial, em tempo de guerra.
 
 **§ 5º.** O oficial da Polícia Militar condenado na justiça comum ou militar à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no parágrafo anterior. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 6º.** O oﬁcial da Polícia Militar condenado na justiça comum ou militar à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no parágrafo anterior.
+**§ 6º.** O oficial da Polícia Militar condenado na justiça comum ou militar à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no parágrafo anterior.
 
 **§ 6º.** A lei disporá sobre os direitos, os deveres, as garantias e as vantagens dos militares estaduais, bem como sobre as normas de ingresso, acesso à carreira, estabilidade, limites de idade, condições de transferência para a inatividade e outras situações peculiares. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -1082,9 +1082,9 @@ Emenda Constitucional 45 de 04/12/2019)
 
 **§ 12.** São direitos do militar estadual: (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-I - foro competente de primeira e segunda instâncias para o julgamento de crimes militares deﬁnidos em lei;
+I - foro competente de primeira e segunda instâncias para o julgamento de crimes militares definidos em lei;
 
-II - soldo da classe inicial de soldado nunca inferior ao salário mínimo ﬁxado em lei, assegurando-se a diferenciação decorrente do escalonamento hierárquico.
+II - soldo da classe inicial de soldado nunca inferior ao salário mínimo fixado em lei, assegurando-se a diferenciação decorrente do escalonamento hierárquico.
 
 **§ 12.** Aplica-se ao servidor militar estadual a legislação penal militar.
 
@@ -1132,9 +1132,9 @@ V - Corpo de Bombeiros Militar. (Incluído pela Emenda Constitucional 53 de 14/1
 
 **§ 1º.** A função policial civil fundamenta-se na hierarquia e disciplina.
 
-**§ 2º.** O Conselho da Polícia Civil é órgão consultivo, normativo e deliberativo, para ﬁns de controle do ingresso, ascensão funcional, hierarquia e regime disciplinar das carreiras policiais civis.
+**§ 2º.** O Conselho da Polícia Civil é órgão consultivo, normativo e deliberativo, para fins de controle do ingresso, ascensão funcional, hierarquia e regime disciplinar das carreiras policiais civis.
 
-**§ 3º.** Os cargos policiais civis serão providos mediante concurso público de provas e títulos, observado o disposto na legislação especíﬁca.
+**§ 3º.** Os cargos policiais civis serão providos mediante concurso público de provas e títulos, observado o disposto na legislação específica.
 
 **§ 4º.** Os vencimentos dos delegados de polícia não serão inferiores àqueles atribuídos às carreiras a que se refere o art. 135 da Constituição Federal, observada a correlação entre as respectivas classes e entrâncias, assegurando-se a revisão dos vencimentos, em igual percentual, sempre que revistos os atribuídos àquelas. (Revogado pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -1146,17 +1146,17 @@ Emenda Constitucional 27 de 11/08/2010)
 
 **§ 5º** A remuneração dos servidores policiais civis, passa a ser fixada na forma disposta pelo § 4º do artigo 39 da Constituição Federal em face do que dispõe o § 9º do artigo 144 da Constituição Federal, observado o disposto nos incisos X, XI e XV do artigo 27 e dos §§ 4º, 5º e 6º do artigo 33 da Constituição do Estado do Paraná. (Incluído pela Emenda Constitucional 29 de 20/10/2010)
 
-**§ 5º** A remuneração dos delegados e policiais civis passa a ser fi xada na forma de subsídio, em parcela única, conforme dispõe o § 4º do art. 39 da Constituição Federal em face do que dispõe o § 9º do art. 144 da Constituição Federal, observado o disposto nos incisos X, XI e XV do art. 27 e dos §§ 4º, 5º e 6º do art. 33 da Constituição do Estado do Paraná. (Redação dada pela Emenda Constitucional 30 de 22/05/2012)
+**§ 5º** A remuneração dos delegados e policiais civis passa a ser fixada na forma de subsídio, em parcela única, conforme dispõe o § 4º do art. 39 da Constituição Federal em face do que dispõe o § 9º do art. 144 da Constituição Federal, observado o disposto nos incisos X, XI e XV do art. 27 e dos §§ 4º, 5º e 6º do art. 33 da Constituição do Estado do Paraná. (Redação dada pela Emenda Constitucional 30 de 22/05/2012)
 
-**Art. 48.** À Polícia Militar, força estadual, instituição permanente e regular, organizada com base na hierarquia e disciplina militares, cabe a polícia ostensiva, a preservação da ordem pública, a execução de atividades de defesa civil, prevenção e combate a incêndio, buscas, salvamentos e socorros públicos, o policiamento de trânsito urbano e rodoviário, de ﬂorestas e de mananciais, além de outras formas e funções deﬁnidas em lei. (vide ADIN 117)
+**Art. 48.** À Polícia Militar, força estadual, instituição permanente e regular, organizada com base na hierarquia e disciplina militares, cabe a polícia ostensiva, a preservação da ordem pública, a execução de atividades de defesa civil, prevenção e combate a incêndio, buscas, salvamentos e socorros públicos, o policiamento de trânsito urbano e rodoviário, de florestas e de mananciais, além de outras formas e funções definidas em lei. (vide ADIN 117)
 
 **Art. 48.** À Polícia Militar, força estadual, instituição permanente e regular, organizada com base na hierarquia e disciplina militares, cabe a polícia ostensiva, a preservação da ordem pública, o policiamento de trânsito urbano e rodoviário, de florestas e de mananciais, além de outras formas e funções definidas em lei. (Redação dada pela Emenda Constitucional 53 de 14/12/2022)
 
-**Parágrafo único.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em toda sua plenitude aos oﬁciais da ativa, reserva ou reformados da Polícia Militar, sendo-lhes privativos os
+**Parágrafo único.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em toda sua plenitude aos oficiais da ativa, reserva ou reformados da Polícia Militar, sendo-lhes privativos os
 
 títulos, uniformes militares e postos até o coronel, cujo soldo não poderá ser inferior ao correspondente àquele dos servidores militares federais.
 
-**Parágrafo único.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em toda sua plenitude aos oﬁciais da ativa, reserva ou reformados da Polícia Militar, sendo-lhes privativos os
+**Parágrafo único.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em toda sua plenitude aos oficiais da ativa, reserva ou reformados da Polícia Militar, sendo-lhes privativos os
 
 títulos, uniformes militares e postos até o coronel. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -1166,13 +1166,13 @@ Art. 48A. Ao Corpo de Bombeiros Militar, força estadual, instituição permanen
 
 **§ 2°** As leis ou dispositivos legais que disponham sobre as matérias do art. 45 desta Constituição terão aplicação comum aos integrantes da Polícia Militar e do Corpo de Bombeiros Militar. (Incluído pela Emenda Constitucional 53 de 14/12/2022)
 
-**Art. 49.** A Polícia Militar, comandada por oﬁcial da ativa do último posto, força auxiliar e reserva do Exército, e a Polícia Civil subordinam-se ao Governador do Estado e serão regidas por legislação especial, que deﬁnirá suas estruturas, competências, bem como direitos, garantias, deveres e prerrogativas de seus integrantes, de maneira a assegurar a eﬁciência de suas atividades.
+**Art. 49.** A Polícia Militar, comandada por oficial da ativa do último posto, força auxiliar e reserva do Exército, e a Polícia Civil subordinam-se ao Governador do Estado e serão regidas por legislação especial, que definirá suas estruturas, competências, bem como direitos, garantias, deveres e prerrogativas de seus integrantes, de maneira a assegurar a eficiência de suas atividades.
 
 **Art. 49.** A Polícia Militar, comandada por oficial da ativa do último posto, força auxiliar e reserva do Exército, a Polícia Civil e a Polícia Penal subordinam-se ao Governador do Estado e serão regidas por legislação especial, que definirá suas estruturas, competências, bem como direitos, garantias, deveres e prerrogativas de seus integrantes, de maneira a assegurar a eficiência de suas atividades. (Redação dada pela Emenda Constitucional 50 de 25/10/2021)
 
 **Art. 49.** A Polícia Militar e o Corpo de Bombeiros Militar, comandados por oficial da ativa do último posto do quadro de oficiais combatentes da respectiva corporação, forças auxiliares e reserva do Exército, a Polícia Civil e a Polícia Penal subordinam-se ao Governador do Estado e serão regidas por legislação especial, que definirá suas estruturas, competências, bem como direitos, garantias, deveres e prerrogativas de seus integrantes, de maneira a assegurar a eficiência de suas atividades (Redação dada pela Emenda Constitucional 53 de 14/12/2022)
 
-**Art. 50.** A polícia cientíﬁca, com estrutura própria, incumbida das perícias de criminalística e médico-legais, e de outras atividades técnicas congêneres, será dirigida por peritos de carreira da classe mais elevada, na forma da lei.
+**Art. 50.** A polícia científica, com estrutura própria, incumbida das perícias de criminalística e médico-legais, e de outras atividades técnicas congêneres, será dirigida por peritos de carreira da classe mais elevada, na forma da lei.
 
 **Art. 50.** A Polícia Científica, com estrutura própria, incumbida das perícias de criminalística e médico-legais e de outras atividades técnicas congêneres, será dirigida por perito oficial de carreira da classe mais elevada, na
 
@@ -1228,7 +1228,7 @@ III - alistamento eleitoral;
 
 IV - domicílio eleitoral na circunscrição do Estado;
 
-V - ﬁliação partidária;
+V - filiação partidária;
 
 VI - idade mínima de vinte e um anos.
 
@@ -1236,7 +1236,7 @@ VI - idade mínima de vinte e um anos.
 
 ##### SEÇÃO II DAS ATRIBUIÇÕES DA ASSEMBLÉIA LEGISLATIVA
 
-**Art. 53.** Cabe à Assembléia Legislativa, com a sanção do Governador do Estado, a qual não é exigida, no entanto, para o especiﬁcado no art. 54, dispor sobre todas as matérias de competência do Estado, especiﬁcamente:
+**Art. 53.** Cabe à Assembléia Legislativa, com a sanção do Governador do Estado, a qual não é exigida, no entanto, para o especificado no art. 54, dispor sobre todas as matérias de competência do Estado, especificamente:
 
 **Art. 53.** Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, a qual não é exigida, no entanto, para o especificado no art. 54, dispor sobre todas as matérias de competência do Estado, especialmente sobre: (Redação dada pela Emenda Constitucional 53 de 14/12/2022)
 
@@ -1252,17 +1252,17 @@ V - planos e programas estaduais, regionais e setoriais de desenvolvimento;
 
 VI - normas suplementares de direito urbanístico, bem como de planejamento e execução de políticas urbanas;
 
-VII - ﬁxação e modiﬁcação dos efetivos da Polícia Militar;
+VII - fixação e modificação dos efetivos da Polícia Militar;
 
 VII - fixação e modificação dos efetivos da Polícia Militar e do Corpo de Bombeiros Militar; (Redação dada pela
 
 Emenda Constitucional 53 de 14/12/2022)
 
-VIII - criação, transformação e extinção de cargos, empregos e funções públicas na administração direta, autárquica e fundacional e ﬁxação de remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
+VIII - criação, transformação e extinção de cargos, empregos e funções públicas na administração direta, autárquica e fundacional e fixação de remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
 IX - servidores públicos da administração direta, autárquica e fundacional, seu regime jurídico único, provimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a inatividade;
 
-X - criação, estruturação e deﬁnição de atribuições das Secretarias de Estado;
+X - criação, estruturação e definição de atribuições das Secretarias de Estado;
 
 XI - organização do Ministério Público, da Procuradoria-Geral do Estado, da Defensoria Pública, do Tribunal de Contas, da Polícia Militar, da Polícia Civil e demais órgãos da administração pública;
 
@@ -1474,29 +1474,29 @@ Emenda Constitucional 17 de 08/11/2006) (vide ADIN 3945) (vide ADIN 4104)
 
 **Art. 57.** Os Deputados são invioláveis por suas opiniões, palavras e votos.
 
-**§ 1º.** Desde, a expedição do diploma, os Deputados não poderão ser presos, salvo em ﬂagrante de crime inaﬁançável, nem processados criminalmente, sem prévia licença da Assembléia Legislativa.
+**§ 1º.** Desde, a expedição do diploma, os Deputados não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença da Assembléia Legislativa.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 31/87
 
 **§ 2º.** O indeferimento do pedido de licença ou a ausência de deliberação suspende a prescrição enquanto durar o mandato.
 
-**§ 3º.** No caso de ﬂagrante de crime inaﬁançável, os autos serão remetidos, dentro de vinte e quatro horas, à Assembléia Legislativa, para que a mesma, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa.
+**§ 3º.** No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Assembléia Legislativa, para que a mesma, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa.
 
 **§ 3º.** No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Assembleia Legislativa, para que a mesma, pelo voto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa. (Redação dada pela Emenda Constitucional 33 de 21/10/2013)
 
 **§ 4º.** Os Deputados serão submetidos a julgamento perante o Tribunal de Justiça do Estado.
 
-**§ 5º.** Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes conﬁaram ou deles receberam informações.
+**§ 5º.** Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
 
 **§ 6º.** A incorporação às Forças Armadas de Deputados, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Assembléia Legislativa.
 
-**§ 7º.** As imunidades de Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembléia Legislativa, nos casos de atos praticados fora de seu recinto que sejam incompatíveis com a execução da medida, e só quando assim o forem as dos Deputados Federais e Senadores, conforme ﬁxa a Constituição Federal.
+**§ 7º.** As imunidades de Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembléia Legislativa, nos casos de atos praticados fora de seu recinto que sejam incompatíveis com a execução da medida, e só quando assim o forem as dos Deputados Federais e Senadores, conforme fixa a Constituição Federal.
 
 **Art. 58.** Os Deputados não poderão:
 
 I - desde a expedição do diploma:
 
-a) ﬁrmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;
+a) firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;
 
 b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis "ad nutum", nas entidades constantes da alínea anterior;
 
@@ -1524,7 +1524,7 @@ V - quando o decretar a Justiça Eleitoral, nos casos previstos na Constituiçã
 
 VI - que sofrer condenação criminal em sentença transitada em julgado.
 
-**§ 1º.** Além de outros casos deﬁnidos no Regimento Interno, considerar-se-á incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas ao Deputado, ou a percepção, no exercício do cargo, de vantagens indevidas.
+**§ 1º.** Além de outros casos definidos no Regimento Interno, considerar-se-á incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas ao Deputado, ou a percepção, no exercício do cargo, de vantagens indevidas.
 
 **§ 2º.** Nos casos dos incisos I, II e VI, a perda de mandato será decidida pela Assembléia Legislativa, por voto secreto e maioria absoluta, mediante provocação da Mesa ou de partido político representado na Assembléia, assegurada ampla defesa.
 
@@ -1644,7 +1644,7 @@ VI - apreciar programas de obras, planos estaduais, regionais e setoriais de des
 
 **§ 3º.** As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno da Assembléia Legislativa, serão criadas mediante requerimento de um terço dos Deputados, para apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilização civil ou criminal dos infratores. (vide Lei 12882 de 29/05/2000)
 
-**§ 4º.** Durante o recesso, haverá uma comissão representativa da Assembléia Legislativa, eleita na última sessão ordinária do período legislativo, com atribuições deﬁnidas regimentalmente e cuja composição reproduzirá, tanto quanto possível, a proporcionalidade da representação partidária.
+**§ 4º.** Durante o recesso, haverá uma comissão representativa da Assembléia Legislativa, eleita na última sessão ordinária do período legislativo, com atribuições definidas regimentalmente e cuja composição reproduzirá, tanto quanto possível, a proporcionalidade da representação partidária.
 
 ##### SEÇÃO VI DO PROCESSO LEGISLATIVO
 
@@ -1708,7 +1708,7 @@ IV - criação, estruturação e atribuições das Secretarias de Estado e órg�
 
 **§ 2º.** No caso do § 1°, se a Assembléia Legislativa não se manifestar em até quarenta e cinco dias sobre a proposição, será esta incluída na ordem do dia, suspendendo-se a deliberação quanto aos demais assuntos, para que se ultime a votação.
 
-**§ 3º.** O prazo do parágrafo anterior não ﬂui no período de recesso da Assembléia Legislativa, nem se aplica aos projetos de código, leis orgânicas e estatutos.
+**§ 3º.** O prazo do parágrafo anterior não flui no período de recesso da Assembléia Legislativa, nem se aplica aos projetos de código, leis orgânicas e estatutos.
 
 **Art. 67.** A iniciativa popular pode ser exercida pela apresentação à Assembléia Legislativa do projeto de lei, subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído em pelo menos cinqüenta Municípios, com um por cento de eleitores inscritos em cada um deles.
 
@@ -1744,9 +1744,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 5º.** Se o veto não for mantido, será o projeto enviado, para promulgação, ao Governador do Estado.
 
-**§ 6º.** Esgotado sem deliberação o prazo estabelecido no § 4°, que não ﬂui durante o recesso parlamentar, o veto será colocado na ordem do dia da sessão imediata, suspendendo-se as demais proposições, até a sua votação ﬁnal.
+**§ 6º.** Esgotado sem deliberação o prazo estabelecido no § 4°, que não flui durante o recesso parlamentar, o veto será colocado na ordem do dia da sessão imediata, suspendendo-se as demais proposições, até a sua votação final.
 
-**§ 7º.** Se a lei não for promulgada dentro de quarenta e oito horas pelo Governador do Estado, nos casos dos §§ 3° e 5°, o Presidente da Assembléia Legislativa a promulgará; e, se este não o ﬁzer em igual prazo, caberá ao Vice-Presidente fazê-lo.
+**§ 7º.** Se a lei não for promulgada dentro de quarenta e oito horas pelo Governador do Estado, nos casos dos §§ 3° e 5°, o Presidente da Assembléia Legislativa a promulgará; e, se este não o fizer em igual prazo, caberá ao Vice-Presidente fazê-lo.
 
 **Art. 72.** As leis delegadas serão elaboradas pelo Governador do Estado, que deverá solicitar delegação à Assembléia Legislativa.
 
@@ -1758,7 +1758,7 @@ II - planos plurianuais, diretrizes orçamentárias e orçamentos;
 
 III - direitos individuais. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 2º.** A delegação ao Governador do Estado terá forma de resolução da Assembléia Legislativa, que especiﬁcará seu conteúdo e os termos de seu exercício.
+**§ 2º.** A delegação ao Governador do Estado terá forma de resolução da Assembléia Legislativa, que especificará seu conteúdo e os termos de seu exercício.
 
 **§ 3º.** Se a resolução determinar a apreciação do projeto pela Assembléia Legislativa, esta a fará em votação única, vedada qualquer emenda.
 
@@ -1766,7 +1766,7 @@ III - direitos individuais. (Incluído pela Emenda Constitucional 7 de 24/04/200
 
 ##### SEÇÃO VII DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA E ORÇAMENTÁRIA
 
-**Art. 74.** A ﬁscalização contábil, ﬁnanceira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembléia Legislativa, mediante controle externo e pelo sistema de controle interno de cada Poder. (vide Lei 15524 de 05/06/2007)
+**Art. 74.** A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembléia Legislativa, mediante controle externo e pelo sistema de controle interno de cada Poder. (vide Lei 15524 de 05/06/2007)
 
 **Parágrafo único.** Prestará contas qualquer pessoa física, jurídica, ou entidade pública que utilize, arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
@@ -1776,23 +1776,23 @@ I - apreciar as contas prestadas anualmente pelo Governador do Estado, mediante 
 
 II - julgar as contas dos administradores e demais responsáveis por dinheiro, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público estadual, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público; (vide Lei Complementar 85 de 27/12/1999)
 
-III - apreciar, para ﬁns de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na Administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a legalidade das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato
+III - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na Administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a legalidade das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 37/87
 
 concessório; (vide Lei 9198 de 18/01/1990) (vide Lei Complementar 108 de 18/05/2005)
 
-IV - realizar, por iniciativa própria, da Assembléia Legislativa, de comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, ﬁnanceira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário e demais entidades referidas no inciso II;
+IV - realizar, por iniciativa própria, da Assembléia Legislativa, de comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário e demais entidades referidas no inciso II;
 
-V - ﬁscalizar a aplicação de quaisquer recursos repassados pelo Estado a Municípios mediante convênio, acordo, ajuste ou outros instrumentos congêneres;
+V - fiscalizar a aplicação de quaisquer recursos repassados pelo Estado a Municípios mediante convênio, acordo, ajuste ou outros instrumentos congêneres;
 
 VI - homologar os cálculos das quotas do ICMS devidas aos Municípios, dando ciência à Assembléia Legislativa;
 
-VII - prestar as informações solicitadas pela Assembléia Legislativa, por qualquer das respectivas comissões, sobre a ﬁscalização contábil, ﬁnanceira, orçamentária, operacional, patrimonial e sobre resultados de auditorias e inspeções realizadas;
+VII - prestar as informações solicitadas pela Assembléia Legislativa, por qualquer das respectivas comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional, patrimonial e sobre resultados de auditorias e inspeções realizadas;
 
 VIII - aplicar aos responsáveis, em caso de ilegalidade de despesas ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;
 
-IX - assinar prazo de até trinta dias, prorrogável por idêntico período, para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se veriﬁcada a ilegalidade;
+IX - assinar prazo de até trinta dias, prorrogável por idêntico período, para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada a ilegalidade;
 
 X - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Assembléia Legislativa;
 
@@ -1802,15 +1802,15 @@ XI - representar ao Poder competente sobre irregularidades ou abusos apurados.
 
 **§ 2º.** Se a Assembléia Legislativa ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
 
-**§ 3º.** As decisões do Tribunal de que resulte imputação de débito ou multa terão eﬁcácia de título executivo.
+**§ 3º.** As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.
 
 **§ 4º.** O Tribunal encaminhará à Assembléia Legislativa, trimestral e anualmente, relatório de suas atividades, e desse todos os parlamentares terão conhecimento.
 
 **§ 5º.** No caso de aposentadoria, o ato referido no inciso III deste artigo somente produzirá efeito após seu registro pelo Tribunal de Contas, que o apreciará no prazo máximo de sessenta dias.
 
-**Art. 76.** A comissão permanente de ﬁscalização da Assembléia Legislativa, diante de indícios de despesas não autorizadas, ainda que sob a forma de investimentos não programados ou de subsídios não aprovados, poderá solicitar à autoridade responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.
+**Art. 76.** A comissão permanente de fiscalização da Assembléia Legislativa, diante de indícios de despesas não autorizadas, ainda que sob a forma de investimentos não programados ou de subsídios não aprovados, poderá solicitar à autoridade responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.
 
-**§ 1º.** Não prestados os esclarecimentos, ou considerados esses insuﬁcientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.
+**§ 1º.** Não prestados os esclarecimentos, ou considerados esses insuficientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.
 
 **§ 2º.** Entendendo o Tribunal que a despesa é irregular, a Comissão, se julgar que o gasto pode causar dano irreparável ou grave lesão à economia pública, proporá à Assembléia Legislativa sua sustação, se ainda não realizado, ou reembolso, se já feito. (vide Lei Complementar 113 de 15/12/2005)
 
@@ -1822,9 +1822,9 @@ I - mais de trinta e cinco e menos de sessenta e cinco anos de idade;
 
 II - idoneidade moral e reputação ilibada;
 
-III - notórios conhecimentos jurídicos, econômicos, ﬁnanceiros, contábeis ou de administração pública;
+III - notórios conhecimentos jurídicos, econômicos, financeiros, contábeis ou de administração pública;
 
-IV - mais de dez anos de exercício de função ou de efetiva atividade proﬁssional que exija os conhecimentos mencionados no inciso anterior.
+IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
 
 **§ 2º.** Os conselheiros do Tribunal de Contas do Estado serão escolhidos: (vide Lei Complementar 113 de 15/12/2005) (vide ADIN 2208)
 
@@ -1858,11 +1858,11 @@ Emenda Constitucional 7 de 24/04/2000)
 
 I - Na hipótese de desatenção ao prazo estabelecido neste parágrafo, o Poder Executivo sujeitar-se-á ao disposto no art. 88 dessa Constituição. (Incluído pela Emenda Constitucional 23 de 17/12/2007)
 
-**Art. 78.** Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema e controle interno com a ﬁnalidade de:
+**Art. 78.** Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema e controle interno com a finalidade de:
 
 I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;
 
-II - comprovar a legalidade e avaliar os resultados, quanto à eﬁcácia e eﬁciência, da gestão orçamentária, ﬁnanceira e patrimonial nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;
+II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;
 
 III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;
 
@@ -1894,7 +1894,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 2º.** Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
 
-**§ 3º.** Se, na hipótese dos parágrafos anteriores, remanescer em segundo lugar, mais de um candidato com a mesma votação, qualiﬁcar-se-á o mais idoso.
+**§ 3º.** Se, na hipótese dos parágrafos anteriores, remanescer em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso.
 
 **Art. 82.** O Governador e o Vice-Governador do Estado exercerão o cargo por quatro anos, não podendo ser reeleitos para o mesmo cargo no período imediato.
 
@@ -1904,7 +1904,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 83.** O Governador e o Vice-Governador do Estado tomarão posse em sessão solene perante a Assembléia Legislativa, especialmente convocada, prestando compromisso de cumprir e fazer cumprir a Constituição da República e a do Estado, observar as leis e promover o bem-estar geral do povo paranaense.
 
-**Parágrafo único.** Se, decorridos dez dias da data ﬁxada para a posse, o Governador ou o Vice-Governador, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
+**Parágrafo único.** Se, decorridos dez dias da data fixada para a posse, o Governador ou o Vice-Governador, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
 
 **Art. 84.** O Vice-Governador do Estado, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Governador, sempre que por ele convocado para missões especiais.
 
@@ -1942,7 +1942,7 @@ III - exercer, com o auxílio dos Secretários de Estado, a direção superior d
 
 IV - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;
 
-V - sancionar, promulgar e fazer publicar as leis e expedir decretos e regulamentos para a sua ﬁel execução;
+V - sancionar, promulgar e fazer publicar as leis e expedir decretos e regulamentos para a sua fiel execução;
 
 VI - dispor sobre a organização e o funcionamento da administração estadual, na forma da lei;
 
@@ -1958,7 +1958,7 @@ X - remeter mensagem e plano de governo à Assembléia Legislativa, por ocasião
 
 XI - prestar contas, anualmente, à Assembléia Legislativa, dentro de sessenta dias após a abertura da sessão legislativa, relativamente ao ano anterior;
 
-XII - prestar informações solicitadas pelos Poderes Legislativo e Judiciário, nos casos e prazos ﬁxados em lei;
+XII - prestar informações solicitadas pelos Poderes Legislativo e Judiciário, nos casos e prazos fixados em lei;
 
 XIII - nomear agentes públicos, nos termos estabelecidos nesta Constituição;
 
@@ -2008,11 +2008,11 @@ VI - a probidade na administração;
 
 VII - o cumprimento das leis e das decisões judiciais.
 
-**Parágrafo único.** Esses crimes de responsabilidade serão os deﬁnidos em lei federal.
+**Parágrafo único.** Esses crimes de responsabilidade serão os definidos em lei federal.
 
 **Art. 89.** Admitida a acusação contra o Governador do Estado, por dois terços dos membros da Assembléia Legislativa, será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, ou perante a própria Assembléia Legislativa, nos crimes de responsabilidade. (vide ADIN 4791)
 
-**§ 1º.** O Governador ﬁcará suspenso de suas funções:
+**§ 1º.** O Governador ficará suspenso de suas funções:
 
 I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Superior Tribunal de Justiça;
 
@@ -2032,7 +2032,7 @@ II - expedir instruções para a execução das leis, decretos e regulamentos;
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 42/87
 
-III - apresentar ao Governador do Estado e à Assembléia Legislativa relatório anual de sua gestão na Secretaria, o qual deverá ser obrigatoriamente publicado no Diário Oﬁcial;
+III - apresentar ao Governador do Estado e à Assembléia Legislativa relatório anual de sua gestão na Secretaria, o qual deverá ser obrigatoriamente publicado no Diário Oficial;
 
 IV - praticar atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Governador do Estado;
 
@@ -2072,9 +2072,9 @@ VII - os Juízes de Paz.
 
 **Parágrafo único.** No Tribunal de Justiça haverá um órgão especial, com o mínimo de onze e o máximo de 25 (vinte e cinco) membros, para o exercício de atribuições administrativas e jurisdicionais, delegadas da competência do tribunal pleno, provendo-se a metade das vagas por antiguidade e a outra metade por eleição pelo tribunal pleno.(NR) (Redação dada pela Emenda Constitucional 36 de 18/04/2016)
 
-**Art. 95.** Um quinto dos lugares dos Tribunais de Justiça e de Alçada será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados inscritos na Ordem dos Advogados do Brasil, Seção do Paraná, de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade proﬁssional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes. (vide Lei Complementar 85 de 27/12/1999)
+**Art. 95.** Um quinto dos lugares dos Tribunais de Justiça e de Alçada será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados inscritos na Ordem dos Advogados do Brasil, Seção do Paraná, de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes. (vide Lei Complementar 85 de 27/12/1999)
 
-**Art. 95.** Um quinto dos lugares dos Tribunais de Justiça e de Alçada será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados inscritos na Ordem dos Advogados do Brasil, Seção do Paraná, de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade proﬁssional. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+**Art. 95.** Um quinto dos lugares dos Tribunais de Justiça e de Alçada será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados inscritos na Ordem dos Advogados do Brasil, Seção do Paraná, de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 **Art. 95.** Um quinto dos lugares do Tribunal de Justiça será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados inscritos na Ordem dos Advogados do Brasil, Seção do Paraná, de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional. (Redação dada pela Emenda Constitucional 16 de 26/10/2005)
 
@@ -2328,11 +2328,11 @@ g) a execução de sentença nas causas de sua competência originária, faculta
 
 h) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;
 
-i) as causas e os conﬂitos entre o Estado e os Municípios, inclusive entre as respectivas entidades de administração direta;
+i) as causas e os conflitos entre o Estado e os Municípios, inclusive entre as respectivas entidades de administração direta;
 
-i) as causas e os conﬂitos entre o Estado e os Municípios, inclusive entre as respectivas entidades de administração indireta; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+i) as causas e os conflitos entre o Estado e os Municípios, inclusive entre as respectivas entidades de administração indireta; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-j) os conﬂitos de atribuições entre autoridades administrativas e judiciárias do Estado, ou entre estas e as administrativas municipais;
+j) os conflitos de atribuições entre autoridades administrativas e judiciárias do Estado, ou entre estas e as administrativas municipais;
 
 VIII - julgar, em grau de recurso, as causas não atribuídas por esta Constituição expressamente à competência dos Tribunais de Alçada, ou, por lei, aos órgãos recursais dos juizados especiais;
 
@@ -2446,21 +2446,21 @@ IV - exercer as demais funções que lhe foram atribuídas por lei. (Revogado pe
 
 ##### SEÇÃO IV DOS JUÍZES DE DIREITO E JUÍZES SUBSTITUTOS
 
-**Art. 105.** Em primeiro grau de jurisdição, a carreira da magistratura compreende as entrâncias, deﬁnidas na
+**Art. 105.** Em primeiro grau de jurisdição, a carreira da magistratura compreende as entrâncias, definidas na
 
 Lei de Organização e Divisão Judiciárias.
 
-**Art. 106.** São requisitos de inscrição no concurso de ingresso na carreira, além de outros enumerados em lei, ser bacharel em Direito, com inscrição deﬁnitiva na Ordem dos Advogados do Brasil, salvo nos casos de impedimento legal à sua obtenção.
+**Art. 106.** São requisitos de inscrição no concurso de ingresso na carreira, além de outros enumerados em lei, ser bacharel em Direito, com inscrição definitiva na Ordem dos Advogados do Brasil, salvo nos casos de impedimento legal à sua obtenção.
 
 **Art. 106.** Além de outros enumerados em lei, constitui requisito e inscrição no concurso de ingresso na carreira ser bacharel em Direito. (Redação dada pela Emenda Constitucional 16 de 26/10/2005)
 
-**Art. 107.** Para conhecer e julgar conﬂitos fundiários, o Tribunal de Justiça, por ato de seu Presidente, designará juízes de entrância especial, atribuindo-lhes competência exclusiva para questões agrárias.
+**Art. 107.** Para conhecer e julgar conflitos fundiários, o Tribunal de Justiça, por ato de seu Presidente, designará juízes de entrância especial, atribuindo-lhes competência exclusiva para questões agrárias.
 
 **Art. 107.** Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias. (Redação dada pela Emenda Constitucional 16 de 26/10/2005)
 
 **§ 1º.** Para o efeito previsto neste artigo, considera-se especial a entrância mais alta de primeiro grau. (Revogado pela Emenda Constitucional 16 de 26/10/2005)
 
-**§ 2º.** Sempre que entender necessário à eﬁciente prestação da tutela jurisdicional, o juiz irá ao local do litígio.
+**§ 2º.** Sempre que entender necessário à eficiente prestação da tutela jurisdicional, o juiz irá ao local do litígio.
 
 ##### SEÇÃO V DA JUSTIÇA MILITAR
 
@@ -2468,7 +2468,7 @@ Lei de Organização e Divisão Judiciárias.
 
 **§ 1º.** A lei poderá criar, mediante proposta do Tribunal de Justiça, o Tribunal de Justiça Militar, quando cumprido o requisito previsto no art. 125, § 3°, da Constituição Federal.
 
-**§ 2º.** Compete à Justiça Militar estadual processar e julgar os policiais militares nos crimes militares deﬁnidos em lei, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação dos praças.
+**§ 2º.** Compete à Justiça Militar estadual processar e julgar os policiais militares nos crimes militares definidos em lei, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação dos praças.
 
 **§ 2º.** Compete à Justiça Militar estadual processar e julgar os militares do Estado nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri, quando a vítima for civil, cabendo ao Tribunal de Justiça decidir sobre a perda do posto ou da patente dos oficiais e da graduação dos praças. (Redação dada pela Emenda Constitucional 16 de 26/10/2005)
 
@@ -2482,7 +2482,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Como órgão recursal das decisões proferidas pelos juizados especiais, funcionarão turmas de juízes de primeiro grau, sem prejuízo das demais atribuições.
 
-**Art. 110.** A Justiça de Paz, remunerada, será composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para celebrar casamentos, veriﬁcar, de ofício ou em face de impugnação apresentada, o processo de habilitação, exercer atribuições conciliatórias e outras, sem caráter jurisdicional, conforme dispuser a Lei de Organização e Divisão Judiciárias.
+**Art. 110.** A Justiça de Paz, remunerada, será composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de habilitação, exercer atribuições conciliatórias e outras, sem caráter jurisdicional, conforme dispuser a Lei de Organização e Divisão Judiciárias.
 
 ##### SEÇÃO VII DO CONTROLE DA CONSTITUCIONALIDADE
 
@@ -2540,7 +2540,7 @@ respectivos vencimentos. (vide Lei 11078 de 29/03/1995)
 
 **§ 2º.** Enquanto estiver exercendo o cargo, e até seis meses depois de havê-lo deixado, é vedado ao Procurador-Geral da Justiça concorrer às vagas de que trata o art. 95 desta Constituição. (vide ADIN 2319)
 
-**Art. 117.** O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, observada, nas nomeações, a ordem de classiﬁcação.
+**Art. 117.** O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, observada, nas nomeações, a ordem de classificação.
 
 **Art. 118.** Lei complementar, cuja iniciativa é facultada ao Procurador-Geral de Justiça, estabelecerá a organização, as atribuições e o estatuto do Ministério Público, observadas, quanto a seus membros:
 
@@ -2558,9 +2558,9 @@ e) promoção voluntária, por antigüidade e merecimento, alternadamente, de um
 
 art.93, II, da Constituição Federal;
 
-f) vencimentos ﬁxados com diferença de cinco por cento de uma para outra entrância, não podendo, a título nenhum, exceder os do Procurador-Geral da República; (vide ADIN 2319)
+f) vencimentos fixados com diferença de cinco por cento de uma para outra entrância, não podendo, a título nenhum, exceder os do Procurador-Geral da República; (vide ADIN 2319)
 
-f) subsídios ﬁxados com diferença de cinco por cento de uma para outra entrância, (Redação dada pela
+f) subsídios fixados com diferença de cinco por cento de uma para outra entrância, (Redação dada pela
 
 Emenda Constitucional 7 de 24/04/2000)
 
@@ -2590,23 +2590,23 @@ II - zelar pelo efetivo respeito dos poderes públicos e dos serviços de relev�
 
 III - promover o inquérito civil e ação civil pública, para proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos; (vide Lei Complementar 85 de 27/12/1999)
 
-IV - promover a ação de inconstitucionalidade ou representação para ﬁns de intervenção do Estado no Município, nos casos previstos nesta Constituição e na Federal;
+IV - promover a ação de inconstitucionalidade ou representação para fins de intervenção do Estado no Município, nos casos previstos nesta Constituição e na Federal;
 
-V - expedir notiﬁcações nos procedimentos administrativos de sua competência, requisitando informações e documentos, para instruí-los, na forma da lei complementar respectiva;
+V - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos, para instruí-los, na forma da lei complementar respectiva;
 
 VI - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no inciso anterior;
 
 VII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;
 
-VIII - exercer ﬁscalização dos estabelecimentos prisionais e dos que abriguem menores, idosos, incapazes ou pessoas portadoras de deﬁciência, supervisionando sua assistência;
+VIII - exercer fiscalização dos estabelecimentos prisionais e dos que abriguem menores, idosos, incapazes ou pessoas portadoras de deficiência, supervisionando sua assistência;
 
-IX - ﬁscalizar, concorrentemente, a aplicação das dotações públicas destinadas às instituições assistenciais;
+IX - fiscalizar, concorrentemente, a aplicação das dotações públicas destinadas às instituições assistenciais;
 
 X - participar em organismos estatais de defesa do meio ambiente, do trabalhador, do consumidor, de menores, de política penal e penitenciária e outros afetos a sua área de atuação;
 
 XI - receber petições, reclamações, representações ou queixas de qualquer pessoa por desrespeito aos direitos assegurados na Constituição Federal e nesta, promovendo as medidas necessárias à sua garantia;
 
-XII - exercer outras funções que lhe forem conferidas, desde que compatíveis com as suas ﬁnalidades, sendo- lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
+XII - exercer outras funções que lhe forem conferidas, desde que compatíveis com as suas finalidades, sendo- lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
 
 **Parágrafo único.** A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto na Constituição Federal e na lei.
 
@@ -2624,7 +2624,7 @@ seção, no que se refere a direitos, vedações e formas de investidura.
 
 I - a representação judicial e extrajudicial do Estado e a consultoria jurídica do Poder Executivo;
 
-II - a uniﬁcação da jurisprudência administrativa do Estado;
+II - a unificação da jurisprudência administrativa do Estado;
 
 III - a cobrança judicial da dívida ativa do Estado;
 
@@ -2640,9 +2640,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 da Assembleia Legislativa aos casos em que atuem em nome do Poder Legislativo para a defesa de sua autonomia, de suas prerrogativas e de sua independência frente aos demais poderes.
 
-**Art. 125.** O exercício das atribuições da Procuradoria-Geral do Estado é privativo dos procuradores integrantes da carreira, que será organizada e regida por estatuto próprio, deﬁnido em lei, com observância dos arts. 39 e 132 da Constituição Federal.
+**Art. 125.** O exercício das atribuições da Procuradoria-Geral do Estado é privativo dos procuradores integrantes da carreira, que será organizada e regida por estatuto próprio, definido em lei, com observância dos arts. 39 e 132 da Constituição Federal.
 
-**§ 1º.** O ingresso na carreira de procurador far-se-á na classe inicial, mediante concurso público especíﬁco de provas e títulos, organizado e realizado pela Procuradoria-Geral do Estado, assegurada a participação da Ordem dos Advogados do Brasil, obedecida, na nomeação, a ordem de classiﬁcação.
+**§ 1º.** O ingresso na carreira de procurador far-se-á na classe inicial, mediante concurso público específico de provas e títulos, organizado e realizado pela Procuradoria-Geral do Estado, assegurada a participação da Ordem dos Advogados do Brasil, obedecida, na nomeação, a ordem de classificação.
 
 **§ 2º.** É assegurado aos procuradores do Estado:
 
@@ -2696,7 +2696,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 I - impostos previstos na Constituição Federal;
 
-II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos especíﬁcos e divisíveis, prestados ao contribuinte ou postos à sua disposição; (vide Lei 10236 de 28/12/1992)
+II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos à sua disposição; (vide Lei 10236 de 28/12/1992)
 
 III - contribuição de melhoria, decorrente de obras públicas;
 
@@ -2722,7 +2722,7 @@ Emenda Constitucional 7 de 24/04/2000)
 
 **Art. 132.** A repartição das receitas tributárias do Estado obedece ao que, a respeito, determina a Constituição Federal.
 
-**Parágrafo único.** O Estado assegurará, na forma da lei, aos Municípios que tenham parte de seu território integrando unidades de conservação ambiental, ou que sejam diretamente inﬂuenciados por elas, ou àqueles com mananciais de abastecimento público, tratamento especial quanto ao crédito da receita referida no art. 158, parágrafo único, II, da Constituição Federal. (vide Lei Complementar 60 de 09/12/1991)
+**Parágrafo único.** O Estado assegurará, na forma da lei, aos Municípios que tenham parte de seu território integrando unidades de conservação ambiental, ou que sejam diretamente influenciados por elas, ou àqueles com mananciais de abastecimento público, tratamento especial quanto ao crédito da receita referida no art. 158, parágrafo único, II, da Constituição Federal. (vide Lei Complementar 60 de 09/12/1991)
 
 #### CAPÍTULO III DOS ORÇAMENTOS (vide Emenda Constitucional 8 de 14/03/2001)
 
@@ -2740,13 +2740,13 @@ III - os orçamentos anuais.
 
 **§ 1º.** A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública estadual, direta e indireta, abrangendo os programas de manutenção e expansão das ações do governo, observando políticas sociais que garantirá a dignidade da pessoa humana, inclusive com o pagamento pelo estado, da tarifa do consumo de água e esgoto e de energia elétrica e dos encargos decorrentes para as famílias carentes, na forma da lei. (NR) (Redação dada pela Emenda Constitucional 26 de 22/02/2010)
 
-**§ 2º.** Nenhum investimento cuja execução ultrapasse um exercício ﬁnanceiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize sua inclusão, sob pena de crime de responsabilidade.
+**§ 2º.** Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize sua inclusão, sob pena de crime de responsabilidade.
 
 **§ 3º.** A lei de diretrizes orçamentárias, de caráter anual, compreenderá: (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
 
 I - as metas e prioridades da administração pública estadual direta e indireta;
 
-II - as projeções das receitas e despesas para o exercício ﬁnanceiro subseqüente;
+II - as projeções das receitas e despesas para o exercício financeiro subseqüente;
 
 III - os critérios para a distribuição setorial e regional dos recursos para os órgãos dos poderes do Estado;
 
@@ -2758,9 +2758,9 @@ VI - os ajustamentos do plano plurianual decorrentes de uma reavaliação da rea
 
 VII - as disposições sobre as alterações na legislação tributária;
 
-VIII - as políticas de aplicação dos agentes ﬁnanceiros oﬁciais de fomento, apresentando o plano de prioridades das aplicações ﬁnanceiras e destacando os projetos de maior relevância;
+VIII - as políticas de aplicação dos agentes financeiros oficiais de fomento, apresentando o plano de prioridades das aplicações financeiras e destacando os projetos de maior relevância;
 
-IX - os demonstrativos dos efeitos sobre as receitas e despesas públicas decorrentes da concessão de quaisquer benefícios de natureza ﬁnanceira, tributária e creditícia pela administração pública estadual.
+IX - os demonstrativos dos efeitos sobre as receitas e despesas públicas decorrentes da concessão de quaisquer benefícios de natureza financeira, tributária e creditícia pela administração pública estadual.
 
 **§ 4º.** Os Poderes Legislativo, Executivo e Judiciário publicarão, até trinta dias após o encerramento de cada bimestre, relatórios resumidos da execução orçamentária.
 
@@ -2768,7 +2768,7 @@ IX - os demonstrativos dos efeitos sobre as receitas e despesas públicas decorr
 
 **§ 6º.** A lei orçamentária anual compreenderá:
 
-I - o orçamento ﬁscal, ﬁxando as despesas referentes aos poderes estaduais, seus fundos, órgãos e entidades da administração direta e indireta, estimando as receitas do Estado, efetivas e potenciais, aqui incluídas as renúncias fiscais a qualquer título; (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei Complementar 94 de 23/07/2002) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
+I - o orçamento fiscal, fixando as despesas referentes aos poderes estaduais, seus fundos, órgãos e entidades da administração direta e indireta, estimando as receitas do Estado, efetivas e potenciais, aqui incluídas as renúncias fiscais a qualquer título; (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei Complementar 94 de 23/07/2002) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
 
 II - o orçamento próprio da administração indireta, compreendendo as receitas próprias e as receitas de transferências do Estado e suas aplicações relativas às autarquias e às fundações; (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16889 de 02/08/2011)
 
@@ -2780,9 +2780,9 @@ III - o orçamento de investimento das empresas públicas e daquelas em que o Es
 
 **§ 7º.** Os orçamentos previstos no § 6º., I, II e III deste artigo, em que constarão, detalhada e individualizadamente, as obras previstas e seus respectivos custos, deverão ser elaborados em consonância com as políticas de desenvolvimento urbano, rural e regional integrantes do plano plurianual. (Redação dada pela Emenda Constitucional 2 de 15/12/1993) (vide Lei 14067 de 04/07/2003) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011) (vide Lei 16889 de 02/08/2011)
 
-**§ 8º.** O projeto de lei orçamentária será acompanhado de demonstrativos dos efeitos sobre as receitas e despesas públicas decorrentes da concessão de quaisquer benefícios de natureza ﬁnanceira, tributária e creditícia, pela administração pública estadual, detalhados de forma regionalizada e identiﬁcando os objetivos de tais concessões.
+**§ 8º.** O projeto de lei orçamentária será acompanhado de demonstrativos dos efeitos sobre as receitas e despesas públicas decorrentes da concessão de quaisquer benefícios de natureza financeira, tributária e creditícia, pela administração pública estadual, detalhados de forma regionalizada e identificando os objetivos de tais concessões.
 
-**§ 9º.** A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à ﬁxação de despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei.
+**§ 9º.** A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação de despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei.
 
 **§ 10.** Ao Poder Legislativo é assegurada autonomia financeira e administrativa e a sua proposta orçamentária será elaborada dentro do limite percentual das receitas correspondentes aos demais Poderes, a ser fixada na
 
@@ -2796,11 +2796,11 @@ Lei de Diretrizes Orçamentárias. (Incluído pela Emenda Constitucional 8 de 14
 
 I - examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas anualmente pelo Governador do Estado;
 
-II - examinar e emitir parecer sobre os planos e programas estaduais, regionais e setoriais previstos nesta Constituição e exercer o acompanhamento e a ﬁscalização orçamentária.
+II - examinar e emitir parecer sobre os planos e programas estaduais, regionais e setoriais previstos nesta Constituição e exercer o acompanhamento e a fiscalização orçamentária.
 
 **§ 2º.** As emendas serão apresentadas à comissão competente, que sobre elas emitirá parecer, e apreciadas em plenário, na forma regimental.
 
-**§ 3º.** As emendas ao projeto de lei do orçamento anual e aos projetos que o modiﬁquem somente podem ser aprovadas caso: (vide Lei 9647 de 11/07/1991) (vide Lei 10039 de 16/07/1992) (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997)
+**§ 3º.** As emendas ao projeto de lei do orçamento anual e aos projetos que o modifiquem somente podem ser aprovadas caso: (vide Lei 9647 de 11/07/1991) (vide Lei 10039 de 16/07/1992) (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997)
 
 I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias;
 
@@ -2820,11 +2820,11 @@ b) com os dispositivos do texto do projeto de lei.
 
 **§ 4º.** As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas quando incompatíveis com o plano plurianual.
 
-**§ 5º.** O Governador do Estado poderá enviar mensagem à Assembléia Legislativa para propor modiﬁcação nos projetos a que se refere este artigo, enquanto não tiver sido iniciada a votação, em plenário, da parte cuja alteração é proposta.
+**§ 5º.** O Governador do Estado poderá enviar mensagem à Assembléia Legislativa para propor modificação nos projetos a que se refere este artigo, enquanto não tiver sido iniciada a votação, em plenário, da parte cuja alteração é proposta.
 
 **§ 6º.** Aplicam-se aos projetos mencionados neste artigo, no que não contrariem o disposto nesta seção, as demais normas relativas ao processo legislativo. (vide Lei Complementar 113 de 15/12/2005)
 
-**§ 7º.** Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ﬁcarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e especíﬁca autorização legislativa.
+**§ 7º.** Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
 **§ 8º.** Sempre que solicitado pela Assembléia Legislativa, o Tribunal de Contas emitirá, no prazo por ela consignado, parecer prévio sobre a proposta orçamentária.
 
@@ -2834,7 +2834,7 @@ I - o início de programas ou projetos não incluídos na lei orçamentária anu
 
 II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;
 
-III - a realização de operações de crédito que excedam o montante das despesas de capital, exceto as autorizadas mediante créditos suplementares ou especiais com ﬁnalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta;
+III - a realização de operações de crédito que excedam o montante das despesas de capital, exceto as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta;
 
 IV - a vinculação de receita de impostos a órgão, fundo ou despesa, salvo as previstas no plano plurianual, a repartição do produto da arrecadação dos impostos do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, sobre a propriedade de veículos automotores, as operações de crédito aprovadas por lei estadual e as disposições previstas na Constituição Federal;
 
@@ -2846,13 +2846,13 @@ VI - a transposição, o remanejamento ou a transferência de recursos de uma ca
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-VIII - a utilização, sem autorização legislativa especíﬁca, de recursos do orçamento ﬁscal, para suprir necessidades ou cobrir déﬁcit de empresas, fundações e fundos;
+VIII - a utilização, sem autorização legislativa específica, de recursos do orçamento fiscal, para suprir necessidades ou cobrir déficit de empresas, fundações e fundos;
 
 IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa;
 
-X - a subvenção ou auxílio do Poder Público às entidades de previdência privada com ﬁns lucrativos.
+X - a subvenção ou auxílio do Poder Público às entidades de previdência privada com fins lucrativos.
 
-**§ 1º.** Os créditos especiais e extraordinários terão vigência no exercício ﬁnanceiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses do exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício ﬁnanceiro subseqüente.
+**§ 1º.** Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses do exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
 
 **§ 2º.** A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes como as decorrentes de guerra, comoção interna ou calamidade pública. (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12605 de 06/07/1999) (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
 
@@ -2874,9 +2874,9 @@ Lei Complementar 108 de 18/05/2005)
 
 título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo poder público, só poderão ser feitas: (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-I - se houver prévia dotação orçamentária suﬁciente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes;
+I - se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes;
 
-II - se houver autorização especíﬁca na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista.
+II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista.
 
 **§ 2º.** Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali previstos, serão imediatamente suspensos todos os repasses de verbas estaduais aos Municípios que não observem os referidos limites. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -2908,9 +2908,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 139.** A organização da atividade econômica, fundada na valorização do trabalho, na livre iniciativa e na proteção do meio ambiente, tem por objetivo assegurar existência digna a todos, conforme os mandamentos da justiça social e com base nos princípios, estabelecidos na Constituição Federal.
 
-**Art. 140.** Como agente normativo e regulador das atividades econômicas, o Estado exercerá, na forma da lei, as funções de orientação, ﬁscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.
+**Art. 140.** Como agente normativo e regulador das atividades econômicas, o Estado exercerá, na forma da lei, as funções de orientação, fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.
 
-**Art. 141.** A lei deﬁnirá o sistema, as diretrizes e bases do planejamento e desenvolvimento estadual equilibrado, integrando-o ao planejamento nacional e a ele se incorporando e compatibilizando os planos regionais e municipais, atendendo:
+**Art. 141.** A lei definirá o sistema, as diretrizes e bases do planejamento e desenvolvimento estadual equilibrado, integrando-o ao planejamento nacional e a ele se incorporando e compatibilizando os planos regionais e municipais, atendendo:
 
 I - ao desenvolvimento social e econômico; (vide Lei 15229 de 25/07/2006)
 
@@ -2918,17 +2918,17 @@ II - ao desenvolvimento urbano e rural;
 
 III - à ordenação territorial;
 
-IV - à articulação, integração e descentralização dos diferentes níveis de governo e das respectivas entidades da administração indireta com atuação nas regiões, distribuindo-se adequadamente recursos ﬁnanceiros;
+IV - à articulação, integração e descentralização dos diferentes níveis de governo e das respectivas entidades da administração indireta com atuação nas regiões, distribuindo-se adequadamente recursos financeiros;
 
-V - à deﬁnição de prioridades regionais. (vide Lei 15229 de 25/07/2006)
+V - à definição de prioridades regionais. (vide Lei 15229 de 25/07/2006)
 
 **Parágrafo único.** A lei regulamentará as relações da empresa pública com o Estado e a sociedade.
 
-**Art. 142.** As parcelas de recursos asseguradas, nos termos da lei federal, ao Estado, como participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para ﬁns de geração de energia elétrica e de outros recursos minerais, no seu território, ou como compensação ﬁnanceira por essa exploração, serão aplicadas e distribuídas na forma, nos prazos e nos critérios deﬁnidos na lei complementar estadual. (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999)
+**Art. 142.** As parcelas de recursos asseguradas, nos termos da lei federal, ao Estado, como participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais, no seu território, ou como compensação financeira por essa exploração, serão aplicadas e distribuídas na forma, nos prazos e nos critérios definidos na lei complementar estadual. (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999)
 
-**Parágrafo único.** A política de aplicação dos recursos a que alude este artigo será deﬁnida por comissão composta paritariamente de representantes dos Poderes Executivo e Legislativo, das classes produtoras e trabalhadoras.
+**Parágrafo único.** A política de aplicação dos recursos a que alude este artigo será definida por comissão composta paritariamente de representantes dos Poderes Executivo e Legislativo, das classes produtoras e trabalhadoras.
 
-**Art. 143.** As microempresas e as empresas de pequeno porte, assim deﬁnidas em lei, receberão do Estado tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simpliﬁcação de suas obrigações administrativas, tributárias e creditícias, por meio da lei.
+**Art. 143.** As microempresas e as empresas de pequeno porte, assim definidas em lei, receberão do Estado tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simplificação de suas obrigações administrativas, tributárias e creditícias, por meio da lei.
 
 **Parágrafo único.** O poder público estimulará a atividade artesanal.
 
@@ -2944,7 +2944,7 @@ V - à deﬁnição de prioridades regionais. (vide Lei 15229 de 25/07/2006)
 
 **§ 1º.** Lei disporá sobre: (Redação dada pela Emenda Constitucional 49 de 13/07/2021)
 
-I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato, de sua renovação e prorrogação, bem como sobre as condições de caducidade, ﬁscalização e rescisão da concessão ou permissão;
+I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato, de sua renovação e prorrogação, bem como sobre as condições de caducidade, fiscalização e rescisão da concessão ou permissão;
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 61/87
 
@@ -2972,17 +2972,17 @@ IV - a obrigação de manter serviço adequado. (Redação dada pela Emenda Cons
 
 **Art. 147.** A empresa pública, a sociedade de economia mista e outras entidades estatais que explorem atividade econômica sujeitam-se ao regime jurídico próprio das empresas privadas, inclusive quanto às obrigações trabalhistas e tributárias.
 
-**Parágrafo único.** As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios ﬁscais não-extensivos às do setor privado.
+**Parágrafo único.** As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não-extensivos às do setor privado.
 
 **Art. 148.** O Estado apoiará e estimulará o cooperativismo. (vide Lei 17142 de 07/05/2012)
 
 **Parágrafo único.** É assegurada a participação do cooperativismo, através do seu órgão de representação, nos colegiados de âmbito estadual dos quais a iniciativa privada faça parte e que tratem de assuntos relacionados com as atividades desenvolvidas pelas cooperativas.
 
-**Art. 149.** O sistema ﬁnanceiro estadual, estruturado de forma a promover o desenvolvimento equilibrado do Estado e a servir aos interesses da coletividade, será regulado em lei complementar, obedecendo, em sua organização, funcionamento e atribuições, às normas emanadas da legislação federal.
+**Art. 149.** O sistema financeiro estadual, estruturado de forma a promover o desenvolvimento equilibrado do Estado e a servir aos interesses da coletividade, será regulado em lei complementar, obedecendo, em sua organização, funcionamento e atribuições, às normas emanadas da legislação federal.
 
 #### CAPÍTULO II DA POLÍTICA URBANA
 
-**Art. 150.** A política de desenvolvimento urbano será executada pelo Poder Público municipal, conforme diretrizes gerais ﬁxadas em lei, tendo por objetivo ordenar o desenvolvimento das funções da cidade e garantir o bem-estar dos seus habitantes. (vide Lei Complementar 82 de 24/06/1998)
+**Art. 150.** A política de desenvolvimento urbano será executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tendo por objetivo ordenar o desenvolvimento das funções da cidade e garantir o bem-estar dos seus habitantes. (vide Lei Complementar 82 de 24/06/1998)
 
 **Art. 151.** A política de desenvolvimento urbano visa assegurar, dentre outros objetivos: (vide Lei Complementar 82 de 24/06/1998)
 
@@ -3014,7 +3014,7 @@ IV - proteção ambiental;
 
 V - ordenação de usos, atividades e funções de interesse zonal.
 
-**§ 2º.** O Poder Público municipal poderá exigir, nos termos do art. 182, § 4°, da Constituição Federal, o adequado aproveitamento do solo urbano não-ediﬁcado, sub-utilizado ou não-utilizado.
+**§ 2º.** O Poder Público municipal poderá exigir, nos termos do art. 182, § 4°, da Constituição Federal, o adequado aproveitamento do solo urbano não-edificado, sub-utilizado ou não-utilizado.
 
 **Art. 153.** As cidades com população inferior a vinte mil habitantes receberão assistência de órgão estadual de desenvolvimento urbano na elaboração das normas gerais de ocupação do território, que garantam a função social do solo urbano. (vide Lei Complementar 82 de 24/06/1998)
 
@@ -3026,7 +3026,7 @@ I - a orientação, assistência técnica e extensão rural;
 
 II - a geração contínua e evolutiva de tecnologia de produção;
 
-III - a inspeção e ﬁscalização da produção, comercialização e utilização de insumos agropecuários;
+III - a inspeção e fiscalização da produção, comercialização e utilização de insumos agropecuários;
 
 IV - o estabelecimento de mecanismos de apoio:
 
@@ -3046,7 +3046,7 @@ V - a instituição de um sistema de planejamento agrícola integrado;
 
 VI - o investimento em benefícios sociais para rurícolas e comunidades rurais;
 
-VII - a irrigação, drenagem, eletriﬁcação e telefonia rural;
+VII - a irrigação, drenagem, eletrificação e telefonia rural;
 
 VIII - as ações de conhecimento da realidade e o encaminhamento de soluções ao trabalhador rural, especialmente ao volante;
 
@@ -3060,7 +3060,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 155.** Observada a lei federal, o Estado promoverá todos os esforços no sentido de implantar a reforma agrária. (vide Lei 12116 de 07/04/1998)
 
-**Art. 156.** A regularização de ocupações e a destinação de terras públicas e devolutas serão compatibilizadas com as políticas agrícola, agrária e de preservação ambiental, através de títulos de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos, segundo forma e critério deﬁnidos em lei complementar estadual. (vide Lei 9917 de 30/03/1992)
+**Art. 156.** A regularização de ocupações e a destinação de terras públicas e devolutas serão compatibilizadas com as políticas agrícola, agrária e de preservação ambiental, através de títulos de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos, segundo forma e critério definidos em lei complementar estadual. (vide Lei 9917 de 30/03/1992)
 
 **§ 1º.** Os órgãos do Estado devem ser colocados, em caráter complementar, a serviço dos assentamentos, no sentido de torná-los produtivos.
 
@@ -3074,21 +3074,21 @@ II - tenham na agricultura sua atividade principal;
 
 III - residam no imóvel.
 
-**§ 4º.** Fica assegurada aos beneﬁciários e suas organizações representativas a participação no planejamento e execução dos assentamentos.
+**§ 4º.** Fica assegurada aos beneficiários e suas organizações representativas a participação no planejamento e execução dos assentamentos.
 
-**§ 5º.** A concessão de título de domínio ou de uso de terras públicas e devolutas deverá considerar a manutenção das reservas ﬂorestais públicas e as restrições de uso do solo, nos termos da lei.
+**§ 5º.** A concessão de título de domínio ou de uso de terras públicas e devolutas deverá considerar a manutenção das reservas florestais públicas e as restrições de uso do solo, nos termos da lei.
 
-**§ 6º.** Os lotes destinados a assentamentos nunca serão inferiores ao módulo rural mínimo deﬁnido por lei, ﬁcando vedada a concessão de título de domínio ou de uso de mais de um lote ao mesmo conjunto familiar.
+**§ 6º.** Os lotes destinados a assentamentos nunca serão inferiores ao módulo rural mínimo definido por lei, ficando vedada a concessão de título de domínio ou de uso de mais de um lote ao mesmo conjunto familiar.
 
 **§ 7º.** O título de domínio e a concessão de uso de imóveis rurais serão concedidos ao homem ou à mulher ou a ambos, independentemente de estado civil, nos termos da Constituição Federal.
 
 **§ 8º.** As terras devolutas do Estado, observado o disposto no art. 208 desta Constituição, terão prioridade para assentamento de trabalhadores rurais.
 
-**Art. 157.** A concessão do uso de terras públicas far-se-á por meio de contrato, onde constarão, obrigatoriamente, além de outras que forem estabelecidas pelas partes, cláusulas deﬁnidoras:
+**Art. 157.** A concessão do uso de terras públicas far-se-á por meio de contrato, onde constarão, obrigatoriamente, além de outras que forem estabelecidas pelas partes, cláusulas definidoras:
 
 I - da exploração de terra, direta, pessoal, familiar, associativa ou cooperativa para cultivo ou qualquer outro tipo de exploração que atenda aos objetivos da política agrária, sob pena de reversão ao outorgante;
 
-II - da residência permanente dos beneﬁciários na área objeto de contrato;
+II - da residência permanente dos beneficiários na área objeto de contrato;
 
 III - da indivisibilidade e intransferibilidade das terras, por parte dos outorgados e seus herdeiros, a qualquer
 
@@ -3108,9 +3108,9 @@ V - estabelecer programas de pesquisas que subsidiem o diagnóstico e acompanham
 
 **Art. 159.** O Estado, adotando as medidas cabíveis:
 
-I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à ﬂora, à fauna e ao meio ambiente;
+I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à flora, à fauna e ao meio ambiente;
 
-II - inspecionará, classiﬁcará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
+II - inspecionará, classificará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
 
 III - adotará medidas de defesa sanitária animal e vegetal e serviço de erradicação e prevenção de doenças e pragas que afetem o setor agrossilvopastoril;
 
@@ -3118,9 +3118,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 IV - manterá serviço de assistência técnica e extensão rural, assegurando orientação prioritária ao micro e pequeno produtor sobre a produção agrossilvopastoril, sua organização, comercialização e preservação dos recursos naturais;
 
-V - promoverá ações que visem à proﬁssionalização no meio rural;
+V - promoverá ações que visem à profissionalização no meio rural;
 
-VI - criará, disciplinando-os em lei, fundos especíﬁcos para o desenvolvimento rural.
+VI - criará, disciplinando-os em lei, fundos específicos para o desenvolvimento rural.
 
 **Art. 160.** No caso de aquisição, pelo Estado, de áreas destinadas à implantação de usinas hidrelétricas, é facultada ao proprietário a opção pelo pagamento em terras, compensando-se a qualidade pela quantidade. (vide Lei Complementar 82 de 24/06/1998)
 
@@ -3132,7 +3132,7 @@ VI - criará, disciplinando-os em lei, fundos especíﬁcos para o desenvolvimen
 
 I - instituir e manter sistema de gerenciamento dos recursos naturais;
 
-II - o registro, o acompanhamento e a ﬁscalização do uso dos recursos naturais.
+II - o registro, o acompanhamento e a fiscalização do uso dos recursos naturais.
 
 **Art. 162.** As negociações sobre aproveitamento energético, de recursos hídricos, entre a União e o Estado e entre este e outras unidades da federação, devem ser acompanhadas por comissão parlamentar nomeada pela Assembléia Legislativa do Estado.
 
@@ -3140,7 +3140,7 @@ II - o registro, o acompanhamento e a ﬁscalização do uso dos recursos natura
 
 **Art. 164.** O Estado, na forma da lei, promoverá e incentivará a pesquisa do solo e subsolo e o aproveitamento adequado dos seus recursos naturais, sendo de sua competência:
 
-I - organizar e manter os serviços de geologia e cartograﬁa de âmbito estadual;
+I - organizar e manter os serviços de geologia e cartografia de âmbito estadual;
 
 II - fornecer os documentos e mapeamentos geológico-geotécnicos necessários ao planejamento da ocupação do solo e subsolo, nas áreas urbana e rural, no âmbito regional e municipal.
 
@@ -3150,7 +3150,7 @@ II - fornecer os documentos e mapeamentos geológico-geotécnicos necessários a
 
 ##### SEÇÃO I DISPOSIÇÕES GERAIS
 
-**Art. 165.** O Estado, em ação conjunta e integrada com a União, Municípios e a sociedade, tem o dever de assegurar os direitos relativos à saúde, à alimentação, à educação, ao lazer, à proﬁssionalização, à capacitação para o trabalho, à cultura e de cuidar da proteção especial da família, da mulher, da criança, do adolescente, do idoso e do índio. (vide Lei Complementar 82 de 24/06/1998)
+**Art. 165.** O Estado, em ação conjunta e integrada com a União, Municípios e a sociedade, tem o dever de assegurar os direitos relativos à saúde, à alimentação, à educação, ao lazer, à profissionalização, à capacitação para o trabalho, à cultura e de cuidar da proteção especial da família, da mulher, da criança, do adolescente, do idoso e do índio. (vide Lei Complementar 82 de 24/06/1998)
 
 **Art. 166.** Cabe ao Estado garantir a coordenação e execução de uma política social que assegure: (vide Lei Complementar 82 de 24/06/1998)
 
@@ -3158,7 +3158,7 @@ I - a universalidade da cobertura e do atendimento;
 
 II - a uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
 
-III - a participação organizada da sociedade civil na deﬁnição e execução dos objetivos, permitindo que os segmentos interessados tenham participação nos programas sociais.
+III - a participação organizada da sociedade civil na definição e execução dos objetivos, permitindo que os segmentos interessados tenham participação nos programas sociais.
 
 ##### SEÇÃO II DA SAÚDE
 
@@ -3168,7 +3168,7 @@ III - a participação organizada da sociedade civil na deﬁnição e execuçã
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 65/87
 
-**Art. 168.** As ações e serviços de saúde são de relevância pública, cabendo ao poder público dispor, nos termos da lei, sobre sua regulamentação, ﬁscalização e controle, devendo sua execução ser feita, preferencialmente, através de serviços oﬁciais e, supletivamente, através de serviços de terceiros, pessoas físicas ou jurídicas de direito privado.
+**Art. 168.** As ações e serviços de saúde são de relevância pública, cabendo ao poder público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita, preferencialmente, através de serviços oficiais e, supletivamente, através de serviços de terceiros, pessoas físicas ou jurídicas de direito privado.
 
 **Art. 169.** As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema estadual de saúde, organizado de acordo com as seguintes diretrizes:
 
@@ -3188,19 +3188,19 @@ II - exames semestrais aos alunos da rede pública de ensino objetivando preven�
 
 **Art. 171.** A assistência à saúde é livre à iniciativa privada.
 
-**Parágrafo único.** As instituições privadas poderão participar, de forma complementar, do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades ﬁlantrópicas e as sem ﬁns lucrativos.
+**Parágrafo único.** As instituições privadas poderão participar, de forma complementar, do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
 
-**Art. 172.** O Estado manterá o Fundo Estadual de Saúde, a ser criado na forma da lei, ﬁnanciado com recursos dos orçamentos da seguridade social, da União, do Estado e dos Municípios, além de outras fontes. (vide Lei Complementar 82 de 24/06/1998)
+**Art. 172.** O Estado manterá o Fundo Estadual de Saúde, a ser criado na forma da lei, financiado com recursos dos orçamentos da seguridade social, da União, do Estado e dos Municípios, além de outras fontes. (vide Lei Complementar 82 de 24/06/1998)
 
-**§ 1º.** O volume dos recursos a esse ﬁm destinados pelo Estado e Municípios será deﬁnido em suas respectivas leis orçamentárias.
+**§ 1º.** O volume dos recursos a esse fim destinados pelo Estado e Municípios será definido em suas respectivas leis orçamentárias.
 
-**§ 2º.** É vedada a destinação de recursos públicos para auxílio ou subvenções a instituições privadas com ﬁns lucrativos.
+**§ 2º.** É vedada a destinação de recursos públicos para auxílio ou subvenções a instituições privadas com fins lucrativos.
 
 ##### SEÇÃO III DA ASSISTÊNCIA SOCIAL
 
 **Art. 173.** O Estado e os Municípios assegurarão, no âmbito de suas competências, a proteção e a assistência à família, especialmente à maternidade, à infância, à adolescência, e à velhice, bem como a educação do excepcional, na forma da Constituição Federal. (vide Lei Complementar 82 de 24/06/1998)
 
-**Art. 174.** As ações governamentais de assistência social, observada a competência da União, serão descentralizadas e integradas, cabendo ao Estado e Municípios a coordenação e execução, com participação das entidades beneﬁcentes de assistência social e das comunidades.
+**Art. 174.** As ações governamentais de assistência social, observada a competência da União, serão descentralizadas e integradas, cabendo ao Estado e Municípios a coordenação e execução, com participação das entidades beneficentes de assistência social e das comunidades.
 
 **Art. 174.** O Estado e os Municípios assegurarão, no âmbito de suas competências, a proteção e a assistência à família, especialmente à maternidade, à infância, à adolescência, à juventude e à velhice, bem como a educação do excepcional, na forma da Constituição Federal. (Redação dada pela Emenda Constitucional 35 de 03/12/2014)
 
@@ -3218,7 +3218,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 ##### SEÇÃO I DA EDUCAÇÃO
 
-**Art. 177.** A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualiﬁcação para o trabalho. (vide Lei Complementar 82 de 24/06/1998) (vide Lei 13625 de 05/06/2002)
+**Art. 177.** A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho. (vide Lei Complementar 82 de 24/06/1998) (vide Lei 13625 de 05/06/2002)
 
 **Art. 178.** O ensino será ministrado com base nos seguintes princípios:
 
@@ -3228,11 +3228,11 @@ II - gratuidade de ensino em estabelecimentos mantidos pelo Poder Público estad
 
 III - liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber;
 
-IV - valorização dos proﬁssionais do ensino;
+IV - valorização dos profissionais do ensino;
 
-IV - valorização dos proﬁssionais do ensino, garantindo-se, na forma da lei, planos de carreira para todos os cargos do magistério público, piso salarial de acordo com o grau de formação profissional e ingresso, exclusivamente por concurso de provas e títulos, realizado periodicamente, sob o regime jurídico adotado pelo Estado; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+IV - valorização dos profissionais do ensino, garantindo-se, na forma da lei, planos de carreira para todos os cargos do magistério público, piso salarial de acordo com o grau de formação profissional e ingresso, exclusivamente por concurso de provas e títulos, realizado periodicamente, sob o regime jurídico adotado pelo Estado; (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-V - garantia de padrão de qualidade em toda a rede e níveis de ensino a ser ﬁxada em lei;
+V - garantia de padrão de qualidade em toda a rede e níveis de ensino a ser fixada em lei;
 
 VI - pluralismo de idéias e de concepções pedagógicas e religiosas, e coexistência de instituições públicas e privadas de ensino;
 
@@ -3252,7 +3252,7 @@ II - progressiva universalização do ensino médio gratuito; (Redação dada pe
 
 III - ensino público noturno, fundamental e médio, adequado às necessidades do educando, assegurado o mesmo padrão de qualidade do ensino público diurno;
 
-IV - atendimento educacional especializado gratuito aos portadores de deﬁciência, preferencialmente na rede regular de ensino;
+IV - atendimento educacional especializado gratuito aos portadores de deficiência, preferencialmente na rede regular de ensino;
 
 V - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a capacidade de cada um;
 
@@ -3264,9 +3264,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 VI - organização do sistema estadual de ensino; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
-VIII - assistência técnica e ﬁnanceira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial;
+VIII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial;
 
-VII - assistência técnica e ﬁnanceira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+VII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 IX - atendimento ao educando, no ensino pré-escolar, fundamental, médio e de educação especial, através de programas suplementares e material didático-escolar, transporte, alimentação e assistência à saúde, sem ônus para o orçamento da educação;
 
@@ -3316,11 +3316,11 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 9º** O ensino da língua espanhola constituirá disciplina de oferta obrigatória na matriz curricular do Ensino Fundamental II e do Ensino Médio, em horários e locais definidos pelos sistemas de ensino, com implementação gradativa até o ano de 2026 e carga horária mínima de duas horas/aula semanais, constituindo-se em disciplina de caráter optativo aos estudantes. (Incluído pela Emenda Constitucional 52 de 29/08/2022)
 
-**Art. 180.** As universidades gozam de autonomia didático-cientíﬁca, administrativa e de gestão ﬁnanceira e patrimonial e obedecerão ao princípio da indissociabilidade entre ensino, pesquisa, extensão e ao da integração entre os níveis de ensino.
+**Art. 180.** As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial e obedecerão ao princípio da indissociabilidade entre ensino, pesquisa, extensão e ao da integração entre os níveis de ensino.
 
-**Parágrafo único.** As instituições de ensino superior atenderão, através de suas atividades de pesquisa e extensão, a ﬁnalidades sociais e tornarão públicos seus resultados.
+**Parágrafo único.** As instituições de ensino superior atenderão, através de suas atividades de pesquisa e extensão, a finalidades sociais e tornarão públicos seus resultados.
 
-**§ 1º.** As instituições de ensino superior atenderão, através de suas atividades de pesquisa e extensão, a ﬁnalidades sociais e tornarão públicos seus resultados. (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+**§ 1º.** As instituições de ensino superior atenderão, através de suas atividades de pesquisa e extensão, a finalidades sociais e tornarão públicos seus resultados. (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 **§ 2º.** É facultado às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -3364,19 +3364,19 @@ Emenda Constitucional 21 de 02/08/2007) (vide Emenda Constitucional 21 de 02/08/
 
 **Parágrafo único.** A parcela da arrecadação de impostos transferida pela União ao Estado e aos Municípios, ou pelo Estado aos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita do governo que a transferir.
 
-**Art. 186.** Os Municípios atuarão, com a cooperação técnica e ﬁnanceira da União e do Estado, nos programas de educação pré-escolar e de ensino fundamental, em consonância com o sistema estadual de ensino.
+**Art. 186.** Os Municípios atuarão, com a cooperação técnica e financeira da União e do Estado, nos programas de educação pré-escolar e de ensino fundamental, em consonância com o sistema estadual de ensino.
 
-**Art. 187.** Os recursos públicos serão destinados às escolas públicas, objetivando atender a todas as necessidades exigidas pela universalização do ensino, sendo que, cumpridas tais exigências, poderão ser dirigidos a escolas comunitárias, confessionais ou ﬁlantrópicas, deﬁnidas em lei, que:
+**Art. 187.** Os recursos públicos serão destinados às escolas públicas, objetivando atender a todas as necessidades exigidas pela universalização do ensino, sendo que, cumpridas tais exigências, poderão ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 
-I - comprovem ﬁnalidade não-lucrativa e apliquem seus excedentes ﬁnanceiros em educação;
+I - comprovem finalidade não-lucrativa e apliquem seus excedentes financeiros em educação;
 
-II - assegurem a destinação de seu patrimônio à outra escola comunitária, ﬁlantrópica ou confessional, ou ao Poder Público, no caso de encerramento de suas atividades.
+II - assegurem a destinação de seu patrimônio à outra escola comunitária, filantrópica ou confessional, ou ao Poder Público, no caso de encerramento de suas atividades.
 
-**§ 1º.** Os recursos de que trata este artigo poderão ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei, para os que demonstrarem insuﬁciência de recursos, quando houver falta de vagas e cursos regulares na rede pública, na localidade da residência do educando, ﬁcando o Poder Público obrigado a investir, prioritariamente, na expansão de sua rede na localidade.
+**§ 1º.** Os recursos de que trata este artigo poderão ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei, para os que demonstrarem insuficiência de recursos, quando houver falta de vagas e cursos regulares na rede pública, na localidade da residência do educando, ficando o Poder Público obrigado a investir, prioritariamente, na expansão de sua rede na localidade.
 
 **§ 2º.** A distribuição dos recursos assegurará prioritariamente o atendimento das necessidades do ensino obrigatório, nos termos do sistema estadual de educação.
 
-**Art. 188.** O ensino fundamental público terá como fonte adicional de ﬁnanciamento a contribuição social do salário-educação, recolhida na forma da lei, pelas empresas, que dela poderão deduzir a aplicação realizada no ensino fundamental de seus empregados e dependentes.
+**Art. 188.** O ensino fundamental público terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhida na forma da lei, pelas empresas, que dela poderão deduzir a aplicação realizada no ensino fundamental de seus empregados e dependentes.
 
 **Art. 189.** O Poder Público estadual assegurará funções e cargos aos especialistas de educação do sistema estadual de ensino, considerando, para fins de aposentadoria especial, suas atuações como função de magistério, obedecendo ao princípio de isonomia entre professores e especialitas.
 
@@ -3392,11 +3392,11 @@ II - assegurem a destinação de seu patrimônio à outra escola comunitária, �
 
 **Parágrafo único.** Cabe ao Poder Público manter, a nível estadual e municipal, órgão ou serviço de gestão, preservação e pesquisa relativo ao patrimônio cultural paranaense, através da comunidade ou em seu nome.
 
-**Art. 192.** É dever do Estado assegurar ao trabalhador cultural a qualiﬁcação proﬁssional inerente à especiﬁcidade de cada área em seu quadro funcional.
+**Art. 192.** É dever do Estado assegurar ao trabalhador cultural a qualificação profissional inerente à especificidade de cada área em seu quadro funcional.
 
 **Parágrafo único.** A lei estabelecerá normas de aprimoramento e valorização do trabalhador cultural, priorizando a mão-de-obra artística do Estado.
 
-**Art. 193.** Ao Estado incumbe manter seus órgãos e espaços culturais devidamente dotados de recursos humanos, materiais e ﬁnanceiros, promovendo pesquisa, preservação, veiculação e ampliação de seus acervos, bem como proteger os espaços destinados às manifestações artístico-culturais.
+**Art. 193.** Ao Estado incumbe manter seus órgãos e espaços culturais devidamente dotados de recursos humanos, materiais e financeiros, promovendo pesquisa, preservação, veiculação e ampliação de seus acervos, bem como proteger os espaços destinados às manifestações artístico-culturais.
 
 **Art. 194.** O Conselho Estadual de Cultura, organizado e regulamentado por lei, contará com a participação de categorias envolvidas com a produção cultural, com direito a voto.
 
@@ -3424,15 +3424,15 @@ I - autonomia das entidades desportivas e associações, quanto à organização
 
 II - destinação de recursos públicos para a promoção prioritária do esporte educacional e amador; (vide Lei 15264 de 12/09/2006)
 
-III - incentivo a programas de capacitação de recursos humanos, à pesquisa e ao desenvolvimento cientíﬁco aplicado à atividade esportiva;
+III - incentivo a programas de capacitação de recursos humanos, à pesquisa e ao desenvolvimento científico aplicado à atividade esportiva;
 
 IV - criação de medidas de apoio e valorização do talento desportivo;
 
 V - estímulo à construção, manutenção e aproveitamento de instalações e equipamentos desportivos e destinação de área para atividades desportivas, nos projetos de urbanização pública, habitacionais e nas construções escolares;
 
-VI - tratamento diferenciado para o desporto proﬁssional e não proﬁssional;
+VI - tratamento diferenciado para o desporto profissional e não profissional;
 
-VII - equipamentos e instalações adequados à prática de atividades físicas e desportivas pelos portadores de deﬁciência.
+VII - equipamentos e instalações adequados à prática de atividades físicas e desportivas pelos portadores de deficiência.
 
 **Art. 198.** Caberá ao Estado estabelecer e desenvolver planos e programas de construções e instalações desportivas comunitárias para a prática do desporto popular.
 
@@ -3440,9 +3440,9 @@ VII - equipamentos e instalações adequados à prática de atividades físicas 
 
 #### CAPÍTULO III DA CIÊNCIA E TECNOLOGIA
 
-**Art. 200.** Cabe ao Poder Público, com a participação da sociedade, em especial as instituições de ensino e pesquisa, bem como as empresas públicas e privadas, promover o desenvolvimento cientíﬁco e tecnológico e suas aplicações práticas, com vistas a garantir o desenvolvimento econômico e social paranaense. (vide Lei Complementar 82 de 24/06/1998)
+**Art. 200.** Cabe ao Poder Público, com a participação da sociedade, em especial as instituições de ensino e pesquisa, bem como as empresas públicas e privadas, promover o desenvolvimento científico e tecnológico e suas aplicações práticas, com vistas a garantir o desenvolvimento econômico e social paranaense. (vide Lei Complementar 82 de 24/06/1998)
 
-**Art. 201.** A pesquisa cientíﬁca básica e a pesquisa tecnológica receberão, nessa ordem, tratamento prioritário do Estado, tendo em vista o bem público e o progresso da ciência.
+**Art. 201.** A pesquisa científica básica e a pesquisa tecnológica receberão, nessa ordem, tratamento prioritário do Estado, tendo em vista o bem público e o progresso da ciência.
 
 **Art. 202.** A pesquisa, a capacitação e o desenvolvimento tecnológico voltar-se-ão, preponderantemente, para a elevação dos níveis de vida da população paranaense, através do fortalecimento e da constante modernização do sistema produtivo estadual.
 
@@ -3456,7 +3456,7 @@ II - investimentos em formação e aperfeiçoamento de seus recursos humanos;
 
 III - participação dos empregados em seus lucros.
 
-**Art. 205.** O Estado destinará, anualmente, uma parcela de sua receita tributária, não inferior a dois por cento, para o fomento da pesquisa cientíﬁca e tecnológica, que será destinada em duodécimos, mensalmente, e será gerida por órgão especíﬁco, com representação paritária do Poder Executivo e das comunidades cientíﬁca, tecnológica, empresarial e trabalhadora, a ser deﬁnida em lei.
+**Art. 205.** O Estado destinará, anualmente, uma parcela de sua receita tributária, não inferior a dois por cento, para o fomento da pesquisa científica e tecnológica, que será destinada em duodécimos, mensalmente, e será gerida por órgão específico, com representação paritária do Poder Executivo e das comunidades científica, tecnológica, empresarial e trabalhadora, a ser definida em lei.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 71/87
 
@@ -3474,13 +3474,13 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 I - estabelecer, com a colaboração de representantes de entidades ecológicas, de trabalhadores, de empresários e das universidades, a política estadual do meio ambiente e instituir o sistema respectivo constituído pelos órgãos do Estado, dos Municípios e do Ministério Público;
 
-II - atribuir, ao órgão responsável pela coordenação do sistema, a execução e ﬁscalização da política e a gerência do fundo estadual do meio ambiente;
+II - atribuir, ao órgão responsável pela coordenação do sistema, a execução e fiscalização da política e a gerência do fundo estadual do meio ambiente;
 
 III - determinar que o fundo estadual do meio ambiente receba, além dos recursos orçamentários próprios, o produto das multas por infrações às normas ambientais;
 
 IV - instituir as áreas a serem abrangidas por zoneamento ecológico, prevendo as formas de utilização dos recursos naturais e a destinação de áreas de preservação ambiental e de proteção de ecossistemas essenciais;
 
-V - exigir a realização de estudo prévio de impacto ambiental para a construção, instalação, reforma, recuperação, ampliação e operação de atividades ou obras potencialmente causadoras de signiﬁcativa degradação do meio ambiente, do qual se dará publicidade;
+V - exigir a realização de estudo prévio de impacto ambiental para a construção, instalação, reforma, recuperação, ampliação e operação de atividades ou obras potencialmente causadoras de significativa degradação do meio ambiente, do qual se dará publicidade;
 
 VI - exigir a análise de risco para o desenvolvimento de pesquisas, difusão e implantação de tecnologia potencialmente perigosa;
 
@@ -3496,35 +3496,35 @@ XI - incentivar a solução de problemas comuns relativos ao meio ambiente, medi
 
 XII - promover o controle, especialmente preventivo, das cheias, da erosão urbana, periurbana e rural e a orientação para o uso do solo;
 
-XIII - autorizar a exploração dos remanescentes de ﬂorestas nativas do Estado somente através de técnicas de manejo, excetuadas as áreas de preservação permanente;
+XIII - autorizar a exploração dos remanescentes de florestas nativas do Estado somente através de técnicas de manejo, excetuadas as áreas de preservação permanente;
 
 XIV - proteger a fauna, em especial as espécies raras e ameaçadas de extinção, vedadas as práticas que coloquem em risco a sua função ecológica ou submetam os animais à crueldade;
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 72/87
 
-XV - proteger o patrimônio de reconhecido valor cultural, artístico, histórico, estético, faunístico, paisagístico, arqueológico, turístico, paleontológico, ecológico, espeleológico e cientíﬁco paranaense, prevendo sua utilização em condições que assegurem a sua conservação;
+XV - proteger o patrimônio de reconhecido valor cultural, artístico, histórico, estético, faunístico, paisagístico, arqueológico, turístico, paleontológico, ecológico, espeleológico e científico paranaense, prevendo sua utilização em condições que assegurem a sua conservação;
 
 XVI - monitorar atividades utilizadoras de tecnologia nuclear em quaisquer de suas formas, controlando o uso, armazenagem, transporte e destinação de resíduos, garantindo medidas de proteção às populações envolvidas; (vide ADI / 6898) O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF
 
-XVII - estabelecer aos que, de qualquer forma utilizem economicamente matéria-prima ﬂorestal, a obrigatoriedade, direta ou indireta, de sua reposição;
+XVII - estabelecer aos que, de qualquer forma utilizem economicamente matéria-prima florestal, a obrigatoriedade, direta ou indireta, de sua reposição;
 
 XVIII - incentivar as atividades privadas de conservação ambiental;
 
-XIX - declarar, como área de preservação permanente, o remanescente das matas ciliares dos mananciais de bacias hidrográﬁcas que abasteçam os centros urbanos.
+XIX - declarar, como área de preservação permanente, o remanescente das matas ciliares dos mananciais de bacias hidrográficas que abasteçam os centros urbanos.
 
 **§ 2º.** As condutas e atividades poluidoras ou consideradas lesivas ao meio ambiente, na forma da lei, sujeitarão os infratores, pessoas físicas ou jurídicas:
 
 I - a obrigação de, além de outras sanções cabíveis, reparar os danos causados;
 
-II - a medidas deﬁnidas em relação aos resíduos por elas produzidos;
+II - a medidas definidas em relação aos resíduos por elas produzidos;
 
 III - a cumprir diretrizes estabelecidas por órgão competente.
 
-**§ 3º.** A lei disporá especiﬁcamente sobre a reposição das matas ciliares.
+**§ 3º.** A lei disporá especificamente sobre a reposição das matas ciliares.
 
 **§ 3º** As empresas que desenvolvam atividades potencialmente poluidoras, ou atividades que provoquem outras formas de degradação ao meio ambiente de impacto significativo, deverão por ocasião do registro de seus atos constitutivos na Junta Comercial, bem como, quando da criação de novas filiais ou novos empreendimentos, apresentar a licença ambiental emitida pelo órgão competente. (Incluído pela Emenda Constitucional 12 de 10/12/2001)
 
-**§ 4º** A lei disporá especiﬁcamente sobre a reposição das matas ciliares. (Renumerado pela Emenda Constitucional 12 de 10/12/2001)
+**§ 4º** A lei disporá especificamente sobre a reposição das matas ciliares. (Renumerado pela Emenda Constitucional 12 de 10/12/2001)
 
 **§ 5º** É vedado o fornecimento de “habite-se”, por parte dos Municípios: (Incluído pela Emenda Constitucional 18 de 08/11/2006)
 
@@ -3548,7 +3548,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 I - abastecimento domiciliar prioritário de água tratada;
 
-II - coleta, tratamento e disposição ﬁnal de esgotos sanitários e resíduos sólidos;
+II - coleta, tratamento e disposição final de esgotos sanitários e resíduos sólidos;
 
 III - drenagem e canalização de águas pluviais;
 
@@ -3614,11 +3614,11 @@ II - serviços de prevenção e orientação, bem como recebimento e encaminhame
 
 III - implantação de albergues destinados ao recolhimento provisório de pessoas vítimas de violência familiar;
 
-**Art. 216.** É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao deﬁciente, com absoluta prioridade, o direito a vida, à saúde, à alimentação, à educação, ao lazer, à proﬁssionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
+**Art. 216.** É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao deficiente, com absoluta prioridade, o direito a vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 
 **Parágrafo único.** A lei disporá sobre a criação, organização, composição e competência do Conselho Estadual de Defesa da Criança e do Adolescente.
 
-**Art. 217.** O Estado incentivará as entidades particulares sem ﬁns lucrativos, atuantes na política do bem-estar da criança, do adolescente, da pessoa portadora de deﬁciência e do idoso, devidamente registradas nos órgãos competentes, subvencionando-as com auxílio ﬁnanceiro e amparo técnico.
+**Art. 217.** O Estado incentivará as entidades particulares sem fins lucrativos, atuantes na política do bem-estar da criança, do adolescente, da pessoa portadora de deficiência e do idoso, devidamente registradas nos órgãos competentes, subvencionando-as com auxílio financeiro e amparo técnico.
 
 **Art. 218.** O Estado subsidiará a família ou pessoa que acolher criança ou adolescente órfão ou abandonado, sob forma de guarda deferida e supervisionada pelo Poder Judiciário, com a intervenção do Ministério Público, nos termos da lei.
 
@@ -3630,7 +3630,7 @@ III - implantação de albergues destinados ao recolhimento provisório de pesso
 
 **Art. 220.** O Estado, com a participação dos Municípios e da sociedade, promoverá programas de assistência integral à criança e ao adolescente, observadas, entre outras, as seguintes diretrizes:
 
-I - aos portadores de deﬁciência, visando à sua integração comunitária:
+I - aos portadores de deficiência, visando à sua integração comunitária:
 
 a) prevenção e atendimento especializado;
 
@@ -3638,17 +3638,17 @@ b) educação e capacitação para o trabalho;
 
 c) acesso a bens e serviços coletivos com a eliminação de preconceitos e obstáculos arquitetônicos;
 
-II - incentivo à prática de desportos e realização de eventos com participação ﬁnanceira de empresas privadas e estatais;
+II - incentivo à prática de desportos e realização de eventos com participação financeira de empresas privadas e estatais;
 
-III - prevenção e atendimento especializado à criança e ao adolescente dependentes de entorpecentes e drogas aﬁns, com estrutura física, administrativa e de recursos humanos multidisciplinares;
+III - prevenção e atendimento especializado à criança e ao adolescente dependentes de entorpecentes e drogas afins, com estrutura física, administrativa e de recursos humanos multidisciplinares;
 
-IV - realização de cursos, palestras e outras atividades aﬁns para a orientação programática e pedagógica, especialmente em campanhas antitóxicos.
+IV - realização de cursos, palestras e outras atividades afins para a orientação programática e pedagógica, especialmente em campanhas antitóxicos.
 
-**Art. 221.** A lei criará, quando da elaboração do Código de Organização e Divisão Judiciárias, varas especializadas e exclusivas para o atendimento dos direitos dos menores nas comarcas de entrância ﬁnal.
+**Art. 221.** A lei criará, quando da elaboração do Código de Organização e Divisão Judiciárias, varas especializadas e exclusivas para o atendimento dos direitos dos menores nas comarcas de entrância final.
 
-**Art. 222.** A lei disporá sobre a construção de logradouros e de edifícios de uso público, adaptação de veículos de transporte coletivo e sonorização dos sinais luminosos de trânsito, adequando-se-os à utilização por pessoas portadoras de deﬁciência.
+**Art. 222.** A lei disporá sobre a construção de logradouros e de edifícios de uso público, adaptação de veículos de transporte coletivo e sonorização dos sinais luminosos de trânsito, adequando-se-os à utilização por pessoas portadoras de deficiência.
 
-**Parágrafo único.** O Estado promoverá o apoio necessário aos idosos e deﬁcientes para ﬁns de recebimento do salário mínimo mensal, previsto no art. 203, V, da Constituição Federal.
+**Parágrafo único.** O Estado promoverá o apoio necessário aos idosos e deficientes para fins de recebimento do salário mínimo mensal, previsto no art. 203, V, da Constituição Federal.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 75/87
 
@@ -3656,9 +3656,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Os programas de amparo aos idosos, visando a superação de qualquer tratamento discriminatório, serão executados preferencialmente em seus lares.
 
-**Art. 224.** É garantida a gratuidade nos transportes coletivos urbanos e das regiões metropolitanas aos maiores de sessenta e cinco anos e às pessoas portadoras de deﬁciência que comprovem carência de recursos ﬁnanceiros.
+**Art. 224.** É garantida a gratuidade nos transportes coletivos urbanos e das regiões metropolitanas aos maiores de sessenta e cinco anos e às pessoas portadoras de deficiência que comprovem carência de recursos financeiros.
 
-**Art. 225.** Ao adolescente carente, vinculado a programas sociais ou internado em estabelecimento oﬁcial, que esteja freqüentando escola de primeiro ou segundo graus, ou de educação especial, será assegurado, na forma da lei, a título de iniciação ao trabalho, o direito a estágio remunerado em instituições públicas estaduais.
+**Art. 225.** Ao adolescente carente, vinculado a programas sociais ou internado em estabelecimento oficial, que esteja freqüentando escola de primeiro ou segundo graus, ou de educação especial, será assegurado, na forma da lei, a título de iniciação ao trabalho, o direito a estágio remunerado em instituições públicas estaduais.
 
 Art. 225A. O Estado protegerá os direitos econômicos, sociais e culturais dos jovens, mediante políticas específicas, visando assegurar-lhes: (Incluído pela Emenda Constitucional 35 de 03/12/2014)
 
@@ -3676,7 +3676,7 @@ IV - segurança social. (Incluído pela Emenda Constitucional 35 de 03/12/2014)
 
 **Art. 226.** As terras, as tradições, usos e costumes dos grupos indígenas do Estado integram o seu patrimônio cultural e ambiental, e como tais serão protegidos.
 
-**Parágrafo único.** Esta proteção estende-se ao controle das atividades econômicas que daniﬁquem o ecossistema ou ameacem a sobrevivência física e cultural dos indígenas.
+**Parágrafo único.** Esta proteção estende-se ao controle das atividades econômicas que danifiquem o ecossistema ou ameacem a sobrevivência física e cultural dos indígenas.
 
 ### TÍTULO VII DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
 
@@ -3690,9 +3690,9 @@ IV - segurança social. (Incluído pela Emenda Constitucional 35 de 03/12/2014)
 
 **Art. 230.** A lei instituirá o Fundo Estadual de Cultura gerido pelo Conselho Estadual de Cultura vinculado à Secretaria de Estado da Cultura e destinado ao atendimento de pesquisa, produção artístico-cultural e preservação do patrimônio. (Redação dada pela Emenda Constitucional 34 de 18/11/2014)
 
-**Parágrafo único.** O Estado estimulará, através dos meios de comunicação, a captação dos recursos oriundos de incentivos ﬁscais e de outra ordem.
+**Parágrafo único.** O Estado estimulará, através dos meios de comunicação, a captação dos recursos oriundos de incentivos fiscais e de outra ordem.
 
-**Art. 231.** O Estado implantará e manterá bibliotecas públicas e escolares em número compatível com a densidade populacional e clientela escolar, respectivamente, destinando às mesmas verbas suﬁcientes para aquisição e reposição de acervos e manutenção de recursos humanos especializados.
+**Art. 231.** O Estado implantará e manterá bibliotecas públicas e escolares em número compatível com a densidade populacional e clientela escolar, respectivamente, destinando às mesmas verbas suficientes para aquisição e reposição de acervos e manutenção de recursos humanos especializados.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 76/87
 
@@ -3702,9 +3702,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Os Poderes Executivo, Legislativo e Judiciário, para o cumprimento do disposto neste artigo, farão a devida adequação em seus quadros funcionais. (vide ADIN 114)
 
-**Art. 234.** O Estado publicará anualmente, no mês de março, a relação completa dos servidores lotados por órgão ou entidade, da administração pública direta, indireta e fundacional, em cada um de seus Poderes, indicando o cargo ou função e o local de seu exercício, para ﬁns de recenseamento e controle.
+**Art. 234.** O Estado publicará anualmente, no mês de março, a relação completa dos servidores lotados por órgão ou entidade, da administração pública direta, indireta e fundacional, em cada um de seus Poderes, indicando o cargo ou função e o local de seu exercício, para fins de recenseamento e controle.
 
-**Art. 235.** É assegurado aos servidores públicos, na forma da lei, a percepção do beneﬁcio do vale-transporte.
+**Art. 235.** É assegurado aos servidores públicos, na forma da lei, a percepção do beneficio do vale-transporte.
 
 **Art. 236.** A administração do tráfego rodoviário estadual compete ao órgão responsável pelas estradas de rodagem e sua execução dar-se-á em harmonia com a Polícia Militar, na forma da lei.
 
@@ -3712,25 +3712,25 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Até que se instale a delegacia especializada, será implantado o serviço de atendimento à mulher junto às delegacias policiais nos Municípios.
 
-**Art. 238.** É vedada a alteração de nomes dos próprios públicos estaduais e municipais que contenham nomes de pessoas, fatos históricos ou geográﬁcos, salvo para correção ou adequação aos termos da lei; é vedada também a inscrição de símbolos ou nomes de autoridades ou administradores em placas indicadoras de obras ou em veículo de propriedade ou a serviço da administração pública direta, indireta ou fundacional do Estado, a partir da promulgação desta Constituição, inclusive a atribuição de nome de pessoa viva a bem público de qualquer natureza, pertencente ao Estado ou ao Município.
+**Art. 238.** É vedada a alteração de nomes dos próprios públicos estaduais e municipais que contenham nomes de pessoas, fatos históricos ou geográficos, salvo para correção ou adequação aos termos da lei; é vedada também a inscrição de símbolos ou nomes de autoridades ou administradores em placas indicadoras de obras ou em veículo de propriedade ou a serviço da administração pública direta, indireta ou fundacional do Estado, a partir da promulgação desta Constituição, inclusive a atribuição de nome de pessoa viva a bem público de qualquer natureza, pertencente ao Estado ou ao Município.
 
 **Art. 239.** O Estado promoverá a assistência a homens e mulheres internos e egressos do sistema penal, inclusive aos albergados, visando à sua reintegração à sociedade.
 
-**Art. 240.** As disponibilidades de caixa do Estado, das entidades do Poder Público e das empresas por ele controladas serão depositadas em instituições ﬁnanceiras oﬁciais, ressalvados os casos previstos em lei. (vide Lei 14235 de 26/11/2003)
+**Art. 240.** As disponibilidades de caixa do Estado, das entidades do Poder Público e das empresas por ele controladas serão depositadas em instituições financeiras oficiais, ressalvados os casos previstos em lei. (vide Lei 14235 de 26/11/2003)
 
 **Parágrafo único.** As transferências ou repasses de recursos públicos aos Municípios deverão ser efetuados através das instituições referidas neste artigo.
 
-**Art. 241.** É assegurado aos proprietários de único imóvel rural, com área inferior a quinze hectares, que tenham título deﬁnitivo expedido até 31 de dezembro de 1988 o direito de, excluídas as matas ciliares, utilizarem, no máximo, oitenta por cento da área para atividade agropecuária, desde que não averbada no registro de imóveis como de preservação permanente. (vide Lei 11054 de 11/01/1995)
+**Art. 241.** É assegurado aos proprietários de único imóvel rural, com área inferior a quinze hectares, que tenham título definitivo expedido até 31 de dezembro de 1988 o direito de, excluídas as matas ciliares, utilizarem, no máximo, oitenta por cento da área para atividade agropecuária, desde que não averbada no registro de imóveis como de preservação permanente. (vide Lei 11054 de 11/01/1995)
 
 **Art. 242.** Os serviços notariais e de registro são exercidos, em caráter privado, por delegação do Poder Público.
 
 **Art. 242.** Os serviços notariais, de registro e as serventias judiciais cíveis, comuns e especializadas, são exercidas em caráter privado, por delegação do Poder Público. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 1º.** A lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, dos oﬁciais de registro e de seus prepostos e deﬁnirá a ﬁscalização de seus atos pelo Poder Judiciário.
+**§ 1º.** A lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, dos oficiais de registro e de seus prepostos e definirá a fiscalização de seus atos pelo Poder Judiciário.
 
 **§ 1º.** A lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, oficiais de registro e escrivães e de seus prepostos e definirá a fiscalização de seus atos pelo Poder Judiciário. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 2º.** O ingresso na atividade notarial e de registro depende de concurso público de provas e títulos, não se permitindo que qualquer serventia ﬁque vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses.
+**§ 2º.** O ingresso na atividade notarial e de registro depende de concurso público de provas e títulos, não se permitindo que qualquer serventia fique vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses.
 
 **§ 2º.** O ingresso na atividade notarial, de registro e judicial, depende de concurso público de provas de títulos, não se permitindo que qualquer serventia fique vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -3740,7 +3740,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 Procuradoria da Assembléia Legislativa, vinculada à Mesa Executiva.
 
-**§ 1º.** Os procuradores da Assembléia Legislativa opinarão nos procedimentos administrativos concernentes ao controle da legalidade dos atos internos e promoverão a defesa dos interesses do Poder Legislativo, incluídos os de natureza ﬁnanceiro-orçamentária.
+**§ 1º.** Os procuradores da Assembléia Legislativa opinarão nos procedimentos administrativos concernentes ao controle da legalidade dos atos internos e promoverão a defesa dos interesses do Poder Legislativo, incluídos os de natureza financeiro-orçamentária.
 
 **§ 2º.** A Procuradoria da Assembléia Legislativa será dirigida pelo Procurador-Geral, nomeado pelo Presidente da Assembléia, dentre cidadãos de reputação ilibada, maiores de trinta e cinco anos e de notório saber jurídico.
 
@@ -3766,15 +3766,15 @@ Art. 243C. O assessoramento jurídico das atividades técnicas e administrativas
 
 **Art. 244.** O Estado destinará recursos orçamentários às casas de estudantes.
 
-**Art. 245.** Toda importância recebida, pelo Estado, da União Federal, a título de indenização ou pagamento de débito, ﬁcará retida, à disposição do Poder Judiciário, para pagamento, a terceiros, de condenações judiciais decorrentes da mesma origem da indenização e ou do pagamento. (vide ADIN 584)
+**Art. 245.** Toda importância recebida, pelo Estado, da União Federal, a título de indenização ou pagamento de débito, ficará retida, à disposição do Poder Judiciário, para pagamento, a terceiros, de condenações judiciais decorrentes da mesma origem da indenização e ou do pagamento. (vide ADIN 584)
 
-**Art. 246.** Fica concedida pensão mensal correspondente a cinqüenta por cento dos subsídios ﬁxos dos Deputados Estaduais aos Deputados Constituintes de 1947.
+**Art. 246.** Fica concedida pensão mensal correspondente a cinqüenta por cento dos subsídios fixos dos Deputados Estaduais aos Deputados Constituintes de 1947.
 
 **Parágrafo único.** O benefício de que trata este artigo é de caráter pessoal e intransferível.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 78/87
 
-**Art. 247.** O Poder Público estadual reconhecerá os conselhos comunitários, legalmente constituídos e representativos da sociedade civil, com a ﬁnalidade de acompanhar e ﬁscalizar o cumprimento dos dispositivos constitucionais referentes ao ensino e à educação no âmbito da competência estadual, na forma da lei.
+**Art. 247.** O Poder Público estadual reconhecerá os conselhos comunitários, legalmente constituídos e representativos da sociedade civil, com a finalidade de acompanhar e fiscalizar o cumprimento dos dispositivos constitucionais referentes ao ensino e à educação no âmbito da competência estadual, na forma da lei.
 
 **Art. 248.** A contribuição social do salário-educação, de que trata o art. 188 desta Constituição, deve ser transferida de imediato à Secretaria de Estado da Educação.
 
@@ -3792,7 +3792,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Os imóveis arrecadados através dessas ações discriminatórias serão destinados a projetos de recuperação ambiental, programas habitacionais e assentamentos rurais.
 
-**Art. 254.** O Estado instituirá creches nos presídios femininos, assegurando-se às mães internas o direito a permanecer com o ﬁlho, no período de aleitamento.
+**Art. 254.** O Estado instituirá creches nos presídios femininos, assegurando-se às mães internas o direito a permanecer com o filho, no período de aleitamento.
 
 **Art. 255.** Fica assegurado, pelo Estado, o sistema de previdência e assistência dos membros e servidores do Poder Legislativo, sendo o seu funcionamento regulado na forma da lei.
 
@@ -3826,7 +3826,7 @@ imediatamente reduzidos aos limites delas decorrentes, não se admitindo, neste 
 
 **Art. 5º.** É assegurada a acumulação de dois cargos ou empregos privativos de médico, na administração pública direta ou indireta, aos médicos militares no exercício destes, à data da promulgação da Constituição Federal.
 
-**Parágrafo único.** É assegurada a acumulação de dois cargos ou empregos privativos de proﬁssionais de saúde, na administração pública direta e indireta, àqueles em exercício destes, à data da promulgação da Constituição Federal.
+**Parágrafo único.** É assegurada a acumulação de dois cargos ou empregos privativos de profissionais de saúde, na administração pública direta e indireta, àqueles em exercício destes, à data da promulgação da Constituição Federal.
 
 **Art. 6º.** O Governador do Estado, no prazo de cento e oitenta dias da promulgação desta Constituição, encaminhará à Assembléia Legislativa anteprojeto de lei objetivando regulamentar a carreira da Defensoria Pública.
 
@@ -3848,17 +3848,17 @@ imediatamente reduzidos aos limites delas decorrentes, não se admitindo, neste 
 
 **Art. 9º.** Ao ex-combatente que tenha efetivamente participado de operações bélicas durante a Segunda Guerra Mundial, nos termos da Lei Federal n° 5.315, de 12 de setembro de 1967, serão assegurados todos os direitos que a Constituição Federal lhe outorga.
 
-**Art. 10.** O Estado, no prazo máximo de dois anos a partir da data da promulgação desta Constituição, adotará as medidas administrativas necessárias à identiﬁcação e delimitação de seus imóveis, inclusive terras devolutas.
+**Art. 10.** O Estado, no prazo máximo de dois anos a partir da data da promulgação desta Constituição, adotará as medidas administrativas necessárias à identificação e delimitação de seus imóveis, inclusive terras devolutas.
 
-**Parágrafo único.** Do processo de identiﬁcação participará comissão técnica da Assembléia Legislativa.
+**Parágrafo único.** Do processo de identificação participará comissão técnica da Assembléia Legislativa.
 
-**Art. 11.** A Imprensa Oﬁcial do Estado promoverá edição popular do texto integral desta Constituição, que será posta à disposição das escolas, dos cartórios, dos sindicatos, dos quartéis, das igrejas, das bibliotecas e de outras instituições representativas da comunidade, gratuitamente.
+**Art. 11.** A Imprensa Oficial do Estado promoverá edição popular do texto integral desta Constituição, que será posta à disposição das escolas, dos cartórios, dos sindicatos, dos quartéis, das igrejas, das bibliotecas e de outras instituições representativas da comunidade, gratuitamente.
 
 **Art. 12.** A Assembléia Legislativa criará, dentro de noventa dias da promulgação desta Constituição, uma comissão para apresentar estudos sobre as implicações da nova Constituição e anteprojetos de legislação complementar.
 
 **Parágrafo único.** A comissão a que se refere este artigo ouvirá, em audiência pública e desde que julgue necessário, cidadãos paranaenses de notórios conhecimentos pertinentes às matérias objeto de seus estudos.
 
-**Art. 13.** No prazo de cento e oitenta dias da promulgação desta Constituição, a lei disporá sobre mecanismos de compensação ﬁnanceira para os Municípios que sofrerem diminuição ou perda de receita por atribuições e funções decorrentes do planejamento estadual.
+**Art. 13.** No prazo de cento e oitenta dias da promulgação desta Constituição, a lei disporá sobre mecanismos de compensação financeira para os Municípios que sofrerem diminuição ou perda de receita por atribuições e funções decorrentes do planejamento estadual.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 80/87
 
@@ -3900,7 +3900,7 @@ Emenda Constitucional 7 de 24/04/2000)
 
 **Art. 19.** No mesmo prazo do artigo anterior, o Estado dará apoio às universidades públicas estaduais no sentido da descentralização de suas atividades, de modo a estender suas unidades de ensino superior às cidades de maior densidade populacional nas respectivas microrregiões.
 
-**Art. 20.** O Poder Executivo iniciará a implantação, no prazo máximo de quatro anos da promulgação desta Constituição, de uma estação ecológica em cada uma das unidades ﬁsiográﬁcas características do Paraná e, pelo menos, de um parque estadual em áreas representativas da Serra do Mar, dos Campos Gerais, da Floresta
+**Art. 20.** O Poder Executivo iniciará a implantação, no prazo máximo de quatro anos da promulgação desta Constituição, de uma estação ecológica em cada uma das unidades fisiográficas características do Paraná e, pelo menos, de um parque estadual em áreas representativas da Serra do Mar, dos Campos Gerais, da Floresta
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 81/87
 
@@ -3916,13 +3916,13 @@ de Araucária e das escarpas do segundo e terceiro planaltos. (vide Lei 11054 de
 
 **Art. 22.** Até a entrada em vigor da lei complementar a que se refere o art. 165, § 9°, I e II, da Constituição Federal, serão obedecidas as seguintes normas:
 
-I - o projeto do plano plurianual, para vigência até o ﬁnal do primeiro exercício ﬁnanceiro do mandato do Governador subseqüente, será encaminhado até três meses antes do encerramento do primeiro exercício ﬁnanceiro e devolvido para sanção até o encerramento da sessão legislativa; (vide Lei 9647 de 11/07/1991)
+I - o projeto do plano plurianual, para vigência até o final do primeiro exercício financeiro do mandato do Governador subseqüente, será encaminhado até três meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa; (vide Lei 9647 de 11/07/1991)
 
-II - o projeto de lei de diretrizes orçamentárias será encaminhado até oito meses e meio antes do encerramento do exercício ﬁnanceiro e devolvido para sanção até o encerramento do primeiro período da sessão legislativa;
+II - o projeto de lei de diretrizes orçamentárias será encaminhado até oito meses e meio antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento do primeiro período da sessão legislativa;
 
-III - o projeto de lei orçamentária do Estado será encaminhado até três meses antes do encerramento do exercício ﬁnanceiro e devolvido para sanção até o encerramento de sessão legislativa. (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
+III - o projeto de lei orçamentária do Estado será encaminhado até três meses antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento de sessão legislativa. (vide Lei 10394 de 15/07/1993) (vide Lei 10894 de 22/07/1994) (vide Lei 11153 de 25/07/1995) (vide Lei 11467 de 12/07/1996) (vide Lei 11802 de 17/07/1997) (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 14067 de 04/07/2003) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
 
-**Parágrafo único.** Os prazos ﬁxados neste artigo vigorarão a partir de 1° de janeiro de 1990.
+**Parágrafo único.** Os prazos fixados neste artigo vigorarão a partir de 1° de janeiro de 1990.
 
 **Art. 23.** A legislação que criar a Justiça de Paz manterá os atuais juízes de paz até a posse dos novos titulares, assegurando-lhes os direitos e atribuições conferidas a estes, e designará o dia para a eleição prevista no art. 98, II, da Constituição Federal.
 
@@ -3930,17 +3930,17 @@ III - o projeto de lei orçamentária do Estado será encaminhado até três mes
 
 **Art. 24.** A Rádio e Televisão Educativa do Paraná – RTVE manterá seu caráter educativo e cultural, com a prioridade de sua programação à produção e à difusão dos valores culturais paranaenses, estando vinculada à Secretaria de Estado da Comunicação Social – SECS. (Redação dada pela Emenda Constitucional 31 de 22/05/2012)
 
-**Art. 25.** O servidor público estadual estável que, na data da promulgação desta Constituição, estiver à disposição de órgão diferente daquele de sua lotação de origem, por tempo superior a um ano, poderá requerer, no prazo de noventa dias, a permanência no órgão em que se encontra prestando serviços, sendo neste, ainda que de outro Poder, deﬁnitivamente enquadrado em cargo de remuneração equivalente, desde que haja interesse da administração pública, que decidirá no mesmo prazo. (vide ADIN 483)
+**Art. 25.** O servidor público estadual estável que, na data da promulgação desta Constituição, estiver à disposição de órgão diferente daquele de sua lotação de origem, por tempo superior a um ano, poderá requerer, no prazo de noventa dias, a permanência no órgão em que se encontra prestando serviços, sendo neste, ainda que de outro Poder, definitivamente enquadrado em cargo de remuneração equivalente, desde que haja interesse da administração pública, que decidirá no mesmo prazo. (vide ADIN 483)
 
 **Parágrafo único.** O exercício da opção, desde que deferida, extingue o cargo ou emprego público no órgão de origem.
 
-**Art. 26.** O Estado relacionará, no prazo de noventa dias, os presos em regime de cumprimento de pena deﬁnitiva, a ﬁm de se evitar a privação da liberdade por tempo superior à condenação.
+**Art. 26.** O Estado relacionará, no prazo de noventa dias, os presos em regime de cumprimento de pena definitiva, a fim de se evitar a privação da liberdade por tempo superior à condenação.
 
 **Parágrafo único.** A relação será enviada, no prazo de quinze dias, aos juízes de execuções penais.
 
 **Parágrafo único.** A relação será enviada, no prazo de quinze dias, aos juízes de execução penal. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
-**Art. 27.** A lei complementar que disporá sobre o sistema ﬁnanceiro estadual será elaborada no prazo de seis meses da promulgação da lei complementar federal que regulará o sistema ﬁnanceiro nacional.
+**Art. 27.** A lei complementar que disporá sobre o sistema financeiro estadual será elaborada no prazo de seis meses da promulgação da lei complementar federal que regulará o sistema financeiro nacional.
 
 **Art. 28.** O Poder Legislativo regulamentará, através de lei, no prazo de cento e oitenta dias da promulgação desta Constituição, o disposto no seu art. 27, inciso XI.
 
@@ -3948,7 +3948,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 29.** Fica mantida a atual competência dos Tribunais, até que sejam instalados os Tribunais de Alçada criados por esta Constituição. (Revogado pela Emenda Constitucional 16 de 26/10/2005)
 
-**Art. 30.** A partir de 1990, todas as entidades que estejam recebendo recursos serão submetidas a um reexame para a veriﬁcação de sua condição de utilidade pública estadual ou benemerência, na forma da lei.
+**Art. 30.** A partir de 1990, todas as entidades que estejam recebendo recursos serão submetidas a um reexame para a verificação de sua condição de utilidade pública estadual ou benemerência, na forma da lei.
 
 **Art. 31.** Ficam revogados, a partir da promulgação desta Constituição, todos os dispositivos legais que atribuam ou deleguem a órgãos do Poder Executivo competência assinalada pela Constituição à Assembléia Legislativa.
 
@@ -3960,7 +3960,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 35.** Aos que, por força de atos institucionais, tenham exercido gratuitamente mandato eletivo de Vereador serão computados, para efeito de aposentadoria no serviço público e previdência social, os respectivos períodos.
 
-**Art. 36.** O Estado promoverá concorrência pública entre ﬁrmas nacionais, internacionais ou grupos de empresas, para a construção de uma ponte sobre a baía de Guaratuba, cujo pagamento será feito com a cobrança de pedágio pelo prazo máximo de quinze anos.
+**Art. 36.** O Estado promoverá concorrência pública entre firmas nacionais, internacionais ou grupos de empresas, para a construção de uma ponte sobre a baía de Guaratuba, cujo pagamento será feito com a cobrança de pedágio pelo prazo máximo de quinze anos.
 
 **Art. 36.** O Estado promoverá licitação entre empresas nacionais, internacionais ou grupos de empresas para a construção de uma ponte sobre a Baía de Guaratuba. (Redação dada pela Emenda Constitucional 47 de 15/12/2020)
 
@@ -3972,23 +3972,23 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 38.** Os débitos do Estado relativos às contribuições previdenciárias junto ao Instituto de Previdência do Estado - IPE, existentes até a data da promulgação desta Constituição, serão liquidados, com correção monetária ou equivalente, em cento e oitenta prestações, dispensados os juros e multas sobre eles incidentes, divididos em parcelas mensais de igual valor, na forma da lei.
 
-**Art. 39.** Aos prejudicados pelos atos institucionais que ainda não tiveram seus direitos reconhecidos administrativa ou judicialmente ﬁca assegurado, mediante requerimento dirigido e aprovado pelo chefe do Poder a que estavam vinculados, o restabelecimento de todas as vantagens e direitos de que foram privados pela medida de exceção.
+**Art. 39.** Aos prejudicados pelos atos institucionais que ainda não tiveram seus direitos reconhecidos administrativa ou judicialmente fica assegurado, mediante requerimento dirigido e aprovado pelo chefe do Poder a que estavam vinculados, o restabelecimento de todas as vantagens e direitos de que foram privados pela medida de exceção.
 
-**§ 1º.** Não serão beneﬁciados os que tenham tido suas pretensões apreciadas pelo Poder Judiciário e merecido sentença em contrário transitada em julgado.
+**§ 1º.** Não serão beneficiados os que tenham tido suas pretensões apreciadas pelo Poder Judiciário e merecido sentença em contrário transitada em julgado.
 
 **§ 2º.** Todos os processos que estabelecerem estes benefícios deverão ser apreciados pelo Tribunal de Contas do Estado, que deverá se pronunciar no prazo de trinta dias da data de seu recebimento.
 
-**§ 3º.** Os servidores públicos civis estaduais e os empregados em todos os níveis do Governo do Estado ou em suas fundações, empresas públicas ou empresas mistas sob controle estatal, beneﬁciados pelo disposto no art. 8° do Ato das Disposições Constitucionais Transitórias da Constituição Federal, serão reintegrados nas suas funções, no prazo máximo de noventa dias.
+**§ 3º.** Os servidores públicos civis estaduais e os empregados em todos os níveis do Governo do Estado ou em suas fundações, empresas públicas ou empresas mistas sob controle estatal, beneficiados pelo disposto no art. 8° do Ato das Disposições Constitucionais Transitórias da Constituição Federal, serão reintegrados nas suas funções, no prazo máximo de noventa dias.
 
 **§ 4º.** Os benefícios estabelecidos neste artigo são assegurados aos habilitados em concurso, não nomeados em virtude de antecedentes político-sociais.
 
-**Art. 40.** Ficam sem efeito, a partir da data da instalação da Assembléia Constituinte Estadual até a data da promulgação desta Constituição, todos os atos, processos ou iniciativas que tenham gerado qualquer tipo de punição aos servidores públicos da administração direta, indireta, fundacional, empresas públicas ou mistas sob controle estatal, em virtude da interrupção das atividades proﬁssionais, através da decisão de seus trabalhadores, garantida a readmissão se for o caso.
+**Art. 40.** Ficam sem efeito, a partir da data da instalação da Assembléia Constituinte Estadual até a data da promulgação desta Constituição, todos os atos, processos ou iniciativas que tenham gerado qualquer tipo de punição aos servidores públicos da administração direta, indireta, fundacional, empresas públicas ou mistas sob controle estatal, em virtude da interrupção das atividades profissionais, através da decisão de seus trabalhadores, garantida a readmissão se for o caso.
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 83/87
 
-**Art. 41.** No prazo de cento e vinte dias da promulgação desta Constituição, serão instaladas as comissões das bacias do Iguaçu e do Tibagi, integradas por representantes dos Poderes Legislativo e Executivo do Estado e dos Municípios nelas localizados e das Federações da Agricultura, da Indústria, do Comércio e dos Trabalhadores do Paraná, com a ﬁnalidade de propor medidas destinadas a promover a preservação, a recuperação e o desenvolvimento integrado de suas áreas geoeconômicas.
+**Art. 41.** No prazo de cento e vinte dias da promulgação desta Constituição, serão instaladas as comissões das bacias do Iguaçu e do Tibagi, integradas por representantes dos Poderes Legislativo e Executivo do Estado e dos Municípios nelas localizados e das Federações da Agricultura, da Indústria, do Comércio e dos Trabalhadores do Paraná, com a finalidade de propor medidas destinadas a promover a preservação, a recuperação e o desenvolvimento integrado de suas áreas geoeconômicas.
 
-**Parágrafo único.** No mesmo prazo e com a mesma composição e ﬁnalidades referidas neste artigo serão instaladas as comissões do Vale do Ribeira e do Litoral Norte do Estado.
+**Parágrafo único.** No mesmo prazo e com a mesma composição e finalidades referidas neste artigo serão instaladas as comissões do Vale do Ribeira e do Litoral Norte do Estado.
 
 **Art. 42.** O número de vereadores na atual legislatura será alterado, de acordo com o disposto no art. 16, IV, desta Constituição, tendo em vista o total da população do Município à época do pleito de 15 de novembro de 1988.
 
@@ -4000,7 +4000,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Parágrafo único.** Aos juízes do Tribunal de Alçada da Capital será facultada a remoção para os tribunais criados, quando de sua instalação. (vide ADIN 161)
 
-**Art. 45.** O uso de veículos oﬁciais será regulamentado em lei, no prazo de cento e oitenta dias da promulgação desta Constituição.
+**Art. 45.** O uso de veículos oficiais será regulamentado em lei, no prazo de cento e oitenta dias da promulgação desta Constituição.
 
 **Art. 46.** Aos servidores do Banco Regional de Desenvolvimento do Extremo Sul - BRDE, lotados no Estado do Paraná, aplica-se o disposto no art. 36 desta Constituição. (vide ADIN 175)
 
@@ -4014,19 +4014,19 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 50.** No prazo máximo de cento e vinte dias da promulgação desta Constituição, o Estado deverá abrir vagas necessárias para que os professores detentores de aulas extraordinárias e especialistas de educação detentores de um padrão possam fazer a opção por trinta ou quarenta horas de trabalho, de acordo com regime diferenciado de trabalho.
 
-**Art. 51.** As leis a que se refere esta Constituição, sem prazo deﬁnido de elaboração, devem ser votadas em no máximo dezoito meses da promulgação desta.
+**Art. 51.** As leis a que se refere esta Constituição, sem prazo definido de elaboração, devem ser votadas em no máximo dezoito meses da promulgação desta.
 
-**Art. 52.** Ficam revogados, a partir da data da promulgação desta Constituição, todas as leis, decretos ou atos administrativos que, de qualquer modo, interﬁram na autonomia municipal.
+**Art. 52.** Ficam revogados, a partir da data da promulgação desta Constituição, todas as leis, decretos ou atos administrativos que, de qualquer modo, interfiram na autonomia municipal.
 
 **Art. 53.** As cinco primeiras vagas de conselheiro e auditor do Tribunal de Contas do Estado, ocorridas a partir da promulgação desta Constituição, serão preenchidas de conformidade com o disposto no art. 54, XVIII, desta Constituição. (vide ADIN 2208) (vide ADIN 1190)
 
-**Parágrafo único.** Após o preenchimento de cinco vagas na forma prevista neste artigo, será observada a proporcionalidade ﬁxada pela Constituição. (vide ADIN 2208) (vide ADIN 1190)
+**Parágrafo único.** Após o preenchimento de cinco vagas na forma prevista neste artigo, será observada a proporcionalidade fixada pela Constituição. (vide ADIN 2208) (vide ADIN 1190)
 
 https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProcesso&tipoAto=10&orgaoUnidade=1100&retiraLista=true&site=1 84/87
 
 **Art. 54.** Os servidores públicos estáveis da Secretaria de Estado da Fazenda poderão, no prazo de trinta dias da promulgação desta Constituição, optar pelo enquadramento no cargo da classe inicial da série AF-3, do Quadro Próprio da Coordenação da Receita do Estado. (vide ADIN 186)
 
-**§ 1º.** O enquadramento de que trata este artigo será processado observando-se habilitação proﬁssional exigida para o cargo e exclusivamente aos servidores da Secretaria do Estado da Fazenda que ingressaram mediante teste seletivo para preenchimento de vagas nos cargos de conferentes e prestarem serviços efetivos de ﬁscalização. (vide ADIN 186)
+**§ 1º.** O enquadramento de que trata este artigo será processado observando-se habilitação profissional exigida para o cargo e exclusivamente aos servidores da Secretaria do Estado da Fazenda que ingressaram mediante teste seletivo para preenchimento de vagas nos cargos de conferentes e prestarem serviços efetivos de fiscalização. (vide ADIN 186)
 
 **§ 2º.** Para atender ao disposto neste artigo, o Poder Executivo transformará os cargos em empregos públicos ocupados pelos servidores nele abrangidos em cargos do Quadro Próprio da Coordenação da Receita do Estado. (vide ADIN 186)
 
@@ -4040,7 +4040,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 3º.** Aos integrantes dessas carreiras aplica-se, no que couber, o disposto no art. 125, §§ 2° e 3°, desta Constituição. (vide ADIN 175)
 
-**Art. 57.** Fica instituída a Fundação Universidade Estadual do Centro-Oeste - UNICENTRO, com sede e foro na cidade de Guarapuava, reunidas e integradas, sob a forma jurídica de fundação de direito público, a Fundação Faculdade Estadual de Filosoﬁa, Ciências e Letras de Guarapuava e a Fundação Faculdade de Educação, Ciências e Letras de Irati.
+**Art. 57.** Fica instituída a Fundação Universidade Estadual do Centro-Oeste - UNICENTRO, com sede e foro na cidade de Guarapuava, reunidas e integradas, sob a forma jurídica de fundação de direito público, a Fundação Faculdade Estadual de Filosofia, Ciências e Letras de Guarapuava e a Fundação Faculdade de Educação, Ciências e Letras de Irati.
 
 **§ 1º.** O Poder Executivo, no prazo de até dois anos da promulgação desta Constituição, enviará à Assembléia Legislativa projeto de lei dispondo sobre a forma de incorporação das Faculdades e dos mecanismos para a implantação e funcionamento da Universidade a que se refere este artigo.
 

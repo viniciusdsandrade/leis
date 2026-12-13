@@ -51,7 +51,7 @@ Senhor Desembargador Erivan Lopes,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo que, acolhendo proposição do Deputado Henrique Pires, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou nos termos da Resolução nº 417, de 17 de novembro de 2008, conceder-lhe a Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", materializada através do Decreto Legislativo nº 845, de 23 de abril de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados na área jurídica em defesa dos interesses do Piauí.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

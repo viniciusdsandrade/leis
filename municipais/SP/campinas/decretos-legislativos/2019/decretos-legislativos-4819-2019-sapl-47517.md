@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47517"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47517/47517_texto_integral.pdf"
 sha256_fonte: "1520030165a6e9129cd168be9f4876156bcbe745b1ca587aa5609c8a359b04f9"
-sha256_texto: "25c21103c6205c9dc5b40e6777285d4d20f322a74701cd36b227ddc991d9fe37"
+sha256_texto: "ea92b575efca1358f7a5af7e3daa9f50d0d99d324452989d5a659b7f51c19ed4"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido Diploma de Mérito Médico "Dr. Roberto Maia Rocha Brito" a William Hyppólito Ferreira por sua contribuição ao campo da medicina no município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue diploma conforme especifi cações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

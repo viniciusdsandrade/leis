@@ -21,7 +21,7 @@ LEI N.° 3.346 , de 21 de Institui o Quadro Es pecial da Rádio Tabajara da Para
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido dos cargos isolados, de provimento efe- tivo, classifi cados na forma do Anexo II, observada quanto ao ní- vel de retribuição respectivo, a escala especial de símbolos e va lores mensais, constantes do Anexo I. Parárrafo único - Os Anexos I e II, a que alude éste artigo, ficam fazendo parte integrante da presente Lei.
+Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido dos cargos isolados, de provimento efe- tivo, classificados na forma do Anexo II, observada quanto ao ní- vel de retribuição respectivo, a escala especial de símbolos e va lores mensais, constantes do Anexo I. Parárrafo único - Os Anexos I e II, a que alude éste artigo, ficam fazendo parte integrante da presente Lei.
 
 **Art. 20** - O atual cargo de direção intermediária,iso lado, de provimento em comissão de Diretor da Radio Tabajara, tam bém incluido no quadro Especial ora criado, passa a ser classifica do no símbolo CD-3.
 

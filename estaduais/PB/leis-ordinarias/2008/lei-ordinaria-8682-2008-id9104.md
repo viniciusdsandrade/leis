@@ -43,7 +43,7 @@ ESTADO DA PARAÍ BA
 
 c) e nt re prog ramas di s tin tos perte nce ntes a ó rgãos d istintos .
 
-§ 3" Po r d ispo ni b iI idade o rçam entá ria , pa ra os fin s des ta L e i, ente nda-se o sa ldo do crédito o rça me ntá ri o dedu z ido da pa rce la de rese rva o rça mentári a co mpro meti da co m despesas qu e se rea li za rão até o fi nal do prese nte exe rc íc io lin ancei ro.
+§ 3" Po r d ispo ni b iI idade o rçam entá ria , pa ra os fin s des ta L e i, ente nda-se o sa ldo do crédito o rça me ntá ri o dedu z ido da pa rce la de rese rva o rça mentári a co mpro meti da co m despesas qu e se rea li za rão até o final do prese nte exe rc íc io lin ancei ro.
 
 Ar'L 2" Esta I,e i entra e m v igo r na data de sua pub li cação .
 

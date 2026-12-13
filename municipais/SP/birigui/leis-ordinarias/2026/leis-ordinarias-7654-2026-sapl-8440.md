@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8440"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3629/text"
 sha256_fonte: "c38327f9395a6369ecdb12c9e40203232232043a25527b0fa998737c5d2aebc0"
-sha256_texto: "b4bec759c68aa78978225e1023d49fef44f48ffb2357404c9e85d789b73d2e70"
+sha256_texto: "ac9f4162e872162375e3975381270cdc3be63a46eb085ecb30713465bd336df1"
 capturado_em_fonte: "2026-10-27T17:43:40.069320-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Eu, **SAMANTA PAULA ALBANI BORINI**, Prefeita Municipal de Birigui, do Estado de
 
 Art. 1º.
 
-Fica declarado de **UTILIDADE PÚBLICA** o **Centro de Apoio *Professor Reynaldo Cisoto Gianecchini***, pessoa jurídica de direito privado sem ﬁns lucrativos, sediada na Rua Ave Cristo. nº 600, bairro Colinas Residencial Park, nesta cidade de Birigui. Estado de São Paulo, registrada no Cartório de Títulos e Registro das Pessoas Jurídicas sob nº 5.558 e inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda, sob nº 18.272.27110001-61.
+Fica declarado de **UTILIDADE PÚBLICA** o **Centro de Apoio *Professor Reynaldo Cisoto Gianecchini***, pessoa jurídica de direito privado sem fins lucrativos, sediada na Rua Ave Cristo. nº 600, bairro Colinas Residencial Park, nesta cidade de Birigui. Estado de São Paulo, registrada no Cartório de Títulos e Registro das Pessoas Jurídicas sob nº 5.558 e inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda, sob nº 18.272.27110001-61.
 
 
 Art. 2º.

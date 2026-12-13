@@ -33,11 +33,11 @@ Considerando que a Assistência Social no Brasil tem papel fundamental na prote�
 
 Considerando a necessidade de preservar a oferta regular e essencial dos serviços, programas e projetos socioassistenciais, ofertados no âmbito da rede socioassistencial privada, formada por quase 15 mil entidades integrantes do SUAS, especialmente, o funcionamento das 1.587 unidades privadas de acolhimento institucional para idosos, responsáveis por acolher aproximadamente 55 mil idosos, ou seja, 89% dos idosos acolhidos no Brasil; e
 
-Considerando a necessidade de proteger a integridade dos usuários dos serviços, programas e projetos socioassistenciais que correm risco de vida com a descontinuidade das ofertas das entidades de assistência social que devem buscar junto aos gestores ﬂexibilizar as atividades presenciais com vistas à reduzir a circulação e aglomeração de pessoas;, resolve:
+Considerando a necessidade de proteger a integridade dos usuários dos serviços, programas e projetos socioassistenciais que correm risco de vida com a descontinuidade das ofertas das entidades de assistência social que devem buscar junto aos gestores flexibilizar as atividades presenciais com vistas à reduzir a circulação e aglomeração de pessoas;, resolve:
 
 **Art. 1º** Dispor acerca de excepcionalidades para a preservação das entidades de assistência social no âmbito da rede socioassistencial do Sistema Único de Assistência Social - SUAS, em razão do estado de emergência de saúde pública de importância nacional decorrente de infecção humana pelo novo coronavírus (Covid-19).
 
-**Art. 2º** No âmbito do Sistema Único da Assistência Social - SUAS, poderão ser adotadas estratégias de ﬂexibilização de procedimentos e de atividades presenciais para preservar a oferta regular e essencial dos serviços e programas socioassistencias por meio de parcerias com entidades de assistência social.
+**Art. 2º** No âmbito do Sistema Único da Assistência Social - SUAS, poderão ser adotadas estratégias de flexibilização de procedimentos e de atividades presenciais para preservar a oferta regular e essencial dos serviços e programas socioassistencias por meio de parcerias com entidades de assistência social.
 
 **Art. 3º** Fica suspenso o prazo do recurso contra decisão de indeferimento da certificação a que se refere o caput do art. 14 do Decreto nº 8.242, de 23 de maio de 2014, no âmbito do Ministério da Cidadania, a contar do dia 20 de março de 2020, a partir do reconhecimento de calamidade pública a que se refere o Decreto Legislativo nº 6, de 20 de março de 2020, até o prazo de 60 ( sessenta) dias após a publicação desta Portaria.
 

@@ -21,7 +21,7 @@ Institui o Dia S, de valorização e reconhecimento do Sistema Fecomércio/SESC/
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica instituído o Dia S, de valorização e reconhecimento do Sistema Fecomércio/SESC/SENAC/IFPD e Sindicatos Filiados à Federação do Comércio de Bens, Serviços e Turismo do Estado de Roraima (Fecomércio-RR), a ser comemorado, anualmente, no dia 16 de maio, no Calendário Oﬁcial de Eventos do estado de Roraima.
+**Art. 1º** Fica instituído o Dia S, de valorização e reconhecimento do Sistema Fecomércio/SESC/SENAC/IFPD e Sindicatos Filiados à Federação do Comércio de Bens, Serviços e Turismo do Estado de Roraima (Fecomércio-RR), a ser comemorado, anualmente, no dia 16 de maio, no Calendário Oficial de Eventos do estado de Roraima.
 
 **Art. 2º** O Dia S tem por objetivo destacar a importância das atividades desenvolvidas pelo Serviço Social do Comércio (SESC) e pelo Serviço Nacional de Aprendizagem Comercial (SENAC) em prol do desenvolvimento social, cultural e educacional da população roraimense, promovendo o acesso aos serviços e aos programas de qualidade nas áreas de cultura, saúde, educação, esporte, lazer e qualificação profissional.
 

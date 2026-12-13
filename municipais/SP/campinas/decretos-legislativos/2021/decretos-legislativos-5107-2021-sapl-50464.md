@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/50464"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50464/50464_texto_integral.pdf"
 sha256_fonte: "cc903b6cfed463f247bfbae73010c12b1273f670b59f7d9cba7e98abe874811f"
-sha256_texto: "7cd19d8155170b2fc43fbba10a0be2b850a3bf93fff539d2d06910fad6e3852d"
+sha256_texto: "7bc54b8e93a4707fa3e4aed180c0458918e3f5fdf5e2224e357ad9e6b9e5d71d"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedida Medalha Exemplo Digno "General Nelson Santini Júnior" a Fabiana Regina Spina Chiocchetti Sacoman por sua contribuição ao campo da segurança pública.
 
-**Art. 2º** À homenageada será entregue medalha conforme especifi cações do art. 16 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue medalha conforme especificações do art. 16 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

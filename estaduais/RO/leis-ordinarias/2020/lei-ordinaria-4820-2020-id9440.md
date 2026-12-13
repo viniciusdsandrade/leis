@@ -93,9 +93,9 @@ TOTAL NO MÊS 2.843.710,56 2.392.105,18 2.341.937,07
 
 TOTAL GERAL 7.577.752,81
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/08/2020, às 17:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/08/2020, às 17:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012811313 e o código CRC 3DE892F4.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012811313 e o código CRC 3DE892F4.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0003.134814/2020-79 SEI nº 0012811313
 

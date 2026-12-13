@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 2.000,00 (dois mil cruzeiros) a Dª Maria Brasiliano de Araújo, mãe do soldado da Polícia Militar do Estado Eliodoro Abílio Nóbrega.
 
-**Art. 22** - Para ocorrer às despesas do artigo anterior fi ca o Govêmo do Estado igualmente autorizado a abrir o necessári o crédito especial.
+**Art. 22** - Para ocorrer às despesas do artigo anterior fica o Govêmo do Estado igualmente autorizado a abrir o necessári o crédito especial.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 722 da Proclamação da Repúblic 8 de novembro de 1961;

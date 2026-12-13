@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 3º** Após a concessão da prioridade objeto desta Lei, a vítima de violência será beneficiada de prioridade em todos os processos administrativos e em qualquer Departamento ou Secretaria sem a necessidade de apresentação de documentação comprobatória no período de 2 (dois) anos.
 
-**Art. 4º** Encerrado o prazo do benefício, a pessoa benefi ciária poderá apresentar nova solicitação de prioridade, caso seu processo não tenha transitado em julgado ou medida protetiva expirada.
+**Art. 4º** Encerrado o prazo do benefício, a pessoa beneficiária poderá apresentar nova solicitação de prioridade, caso seu processo não tenha transitado em julgado ou medida protetiva expirada.
 
 **Art. 5º** O Poder Executivo poderá regulamentar a presente Lei no que couber e entender necessário.
 

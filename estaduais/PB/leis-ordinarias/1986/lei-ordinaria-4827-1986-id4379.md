@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Governador do Estado autorizado a proceder o enquadramento dos servidores admitidos sob o regime da Consolidação das Leis do Trabalho (CIT)- na forma e condições estabe lecidas no Decreto n° 8.041, de 04 de junho de 1979 - em grupos ocupacionais do Plano de Classificação de Cargos e Funções do Servi ço Civil da Administração Direta do Poder Executivo ou em cargos compatíveis com a sistemática de classificação de cargos da Lei n° 3.625, de 31 de agosto de 1970.
 
-Parágrafo Único - Somente farão jus aos benefícios previstos no "caput" deste artigo os servidores admitidos no PIASS até 31 de julho de 1985 e que, comprovadamente, permaneçam em efeti vo exercício nos Centros e Postos de Saúde em atividades específi cas do Programa de Interiorização das Ações de Saúde e Saneamento.
+Parágrafo Único - Somente farão jus aos benefícios previstos no "caput" deste artigo os servidores admitidos no PIASS até 31 de julho de 1985 e que, comprovadamente, permaneçam em efeti vo exercício nos Centros e Postos de Saúde em atividades específicas do Programa de Interiorização das Ações de Saúde e Saneamento.
 
 **Art. 2º** - Os servidores abrangidos por esta lei se rão incluídos no Quadro Permanente do Serviço Civil da Administra ção Direta do Poder Executivo, em obediência aos seguintes crité rios:
 

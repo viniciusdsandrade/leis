@@ -47,7 +47,7 @@ II - VETADO.
 
 III - VE TA DO.
 
-**Art. 50** - Ficam excluidos dos benefi cios desta Lei os seguintes produtos: armas e munições, fumo e seus derivados, bebidas alcoólicas, cervejas, automóveis de passageiros, produtos de perfumaria ou de toucador e bens finais de informática.
+**Art. 50** - Ficam excluidos dos beneficios desta Lei os seguintes produtos: armas e munições, fumo e seus derivados, bebidas alcoólicas, cervejas, automóveis de passageiros, produtos de perfumaria ou de toucador e bens finais de informática.
 
 **Art. 69** - Fica o Poder Executivo auto rizado a baixar as normas necessárias ao fiel cumprimento desta Lei.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. S
 fonte: "https://sapl.campinas.sp.leg.br/norma/37096"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37096/37096_texto_integral.pdf"
 sha256_fonte: "28f9feac7ca28db1e4c342ad38c14d590bf4bc5c9ceef7957263610c730b0ba8"
-sha256_texto: "3d4e54281e06d49d093926f3fa2dd7eedf11d6aabc4da8e1cc3aa58451e77510"
+sha256_texto: "4339ff3352c1dc445e8492fca9fc710c30d1757620347ea7febdbe519fe69433"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** O "Dia do Leiturista" será comemorado no dia 29 de agosto.
 
-**Art. 3º** A data instituída passará a constar do calendário oﬁcial do Município de Campinas.
+**Art. 3º** A data instituída passará a constar do calendário oficial do Município de Campinas.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 

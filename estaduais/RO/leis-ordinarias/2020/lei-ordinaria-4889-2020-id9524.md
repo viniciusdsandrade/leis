@@ -49,11 +49,11 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 24181091 A 0216 44.045.905,15 DA UNIÃO - PRINCIPAL TOTAL R$ 44.045.905,15
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014897527 e o código CRC 0E59E576.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014897527 e o código CRC 0E59E576.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.256689/2020-80 SEI nº 0014897527
 

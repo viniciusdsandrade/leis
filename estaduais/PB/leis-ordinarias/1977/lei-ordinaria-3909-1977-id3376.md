@@ -83,7 +83,7 @@ Art. 9ª - 0 disposto neste Estatuto aplica-se, no que couber, aos policiais-mil
 
 **§ 2º** - Graduação é o grau hierárquico da Praça conferido por ato do Comandante-Geral da Polícia Militar.
 
-**§ 3°** - Os Aspirantes-a-Oficial e os Alunos-Ofi ciais PM são denominados Praça Especiais.
+**§ 3°** - Os Aspirantes-a-Oficial e os Alunos-Oficiais PM são denominados Praça Especiais.
 
 **§ 4°** - Os graus hierárquicos inicial e final dos diversos Quadros e Qualificações são fixados, separadamente, para cada caso, em Lei de fixação de Efetivos.
 
@@ -751,7 +751,7 @@ V - Acidente ou doença, moléstia ou enfermidade sem relação de causa e efeit
 
 **§ 2º** - Considera-se, para efeito deste artigo,grau hierárquico imediato:
 
-a) o de Primeiro Tenente PM, para Aspirante-a-Ofi cial PM; PM.
+a) o de Primeiro Tenente PM, para Aspirante-a-Oficial PM; PM.
 
 b) o de Segundo Tenente PM, para Subtenente Primeiro Sargento PM, Segundo Sargento PM Terceiro-Sargento PM; e
 

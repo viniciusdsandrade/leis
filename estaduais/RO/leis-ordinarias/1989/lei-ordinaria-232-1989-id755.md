@@ -89,7 +89,7 @@ II - quando a escrita ou documentos fis- cais emitidos e recebidos contiverem om
 
 III - quando forem declarados extraviados os livros ou documentos fiscais, salvo se o contribuinte fizer com- provação das operações e que sobre as mesmas pagou o imposto devido;
 
-IV - quando o contribuinte, embora notifi cado, persistir no propósito de não exibir seus livros e documen- tos para exame.
+IV - quando o contribuinte, embora notificado, persistir no propósito de não exibir seus livros e documen- tos para exame.
 
 **§ 6º** - Qualquer acréscimo patrimonial não justificado pela declaração de rendimentos apresentada à Fazenda Fe- deral, para fins de pagamento do imposto sobre rendas e proventos de qualquer natureza, que integrar o patrimônio de pessoa física, titu- lar, sócio ou acionista de firma individual ou de pessoa jurídica contribuintes do imposto, será considerado, em relação aos últimos como relativo à operação ou prestação tributável não registrada. Art: 81 -
 

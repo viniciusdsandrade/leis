@@ -25,7 +25,7 @@ ArL 1" Fica proibid a a reali z:.I\·ào de eventos nlUsicais de natureza privad
 
 Ar!. 2° A pro ibição eswbclccida \l O artigo anterior n;io compreenderá os eventos rea li zados pela comunidade escolar. visando a arrccadação de recursos des tinados às atividades escolares.
 
-**Art. 3°** A rea lização de eventos pe la comun idade escolar fi ca condicionada li aprovação prc!vi a do Conselho de Educação da respecti va unidade esco lar, a quem compete. ainda. examinar e deliberar sobre a prestação de co ntas dos recursos arrecadados.
+**Art. 3°** A rea lização de eventos pe la comun idade escolar fica condicionada li aprovação prc!vi a do Conselho de Educação da respecti va unidade esco lar, a quem compete. ainda. examinar e deliberar sobre a prestação de co ntas dos recursos arrecadados.
 
 ArL 4° E sta Lei entra em vigor lia data de sua publicação.
 

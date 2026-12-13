@@ -41,11 +41,11 @@ Realizar demais atribuições com grau de complexidade semelhante e de natureza 
 
 Palácio do Governo do Estado de Rondônia, em 8 de fevereiro de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DO SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/02/2021, às 16:51, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DO SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/02/2021, às 16:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0016010654 e o código CRC 2588B0CC.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016010654 e o código CRC 2588B0CC.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.024408/2021-60 SEI nº 0016010654
 

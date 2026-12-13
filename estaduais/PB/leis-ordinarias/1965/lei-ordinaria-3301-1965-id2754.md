@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.301 , de 20 de abril de 1965 Autoriza o Poder Executivo a doar terreno ao Ministério da Educa - ção e Cultura, para o fim que especifi ca.
+LEI N.° 3.301 , de 20 de abril de 1965 Autoriza o Poder Executivo a doar terreno ao Ministério da Educa - ção e Cultura, para o fim que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -75,7 +75,7 @@ CAPITULO II Da Estrutura e Atribuições dos Órgãos Centrais
 
 ##### Seção I Do Gabinete do Secretário
 
-**Art. 49** - O Gabinete é o órgão de assessoramento que tem por fi nalidade prestar assistência direta ao Secretário da Justiça e Segurança' Pública, competindo-lhe a direção, coordenação e controle das atividades' de apoio administrativo; de relações públicas; de representação política' e social; e de preparo e despacho do expediente pessoal do Secretário.
+**Art. 49** - O Gabinete é o órgão de assessoramento que tem por finalidade prestar assistência direta ao Secretário da Justiça e Segurança' Pública, competindo-lhe a direção, coordenação e controle das atividades' de apoio administrativo; de relações públicas; de representação política' e social; e de preparo e despacho do expediente pessoal do Secretário.
 
 **Art. 59** - O Gabinete compreende: I. Assessoria de Relações Públicas II. Secretaria do Gabinete
 
@@ -93,7 +93,7 @@ CAPITULO II Da Estrutura e Atribuições dos Órgãos Centrais
 
 ##### Seção I Do Gabinete do Secretário
 
-**Art. 49** - O Gabinete é o órgão de assessoramento que tem por fi nalidade prestar assistência direta ao Secretário da Justiça e Segurança' Pública, competindo-lhe a direção, coordenação e controle das atividades' de apoio administrativo; de relações públicas; de representação política' e social; e de preparo e despacho do expediente pessoal do Secretário.
+**Art. 49** - O Gabinete é o órgão de assessoramento que tem por finalidade prestar assistência direta ao Secretário da Justiça e Segurança' Pública, competindo-lhe a direção, coordenação e controle das atividades' de apoio administrativo; de relações públicas; de representação política' e social; e de preparo e despacho do expediente pessoal do Secretário.
 
 **Art. 59** - O Gabinete compreende: I. Assessoria de Relações Públicas II. Secretaria do Gabinete
 
@@ -375,7 +375,7 @@ Subseção 5 Do Instituto de Medicina Legal
 
 Subseção 6 Da Central de Operações
 
-**Art. 40** - A Central de Operações compete realizar o planejamento' de operações e atividades policiais que envolvam, conjunta ou separadamen te, a ação dos órgãos da Secretaria; manter um serviço de dados e estatís tica relativos às incidências criminais; e organizar e manter arquivos, - gráficos e mapas que concorram para rápido conhecimento da situação e efi ciente emprego dos meios disponíveis.
+**Art. 40** - A Central de Operações compete realizar o planejamento' de operações e atividades policiais que envolvam, conjunta ou separadamen te, a ação dos órgãos da Secretaria; manter um serviço de dados e estatís tica relativos às incidências criminais; e organizar e manter arquivos, - gráficos e mapas que concorram para rápido conhecimento da situação e eficiente emprego dos meios disponíveis.
 
 Subseção 7 Da Divisão de Presídios
 
@@ -391,7 +391,7 @@ Subseção 7 Da Divisão de Presídios
 
 Subseção 6 Da Central de Operações
 
-**Art. 40** - A Central de Operações compete realizar o planejamento' de operações e atividades policiais que envolvam, conjunta ou separadamen te, a ação dos órgãos da Secretaria; manter um serviço de dados e estatís tica relativos às incidências criminais; e organizar e manter arquivos, - gráficos e mapas que concorram para rápido conhecimento da situação e efi ciente emprego dos meios disponíveis.
+**Art. 40** - A Central de Operações compete realizar o planejamento' de operações e atividades policiais que envolvam, conjunta ou separadamen te, a ação dos órgãos da Secretaria; manter um serviço de dados e estatís tica relativos às incidências criminais; e organizar e manter arquivos, - gráficos e mapas que concorram para rápido conhecimento da situação e eficiente emprego dos meios disponíveis.
 
 Subseção 7 Da Divisão de Presídios
 
@@ -457,7 +457,7 @@ Capitulo IV Dos Órgãos Descentralizados
 
 #### Capítulo V Dos Funcionários Policiais Civis
 
-**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratifi cada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
+**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
 
 **Art. 52** - A função policial, fundada na hierarquia e na disciplina, é incompatível com quaiquer outra atividade.
 
@@ -477,7 +477,7 @@ Capitulo IV Dos Órgãos Descentralizados
 
 #### Capítulo V Dos Funcionários Policiais Civis
 
-**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratifi cada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
+**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
 
 **Art. 52** - A função policial, fundada na hierarquia e na disciplina, é incompatível com qualquer outra atividade.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA TERE
 fonte: "https://sapl.campinas.sp.leg.br/norma/22339"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/22339/22339_texto_integral.pdf"
 sha256_fonte: "2e8431cc9274ba50da2ec95905ebd0202841cf7d2db7c4d5189c5f1d297e1112"
-sha256_texto: "74ed247cebfc34ad7accd3bf32b516098461ebe5e5f3fc644ad54adccc82c972"
+sha256_texto: "5e80b7b9c680b7a17b344c0480f28a3b7624c90d3f85d04f9343aed886dfde12"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 Publicado no Diário Oficial Municipal de Campinas em 14/03/2008
 
-LEI Nº 13.261 DE 12 DE MARÇO DE 2008 AUTORIZA O PODER EXECUTIVO A IMPRIMIR NOS CADERNOS DAS ESCOLAS MUNICIPAIS O HINO OFI CIAL DE CAMPINAS E INSTITUI O HASTEAMENTO DA BANDEIRA
+LEI Nº 13.261 DE 12 DE MARÇO DE 2008 AUTORIZA O PODER EXECUTIVO A IMPRIMIR NOS CADERNOS DAS ESCOLAS MUNICIPAIS O HINO OFICIAL DE CAMPINAS E INSTITUI O HASTEAMENTO DA BANDEIRA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 

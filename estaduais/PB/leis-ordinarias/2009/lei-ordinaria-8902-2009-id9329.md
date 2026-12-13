@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.902, de 23 de setembro de 2009
 
-Certifi co . para os devidos tln:::. q ·~ -:sló
+Certifico . para os devidos tln:::. q ·~ -:sló
 
 â ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA L~ foi publicada no DOE, nesta D<:~ta
 

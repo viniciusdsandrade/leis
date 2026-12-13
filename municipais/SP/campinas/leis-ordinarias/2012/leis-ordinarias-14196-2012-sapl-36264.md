@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/36264"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36264/36264_texto_integral.pdf"
 sha256_fonte: "6272303d2372bff2e8e24c5ef0aba733cfbe0db5eb04695eb06e72216b5f8489"
-sha256_texto: "14a396e1b78cd0076f0719a7d704ef3888239013af95db93164246939523bd20"
+sha256_texto: "6f484428ed9e8a3e5949cf1b811b7d1b633b064b8e97f42db035f39713edb993"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,9 +25,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica instituído no âmbito do Município de Campinas o programa de “Rádio Escola”, que será executado junto às escolas municipais, de forma integrada entre a direção da escola, grêmios estudantis e entidades interessadas, criando nas escolas uma mini-central radiofônica.
 
-**Parágrafo único** - Poderá ﬁrmar-se convênio com instituições de ensino superior a ﬁm de auxiliar no desenvolvimento do programa.
+**Parágrafo único** - Poderá firmar-se convênio com instituições de ensino superior a fim de auxiliar no desenvolvimento do programa.
 
-**Art. 2º** - O programa deverá trabalhar aspectos culturais e educacionais, e terá a ﬁnalidade de:
+**Art. 2º** - O programa deverá trabalhar aspectos culturais e educacionais, e terá a finalidade de:
 
 a) estimular e desenvolver a criatividade comunicativa dos participantes;
 
@@ -51,9 +51,9 @@ i) celebrar a paz e fomentar a cidadania no ambiente escolar.
 
 **Art. 4º** - Poderá a rádio educativa FM dispor de horário em sua programação para a cooperação com os propósitos desta lei.
 
-**Art. 5º** - Para a concretização do programa, o município poderá celebrar parcerias com organizações não-governamentais e empresas privadas, mediante instrumentos especíﬁ cos previstos na legislação vigente.
+**Art. 5º** - Para a concretização do programa, o município poderá celebrar parcerias com organizações não-governamentais e empresas privadas, mediante instrumentos específicos previstos na legislação vigente.
 
-**Art. 6º** - As despesas decorrentes da execução desta Lei correrão à conta de dotações ﬁ nanceiras próprias, consignadas no orçamento vigente e suplementadas, bem como, através de parcerias ﬁrmadas com a iniciativa privada.
+**Art. 6º** - As despesas decorrentes da execução desta Lei correrão à conta de dotações financeiras próprias, consignadas no orçamento vigente e suplementadas, bem como, através de parcerias firmadas com a iniciativa privada.
 
 **Art. 7º** - O Poder Executivo regulamentará esta Lei no que couber no prazo de 60 (sessenta) dias.
 

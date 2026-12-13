@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36782"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36782/36782_texto_integral.pdf"
 sha256_fonte: "a57da15a2dc3855b438671399c5b166dfc1dce5f7e188cf1d0f487e8d521841c"
-sha256_texto: "7337f2c64d9c2257a0a97464a940e5d09210e9576107c9f22c38299d2a568358"
+sha256_texto: "2a454ee66334755b5ba70edd0991aaf4e5a3e760aa0c72b4c9c1bfd565c7b156"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 I - multa de 500 (quinhentas) UFIC's, dobrada a cada reincidência da irregularidade.
 
-**Art. 3º** O Poder Executivo regulamentará em 30 (trinta) dias, a presente Lei, naquilo que se ﬁzer necessário, especialmente quanto à atribuição da ﬁscalização da presente lei.
+**Art. 3º** O Poder Executivo regulamentará em 30 (trinta) dias, a presente Lei, naquilo que se fizer necessário, especialmente quanto à atribuição da fiscalização da presente lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36663"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36663/36663_texto_integral.pdf"
 sha256_fonte: "54fc8a4a9f28774b7776868c0ed9824b431343dc4cd2665ef6f9030da33066d6"
-sha256_texto: "1624acb89b1aebeb70fa30b2c8086cf671eab7e9c5f0fb8c3c02863c68402914"
+sha256_texto: "6a9aabf2dca24e23c07a60b73c37217f3e19ca1502c1d696dc11f088933cdf92"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo de Prioridades e Metas da Lei de Diretrizes Orçamentárias de 2012, Lei nº 14.101, de 26 de julho de 2011, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -57,7 +57,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo de Prioridades e Metas da Lei de Diretrizes Orçamentárias de 2012, Lei nº 14.101, de 26 de julho de 2011, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

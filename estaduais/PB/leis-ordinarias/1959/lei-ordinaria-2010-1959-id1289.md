@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1959 2.010 de 2 de Abri1
 
-LEI N. Autoriza a abertura de créditos para fins que especifi ca.
+LEI N. Autoriza a abertura de créditos para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

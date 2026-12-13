@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/36862"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36862/36862_texto_integral.pdf"
 sha256_fonte: "5120f479209260b1abe6f1e9b9bc8e2dfe3521626ce72a2cd53bf94836a380c6"
-sha256_texto: "213e9efcda3c9896a973197e5a73e2df99de9a157ffcc70172c50930e48cba41"
+sha256_texto: "578dc69d4bd65792356b1872bb2935a26ee47a54e3e39637286726e68e9491a3"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Herbert de Souza - Betinho - ao Projeto Medicão Terapeuta Multidisciplinar, pelos relevantes serviços prestados na área social no Município de Campinas.
 
-**Art. 2º** Ao homenageado diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento vigente, suplementadas se necessário.
 

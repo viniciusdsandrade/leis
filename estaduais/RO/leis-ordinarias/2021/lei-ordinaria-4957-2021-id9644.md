@@ -85,9 +85,9 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18557199&infra\_sistem… 2/3
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2021, às 22:53, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2021, às 22:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0016609790 e o código CRC 89D6A437.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016609790 e o código CRC 89D6A437.
 
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0020.099733/2021-98 SEI nº 0016609790
 

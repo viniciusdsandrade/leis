@@ -79,9 +79,9 @@ Palácio do Governo do Estado de Rondônia, em 24 de março de 2021, 133° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/03/2021, às 18:12, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/03/2021, às 18:12, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0016958266 e o código CRC 1555BDBE.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016958266 e o código CRC 1555BDBE.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0036.010096/2021-40 SEI nº 0016958266
 

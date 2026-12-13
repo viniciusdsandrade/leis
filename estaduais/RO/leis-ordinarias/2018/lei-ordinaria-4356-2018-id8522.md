@@ -69,9 +69,9 @@ DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM, 1.875.000,00 INFRAESTRUTURA E SERV
 
 REALIZAR INFRAESTRUTURA 11.025.26.782.1249.1386 3390 0100 1.150.000,00 DA MALHA VIÁRIA
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2599189 e o código CRC A3A4F088.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2599189 e o código CRC A3A4F088.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.221474/2018-23 SEI nº 2599189
 

@@ -27,9 +27,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 3º** Será considerada audiência pública a reunião presencial com objetivo de possibilitar conhecimento, debater e informar a opinião pública e os interessados em geral sobre as diretrizes e normatizações.
 
-**§ 1º** A audiência pública deverá ser convocada pelo Presidente do Inep, por chamamento público, divulgado no Diário Oﬁficial da União, no sítio do órgão e nas redes sociais e conterá objeto, data, local, duração, forma e inscrição, bem como procedimentos para obter o material de apoio para a audiência.
+**§ 1º** A audiência pública deverá ser convocada pelo Presidente do Inep, por chamamento público, divulgado no Diário Ofificial da União, no sítio do órgão e nas redes sociais e conterá objeto, data, local, duração, forma e inscrição, bem como procedimentos para obter o material de apoio para a audiência.
 
-**§ 2º** O chamamento deverá ser publicado no Diário Oﬁficial da União com, no mínimo, 10 (dez) dias de antecedência da data fixada.
+**§ 2º** O chamamento deverá ser publicado no Diário Ofificial da União com, no mínimo, 10 (dez) dias de antecedência da data fixada.
 
 **§ 3º** Em caso de alteração da data ou do local da realização da audiência pública, a divulgação e a convocação respectivas obedecerão ao disposto no § 1º do caput.
 

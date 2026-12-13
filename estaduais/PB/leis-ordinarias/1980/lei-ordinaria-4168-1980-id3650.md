@@ -35,7 +35,7 @@ PUDLICADO NO D. OFICIAL DESTA DATA Em 02/ 09 / 180 ·llana9 802 /1:09.70.
 
 2 .
 
-**Art. 7°** - Os valores dos vencimentos dos cargos do Grupo Serviços Técnicos Legislativos e do Grupo Serviços Jurídicos fi cam reajustados de acordo com os Anexos IV e V.
+**Art. 7°** - Os valores dos vencimentos dos cargos do Grupo Serviços Técnicos Legislativos e do Grupo Serviços Jurídicos ficam reajustados de acordo com os Anexos IV e V.
 
 Parágrafo Único - Os Cargos de Agente Revisor Ta- quigráfico passam a integrar o Grupo Serviços Técnicos Legislativos, com os vencimentos fixados no Anexo IV.
 

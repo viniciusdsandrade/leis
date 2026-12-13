@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50819"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50819/50819_texto_integral.pdf"
 sha256_fonte: "069e0960e29b554ddaac018f4ddfffba0b45e7a53687fce8f1416e0148a0d6cd"
-sha256_texto: "78b7a141643f023fe1429edff24e831d5cbe0a54bf5d06c923b070183ef12403"
+sha256_texto: "ebcae71766bf1137f508650c4e1f447a6d051deb96dcd063d33082bbdeff9e40"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 1º** Fica alterado o art. 1º da Lei nº 2.819, de 22 de fevereiro de 1963, que passa a vigorar com a seguinte redação:
 
-“Art. 1º Fica criada a Imprensa Ofi cial do Município de Campinas, à qual caberão a publicação do Caderno do Poder Executivo e da Administração Indireta, parte integrante do Diário Oficial do Município de Campinas, e a confecção dos impressos de que necessite a Prefeitura Municipal.” (NR)
+“Art. 1º Fica criada a Imprensa Oficial do Município de Campinas, à qual caberão a publicação do Caderno do Poder Executivo e da Administração Indireta, parte integrante do Diário Oficial do Município de Campinas, e a confecção dos impressos de que necessite a Prefeitura Municipal.” (NR)
 
 **Art. 2º** Fica alterado o art. 2º da Lei nº 2.819, de 1963, que passa a vigorar com a seguinte redação:
 

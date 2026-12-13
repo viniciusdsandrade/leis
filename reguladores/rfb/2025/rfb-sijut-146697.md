@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146697
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146697/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146697"
-sha256_texto: "6bb1acd5ba1442cf6b72b35f4b44fa4ca297d64ce502a052e5e08c8319eea870"
+sha256_texto: "c28da5aba067e891a5fc9cb05481efdbb90e2ad28741111fd8a9d9d6ac7d52ec"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 201, de 24 de setembro de 2025
@@ -94,7 +94,7 @@ Lei nº 11.053, de 2004; art. 693 do RIR/2018). 17. Por fim, vale lembrar que �
 
 CONCLUSÃO
 
-18. Ante o exposto, responde-se ao consulente que os rendimentos pagos por en dade fechada de previdência complementar (saldo de conta) aos herdeiros de par cipante falecido são considerados rendimentos do espólio e sujeitam-se à incidência do Imposto sobre a Renda na fonte e na Declaração de Ajuste Anual (art. 33 da Lei nº 9.250, de 26 de dezembro de 1995) ou à incidência deﬁni va na fonte no caso de planos de bene cios de caráter previdenciário estruturados nas modalidades de contribuição deﬁnida ou contribuição variável, quando haja a opção do par cipante pelo regime de tributação de que trata o art. 1º da Lei nº 11.053, de 29 de dezembro de 2004.
+18. Ante o exposto, responde-se ao consulente que os rendimentos pagos por en dade fechada de previdência complementar (saldo de conta) aos herdeiros de par cipante falecido são considerados rendimentos do espólio e sujeitam-se à incidência do Imposto sobre a Renda na fonte e na Declaração de Ajuste Anual (art. 33 da Lei nº 9.250, de 26 de dezembro de 1995) ou à incidência defini va na fonte no caso de planos de bene cios de caráter previdenciário estruturados nas modalidades de contribuição definida ou contribuição variável, quando haja a opção do par cipante pelo regime de tributação de que trata o art. 1º da Lei nº 11.053, de 29 de dezembro de 2004.
 
 Encaminhe-se à Chefe da SRRF10/Disit.
 

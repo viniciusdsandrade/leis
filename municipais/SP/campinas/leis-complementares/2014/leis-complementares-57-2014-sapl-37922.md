@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; VER ANEXO IV na p. 2 do
 fonte: "https://sapl.campinas.sp.leg.br/norma/37922"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/37922/37922_texto_integral.pdf"
 sha256_fonte: "4d792144c5d8ad905666dfca76de217c0d0ba65fbe834208ac481c1842e18c52"
-sha256_texto: "c5a07ecc1f0119c10b04ba3a301e4a4cb47ecadb0d62c066e6d4e1001e9c3997"
+sha256_texto: "2b6049ff5b71b5bbf3e417c3052ac06c05082ed394a1fbf6b54eec4529fec929"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ g) Trabalho Docente de Formação (TDF) compreende o tempo utilizado pelos docen
 
 **§ 1°** O descumprimento das horas-atividade destinadas ao Trabalho Docente Coletivo, Trabalho Docente Individual, Trabalho Docente entre Pares e Trabalho Docente de Formação prejudica a caracterização do efetivo exercício para fins de pagamento e de contagem de tempo de serviço público municipal, nos termos da legislação municipal vigente.
 
-**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo- TDC e Trabalho Docente Individual- TDI, Trabalho Docente entre Pares- TDEP e Trabalho Docente de Formação- TDF a fi m de garantir a efetividade da sua execução.” (NR)
+**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo- TDC e Trabalho Docente Individual- TDI, Trabalho Docente entre Pares- TDEP e Trabalho Docente de Formação- TDF a fim de garantir a efetividade da sua execução.” (NR)
 
 **Art. 2º** Fica alterado o art. 13 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: “Art. 13. As jornadas do Grupo de Docentes e sua composição são aquelas descritas no Anexo IV.
 
@@ -113,7 +113,7 @@ g) Trabalho Docente de Formação (TDF) compreende o tempo utilizado pelos docen
 
 **§ 1°** O descumprimento das horas-atividade destinadas ao Trabalho Docente Coletivo, Trabalho Docente Individual, Trabalho Docente entre Pares e Trabalho Docente de Formação prejudica a caracterização do efetivo exercício para fins de pagamento e de contagem de tempo de serviço público municipal, nos termos da legislação municipal vigente.
 
-**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo- TDC e Trabalho Docente Individual- TDI, Trabalho Docente entre Pares- TDEP e Trabalho Docente de Formação- TDF a fi m de garantir a efetividade da sua execução." (NR)
+**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo- TDC e Trabalho Docente Individual- TDI, Trabalho Docente entre Pares- TDEP e Trabalho Docente de Formação- TDF a fim de garantir a efetividade da sua execução." (NR)
 
 **Art. 2º** Fica alterado o art. 13 da Lei nº 12.987, de 28 de junho de 2007, que passa a vigorar com a seguinte redação: "Art. 13. As jornadas do Grupo de Docentes e sua composição são aquelas descritas no Anexo IV.
 

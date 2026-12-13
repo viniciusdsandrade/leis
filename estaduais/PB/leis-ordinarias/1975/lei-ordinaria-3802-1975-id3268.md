@@ -65,7 +65,7 @@ b) no Grupo-Atividades de Apoio Administrativo, os cargos de Diretor de Departam
 
 **Art. 11** - Para efeito de implantação dos cargos do Grupo-Direção e Assessoramento Superiores, ficam extintos quando va garem, os cargos comissionados de Diretor da Divisão Legislativa, Di retor da Divisão Taquigráfica, Diretor da Divisão de Documentação e Arquivo, Diretor da Divisão de Orçamento, Pessoal e Material, Dire- tor da Divisão de Serviços Gerais, e Tesoureiro.
 
-**Art. 12** - Aos atuais ocupantes dos cargos de Dire - tor da Divisão Legislativa, Diretor da Divisão de Documentação e Ar quivo, Diretor da Divisão de Serviços Gerais, Diretor da Divisão de Orçamento, Pessoal e Material, e Diretor da Divisão Taquigráfica, em Comissão, criados pela Lei n° 3.653, de 08 de fevereiro de 1971, fi cam assegurados os direitos e vantagens mantidos na mencionada Le - gislação, os quais poderão ser designados para exercer funções cuja competência corresponda aos cargos atualmente ocupados. Parágrafo Unico - Os vencimentos dos ocupantes dos cargos a que se refere este artigo, corresponderão ao total da re- tribuição mensal fixada para a categoria funcional Diretoria Divi - sional, Código PL-GAA-102, do Grupo-Atividades Apoio Administrati - vo, constantes do Anexo II.
+**Art. 12** - Aos atuais ocupantes dos cargos de Dire - tor da Divisão Legislativa, Diretor da Divisão de Documentação e Ar quivo, Diretor da Divisão de Serviços Gerais, Diretor da Divisão de Orçamento, Pessoal e Material, e Diretor da Divisão Taquigráfica, em Comissão, criados pela Lei n° 3.653, de 08 de fevereiro de 1971, ficam assegurados os direitos e vantagens mantidos na mencionada Le - gislação, os quais poderão ser designados para exercer funções cuja competência corresponda aos cargos atualmente ocupados. Parágrafo Unico - Os vencimentos dos ocupantes dos cargos a que se refere este artigo, corresponderão ao total da re- tribuição mensal fixada para a categoria funcional Diretoria Divi - sional, Código PL-GAA-102, do Grupo-Atividades Apoio Administrati - vo, constantes do Anexo II.
 
 **Art. 13** - O regime de trabalho dos ocupantes cargos do Grupo-Atividades de Apoio Administrativo será de 40 (qua- renta) horas semanais, com integral dedicação ao desempenho das a- tribuições que lhes são inerentes, vedada a percepção de quaisquer vantagens com a prestação de serviços extraordinários.
 
@@ -81,7 +81,7 @@ são inerentes atividades de natureza técnica e burocrática, provi - dos somen
 
 **§ 1º** - Os cargos de Agente Redator de Atas e de A- gente Redator de Anais, ora criados, são privativos de portadores de Diploma de nível superior e somente serão providos mediante con- curso publico de provas e titulos, ressalvado o disposto no Art. 18 desta Lei.
 
-**§ 2°** - Os atuais titulares de cargos de Redator de Anais e Debates que tiverem ingressado mediante concurso publico, fi cam enquadrados no cargo de Agente Redator de Atas, na forma previs- ta no § 2º, do art. 14, desta Lei, prevalecendo em caso de empate de vencimentos o criterio de maior tempo de efetivo exercício cargo.
+**§ 2°** - Os atuais titulares de cargos de Redator de Anais e Debates que tiverem ingressado mediante concurso publico, ficam enquadrados no cargo de Agente Redator de Atas, na forma previs- ta no § 2º, do art. 14, desta Lei, prevalecendo em caso de empate de vencimentos o criterio de maior tempo de efetivo exercício cargo.
 
 **Art. 16** - Integram as classes ocupacionais das cate gorias funcionais do Grupo-Serviços Auxiliares por transformação e/ou transposição:
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/25769"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/8370/text"
 sha256_fonte: "478133dc733a4325086a9b7563c1bc72b755dcb28e93eede7427932746e95a95"
-sha256_texto: "280d7d811393145665df28a4211f4c6c8ac8db217b47aeb659857b9928e2359b"
+sha256_texto: "6b039f848069c5808e104816c92c0306368bc30f75844b9440f1d9bfccbbc71f"
 capturado_em_fonte: "2026-10-21T05:08:30.755740-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -24,11 +24,11 @@ revogada: null
 Abre no Orçamento Anual do Município de Porto Velho Crédito Adicional Suplementar, e dá outras providências.
 
 
-O Prefeito do Município de Porto Velho, usando das atribuições que lhe são conferidas no Inciso IV, do Artigo 87, da Lei Orgânica do Município, amparado pelo Art. 6º da Lei n.º 2.998, de 19 de dezembro de 2022, a ﬁm de proceder as adequações orçamentárias no exercício 2023;
+O Prefeito do Município de Porto Velho, usando das atribuições que lhe são conferidas no Inciso IV, do Artigo 87, da Lei Orgânica do Município, amparado pelo Art. 6º da Lei n.º 2.998, de 19 de dezembro de 2022, a fim de proceder as adequações orçamentárias no exercício 2023;
 
 Considerando o Ofício n.° 166/2023/DEC/SUFIN/SEMFAZ, de 18 d agosto de 2023, pelo qual a Secretaria Municipal de Fazenda - SEMFAZ, solicita suplementação de recursos para cobertura de orçamentária referente ao pagamento dos juros da dívida fundada, objeto do Contrato de Operação de Crédito junto ao Bancodo Brasil n.° 40/00007-9, alusivo aos meses de setembro a dezembro/2023;
 
-Considerando a tendência de Excesso de Arrecadação para o exercício ﬁnanceiro de 2023 de acordo com o art. 43 § 3° da Lei Federal n.º 4.320, de 17 de março de 1964, planilha de Acompanhamento de Receita Arrecadada Mensal para o exercício de 2023 (anexa);
+Considerando a tendência de Excesso de Arrecadação para o exercício financeiro de 2023 de acordo com o art. 43 § 3° da Lei Federal n.º 4.320, de 17 de março de 1964, planilha de Acompanhamento de Receita Arrecadada Mensal para o exercício de 2023 (anexa);
 
 **D E C R E T A:**
 

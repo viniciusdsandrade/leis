@@ -53,9 +53,9 @@ Código Especificação Despesa de Valor
 
 TRANSFERÊNCIA DE RECURSOS DO SUS - 17180331 A 0209 500.000,00 VIGILÂNCIA EM SAÚDE - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017117274 e o código CRC 51014068.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017117274 e o código CRC 51014068.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.083358/2021-03 SEI nº 0017117274
 

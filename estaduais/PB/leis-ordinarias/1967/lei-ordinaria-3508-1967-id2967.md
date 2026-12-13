@@ -21,7 +21,7 @@ LEI N.º 3.508, , de 11 de de 19 67 de ze mbro Aprova o Orçamento Geral do Esta
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O Orçamento Geral do Estado para o exercí - do de 1968, discrimina do nos Anexos I a IXV desta Lei, entina a RECBITA e fi xa a DESPESA en NCR$ 81.500.000,00 (oitenta e un milhões e quinhentos n11 cru- seiros novos), cada uma.
+**Art. 1°** - O Orçamento Geral do Estado para o exercí - do de 1968, discrimina do nos Anexos I a IXV desta Lei, entina a RECBITA e fixa a DESPESA en NCR$ 81.500.000,00 (oitenta e un milhões e quinhentos n11 cru- seiros novos), cada uma.
 
 **Art. 28** - A RECEITA, discriminada no sexo I, será re alizada mediante a arrecadação dos tributos e outras contribuipõos correntes e de capital, na forma da legialação em vigor e das especificações constantes do referido Anexo, de acórdo con o seguinte desdobranentos NCR$ 1. RECEITAS CORRENTES .... 60.920.000.00 .... . 1.1. - Receita Tributária ..... 48.740.000,00 1.2. - Receita Patrimonial .... 45.000,00 1.3. - Recoita Industrial ...... 585.000,00 1.4. - Transferências Correntes 10.550.000,00 1050 - Diversas ••.•••.•....... 1.000.000,0oł 2. RECEITAS DE CAPITAL 20.580.000,00 ....
 

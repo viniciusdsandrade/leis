@@ -6538,7 +6538,7 @@ DA TRANSAÇÃO TRIBUTÁRIA
 
 II - transação por adesão.
 Parágrafo único. A transação por adesão implica aceitação pelo
-devedor de todas as condições ﬁxadas no edital que a propuser.
+devedor de todas as condições fixadas no edital que a propuser.
 Art. 457. A proposta de transação deverá expor os meios para a
 extinção dos créditos nela contemplados e estará condicionada, no
 mínimo, à assunção, pelo devedor, dos compromissos de:
@@ -6555,17 +6555,17 @@ Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo
 Civil).
 §1º. A celebração da transação importa aceitação plena e irretratável
 de todas as condições estabelecidas nesta Lei e em sua
-regulamentação, de modo a constituir conﬁssão irrevogável e
+regulamentação, de modo a constituir confissão irrevogável e
 irretratável dos créditos abrangidos pela transação, nos termos dos
 arts. 389 a 395 do Código de Processo Civil.
 §2º. Quando a transação envolver moratória ou parcelamento de
-tributos, aplica-se, para todos os ﬁns, o disposto nos incisos I e VI do
+tributos, aplica-se, para todos os fins, o disposto nos incisos I e VI do
 caput do art. 151 do Código Tributário Nacional.
 §3º. Os créditos abrangidos pela transação somente serão extintos
 quando integralmente cumpridas as condições previstas no respectivo
 termo.
 Art. 458. A transação individualizada tem por objetivo solucionar
-controvérsia com sujeito passivo especíﬁco.
+controvérsia com sujeito passivo específico.
 Parágrafo único. Somente a efetiva celebração do termo de transação
 será apta para obstar o prosseguimento da cobrança.
 
@@ -6577,10 +6577,10 @@ ativa.
 §1º. o Município poderá celebrar transação em quaisquer das
 modalidades de que trata esta Lei, sempre que, motivadamente,
 entenderem que a medida atende ao interesse público.
-§2º. para ﬁns de aplicação e regulamentação desta Lei, serão
+§2º. para fins de aplicação e regulamentação desta Lei, serão
 observados, entre outros, os princípios da isonomia, da capacidade
 contributiva, da transparência, da moralidade, da razoável duração dos
-processos e da eﬁciência, bem como, resguardadas as informações
+processos e da eficiência, bem como, resguardadas as informações
 protegidas por sigilo, o princípio da publicidade.
 
 Art. 459. A transação poderá ser proposta:
@@ -6589,7 +6589,7 @@ II - pela Procuradoria Geral do Município de Itaíba, em relação a
 créditos tributários inscritos em dívida ativa ou judicializados; e
 III - pela Secretaria Municipal de Finanças, quanto aos créditos
 tributários não inscritos em dívida ativa nem judicializados.
-§1º. Sem prejuízo de outras possibilidades devidamente justiﬁcadas
+§1º. Sem prejuízo de outras possibilidades devidamente justificadas
 em processo administrativo, a proposta de transação somente será
 admitida nas hipóteses de:
 I - possibilidade de frustração da cobrança, de acordo com a prova
@@ -6602,11 +6602,11 @@ II - à dívida ativa e aos tributos municipais judicializados, cujas
 inscrição, cobrança e representação incumbam à Procuradoria Geral
 do Município de Itaíba.
 
-II - diﬁculdade de reversão de decisão judicial em instâncias
+II - dificuldade de reversão de decisão judicial em instâncias
 superiores, em especial nos casos de decisões baseadas em provas
 técnicas;
 III - devedor pessoa jurídica que teve declaração de falência ou que
-ﬁgure como parte em processo de recuperação judicial, extrajudicial
+figure como parte em processo de recuperação judicial, extrajudicial
 ou liquidação extrajudicial;
 
 Parágrafo único. a transação de créditos de natureza tributária será
@@ -6616,9 +6616,9 @@ outubro de 1966 (Código Tributário Nacional).
 IV - necessidade de tratamento isonômico entre contribuintes na
 mesma situação fática ou jurídica;
 
-Art. 456. Para ﬁns desta Lei, são modalidades de transação:
+Art. 456. Para fins desta Lei, são modalidades de transação:
 
-V - situações fáticas que justiﬁquem eventual revisão do lançamento.
+V - situações fáticas que justifiquem eventual revisão do lançamento.
 
 I - transação individualizada; e
 
@@ -6632,7 +6632,7 @@ análise das hipóteses formuladas com base nos incisos I, II, III ou,
 quando for o caso, IV, todos do § 1º deste artigo.
 
 Art. 462. Comporão o Comitê de Transações Tributárias auditores
-ﬁscais do Município de Itaíba, designados por ato do Secretário
+fiscais do Município de Itaíba, designados por ato do Secretário
 Municipal de Finanças
 
 Art. 460. A transação poderá contemplar os seguintes benefícios, a
@@ -6644,9 +6644,9 @@ consenso nesse sentido por parte dos integrantes do Comitê.
 I - percentual de descontos nas multas, nos juros de mora e nos
 encargos legais relativos a créditos a serem transacionados;
 
-§2º. o procedimento da transação será deﬁnido em regulamento, que
+§2º. o procedimento da transação será definido em regulamento, que
 poderá prever inclusive a divisão do comitê para apreciar temas
-especíﬁcos.
+específicos.
 
 II - prazos e formas de pagamento especiais, incluídos o diferimento e
 a moratória;
@@ -6655,7 +6655,7 @@ constrições;
 
 Art. 463. A proposta de transação não suspende a exigibilidade dos
 créditos por ela abrangidos nem o andamento das respectivas
-execuções ﬁscais.
+execuções fiscais.
 
 IV - possibilidade de realização de compensação tributária e de dação
 em pagamento em bens imóveis.
@@ -6670,7 +6670,7 @@ nos incisos do caput deste artigo.
 §2º. a aceitação da proposta de transação não implica novação dos
 créditos por ela abrangidos.
 
-§2º. para os ﬁns inciso IV deste artigo, a compensação tributária
+§2º. para os fins inciso IV deste artigo, a compensação tributária
 deverá observar o disposto no artigo 170 e 170-A do Código
 Tributário Nacional.
 
@@ -6687,23 +6687,23 @@ no art. 1.245 da Lei Federal nº 10.406, de 10 de janeiro de 2002
 equivalente a até cinquenta por cento do valor do crédito tributário
 objeto da transação, devendo necessariamente os cinquenta por cento
 restantes serem recolhidos em dinheiro, à vista ou parceladamente,
-salvo motivo de interesse público devidamente justiﬁcado em
+salvo motivo de interesse público devidamente justificado em
 processo administrativo, conforme dispuser o regulamento.
 §4º. o sujeito passivo responderá pela evicção, nos termos do art. 359
 do Código Civil.
 §5º. o sujeito passivo deverá se sujeitar, em relação aos fatos
 geradores futuros ou não consumados, ao entendimento dado pela
 administração tributária à questão em litígio, ressalvada a cessação de
-eﬁcácia prospectiva da transação decorrente do advento de precedente
+eficácia prospectiva da transação decorrente do advento de precedente
 persuasivo nos termos dos incisos I, II, III e IV do caput do art. 927 do
 Código de Processo Civil ou das circunstâncias fáticas ou jurídicas
 que fundamentaram a transação.
 §6º. Será indeferida a adesão que não importar em extinção do litígio
-administrativo ou judicial, ressalvadas as hipóteses em que ﬁcar
+administrativo ou judicial, ressalvadas as hipóteses em que ficar
 demonstrada a inequívoca cindibilidade do objeto, nos termos do ato a
 que se refere o caput deste artigo.
 §7º. Os benefícios estabelecidos neste artigo serão regulamentados
-por ato do Poder Executivo e deverão ser ﬁxados por prazo não
+por ato do Poder Executivo e deverão ser fixados por prazo não
 inferior a 24 (vinte e quatro) meses.
 §8º. Poderá ser admitida a revisão dos benefícios nas hipóteses de
 estado de calamidade pública reconhecido pela Câmara Municipal,
@@ -6712,18 +6712,18 @@ extrajudicial ou falência.
 Art. 461. Tratando-se de créditos tributários não inscritos em dívida e
 não judicializados, a apreciação, aprovação ou rejeição das propostas
 de transação tributária em qualquer modalidade, bem como a
-possibilidade de requisitar modiﬁcações ou complementações,
+possibilidade de requisitar modificações ou complementações,
 compete à Secretaria Municipal de Finanças, por meio do Comitê de
 Transações Tributárias - CTT.
 Parágrafo único. A aprovação ou rejeição da transação pelo órgão
-previsto no caput será deﬁnitiva na órbita administrativa.
+previsto no caput será definitiva na órbita administrativa.
 
 §1º. a delegação de que trata este artigo poderá ser subdelegada,
 prever valores de alçada e exigir a aprovação de múltiplas
 autoridades.
 §2º. Quando a transação envolver a revisão de lançamento ou
 apreciação de matéria técnica ou fática de atribuição do órgão
-ﬁscalizador, a celebração da transação dependerá de prévia oitiva da
+fiscalizador, a celebração da transação dependerá de prévia oitiva da
 Secretaria Municipal de Finanças quanto a quaisquer créditos
 tributários.
 Art. 465. Compete ao Secretário Municipal de Finanças, diretamente
@@ -6744,7 +6744,7 @@ crédito tributário:
 I - a solução de litígios sobre a mesma matéria, decorrentes
 especialmente de relevante e disseminada controvérsia jurídica;
 II - iniciativas objetivando a racionalização, economicidade e
-eﬁciência na cobrança de tais créditos.
+eficiência na cobrança de tais créditos.
 §1º. a proposta de transação e a eventual adesão por parte do sujeito
 passivo não poderão ser invocadas como fundamento jurídico ou
 prognose de sucesso da tese sustentada por qualquer das partes e serão
@@ -6761,18 +6761,18 @@ www.diariomunicipal.com.br/amupe
 105
 
 Pernambuco , 06 de Janeiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4006
-mesmo quando a transação for suﬁciente apenas para solução parcial
+mesmo quando a transação for suficiente apenas para solução parcial
 de determinados litígios.
 Art. 468. A proposta de transação por adesão será divulgada na
-imprensa oﬁcial e nos sítios dos respectivos órgãos na internet,
-mediante edital que especiﬁque, de maneira objetiva, as hipóteses
+imprensa oficial e nos sítios dos respectivos órgãos na internet,
+mediante edital que especifique, de maneira objetiva, as hipóteses
 fáticas e jurídicas nas quais a Secretaria Municipal de Finanças e/ou a
 Procuradoria Geral do Município propõem a transação no contencioso
 tributário, a qual deverá ser aberta à adesão de todos os sujeitos
 passivos que se enquadrem nessas hipóteses e que satisfaçam às
 condições previstas nesta Lei e no edital.
 §1º. o edital a que se refere o caput deste artigo:
-I - deﬁnirá, no mínimo:
+I - definirá, no mínimo:
 a) as exigências a serem cumpridas, as reduções ou concessões
 oferecidas, os prazos e as formas de pagamento admitidas; e
 b) o prazo para adesão à transação;
@@ -6780,34 +6780,34 @@ II - poderá limitar os créditos contemplados pela transação,
 considerados:
 a) a etapa em que se encontre o respectivo processo tributário,
 administrativo ou judicial; ou
-b) os períodos de competência a que se reﬁram;
+b) os períodos de competência a que se refiram;
 III - estabelecerá a necessidade de conformação do contribuinte ou do
 responsável ao entendimento da Administração Tributária acerca de
 fatos geradores futuros ou não consumados.
 §2º. As reduções e concessões de que trata a alínea a do inciso I do §
-1º deste artigo serão as deﬁnidas na forma do art. 460.
-§3º. a celebração da transação, nos termos deﬁnidos no edital de que
+1º deste artigo serão as definidas na forma do art. 460.
+§3º. a celebração da transação, nos termos definidos no edital de que
 trata o caput deste artigo, compete:
 
 §2º. Será indeferida a adesão que não importar em extinção de litígios
-administrativos e judiciais, ressalvadas as hipóteses em que ﬁcar
+administrativos e judiciais, ressalvadas as hipóteses em que ficar
 demonstrada a inequívoca cindibilidade do objeto, nos termos do ato a
 que se refere o caput deste artigo.
 §3º. Tratando-se de solução de caso envolvendo relevante e
 disseminada controvérsia jurídica, a solicitação de adesão deverá
 abranger todos os litígios relacionados à tese objeto da transação
-existentes na data do pedido, ainda que não deﬁnitivamente julgados.
+existentes na data do pedido, ainda que não definitivamente julgados.
 §4º. A apresentação da solicitação de adesão suspende a tramitação
 dos processos administrativos referentes aos créditos tributários
 envolvidos, enquanto perdurar sua apreciação.
 §5º. A apresentação da solicitação de adesão não suspende a
-exigibilidade dos créditos tributários deﬁnitivamente constituídos aos
-quais se reﬁra.
+exigibilidade dos créditos tributários definitivamente constituídos aos
+quais se refira.
 §6º. O procedimento previsto no caput determinará a autoridade
 competente, que deverá ser Auditor Fiscal da Carreira do Município
 de Itaíba e Procurador Geral ou Procurador do Município da Carreira
 de Procuradores do Município de Itaíba, respectivamente, para
-veriﬁcar o cumprimento das condições existentes no edital.
+verificar o cumprimento das condições existentes no edital.
 Art. 471. A efetiva adesão do contribuinte ao edital, na forma deste
 Capítulo, somente se considerará aperfeiçoada com o pagamento
 integral à vista ou com o pagamento da primeira quota do
@@ -6822,7 +6822,7 @@ previstas nesta Lei não se aplicam a créditos:
 I - à Secretaria Municipal de Finanças, desde que o crédito tributário
 não esteja judicializados; ou
 
-I - devidos sob o Regime Especial Uniﬁcado de Arrecadação de
+I - devidos sob o Regime Especial Unificado de Arrecadação de
 Tributos e Contribuições devidos pelas Microempresas e Empresas de
 Pequeno Porte - Simples Nacional, instituído pelo art. 12 da Lei
 Complementar Federal nº 123, de 14 de dezembro de 2006; ou
@@ -6831,17 +6831,17 @@ II - à Procuradoria-Geral do Município de Itaíba, nas demais
 hipóteses legais.
 
 II - objeto de outros meios alternativos ou adequados de solução de
-conﬂitos previstos na legislação.
+conflitos previstos na legislação.
 
 Art. 469. A transação somente será celebrada se constatada a prévia
 existência de inscrição em dívida ativa, de ação judicial, de embargos
-à execução ﬁscal ou de reclamação ou recurso administrativo
-pendentes de julgamento deﬁnitivo, relativamente à tese objeto da
+à execução fiscal ou de reclamação ou recurso administrativo
+pendentes de julgamento definitivo, relativamente à tese objeto da
 transação, se for a hipótese.
 
 Art. 473. Caso não se atinja a autocomposição, as informações, os
 dados e as eventuais propostas trazidas pelas partes terão caráter
-conﬁdencial e não serão oponíveis de uma parte em relação à outra.
+confidencial e não serão oponíveis de uma parte em relação à outra.
 
 Art. 470. Atendidas as condições estabelecidas no edital, o sujeito
 passivo da obrigação tributária poderá solicitar sua adesão à transação,
@@ -6850,7 +6850,7 @@ Municipal de Finanças e do Procurador Geral do Município, no
 âmbito das respectivas competências.
 
 Parágrafo único. o disposto no caput não se aplica aos casos em que
-a lei determine a formalização de representação ﬁscal para ﬁns penais
+a lei determine a formalização de representação fiscal para fins penais
 ou em que a documentação seja objeto de declaração ou apresentação
 obrigatória.
 Art. 474. Caberá ao Procurador-Geral do Município e ao Secretário
@@ -6862,7 +6862,7 @@ I - requerer a extinção de eventual processo judicial com resolução de
 mérito, em razão da renúncia ao direito objeto de lide;
 II - sujeitar-se, em relação aos fatos geradores futuros ou não
 consumados, ao entendimento dado pela administração tributária à
-questão em litígio, ressalvada a cessação de eﬁcácia prospectiva da
+questão em litígio, ressalvada a cessação de eficácia prospectiva da
 transação decorrente:
 
 CAPÍTULO XI

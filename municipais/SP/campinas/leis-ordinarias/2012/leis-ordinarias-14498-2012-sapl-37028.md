@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37028"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37028/37028_texto_integral.pdf"
 sha256_fonte: "369aef46e1d5a318bf65e48c6e7d48c50759d4bc4b8d1d5c9eb550f83b8af578"
-sha256_texto: "b1fceb3af37fdd12969426c1e10f384f5baadbc78f206a5e8502884de70f8f19"
+sha256_texto: "a0355ad494c741d1ebb5407179428dcf49ecd3761972808e15599a0044ba33df"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.498 DE 21 DE NOVEMBRO DE 2012 INSTITUI COMO PARTE INTEGRANTE DA ATIVI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituído como parte integrante da atividade curricular nas escolas da rede municipal, o ensino de Formação Política, cujo conteúdo e metodologia serão deﬁnidos pela Secretaria Municipal de Educação.
+**Art. 1º** Fica instituído como parte integrante da atividade curricular nas escolas da rede municipal, o ensino de Formação Política, cujo conteúdo e metodologia serão definidos pela Secretaria Municipal de Educação.
 
 **Parágrafo único** O ensino de Formação Política será ministrado apenas aos alunos a partir da 5ª série.
 

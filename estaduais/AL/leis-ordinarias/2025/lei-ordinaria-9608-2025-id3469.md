@@ -21,7 +21,7 @@ DISPÕE SOBRE A CONCESSÃO DO TÍTULO DE UTILIDADE PÚBLICA ESTADUAL PARA O TEMP
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica considerado de Utilidade Pública Estadual o TEMPLO DA NOVA ALIANÇA COM DEUS – MINISTÉRIO CASA DE ABRAHÃO, entidade de direito privado, sem fi ns lucrativos, fundada em 13 de setembro de 2013, inscrito no Cadastro Nacional da Pessoa Jurídica – C =NPJ sob o nº 19.304.309/0001-01, com sede na Rua Lindolfo Collor, nº 16, Quadra 4, CEP 57.073-417, bairro Cidade Universitária – Village Campestre II, no município de Maceió, Alagoas.
+**Art. 1º** Fica considerado de Utilidade Pública Estadual o TEMPLO DA NOVA ALIANÇA COM DEUS – MINISTÉRIO CASA DE ABRAHÃO, entidade de direito privado, sem fins lucrativos, fundada em 13 de setembro de 2013, inscrito no Cadastro Nacional da Pessoa Jurídica – C =NPJ sob o nº 19.304.309/0001-01, com sede na Rua Lindolfo Collor, nº 16, Quadra 4, CEP 57.073-417, bairro Cidade Universitária – Village Campestre II, no município de Maceió, Alagoas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

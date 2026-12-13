@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.051, de 09 de março de 2010
 
-Certifi co . pa ra os devidoS fim:i , 4 . . 1<..: este:. l EI foi publicada no DOE. neste Data
+Certifico . pa ra os devidoS fim:i , 4 . . 1<..: este:. l EI foi publicada no DOE. neste Data
 
 ru:; ~ií~ b"q r Gerênc1a Executiva de Registro de Atc.s e Litp+,laçao da Casa Civil clQ 9ºVe:rnec1 C"
 

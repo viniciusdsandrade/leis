@@ -73,7 +73,7 @@ III - as ações de manutenção dos Órgãos da administração pública estadu
 
 **Art. 90** - Os valores da proposta orça mentária deverão ser corrigidos pela inflação medida pelo ín dice Geral de Preços de Mercado - IGPM, verificado no período de julho a dezembro de 1995, após a sanção da Lei Orçamentá ria.
 
-**Parágrafo único** - Durante o exercício fi nanceiro de 1996, o orçamento-programa anual será corrigido no início de cada trimestre pela expectativa da inflação medi da pelo Indice Geral de Preços de Mercado (IGPM) ou por outro que venha substituí-lo.
+**Parágrafo único** - Durante o exercício financeiro de 1996, o orçamento-programa anual será corrigido no início de cada trimestre pela expectativa da inflação medi da pelo Indice Geral de Preços de Mercado (IGPM) ou por outro que venha substituí-lo.
 
 **Art. 10** - O Orçamento Fiscal compreende rá:
 
@@ -203,7 +203,7 @@ $ 29 - As contemplações de créditos fu turos observarão os incrementos exper
 
 #### CAPÍTULO VI Da Política de Aplicação das Agências Financeiras Oficiais de Fomento
 
-**Art. 36** - As agências financeiras ofi ciais de fomento, na concessão de financiamentos, observarão as seguintes politicas:
+**Art. 36** - As agências financeiras oficiais de fomento, na concessão de financiamentos, observarão as seguintes politicas:
 
 I - redução das desigualdades regionais;
 

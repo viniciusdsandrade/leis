@@ -39,6 +39,6 @@ VI - Redução das avidades de pesquisa da Diretoria de Pesquisa Cienfica àquel
 
 **Art. 4º** O arboreto permanecerá aberto aos visitantes, e a direção do JBRJ seguirá monitorando diariamente as condições de visitação durante o período.
 
-**Art. 5º** As decisões dispostas na presente Portaria produzem efeitos a parr de 16/03/2020, pelo período de 15 dias. Parágrafo único. Após decorrido o prazo mencionado no caput, a direção do JBRJ procederá nova análise da conjuntura local e nacional em relação ao COVID-19, a ﬁm de avaliar a pernência da prorrogação dos efeitos das decisões da presente Portaria. Art. 6º Esta Portaria entra em vigor na data de sua publicação.
+**Art. 5º** As decisões dispostas na presente Portaria produzem efeitos a parr de 16/03/2020, pelo período de 15 dias. Parágrafo único. Após decorrido o prazo mencionado no caput, a direção do JBRJ procederá nova análise da conjuntura local e nacional em relação ao COVID-19, a fim de avaliar a pernência da prorrogação dos efeitos das decisões da presente Portaria. Art. 6º Esta Portaria entra em vigor na data de sua publicação.
 
 ANA LÚCIA DE SOUZA SANTORO

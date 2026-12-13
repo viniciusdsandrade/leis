@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ARL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36760"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36760/36760_texto_integral.pdf"
 sha256_fonte: "c3a30768a73d6762d1e04a89dc594477127fe492ccb689d1b695dac13232cc3d"
-sha256_texto: "2657153098bf27a90b589d88a0af357ab1aaf083e1f9b93c8f8fb61f1c76084d"
+sha256_texto: "b534fe2b922ab634324e4a5064c82a0bb09ac4c8f4cdc9283abde1186976b811"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,9 +25,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica instituído o “Dia Municipal de Mobilização Pró-Saúde da População Negra”, a ser comemorado anualmente, no dia 27 de outubro.
 
-**Art. 2º** A data instituída pela presente Lei passará a constar do calendário oﬁcial do Município de Campinas.
+**Art. 2º** A data instituída pela presente Lei passará a constar do calendário oficial do Município de Campinas.
 
-**Art. 3º** No “Dia Municipal de Mobilização Pró-Saúde da População Negra” o Poder Público Municipal desenvolverá atividades culturais, sociais, políticas e educativas, voltadas à conscientização e reﬂexão da saúde da população negra.
+**Art. 3º** No “Dia Municipal de Mobilização Pró-Saúde da População Negra” o Poder Público Municipal desenvolverá atividades culturais, sociais, políticas e educativas, voltadas à conscientização e reflexão da saúde da população negra.
 
 **Art. 4º** O Município de Campinas poderá realizar convênios, parcerias, termos de cooperação com empresas, entidades civis e órgãos não governamentais para viabilizar o “Dia Municipal de Mobilização Pró-Saúde da População Negra”.
 

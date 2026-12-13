@@ -21,7 +21,7 @@ LEI N. 975, de 2 de dezembro de 1953 Dispõe sôbre a cobranca do im- posto de e
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativa decreta e eu sanciono a Se - guinto Lei:
 
-**Art. 18** - A cobranca do Imposto de exportação ras sa a ser feita de acôrdo com o valor oficial das mercadorias, fi xado mediante pauta organizada pola Secretaria das Finanças, pa ra vigorar por ura quinzena.
+**Art. 18** - A cobranca do Imposto de exportação ras sa a ser feita de acôrdo com o valor oficial das mercadorias, fixado mediante pauta organizada pola Secretaria das Finanças, pa ra vigorar por ura quinzena.
 
 **Art. 28** - A comissão de fixação da pauta será con posta de um represontente da Associação Comercial de João Pessoa, do Diretor da Recebedoria e do Diretor Geral do Departamento da Fazenda, sob a presidência do Secretário das Finanças.
 

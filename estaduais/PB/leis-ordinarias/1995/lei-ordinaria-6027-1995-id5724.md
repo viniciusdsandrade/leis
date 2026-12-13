@@ -23,7 +23,7 @@ O GOV ERN ADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decre
 
 Art. lQ - Fica m reaj usta dos em 11,87 % (onz e inte iros e oite nta e sete cent ésim os por cent o) os venc imen tos e grat ifica ções dos serv idor es efet ivos e com issio nado s da Dire tori a Exec utiv a Gera l do Trib unal de Con tas, a part ir do mês de setem bro.
 
-lQ - A dife renç a havi da no mês de julh o, em § razã o da apli caçã o da Unid ade Real de Valo r (URV ), a part ir do mês de agos to fi ca man tida nas remu nera ções como parc ela a ser comp ensa da post erio r- ment e a crit ério do Gove rnad or do Esta dq.
+lQ - A dife renç a havi da no mês de julh o, em § razã o da apli caçã o da Unid ade Real de Valo r (URV ), a part ir do mês de agos to fica man tida nas remu nera ções como parc ela a ser comp ensa da post erio r- ment e a crit ério do Gove rnad or do Esta dq.
 
 Art. 2Q - Este ndem -se os efei tos dest a lei aos prov en- tos da apos enta dori a e as pens ões.
 

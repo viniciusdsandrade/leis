@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR TADEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/36689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36689/36689_texto_integral.pdf"
 sha256_fonte: "c477c8c8ae1443546bacff9980a83ec2018bce807191158eb2dd1dff4274b5d6"
-sha256_texto: "956380aeb05b19c2f0e50e8ec4027e8d39553e5eecac507825380bb14f2c7e6a"
+sha256_texto: "78b3b2adcb4ba4056b9f89e8d01a7d93a7f466cdc37f799dbcb27eb95acdd4ad"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI N.º 14.332 DE 17 DE JULHO DE 2012 DISPÕE SOBRE A CONTRATAÇÃO DESTINADA A
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os órgãos e entidades da administração direta, das autarquias, inclusive as de regime especial, das fundações instituídas ou mantidas pelo Poder Público Municipal e das empresas em cujo capital o Município tenha participação majoritária, bem como as entidades direta ou indiretamente por ele controladas, quando da realização de contratação destinada à locação de veículos, deverão exigir o prévio e especíﬁco registro destes no Município de Campinas perante o Departamento Estadual de Trânsito - DETRAN/SP.
+**Art. 1º** Os órgãos e entidades da administração direta, das autarquias, inclusive as de regime especial, das fundações instituídas ou mantidas pelo Poder Público Municipal e das empresas em cujo capital o Município tenha participação majoritária, bem como as entidades direta ou indiretamente por ele controladas, quando da realização de contratação destinada à locação de veículos, deverão exigir o prévio e específico registro destes no Município de Campinas perante o Departamento Estadual de Trânsito - DETRAN/SP.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -97,7 +97,7 @@ V - a pertinência do projeto de parceria público- privada com os objetivos ger
 
 VI - a apresentação de estudo técnico de viabilidade do projeto, mediante demonstração das metas e resultados a serem atingidos e os respectivos prazos de execução, bem como os critérios objetivos de avaliação de desempenho a serem utilizados;
 
-VII - a demonstração da origem dos recursos públicos e privados para seu custeio, inclusive os recursos destinados à garantia a ser oferecida ao parceiro privado; VIII a elaboração de estimativa do impacto orçamentário-fi nancei ro;
+VII - a demonstração da origem dos recursos públicos e privados para seu custeio, inclusive os recursos destinados à garantia a ser oferecida ao parceiro privado; VIII a elaboração de estimativa do impacto orçamentário-financei ro;
 
 IX - a comprovação de compatibilidade com a lei
 
@@ -173,7 +173,7 @@ Ar!. 7° No uso das suas competências, o CGPB poderá contratar, mediante o dev
 
 concomitantes, em até 60 (sessenta) dias, pelas Secretarias indicadas nos parágrafos seguintes e pela Procuradoria Geral do Estado, mediante o encaminhamento, por ato do titular do órgão ou entidade interessada, de cópias do processo administrativo in staurado, instruído com o estudo técnico que demonstre a viabilidade do projeto, a proposta de edital de licitação e O respectivo contrato, após a realização de consulta pública.
 
-§ I" Compete à Secretaria de Estado das Finanças, com auxilio da Gerência do Programa de Reestruturação e Ajustamento Fiscal do Estado, emitir parecer acerca da capacidade de pagamento, da viabilidade da concessão de garantia pelo Estado ou pelo FGP, dos riscos para o Tesouro Estadual, da inclusão do projeto na estratégia fi scal do Estado e do cumprimento dos limites fixados em lei.
+§ I" Compete à Secretaria de Estado das Finanças, com auxilio da Gerência do Programa de Reestruturação e Ajustamento Fiscal do Estado, emitir parecer acerca da capacidade de pagamento, da viabilidade da concessão de garantia pelo Estado ou pelo FGP, dos riscos para o Tesouro Estadual, da inclusão do projeto na estratégia fiscal do Estado e do cumprimento dos limites fixados em lei.
 
 § 2" Compete à Secretaria de Estado do Planejamento e Gestão emitir parecer acerca da atratividade de financiamento do projeto e da sua necessidade, iriipúi--:.Jr;çj:a c ; ...I1'..:Jt-, ....vl75i~"\..-"l<iri\.J.iJ I,) iIi\~~~~" s\)\,:-r.i} ocr estratégico para o desenvolvimento do Estado, bem corno sobre o mérito do projeto e sua compatibilidade com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.
 
@@ -205,7 +205,7 @@ Ar!. 11. A licitação que precederá a respectiva contratação, a Contrataçã
 
 a) a conveniência e a oportunidade da contratação, mediante identificação das razões que justifiqucm a opção pela forma de parceria público-privada;
 
-b) que as despesas criadas ou aumentadas não afetarão as metas de resultados fi scais previstas no Anexo referido no § I ° do art. 4° da Lei Complementar nO 101 , de 4 de maio de 2000, devendo seus efeitos fin anceiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa; e
+b) que as despesas criadas ou aumentadas não afetarão as metas de resultados fiscais previstas no Anexo referido no § I ° do art. 4° da Lei Complementar nO 101 , de 4 de maio de 2000, devendo seus efeitos fin anceiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa; e
 
 c) quando [OI' o caso, a observância dos limites e condições decorrentes da aplicação dos arts. 29, 30 e 32 da Lei Complementar nO101 , de 4 de maio de 2000;
 
@@ -327,7 +327,7 @@ Lei .
 
 § 6' Deverá a instituição linanceira remeter à Secretaria de Estado das Finanças, à Contro lado ria Geral do Estado, ao Tribunal de Contas do Estado e à Assemb léia Legi slativa do Estado da Paraiba, com periodicidade semestral, relatórios gerenciais das ações, evolução patrimonial , demonstrações contábeis, rentabilidade e liquidez do FGP-PB e demais fato s rele vantes, sem prejuízo de parecer de auditores independentes, conforme definido em regulamento.
 
-**§ 7°** Os demon strativos financeiros e os critérios para a prestação de contas do Fundo observarão as normas gerais sobre contabilidade pública e fi scalização financeira e orçamentária, conforme O di sposto na Lei Federal n' 4.320, de 17 de março de 1964, as normas estabelecidas pelo Tribunal de Contas do Estado e a legislação aplicável.
+**§ 7°** Os demon strativos financeiros e os critérios para a prestação de contas do Fundo observarão as normas gerais sobre contabilidade pública e fiscalização financeira e orçamentária, conforme O di sposto na Lei Federal n' 4.320, de 17 de março de 1964, as normas estabelecidas pelo Tribunal de Contas do Estado e a legislação aplicável.
 
 § 8' O FGP-PB não pagará rendimentos a seus cotistas.
 

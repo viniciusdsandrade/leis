@@ -47,9 +47,9 @@ Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da R
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17345646&infra\_s… 1/2
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:17, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:17, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015506597 e o código CRC 3A46CD7D.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015506597 e o código CRC 3A46CD7D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.514615/2020-21 SEI nº 0015506597
 

@@ -305,13 +305,13 @@ III - promover a defesa da saúde coletiva ou a assistência médico-social ou e
 
 **Art. 44** - Todo estabelecimento de ensino que re- ceber subvenção ou auxílio do Estado acima de 10 (dez) salários- mínimos regionais fica obrigado a conceder, matrículas gratuitas, em número a critério do Poder Executivo.
 
-**Art. 45** - A cobertura parcial ou total dos "defi cits" de manutenção das emprêsas públicas, de natureza autárquica ou não, e das sociedades de economia mista, quando cabível na foI ma da lei, far-se-á mediante subvenções econômicas expressamente incluídas nas despesas correntes do Orçamento do Estado.
+**Art. 45** - A cobertura parcial ou total dos "deficits" de manutenção das emprêsas públicas, de natureza autárquica ou não, e das sociedades de economia mista, quando cabível na foI ma da lei, far-se-á mediante subvenções econômicas expressamente incluídas nas despesas correntes do Orçamento do Estado.
 
 **Parágrafo único** - Consideram-se, igualmente, co- mo subvenções econômicas:
 
 a) as dotações destinadas a cobrir a diferença entre os preços de mercado e os de revenda, pe lo Govêrno, de gêneros alimentícios ou outros materiais;
 
-b) as dotações destinadas ao pagamento de bonifi cações a produtores de determinados gêneros ou materiais.
+b) as dotações destinadas ao pagamento de bonificações a produtores de determinados gêneros ou materiais.
 
 ##### Seção IV Dos Investimentos
 
@@ -435,7 +435,7 @@ b) da mora de 1% (um por cento) ao mês;
 
 c) da responsabilidade disciplinar, apurado na forma da lei.
 
-**§ 2°** - Sem prejuízo das medidas cabíveis na res- pectiva alçada administrativa, os Chefes e dirigentes imediat o s dos servidores que infringirem o disposto nos artigos 63 e 64 fi cam obrigados a comunicar a falta ao Tribunal de Contas, no pra- zo de 5 (cinco) dias da data fixada para a reposição, incorrendo, no caso de inobservância, nas multas e penalidades estipuladas no paragrafo anterior.
+**§ 2°** - Sem prejuízo das medidas cabíveis na res- pectiva alçada administrativa, os Chefes e dirigentes imediat o s dos servidores que infringirem o disposto nos artigos 63 e 64 ficam obrigados a comunicar a falta ao Tribunal de Contas, no pra- zo de 5 (cinco) dias da data fixada para a reposição, incorrendo, no caso de inobservância, nas multas e penalidades estipuladas no paragrafo anterior.
 
 **§ 3º** - Para os efeitos dêste artigo, não será aceita justificativa para o extravio das receitas e dos saldos não recolhidos dentro dos prazos estabelecidos.
 
@@ -839,7 +839,7 @@ III - oriundos de quantitativos não reembolsáveis , fornecidos pela União par
 
 IV - realizados à conta de créditos próprios desti- nodos a financiámentos de orden social ou economica.
 
-**Art. 120** - Os bens e valores rão amoedados pertencentes a terceiros e rocolhidos as repartições do Estado, serão vendidos en hasta público, decorridos 5 (cinco) anos do seu recebimento, devendo as importâncias respectivas ser levadas à conta de depósitos e credi tados sos respectivos possuidores, rosalvada disposição especial fi xando prazo menor
+**Art. 120** - Os bens e valores rão amoedados pertencentes a terceiros e rocolhidos as repartições do Estado, serão vendidos en hasta público, decorridos 5 (cinco) anos do seu recebimento, devendo as importâncias respectivas ser levadas à conta de depósitos e credi tados sos respectivos possuidores, rosalvada disposição especial fixando prazo menor
 
 **§ 10** - Não se incluem neste dispositivo os valores em caução nen os recolhidos en virtude de orden judicial.
 
@@ -1673,7 +1673,7 @@ II - dar parecer prévio sôbre as contas anuais das entidades, a serem remetida
 
 I - os planos de obras e serviços, em geral, das ati vidades específicas, deverão enquadrar-se dentro dos limites compatí- veis com a respectiva capacidade financeira e dentro de escalas d e prioridade, integrando-se orgânicamente nos programas financeiros do Estado;
 
-II - os orçamentos anuais terão suas propostas aprova das em assembléia geral, a realizar-se até o fim do mês de novembro do exercício anterior ao considerado, e serão publicados no órgão ofi cial do Estado;
+II - os orçamentos anuais terão suas propostas aprova das em assembléia geral, a realizar-se até o fim do mês de novembro do exercício anterior ao considerado, e serão publicados no órgão oficial do Estado;
 
 III - a política de pessoal das sociedades de economia mista será fixada pelas respectivas Diretorias, de acôrdo com as nor- mas estipuladas por ato do Poder Executivo.
 
@@ -1755,7 +1755,7 @@ lei estadual e mantidas total ou parcialmente pelo Estado, os contrô- les serã
 
 **§ 12** - Na hipótese de alcance, sera responsável solidàriamente, até o limite da fiança regulamentar, a autorida- de que houver permitido o exercício de responsável independente- mente de fiança, salvo o caso de substituição automática, previs ta em lei ou regulamento.
 
-**§ 2º** - A aceitação da fiança não dependerá de julgamento do Tribunal de Contas, cabendo, a éste, porém, verifi car se a mesma foi prestada por todos os responsáveis por bens do Estado.
+**§ 2º** - A aceitação da fiança não dependerá de julgamento do Tribunal de Contas, cabendo, a éste, porém, verificar se a mesma foi prestada por todos os responsáveis por bens do Estado.
 
 **Art. 267** - As repartições são obrigadas a reme- ter à Secretaria do Tribunal de Contas, até o dia 30 de abril de cada ano, a relação de seus servidores encarregados de pagamen - tos.
 

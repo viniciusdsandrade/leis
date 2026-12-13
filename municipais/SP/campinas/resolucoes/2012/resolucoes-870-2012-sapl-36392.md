@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES FRA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36392"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36392/36392_texto_integral.pdf"
 sha256_fonte: "bbcee3fb56651d6cbcd4977924bc6b3d60a80f75fab7e1a0f3ec17db6d33eab5"
-sha256_texto: "295678c5eb1f25bb11fe9cb5fad06c4df759a22cf397f90e9eede51a3c61d1b1"
+sha256_texto: "ab03a9957b85b2adfdf4750de8a4d9ef64027a3ec12ed5ebe30b029ac70f2802"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ XXXII - medalha “Guilherme de Almeida” “.
 
 **Art. 2º** - Fica acrescido o artigo 15R na Resolução 717, de 16 de dezembro de 1999, com a seguinte redação: “ Art. 15R - A medalha “Guilherme de Almeida” será outorgada aos participantes da Revolução de 09 de julho de 1932, como militares ou civis, tanto na linha de frente como na retaguarda ou por terem prestado relevantes serviços de assistência.
 
-**§ 1º.** - A medalha “Guilherme de Almeida” será entregue aos agraciados e agraciadas em reunião solene especialmente convocada para este fi m, preferencialmente no dia 09 de julho, em comemoração a Revolução de 09 de julho de 1932 – Revolução Constitucionalista.
+**§ 1º.** - A medalha “Guilherme de Almeida” será entregue aos agraciados e agraciadas em reunião solene especialmente convocada para este fim, preferencialmente no dia 09 de julho, em comemoração a Revolução de 09 de julho de 1932 – Revolução Constitucionalista.
 
 **§ 2º.** - As indicações dos nomes para o recebimento da medalha poderão ser feitas por vereador(es) ou por entidades representantes da sociedade civil acompanhadas de documentos hábeis de participação no Movimento Constitucionalista.
 

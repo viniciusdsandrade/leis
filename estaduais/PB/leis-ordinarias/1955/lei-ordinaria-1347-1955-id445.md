@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA LEl N1.347, de 19 de novembro de 19 55 Concede auxilio para 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Iei:
 
-**Art. 10** - É concedido, à Faculdade de Medici- na da Paraíba, um auxilio de trezentos mil cruzeiros ($ ....... 300.000,00), destinado ao prosseguimento da construção do edifi cio de seu Instituto de Puericultura.
+**Art. 10** - É concedido, à Faculdade de Medici- na da Paraíba, um auxilio de trezentos mil cruzeiros ($ ....... 300.000,00), destinado ao prosseguimento da construção do edificio de seu Instituto de Puericultura.
 
 **Art. 22** - Para atender ao auxíl1o concedido nesta Le1, fica o Poder Executivo autorizado a abrir um crédito especial correspondente.
 

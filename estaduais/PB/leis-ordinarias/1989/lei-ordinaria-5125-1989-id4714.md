@@ -117,7 +117,7 @@ Parãgrafo único - A responsabilidade referi- da neste artigo exclui a do suced
 
 **Art. 12** - São obrigações do contribuinte ou responsável:
 
-I - pagar o imposto devido no prazo fi xado no regulamento;
+I - pagar o imposto devido no prazo fixado no regulamento;
 
 II - facilitar a açao fiscal, franquea~ dcà fiscalização, seus estabelecimentos, livros fiscais, documentos ou papéis necessários ao desempenho funcional da autoridade adminis trativa fiscal;
 

@@ -36,7 +36,7 @@ c) Até 31 de dezembro de 1999, para pelo menos 75% do total das vendas anuais p
 
 d) Até 31 de dezembro de 2000, para todos os agrupamentos de motores com vendas previstas até 31 de dezembro de 2002.
 
-**Art. 2o** Os fabricantes de veículos automotores leves de passageiros96, equipados com motor do ciclo Otto, nacionais ou produzidos nos países do MERCOSUL, devem aplicar os fatores de deterioração obtidos conforme o projeto de norma ABNT 5:17.01-007 ou norma sucedânea, às emissões dos veículos cujo agrupamento de motores, classificados conforme este mesmo projeto de norma, tenham previsão de vendas anuais maiores do que 15.000 unidades, nas homologações efetuadas para o atendimento de limites con- forme o seguinte cronograma: 96 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538
+**Art. 2o** Os fabricantes de veículos automotores leves de passageiros96, equipados com motor do ciclo Otto, nacionais ou produzidos nos países do MERCOSUL, devem aplicar os fatores de deterioração obtidos conforme o projeto de norma ABNT 5:17.01-007 ou norma sucedânea, às emissões dos veículos cujo agrupamento de motores, classificados conforme este mesmo projeto de norma, tenham previsão de vendas anuais maiores do que 15.000 unidades, nas homologações efetuadas para o atendimento de limites con- forme o seguinte cronograma: 96 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538
 
 a) A partir de 1° de janeiro de 1999, para pelo menos 25% do total das vendas anuais previstas até 31 de dezembro de 1999;
 
@@ -70,7 +70,7 @@ c) Até 1° de janeiro de 2002, para a totalidade das vendas anuais previstas.
 
 § 4o A partir de 1° de janeiro de 2002, os fatores de deterioração devem ser: 20% para monóxido de carbono (CO); 20% para hidrocarbonetos (HC); 10% para óxidos de nitro- gênio (NOx); 10% para aldeídos totais (CHO); 10% para emissão evaporativa.
 
-§ 5o Os agrupamentos de motores que apresentarem um aumento na previsão do volu- 97 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538
+§ 5o Os agrupamentos de motores que apresentarem um aumento na previsão do volu- 97 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538
 
 me de vendas, no momento da revalidação da CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, deverão respeitar o prazo estabelecido no art. 2o da Resolução CONAMA nº 14, de 1995, para a obtenção dos fatores de deterioração conforme a Norma NBR-14008. (parágrafo acrescentado pela Resolução nº 315/02)
 
@@ -90,7 +90,7 @@ me de vendas, no momento da revalidação da CAC/LCVM para o ano seguinte, super
 
 **Art. 9o** A partir de 1° de janeiro de 1998, os importadores de veículos automotores leves de passageiros e leves comerciais, equipados com motor do ciclo Otto, devem aplicar
 
-98 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538 99 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538
+98 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538 99 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538
 
 os fatores de deterioração obtidos conforme o projeto de norma ABNT 5:17.01-007 ou norma sucedânea, às emissões dos veículos cujos agrupamentos de motores, classifi- cados conforme este mesmo projeto de norma ou norma sucedânea, tenham previsão de vendas anuais maiores do que 15.000 unidades, nas homologações efetuadas para o atendimento de limites.
 

@@ -99,9 +99,9 @@ Defensor Público de 3ª Entrância Defensor Público de Nível 3 https://sei.si
 
 Defensor Público de Entrância Especial Defensor Público de Nível 4
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3982458 e o código CRC E8FEB6BA.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3982458 e o código CRC E8FEB6BA.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.457315/2018-12 SEI nº 3982458
 

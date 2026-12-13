@@ -27,7 +27,7 @@ Parágrafo Único - Para os efeitos desta lei, consi- deram-se como casas de div
 
 **Art. 3º** - Caberá ao Governo do Estado de Alagoas, através dos Órgãos responsáveis pela Cultura, Esporte e Lazer, De- fesa do Consumidor e do Ministério Público do Estado, a fiscaliza ção do cumprimento desta Lei.
 
-**Art. 4º** - Os estabelecimentos que não proporciona- rem os benefícios assegurados nesta Lei aos maiores de 65 anos, fi carão sujeitos a multa de 300 (trezentas) UPFAL e, em caso de rein- cidência, além da multa prevista neste artigo, sofrerão sanção ad ministrativa de suspensão do Alvará de funcionamento do Estabele- cimento.
+**Art. 4º** - Os estabelecimentos que não proporciona- rem os benefícios assegurados nesta Lei aos maiores de 65 anos, ficarão sujeitos a multa de 300 (trezentas) UPFAL e, em caso de rein- cidência, além da multa prevista neste artigo, sofrerão sanção ad ministrativa de suspensão do Alvará de funcionamento do Estabele- cimento.
 
 **Art. 50** - Esta Lei entrará em vigor na data de sua PALÁCIO TAVARES BASTOS Praca D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas
 

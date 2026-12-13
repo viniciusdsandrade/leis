@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICACAO NO DOM DE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/39441"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39441/39441_texto_integral.pdf"
 sha256_fonte: "6a03ebe076c2bc07c311fb61126bb8ad9afb82773a24c244c0bd53bf40ece7b2"
-sha256_texto: "90e30130150044c37350679affdd18db4dbc95cbba854f08b9a10427127788e3"
+sha256_texto: "420f4b419fdd2460fa8d07720cf915f880707204bf7aa5271c0af544cde3153b"
 baixado_em: "2026-10-21"
 ---
 
@@ -175,7 +175,7 @@ ESTRATÉGIAS:
 
 1.3 - Promover em parceria com o Conselho Municipal de Educação a busca ativa de escolas privadas de educação infantil não autorizadas, informando a obrigatoriedade da oficialização da escola através da autorização para funcionamento garantindo o atendimento das crianças de 0 (zero) a 5 (cinco) anos em estabelecimentos que atendam a parâmetros nacionais de qualidade e em consonância com as Diretrizes Curriculares Nacionais para a Educação Infantil;
 
-1.4 - Promover, no primeiro ano do PME, em parceria com o Conselho Municipal de Educação, Fórum Municipal de Educação e outros setores relacionados, campanhas de informação e conscientização dos pais e responsáveis sobre o direito da criança e das famílias à educação de qualidade e a importância de matricular seus fi lhos em escolas autorizadas pelo poder público municipal;
+1.4 - Promover, no primeiro ano do PME, em parceria com o Conselho Municipal de Educação, Fórum Municipal de Educação e outros setores relacionados, campanhas de informação e conscientização dos pais e responsáveis sobre o direito da criança e das famílias à educação de qualidade e a importância de matricular seus filhos em escolas autorizadas pelo poder público municipal;
 
 1.5 - Garantir que todas as unidades de Educação Infantil do município mantenham o cadastro permanente de crianças, conforme estabelece a Lei Municipal 11600/2003, como forma de atualizar a demanda permanente e planejar a oferta de vagas na rede pública;
 
@@ -237,7 +237,7 @@ ESTRATÉGIAS:
 
 2.8 - Promover a relação das escolas com instituições e movimentos culturais e ambientais, a fim de garantir a oferta regular de atividades culturais e socioambientais para a livre fruição dos (as) alunos (as) dentro e fora dos espaços escolares, instituições públicas e movimentos culturais locais populares;
 
-2.9 - Aprimorar e/ou criar mecanismos estáveis e contínuos para a participação dos pais ou responsáveis no acompanhamento das atividades escolares diárias dos (as) fi lhos (as) por meio do estreitamento das relações entre as escolas e as famílias;
+2.9 - Aprimorar e/ou criar mecanismos estáveis e contínuos para a participação dos pais ou responsáveis no acompanhamento das atividades escolares diárias dos (as) filhos (as) por meio do estreitamento das relações entre as escolas e as famílias;
 
 2.10 - Estabelecer, até o segundo ano de vigência do PME, normas, procedimentos e prazos para levantamento da demanda, no município, da população não atendida (urbana, imigratória, rural, do campo e grupos indígenas, quilombolas e ciganos) no Ensino Fundamental, em especial nos anos iniciais, como forma de planejar a oferta e verificar o atendimento da demanda;
 
@@ -255,7 +255,7 @@ ESTRATÉGIAS:
 
 a) para o ensino fundamental, anos iniciais: 20/25 estudantes por turma;
 
-b) para o ensino fundamental, anos fi nais: 25/30 estudantes por turma; 2.17 - Fornecer condições apropriadas de atendimento das crianças e de trabalho para os profissionais das UEs durante as reformas dos prédios escolares;
+b) para o ensino fundamental, anos finais: 25/30 estudantes por turma; 2.17 - Fornecer condições apropriadas de atendimento das crianças e de trabalho para os profissionais das UEs durante as reformas dos prédios escolares;
 
 2.18 - Planejar a construção de escolas evitando-se retirar a criança de sua comunidade para estudar em outra, reduzindo, gradativamente o percentual de alunos (as) que utilizem o transporte escolar por morarem a mais de 2 quilômetros da escola que estudam;
 

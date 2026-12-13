@@ -323,7 +323,7 @@ I - O montante do impôsto pago na aquisição de mercado - rias para emprêgo n
 
 II - Importância não superior a 20% da devida, a título de imposto pago nas mercadorias entradas em seu estabelecimento.
 
-**Art. 36** - O regulamento estabelecerá o morento da recolhi- mento do impôsto ę as demais obrigações do produtor, considerando as diversas modalidades de operações, a interveniência das cooperativas e instituições ofi ciais e o disposto nos $$ 19 e 20 do art. 13.
+**Art. 36** - O regulamento estabelecerá o morento da recolhi- mento do impôsto ę as demais obrigações do produtor, considerando as diversas modalidades de operações, a interveniência das cooperativas e instituições oficiais e o disposto nos $$ 19 e 20 do art. 13.
 
 #### CAPÍTULO X Disposições Especiais sôbre o Comércio Ambulante
 
@@ -513,7 +513,7 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 **§ 30** - Os produtos falsificados, adulterados ou deteriora dos serão inutilizados logo que a decisão do processo tiver passado em julga do .
 
-**Art. 67** - Quando a mercadoria apreendida fôr de fácil de terioração, a repartição convidará o interessado a retirá-la, no prazo que fi xar, observado o disposto no artigo anterior, sob penta de parda da mesma.
+**Art. 67** - Quando a mercadoria apreendida fôr de fácil de terioração, a repartição convidará o interessado a retirá-la, no prazo que fixar, observado o disposto no artigo anterior, sob penta de parda da mesma.
 
 **Parágrafo único** - Desatendida a intimação será a mercado- ria imediatamente arrolada para leilão, procedendo-se, posteriormente, ao pre- para e julgamento do processo, que tera andamento preferencial, e conservando -se em depósito as importâncias arrecadadas, até final decisão.
 

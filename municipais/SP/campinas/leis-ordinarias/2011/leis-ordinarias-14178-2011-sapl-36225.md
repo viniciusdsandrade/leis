@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REMISSIVAS: PEDE REGULA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36225"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36225/36225_texto_integral.pdf"
 sha256_fonte: "21b824cae6f694732973b294dc417a027b01c8b2efbaaf5705aed217e31d07c1"
-sha256_texto: "1eed027ff21fc3ae7e3e0ce55b30818fd9e17bf7d93cfa519319c15e8aa59c58"
+sha256_texto: "5e3c849e4a8c8c26a11c5dcc4d2039c5f0e3f47c3e53b37d672a6ebe2d2045ec"
 baixado_em: "2026-10-21"
 ---
 
@@ -59,15 +59,15 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 2º** - O Poder Público Municipal incentivará a atividade teatral, cultural e artística em geral, através das seguintes formas:
 
-I - disponibilização de espaços apropriados e equipamentos para a montagem e apresentação periódica de peças teatrais proﬁssionais;
+I - disponibilização de espaços apropriados e equipamentos para a montagem e apresentação periódica de peças teatrais profissionais;
 
-II - divulgação através dos veículos oﬁciais de comunicação;
+II - divulgação através dos veículos oficiais de comunicação;
 
 III - garantia de integridade física de pessoas e coisas relacionadas com o evento;
 
 IV - utilização de teatros e auditórios da rede pública municipal de ensino.
 
-**Art. 3º** - As peças teatrais que tiverem o patrocínio ou apoio por qualquer meio do Município de Campinas ﬁcarão obrigadas como contrapartida a realizar ao menos uma apresentação em auditório de uma das unidades da rede de ensino público municipal. ................................."
+**Art. 3º** - As peças teatrais que tiverem o patrocínio ou apoio por qualquer meio do Município de Campinas ficarão obrigadas como contrapartida a realizar ao menos uma apresentação em auditório de uma das unidades da rede de ensino público municipal. ................................."
 
 Campinas, 13 de março de 2012
 

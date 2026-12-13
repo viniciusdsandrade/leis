@@ -95,7 +95,7 @@ VI - que forem acometidos por febre ou sintomas respiratórios.
 
 **Art. 13.** Os servidores, empregados públicos, estagiários, colaboradores e prestadores de serviços que coabitem com pessoas nas condições elencadas nos incisos I, II, III, IV e VI do artigo 12 , poderão, mediante autodeclaração (Anexo IV) e autorização da chefia imediata, executar suas atividades remotamente, desde que não haja prejuízos às atividades desenvolvidas na Unidade Administrativa, resguardando o quantitativo mínimo de servidores para garantir a manutenção do atendimento presencial e a preservação do funcionamento dos serviços do IPHAN.
 
-**Art. 14.** A cheﬁa imediata é responsável pelo monitoramento do trabalho realizado no regime de trabalho remoto e deverá, ao fim do período:
+**Art. 14.** A chefia imediata é responsável pelo monitoramento do trabalho realizado no regime de trabalho remoto e deverá, ao fim do período:
 
 I - atestar a regular atuação do servidor;
 

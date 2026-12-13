@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 84
 
-LEI N.° 4.617 , de 04 de julho Cria cargos e funções gratifi cadas no Quadro Permanente da Secre taria da Assembléia Legislativa, e dã outras providências.
+LEI N.° 4.617 , de 04 de julho Cria cargos e funções gratificadas no Quadro Permanente da Secre taria da Assembléia Legislativa, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

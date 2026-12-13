@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 19.0.000147730
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42401"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42401/lc_872_com_e_sem_veto.pdf"
 sha256_fonte: "27da6f9c52bb78cedb5beaeae0703abc7687544d2111ebf37793bfbd9af470d8"
-sha256_texto: "2e1a8a66ed7cc45d5b05542bef29e95cce75b668ffd1d574377e14be21bc44fb"
+sha256_texto: "73f93cfff56b46b78a614a25229971f62d0936af3be42580a618336a2b986ca6"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ PROC. Nº 3137/17 PLCL Nº 051/17
 
 LEI COMPLEMENTAR Nº 872, DE 10 DE JANEIRO DE 2020.
 
-Ins tui a Polí ca de Sustentabilidade, Enfrentamento das Mudanças Climá cas e Uso Racional da Energia, cria o Programa de Premiação e Cer ﬁcação em Sustentabilidade Ambiental de Porto Alegre e dá outras providências.
+Ins tui a Polí ca de Sustentabilidade, Enfrentamento das Mudanças Climá cas e Uso Racional da Energia, cria o Programa de Premiação e Cer ficação em Sustentabilidade Ambiental de Porto Alegre e dá outras providências.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal manteve e eu promulgo disposi vos da Lei Complementar nº 872, de 10 de janeiro de 2020, como segue:
 
@@ -29,11 +29,11 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribu
 
 **Art. 8º** As obras, os programas, as ações e os projetos da Administração Pública Municipal, inclusive de construção ou reforma, urbanização e manutenção, deverão observar os obje vos de cumprimento das metas de redução de emissões de GEE e es mar seus respec vos impactos socioambientais, adotando as medidas mi gatórias ou compensatórias cabíveis.
 
-**Art. 9º** O Execu vo Municipal deﬁnirá a metodologia da AAE para estabelecer parâmetros de medição de emissões de GEE, bem como indicadores de redução, podendo adotar:
+**Art. 9º** O Execu vo Municipal definirá a metodologia da AAE para estabelecer parâmetros de medição de emissões de GEE, bem como indicadores de redução, podendo adotar:
 
 I – meta global de redução de emissões no Município de Porto Alegre, com base no inventário das emissões no âmbito municipal; e
 
-II – metas de eﬁciência e redução setorial, com base nas emissões inventariadas para cada setor.
+II – metas de eficiência e redução setorial, com base nas emissões inventariadas para cada setor.
 
 **Parágrafo único.** O Município de Porto Alegre poderá assumir o compromisso voluntário de reduzir as emissões totais no âmbito municipal, proporcionais ao estabelecido no âmbito nacional, rela vos à contribuição do Município no cômputo estadual para as emissões de GEE projetadas até o ano de 2025.
 
@@ -41,7 +41,7 @@ II – metas de eﬁciência e redução setorial, com base nas emissões invent
 
 ........................................................................................................................................................
 
-**§ 1º** A Secretaria Municipal do Meio Ambiente e da Sustentabilidade (Smams) deverá coordenar a deﬁnição de indicadores ambientais que permitam avaliar os resultados desta Lei Complementar e publicar os resultados de seu acompanhamento.
+**§ 1º** A Secretaria Municipal do Meio Ambiente e da Sustentabilidade (Smams) deverá coordenar a definição de indicadores ambientais que permitam avaliar os resultados desta Lei Complementar e publicar os resultados de seu acompanhamento.
 
 **Art. 11.** Todas a vidades ou empreendimentos sujeitos à Licença de Operação da Smams deverão estar cadastrados junto ao Registro Público de Emissões, previsto na Lei Estadual nº 13.594, de 2010.
 
@@ -51,37 +51,37 @@ II – metas de eﬁciência e redução setorial, com base nas emissões invent
 
 .......................................................................................................................................................
 
-IX – os incen vos ﬁscais, ﬁnanceiros e econômicos para es mular ações de mi gação, de adaptação às mudanças do clima e de sustentabilidade; e
+IX – os incen vos fiscais, financeiros e econômicos para es mular ações de mi gação, de adaptação às mudanças do clima e de sustentabilidade; e
 
 .......................................................................................................................................................
 
-**Parágrafo único.** A concessão, a ampliação e a aplicação de incen vos econômicos e ﬁscais de apoio e es mulo ao desenvolvimento da Polí ca ins tuída por esta Lei Complementar serão tratadas por
+**Parágrafo único.** A concessão, a ampliação e a aplicação de incen vos econômicos e fiscais de apoio e es mulo ao desenvolvimento da Polí ca ins tuída por esta Lei Complementar serão tratadas por
 
-lei especíﬁca.
+lei específica.
 
 .......................................................................................................................................................
 
 **Art. 21.** O Execu vo Municipal incen vará a u lização de combus veis de baixa emissão de carbono na frota de coleta de resíduos sólidos urbanos.
 
-**Art. 22.** O Execu vo Municipal incen vará a recuperação de gás metano gerado pela digestão anaeróbia de sistemas de tratamento de esgotos domés cos, eﬂuentes industriais, resíduos rurais e resíduos sólidos urbanos.
+**Art. 22.** O Execu vo Municipal incen vará a recuperação de gás metano gerado pela digestão anaeróbia de sistemas de tratamento de esgotos domés cos, efluentes industriais, resíduos rurais e resíduos sólidos urbanos.
 
 .......................................................................................................................................................
 
-**Art. 25.** As licenças ambientais de empreendimentos e a vidades com signiﬁca va emissão de GEE serão condicionadas à apresentação de inventário rela vo à emissão dos gases por eles gerados, plano de mi gação dos GEE e medidas de compensação, com padrões estabelecidos pelos órgãos competentes.
+**Art. 25.** As licenças ambientais de empreendimentos e a vidades com significa va emissão de GEE serão condicionadas à apresentação de inventário rela vo à emissão dos gases por eles gerados, plano de mi gação dos GEE e medidas de compensação, com padrões estabelecidos pelos órgãos competentes.
 
 **Parágrafo único.** O Execu vo Municipal promoverá a ar culação com os órgãos de controle ambiental estadual e federal para a aplicação dos critérios referidos no caput deste ar go nas licenças de sua competência.
 
-**Art. 26.** O Execu vo Municipal assumirá o desaﬁo das mudanças climá cas globais, comprometendo-se a:
+**Art. 26.** O Execu vo Municipal assumirá o desafio das mudanças climá cas globais, comprometendo-se a:
 
 I – implementar, nas Licenças de Operação, a exigência de Registro Público de Emissões em até 1 (um) ano;
 
-II – deﬁnir os indicadores e critérios para a AAE em até 1 (um) ano;
+II – definir os indicadores e critérios para a AAE em até 1 (um) ano;
 
 III – implantar a Avaliação Ambiental Estratégica Econômica em até 3 (três) anos;
 
 IV – organizar o modelo de licitação pública sustentável em até 2 (dois) anos; e
 
-V – elaborar o Plano Municipal de Mudanças Climá cas, com deﬁnição da meta estadual e das metas setoriais em até 1 (um) ano.
+V – elaborar o Plano Municipal de Mudanças Climá cas, com definição da meta estadual e das metas setoriais em até 1 (um) ano.
 
 **Art. 27.** ......................................................................................................................................
 
@@ -113,11 +113,11 @@ Ver. Reginaldo Pujol, Presidente.
 
 Registre-se e publique-se: Ver. João Carlos Nedel, 1º Secretário.
 
-Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 25/05/2020, às 21:31, conforme horário oﬁcial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 25/05/2020, às 21:31, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 27/05/2020, às 12:47, conforme horário oﬁcial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 27/05/2020, às 12:47, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código veriﬁcador 0143294 e o código CRC AD522A9A.
+A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0143294 e o código CRC AD522A9A.
 
 Referência: Processo nº 118.00078/2020-50 SEI nº 0143294
 

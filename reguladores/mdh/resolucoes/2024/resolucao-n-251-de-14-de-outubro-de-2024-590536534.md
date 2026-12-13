@@ -113,7 +113,7 @@ b) Eleitora - A organização que se inscrever como eleitora votará nas organiz
 
 I - 1 (uma) vaga titular e 1 (uma) suplente para fóruns, comitês, redes e movimentos de nível nacional e de composição exclusiva da sociedade civil que atuam em pelos menos um dos eixos de promoção, proteção, defesa e controle social dos direitos da criança e do adolescente;
 
-II - 5 (cinco) vagas titulares e 5 (cinco) suplentes para entidades que atuam em pelo menos um dos eixos de promoção, proteção, defesa e controle social dos direitos da criança e do adolescente, de pessoas em situação de rua, crianças e adolescentes com deficiência, representativas da orientação sexual, expressão ou identidade de gênero, étnico-racial, de nacionalidade, do campo da ﬂoresta e das águas, povos e comunidades tradicionais e outras especificidades.
+II - 5 (cinco) vagas titulares e 5 (cinco) suplentes para entidades que atuam em pelo menos um dos eixos de promoção, proteção, defesa e controle social dos direitos da criança e do adolescente, de pessoas em situação de rua, crianças e adolescentes com deficiência, representativas da orientação sexual, expressão ou identidade de gênero, étnico-racial, de nacionalidade, do campo da floresta e das águas, povos e comunidades tradicionais e outras especificidades.
 
 III - 9 (nove) vagas titulares e 9 (nove) suplentes para entidades que atuam em pelo menos um dos eixos de promoção, proteção, defesa e controle social dos direitos da criança e do adolescente nas temáticas de saúde, educação, assistência social, esporte, lazer, trabalho, justiça e segurança pública, bem como das especificidades das crianças e adolescentes em acolhimento, em cumprimento e/ou egressos de medidas socioeducativas, dentre outros.
 

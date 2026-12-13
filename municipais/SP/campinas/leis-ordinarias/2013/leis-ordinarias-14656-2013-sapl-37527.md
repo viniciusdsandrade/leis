@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VINIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37527"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37527/37527_texto_integral.pdf"
 sha256_fonte: "2da226831b21c2710a0a1d6d2c4d53e187bf74ecd241ee973c6b34910d4e4660"
-sha256_texto: "d5227001416799431905514883aac69d7191ae0a21e182e3b61d19f3d9c0ebd8"
+sha256_texto: "274e819632061d63b38a607e0b4486e6b72d28dfc1e313f9e0fcf09fa1936548"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,9 +27,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Fica instituída a “Semana Municipal de Urbanismo”, a ser comemorada anualmente na semana do dia 10 (dez) de julho.
 
-Art. 2º- A comemoração ora instituída passa a integrar o calendário oﬁcial de eventos da cidade de Campinas.
+Art. 2º- A comemoração ora instituída passa a integrar o calendário oficial de eventos da cidade de Campinas.
 
-Art. 3º- Na “Semana Municipal de Urbanismo” serão realizados estudos, reuniões, seminários, workshops, palestras e demais eventos relacionados com o ﬁm proposto por esta lei.
+Art. 3º- Na “Semana Municipal de Urbanismo” serão realizados estudos, reuniões, seminários, workshops, palestras e demais eventos relacionados com o fim proposto por esta lei.
 
 Art. 4º- O objetivo desta lei é buscar a conscientização para o crescimento da cidade com o respeito ao meio ambiente, nos termos do artigo 182 da Constituição Federal, da Lei 10.257/2001 (Estatuto da Cidade), e da legislação ambiental em vigor.
 

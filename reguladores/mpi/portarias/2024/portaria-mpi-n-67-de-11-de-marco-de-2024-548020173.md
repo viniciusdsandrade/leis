@@ -41,7 +41,7 @@ II - teletrabalho.
 
 **Art. 4º** Para os fins desta Portaria, são consideradas unidades no âmbito do Ministério dos Povos Indígenas:
 
-I - o Gabinete da Ministra de Estado, que abrangerá as Assessorias, a Corregedoria, a Ouvidoria, a Consultoria Jurídica e o Departamento de Mediação e Conciliação de Conﬂitos Fundiários Indígenas; e
+I - o Gabinete da Ministra de Estado, que abrangerá as Assessorias, a Corregedoria, a Ouvidoria, a Consultoria Jurídica e o Departamento de Mediação e Conciliação de Conflitos Fundiários Indígenas; e
 
 II - as Secretarias que compõem o Ministério dos Povos Indígenas.
 

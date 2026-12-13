@@ -47,7 +47,7 @@ II - Suplementar, integrado pelos atuais cargos e fun ções, considerados autom
 
 **Art. 52** - Os cargos em comissão serão providos por ato da Comissão Executiva da Assembléia Legislativa e exercidos em regime de tempo integral, ressalvado o exercício de magistério.
 
-**Art. 68** - As atribuições, responsabilidades caracteríaticas de cada cargo serão definidas em resolução específi cas
+**Art. 68** - As atribuições, responsabilidades caracteríaticas de cada cargo serão definidas em resolução específicas
 
 **Parágrafo único** - Enquanto não fôr votado o novo Regulamento da Secretaria, será observado o atual, com as modifica- ções adotadas na presente lei.
 

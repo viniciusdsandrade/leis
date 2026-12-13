@@ -519,7 +519,7 @@ CAPITULO V DOS OUTROS DIREITOS
 
 ##### SEÇÃO I DO SALARIO FAMILIA
 
-**Art. 61** - Salário-Família é o auxílio em dinheiro pago ao policial-militar, para custear, em parte, a educação e assistência a seus fi lhos e outros dependentes.
+**Art. 61** - Salário-Família é o auxílio em dinheiro pago ao policial-militar, para custear, em parte, a educação e assistência a seus filhos e outros dependentes.
 
 **Parágrafo único** - O Salário-Família é devido ao policial - mi litar no valor e nas condições previstas na legislação peculiar.
 
@@ -869,7 +869,7 @@ III - trinta por cento (30%), para os demais descontos não en quadrados nos inc
 
 **§ 20** - Nas reduções dos decontos autorizados que se fizerem necessários para garantir a dedução integral dos descontos referidos neste ar tigo, serão assegurados aos consignatários os juros de mora, nas taxas legais vigentes, decorrentes da dilatação dos prazos estipulados nos respectivos con tratos.
 
-**§ 3º** - Verificada a hipótese do parágrafo anterior só será permitido novo desconto autorizado, quando este estiver dentro dos limites fi xados neste Capitulo.
+**§ 3º** - Verificada a hipótese do parágrafo anterior só será permitido novo desconto autorizado, quando este estiver dentro dos limites fixados neste Capitulo.
 
 **Art. 114** - O desconto originado de crime previsto no Codigo Penal Militar não impede que, por decisao judicial, a autoridade competente proceda a buscas, apreensões legais, confisco de bens e sequestros no sentido de abreviar o prazo de indenização à Fazenda do Estado.
 

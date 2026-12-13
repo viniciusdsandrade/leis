@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/36964"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36964/36964_texto_integral.pdf"
 sha256_fonte: "583ea47a6c2ffac58a5f398ae052ec0858e362b51170f2bb26760ed3c08a5f1b"
-sha256_texto: "939784aac35e4b5c4728ca43ca1c64ecb7c97229e8b4e24e441e587c1096ce1c"
+sha256_texto: "0c9aa2380bb86655425c829244b21b6ebae9b458434c4413c83f2ea9ed0cae97"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** O Programa de Sustentabilidade Ambiental na Educação consiste em organizar nas escolas municipais de Campinas, um conjunto de atividades com o objetivo de implementar a educação ambiental na rede pública municipal de Campinas e conscientizar a comunidade escolar sobre os problemas ambientais da cidade de Campinas e em especial da região do entorno de cada unidade escolar e dentro da mesma.
 
-**Parágrafo único** O conjunto de atividades mencionadas no caput deste artigo se refere a iniciativas que objetivam identiﬁcar os problemas ambientais da região em relação a:
+**Parágrafo único** O conjunto de atividades mencionadas no caput deste artigo se refere a iniciativas que objetivam identificar os problemas ambientais da região em relação a:
 
 I - áreas verdes na escola e na região;
 
@@ -41,7 +41,7 @@ VI - trânsito e transporte público na região;
 
 VII - proteção do solo e das águas;
 
-VIII - proteção da fauna e da ﬂora;
+VIII - proteção da fauna e da flora;
 
 IX - políticas de urbanização da região;
 
@@ -55,7 +55,7 @@ XIII - outros problemas ambientais.
 
 **Art. 3º** O Poder Público Municipal, através da Secretaria Municipal de Educação e Secretaria Municipal do Meio Ambiente, deverá incentivar as escolas da rede pública municipal a organizarem o Programa de Sustentabilidade Ambiental, garantindo as condições necessárias à realização dos projetos elaborados pelas escolas que aderirem ao referido programa.
 
-**Art. 4º** O desenvolvimento do programa deve conter, entre outras atividades, a realização de palestras, oﬁcinas e ações em defesa do meio ambiente no espaço interno das escolas e na região.
+**Art. 4º** O desenvolvimento do programa deve conter, entre outras atividades, a realização de palestras, oficinas e ações em defesa do meio ambiente no espaço interno das escolas e na região.
 
 **Art. 5º** O programa não tem caráter de obrigatoriedade, mas de adesão. Cabe a cada escola avaliar junto com o seu respectivo Conselho de Escola as possibilidades de execução do programa e os meios de concretizá-lo.
 

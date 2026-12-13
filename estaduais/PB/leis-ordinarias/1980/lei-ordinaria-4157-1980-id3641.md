@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica criado o Distrito Administrativo e Judiciário de CAPIM, no Municipio de Conceição, com sede no povo ado de igual nome, que é elevado à categoria de Vila, e cujos li mites são os seguintes:
 
-a) - Ao Norte - pelos limites interdistritais de Conceição, partindo do Riacho do Poço Redondo, nos limites com o Estado do Ceará, segue pelo referido Riacho até o ponto que fi ca entre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamanduá e Guariba - Umbuzeiro e Santa Inês de Bai xo, cruza o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Solsinho e Canes Cibauba e Poldrinho até o Riacho Cabeças, nos limites com Santana de Mangueira.
+a) - Ao Norte - pelos limites interdistritais de Conceição, partindo do Riacho do Poço Redondo, nos limites com o Estado do Ceará, segue pelo referido Riacho até o ponto que fica entre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamanduá e Guariba - Umbuzeiro e Santa Inês de Bai xo, cruza o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Solsinho e Canes Cibauba e Poldrinho até o Riacho Cabeças, nos limites com Santana de Mangueira.
 
 b) - Ao Leste - com o municipio de Santana de Mangueira, pelo Riacho Cabaças à montanha, até suas nascentes, na Serra Pintada, nos limites com o Estado de Pernambuco.
 

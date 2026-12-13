@@ -29,7 +29,7 @@ II - a área de 370.000 metros quadrados, registrada no livro 2-AE, folhas 277, 
 
 III - a área de 42.350 metros quadrados, que compreende:
 
-a) quadras 232 do Projeto Mangabeira V onde foi edifi cado o Conjunto dos Ambulantes; e
+a) quadras 232 do Projeto Mangabeira V onde foi edificado o Conjunto dos Ambulantes; e
 
 b) parte da quaara 231, correspondente aos lotes 11 e 43,do Projeto Mangabeira V, integrante do Conjunto dos Ambulantes.
 

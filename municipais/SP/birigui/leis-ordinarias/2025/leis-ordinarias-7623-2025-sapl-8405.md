@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8405"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3541/text"
 sha256_fonte: "ba50b996ccb8bf347fdee6912fad5b7bb37f78afd9eea1de4457bce4e517b9cd"
-sha256_texto: "ea50387a48cfd62ddea6c6e4865715c738d2240b8dad38481098b059be82080a"
+sha256_texto: "73b3aac622b544cb883a783b1bb87b016099f67a8616336c428a0c00c4a65777"
 capturado_em_fonte: "2026-10-27T17:44:50.454002-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -67,7 +67,7 @@ Conscientizar sobre os direitos dos animais e a legislação vigente;
 
 VI –
 
-Valorizar os animais sem raça deﬁnida (SRD), promovendo a inclusão e o respeito;
+Valorizar os animais sem raça definida (SRD), promovendo a inclusão e o respeito;
 
 
 VII –

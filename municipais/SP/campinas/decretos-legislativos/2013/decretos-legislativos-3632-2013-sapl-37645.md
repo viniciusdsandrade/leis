@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARTUR
 fonte: "https://sapl.campinas.sp.leg.br/norma/37645"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37645/37645_texto_integral.pdf"
 sha256_fonte: "1f027a57c659d25b9356c6a10dc90b534d8c267f911b1e30770f8cbc0106f581"
-sha256_texto: "fb8708e6f72c887517da3bd44f6510bd2e1328697eb794897b6c63541626c853"
+sha256_texto: "3ef64dcdb4d1cd1d7afc908305c0fc44cb46887002d67991ce8aa4fce7d66254"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedida 'Medalha Arautos da Paz' a Cléber Adriano de Oliveira e Márcio William Zampoli, por terem se destacado de forma exemplar no trabalho em defesa da vida e da paz.
 
-**Art. 2º** - Aos homenageados serão entregues medalhas conforme especifi cações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** - Aos homenageados serão entregues medalhas conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

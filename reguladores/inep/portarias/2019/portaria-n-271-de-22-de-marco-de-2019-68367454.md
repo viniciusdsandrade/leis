@@ -111,7 +111,7 @@ VI - Provas de Língua Portuguesa e Matemática para estudantes de 5º e 9º ano
 
 Parágrafo Único: As provas de Língua Portuguesa e Matemática seguirão as matrizes vigentes preservando a comparabilidade entre edições e manutenção da série histórica de resultados do SAEB e, consequentemente, do Índice de Desenvolvimento da Educação Básica, conforme previsto no Plano Nacional de Educação.
 
-**Art. 12** Os estudantes com deﬁciência, transtornos globais de desenvolvimento e altas habilidades ou superdotação poderão participar do SAEB 2019, desde que estejam devidamente registrados no Censo da Educação Básica 2019 e que componham a população alvo do SAEB 2019, conforme determina esta Portaria.
+**Art. 12** Os estudantes com deficiência, transtornos globais de desenvolvimento e altas habilidades ou superdotação poderão participar do SAEB 2019, desde que estejam devidamente registrados no Censo da Educação Básica 2019 e que componham a população alvo do SAEB 2019, conforme determina esta Portaria.
 
 **Art. 13** Os profissionais que rotineiramente acompanham os estudantes da educação especial que fazem parte da população alvo poderão estar presentes durante a aplicação dos instrumentos sempre que a escola considerar necessário, desde que isso seja informado no agendamento da aplicação e que o Termo de Compromisso seja devidamente assinado.
 

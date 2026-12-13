@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: APARECIDO SOUZ
 fonte: "https://sapl.campinas.sp.leg.br/norma/36318"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36318/36318_texto_integral.pdf"
 sha256_fonte: "9e964316e006c2bb1ff68dceabaaa27ede01faf97ccfc7a748437c10c010c694"
-sha256_texto: "833d1b9588d2fdd39132270d352941015a7471e51cb87b42247403dfd27c960e"
+sha256_texto: "226d196afb632e8d37916eaac64f18d5fb4534cc5b4cc62e4bc905e61e126ed2"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,25 +23,25 @@ DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE REAPROVEITAMENTO DE ÓLEOS E GORDURAS D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Esta Lei tem por objetivo a criação do Programa de Reaproveitamento de Óleos e Gorduras de origem animal ou vegetal, após sua utilização, bem como determinar meios para o regular aproveitamento desse resíduo com o ﬁm de minimizar os impactos ambientais que seu despejo inadequado pode causar.
+**Art. 1º** - Esta Lei tem por objetivo a criação do Programa de Reaproveitamento de Óleos e Gorduras de origem animal ou vegetal, após sua utilização, bem como determinar meios para o regular aproveitamento desse resíduo com o fim de minimizar os impactos ambientais que seu despejo inadequado pode causar.
 
 **Art. 2º** - Ficam as empresas que trabalham com refeições em geral, que manuseiem óleos vegetais de cozinha e de gorduras animal e todos os geradores de resíduos gordurosos em geral, obrigados a implantar em sua estrutura funcional programa de coleta do referido material para destiná-lo ao reaproveitamento na produção de biocombustível e derivados.
 
-**Parágrafo único** - Consideram-se geradores de resíduos gordurosos em geral, para os ﬁns desta lei, além dos já especiﬁcados no caput deste artigo, os proﬁssionais que trabalhem em feiras livres, mercados de pequeno e grande porte, hotéis, restaurantes, lanchonetes, bares, condomínios residenciais e similares, bem como os que utilizam óleo vegetal de cozinha e de gordura animal para ﬁns comerciais devendo possuir métodos de coleta nos termos do caput deste artigo.
+**Parágrafo único** - Consideram-se geradores de resíduos gordurosos em geral, para os fins desta lei, além dos já especificados no caput deste artigo, os profissionais que trabalhem em feiras livres, mercados de pequeno e grande porte, hotéis, restaurantes, lanchonetes, bares, condomínios residenciais e similares, bem como os que utilizam óleo vegetal de cozinha e de gordura animal para fins comerciais devendo possuir métodos de coleta nos termos do caput deste artigo.
 
-**Art. 3º** - A coleta do óleo e gordura de origem vegetal ou animal será realizada pela iniciativa privada através de ONGs que tenham em seus estatutos ﬁnalidade de preservação, defesa e conservação do meio ambiente e de promoção do desenvolvimento sustentável e de cooperativas criada com a ﬁnalidade especíﬁca para a coleta de óleos e gorduras de origem vegetal ou animal, constituídas legalmente a pelos menos 1 (um) ano.
+**Art. 3º** - A coleta do óleo e gordura de origem vegetal ou animal será realizada pela iniciativa privada através de ONGs que tenham em seus estatutos finalidade de preservação, defesa e conservação do meio ambiente e de promoção do desenvolvimento sustentável e de cooperativas criada com a finalidade específica para a coleta de óleos e gorduras de origem vegetal ou animal, constituídas legalmente a pelos menos 1 (um) ano.
 
-**Parágrafo único** - A capacitação para a coleta e o armazenamento de óleos e gorduras de origem vegetal ou animal utilizado, poderá ser efetuada por meio de parcerias entre instituições públicas e privadas, universidades e instituições que detenham conhecimentos técnicos cuja ﬁnalidade é orientar a melhor forma de recolhimento e destinação dos resíduos, contando com a colaboração das entidades que realizam a coleta e dos que fornecem o resíduo, criando um sistema de cooperação entre todos os órgãos e entidades envolvidos.
+**Parágrafo único** - A capacitação para a coleta e o armazenamento de óleos e gorduras de origem vegetal ou animal utilizado, poderá ser efetuada por meio de parcerias entre instituições públicas e privadas, universidades e instituições que detenham conhecimentos técnicos cuja finalidade é orientar a melhor forma de recolhimento e destinação dos resíduos, contando com a colaboração das entidades que realizam a coleta e dos que fornecem o resíduo, criando um sistema de cooperação entre todos os órgãos e entidades envolvidos.
 
 **Art. 4º** - A concessão da licença para o recolhimento dos resíduos gordurosos às entidades coletadoras deverá ser requerida pela entidade ao órgão municipal competente, mediante a apresentação do estatuto social regularmente registrado e comprovação de inscrição no cadastro nacional de pessoas jurídicas, bem como demais determinações regulamentadas em decreto municipal.
 
-**§ 1º** - A licença terá validade de 2 (dois) anos, ﬁ cando sua renovação sujeita a apresentação da declaração de destinação dos resíduos gordurosos dos últimos 24 (vinte e quatro) meses.
+**§ 1º** - A licença terá validade de 2 (dois) anos, ficando sua renovação sujeita a apresentação da declaração de destinação dos resíduos gordurosos dos últimos 24 (vinte e quatro) meses.
 
-**§ 2º** - A ﬁscalização da entidade coletadora ocorrerá mediante a apresentação de declaração de destinação dos resíduos gordurosos ao órgão municipal competente.
+**§ 2º** - A fiscalização da entidade coletadora ocorrerá mediante a apresentação de declaração de destinação dos resíduos gordurosos ao órgão municipal competente.
 
-**Art. 5º** - A ﬁscalização dos geradores de resíduos gordurosos em geral que disponibilizam o óleo aos coletadores será realizada mediante apresentação obrigatória ao órgão municipal competente, no ato da ﬁscalização, da declaração de destinação correta dos resíduos gordurosos fornecida pela entidade coletora de resíduos.
+**Art. 5º** - A fiscalização dos geradores de resíduos gordurosos em geral que disponibilizam o óleo aos coletadores será realizada mediante apresentação obrigatória ao órgão municipal competente, no ato da fiscalização, da declaração de destinação correta dos resíduos gordurosos fornecida pela entidade coletora de resíduos.
 
-**Parágrafo único** - A não apresentação da declaração de destinação correta de resíduos gordurosos no ato da ﬁscalização, pelo órgão competente, acarretará a aplicação da penalidade de multa no valor de 1000 UFIR’s.
+**Parágrafo único** - A não apresentação da declaração de destinação correta de resíduos gordurosos no ato da fiscalização, pelo órgão competente, acarretará a aplicação da penalidade de multa no valor de 1000 UFIR’s.
 
 **Art. 6º** - Fica criado o SELO AMBIENTAL que será fornecido aos geradores de resíduos gordurosos que participem do programa de reaproveitamento de óleos e gorduras de origem vegetal ou animal de que trata essa lei, e que requeiram junto ao órgão competente sua emissão.
 

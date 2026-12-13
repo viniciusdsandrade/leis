@@ -23,7 +23,7 @@ o GOVERNADOR DO ESTADO DA PARAíBA: Faço snbcr que o Poder Legi s lati vo decre
 
 AI·t. I" Fica in stituído o Día Estndual do Padciw , a scr co mcmo rado no dia 23 ele ju lho de cada ano.
 
-Parágnll"o único. O di a ora ínstituído passará H co nstar no ca lcndário o fi cial de datas c evc ntos do Estado da Paraíba.
+Parágnll"o único. O di a ora ínstituído passará H co nstar no ca lcndário oficial de datas c evc ntos do Estado da Paraíba.
 
 A r!. 2" I~ s ta I.ci cntra cm VI Do r na data dc sua publicação . '"
 

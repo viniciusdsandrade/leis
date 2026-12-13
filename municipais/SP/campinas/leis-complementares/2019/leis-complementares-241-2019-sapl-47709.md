@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47709"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47709/47709_texto_integral.pdf"
 sha256_fonte: "68e27bb0badeca4b2c30f5c6193460dcd375c68ba8665ed8293eeebe203d4e09"
-sha256_texto: "74c7d24112042f524d3ade3e8129c8acf3cf4ccfff067bd12ae912ab48775c3f"
+sha256_texto: "24180ad1e9cbf4e0792d33ce0fab39a8410df53a9ea8bbc6d5f970a7e66f4cec"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 241, DE 24 DE OUTUBRO DE 2019
 
-Dispõe sobre a desafetação de área de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fi m de regularizar imóvel em que se encontra instalada unidade de saúde localizada no loteamento Jardim Eulina.
+Dispõe sobre a desafetação de área de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fim de regularizar imóvel em que se encontra instalada unidade de saúde localizada no loteamento Jardim Eulina.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

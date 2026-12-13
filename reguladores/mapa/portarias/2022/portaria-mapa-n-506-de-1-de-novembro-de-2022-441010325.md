@@ -53,7 +53,7 @@ b) da programação da aplicação dos recursos do ano em curso;
 
 III - disponibilidade orçamentária e financeira.
 
-**Parágrafo único.** Os recursos de que trata o caput serão aplicados em projetos e atividades de apoio e promoção da utilização sustentável dos recursos ﬂorestais.
+**Parágrafo único.** Os recursos de que trata o caput serão aplicados em projetos e atividades de apoio e promoção da utilização sustentável dos recursos florestais.
 
 **Art. 5º** Os Estados e os Municípios beneficiários dos repasses, para atender aos requisitos de que tratam os incisos I e II do art. 4º, deverão enviar ao Serviço Florestal Brasileiro do Ministério da Agricultura, Pecuária e Abastecimento, cópias digitais ou digitalizadas dos seguintes documentos comprobatórios:
 
@@ -111,7 +111,7 @@ III - para as documentações encaminhadas até 30 de setembro, o repasse será 
 
 **Art. 9º** Os valores dos repasses devidos e efetivamente repassados a cada Estado e Município serão publicados no sítio eletrônico do Ministério da Agricultura, Pecuária e Abastecimento.
 
-**Parágrafo único.** As informações dos repasses de que trata o caput conterão os respectivos contratos de concessões, as Unidades de Manejo Florestal, as ﬂorestas, os períodos de arrecadação, as datas dos repasses e as contas bancárias dos depósitos.
+**Parágrafo único.** As informações dos repasses de que trata o caput conterão os respectivos contratos de concessões, as Unidades de Manejo Florestal, as florestas, os períodos de arrecadação, as datas dos repasses e as contas bancárias dos depósitos.
 
 **Art. 10.** Esta Portaria entra em vigor em 1º de dezembro de 2022.
 

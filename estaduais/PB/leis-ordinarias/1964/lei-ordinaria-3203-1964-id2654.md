@@ -261,7 +261,7 @@ c) na remuneração do capital suprido pelo concessio nário, e como tal reconhe
 
 - 14 -
 
-**Art. 29** - Quando ocorrerem fatos de tamanha gravidade que comprometam o perfeito funcionamento da Autarquia ou as suas fi nalidades, o contrôle extraordinário terá o caráter substitutivo , importando em intervenção.
+**Art. 29** - Quando ocorrerem fatos de tamanha gravidade que comprometam o perfeito funcionamento da Autarquia ou as suas finalidades, o contrôle extraordinário terá o caráter substitutivo , importando em intervenção.
 
 § 1l - A intervenção será feita por tempo determinado e dependerá da cxpedição de decreto executivo devidamente fundamen- tado.
 

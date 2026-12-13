@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37875"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37875/37875_texto_integral.pdf"
 sha256_fonte: "58a99d60ca263d9c946ddc8200bd3f39f5920f40bf9b1630fcd2131fa9e2136a"
-sha256_texto: "1a684e6c01d08c5dcb7d724f80ac23b06bebf97ec59e978cfb19f82347bc2a51"
+sha256_texto: "8eb9db9aa1124d435934f68c987a23b29a2b60aea6a85c869741ea001dda7925"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ Art. 2º- Os programas a que se refere o artigo 1º desta Lei constituem o elo b
 
 Art. 3º- O Poder Executivo submeterá à autorização Legislativa eventuais alterações nos programas ou em seus respectivos objetivos, indicadores, valores e metas, referidos no art. 1º desta Lei, quando da elaboração de sua proposta de diretrizes orçamentárias e proposta orçamentária, orientando a ação governamental para o exercício subsequente.
 
-Art. 4º- As codifi cações de programas deste Plano serão observadas nas leis de diretrizes orçamentárias e nas leis orçamentárias.
+Art. 4º- As codificações de programas deste Plano serão observadas nas leis de diretrizes orçamentárias e nas leis orçamentárias.
 
 **Parágrafo único** - Os códigos a que se refere este artigo prevalecerão até o término dos programas a que se vinculam.
 

@@ -17,13 +17,13 @@ GOVI~RNO DA PARAIBA
 
 LEI N.º 5.148 , de 07 de junho de 19 89
 
-Auto riza o Chefe do Poder Execu tivo reali zar, gara ntir, ou contr agara ntir opera - ções de assun ção, confi ssão e comp osição de divid as contr atada s ou firma das, em regim e de autof inanc iame nto, por empre sas const ru- toras nacio nais junto ao Banco do Nord este do Bras il S/A e dá outra s provi dênc ias.
+Auto riza o Chefe do Poder Execu tivo reali zar, gara ntir, ou contr agara ntir opera - ções de assun ção, confissão e comp osição de divid as contr atada s ou firma das, em regim e de autof inanc iame nto, por empre sas const ru- toras nacio nais junto ao Banco do Nord este do Bras il S/A e dá outra s provi dênc ias.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancion o a seguinte I ei:
 
 a
 
-**Art. 19** - Fica o Chefe do Poder Execu tivo autor izado cons truto ras reali zar, gara ntir, ou contr agara ntir junto a empre sas ções de assun ção, nacio nais e ao Banco do Nord este do Bras il S/A, opera em cruza dos novos confi ssão e comp osição de divid as, até o equiv alent e -Ame rican os). a US$ 70.00 0.000 ,00 (sete nta milhõ es de dólar es Norte
+**Art. 19** - Fica o Chefe do Poder Execu tivo autor izado cons truto ras reali zar, gara ntir, ou contr agara ntir junto a empre sas ções de assun ção, nacio nais e ao Banco do Nord este do Bras il S/A, opera em cruza dos novos confissão e comp osição de divid as, até o equiv alent e -Ame rican os). a US$ 70.00 0.000 ,00 (sete nta milhõ es de dólar es Norte
 
 Lei
 

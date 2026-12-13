@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JAIRS
 fonte: "https://sapl.campinas.sp.leg.br/norma/36952"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36952/36952_texto_integral.pdf"
 sha256_fonte: "823034d2c5e4514d7aee890e62c25e1762af17568ad138aa77a8d5c6701e54fe"
-sha256_texto: "ea35282feb32926f1acc2ecc8d9d7acd10745ba9da3c2d93cc82b3fe5805c223"
+sha256_texto: "743f8da0ebc522519380bc26d1251308997f36dab2891c8846496b8ed905d7cd"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.462 DE 30 DE OUTUBRO DE 2012 DISPÕE SOBRE A OBRIGATORIEDADE DOS ESTA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os estabelecimentos de ensino municipal obrigados a aﬁxarem em suas dependências painel ou placa com a biograﬁ a da pessoa homenageada que dá nome à escola.
+**Art. 1º** Ficam os estabelecimentos de ensino municipal obrigados a afixarem em suas dependências painel ou placa com a biografi a da pessoa homenageada que dá nome à escola.
 
 **Art. 2º** O painel ou placa de que trata o art. 1° desta Lei deverá possuir as dimensões mínimas de 60 (sessenta centímetros) de altura por 60 (sessenta centímetros) de largura com texto legível.
 
-**Parágrafo único** Sempre que possível também constará na placa ou painel uma imagem, fotograﬁ a ou busto da pessoa homenageada que dá nome à escola.
+**Parágrafo único** Sempre que possível também constará na placa ou painel uma imagem, fotografia ou busto da pessoa homenageada que dá nome à escola.
 
 **Art. 3º** Os estabelecimentos de ensino municipal terão o prazo de 90 (noventa) dias após a publicação desta Lei para se adaptarem às suas determinações.
 

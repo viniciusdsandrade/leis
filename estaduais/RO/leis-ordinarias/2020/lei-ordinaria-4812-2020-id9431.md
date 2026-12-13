@@ -87,9 +87,9 @@ Meta Física: Não acumulativa.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150090&in… 2/3
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012615649 e o código CRC 78E088C0.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012615649 e o código CRC 78E088C0.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.220064/2020-80 SEI nº 0012615649
 

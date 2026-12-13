@@ -77,9 +77,9 @@ Meta Física: não cumulativo.
 
 Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017116267 e o código CRC 45E8F520.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017116267 e o código CRC 45E8F520.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.102032/2021-84 SEI nº 0017116267
 

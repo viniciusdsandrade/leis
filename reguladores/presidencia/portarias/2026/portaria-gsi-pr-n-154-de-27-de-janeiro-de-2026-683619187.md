@@ -28,7 +28,7 @@ II - realocar 1 (um) Cargo Comissionado Executivo de Assessor Técnico, CCE 2.10
 
 **Art. 2º** As realocações de que trata o art. 1º deverão ser registradas no Sistema de Organização e Inovação Institucional do Governo Federal - SIORG até o dia útil anterior à data de entrada em vigor desta Portaria.
 
-**Art. 3º** As alterações decorrentes das realocações de que trata o art. 1º serão reﬂetidas:
+**Art. 3º** As alterações decorrentes das realocações de que trata o art. 1º serão refletidas:
 
 I - no regimento interno, quando houver; e
 

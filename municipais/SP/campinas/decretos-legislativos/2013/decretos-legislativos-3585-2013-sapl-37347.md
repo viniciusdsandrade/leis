@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/37347"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37347/37347_texto_integral.pdf"
 sha256_fonte: "ccf974841aa2b9dc583522fe66d2b41401eb79498a21ed63d78a2bb06cff7086"
-sha256_texto: "3768120ec0c52ffd8c150fa6dfe2fac3472ccdd079aa1b769d1c0669cd72df81"
+sha256_texto: "fbb0e0c132d060e8f390c61406bba4b6dc07fbe208a8bff2c044e7747a02130f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art. 1º** Fica concedida Medalha de Mérito Fotográﬁ co 'Hércules Florence' a Fernanda Alves Sunega, pelos relevantes serviços prestados na área da fotograﬁ a, elevando o nome do Município de Campinas.
+**Art. 1º** Fica concedida Medalha de Mérito Fotográfico 'Hércules Florence' a Fernanda Alves Sunega, pelos relevantes serviços prestados na área da fotografia, elevando o nome do Município de Campinas.
 
-**Art. 2º** À homenageada será entregue medalha, conforme especiﬁcação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

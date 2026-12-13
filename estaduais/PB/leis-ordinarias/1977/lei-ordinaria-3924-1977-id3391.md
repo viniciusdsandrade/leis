@@ -21,6 +21,6 @@ LEI N.° 3.924 , de 10 de de 1977 outubro Reconhece de utilidade públi ca a Aca
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade publica a Aca demia Paraibana de Poesia, fundada em 2 de janeiro de 1949, nesta Capi tal e com seus Estatutos devidamente registrados no Cartório do 2° Ofi cio, Livro A, número quatorze do Registro Civil de Pessoas Jurídicas da cidade de João Pessoa.
+**Art. 1°** - Fica reconhecida de utilidade publica a Aca demia Paraibana de Poesia, fundada em 2 de janeiro de 1949, nesta Capi tal e com seus Estatutos devidamente registrados no Cartório do 2° Oficio, Livro A, número quatorze do Registro Civil de Pessoas Jurídicas da cidade de João Pessoa.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 10 de outubro de 1977; 89° da Proclamação da República.

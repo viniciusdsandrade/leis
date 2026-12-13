@@ -37,11 +37,11 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Cód
 
 PANDEMIA DO CORONAVÍRUS - COVID-19 (LEI COMPLEMENTAR Nº 173) TOTAL R$12.343.298,68
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015759936 e o código CRC 2D0EC192.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015759936 e o código CRC 2D0EC192.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.020328/2021-88 SEI nº 0015759936
 

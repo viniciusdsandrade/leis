@@ -21,7 +21,7 @@ Reajus ta vencim entos, proven tos e pen- sões dos servido res do Poder Execut 
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os vencim entos, soldos , as gratifi cações , represe ntação , os proven tos de aposen tadoria e de reform a, e as pen- sões dos servido res da admini stração direta , das autarq uias e das fundaçõ es , do Poder Execut ivo, são reajust ados em duzent os por cen- to (200%).
+Art. lQ - Os vencim entos, soldos , as gratificações , represe ntação , os proven tos de aposen tadoria e de reform a, e as pen- sões dos servido res da admini stração direta , das autarq uias e das fundaçõ es , do Poder Execut ivo, são reajust ados em duzent os por cen- to (200%).
 
 lQ - O reajus te a que se refere este artigo § será aplicad o em três parcel as mensai s não cumula tivas sendo a primei ra de oitenta (80%) e as demais de sessen ta por cento (60%), respec tiva- mente nos meses de janeiro , fevere iro e março de 1994.
 

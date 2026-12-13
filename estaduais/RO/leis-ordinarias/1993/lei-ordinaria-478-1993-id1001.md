@@ -27,7 +27,7 @@ Art. 1Q - Fica o Chefe do Poder Execu
 
 tivo autorizado a assinar, como intervèniente, termo de parce lamento/reparcelamento de débitos para com o Instituto Nacio nal do Seguro Social-INSS, do Instituto de Previdência dos Ser vidores Públicos do Estado de Rondônia-IPERON, Departamento Es\_ tadual de Trãnsito-DETRAN/RO, Centrais Elétricas de Rondônia S/A-CERON, Companhia Estadual de Armazéns Gerais " de Rondo nia-CAGERO, Companhia de Águas e Esgotos de Rondônia S/A-CAERD, Instituto de Pesos e Medidas de Rondônia-IPEM/RO, Empresa de Navegação de Rondônia S/A-ENARO, Companhia de Mineração de Ron dônia-CMR, Departamento de Estradas de Rodagem de Rondônia- -DER/RO e Polícia Militar de Rondônia-PM/RO, na forma da Lei Federal nS 8.620, de 05 de janeiro de 1993, oferecendo como garantia o valor do Fundo de Participação até o limite do dé bito que por ventura não for liquidado na data aprazada.
 
-Art. 2S-0 Poder Executivo consignará nos orçamentos anual e plurianual do Estado dotações específi cas para o pagamento, em caso de inadimplência do principal e seus acessórios, resultantes do cumprimento desta Lei.
+Art. 2S-0 Poder Executivo consignará nos orçamentos anual e plurianual do Estado dotações específicas para o pagamento, em caso de inadimplência do principal e seus acessórios, resultantes do cumprimento desta Lei.
 
 3 •\*\*
 

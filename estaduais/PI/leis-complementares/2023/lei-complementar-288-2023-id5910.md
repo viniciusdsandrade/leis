@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** Os arts. 3º, 6º, 7º, 8º, 12, 16, 17, 20 e 23 da Lei Complementar nº 262, de 30 de março de 2022, passam a vigorar com a seguinte redação:
 
-"Art. 3º São funções públicas de interesse comum da MRAE o planejamento, a regulação, a ﬁscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água e de esgotamento sanitário." (NR)
+"Art. 3º São funções públicas de interesse comum da MRAE o planejamento, a regulação, a fiscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água e de esgotamento sanitário." (NR)
 
 “Art. 6º ...................................................................................................
 
@@ -31,7 +31,7 @@ II - os Municípios terão número de votos equivalentes a 60% (sessenta por cen
 
 **§ 6º** Presidirá o Colegiado Microrregional o Governador do Estado ou, na sua ausência ou impedimento, o Secretário de Estado do Planejamento, que passará a compor automaticamente o Colegiado Microrregional, representando o Estado.
 
-**§ 7º** O Regimento Interno poderá disciplinar outros critérios para a deﬁnição do número de votos dos Municípios.
+**§ 7º** O Regimento Interno poderá disciplinar outros critérios para a definição do número de votos dos Municípios.
 
 **§ 8º** No Colegiado Microrregional:
 
@@ -47,7 +47,7 @@ VII - delegar a prestação dos serviços públicos de abastecimento de água e 
 
 XIV - autorizar Município a prestar isoladamente os serviços públicos de abastecimento de água e de esgotamento sanitário, ou atividade deles integrante, inclusive mediante a criação de órgão ou entidade de sua administração ou a celebração de contrato de concessão ou de ajuste vinculado à gestão associada de serviços públicos; .................................................................................................................
 
-**§ 2º** Não se concederá a autorização prevista no inciso XIV do caput deste artigo ou se procederá à delegação prevista no inciso VII do caput deste artigo no caso de projetos que estejam em desacordo com o prescrito em legislação, em especial os que sejam considerados prejudiciais à viabilidade econômico-ﬁnanceira ou à universalização de acesso aos serviços. .................................................................................................................
+**§ 2º** Não se concederá a autorização prevista no inciso XIV do caput deste artigo ou se procederá à delegação prevista no inciso VII do caput deste artigo no caso de projetos que estejam em desacordo com o prescrito em legislação, em especial os que sejam considerados prejudiciais à viabilidade econômico-financeira ou à universalização de acesso aos serviços. .................................................................................................................
 
 **§ 5º** A delegação da prestação dos serviços públicos será formalizada:
 
@@ -57,9 +57,9 @@ II - na hipótese do inciso VII do caput deste artigo, mediante resolução do C
 
 III - na hipótese do inciso XIV do caput deste artigo, mediante lei ou ato administrativo municipal, no caso de prestação direta isolada, ou por contrato subscrito por autoridade municipal nos demais casos.
 
-**§ 6º** A delegação prevista no inciso VII do caput deste artigo poderá se realizar mediante procedimento licitatório promovido pela estrutura administrativa deﬁnida na resolução prevista no § 3º ou mediante delegação à estrutura de ente federativo integrante da Microrregião nos termos de Convênio de Cooperação.
+**§ 6º** A delegação prevista no inciso VII do caput deste artigo poderá se realizar mediante procedimento licitatório promovido pela estrutura administrativa definida na resolução prevista no § 3º ou mediante delegação à estrutura de ente federativo integrante da Microrregião nos termos de Convênio de Cooperação.
 
-**§ 7º** A autorização prevista no inciso XIV do caput deste artigo perderá a eﬁcácia caso o Município interessado não submeta as minutas de edital e de contrato à apreciação do Colegiado Microrregional em até 24 (vinte e quatro) meses, contados da data da referida autorização, às quais deverão estar acompanhadas da documentação da audiência e da consulta públicas.
+**§ 7º** A autorização prevista no inciso XIV do caput deste artigo perderá a eficácia caso o Município interessado não submeta as minutas de edital e de contrato à apreciação do Colegiado Microrregional em até 24 (vinte e quatro) meses, contados da data da referida autorização, às quais deverão estar acompanhadas da documentação da audiência e da consulta públicas.
 
 **§ 8º** Na hipótese prevista no inciso VII do caput deste artigo, o Colegiado Microrregional deverá aprovar as minutas de editais e contratos que tenham por objeto a delegação de serviços, podendo dispor complementarmente sobre:
 

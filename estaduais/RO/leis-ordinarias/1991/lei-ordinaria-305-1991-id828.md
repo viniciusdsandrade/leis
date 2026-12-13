@@ -111,7 +111,7 @@ IV - Assistência e Assessoria Mi li tares das Presidências dos Poderes Legisla
 
 **Art. 29** -
 
-**Parágrafo único** - Ao policial-militar,em serviço ativo, são proibidas a sindicalização, a greve e a fi liação a pa"r\tidos políticos.
+**Parágrafo único** - Ao policial-militar,em serviço ativo, são proibidas a sindicalização, a greve e a filiação a pa"r\tidos políticos.
 
 **Art. 39** - Os Cabos e Soldados são em prin cípíio elementos de execução, podendo complementar as ativida deé dos Súbtenentes e Sargentos.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CU
 fonte: "https://sapl.campinas.sp.leg.br/norma/36960"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36960/36960_texto_integral.pdf"
 sha256_fonte: "23682449482afa3abd080c94e3ea810cac5313a5654965c7a6024c4a8fc8cca2"
-sha256_texto: "d44dc170e944ffec742462d4d29da3b3c656cf903d701d755c5594ed191be723"
+sha256_texto: "c545cdd38121b094c86f29ffa8f38807e4dc303dbb0c39cc36e0c5a0aa960377"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.470 DE 31 DE OUTUBRO DE 2012 DISPÕE SOBRE A OBRIGATORIEDADE DOS INST
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os institutos de longa permanência para idosos e congêneres obrigados a instalarem sistema de gravação por câmeras de vídeo monitoradas por proﬁ ssional.
+**Art. 1º** Ficam os institutos de longa permanência para idosos e congêneres obrigados a instalarem sistema de gravação por câmeras de vídeo monitoradas por profissional.
 
 **Parágrafo único** Devem ser instaladas quantas câmeras forem necessárias para a captação de imagens de toda a área do local, inclusive as áreas de lazer.
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art 3º A inobservância do disposto nesta Lei implicará aos infratores as seguintes penalidades:
 
-I - Notiﬁcação;
+I - Notificação;
 
 II - Advertência;
 
@@ -39,7 +39,7 @@ III - Multa de 1.000 (mil) UFICs - Unidade Fiscal do Município;
 
 IV - Na reincidência o dobro da multa imposta, cominada com a cassação do alvará de funcionamento.
 
-**Art. 4º** O Poder Executivo, através de seu órgão competente, ﬁscalizará o cumprimento no disposto nesta Lei.
+**Art. 4º** O Poder Executivo, através de seu órgão competente, fiscalizará o cumprimento no disposto nesta Lei.
 
 **Art. 5º** O Poder Executivo regulamentará a presente Lei, no que couber, quando necessário.
 

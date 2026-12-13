@@ -731,7 +731,7 @@ b) declaração, em tempo de paz, pelo Superior Tribunal Militar, ou em tempo de
 
 ### TÍTULO III Do Computo de Tem o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelccidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelccidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
 art. 38 0 tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conce- der •
 
@@ -825,7 +825,7 @@ b) declaração, en tempo de paz, pelo Superior Tribunal Militar, ou en tempo de
 
 ### TÍTULO III Do Cómputo de Ten o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 
@@ -837,7 +837,7 @@ b) que exceder de 1 (un) ano, consecutivo ou não, en licen gas para tratamento 
 
 ### TÍTULO III Do Cómputo de Ten o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 
@@ -849,7 +849,7 @@ b) que exceder de 1 (un) ano, consecutivo ou não, en licen gas para tratamento 
 
 ### TÍTULO III Do Computo de Tem o de Serviço para Fins de Inatividade
 
-**Art. 37** - O computo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforna ou licencianento do serviço.
+**Art. 37** - O computo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforna ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 

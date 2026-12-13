@@ -636,7 +636,7 @@ As seguintes definições se aplicam a esta seção:
 
 (3) Ventilação ativa do habitáculo significa dispositivos que movem mecanicamente o ar aquecido do interior da cabine para o exterior do veículo.
 
-Para o cálculo dos créditos para vidros reﬂetivos deve-se utilizar a seguinte equação, com arredondamento do resultado para o valor mais próximo da 4ª casa decimal, em MJ/Km:
+Para o cálculo dos créditos para vidros refletivos deve-se utilizar a seguinte equação, com arredondamento do resultado para o valor mais próximo da 4ª casa decimal, em MJ/Km:
 
 Onde:
 
@@ -644,7 +644,7 @@ Ttsnew = transmitância solar total do vidro, medida de acordo com a norma da In
 
 Ttsbase = 62 para os vidros dos para-brisas, laterais dianteiros, laterais traseiros, traseiros e retroiluminadas e 40 para vidros do teto-solar (se aplicável);
 
-A pintura reﬂetiva deve reﬂetir ao menos 65% dos raios infravermelhos observando a norma da American Society for Testing and Materials ASTM E903, E1918-06, ou C1549-09, ou normas sucedaneas ou brasileiras equivalentes.
+A pintura refletiva deve refletir ao menos 65% dos raios infravermelhos observando a norma da American Society for Testing and Materials ASTM E903, E1918-06, ou C1549-09, ou normas sucedaneas ou brasileiras equivalentes.
 
 VIII - Painéis solares - significa a instalação externa de painéis, com exposição solar direta, em um veículo elétrico, um veículo híbrido plug-in, um veículo com célula de combustível ou um veículo híbrido, de modo que a energia solar seja usada para fornecer energia ao sistema de acionamento elétrico do veículo, carregando a bateria ou fornecendo energia diretamente ao motor elétrico ou aos sistemas essenciais do veículo (por exemplo, aquecimento ou resfriamento/ventilação da cabine).
 

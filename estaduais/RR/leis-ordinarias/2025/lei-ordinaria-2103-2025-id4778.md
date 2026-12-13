@@ -17,7 +17,7 @@ Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI Nº 2.103, DE 14 DE​ JANEIRO DE 2025.
 
-Institui a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Proﬁssionais da Segurança Pública e dá outras providências.
+Institui a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Profissionais da Segurança Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,7 @@ VI - respeito à dignidade humana;
 
 VII - ações de sensibilização dos agentes;
 
-VIII - realização de ações diversiﬁcadas ou cumprimento de disciplinas curriculares específicas durante os cursos de formação;
+VIII - realização de ações diversificadas ou cumprimento de disciplinas curriculares específicas durante os cursos de formação;
 
 IX - desenvolvimento de ações integradas de assistência social e promoção da saúde mental de forma preventiva e inclusiva para a família;
 
@@ -49,13 +49,13 @@ X - incentivo ao estabelecimento de carga horária de trabalho humanizada;
 
 XI - incentivo à gestão administrativa humanizada.
 
-**§ 1º** As ações da Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Proﬁssionais da Segurança Pública serão executadas por meio de estratégias de prevenção primária, secundária e terciária.
+**§ 1º** As ações da Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Profissionais da Segurança Pública serão executadas por meio de estratégias de prevenção primária, secundária e terciária.
 
-**§ 2º** A prevenção primária referida no § 1º deste artigo destina-se a todos proﬁssionais da segurança pública e deve ser executada por meio de estratégias como:
+**§ 2º** A prevenção primária referida no § 1º deste artigo destina-se a todos profissionais da segurança pública e deve ser executada por meio de estratégias como:
 
 I - estímulo ao convívio social, proporcionando a aproximação da família e do local de trabalho;
 
-II - promoção da qualidade de vida do proﬁssional de segurança pública;
+II - promoção da qualidade de vida do profissional de segurança pública;
 
 III - elaboração e/ou divulgação de programas de conscientização, de informação e de sensibilização sobre o suicídio;
 
@@ -63,43 +63,43 @@ IV - realização de ciclos de palestras e de campanhas que sensibilizem e relac
 
 V - abordagem do tema referente a saúde mental em todos os níveis de formação e de qualificação profissional;
 
-VI - capacitação dos proﬁssionais de segurança pública no que se refere à identificação e ao encaminhamento dos casos de risco;
+VI - capacitação dos profissionais de segurança pública no que se refere à identificação e ao encaminhamento dos casos de risco;
 
-VII - criação de espaços de escuta destinados a ouvir o proﬁssional de segurança pública, para que ele se sinta seguro a expor suas questões.
+VII - criação de espaços de escuta destinados a ouvir o profissional de segurança pública, para que ele se sinta seguro a expor suas questões.
 
-**§ 3º** A prevenção secundária referida no § 1º deste artigo destina-se aos proﬁssionais de segurança pública que já se encontram em situação de risco de prática de violência autoprovocada, por meio de estratégias como:
+**§ 3º** A prevenção secundária referida no § 1º deste artigo destina-se aos profissionais de segurança pública que já se encontram em situação de risco de prática de violência autoprovocada, por meio de estratégias como:
 
 I - criação de programas de atenção para o uso e abuso de álcool e outras drogas;
 
-II - organização de rede de cuidado como ﬂuxo assistencial que permita o diagnóstico precoce dos proﬁssionais de segurança pública em situação de risco, com o envolvimento de todo o corpo da instituição, de modo a sinalizar a mudança de comportamento ou a preocupação com o colega de trabalho;
+II - organização de rede de cuidado como fluxo assistencial que permita o diagnóstico precoce dos profissionais de segurança pública em situação de risco, com o envolvimento de todo o corpo da instituição, de modo a sinalizar a mudança de comportamento ou a preocupação com o colega de trabalho;
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 2
 
-III - incorporação da notiﬁcação dos casos de ideação e de tentativa de suicídio no Sistema Nacional de Vigilância Epidemiológica, resguardada a identidade do profissional;
+III - incorporação da notificação dos casos de ideação e de tentativa de suicídio no Sistema Nacional de Vigilância Epidemiológica, resguardada a identidade do profissional;
 
 IV - acompanhamento psicológico regular;
 
-V - acompanhamento psicológico para os proﬁssionais da segurança pública que tenham se envolvido em ocorrência de risco e em experiências traumáticas;
+V - acompanhamento psicológico para os profissionais da segurança pública que tenham se envolvido em ocorrência de risco e em experiências traumáticas;
 
-VI - acompanhamento psicológico os proﬁssionais da segurança pública que estejam presos ou respondendo a processos administrativos ou judiciais.
+VI - acompanhamento psicológico os profissionais da segurança pública que estejam presos ou respondendo a processos administrativos ou judiciais.
 
-**§ 4º** A prevenção terciária referida no § 1º deste artigo destina-se aos cuidados dos proﬁssionais da segurança pública que tenham comunicado ideação suicida ou que tenham histórico de violência autoprovocada, por meio de estratégias como:
+**§ 4º** A prevenção terciária referida no § 1º deste artigo destina-se aos cuidados dos profissionais da segurança pública que tenham comunicado ideação suicida ou que tenham histórico de violência autoprovocada, por meio de estratégias como:
 
 I - aproximação da família para envolvimento e acompanhamento no processo de tratamento;
 
-II - enfrentamento a toda forma de isolamento ou de desqualiﬁcação ou a qualquer forma de violência eventualmente sofrida pelo proﬁssional em seu ambiente de trabalho;
+II - enfrentamento a toda forma de isolamento ou de desqualificação ou a qualquer forma de violência eventualmente sofrida pelo profissional em seu ambiente de trabalho;
 
 III - acompanhamento psicológico e, sempre que for o caso, médico, regular;
 
 IV - outras ações de apoio institucional ao profissional.
 
-**Art. 3º** As ações de que trata a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Proﬁssionais da Segurança Pública observarão as seguintes diretrizes:
+**Art. 3º** As ações de que trata a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Profissionais da Segurança Pública observarão as seguintes diretrizes:
 
-I - a realização de avaliação em saúde multidisciplinar periódica, consideradas as especiﬁcidades das atividades realizadas por cada proﬁssional, incluídos exames clínicos e laboratoriais;
+I - a realização de avaliação em saúde multidisciplinar periódica, consideradas as especificidades das atividades realizadas por cada profissional, incluídos exames clínicos e laboratoriais;
 
 II - o acesso ao atendimento em saúde mental, de forma a viabilizar o enfrentamento da depressão, do estresse e de outras alterações psíquicas;
 
-III - o desenvolvimento de programas de acompanhamento e de tratamento dos proﬁssionais envolvidos em ações com resultado letal ou com alto nível de estresse;
+III - o desenvolvimento de programas de acompanhamento e de tratamento dos profissionais envolvidos em ações com resultado letal ou com alto nível de estresse;
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 3
 
@@ -113,11 +113,11 @@ VI - a elaboração de cartilhas direcionadas à reeducação alimentar como for
 
 I - produzir dados sobre a qualidade de vida e a saúde dos profissionais da segurança pública;
 
-II - produzir dados sobre a vitimização dos proﬁssionais de segurança pública, inclusive fora do horário de trabalho;
+II - produzir dados sobre a vitimização dos profissionais de segurança pública, inclusive fora do horário de trabalho;
 
-III - produzir dados sobre os proﬁssionais de segurança pública com deficiência em decorrência de vitimização na atividade;
+III - produzir dados sobre os profissionais de segurança pública com deficiência em decorrência de vitimização na atividade;
 
-IV - produzir dados sobre os proﬁssionais de segurança pública que são dependentes químicos em decorrência da atividade;
+IV - produzir dados sobre os profissionais de segurança pública que são dependentes químicos em decorrência da atividade;
 
 V - produzir dados sobre transtornos mentais e comportamento suicida dos profissionais de segurança pública.
 

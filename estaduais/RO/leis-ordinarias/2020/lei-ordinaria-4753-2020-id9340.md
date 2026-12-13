@@ -43,9 +43,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte de Código Especi
 
 ASSEGURAR A MANUTENÇÃO 13.008.04.122.1015.2087 3390 0100 1.000.000,00 ADMINISTRATIVA DA UNIDADE
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011425375 e o código CRC C09B842D.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011425375 e o código CRC C09B842D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.110512/2020-38 SEI nº 0011425375
 

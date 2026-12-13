@@ -35,7 +35,7 @@ a) 60(sessenla) UFRJPB -' Unidade Fiscal de Referência do Estado da Paraíba, n
 
 b) 120(cento e vinte) UFRJPB - Unidade Fiscal dc Referência do Estado da Paraíba, na reincidência;
 
-c) 200(duzentas) UFRlPB - Unidade fi scal de Referência do Estado da Paraíba, suspensão do alvará de funcionamento e fechamento do estabelecimento até o cumprimento dos di spositivos legais, na 3" infração. f{
+c) 200(duzentas) UFRlPB - Unidade fiscal de Referência do Estado da Paraíba, suspensão do alvará de funcionamento e fechamento do estabelecimento até o cumprimento dos di spositivos legais, na 3" infração. f{
 
 ESTADO DA PARAíBA
 

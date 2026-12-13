@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MIGUE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36570"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36570/36570_texto_integral.pdf"
 sha256_fonte: "797cf84aad340d2bf36ec1749deea456d3167658c092f9ee755f8e4153661ea2"
-sha256_texto: "bd10e0e5c7bd8bd31561e5e81b596f51bdc841caf31406158d341887838817b6"
+sha256_texto: "3ecce2eaa81e1de5711b79c22bdbd9917174ede485086867792dffc8c8ebb8f3"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.284 DE 06 DE JUNHO DE 2012 ALTERA OS ARTIGOS 1º E 2º DA LEI Nº 8.1
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os artigos 1º e 2º da Lei nº 8.175, de 20 de dezembro de 1994 ﬁcam assim alterados:
+**Art. 1º** Os artigos 1º e 2º da Lei nº 8.175, de 20 de dezembro de 1994 ficam assim alterados:
 
 “Art. 1º Fica instituído no Município de Campinas o Concurso “Pérola Negra de Campinas”, a ser realizado todos os anos na semana do dia 04 de maio.
 

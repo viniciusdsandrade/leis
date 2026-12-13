@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ELCIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36118"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36118/36118_texto_integral.pdf"
 sha256_fonte: "6bf4413e3b63a8ff96a078774dd9dc7c3c6ec5538eeb89d08eb2b1eff78572bc"
-sha256_texto: "efae85cdb2ab12e72b7aa6d5f73049f4ad943c593caba5c4461391509a03e3b2"
+sha256_texto: "8fcc71d6365650742717cc8a82f88b9d08cd94a8d57ff05056139f1c8bb71403"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,23 +23,23 @@ INSTITUI O DIA MUNICIPAL DA PESSOA PORTADORA DE DEFICIÊNCIA VISUAL NO MUNICÍPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica instituído o Dia Municipal da Pessoa Portadora de Deﬁciência Visual no Município de Campinas, a ser comemorado anualmente no dia 21 de setembro.
+**Art. 1º** - Fica instituído o Dia Municipal da Pessoa Portadora de Deficiência Visual no Município de Campinas, a ser comemorado anualmente no dia 21 de setembro.
 
-**Parágrafo único** - A data ora instituída passará a constar do Calendário Oﬁcial de Eventos do Município.
+**Parágrafo único** - A data ora instituída passará a constar do Calendário Oficial de Eventos do Município.
 
-**Art. 2º** - O Dia Municipal da Pessoa Portadora de Deﬁciência Visual terá por objetivo promover ações que visem:
+**Art. 2º** - O Dia Municipal da Pessoa Portadora de Deficiência Visual terá por objetivo promover ações que visem:
 
 I - Difundir o sistema Braille como sistema próprio de escrita e leitura das pessoas cegas, estimulando a produção de textos Braille que facilitem a comunicação, o acesso à informação e ao entretenimento.
 
 II - O desenvolvimento de programas e ações na área da saúde ocular e da prevenção à cegueira, acesso a medicamentos de uso contínuo, prótese ocular e bengalas.
 
-III - A formação, capacitação e sensibilização dos proﬁssionais das mais diversas áreas, para atuarem junto às pessoas portadoras de deﬁciência visual.
+III - A formação, capacitação e sensibilização dos profissionais das mais diversas áreas, para atuarem junto às pessoas portadoras de deficiência visual.
 
-IV - A realização de palestras e eventos educativos junto aos familiares, bem como campanhas públicas através de ampla divulgação junto aos mais diversos meios de comunicações que esclareçam às potencialidades, direitos e deveres das pessoas portadoras de deﬁciência visual.
+IV - A realização de palestras e eventos educativos junto aos familiares, bem como campanhas públicas através de ampla divulgação junto aos mais diversos meios de comunicações que esclareçam às potencialidades, direitos e deveres das pessoas portadoras de deficiência visual.
 
-V - A promoção de cursos que qualiﬁquem as pessoas portadoras de deﬁciência visual para o mercado de trabalho.
+V - A promoção de cursos que qualifiquem as pessoas portadoras de deficiência visual para o mercado de trabalho.
 
-**Art. 3°** - O Município de Campinas ﬁca autorizado a realizar convênios, parcerias, termos de cooperação com empresas, entidades civis e órgãos não-governamentais, para viabilizar as ações instituídas no artigo 2º desta Lei.
+**Art. 3°** - O Município de Campinas fica autorizado a realizar convênios, parcerias, termos de cooperação com empresas, entidades civis e órgãos não-governamentais, para viabilizar as ações instituídas no artigo 2º desta Lei.
 
 **Art. 4º** - As despesas decorrentes com a execução da presente Lei, correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

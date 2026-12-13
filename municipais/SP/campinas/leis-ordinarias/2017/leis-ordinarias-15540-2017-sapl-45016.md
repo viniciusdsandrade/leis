@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45016"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45016/45016_texto_integral.pdf"
 sha256_fonte: "539ef6a7b24abcc1a72170cbb05d2da1e48052b52379bcdf7a8ce1310c307cd4"
-sha256_texto: "973ff99b137f02311ed795d65d544a4c914c9a2dd8b09b22edbea2ba0971dd45"
+sha256_texto: "56ebdad830b922c43ae0f99226efddbce5fa52eddf1971a8fca77e8988fb51ad"
 baixado_em: "2026-10-21"
 ---
 
@@ -87,7 +87,7 @@ XXVII - lote de terreno inscrito na matrícula nº 74.852 sob nº 01 da quadra C
 
 XXVIII - lote de terreno inscrito na matrícula nº 74.853 sob nº 02 da quadra C do loteamento denominado Polo de Alta Tecnologia de Campinas - Polo I, situado no município e comarca de Campinas-SP, medindo 131,00m de frente para a Avenida
 
-3, 14,14m em curva na confl uência da Avenida 3 e Rua 2; 140,00m nos fundos onde confronta com o lote 3; da frente aos fundos, do lado esquerdo mede 66,00m e confronta com a Rua 2, e do lado direito mede 75,00m e confronta com o lote 1, encerrando a área de 10.482,63m2;
+3, 14,14m em curva na confluência da Avenida 3 e Rua 2; 140,00m nos fundos onde confronta com o lote 3; da frente aos fundos, do lado esquerdo mede 66,00m e confronta com a Rua 2, e do lado direito mede 75,00m e confronta com o lote 1, encerrando a área de 10.482,63m2;
 
 XXIX - lote de terreno inscrito na matrícula nº 74.854 sob nº 03 da quadra C do loteamento denominado Polo de Alta Tecnologia de Campinas - Polo I, situado no município e comarca de Campinas-SP, medindo 127,02m em linha reta, 62,83m em curva e 12,36m novamente em linha reta, sempre de frente para a Rua 2, de um lado mede 140,00m e confronta com o lote 2, por 127,83m de outro lado onde confronta com os lotes 4 e 5, todos da mesma quadra, encerrando a área de 12.044,60m2, sendo este terreno de forma irregular;
 

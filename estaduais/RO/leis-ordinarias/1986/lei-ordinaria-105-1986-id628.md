@@ -45,7 +45,7 @@ Rondônia constitui uma única circunscrição, dividindo-se, para efeito da adm
 
 .2
 
-**Art. 133** - As Comarcas serão classifi cadas pelos seguintes critérios:
+**Art. 133** - As Comarcas serão classificadas pelos seguintes critérios:
 
 I - movimento forense;
 

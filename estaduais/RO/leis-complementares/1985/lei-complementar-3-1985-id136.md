@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa de
 
 **Art. 1º** As tabelas de vencimentos constantes dos Anexos IV, VII da Lei Complementar n° 2,de 24.12.84, ficam, na conformidade de seu artigo 13, parágrafo único, corrigi das aplicando-se-lhes os percentuais de aumento já concedidos ao funcionalismo público civil do Estado.
 
-**Art. 2º** Os valores das tabelas de vencimentos constantes dos Anexos IV e VII da Lei Complementar n? 2, de 24.12.84, já devidamente corrigidos na forma do Art. 10, fi cam reajustados em vinte por cento (20%), reajuste este extensivo aos servidores ainda não incluídos no Plano de Classificação de Cargos e Empregos, a partir de 1° de maio de 1985.
+**Art. 2º** Os valores das tabelas de vencimentos constantes dos Anexos IV e VII da Lei Complementar n? 2, de 24.12.84, já devidamente corrigidos na forma do Art. 10, ficam reajustados em vinte por cento (20%), reajuste este extensivo aos servidores ainda não incluídos no Plano de Classificação de Cargos e Empregos, a partir de 1° de maio de 1985.
 
 Ofictei, #° 830 de die 3015185 Diário Pablicado no Exata дл: 44
 
@@ -83,7 +83,7 @@ III - Especialista em Orientação Educa cional, Código: M-706.
 
 art. 2º da presente Lei, é extensivo aos servidores dos Poderes Le gislativo e Judiciário.
 
-**Art. 15** Caso o futuro valor a ser fi xado para o salário-mínimo ultrapasse os níveis de vencimentos pa ra enquadramento dos servidores estaduais, terão estes assegurado como vencimento o novo valor do salário-mínimo.
+**Art. 15** Caso o futuro valor a ser fixado para o salário-mínimo ultrapasse os níveis de vencimentos pa ra enquadramento dos servidores estaduais, terão estes assegurado como vencimento o novo valor do salário-mínimo.
 
 Fls. 5 Esta Lei Complementar entra
 

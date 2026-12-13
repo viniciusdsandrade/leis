@@ -87,7 +87,7 @@ Art. 16-
 
 § Io - A antigüidade em cada Posto ou Graduação, é contada a partir da data da assinatura do ato da respectiva promoção, declaração ou inclusão, salvo quando estiver taxativamente fixada outra data.
 
-§ 5o - Nos casos de promoção coletiva, a hierarquia será defi nida por ato do Governador do Estado para os Oficiais PM e por ato do Comandante Geral para os Praças PM, observando-se para determinar a precedência sucessivamente:
+§ 5o - Nos casos de promoção coletiva, a hierarquia será definida por ato do Governador do Estado para os Oficiais PM e por ato do Comandante Geral para os Praças PM, observando-se para determinar a precedência sucessivamente:
 
 Art. 19-
 

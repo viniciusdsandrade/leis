@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37870"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37870/37870_texto_integral.pdf"
 sha256_fonte: "0ba3592529808db320d520f502a61812a3f60ff62283278589f9c43177a58a17"
-sha256_texto: "084df5d90448c5107c11221b6ec37ff3631bf3edd41a88c07c222efca3ab966f"
+sha256_texto: "cf023db5f594dda8ad8d2c4e1cc8b6597a348c1bd7305c317f26b338581f57c1"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº 14.738 DE 19 DE DEZEMBRO DE 2013 AUTORIZA O MUNICÍPIO A CELEBRAR TERMO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica o Poder Executivo Municipal autorizado a celebrar o termo de filiação à Associação Paulista de Municípios, entidade privada sem fi ns lucrativos, respectivamente inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda - CNPJ/MF sob o nº 43.821.388/0001-02, para consecução dos objetivos e finalidades previstos em seu estatuto social.
+Art. 1º- Fica o Poder Executivo Municipal autorizado a celebrar o termo de filiação à Associação Paulista de Municípios, entidade privada sem fins lucrativos, respectivamente inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda - CNPJ/MF sob o nº 43.821.388/0001-02, para consecução dos objetivos e finalidades previstos em seu estatuto social.
 
-Art. 2º- Fica o Poder Executivo autorizado a contribuir mensalmente para a entidade mencionada no art. 1º desta Lei os valores que forem defi nidos pela Assembleia Geral daquela associação, na forma prevista no estatuto social da entidade.
+Art. 2º- Fica o Poder Executivo autorizado a contribuir mensalmente para a entidade mencionada no art. 1º desta Lei os valores que forem definidos pela Assembleia Geral daquela associação, na forma prevista no estatuto social da entidade.
 
 Art. 3º- O Município consignará, obrigatoriamente, a contribuição mensal de que trata esta Lei nos orçamentos futuros.
 

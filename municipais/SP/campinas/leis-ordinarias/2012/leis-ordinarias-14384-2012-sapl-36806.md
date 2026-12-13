@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOSIA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36806"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36806/36806_texto_integral.pdf"
 sha256_fonte: "92a76b6b65f6e7864edc37b788567d01543f8378481ba233234e3559b22d9c6f"
-sha256_texto: "136a9bf42ce0428daef41d48e7f6a5557e1d4ee789d514783c4875bdc0e4a7f9"
+sha256_texto: "c41b404bddccf9e971bcbf27a5cf4a4ac891a75c3ad97e0ff265fd26e07bee3c"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.384 DE 12 DE SETEMBRO DE 2012 OBRIGA A PREFEITURA MUNICIPAL DE CAMPIN
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município a Lei 14.384, de 12 de setembro de 2012:
 
-**Art. 1º** A Prefeitura de Campinas, através de seu órgão competente, ﬁca obrigada a instalar rampas de acesso a cadeirantes, sinalização especial para deﬁcientes visuais no piso e elevadores, nas escolas onde funcionam seções eleitorais no Município de Campinas, de modo a garantir a autonomia dos munícipes portadores de deﬁ ciência ou mobilidade reduzida às seções eleitorais especiais.
+**Art. 1º** A Prefeitura de Campinas, através de seu órgão competente, fica obrigada a instalar rampas de acesso a cadeirantes, sinalização especial para deficientes visuais no piso e elevadores, nas escolas onde funcionam seções eleitorais no Município de Campinas, de modo a garantir a autonomia dos munícipes portadores de deficiência ou mobilidade reduzida às seções eleitorais especiais.
 
 **Art. 2º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignando no orçamento vigente, a cargo da Secretaria da Cidadania, Assistência e Inclusão Social.
 

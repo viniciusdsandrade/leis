@@ -41,7 +41,7 @@ Lei Complementar deverá observar o contido nos §§ 49 e 5Q do arti go 40 da Co
 
 **Art. 7°** - As despesas decorrentes da presente Lei Complementar, correrão a conta das dotações orçamen tárias consignadas em favor da Polícia Militar.
 
-**Art. 89** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos fi nanceiros a 19 de maio de 1995.
+**Art. 89** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 19 de maio de 1995.
 
 **Art. 99** - Revogam-se as disposições em contrário.
 

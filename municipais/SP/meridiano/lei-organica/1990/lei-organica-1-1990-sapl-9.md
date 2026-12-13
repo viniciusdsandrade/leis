@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Texto com emendas publi
 fonte: "https://sapl.meridiano.sp.leg.br/norma/9"
 fonte_texto: "https://sapl.meridiano.sp.leg.br/media/sapl/public/normajuridica/1990/9/leiorganica.pdf"
 sha256_fonte: "5e7cc1d331f65ff8d2e128f02fde32a67c1f9034cb26d92b922744563c411e83"
-sha256_texto: "5d3bf335222fd15e907a9636dc1fafe0bf93386afc37494508d2b313161e9242"
+sha256_texto: "3efda14da9c9738367f1451aea0964cc82e9b82167d67442c0b2357759222989"
 baixado_em: "2026-10-15"
 ---
 
@@ -73,7 +73,7 @@ d) - C:l'rLiuão do Ór rtiío f arr. n dárin p-;tadu;r! n lJil nltlnl - Clpal 
 
 e) - r:n rLidno fllniLitla pe l a Prpfei lll ra otr pt>J;-~; ::>lll'rn - L<H i ,, s d P 1 d rH fl , :i o , rJ P S il tiiJ <? e de S a Q 11 r i1 n ç a P Úb l i c n li o L t ,111 1 , - -
 
-rot l i fi ca ndn a r><ir,Lê-nci l d o or~co l n · fl~b l ica o dos p or. tos U(' r.otJrJe A pol l r i al 111 pnv••·H,;"ío - ·~n dr> .
+rot l i fica ndn a r><ir,Lê-nci l d o or~co l n · fl~b l ica o dos p or. tos U(' r.otJrJe A pol l r i al 111 pnv••·H,;"ío - ·~n dr> .
 
 Câmara Municipal de Mer idiano
 
@@ -145,7 +145,7 @@ Câmara Municipal de Meridiano
 
 XX - r~quJnmenlar a uli liz H,lln elo•. loqr;Jrl nuro•; rt~lli\_ co~ r> , "'·PPti.tlm,•nle no ror[mnlro u rbnno , deLnrrn1nar o itirH r l - rio e> or. pnnlnr; d~ rarnda dos Lransrorlns r:olctivoo ; .,XI - I ix.H os loca is de r!'>lacionarnP.nto dP l~..ci-; c d!!\_
 
-XXll - cn nt:e rJer , pe r mitir ou a u lor l 7ar 0'1 r;ervir;.os d!' tran.,rorte colPLivo e de l~xis , fi xando as r especlivas tarifas;
+XXll - cn nt:e rJer , pe r mitir ou a u lor l 7ar 0'1 r;ervir;.os d!' tran.,rorte colPLivo e de l~xis , fixando as r especlivas tarifas;
 
 XXII I - fixilr e si nalizar as 1onas dA sil~ncio e de -- - tr~n~ito e lr~fpgn em cn ndi ç 5cs esnec1ais ;
 
@@ -495,7 +495,7 @@ SEÇÃO I I I Das Atr i b uiç Ões da Câ ma r a Mun i cipa l Art . 3<1 - Co mp
 
 i n s t i tu i r e arrecadar os t r ibutos de sua - - J - compet rncia , llrm como arlico r suas r ondas ;
 
-11 - auto r izar isençÕrs e anistias fi scais e a - remiRsão de d Ívid~s ;
+11 - auto r izar isençÕrs e anistias fiscais e a - remiRsão de d Ívid~s ;
 
 -t$~ '~~~ Câmara Municipal de Meri dia no ~
 
@@ -869,7 +869,7 @@ r1 • -:n -
 
 Par~qrafo ~nico - Os cargos sao de livro nomoaçao o do mi ssio do Profoilo .
 
-Art. 7) - 1\ I oi Municipa l o9Label,..cerá as nlnllu~t,Õrs­ dos auxili<lro:l direton do Prefeito, defi nind o- .lhos a comprLÔncl.l, deveras e r osponsobilidados .
+Art. 7) - 1\ I oi Municipa l o9Label,..cerá as nlnllu~t,Õrs­ dos auxili<lro:l direton do Prefeito, definind o- .lhos a comprLÔncl.l, deveras e r osponsobilidados .
 
 **Art. 74** - SÃll condiçÕes OG'le nci ai s pnr a o invo nlidu ro- no carqo do ~PcroLário ou Di r etor equivalente :
 
@@ -1127,7 +1127,7 @@ Parág rafo 8nico - Os atos co n sta n ~ es dos 1tens II e III deste artigo , po
 
 SEÇ A'O I V Das Pr oibiçÕes
 
-Art . 9 1 - O Pre f e i to , o Vice - Prefeito , os Vereadores e os se rvidores mu n icipais , be m como as pessoas li gadas a qualquer - deles po r mat ri mÔnio ou pa rentesco , afi m ou c onsa nguin io , até c segundo g rau , ou por adoção , nao poderão contra ta r com o municÍ-- pio , s ubsisti ndo a proibição até 06 ( seis ) meses apÓs findas as rs spectivas fun ç Ões .
+Art . 9 1 - O Pre f e i to , o Vice - Prefeito , os Vereadores e os se rvidores mu n icipais , be m como as pessoas li gadas a qualquer - deles po r mat ri mÔnio ou pa rentesco , afim ou c onsa nguin io , até c segundo g rau , ou por adoção , nao poderão contra ta r com o municÍ-- pio , s ubsisti ndo a proibição até 06 ( seis ) meses apÓs findas as rs spectivas fun ç Ões .
 
 Parág r a fo 8n ico ~ Não se incl uem ne s ta proibição os cont ratos cujas c láu oula s e condi çÕes sejam unifor mes para todos - os interessados .
 
@@ -1141,7 +1141,7 @@ Art . 93 - A Prefeitura e a Câmara sao obrigadas a fo~ necor a qua l q ue r int
 
 Câ ma ra Municip al de Meridiano
 
-fle. -44 - meemo prezo deverão atende r às r equisiçÕes judici ais s e outro não - for fi xa do pelo J u!z . Par ág rafo Único - As ce rtidÕes rela t i vas ao Poder Exe- cutivo s e r ão f ornecidas pel o Sec retár i o ou Dire tor da admi nistração da Pre f eitura, exc e to as decl aratÓrias da e f etivo e xercicio do car- go da Pre feito , que serão fornecidae pe lo Presidente da Câmare . CAP !TULO lll Dos Bane Muni c ipais
+fle. -44 - meemo prezo deverão atende r às r equisiçÕes judici ais s e outro não - for fixa do pelo J u!z . Par ág rafo Único - As ce rtidÕes rela t i vas ao Poder Exe- cutivo s e r ão f ornecidas pel o Sec retár i o ou Dire tor da admi nistração da Pre f eitura, exc e to as decl aratÓrias da e f etivo e xercicio do car- go da Pre feito , que serão fornecidae pe lo Presidente da Câmare . CAP !TULO lll Dos Bane Muni c ipais
 
 **Art. 94** Cabe ao Prefeito a adm i nistração do3 bens m~ nic ipais, res pei ta da a competência da C~ma ra quanto equeles utiliz~ dos em eeus sorwiços.
 
@@ -1255,7 +1255,7 @@ I - O produto de ar r eca dação do impos t o da Uni - ão s o b re r endas o p
 
 IV - Vinte e cinco por cento do produto da a rre - c ada çã o do impo s to do Es tado sob r e ope raç ões r e lati va à circul a ç ã o de merc ado r ias e s obr e pre s t ações de s ervi ç os de tran s por t e i n te - - re stad ual e i ntermunicipa l e comunic ação . Ar t . 117 - A fixação dos preços pÚ blicos, dev i dos pe l a util i zaç ão de be ns , s c rviços · e atividades munic i pa i s , s e rá f e ita- pe lo Pre f e ito Munic ipa l me dia nte edição de de creto. Par á gra f o Único - As tar ifas dos se r viços pÚblicos de - verã o c ob r i r os se us cu s t os , sendo re ajus t á ve i s qua ndo s e torna r e m defici e n tes o u e xce dentes .
 
-**Art. 118** - Ne nhum con t r ibui nt e será o br ig ado ~ o paga -- mento de qua l que r tr i buto l ança do pe l a Pr e f e itura , s e m prévia notl fi c ação. § lQ - Con s ide r a - se notific ação a en t rega do avi so do lançamen t o no dom i cÍl io fi scal do c ont ri buinte , nos te r mos da l e - g isl açã o f e de r al per tine nte.
+**Art. 118** - Ne nhum con t r ibui nt e será o br ig ado ~ o paga -- mento de qua l que r tr i buto l ança do pe l a Pr e f e itura , s e m prévia notl fi c ação. § lQ - Con s ide r a - se notific ação a en t rega do avi so do lançamen t o no dom i cÍl io fiscal do c ont ri buinte , nos te r mos da l e - g isl açã o f e de r al per tine nte.
 
 § 2Q - Do lançame nto do tributo cabe r e cur s o a o Pr e fe i t o, a ssegurado pa ra s ua in ter pos ição o praz o de 15 ( quinze ) di as ,- c ontados da no t i f ic a ção.
 
@@ -1277,7 +1277,7 @@ li - ex aminar e emitir parecer s obre os planos e prog r amas de inv e st iment
 
 **§ 1** 2 - As emendas serão apresentadas na Comi ss ão que sobre elas emitirá parecer, o aprec i adas na forma r egimental.
 
-**§ 22** - As emendas ao pro j eto de lei do orçame nto anual ou aos proj etos que o modifi quem somente podem De r aprovados caso :
+**§ 22** - As emendas ao pro j eto de lei do orçame nto anual ou aos proj etos que o modifiquem somente podem De r aprovados caso :
 
 I - se jam compatÍ veis com o plano plurian ual; 11 - indiquem os recursos nece ssá rios, admi tidos apo nas os provenien tes de anulação de de·spesas , exclu Ídas as que incl dam sob re: a)- dotaçÕes para pessoal e seus enca r gos ; b)- serviço de dfvida; ou 111 \_ sejam relacionodoo: a)- com a correção de erros ou emissÕes, ou b)- com os dispositivos do texto do projeto de lei .
 
@@ -1389,7 +1389,7 @@ P~r~gra f o Qn i co - C on s ti tuir~ oxi g;ncJa indisp.n-;~vel ­ a a prr~cnta�
 
 Ar t . 147 - O Muni c {pi o c ui dar~ do desenvolvimento das obra s e se r vi ç os relativo s ao saneame nto e urb a ni smo, com a assi~ l~ncia da l niin A do Es t ado , s ob conrliç~es e s tabel ec i das na loi - complementa r fo do ral.
 
-CAP(TULO IV Da fom!lia , da Educaç ã o , da Cultura e do Desporto Art . 148 - O Munic{pio di s pe nsa rá proteçio e s pecial a o ca sa me nto e a ss e g urar ~ condiçÕe s morais , fl s ícas e soc i ai s indis - pe nsáv e i s a o dese nvo J vime nt. o, segur nn-; n e e s La bil ida de da f am{li a .
+CAP(TULO IV Da fom!lia , da Educaç ã o , da Cultura e do Desporto Art . 148 - O Munic{pio di s pe nsa rá proteçio e s pecial a o ca sa me nto e a ss e g urar ~ condiçÕe s morais , fls ícas e soc i ai s indis - pe nsáv e i s a o dese nvo J vime nt. o, segur nn-; n e e s La bil ida de da f am{li a .
 
 § l Q - Ser ã o pr oporcionadas aos in teressados t od a s as facil id ade s pa ra a celebração do ca s amento .
 
@@ -1521,13 +1521,13 @@ prego ~~ t;cnico• , métodos e subsL~ ncias qup comportem ri sco r -a a v1na ,
 
 Câmara Municipal de Meridia no
 
-fl s . - 62 - I
+fls . - 62 - I
 
 VI - pr omovPr a educ ~ç ~ o ambiP nt ~ l nm tnrlos os n1 vais d P e nsino P a c o n scionlizaç~o p~hlica pa ra a p rP ~ p r v a ç ~ o dp meio ambiente ;
 
 VII - prote"er a f aun~ o a florA , vPd ad ,~ , n~ fo r - ma da lei , a s práticas que coloque m Rm risco 9tJa função ecolÓ g i ca , p r ovoquem a extinção de esp ~ c i eD ou subme ta m os animai s a c runld~ de .
 
-~ 29 - Aque l e que e x p lor a r recu r sos mi ne r ai5 fi ca ob r~ gado ~ re c upp r a r o mpi o a mbie n t e deg r ada do , do aco r do c nm soluç~" t é cnicil Pxi q ida pP lo Ór gão p ~ b l i co competen te , nil fo r ma d ~ l Pi .
+~ 29 - Aque l e que e x p lor a r recu r sos mi ne r ai5 fica ob r~ gado ~ re c upp r a r o mpi o a mbie n t e deg r ada do , do aco r do c nm soluç~" t é cnicil Pxi q ida pP lo Ór gão p ~ b l i co competen te , nil fo r ma d ~ l Pi .
 
 **§ 3º** - As c o nd utas e ativ ida de s c on s i de r adas le5ivas - ao me i o ambinntA s uj Pi ta r ão os infr a t ores , pessoas fÍ glca s ou j u- r Í d ic as , a RB n ç ~P s penais A a dmi n i st r ativas , inde pe nde ntemen t e de ob ri gaç ão de repa ra r os dano s caus a dos .
 

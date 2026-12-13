@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36969"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36969/36969_texto_integral.pdf"
 sha256_fonte: "cd46fb3b1c2a830cecf7df161f46be287f0a153478f69964a543cee281a74512"
-sha256_texto: "470b72e6388af1a0ba87864515405131a8a4f617bb6a176a5c1efd9e6655471b"
+sha256_texto: "133c226994a99093830ee82003292125a00dbb335806cb8f11f6b17f01b33994"
 baixado_em: "2026-10-21"
 ---
 
@@ -26,11 +26,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica criado no Município, o Censo da Economia Verde, cujo objetivo é o de mapear as questões e demandas da economia verde local.
 
-**Art. 2º** O Censo da Economia Verde Municipal se desenvolverá através da identiﬁcação dos munícipes que possuam atividades ambientalmente responsáveis e contribuirá para a formação de um cadastro verde abrangendo as áreas de ecoeducação, ecoprodução, ecosserviços, ecoturismo, pontos de descarte e reciclagem de resíduos e ONGs (Organizações Não Governamentais).
+**Art. 2º** O Censo da Economia Verde Municipal se desenvolverá através da identificação dos munícipes que possuam atividades ambientalmente responsáveis e contribuirá para a formação de um cadastro verde abrangendo as áreas de ecoeducação, ecoprodução, ecosserviços, ecoturismo, pontos de descarte e reciclagem de resíduos e ONGs (Organizações Não Governamentais).
 
-**Parágrafo único** A adesão por parte das empresas e instituições em participar do censo as classiﬁcará como “Verdes”.
+**Parágrafo único** A adesão por parte das empresas e instituições em participar do censo as classificará como “Verdes”.
 
-**Art. 3º** O Executivo Municipal através de seu órgão competente divulgará as informações apuradas pelo Censo da Economia Verde no site oﬁcial da Prefeitura.
+**Art. 3º** O Executivo Municipal através de seu órgão competente divulgará as informações apuradas pelo Censo da Economia Verde no site oficial da Prefeitura.
 
 **Art. 4º** O Poder Executivo regulamentará a presente Lei, por meio de decreto, no que couber.
 

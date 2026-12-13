@@ -51,11 +51,11 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS DA UNIÃO - 17189911 A 0261 4.865.195,44 PRINCIPAL TOTAL R$ 4.865.195,44
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015021936 e o código CRC 696F0CD8.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015021936 e o código CRC 696F0CD8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.471874/2020-01 SEI nº 0015021936
 

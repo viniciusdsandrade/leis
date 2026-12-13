@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36966"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36966/36966_texto_integral.pdf"
 sha256_fonte: "1c863c529f308463e0a8c2979bef251bfcba8f892f20e2d6c9368a2c4e79b6ff"
-sha256_texto: "d620184e4a71994d9352a360356907f4d4085c24f181493a0c20dfd094701aab"
+sha256_texto: "c211f3101062437c590935c6fa9d04d5baed44c17a9c3765d0b77030793a6bd6"
 baixado_em: "2026-10-21"
 ---
 
@@ -26,9 +26,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** As pessoas inscritas no Registro Brasileiro de Doadores de Medula Óssea (REDOME) terão atendimento preferencial e prioritário em todos os estabelecimentos comerciais, bancários, de serviços e similares no Município de Campinas.
 
-**Parágrafo único** A preferência e prioridade de que trata o caput do presente artigo garante que as pessoas inscritas no Registro Brasileiro de Doadores de Medula Óssea (REDOME) não se sujeitem às ﬁ las comuns, devendo ser atendidas nas ﬁlas de atendimento preferencial, incluindo-se para os serviços bancários, mesmo que o doador não seja cliente da agência bancária.
+**Parágrafo único** A preferência e prioridade de que trata o caput do presente artigo garante que as pessoas inscritas no Registro Brasileiro de Doadores de Medula Óssea (REDOME) não se sujeitem às fi las comuns, devendo ser atendidas nas filas de atendimento preferencial, incluindo-se para os serviços bancários, mesmo que o doador não seja cliente da agência bancária.
 
-**Art. 2º** Todos os estabelecimentos discriminados no artigo 1º deverão, obrigatoriamente, aﬁxar em local visível a garantia de preferência e prioridade de atendimento às pessoa inscritas no Registro Brasileiro de Doadores de Medula Óssea (REDOME),
+**Art. 2º** Todos os estabelecimentos discriminados no artigo 1º deverão, obrigatoriamente, afixar em local visível a garantia de preferência e prioridade de atendimento às pessoa inscritas no Registro Brasileiro de Doadores de Medula Óssea (REDOME),
 
 **Art. 3º** O não cumprimento ao estabelecimento na presente Lei sujeitará os infratores à multa de 100 (cem) UFICs (Unidades Fiscais de Campinas), devidos em dobro na reincidência, que deverá ser inscrita em Dívida Ativa e cobrada coercitivamente, no caso de não pagamento.
 

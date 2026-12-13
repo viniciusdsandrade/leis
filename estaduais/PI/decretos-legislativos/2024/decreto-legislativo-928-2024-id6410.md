@@ -25,7 +25,7 @@ DECRETO LEGISLATIVO
 
 **Art. 1º** Fica concedida a "Medalha de Mérito Legislativo" ao Sr. Fernando Marques de Freitas Aragão.
 
-**Art. 2º** A "Medalha de Mérito Legislativo" será conferida como honraria do Poder Legislativo às entidades, associações, instituições ﬁnanceiras e aos estabelecimentos comerciais, proﬁssionais liberais, esportistas e a todos aqueles que se destacarem pela relevância dos serviços prestados junto à população do estado do Piauí, em sua área de atuação, ou pela efetiva contribuição prestada para a valorização do Poder Legislativo.
+**Art. 2º** A "Medalha de Mérito Legislativo" será conferida como honraria do Poder Legislativo às entidades, associações, instituições financeiras e aos estabelecimentos comerciais, profissionais liberais, esportistas e a todos aqueles que se destacarem pela relevância dos serviços prestados junto à população do estado do Piauí, em sua área de atuação, ou pela efetiva contribuição prestada para a valorização do Poder Legislativo.
 
 **Art. 3º** A homenagem será conferida pela Assembleia Legislativa do estado do Piauí através do projeto proposto por qualquer de seus membros.
 
@@ -59,7 +59,7 @@ Senhor Fernando Marques de Freitas Aragão,
 
 Ao cumprimentá-lo, comunico a Vossa Senhoria, que acolhendo proposição do Deputado Georgiano Neto, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder- lhe a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 928, de 26 de novembro de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

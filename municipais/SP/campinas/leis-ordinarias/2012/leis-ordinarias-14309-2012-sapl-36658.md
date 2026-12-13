@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36658"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36658/36658_texto_integral.pdf"
 sha256_fonte: "4e1fff62611fc2f43dedde0011230ae6469104b2f08e532fc16036e91410c564"
-sha256_texto: "dc32116b28e47e3c847721e92dd78d1d020633eb44f09067fac29815218963b9"
+sha256_texto: "bcb67835548a3e10ee6a5cf36ceddd8183f53845242acdfa43450bbca69767c7"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ Nº UNIDADE NOME UG Nº AÇÃO VALOR GESTORA 523000 SERVIÇOS TÉCNICOS GERAIS -
 
 **Art. 3º** Os recursos que darão cobertura às ações descritas no Art. 2º serão os provenientes das seguintes fontes:
 
-I - R$ 4.100.000,00 (quatro milhões e cem mil reais) através do superávit ﬁnanceiro na Autarquia Municipal SETEC - Serviços Técnicos Gerais, conforme disposto no inciso I, § 1º, Art. 43, da Lei nº 4.320, de 17 de março de 1964;
+I - R$ 4.100.000,00 (quatro milhões e cem mil reais) através do superávit financeiro na Autarquia Municipal SETEC - Serviços Técnicos Gerais, conforme disposto no inciso I, § 1º, Art. 43, da Lei nº 4.320, de 17 de março de 1964;
 
 II - por anulação parcial no referido Orçamento-Programa, da seguinte dotação:
 

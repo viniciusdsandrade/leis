@@ -53,7 +53,7 @@ Senhora Lúcia Maria de Sousa Aguiar dos Santos,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la de que, acolhendo proposição do Deputado Marden Menezes, a Assembleia Legislativa do Estado do Piauí aprovou, com base na Resolução nº 384, de 14 de junho de 2006, e de conformidade com o disposto no art. 19, inciso VI, alínea "j", do Regimento Interno desta Casa Legislativa, atribuir-lhe a Medalha do Mérito Legislativo "Dr. Dirceu Arcoverde", materializado através do Decreto Legislativo nº 835, de 09 de abril de 2024, via original anexa, em razão dos relevantes serviços prestados à saúde no Estado do Piauí.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

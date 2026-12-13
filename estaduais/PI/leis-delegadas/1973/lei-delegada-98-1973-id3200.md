@@ -363,7 +363,7 @@ Parágrafo Único - o provimento das classes seguintes feito por promoção, con
 
 **Art.18º** - Enquanto não for regulamentado o Instituto de Acesso, ficam estabelecidas para o pessoal do DAG as normas estipu ladas no Regimento Interno, obedecidos os seguintes princípios: 1º - O acesso exigirá prova de títulos e de suficiên-' cia. 2º - Terão direito o acesso os funcionários estáveis ' com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
-**Art.19º** - Para efeito do que trata o artigo anterior, fi cam estabelecidas as seguintes afinidades:
+**Art.19º** - Para efeito do que trata o artigo anterior, ficam estabelecidas as seguintes afinidades:
 
 b) Técnico em Contabilidade ASSISTENTE.. • Cr$ 504,00 Classe- A .... • Cr$ 624,00 Classe- B .... . Cr$ 781,00 Classe- C.... .. Cr$ 976,00
 
@@ -375,7 +375,7 @@ Parágrafo Único - o provimento das classes seguintes será feito por promoçã
 
 **Art. 18º** - Enquanto não for regulamentado o Instituto de Acesso, ficam estabelecidas para o pessoal do DAG as normas estipu ladas no Regimento Interno, obedecidos os seguintes princípios: 1º - O acesso exigirá prova de títulos e de suficiên-' cia. 2º - Terão direito o acesso os funcionários estáveis ' com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
-**Art.19º** - Para efeito do que trata o artigo anterior, fi cam estabelecidas as seguintes afinidades:
+**Art.19º** - Para efeito do que trata o artigo anterior, ficam estabelecidas as seguintes afinidades:
 
 ANEXO IÙ QUADRO DOS CARGOS EM COMISSÃO SIMBOLO DENOMINAÇÃO QUANTIDADE DIRETOR GERAL
 

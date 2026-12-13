@@ -277,7 +277,7 @@ cursos oriundos dos orçamentos fiscal e da seguridade social, inclusi ve median
 
 DA POLÍTICA DE APLICAÇÃO DAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
-**Art. 32** - As agências financeiras ofi ciais de fomento, na concéssão/dê^^sfinanciamentos, observarão as se guintes políticas:
+**Art. 32** - As agências financeiras oficiais de fomento, na concéssão/dê^^sfinanciamentos, observarão as se guintes políticas:
 
 \ - redução das desigualdades intra e in ter-regionais; \ \ II -t defesa do meio ambiente;
 

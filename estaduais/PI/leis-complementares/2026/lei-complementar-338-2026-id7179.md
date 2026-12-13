@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 338, DE 04 DE AGOSTO DE 2026
 
-Dispõe sobre a alteração da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, para reestruturar a carreira de Técnico Judiciário do Poder Judiciário do Estado do Piauí, retirar a condição de cargo em extinção, promover a uniﬁcação dos cargos da carreira e estabelecer novas regras para ingresso e exercício do cargo e outras providências​.
+Dispõe sobre a alteração da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, para reestruturar a carreira de Técnico Judiciário do Poder Judiciário do Estado do Piauí, retirar a condição de cargo em extinção, promover a unificação dos cargos da carreira e estabelecer novas regras para ingresso e exercício do cargo e outras providências​.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, SEVERO MARIA EULÁLIO NETO , Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte Lei Complementar:
 
 **Art. 1º** A reestruturação da carreira de Técnico Judiciário do Poder Judiciário do Estado do Piauí será realizada com base nas disposições desta Lei.
 
-**Parágrafo único.** A reestruturação da carreira de Técnico Judiciário compreende a retirada da condição de cargo em extinção, a promoção da uniﬁcação dos cargos da carreira e estabelecimento de novas regras para ingresso e exercício do cargo.
+**Parágrafo único.** A reestruturação da carreira de Técnico Judiciário compreende a retirada da condição de cargo em extinção, a promoção da unificação dos cargos da carreira e estabelecimento de novas regras para ingresso e exercício do cargo.
 
 **Art. 2º** O inciso II e o parágrafo único do art. 6º da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, passam a vigorar com a seguinte redação:
 
@@ -45,11 +45,11 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 1
 
 **Art. 6º** Os cargos atualmente integrantes da carreira de Técnico Judiciário passam a constituir cargo único denominado Técnico Judiciário, níveis 1B a 7B, referências I, II e III, da Área Administrativa.
 
-**§ 1º** A uniﬁcação de que trata este artigo observará a equivalência remuneratória e a compatibilidade dos requisitos de investidura.
+**§ 1º** A unificação de que trata este artigo observará a equivalência remuneratória e a compatibilidade dos requisitos de investidura.
 
-**§ 2º** A uniﬁcação não implica provimento derivado, transposição, ascensão ou qualquer forma de investidura sem prévia aprovação em concurso público.
+**§ 2º** A unificação não implica provimento derivado, transposição, ascensão ou qualquer forma de investidura sem prévia aprovação em concurso público.
 
-**§ 3º** Aos atuais ocupantes dos cargos abrangidos pela uniﬁcação é assegurada a preservação dos direitos adquiridos.
+**§ 3º** Aos atuais ocupantes dos cargos abrangidos pela unificação é assegurada a preservação dos direitos adquiridos.
 
 **§ 4º** Os ocupantes do cargo de Técnico Judiciário atuarão prioritariamente na execução de atividades integrantes de rotinas administrativas das unidades administrativas e judiciais.
 
@@ -135,7 +135,7 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 4
 
 a) confeccionar minutas, atos ordinatórios, emitir informações e manifestações;
 
-b) veriﬁcar a regularidade formal e legal de petições e processos;
+b) verificar a regularidade formal e legal de petições e processos;
 
 c) realizar estudos e pesquisas na legislação, na jurisprudência e na doutrina pertinente para fundamentar a análise de processo;
 
@@ -145,15 +145,15 @@ ANALISTA JUDICIAL e) realizar serviços de natureza judiciária na respectiva á
 
 f) inserir, atualizar e consultar informações em base de dados;
 
-g) veriﬁcar e certiﬁcar decurso de prazos processuais;
+g) verificar e certificar decurso de prazos processuais;
 
 h) atender ao público interno e externo;
 
-i) redigir, digitar e conferir expedientes diversos, dar ﬁel cumprimento às determinações judiciais e executar outras atividades de mesma natureza e grau de complexidade.
+i) redigir, digitar e conferir expedientes diversos, dar fiel cumprimento às determinações judiciais e executar outras atividades de mesma natureza e grau de complexidade.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 5
 
-a) realizar tarefas relacionadas à administração de recursos humanos, materiais, patrimoniais, orçamentários e ﬁnanceiros, de desenvolvimento organizacional, licitações e contratos, contadoria e auditoria;
+a) realizar tarefas relacionadas à administração de recursos humanos, materiais, patrimoniais, orçamentários e financeiros, de desenvolvimento organizacional, licitações e contratos, contadoria e auditoria;
 
 b) emitir informações e pareceres; elaborar, analisar e interpretar dados e demonstrativos, implementar, acompanhar e avaliar projetos pertinentes à área de atuação;
 
@@ -171,7 +171,7 @@ a) cumprir, pessoalmente e na forma da lei, as ordens e os atos judiciais;
 
 b) lavrar certidões e autos dos mandados na forma da lei;
 
-c) certiﬁcar, expressamente, a data, a hora e o local do deslocamento para realização completa do ato judicial, mencionando as circunstâncias essenciais relacionadas à sua execução, e as situações adversas que diﬁcultaram ou impediram o cumprimento do ato;
+c) certificar, expressamente, a data, a hora e o local do deslocamento para realização completa do ato judicial, mencionando as circunstâncias essenciais relacionadas à sua execução, e as situações adversas que dificultaram ou impediram o cumprimento do ato;
 
 d) retirar, diariamente, os OFICIAL DE JUSTIÇA E mandados; AVALIADOR
 
@@ -185,7 +185,7 @@ h) avaliar os bens penhorados e/ou arrestados nos atos processuais, sem prejuíz
 
 a) realizar atividades de nível superior que envolvam a elaboração de projetos para criação e manutenção de banco de dados corporativo, planejando seu layout físico e lógico;
 
-b) instalar, conﬁgurar, gerenciar, monitorar e adequar o funcionamento de sistemas gerenciadores de bancos de dados;
+b) instalar, configurar, gerenciar, monitorar e adequar o funcionamento de sistemas gerenciadores de bancos de dados;
 
 c) criar estratégias de auditoria e melhoria da performance do banco de dados, realizando a instalação de upgrades, downgrades, patches
 
@@ -205,11 +205,11 @@ h) emitir pareceres técnicos, relatórios, informações e outros documentos of
 
 i) elaborar documentação técnica relativa aos procedimentos e controles;
 
-j) elaborar especiﬁcações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
+j) elaborar especificações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
 
 k) gerir contratos com fornecedores de bens e serviços de tecnologia da informação;
 
-l) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados em informática.
+l) realizar atividades que exijam conhecimentos específicos e aprofundados em informática.
 
 a) realizar atividades de nível superior que envolvam a gestão de informação, análise e diagnóstico das necessidades dos usuários;
 
@@ -221,7 +221,7 @@ c) estabelecer e monitorar a utilização de normas e padrões para o desenvolvi
 
 d) elaborar projetos de sistemas de informação de acordo com a metodologia de desenvolvimento de sistemas vigente;
 
-e) levantar e especiﬁcar os casos de uso, utilizando artefatos definidos na metodologia;
+e) levantar e especificar os casos de uso, utilizando artefatos definidos na metodologia;
 
 f) construir protótipos de telas e sistemas;
 
@@ -235,7 +235,7 @@ j) efetivar treinamentos relativos à utilização dos sistemas de informação,
 
 k) realizar alterações, manutenções DESENVOLVIMENTO e adequações necessárias ao bom funcionamento dos sistemas;
 
-l) acompanhar e avaliar o desempenho dos sistemas implantados, identiﬁcando e providenciando as medidas corretivas competentes;
+l) acompanhar e avaliar o desempenho dos sistemas implantados, identificando e providenciando as medidas corretivas competentes;
 
 m) planejar estrategicamente e analisar os sistemas de informações;
 
@@ -243,25 +243,25 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 9
 
 n) administrar os componentes reutilizáveis e repositórios;
 
-o) monitorar a certiﬁcação e inspecionar os modelos e códigos de sistemas;
+o) monitorar a certificação e inspecionar os modelos e códigos de sistemas;
 
 p) elaborar e manter o modelo corporativo de dados;
 
 q) administrar os dados;
 
-r) elaborar especiﬁcações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
+r) elaborar especificações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
 
 s) gerir os contratos com fornecedores de bens e serviços de tecnologia da informação;
 
-t) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de tecnologia da informação;
+t) realizar atividades que exijam conhecimentos específicos e aprofundados de tecnologia da informação;
 
 u) desenvolver outras atribuições de mesma natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-a) realizar atividades de nível superior que envolvam o projeto de redes de computadores, deﬁnindo a topologia e a conﬁguração necessária;
+a) realizar atividades de nível superior que envolvam o projeto de redes de computadores, definindo a topologia e a configuração necessária;
 
 b) instalar, customizar e manter os recursos de rede;
 
-c) analisar a utilização e o desempenho das redes de computadores, identiﬁcando os problemas e promovendo as correções no ambiente operacional;
+c) analisar a utilização e o desempenho das redes de computadores, identificando os problemas e promovendo as correções no ambiente operacional;
 
 d) planejar a evolução da rede, visando à melhoria na qualidade dos serviços;
 
@@ -271,9 +271,9 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 10
 
 aquisição, à implantação e ao uso adequados dos recursos de rede;
 
-f) avaliar e especiﬁcar as necessidades de hardware e software básico e de apoio;
+f) avaliar e especificar as necessidades de hardware e software básico e de apoio;
 
-g) conﬁgurar ambientes operacionais,
+g) configurar ambientes operacionais,
 
 h) instalar, customizar e manter software básico e de apoio;
 
@@ -287,7 +287,7 @@ m) analisar a viabilidade de instalação de novas aplicações no ambiente oper
 
 n) desenvolver sistemáticas, estudos, normas, procedimentos e padronização das características técnicas, visando à melhoria da segurança e dos serviços prestados;
 
-o) elaborar especiﬁcações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
+o) elaborar especificações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
 
 p) gerir contratos com fornecedores de bens e de serviços de
 
@@ -295,23 +295,23 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 11
 
 tecnologia da informação;
 
-q) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de tecnologia da informação, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+q) realizar atividades que exijam conhecimentos específicos e aprofundados de tecnologia da informação, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 a) realizar estudo e análise de interfaceamento de projetos;
 
 b) elaborar e acompanhar a execução de projetos arquitetônicos dentro do complexo arquitetônico dos prédios do Poder Judiciário;
 
-c) elaborar relatórios referentes ao andamento, execução e ﬁnalização das obras executadas pelo Poder Judiciário;
+c) elaborar relatórios referentes ao andamento, execução e finalização das obras executadas pelo Poder Judiciário;
 
 d) providenciar e manter atualizado os levantamentos das condições físicas dos imóveis pertencentes ao Poder Judiciário; ARQUITETO
 
-e) ﬁscalizar e acompanhar as atividades das obras de construção, manutenção, ampliação, reforma e executar o projeto e operacionalização referente aos serviços de arquitetura;
+e) fiscalizar e acompanhar as atividades das obras de construção, manutenção, ampliação, reforma e executar o projeto e operacionalização referente aos serviços de arquitetura;
 
 f) propor a elaboração e a aplicação de normas e de procedimentos técnicos na sua área de atuação;
 
 g) exercer outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-a) avaliar os casos, elaborando estudo ou perícia social, com a ﬁnalidade de subsidiar ou assessorar a autoridade judiciária no conhecimento dos aspectos socioeconômicos, culturais, interpessoais, familiares, institucionais, comunitários e
+a) avaliar os casos, elaborando estudo ou perícia social, com a finalidade de subsidiar ou assessorar a autoridade judiciária no conhecimento dos aspectos socioeconômicos, culturais, interpessoais, familiares, institucionais, comunitários e
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 12
 
@@ -321,7 +321,7 @@ b) emitir laudos técnicos, pareceres e resposta a quesitos, por escrito ou verb
 
 c) desenvolver ações de aconselhamento, orientação, encaminhamento, prevenção e outros, no que se refere às questões sociojurídicas;
 
-d) desenvolver atividades especíﬁcas em quaisquer unidades jurisdicionais;
+d) desenvolver atividades específicas em quaisquer unidades jurisdicionais;
 
 e) estabelecer e aplicar procedimentos técnicos de mediação junto ao grupo familiar em situação de conflito;
 
@@ -329,9 +329,9 @@ f) contribuir e/ou participar de trabalhos que visem à integração do Poder Ju
 
 g) acompanhar visitas de pais às crianças, em casos excepcionais, quando determinado judicialmente;
 
-h) ﬁscalizar instituições e/ou programas que atendam criança e adolescente sob medida protetiva e/ou em cumprimento de medida socioeducativa, quando da ASSISTENTE SOCIAL determinação judicial, em conformidade com a legislação vigente;
+h) fiscalizar instituições e/ou programas que atendam criança e adolescente sob medida protetiva e/ou em cumprimento de medida socioeducativa, quando da ASSISTENTE SOCIAL determinação judicial, em conformidade com a legislação vigente;
 
-i) realizar trabalhos junto à equipe multiproﬁssional com objetivo de atender à solicitação de estudo psicossocial;
+i) realizar trabalhos junto à equipe multiprofissional com objetivo de atender à solicitação de estudo psicossocial;
 
 j) elaborar mensal e anualmente relatório estatístico, quantitativo e qualitativo sobre as atividades desenvolvidas, bem como pesquisas e estudos, com vistas a
 
@@ -341,29 +341,29 @@ manter e melhorar a qualidade do trabalho;
 
 k) supervisionar estágio de alunos do curso de serviço social, mediante prévia autorização do Tribunal de Justiça;
 
-l) planejar e coordenar as atividades técnicas e administrativas especíﬁcas do setor social;
+l) planejar e coordenar as atividades técnicas e administrativas específicas do setor social;
 
 m) elaborar e manter atualizado cadastro de recursos da comunidade;
 
-n) elaborar, implementar, coordenar, executar e avaliar, controlando e ﬁscalizando se necessário, planos, programas e projetos que sejam do âmbito de atuação do serviço social, de acordo com as diretrizes ﬁxadas pelo Tribunal, nos serviços de atendimento a magistrados e servidores;
+n) elaborar, implementar, coordenar, executar e avaliar, controlando e fiscalizando se necessário, planos, programas e projetos que sejam do âmbito de atuação do serviço social, de acordo com as diretrizes fixadas pelo Tribunal, nos serviços de atendimento a magistrados e servidores;
 
 o) assessorar a alta Administração, sempre que necessário, nas questões relativas à matéria do serviço social.
 
 p) atender a todas as determinações judiciais relativas à prática do serviço social.
 
-a) realizar auditorias internas (avaliações e consultorias) e outros trabalhos correlatos nas diversas unidades, órgãos, secretarias, superintendências, coordenadorias, departamentos e seções do Poder Judiciário, observados os limites para manutenção da independência, sendo vedada a emissão de parecer - salvo disposição em contrário do Tribunal de Contas do Estado desde que não conﬂite com as determinações do Conselho Nacional de Justiça - no curso regular de processos administrativos ou que possa comprometer processo de auditoria futura;
+a) realizar auditorias internas (avaliações e consultorias) e outros trabalhos correlatos nas diversas unidades, órgãos, secretarias, superintendências, coordenadorias, departamentos e seções do Poder Judiciário, observados os limites para manutenção da independência, sendo vedada a emissão de parecer - salvo disposição em contrário do Tribunal de Contas do Estado desde que não conflite com as determinações do Conselho Nacional de Justiça - no curso regular de processos administrativos ou que possa comprometer processo de auditoria futura;
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 14
 
-b) realizar em sede de auditoria a ﬁscalização contábil, ﬁnanceira, orçamentária, operacional, patrimonial e de pessoal do Tribunal e avaliar os resultados obtidos pela Administração quanto à economicidade e eficiência;
+b) realizar em sede de auditoria a fiscalização contábil, financeira, orçamentária, operacional, patrimonial e de pessoal do Tribunal e avaliar os resultados obtidos pela Administração quanto à economicidade e eficiência;
 
 c) acompanhar em sede de auditoria a execução das diretrizes, objetivos e metas previstas no Plano Plurianual (PPA) e a execução orçamentária, examinando a conformidade com os limites e destinações estabelecidos;
 
 d) assessorar a Presidência no acompanhamento do cumprimento das determinações expedidas pelo TCE-PI, nos acórdãos das prestações de contas anuais, e pelo Conselho Nacional de Justiça nas matérias pertinentes a auditoria AUDITOR (NR) e prestação de contas;
 
-e) elaborar relatórios e/ou instrumentos resumidos de fácil entendimento no exercício das atividades de auditoria interna relacionadas à ﬁscalização e avaliação:
+e) elaborar relatórios e/ou instrumentos resumidos de fácil entendimento no exercício das atividades de auditoria interna relacionadas à fiscalização e avaliação:
 
-e.1) dos sistemas contábil, ﬁnanceiro, orçamentário, de pessoal e demais sistemas administrativos e operacionais, recomendando medidas para o saneamento de irregularidades ou impropriedades;
+e.1) dos sistemas contábil, financeiro, orçamentário, de pessoal e demais sistemas administrativos e operacionais, recomendando medidas para o saneamento de irregularidades ou impropriedades;
 
 e.2) de quaisquer atos ou procedimentos dos quais resultem receitas ou realização de despesas para o Poder Judiciário;
 
@@ -381,51 +381,51 @@ a) examinar planos de contas do Poder Judiciário;
 
 b) realizar cálculos necessários à liquidação de julgados e à atualização de valores de títulos, guias e depósitos judiciais;
 
-c) realizar conciliação bancária e analisar demonstrações ﬁnanceiras dos órgãos do Poder Judiciário;
+c) realizar conciliação bancária e analisar demonstrações financeiras dos órgãos do Poder Judiciário;
 
-CONTADOR d) realizar escrituração, demonstrações e análises contábeis conforme deﬁnido pelo Conselho Federal de Contabilidade;
+CONTADOR d) realizar escrituração, demonstrações e análises contábeis conforme definido pelo Conselho Federal de Contabilidade;
 
-e) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de contabilidade, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+e) realizar atividades que exijam conhecimentos específicos e aprofundados de contabilidade, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 16
 
-a) realizar atividades a ﬁm de promover e de preservar a saúde de magistrados, servidores e seus dependentes;
+a) realizar atividades a fim de promover e de preservar a saúde de magistrados, servidores e seus dependentes;
 
 b) planejar, organizar, supervisionar e/ou executar serviços de enfermagem, tais como a realização de serviços emergenciais, o acompanhamento a pacientes, a manutenção dos prontuários atualizados, o controle do estoque e das condições de uso dos materiais, equipamentos, ENFERMEIRO medicamentos, soluções, aparelhos e instrumentos utilizados no atendimento;
 
 c) planejar e/ou participar de programas de saúde e da elaboração de relatórios;
 
-d) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de enfermagem, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+d) realizar atividades que exijam conhecimentos específicos e aprofundados de enfermagem, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 17
 
-a) realizar atividades de nível superior a ﬁm de garantir os padrões de qualidade técnica e de segurança das obras e reparos de ediﬁcações, bem como a adequada manutenção de instalações;
+a) realizar atividades de nível superior a fim de garantir os padrões de qualidade técnica e de segurança das obras e reparos de edificações, bem como a adequada manutenção de instalações;
 
-b) planejar e elaborar orçamentos, projetos e especiﬁcações nas obras e serviços de engenharia do Poder Judiciário;
+b) planejar e elaborar orçamentos, projetos e especificações nas obras e serviços de engenharia do Poder Judiciário;
 
 c) elaborar laudos e termos de referências na área de engenharia necessários à contratação de obras e serviços respectivos; ENGENHEIRO CIVIL
 
-d) realizar a avaliação de imóveis para ﬁns de aquisição, alienação e locação;
+d) realizar a avaliação de imóveis para fins de aquisição, alienação e locação;
 
-e) assessorar a comissão de licitação na contratação de obras e serviços de engenharia, bem como acompanhar e ﬁscalizar a execução dos serviços contratados;
+e) assessorar a comissão de licitação na contratação de obras e serviços de engenharia, bem como acompanhar e fiscalizar a execução dos serviços contratados;
 
-f) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de engenharia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+f) realizar atividades que exijam conhecimentos específicos e aprofundados de engenharia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 18
 
-a) realizar atividades a ﬁm de garantir os padrões de qualidade técnica na geração, transmissão, distribuição e utilização de energia elétrica, bem como a adequada manutenção e reparo das instalações;
+a) realizar atividades a fim de garantir os padrões de qualidade técnica na geração, transmissão, distribuição e utilização de energia elétrica, bem como a adequada manutenção e reparo das instalações;
 
-b) planejar e elaborar orçamentos, especiﬁcações, projetos elétricos e termos de referência;
+b) planejar e elaborar orçamentos, especificações, projetos elétricos e termos de referência;
 
-c) assessorar a comissão de ENGENHEIRO ELETRICISTA licitação na contratação de obras e serviços de engenharia elétrica, bem como acompanhamento e ﬁscalização da execução dos serviços contratados;
+c) assessorar a comissão de ENGENHEIRO ELETRICISTA licitação na contratação de obras e serviços de engenharia elétrica, bem como acompanhamento e fiscalização da execução dos serviços contratados;
 
-d) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de engenharia elétrica, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pel a autoridade superior.
+d) realizar atividades que exijam conhecimentos específicos e aprofundados de engenharia elétrica, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pel a autoridade superior.
 
 a) elaborar diagnóstico fisioterapêutico;
 
 b) realizar atividades destinadas à promoção, ao tratamento e à recuperação da saúde de pacientes mediante a aplicação de técnicas fisioterapêuticas;
 
-FISIOTERAPEUTA c) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de fisioterapia;
+FISIOTERAPEUTA c) realizar atividades que exijam conhecimentos específicos e aprofundados de fisioterapia;
 
 d) redigir, digitar e conferir expedientes diversos e executar outras atividades de mesma natureza e grau de complexidade que venham a ser determinadas pela autoridade superior.
 
@@ -445,13 +445,13 @@ f) Recomendar ou realizar tratamento especializado;
 
 g) Desempenhar ações preventivas e curativas dos problemas de linguagem oral, escrita, audição e problemas psicomotores;
 
-h) Preencher e visar mapas de FONOAUDIÓLOGO (AC) produção, ﬁcha médica com diagnósticos e tratamento;
+h) Preencher e visar mapas de FONOAUDIÓLOGO (AC) produção, ficha médica com diagnósticos e tratamento;
 
 i) Preencher relatórios comprobatórios de atendimentos;
 
 j) Indicar medidas de higiene pessoal;
 
-h) Executar tarefas aﬁns, inclusive as editadas no respectivo regulamento da profissão;
+h) Executar tarefas afins, inclusive as editadas no respectivo regulamento da profissão;
 
 l) Manter registros dos pacientes examinados, anotando a conclusão diagnóstica, tratamento e evolução do distúrbio, para efetuar orientação terapêutica adequada;
 
@@ -469,7 +469,7 @@ juntas médicas, em especial para fim de aposentadoria e licença;
 
 d) controlar as condições de uso dos equipamentos e aparelhos utilizados no atendimento médico;
 
-e) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de medicina, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+e) realizar atividades que exijam conhecimentos específicos e aprofundados de medicina, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 a) Realizar consultas, exames, diagnósticos e inspeções de saúde, principalmente relacionadas à saúde ocupacional;
 
@@ -479,7 +479,7 @@ c) Providenciar a remoção de pacientes para instituições hospitalares em cas
 
 d) Emitir laudos médicos e pareceres, conceder licenças para tratamento de saúde;
 
-e) Homologar atestados médicos emitidos por proﬁssionais externos ao quadro do Tribunal;
+e) Homologar atestados médicos emitidos por profissionais externos ao quadro do Tribunal;
 
 f) Atuar em perícias médicas e em MÉDICO (NR) programas de educação e prevenção de doenças;
 
@@ -487,15 +487,15 @@ g) Prescrever e administrar medicamentos;
 
 h) Efetuar o controle de estoque e das condições de uso de equipamentos, materiais, instrumentos e medicamentos utilizados para atendimento médico;
 
-i) Colaborar na ﬁscalização das condições de higiene e segurança dos locais de trabalho;
+i) Colaborar na fiscalização das condições de higiene e segurança dos locais de trabalho;
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 21
 
-j) Atuar na realização os exames para admissão, retorno ao trabalho, periódicos, em especial daqueles expostos a maior risco de acidentes de trabalho ou de doenças proﬁssionais, bem como efetuar perícias, auditorias e sindicâncias médicas e auxiliar na elaboração do planejamento das referidas ações;
+j) Atuar na realização os exames para admissão, retorno ao trabalho, periódicos, em especial daqueles expostos a maior risco de acidentes de trabalho ou de doenças profissionais, bem como efetuar perícias, auditorias e sindicâncias médicas e auxiliar na elaboração do planejamento das referidas ações;
 
-l) Emitir manifestações técnicas a ﬁm de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
+l) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
 
-m) Emitir manifestações técnicas a ﬁm de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
+m) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
 
 n) Redigir, digitar e conferir expedientes diversos, e;
 
@@ -505,13 +505,13 @@ a) prestar outras atividades assistência de especializada mesma a naturezae ae 
 
 b) coordenar campanhas de reeducação alimentar;
 
-c) realizar atividades que exijam conhecimentos especíﬁcos e NUTRICIONISTA aprofundados de nutrição, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior;
+c) realizar atividades que exijam conhecimentos específicos e NUTRICIONISTA aprofundados de nutrição, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior;
 
-d) acompanhar e ﬁscalizar a execução dos serviços contratados relacionados a sua área de atuação.
+d) acompanhar e fiscalizar a execução dos serviços contratados relacionados a sua área de atuação.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 22
 
-a) realizar atividades com o ﬁm de promover e preservar a saúde bucal de magistrados, servidores e dependentes;
+a) realizar atividades com o fim de promover e preservar a saúde bucal de magistrados, servidores e dependentes;
 
 b) diagnosticar e tratar afecções da cavidade oral;
 
@@ -519,9 +519,9 @@ c) executar perícias, além de elaborar e aplicar medidas preventivas relativas
 
 ODONTÓLOGO d) controlar o estoque e uso de equipamentos, aparelhos, materiais, instrumentos, medicamentos e soluções utilizados para atendimento odontológico;
 
-e) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de odontologia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+e) realizar atividades que exijam conhecimentos específicos e aprofundados de odontologia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-a) proceder à avaliação de crianças, adolescentes, adultos e idosos, elaborando o estudo psicológico, com a ﬁnalidade de subsidiar ou assessorar a autoridade judiciária no conhecimento dos aspectos psicológicos de sua vida familiar, institucional e comunitária, para que o magistrado decida e ordene as medidas cabíveis;
+a) proceder à avaliação de crianças, adolescentes, adultos e idosos, elaborando o estudo psicológico, com a finalidade de subsidiar ou assessorar a autoridade judiciária no conhecimento dos aspectos psicológicos de sua vida familiar, institucional e comunitária, para que o magistrado decida e ordene as medidas cabíveis;
 
 b) exercer atividades no campo da psicologia jurídica, numa abordagem clínica, realizando entrevistas psicológicas, individuais, grupais, de casal e família, além de devolutivas;
 
@@ -531,17 +531,17 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 23
 
 d) propor procedimentos a serem aplicados;
 
-e) realizar estudos de campo, através de visitas domiciliares, em abrigos, internatos, escolas e outras instituições, buscando uma discussão multiproﬁssional, intraequipe e extraequipe, para realizar o diagnóstico situacional e a compreensão da psicodinâmica das pessoas implicadas na problemática judicial em estudo;
+e) realizar estudos de campo, através de visitas domiciliares, em abrigos, internatos, escolas e outras instituições, buscando uma discussão multiprofissional, intraequipe e extraequipe, para realizar o diagnóstico situacional e a compreensão da psicodinâmica das pessoas implicadas na problemática judicial em estudo;
 
 f) proceder ao encaminhamento para psicodiagnóstico, terapia e atendimento especializado (escolar, fonoaudiológico, etc);
 
-g) realizar o acompanhamento de casos objetivando a clareza para deﬁnição da medida, avaliando a adaptação criança/família, reavaliando e constatando a efetivação de mudanças, veriﬁcando se os encaminhamentos a recursos sociais e psicológicos oferecidos na comunidade, e a aplicação das PSICÓLOGO medidas de proteção e socioeducativas foram efetivados;
+g) realizar o acompanhamento de casos objetivando a clareza para definição da medida, avaliando a adaptação criança/família, reavaliando e constatando a efetivação de mudanças, verificando se os encaminhamentos a recursos sociais e psicológicos oferecidos na comunidade, e a aplicação das PSICÓLOGO medidas de proteção e socioeducativas foram efetivados;
 
 h) aplicar técnicas de orientação, aconselhamento individual, casal e de família;
 
 i) fornecer subsídios por escrito (em processo judicial) ou verbalmente (em audiência), emitir laudos, pareceres e responder a quesitos;
 
-j) executar o cadastramento de casais interessados em adoção, de crianças adotáveis, crianças e adolescentes acolhidos, de recursos e programas comunitários psicossociais e de áreas aﬁns (educação, saúde, cultura e lazer), além de treinamento de famílias de apoio, visando a reinserção à família biológica ou substituta;
+j) executar o cadastramento de casais interessados em adoção, de crianças adotáveis, crianças e adolescentes acolhidos, de recursos e programas comunitários psicossociais e de áreas afins (educação, saúde, cultura e lazer), além de treinamento de famílias de apoio, visando a reinserção à família biológica ou substituta;
 
 k) promover a prevenção e controle da violência intrafamiliar e extrafamiliar, institucional contra
 
@@ -551,11 +551,11 @@ crianças e adolescentes e de condutas infracionais e violência doméstica e fa
 
 l) ministrar supervisão de estagiários de psicologia;
 
-m) elaborar pesquisas e estudos, ampliando o conhecimento psicológico na área do direito e da psicologia judiciária, levantando o perﬁl dos atendidos e dos psicólogos e assistentes sociais;
+m) elaborar pesquisas e estudos, ampliando o conhecimento psicológico na área do direito e da psicologia judiciária, levantando o perfil dos atendidos e dos psicólogos e assistentes sociais;
 
 n) fornecer indicadores para formulação de programas de atendimento, relacionados a medidas de proteção socioeducativas, na área da Justiça da Infância e Juventude, auxiliando na elaboração de políticas públicas, relativas à família, à infância e à juventude;
 
-o) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de psicologia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+o) realizar atividades que exijam conhecimentos específicos e aprofundados de psicologia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 25
 
@@ -565,15 +565,15 @@ b) instruir expedientes administrativos, elaborar relatórios, pareceres médico
 
 c) anotar em prontuários os atos médicos realizados, registrando inclusive impressão diagnóstica e MÉDICO PSIQUIATRA tratando, quando for o caso;
 
-d) preencher e visar mapas de atendimento, com ﬁns de elaborar relatórios mensais para consolidação de dados estatísticos;
+d) preencher e visar mapas de atendimento, com fins de elaborar relatórios mensais para consolidação de dados estatísticos;
 
 e) realizar exames criminológicos, bem como desempenhar outras atividades correlatas ou outras atribuições que possam vir a surgir, da mesma natureza e nível de complexidade, conforme as necessidades da área;
 
-f) realizar atividades que exijam conhecimentos especíﬁcos e aprofundados de psiquiatria, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
+f) realizar atividades que exijam conhecimentos específicos e aprofundados de psiquiatria, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 26
 
-a) organizar arquivos de documentos, livros, fotograﬁas e tudo o que diz respeito à memória do Poder Judiciário;
+a) organizar arquivos de documentos, livros, fotografias e tudo o que diz respeito à memória do Poder Judiciário;
 
 b) promover a adequada preservação de documentos e gestão de arquivos;
 
@@ -583,9 +583,9 @@ d) realizar estudos, atendimento a usuários e divulgação do acervo;
 
 e) realizar outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-a) documentar, catalogar, classiﬁcar, indexar livros, teses, bibliograﬁas, jurisprudências e outros documentos;
+a) documentar, catalogar, classificar, indexar livros, teses, bibliografias, jurisprudências e outros documentos;
 
-b) orientar consultas em pesquisas bibliográﬁcas e escolhas de publicações;
+b) orientar consultas em pesquisas bibliográficas e escolhas de publicações;
 
 c) treinar pessoal para catalogação BIBLIOTECÁRIO e elaborar estudos e projetos para geração e manutenção de bases de dados, conservação e desenvolvimento do acervo e modernização dos serviços;
 
@@ -617,7 +617,7 @@ LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 28
 
 movimentações, publicações, cumprimento de expedientes, controle de prazos, alimentação de sistemas informatizados e atualização de bancos de dados;
 
-e) auxiliar na execução, acompanhamento e controle de procedimentos administrativos, contratações, gestão documental, gestão patrimonial, gestão de materiais, orçamento, ﬁnanças, tecnologia da informação, comunicação institucional e demais atividades de suporte à gestão;
+e) auxiliar na execução, acompanhamento e controle de procedimentos administrativos, contratações, gestão documental, gestão patrimonial, gestão de materiais, orçamento, finanças, tecnologia da informação, comunicação institucional e demais atividades de suporte à gestão;
 
 TÉCNICO JUDICIÁRIO (AC) f) operar equipamentos, sistemas corporativos e ferramentas tecnológicas utilizados pelo Poder Judiciário, observadas as orientações técnicas e normativas aplicáveis;
 
@@ -643,7 +643,7 @@ c) realizar outras atribuições de natureza e grau de complexidade correlatos q
 
 a) garantir a adequada confecção e reparo de móveis e peças de madeira ou efetuar reparos em portas e móveis e peças de madeira;
 
-b) realizar a veriﬁcação e o controle da qualidade dos serviços de construção e montagem de quadros de aviso, tablados de MARCENEIRO madeira, estantes e divisórias e de conserto de móveis e peças de madeira, tais como portas, estantes, mesas, balcões, lambris, revestimentos em fórmica;
+b) realizar a verificação e o controle da qualidade dos serviços de construção e montagem de quadros de aviso, tablados de MARCENEIRO madeira, estantes e divisórias e de conserto de móveis e peças de madeira, tais como portas, estantes, mesas, balcões, lambris, revestimentos em fórmica;
 
 c) realizar outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
@@ -661,7 +661,7 @@ ANEXO IV Níveis de escolaridade exigidos para provimento de cargos efetivos
 
 NÍVEIS DE CARGO CURSOS ESCOLARIDADE EFETIVO
 
-Analista Judicial Bacharelado em Direito Oﬁcial de Justiça e Avaliador
+Analista Judicial Bacharelado em Direito Oficial de Justiça e Avaliador
 
 Bacharelado ou Analista Licenciatura Administrativo em geral
 

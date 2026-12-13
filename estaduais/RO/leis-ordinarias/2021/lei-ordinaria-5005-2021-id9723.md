@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 14.632.500,00 (quatorze milhões, seiscentos e trinta e dois mil e quinhentos reais), em favor da Unidade Orçamentária Secretaria de Estado de Finanças - SEFIN, para dar cobertura orçamentária à despesa corrente, no presente exercício, indicada no Anexo I.
 
-**Parágrafo único.** O superavit ﬁnanceiro indicado no caput deste artigo é proveniente de reprogramação do saldo ﬁnanceiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
+**Parágrafo único.** O superavit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
 
 **Art. 2°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 14.632.500,00 (quatorze milhões, seiscentos e trinta e dois mil e quinhentos reais), em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC, para dar cobertura orçamentária à despesa corrente, no presente exercício, indicada no Anexo III.
 
@@ -95,7 +95,7 @@ Lei N° 5.005, DE 20 DE MAIO DE 2021. (0018079394) SEI 0035.177705/2021-50 / pg.
 
 Meta física: Acumulativo.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018079394 e o código CRC 4BBC956F.
 

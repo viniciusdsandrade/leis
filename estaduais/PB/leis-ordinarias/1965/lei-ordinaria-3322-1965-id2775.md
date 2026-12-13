@@ -711,7 +711,7 @@ XXII - Promover a execução das decisões do Consêlho Supe rior do Ministério
 
 XXIII - Designar os promotores que devam servir junto as respectivas zonas eleitorais, nas comarcas da Capital e de Campina Grande, nos ca- sos previstos na lei eleitoral;
 
-XXIV - Exercer qualquer outra função, mesmo não especifi cada em lei, mas inerente ao Ministério Público ou que decorra implicitamente das atribuições acima referidas. CAPITULO III DO SUB PROCURADCE GERAL E SUAS ATRIBUIÇÕES
+XXIV - Exercer qualquer outra função, mesmo não especificada em lei, mas inerente ao Ministério Público ou que decorra implicitamente das atribuições acima referidas. CAPITULO III DO SUB PROCURADCE GERAL E SUAS ATRIBUIÇÕES
 
 **Art. 97** - 0 Sub-Procurador Geral será escolhido entre os representantes do Ministério Público de 3ª entrância, em promoção por mereci - mento e antiquidade, aiternadamente.
 
@@ -845,7 +845,7 @@ XXII - Exercer qualquer outra função que lhes fôr confe- rida en lei ou que r
 
 **Art. 114** - Na Comarca da Capital compete:
 
-I - Ao 1º Pronotor, funcionar como Curador de Massas Falidas e nos feitos distribuidos aos Juizes das 3ª, 4ª e 5ª Varas, quando se fi zer obrigatória a intervenção de representante do Ministério Público, nos têrmos da le-islação processual en vigôr;
+I - Ao 1º Pronotor, funcionar como Curador de Massas Falidas e nos feitos distribuidos aos Juizes das 3ª, 4ª e 5ª Varas, quando se fizer obrigatória a intervenção de representante do Ministério Público, nos têrmos da le-islação processual en vigôr;
 
 II - Ao 2ª Promotor, funcionar como Curador de Aciden- tes do Trabalho e de l'amilia e representar o Hinistério Público nos feitos atri- buidos aos Juizes das lª e 29, na forma da lei processual;
 

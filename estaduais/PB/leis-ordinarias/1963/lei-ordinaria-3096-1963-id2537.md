@@ -61,7 +61,7 @@ goro
 
 **Art. 49** - Para ocorrer as despesas com a exec u çao da pr~
 
-sente Lei, fi ca o Poder Exec utiv o autorizado a abrir um cré dito es p ecial até a
+sente Lei, fica o Poder Exec utiv o autorizado a abrir um cré dito es p ecial até a
 
 importância de Cr$ 300.000 , 00 (trezentos mil cruze iros ) .
 

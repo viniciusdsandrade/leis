@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 3°** Para efeito desta Lei, considera-se:
 
-r - ciclovia: pista destinada à circulação exclusiva de bicicletas, separada fi sicamente do tráfego comum; 11 - ciclofaixa: parte da pista de rolamento destinada à circulação exclusiva de bicicletas, delimitada por sinalização específica; IH - faixa compartilhada: ciclovia ou ciclofaixa onde o espaço destinado ao trânsito de bicicletas é compartilhado por pedestres ou veículos automotores, de acordo cotn regulamentação específica;
+r - ciclovia: pista destinada à circulação exclusiva de bicicletas, separada fisicamente do tráfego comum; 11 - ciclofaixa: parte da pista de rolamento destinada à circulação exclusiva de bicicletas, delimitada por sinalização específica; IH - faixa compartilhada: ciclovia ou ciclofaixa onde o espaço destinado ao trânsito de bicicletas é compartilhado por pedestres ou veículos automotores, de acordo cotn regulamentação específica;
 
 IV - bicicletário: local na via pública ou fora dela, destinado ao estacionamento de bi c icletas . ~
 

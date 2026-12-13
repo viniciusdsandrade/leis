@@ -39,9 +39,9 @@ Palácio do Governo do Estado de Rondônia, em 17 de agosto de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/08/2020, às 18:50, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/08/2020, às 18:50, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012962945 e o código CRC 1B050F31.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012962945 e o código CRC 1B050F31.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.295038/2020-62 SEI nº 0012962945
 

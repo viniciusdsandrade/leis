@@ -214,7 +214,7 @@ DISPOSIÇÕES GERAIS
 
 **Art. 25** - A liberação de auxílio representação, jetons, diárias e passagens fica condicionada à regularização de pendências anteriores, atendendo aos dispositivos contidos nesta Deliberação.
 
-Parágrafo Único - É de inteira responsabilidade da autoridade que autorizar a concessão destas verbas indenizatórias, na hipótese de ﬂexibilização ao disposto no caput deste artigo.
+Parágrafo Único - É de inteira responsabilidade da autoridade que autorizar a concessão destas verbas indenizatórias, na hipótese de flexibilização ao disposto no caput deste artigo.
 
 **Art. 26** - Os prazos que não estiverem dispostos nos artigos anteriores, observarão o prazo de 5 (cinco) dias contados da data do encerramento do ato que deveria ser praticado.
 

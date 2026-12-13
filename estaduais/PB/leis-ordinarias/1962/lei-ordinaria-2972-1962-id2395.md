@@ -35,15 +35,15 @@ b) No nível S.I. 15 o cargo de Tesoureiro;
 
 c) No nível S.I. 14 o cargo de Assistente Técnico;
 
-d) No nível S.T. 13 os titulares dos cargos de Ofi cial Judiciário, nível S.I. 12;
+d) No nível S.T. 13 os titulares dos cargos de Oficial Judiciário, nível S.I. 12;
 
-e) No nível S.T. 12 os titulares dos cargos de Ofi cial Judiciário, nível S.I. 11;
+e) No nível S.T. 12 os titulares dos cargos de Oficial Judiciário, nível S.I. 11;
 
-f) No nível S.I. 1l os titulares dos cargos de Ofi cial Judiciário, Nível S.I. 10;
+f) No nível S.I. 1l os titulares dos cargos de Oficial Judiciário, Nível S.I. 10;
 
-g) No nível S.I. 10 os titulares dos cargos de Ofi cial Judiciário, nível S.I. 9; de Bibliotecário-Arquivista, ní vel. S.I. 9 e de Zelador, nível S.I. 9;
+g) No nível S.I. 10 os titulares dos cargos de Oficial Judiciário, nível S.I. 9; de Bibliotecário-Arquivista, ní vel. S.I. 9 e de Zelador, nível S.I. 9;
 
-h) No nível S.T. 9 os titulares dos cargos de Ofi cial Judiciário, nível S.T. 8 e de Porteiro, nível S.I. 8; 1) No nível S.T. 8 os titulares dos cargos de Ofi cial Judiciário, ‚nível S.I. 7 e de Motorista, nível S.I. 7;
+h) No nível S.T. 9 os titulares dos cargos de Oficial Judiciário, nível S.T. 8 e de Porteiro, nível S.I. 8; 1) No nível S.T. 8 os titulares dos cargos de Oficial Judiciário, ‚nível S.I. 7 e de Motorista, nível S.I. 7;
 
 j) No nível S.T. 7 o titular do cargo de Auxiliar de Arquivo e Documentação, nível S.I. 6 e do cargo de Auxiliar Judiciário, nível S.I. 6;
 
@@ -61,7 +61,7 @@ p) No nível S.I. 1 os titulares do cargo atual de Servente, nível S.I. 1.
 
 **Parágrafo único** - Fica criado por esta Lei um car- go de Bibliotecário-Auxiliar, nível S.I. 3, isolado, de provi - mento efetivo.
 
-**Art. 38** - Ficam mantidas as atuais funções gratifi cadas de: Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária FG-18; Chefe da Secção de Orçamento e Conta bilidade, FG-15; Chefe da Secção de Pessoal, FG-15; Chefe da Secção de Biblioteca, Arquivo e Documentação, FG-15; Secretá - rio da Corregedoria Geral da Justiça, FG-15; Chefe do Serviço de Distribuição, FG-15; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, FG-12; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Pro- tocolo, FG-12; Chefe do Serviço de Empenho e Prestação de Con- tas, FG-12; Escrevente do 1ª Expediente, FG-15; Escrevente do 28 Expediente, FG-15; Escrevente do 38 Expediente, PG-15; Se- cretário da Presidência do Tribunal, FG-18; Porteiro, FG-10 e Pagador, PG-15.
+**Art. 38** - Ficam mantidas as atuais funções gratificadas de: Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária FG-18; Chefe da Secção de Orçamento e Conta bilidade, FG-15; Chefe da Secção de Pessoal, FG-15; Chefe da Secção de Biblioteca, Arquivo e Documentação, FG-15; Secretá - rio da Corregedoria Geral da Justiça, FG-15; Chefe do Serviço de Distribuição, FG-15; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, FG-12; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Pro- tocolo, FG-12; Chefe do Serviço de Empenho e Prestação de Con- tas, FG-12; Escrevente do 1ª Expediente, FG-15; Escrevente do 28 Expediente, FG-15; Escrevente do 38 Expediente, PG-15; Se- cretário da Presidência do Tribunal, FG-18; Porteiro, FG-10 e Pagador, PG-15.
 
 **Art. 4º** - Fica mantida a gratificação adicional por frios do Quadro de Pesso tempo de servigo como al da Secretaria do Tribunal, pelo art. 8º, da Lei nº 2.219, de 23 de Fevereiro de 1960.
 

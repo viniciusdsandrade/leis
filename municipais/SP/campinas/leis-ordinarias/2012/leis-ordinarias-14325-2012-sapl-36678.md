@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36678"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36678/36678_texto_integral.pdf"
 sha256_fonte: "869962b548776cadb9ad121b42f143062167041b52428eb0bbf9b98680148822"
-sha256_texto: "e0235662fbb63146bdedc6cff6cfa3db60a483f8a706e2cfd321527dee410fd0"
+sha256_texto: "4d58191f8239746b6915581a93bdb939856dfe41b9154c26d4116f4f5de6c693"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI N.º 14.325 DE 11 DE JULHO DE 2012 INSTITUI A DATA DE 10 DE DEZEMBRO COMO O 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituído o dia 10 de dezembro como o Dia Municipal do Catador de Material Reciclável, com o objetivo de divulgar a toda a sociedade campineira a importância dos proﬁssionais que realizam a coleta, separação e destinação dos materiais recicláveis.
+**Art. 1º** Fica instituído o dia 10 de dezembro como o Dia Municipal do Catador de Material Reciclável, com o objetivo de divulgar a toda a sociedade campineira a importância dos profissionais que realizam a coleta, separação e destinação dos materiais recicláveis.
 
 **Art. 2º** A Prefeitura Municipal dará ampla divulgação nos meios de comunicação, do Dia Municipal do Catador de Material Reciclável, dando ênfase à conscientização da sociedade para a importância da reciclagem de materiais.
 

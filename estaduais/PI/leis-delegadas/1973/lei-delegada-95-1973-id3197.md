@@ -129,7 +129,7 @@ Art. 9ª - À Coordenação do Centro de Treinamento Fazendário compete: Promov
 
 ##### SEÇÃO II DO CONSELHO DE CONTRIBUINTES Art. ll - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -147,7 +147,7 @@ Art. 9ª - À Coordenação do Centro de Treinamento Fazendário compete: Promov
 
 Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competência fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competência fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -165,7 +165,7 @@ DO CONSELHO DE CONTRIBUINTES
 
 **Art. 11** - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -279,7 +279,7 @@ Oficial de Gabinete
 
 Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competência fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competência fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 

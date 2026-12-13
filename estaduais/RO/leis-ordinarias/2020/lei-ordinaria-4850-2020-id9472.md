@@ -43,9 +43,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 INFRAESTRUTURA TOTAL R$ 2.151.543,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013351633 e o código CRC CE00F64E.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013351633 e o código CRC CE00F64E.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.321728/2020-27 SEI nº 0013351633
 

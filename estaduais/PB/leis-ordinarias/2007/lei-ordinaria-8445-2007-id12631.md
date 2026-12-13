@@ -45,7 +45,7 @@ IV - doações e o produto de outras receitas eventuais, quando vinculadas ou de
 
 § 1" Se os recursos ordinários destinados aos créditos orçamentários do FADA T alcançarem valor inferior ao mfnimo fixado no inciso In do caput deste artigo, deverá o Chefe do Poder Executivo, mediante Decreto, abrir crédito suplementar, para assegurar ao FADAT crédito orçamentário igualou superior ao montante definido no citado inciso.
 
-**§ 2°** Os recursos financeiros correspondentes aos créditos orçamentários, acrescidos de eventuais suplementações e créditos especIaIs, vinculados a recursos ordinários do Estado, serão fi nanceiramente disponibilizados para o F ADAT até o dia 30 (trinta) de cada mês do exercício financeiro.
+**§ 2°** Os recursos financeiros correspondentes aos créditos orçamentários, acrescidos de eventuais suplementações e créditos especIaIs, vinculados a recursos ordinários do Estado, serão financeiramente disponibilizados para o F ADAT até o dia 30 (trinta) de cada mês do exercício financeiro.
 
 **Art. 3°** Os recursos do FADAT serão exclusivamente aplicados na realização de despesas destinadas ao cumprimento de suas finalidades.
 

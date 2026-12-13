@@ -77,7 +77,7 @@ II - 0,20% 0,18% 0,16% 0,14% Coletor ..... 0,16% 0,14% 0,12% Escrivão 0,10% ...
 
 **Parágrafo único** - A designação para Coletor, em Coletoria da classe inicial, deverá recair, de prefe - rência, em Agente Fiscal que esteja ocupando a função gra tificada de Escrivão.
 
-**Art. 100** - Como auxilio, para compensar dife renças de caixa, ficam estabelecidas as seguintes gratifi cações mensais :
+**Art. 100** - Como auxilio, para compensar dife renças de caixa, ficam estabelecidas as seguintes gratificações mensais :
 
 a) $ 100,00 e @$ 90,00, respectivamente, pa- ra os Tesoureiros de 1ª e 2ª classes;
 

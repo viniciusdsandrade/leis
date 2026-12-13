@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/38105"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38105/38105_texto_integral.pdf"
 sha256_fonte: "fa8df1597c307016812d659370873b44f5feea765238c41081413d3dabdb2c0d"
-sha256_texto: "cb51328d4ceea28f60a7f72b0cf2d35a9ce2173c6f04e37a818d3e4ff8a5bce0"
+sha256_texto: "28f1281974fac5a38692b0617b493cb2230d2a4fdc20b256404da20d47858753"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedida Medalha "Exemplo Digno" a Vanilo Geraldo Mori Felix, pelos relevantes serviços prestados a Campinas no campo da segurança pública.
 
-**Art. 2º** - Ao homenageado será entregue medalha conforme especifi cações do artigo 16, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue medalha conforme especificações do artigo 16, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

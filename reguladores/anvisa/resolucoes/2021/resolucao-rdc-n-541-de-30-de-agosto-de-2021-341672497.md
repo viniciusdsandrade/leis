@@ -171,7 +171,7 @@ VII - tamanhos de seringas e escalas graduadas: numeração da escala;
 
 VIII - tamanhos de seringas e escalas graduadas: comprimento mínimo da escala;
 
-IX - dimensões: cilindro e ﬂange;
+IX - dimensões: cilindro e flange;
 
 X - haste/êmbolo;
 

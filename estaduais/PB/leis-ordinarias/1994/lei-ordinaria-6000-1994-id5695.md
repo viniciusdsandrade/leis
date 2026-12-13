@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - O Fundo de Apoio ao Desenvolvimento Indus trial da Paraíba - FAIN, instituído pela Lei no 4.856, de 29 de j~ lho de 1986, modificada pelas Leis nos 5.019, de 07 de abril de 1988 e 5.562, de 14 de janeiro de 1992, passa a ser regido pelas disposições constantes da presente Lei.
 
-**Art. 20** - O Fundo de Apoio ao Desenvolvimento In- dustrial da Paraíba - FAIN, destina-se à concessão de estímulos fi nanceiros para a implantação, relocalização, ampliação e revitali- zação de empreendimentos industriais e turísticos que sejam decla- rados, por seu Conselho Deliberativo, de relevante interesse para o desenvolvimento do Estado.
+**Art. 20** - O Fundo de Apoio ao Desenvolvimento In- dustrial da Paraíba - FAIN, destina-se à concessão de estímulos financeiros para a implantação, relocalização, ampliação e revitali- zação de empreendimentos industriais e turísticos que sejam decla- rados, por seu Conselho Deliberativo, de relevante interesse para o desenvolvimento do Estado.
 
 Parágrafo Onico - Os incentivos a que se refere es- te artigo serão concedidos com subsídios financeiros, sob a forma de aquisição de debêntures, subscrição de ações, empréstimos e prestação de garantias •.
 

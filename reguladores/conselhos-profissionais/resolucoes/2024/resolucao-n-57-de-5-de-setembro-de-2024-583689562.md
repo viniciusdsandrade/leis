@@ -57,7 +57,7 @@ V - Região Metropolitana: regulamentada pela Assembleia Legislativa de Minas Ge
 
 **§ 6º** As diárias serão pagas antecipadamente, exceto em casos emergenciais.
 
-**§ 7º** O CREFITO-4 MG poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, ﬂuvial, marítimo ou com carro da própria autarquia.
+**§ 7º** O CREFITO-4 MG poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, fluvial, marítimo ou com carro da própria autarquia.
 
 **Art. 4º** As verbas estabelecidas serão precedidas de convocação da presidência do CREFITO-4 MG ou a quem for por esta delegada tal competência por Portaria, exceto as do(a) próprio(a) Presidente.
 

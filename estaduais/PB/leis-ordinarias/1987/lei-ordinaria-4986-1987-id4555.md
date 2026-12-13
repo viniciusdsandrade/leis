@@ -21,7 +21,7 @@ LEI N.° 4.986 dezembro Reajusta vencimentos, gratificações e proven tos dos f
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os níveis de vencimento e valores das gratifi cações dos funcionários da Secretaria do Tribunal de Justiça do Estado são reajustados para os valores mensais constantes dos Anexos I a X, a esta Lei.
+**Art. 1º** - Os níveis de vencimento e valores das gratificações dos funcionários da Secretaria do Tribunal de Justiça do Estado são reajustados para os valores mensais constantes dos Anexos I a X, a esta Lei.
 
 **Art. 2º** - Respeitados os critérios de identidade de ca tegorias e/ou equivalência de funções estabelecidas no prágrafo primei ro do art. 73, da Constituição do Estado, os proventos dos inativos da Secretaria do Tribunal de Justiça são reajustados nos mesmos percen tuais aplicados aos funcionários em atividade.
 

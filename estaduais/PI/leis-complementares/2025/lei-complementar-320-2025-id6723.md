@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 " Art. 85. As comarcas do Poder Judiciário do Estado do Piauí são divididas em Entrância Inicial e Entrância Final.
 
-**Parágrafo único.** As comarcas anteriormente classiﬁcadas como de entrância intermediária serão reclassiﬁcadas como de entrância inicial ou ﬁnal, conforme o preenchimento dos critérios fixados no art. 88 desta Lei." (NR)
+**Parágrafo único.** As comarcas anteriormente classificadas como de entrância intermediária serão reclassificadas como de entrância inicial ou final, conforme o preenchimento dos critérios fixados no art. 88 desta Lei." (NR)
 
 **Art. 2º** Fica alterado o artigo 88 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação:
 
-"Art. 88. Para a classiﬁcação da comarca em entrância inicial ou ﬁnal, o Tribunal de Justiça observará o desenvolvimento de serviços judiciários, o interesse público, as condições sociais da sede da comarca e os requisitos:
+"Art. 88. Para a classificação da comarca em entrância inicial ou final, o Tribunal de Justiça observará o desenvolvimento de serviços judiciários, o interesse público, as condições sociais da sede da comarca e os requisitos:
 
 I - população mínima de 54.000 (cinquenta e quatro mil) habitantes na comarca;
 
@@ -35,7 +35,7 @@ II - número de eleitores não inferior a 60% (sessenta por cento) de sua popula
 
 III - número de casos novos distribuídos na comarca, no ano anterior à alteração, igual ou superior a 3.500 (três mil e quinhentos) processos.
 
-**Parágrafo único.** Os requisitos acima podem ser relativizados na hipótese de evidente interesse público, considerando diﬁculdade de provimento, extensão territorial e distância da capital. "(NR)
+**Parágrafo único.** Os requisitos acima podem ser relativizados na hipótese de evidente interesse público, considerando dificuldade de provimento, extensão territorial e distância da capital. "(NR)
 
 **Art. 3º** Fica alterado o artigo 94 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação:
 
@@ -89,11 +89,11 @@ III - 22 (vinte e dois) Postos Avançados de Atendimento com sede em Alto Longá
 
 **Art. 4º** Fica acrescido o inciso X e os parágrafos 4º a 7º, ao artigo 95 da Lei Complementar n. 266, de 20 de setembro de 2022, com a seguinte redação:
 
-"Art. 95. As 38 (trinta e oito) Varas e 2 (dois) Juizados de Violência Doméstica e Familiar contra a Mulher, da Comarca de Teresina, de entrância ﬁnal, cada uma com um juiz de direito, repartem-se em: ..................................................................................................................................................... .....................................................................................................................................................
+"Art. 95. As 38 (trinta e oito) Varas e 2 (dois) Juizados de Violência Doméstica e Familiar contra a Mulher, da Comarca de Teresina, de entrância final, cada uma com um juiz de direito, repartem-se em: ..................................................................................................................................................... .....................................................................................................................................................
 
-X - 1 (uma) Vara de Conﬂitos Fundiários, com competência exclusiva para o processamento e julgamento de conﬂitos fundiários coletivos urbanos e questões agrárias envolvendo imóveis rurais em todo o Estado. ..................................................................................................................................................... .....................................................................................................................................................
+X - 1 (uma) Vara de Conflitos Fundiários, com competência exclusiva para o processamento e julgamento de conflitos fundiários coletivos urbanos e questões agrárias envolvendo imóveis rurais em todo o Estado. ..................................................................................................................................................... .....................................................................................................................................................
 
-**§ 4º** A natureza agrária do litígio é deﬁnida por qualquer uma das condições fáticas a seguir presentes na causa:
+**§ 4º** A natureza agrária do litígio é definida por qualquer uma das condições fáticas a seguir presentes na causa:
 
 a) origem pública da terra cumulada com a necessidade de regularização fundiária;
 
@@ -109,7 +109,7 @@ Fundiária.
 
 **§ 6º** Sempre que necessário, o juiz requisitará apoio técnico ao Instituto de Terras do Piauí – INTERPI e/ou outros órgãos, mediante prévia celebração de Termo de Cooperação Técnica.
 
-**§ 7º** Serão instalados anexos da Vara de Conﬂitos Fundiários nas Comarcas de Bom Jesus, Uruçuí e Parnaíba, com o funcionamento disciplinado por Resolução do Tribunal de Justiça." (NR)
+**§ 7º** Serão instalados anexos da Vara de Conflitos Fundiários nas Comarcas de Bom Jesus, Uruçuí e Parnaíba, com o funcionamento disciplinado por Resolução do Tribunal de Justiça." (NR)
 
 **Art. 5º** Fica alterado o artigo 100 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação:
 
@@ -123,7 +123,7 @@ II - 2ª Vara, com competência para processar e julgar as ações cíveis em ge
 
 "Art. 119. O subsídio mensal dos desembargadores do Tribunal de Justiça corresponde a 90,25% (noventa inteiros e vinte e cinco centésimos por cento) do subsídio mensal dos Ministros do Supremo Tribunal Federal.
 
-**§ 1º** O Presidente do Tribunal de Justiça ﬁca autorizado a estabelecer o valor do subsídio dos seus desembargadores, observado o disposto no inciso XI do art. 37 da Constituição da República.
+**§ 1º** O Presidente do Tribunal de Justiça fica autorizado a estabelecer o valor do subsídio dos seus desembargadores, observado o disposto no inciso XI do art. 37 da Constituição da República.
 
 **§ 2º** O subsídio do cargo de Juiz de Direito de Entrância Final será 5% menor que o do Desembargador do Tribunal de Justiça.
 
@@ -131,7 +131,7 @@ II - 2ª Vara, com competência para processar e julgar as ações cíveis em ge
 
 **§ 4º** O subsídio do cargo de Juiz de Direito Substituto será 10% menor que o do Juiz de Direito de Entrância Inicial. (NR)"
 
-**Art. 7º** Para ﬁns de apuração de antiguidade, será considerada a classiﬁcação de entrâncias vigentes até a promulgação desta lei, de forma a assegurar a precedência dos juízes da entrância ﬁnal em relação à intermediária, e desta em relação à inicial.
+**Art. 7º** Para fins de apuração de antiguidade, será considerada a classificação de entrâncias vigentes até a promulgação desta lei, de forma a assegurar a precedência dos juízes da entrância final em relação à intermediária, e desta em relação à inicial.
 
 **Art. 8º** Aos juízes das unidades judiciárias que forem elevadas será assegurado o direito de permanecerem nas respectivas funções até serem removidos ou promovidos, fazendo jus à percepção da diferença de subsídios.
 
@@ -141,7 +141,7 @@ II - 2ª Vara, com competência para processar e julgar as ações cíveis em ge
 
 **Art. 9º** A alteração implementada no art. 1º desta Lei não atinge os editais de movimentação em tramitação no âmbito do Tribunal de Justiça da Piauí.
 
-**Art. 10.** Os efeitos ﬁnanceiros desta Lei ﬁcam condicionados ao atendimento dos requisitos previstos na Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal) e à disponibilidade orçamentária e financeira do Poder Judiciário Estadual.
+**Art. 10.** Os efeitos financeiros desta Lei ficam condicionados ao atendimento dos requisitos previstos na Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal) e à disponibilidade orçamentária e financeira do Poder Judiciário Estadual.
 
 **Art. 11.** Esta Lei Complementar entrará em vigor na data de sua publicação.
 

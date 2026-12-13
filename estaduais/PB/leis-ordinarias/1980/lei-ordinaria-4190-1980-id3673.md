@@ -93,7 +93,7 @@ fl. 4.
 
 **Art. 8º** - O representante dos artesãos terá man dato de um ano, podendo ser reconduzido, uma vez, por igual perio do -
 
-**Art. 9°** - Aos membros do Conselho Deliberativo, por sessão a que comparecerem, serã atribuída uma gratificação fi xada nos termos do art. 1º, do Decreto n° 8.698, de 12.09.1980, res salvada a hipotese prevista no § 2º deste artigo.
+**Art. 9°** - Aos membros do Conselho Deliberativo, por sessão a que comparecerem, serã atribuída uma gratificação fixada nos termos do art. 1º, do Decreto n° 8.698, de 12.09.1980, res salvada a hipotese prevista no § 2º deste artigo.
 
 § 1? - O Conselho Deliberativo reunir-se-á ordi nariamente uma vez por mês.
 

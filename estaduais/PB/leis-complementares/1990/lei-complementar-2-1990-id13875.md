@@ -31,7 +31,7 @@ sam a ter a seguinte redação :
 
 "Art . 103 - Ao Procurador Geral de Justiça , ao Corre - gedor Geral do Ministério Público , aos Corregedores Auxiliares , ao S~ cretário da Procuradoria Gera l de Justiça e aos Promotores de Jus tiça no desempenho das funções de Assessor do Gabinete do Procurador Geral será atribuída , por lei, grat ificação de representação, sem prejuízo das vantagens auferidas em igualdade com os demais membros do Minis - tér i o Público ~
 
-"Art . 104 - A Lei fixará o percentual da gratifi cação referida no artigo anterior na s eguin te ordem decrescente : Procurador Geral de Justiça , Corregedor Gera l do Ministério Público e Secretário da Procuradoria Geral de Just iça , Corregedores Auxi liares e Promoto - res de Justiça Assessores do Gabinete do Procurador Geral ".
+"Art . 104 - A Lei fixará o percentual da gratificação referida no artigo anterior na s eguin te ordem decrescente : Procurador Geral de Justiça , Corregedor Gera l do Ministério Público e Secretário da Procuradoria Geral de Just iça , Corregedores Auxi liares e Promoto - res de Justiça Assessores do Gabinete do Procurador Geral ".
 
 Art . 2Q - Fica suprimido da Seção III , Capítulo II , TÍ tulo III do Livro II da Le i Complementar nQ 28, de 06 de julho de 1982 , o parágrafo único do Art . 103.
 

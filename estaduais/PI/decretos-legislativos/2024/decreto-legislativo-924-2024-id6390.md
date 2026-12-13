@@ -47,7 +47,7 @@ Senhor Manoel José Nunes Neto,
 
 Ao cumprimentá-lo, comunico a Vossa Senhoria que acolhendo proposição do Deputado Marden Menezes, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder-lhe a Medalha do Mérito Legislativo do Piauí, através do Decreto Legislativo nº 924, de 05 de novembro de 2024, via original anexa, em reconhecimento a dedicação e os esforços do nobre estudante, pelas conquistas e prêmios alcançados, em destaque, o Prêmio Nobel da Ciência Jovem, na Suécia, notavelmente, representando o Brasil, a região Nordeste e o estado do Piauí.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50696"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50696/50696_texto_integral.pdf"
 sha256_fonte: "fedd7d5dfe2a7548808cd7b220d0b30f2d98910ff822a33e9ed10bd2915702d2"
-sha256_texto: "fde8b8eab6f24f1c69b57391c5a7a528ec74d64a18a14797a6ee3439a0461dab"
+sha256_texto: "90d4abd0daff80ff1d5800cbeda6ebe193e13c19b607e355b7662dc334fe11d4"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **§ 2º** São considerados EHMP-Cohab, para os fins do disposto nesta Lei Complementar, os empreendimentos habitacionais descritos no Quadro II do Anexo I desta Lei Complementar.
 
-**§ 3º** O EHIS-Cohab e o EHMP-Cohab poderão ter a participação de empreendedores privados e de cooperativas e associações habilitadas no Ministério do Desenvolvimento Regional, em regime de parceria com a Cohab-Campinas, através da abertura de Sociedade de Propósito Específi co - SPE ou outras formas associativas, societárias ou contratuais.
+**§ 3º** O EHIS-Cohab e o EHMP-Cohab poderão ter a participação de empreendedores privados e de cooperativas e associações habilitadas no Ministério do Desenvolvimento Regional, em regime de parceria com a Cohab-Campinas, através da abertura de Sociedade de Propósito Específico - SPE ou outras formas associativas, societárias ou contratuais.
 
 **Art. 2º** São objetivos desta Lei Complementar, em consonância com a Política de Habitação do Município de Campinas:
 
@@ -443,7 +443,7 @@ V - coleta de resíduos sólidos.
 
 ##### Seção V Das Especificidades para os Empreendimentos Habitacionais de Mercado Popular - EHMP-Cohab
 
-**Art. 33.** O EHMP-Cohab é destinado às famílias que, por sua condição de renda, conseguem ter acesso aos produtos do mercado imobiliário por meio dos sistemas disponíveis de financiamento público ou privado sem a necessidade de isenções tributárias fi scais e/ou de subsídios públicos.
+**Art. 33.** O EHMP-Cohab é destinado às famílias que, por sua condição de renda, conseguem ter acesso aos produtos do mercado imobiliário por meio dos sistemas disponíveis de financiamento público ou privado sem a necessidade de isenções tributárias fiscais e/ou de subsídios públicos.
 
 Parágrafo Único. Não se estendem ao EHMP-Cohab os seguintes benefícios e incentivos previstos nesta Lei Complementar para os EHIS-Cohab:
 

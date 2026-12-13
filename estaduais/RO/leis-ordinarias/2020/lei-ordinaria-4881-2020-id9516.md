@@ -53,9 +53,9 @@ ORD PLACA ANO MARCA/MODELO TOMBAMENTO 1 NCO 8862 2005 VOLKSWAGEN GOL 1.6 POWER 0
 
 46 NDL 6036 2006 HONDA CG 150 1153/SESDEC 47 NDL 0975 2006 HONDA CG 150 1159/SESDEC 48 NDL 6436 2006 HONDA CG 150 1152/SESDEC
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014220749 e o código CRC FEBDB8B1.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014220749 e o código CRC FEBDB8B1.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.189326/2020-99 SEI nº 0014220749
 

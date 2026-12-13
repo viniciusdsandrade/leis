@@ -4277,7 +4277,7 @@ terá cinco dias para apresentar defesa prévia, oferecer provas e requerer a pr
 
 **Art. 185** - Esgotado o prazo de que trata o ar- tigo 182, desta Lei, a comissão, em dez dias, apreciará os elementos do processo, apresentando relatório, qual proporá, justificadamente, a absolvição ou a puni - ção do acusado, indicando a pena cabível e seu fundamen- to legal.
 
-**§ 1º** - Havendo divergências nas conclusões, fi cará constando do relatório o voto de cada membro da comissão.
+**§ 1º** - Havendo divergências nas conclusões, ficará constando do relatório o voto de cada membro da comissão.
 
 **§ 2º** - Juntado o relatório, serão os autos re- metidos, desde logo, ao órgão julgador.
 
@@ -4299,7 +4299,7 @@ b) aplicará ao acusado a penalidade que nten der cabível.
 
 **Art. 185** - Esgotado o prazo de que trata o ar- tigo 182, desta Lei, a comissão, em dez dias, apreciará os elementos do processo, apresentando relatório, no qual proporá, justificadamente, a absolvição ou a puni - ção do acusado, indicando a pena cabível e seu fundamen- to legal.
 
-**§ 1º** - Havendo divergências nas conclusões, fi cará constando do relatório o voto de cada membro da comissão.
+**§ 1º** - Havendo divergências nas conclusões, ficará constando do relatório o voto de cada membro da comissão.
 
 **§ 2º** - Juntado o relatório, serão os autos re- metidos, desde logo, ao órgão julgador.
 

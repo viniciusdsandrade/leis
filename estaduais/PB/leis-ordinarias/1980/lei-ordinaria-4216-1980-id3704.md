@@ -245,7 +245,7 @@ II - sugerir medidas que visem a racionalização e a integração das atividade
 
 **Art. 21** - As Superintendências Regionais de Polícia diretamente subordinadas ao Secretário, compete:
 
-I - coordenar e executar as atividades de preserva- ção da ordem pública, nos limites de suas cir - cunscrições em consonância com as diretrizes fi xadas pela Secretaria da Segurança Pública. CAPITULO V DAS DISPOSIÇÕES FINAIS
+I - coordenar e executar as atividades de preserva- ção da ordem pública, nos limites de suas cir - cunscrições em consonância com as diretrizes fixadas pela Secretaria da Segurança Pública. CAPITULO V DAS DISPOSIÇÕES FINAIS
 
 **Art. 22** - A representação gráfica desta Estrutura Organizacional Básica está contida nos anexos I e II desta Lei.
 

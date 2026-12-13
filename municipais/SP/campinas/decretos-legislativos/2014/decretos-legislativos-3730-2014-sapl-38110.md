@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/38110"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38110/38110_texto_integral.pdf"
 sha256_fonte: "65d8ac274dd2b248f2a374020e71d02be8257c81851498b4f5cb73321693e441"
-sha256_texto: "48b3c39b4f7b9457796bf5ffe449830da45260a1a56d378662bd3d58a34037ce"
+sha256_texto: "257a1b7ca934a848209f7afbb20058a2ae3f25dbf98d895a7e2d549774c946f7"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedida Medalha 'Carlos Gomes' a Laura Duarte Santana – "Laura Duarte", pelos relevantes serviços prestados ao Município de Campinas.
 
-**Art. 2º** - À homenageada será entregue medalha, conforme especifi cação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** - À homenageada será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

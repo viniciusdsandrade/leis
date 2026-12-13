@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46542"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46542/46542_texto_integral.pdf"
 sha256_fonte: "9a364fbb0fa385e6a884a8abb261bccd1bfb9750a0abbf0f2667ba7b6d0b3336"
-sha256_texto: "debe0e0b2bfde377c21ef83ec71bc5c0081298330a77c4aca349f19e7e7d8bed"
+sha256_texto: "75e00cc0fa1033a80345df3e1c0914c257bcf3abd63100919833c657db69d973"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,7 +71,7 @@ III - criação de núcleos e cátedras de promoção de cultura de paz;
 
 IV - estímulo à criação de câmaras temáticas regionais;
 
-V - programas e/ou projetos de mediação de confl itos e justiça restaurativa.
+V - programas e/ou projetos de mediação de conflitos e justiça restaurativa.
 
 ##### Seção II Das Iniciativas Educacionais
 

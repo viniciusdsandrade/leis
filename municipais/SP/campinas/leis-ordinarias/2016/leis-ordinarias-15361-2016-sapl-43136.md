@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/43136"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2016/43136/43136_texto_integral.pdf"
 sha256_fonte: "16ed46856754999b63608ff11e2c871bb414fbee5fe39afe074b8e2c19c92abc"
-sha256_texto: "2b99ff40a11b065e7328891db5eb0677113bebb1e81078dd22d5d4d2dbcb6edb"
+sha256_texto: "a10420816f53f3fb9579211ab70b0ab13b72d201102b69eace143c5d2efbce44"
 baixado_em: "2026-10-21"
 ---
 
@@ -101,7 +101,7 @@ CEASA – CENTRAIS DE ABASTECIMENTO DE CAMPINAS S.A. ....... 22.986.599,00 CIATE
 
 TOTAL ......................................……………………..................… 142.564.180,00
 
-**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita com a fi nalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os limites fixados para estados e municípios em resolução do Senado Federal.
+**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita com a finalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os limites fixados para estados e municípios em resolução do Senado Federal.
 
 **Art. 9º** - Fica o Poder Executivo autorizado a contrair financiamentos com agências nacionais e/ou internacionais oficiais de crédito para aplicações em investimentos fixados nesta Lei, bem como oferecer as contragarantias necessárias à obtenção de garantia do Tesouro Nacional para realização destes financiamentos.
 

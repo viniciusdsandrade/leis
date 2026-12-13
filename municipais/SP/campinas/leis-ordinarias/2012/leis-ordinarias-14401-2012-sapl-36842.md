@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES LEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36842"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36842/36842_texto_integral.pdf"
 sha256_fonte: "06621fb41dc19263d24589a5bde7c7df1bb9423d7a14cb55cea107f3ea6eebc3"
-sha256_texto: "168a96426764ac65ff97bf6cb94db2f2cf8e6dac742076ea0d137f5f1b85e365"
+sha256_texto: "ad099b4c9bd9dfc41565718791ac4882da59972b52119b696ba773870128befc"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.401 DE 21 DE SETEMBRO DE 2012 INSTITUI NO ÂMBITO DO MUNICÍPIO DE CA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituído o “Dia Municipal de Combate ao Bullying” no Calendário Oﬁcial do Município de Campinas, a ser comemorado anualmente, no dia 24 de setembro.
+**Art. 1º** Fica instituído o “Dia Municipal de Combate ao Bullying” no Calendário Oficial do Município de Campinas, a ser comemorado anualmente, no dia 24 de setembro.
 
 **Art. 2º** O Poder Público Municipal poderá apoiar eventos ligados à comemoração dadata ora criada, inclusive autorizando a realização de atividades de conscientização, prevenção, promovendo palestras e debates sobre o tema.
 
-**Art. 3º** Para a execução desta Lei, ﬁca autorizado o Poder Executivo a ﬁrmar convênios com a iniciativa privada, bem como com entidades que tenham por ﬁnalidade lutar contra as formas de atitudes agressivas, verbais ou físicas, intencionais e repetitivas, que ocorrem sem motivação evidente, com o objetivo de intimidar ou agredir outra pessoa sem ter a possibilidade ou capacidade de se defender, sendo realizadas dentro de uma relação desigual de forças ou poder.
+**Art. 3º** Para a execução desta Lei, fica autorizado o Poder Executivo a firmar convênios com a iniciativa privada, bem como com entidades que tenham por finalidade lutar contra as formas de atitudes agressivas, verbais ou físicas, intencionais e repetitivas, que ocorrem sem motivação evidente, com o objetivo de intimidar ou agredir outra pessoa sem ter a possibilidade ou capacidade de se defender, sendo realizadas dentro de uma relação desigual de forças ou poder.
 
 **Art. 4º** As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

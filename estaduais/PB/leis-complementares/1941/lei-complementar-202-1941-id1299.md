@@ -809,7 +809,7 @@ VIII - Ho caso previsto no artigo 172.
 
 **Art. 149** - A licença poderá ser prorrogada ex- offício, ou mediante solicitação do funcionário.
 
-Parágrafo Único - O pedido de prorrogação deve rá ser apresentado antes de findo o prazo da licença; si in deferido, contar-se-á como de licença o período compreendi- do entre a data da terminação desta e a do conhecimento ofi cial do despacho denegatório.
+Parágrafo Único - O pedido de prorrogação deve rá ser apresentado antes de findo o prazo da licença; si in deferido, contar-se-á como de licença o período compreendi- do entre a data da terminação desta e a do conhecimento oficial do despacho denegatório.
 
 -43-
 
@@ -865,7 +865,7 @@ b) - ex-offício.
 
 **Art. 160** - 0 funcionário atacado de tuberculose ativa, alienação rental, neoplasia malígna, cegueira, lepra ou paralisia, será compulsoriamente licenciado, con vencinen to ou renuneração.
 
-**Art. 161** - O funcionario, durante a licença, fi cará obrigado a seguir rigorosanente o tratarento médico ade
+**Art. 161** - O funcionario, durante a licença, ficará obrigado a seguir rigorosanente o tratarento médico ade
 
 -46 atequado à doença, sob pena de lhe ser suspenso o pa janento do vencinento ou remuneração. Parágraro Unico - A repartição competente fisca lizará a observância do disposto neste Artigo.
 
@@ -983,7 +983,7 @@ IV - l ando atacado de tuberculose ativa, alie nação men'al, neoplasia nalígn
 
 V - Quando o seu afastanento se impuser no in teresse do serviço público ou por conve- niência do r gine;
 
-VI - Quando depois de haver gozado licença pa ra o tratamento de saúde, pelo prazo má- xino admitido neste Estatuto, for verifi cado não estar em condições de reassunir o exercício do cargo.
+VI - Quando depois de haver gozado licença pa ra o tratamento de saúde, pelo prazo má- xino admitido neste Estatuto, for verificado não estar em condições de reassunir o exercício do cargo.
 
 -53-
 

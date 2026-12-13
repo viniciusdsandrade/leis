@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA TERE
 fonte: "https://sapl.campinas.sp.leg.br/norma/23519"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/23519/23519_texto_integral.pdf"
 sha256_fonte: "31c2b390706682a3c06f38bc0f09f81eaab3a0b2b663b52adb0aa882cee83fa4"
-sha256_texto: "b73ca97d92388fd43708020de4d6021d263c87ea139175064db4e59f2dc9cddb"
+sha256_texto: "752f785254a54b275687dbca8548cd55da8bb2ae39317fd6c12b3fc7051a85a4"
 baixado_em: "2026-10-22"
 ---
 
@@ -39,7 +39,7 @@ V – Fortalecer vínculos afetivos;
 
 VI – Fortalecer o espírito de equipe;
 
-VII – Difundir o potencial dos jovens atletas com defi ciência;
+VII – Difundir o potencial dos jovens atletas com deficiência;
 
 VIII – Ser um momento terapêutico de alegria e valorização da capacidade humana.
 

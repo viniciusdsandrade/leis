@@ -163,7 +163,7 @@ III - Convite
 
 **§ 2º** - Caberá à Secretaria de Administração, quando for o caso, au torizar a realização de licitações por Órgãos Setoriais ou Seccionais do Sistema.
 
-**§ 3º** - Os Órgãos Setoriais e Seccionais do Sistema, quando autoriza dos, na forma do parágrafo anterior, a promoverem licita ções, exigirão sempre dos concorrentes licitantes o Certifi cado de Registro no Cadastro Geral de Fornecedores do Estado mantido pela Secretaria de Administração, periodicamente a tualizados e consoantes com as qualificações especifícas es tabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
+**§ 3º** - Os Órgãos Setoriais e Seccionais do Sistema, quando autoriza dos, na forma do parágrafo anterior, a promoverem licita ções, exigirão sempre dos concorrentes licitantes o Certificado de Registro no Cadastro Geral de Fornecedores do Estado mantido pela Secretaria de Administração, periodicamente a tualizados e consoantes com as qualificações especifícas es tabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
 **Art. 5º** - A publicidade das licitações será assegurada:
 
@@ -205,7 +205,7 @@ III - à idoneidade financeira.
 
 **§ 2º** - Caberá à Secretaria de Administração, quando for o caso, au torizar a realização de licitações por Órgãos Setoriais ou Seccionais do Sistema.
 
-**§ 3º** - Os Órgãos Setoriais e Seccionais do Sistema, quando autoriza dos, na forma do parágrafo anterior, a promoverem licita ções, exigirão sempre dos concorrentes licitantes o Certifi cado de Registro no Cadastro Geral de Fornecedores do Estado mantido pela Secretaria de Administração, periodicamente a tualizados e consoantes com as qualificações especifícas es tabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
+**§ 3º** - Os Órgãos Setoriais e Seccionais do Sistema, quando autoriza dos, na forma do parágrafo anterior, a promoverem licita ções, exigirão sempre dos concorrentes licitantes o Certificado de Registro no Cadastro Geral de Fornecedores do Estado mantido pela Secretaria de Administração, periodicamente a tualizados e consoantes com as qualificações especifícas es tabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
 **Art. 5º** - A publicidade das licitações será assegurada:
 
@@ -275,7 +275,7 @@ I - multa, prevista nas condições de licitação;
 
 II - suspensão do direito de licitar, pelo prazo que a autoridade com petente fixar, segundo a gradação que for estipulada em função da natureza da falta.
 
-III - declaração de inidoneidade para licitar na administração esta dual. Parágrafo Unico - A declaração de inidoneidade será publicada no órgão ofi cial.
+III - declaração de inidoneidade para licitar na administração esta dual. Parágrafo Unico - A declaração de inidoneidade será publicada no órgão oficial.
 
 **Art. 13** - Os recursos admissíveis em qualquer fase da licitação ou da execu ção. serão definidos em regulamento.
 

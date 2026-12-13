@@ -349,7 +349,7 @@ IV - regularidade fiscal.
 
 **§ 2º** - A documentação relativa à capacidade téc nica, conforme o caso, consistirá em: 1 - registro ou inscrição na entidade profissi onal competente; 2 - comprovação de aptidão para desempenho de atividade pertinente e compatível, em quantidade e prazos com o objeto da licitação, e indicação das instalações e do apare lhamento técnico adequado e disponível para a realização do objeto da licitação. 3 - prova do atendimento de requisitos previs- tos em Lei especial, quando for o caso.
 
-**§ 3º** - A documentação relativa à idoneidade fi nanceira, conforme o caso, consistirá em: 1 - demonstrações contáveis do último exercí
+**§ 3º** - A documentação relativa à idoneidade financeira, conforme o caso, consistirá em: 1 - demonstrações contáveis do último exercí
 
 Fls.15 cio que comprovem a boa situação financeira da empresa; 2 - Certidão negativa de pedido de falência ou concordata, ou execução patrimonial, expedida pelo distribui- dor da sede da pessoa jurídica ou domicílio da pessoa física.
 
@@ -457,7 +457,7 @@ IX - outras indicações especificas ou peculia- res da licitação.
 
 **§ 2º** - O edital de concorrência será publicado, em resumo, no Diário Oficial durante três dias consecutivos, e uma ou mais vezes em jornal Diário da Capital do Estado, onde se der a licitação, com a indicação do local em que os inte- ressados poderão obter o texto integral e todas as informa- ções sobre o objeto da licitação. A Administração, conforme o vulto da concorrência, poderá ainda utilizar-se de outros meios de divulgação para ampliar a area de competição.
 
-**§ 3º** - A partir da Tomada de Preços, a Adminis tração pode estabelecer, no instrumento convocatório da lici- tação para obras, a exigência de capital mínimo registrado e realizado, como dado objetivo de comprovação da idoneidade fi nanceira das empresas licitantes e para efeito de garantia do adimplemento do contrato a ser ulteriormente celebrado.
+**§ 3º** - A partir da Tomada de Preços, a Adminis tração pode estabelecer, no instrumento convocatório da lici- tação para obras, a exigência de capital mínimo registrado e realizado, como dado objetivo de comprovação da idoneidade financeira das empresas licitantes e para efeito de garantia do adimplemento do contrato a ser ulteriormente celebrado.
 
 **§ 4º** - O edital fixará um prazo mínimo de quin ze dias para concorrência e concurso, de oito dias para toma- da de preços e leilão, e de três dias para convite.
 
@@ -643,7 +643,7 @@ Fls.27 que se formalizam por instrumento público, de tudo juntando-se cópia no
 
 Parágrafo Único - É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas com- pras de pronto pagamento.
 
-**Art. 51** - Todo contrato deve mencionar, preâmbulo, os nomes das partes e de seus representantes, a fi nalidade, o ato que autorizou a sua lavratura, o número do processo da licitação ou da dispensa, a sujeição dos contra- tantes às normas desta lei e às clausulas contratuais.
+**Art. 51** - Todo contrato deve mencionar, preâmbulo, os nomes das partes e de seus representantes, a finalidade, o ato que autorizou a sua lavratura, o número do processo da licitação ou da dispensa, a sujeição dos contra- tantes às normas desta lei e às clausulas contratuais.
 
 **§ 1º** - A publicação resumida no instrumento de contrato, ou de seus aditamentos no Diário Oficial do Estado , que é condição indispensável para a sua eficácia, será provi- denciada pela Administraçao na mesma data de sua assinatura.
 
@@ -661,7 +661,7 @@ Fls. 28 mento dos emolumentos devidos.
 
 **Art. 54** - A Administração convocará regularmen te o interessado para assinar o termo de contrato, aceitar ou retirar o instrumento equivalente, dentro do prazo e condi ções estabelecidos, sob pena de decair do direito à contrata- ção sem prejuízo das sanções previstas no art. 73.
 
-**§ 1º** - O prazo da convocação poderá ser pror- rogado, uma vez, por igual periodo, quando solicitado durante o seu transcurso pela parte, e desde que ocorra motivo justifi cado aceito pela Administração.
+**§ 1º** - O prazo da convocação poderá ser pror- rogado, uma vez, por igual periodo, quando solicitado durante o seu transcurso pela parte, e desde que ocorra motivo justificado aceito pela Administração.
 
 **§ 2º** - É facultado á Administração, quando o convocado não assinar o "termo de contrato" ou não aceitar ou retirar o instrumento equivalente, no prazo e condições estabe lecidos, convocar os licitantes remanescentes, na ordem de classificação, para fazê-lo em igual prazo e nas mesmas condi- ções, ou renovar a licitação.
 
@@ -703,7 +703,7 @@ Fls.30 nos preços contratados, implicarão na revisão destes para mais ou para
 
 **§ 6º** - O acréscimo ou redução de tributos e no vas obrigações legais que se reflitam, comprovadamente, e nos preçes contratados, implicará na sua revisão, para mais ou pa- ra menos, conforme o caso.
 
-**§ 7º** - Em havendo alteração unilateral do con- trato, que aumente os encargos do contratado, a Administração deverá restabelecer, por aditamento, o equilíbrio econômico-fi nanceiro inicial.
+**§ 7º** - Em havendo alteração unilateral do con- trato, que aumente os encargos do contratado, a Administração deverá restabelecer, por aditamento, o equilíbrio econômico-financeiro inicial.
 
 ##### SEÇÃO IV DA EXECUÇÃO DOS CONTRATOS
 

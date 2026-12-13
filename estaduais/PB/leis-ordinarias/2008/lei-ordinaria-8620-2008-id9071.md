@@ -791,7 +791,7 @@ n.1.36 Ingressos de bagagem procedente do exterior; lCMS 272.250,0C 299.475,0C 3
 
 .1.48 Saldas internas de pescado; lCMS 3.060.200,00 3.366.220,0C 3.635.5 17,60 (\*) .1.49 lmportaçllo de mercadorias utilizadas por entidades de hematologia e (\*) ~emotcrapia da adm. Pública; ICMS 157.300,0C 173.030,00 186.872,4(
 
-~.1.50 Saldas de rapadura de qualquer tipo; ICMS 511 .830,00 563.013,0C 608.054,04 (\*) .1.51 lmportaçllo pela APAE; ICMS 179.080,00 196.988,0C 212.747,04 (\*) (\*) .l.52 Importaç11o de aparelhos, máquinas, equipamentos e instrumentos '1l~dico·hospita l ares ou técnico-cientifi cos pela ad m. Pública; ICMS 580.800,0C 638.880,0C 689.990,4(
+~.1.50 Saldas de rapadura de qualquer tipo; ICMS 511 .830,00 563.013,0C 608.054,04 (\*) .1.51 lmportaçllo pela APAE; ICMS 179.080,00 196.988,0C 212.747,04 (\*) (\*) .l.52 Importaç11o de aparelhos, máquinas, equipamentos e instrumentos '1l~dico·hospita l ares ou técnico-cientificos pela ad m. Pública; ICMS 580.800,0C 638.880,0C 689.990,4(
 
 .1.53 Aquisições de equipamentos e acessórios do anexo 12 para portadores (\*) de deficiência; ICMS 169.400,00 186.340,0C 20 1.247,20 .1.54 lmportaçllo de reprodutores e matrizes caprinas; ICMS 266.200,00 292.820,0( 316.245,6C (\*) .1.55 Saldas de pós-larvas de camarão; ICMS 21 7.800,00 239.580,0C 258.746,4C (\*) '°1.56 Operações internas com Insumos agropecuários; ICMS 2.541 .000,00 2. 795. I00,0C 3.0 18.708,0C (\*) ~ .1.57 Mercadorias destinadas à modernizaçllo das áreas fiscal, de gcstllo, de (\*) planejamento e de controle externo do Estado; ICMS 665.500,00 732.050,0( 790.614,00
 

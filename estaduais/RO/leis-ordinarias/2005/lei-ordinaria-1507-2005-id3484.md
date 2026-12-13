@@ -85,7 +85,7 @@ IV - Operação Especial, as despesas que não contribuem para a manutenção da
 
 ^ § 5o. São consideradas como operações especiais, as despesas relativas ao pagamento de inativos, financiamentos, refinanciamentos, indenizações, ressarcimentos, transferências a autarquias, fundações e fundos especiais, transferências constitucionais a municípios, juros, encargos e amortização da dívida pública, precatórios, sentenças judiciárias eoutras que não se possa associar um bem ou serviço ofertado diretamente à sociedade.
 
-**Art. 5o** Os orçamentos fiscal eda seguridade social discriminarão a despesa por unidade orçamentá ria, detalhada por categoria de programação em seu menor nível com suas respectivas dotações, especifi cando aesfera orçamentária, amodalidade de aplicação, afonte de recursos eos grupos de despesa, con forme a seguir discriminados:
+**Art. 5o** Os orçamentos fiscal eda seguridade social discriminarão a despesa por unidade orçamentá ria, detalhada por categoria de programação em seu menor nível com suas respectivas dotações, especificando aesfera orçamentária, amodalidade de aplicação, afonte de recursos eos grupos de despesa, con forme a seguir discriminados:
 
 I - pessoal e encargos sociais - 1;
 
@@ -357,7 +357,7 @@ I - instituiu, regulamentou e arrecada todos os tributos previstos nos artigos 1
 
 Emenda Constitucional nfi 3, de 17de março de 1993, quando comprovada a ausência do fato gerador, e
 
-II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade fi nanceira da respectiva unidade beneficiada, tendo como limite mínimo:
+II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo:
 
 a) 5%(cinco por cento), para Municípios comaté 25.000 (vinte e cinco mil) habitantes; e
 
@@ -519,7 +519,7 @@ V- projetos de investimentos nos setores energético, de infra-estrutura, saúde
 
 #### CAPÍTULO VIII DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA ESTADUAL
 
-**Art. 41.** A lei que conceda ou amplie incentivo, isenção ou benefício, de natureza tributária ou fi nanceira, somente entrará em vigor após anulação de despesas em valor equivalente, caso produzam im pacto financeiro no mesmo exercício.
+**Art. 41.** A lei que conceda ou amplie incentivo, isenção ou benefício, de natureza tributária ou financeira, somente entrará em vigor após anulação de despesas em valor equivalente, caso produzam im pacto financeiro no mesmo exercício.
 
 **Art. 42.** Na estimativa das receitas do projeto de lei orçamentária poderão ser considerados os efei tos de propostas de alterações na legislação tributária e das contribuições que sejam objeto de projeto de
 

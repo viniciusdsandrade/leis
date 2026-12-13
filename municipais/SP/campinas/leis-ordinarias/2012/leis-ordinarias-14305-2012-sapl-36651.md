@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ARL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36651"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36651/36651_texto_integral.pdf"
 sha256_fonte: "3c37b5c48f32741b38455d07b96182943834e7e6d0edb45fd777f971b4841a91"
-sha256_texto: "f7e285b66e18e906b9fba1b231cac31eb70a02ce90559153fa13672246f7c923"
+sha256_texto: "c647c37bf1b4426151f36c9c5c0d7dea42c9f2041b8896e129df53aea1726d45"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 "SHOPPINGS POPULARES"
 
-**Art. 1º** Fica a Prefeitura Municipal de Campinas autorizada a implantar e autorizar a implantação de "Shoppings Populares" destinados a Ambulantes e Camelôs no Município de Campinas, em áreas a serem identiﬁcadas pela Prefeitura Municipal de Campinas.
+**Art. 1º** Fica a Prefeitura Municipal de Campinas autorizada a implantar e autorizar a implantação de "Shoppings Populares" destinados a Ambulantes e Camelôs no Município de Campinas, em áreas a serem identificadas pela Prefeitura Municipal de Campinas.
 
-**Parágrafo único** 7% (sete por cento) das vagas existentes nos "Shoppings Populares" serão destinadas a pessoas com deﬁciência.
+**Parágrafo único** 7% (sete por cento) das vagas existentes nos "Shoppings Populares" serão destinadas a pessoas com deficiência.
 
 **Art. 2º** O "Shopping Popular" poderá ser público ou privado, conforme a iniciativa do empreendimento.
 
@@ -37,7 +37,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 "EMPREENDIMENTO PRIVADO"
 
-**Art. 5º** O Município ﬁca autorizado a conceder incentivos ﬁscais aos empreendimentos de iniciativa privada, segundo critérios estabelecidos por ele.
+**Art. 5º** O Município fica autorizado a conceder incentivos fiscais aos empreendimentos de iniciativa privada, segundo critérios estabelecidos por ele.
 
 "DO CAMELÔ"
 
@@ -47,9 +47,9 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 8º** O permissionário poderá ter auxiliares que atuarão em regime de colaboração, emprego ou qualquer outra forma permitida ou que venha ser permitida pela legislação federal, desde que não vedada por esta lei.
 
-**Parágrafo único** O certiﬁcado de permissão e a identiﬁcação do permissionário e de seus auxiliares, fornecidos pelo órgão competente, são de porte obrigatório e deverão ser mantidos em lugar visível.
+**Parágrafo único** O certificado de permissão e a identificação do permissionário e de seus auxiliares, fornecidos pelo órgão competente, são de porte obrigatório e deverão ser mantidos em lugar visível.
 
-**Art. 9º** Os ambulantes ou camelôs que não se enquadrarem no artigo 6º, poderão ser encaminhados para cursos proﬁssionalizantes oferecidos pelo Município.
+**Art. 9º** Os ambulantes ou camelôs que não se enquadrarem no artigo 6º, poderão ser encaminhados para cursos profissionalizantes oferecidos pelo Município.
 
 "REVITALIZAÇÃO DO CENTRO DA CIDADE"
 

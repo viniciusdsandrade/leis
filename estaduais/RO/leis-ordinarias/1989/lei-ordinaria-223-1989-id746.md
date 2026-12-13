@@ -1783,7 +1783,7 @@ r GOVERNO DO ESTADO DE RONDÔNIA
 
 gislaçao Tributaria devera ser lavrado Auto de Infração.
 
-**Art. 101** - A representação será lavrada por funcionários das repartições fiscais que, em serviço interno, verifi car a existência de infração fiscal a Legislação Tributaria.
+**Art. 101** - A representação será lavrada por funcionários das repartições fiscais que, em serviço interno, verificar a existência de infração fiscal a Legislação Tributaria.
 
 **Art. 102** - Qualquer pessoa pode denunciar ação ou omissão contrária à Legislação Tributária, de forma verbal ou es crita junto a repartição fiscal competente.
 
@@ -2187,13 +2187,13 @@ to do tributo e/ou penalidades exigidas.
 
 **Art. 142** - Sempre que, fora dos casos previstos
 
-no § 22 do artigo anterior, deixar de ser interposto recurso de ofi cio, o servidor que verificar o fato representará à autoridade julga dora, por intermédio de seu chefe imediato, no sentido de que seja observada aquela exigência.
+no § 22 do artigo anterior, deixar de ser interposto recurso de oficio, o servidor que verificar o fato representará à autoridade julga dora, por intermédio de seu chefe imediato, no sentido de que seja observada aquela exigência.
 
 ##### SEÇÃO XII DO JULGAMENTO DE SEGUNDA INSTÂNCIA
 
 **Art. 143** - 0 julgamento em segunda instância,
 
-far-se-á pelo Conselho de Recursos Fiscais, cujas decisões sao defi nitivas e irrecorriveis.
+far-se-á pelo Conselho de Recursos Fiscais, cujas decisões sao definitivas e irrecorriveis.
 
 **Art. 144** - A decisão será tomada por maioria de votos, cabendo ao Presidente do Conselho, apenas o voto de quali
 
@@ -2325,7 +2325,7 @@ tante somente será feita após o pagamento do valor total da arremata çao.
 
 § l2 - 0 produto da arremataçao será destinado ao pagamento do imposto, da multa e do ressarcimento das despesas re lativas ac leilão, ficando à disposição do proprietário da mercadoria o eventual saldo de dinheiro existente.
 
-**§ 22** - Se o valor da arremataçao não for sufi ciente para o pagamento do crédito tributário devido, o valor rema nescente será inscrito em Dívida Ativa.
+**§ 22** - Se o valor da arremataçao não for suficiente para o pagamento do crédito tributário devido, o valor rema nescente será inscrito em Dívida Ativa.
 
 2 - Nos casos de apreensão de mercado- rias de fácil deterior de semoventes, cuja liberação não tenha sido providenciada no ixado na notificação da decisão proferi da no julgamento defin do processo, o leilão poderá ser substi- tuido por licitação na prevista na parte final do artigo 160.
 

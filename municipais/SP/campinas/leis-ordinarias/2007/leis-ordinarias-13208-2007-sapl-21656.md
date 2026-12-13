@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREEITURA MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/21656"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21656/21656_texto_integral.pdf"
 sha256_fonte: "df8549fba4d6ab6b986140b09f36791176cfdac25547d6ca7f878ab5791539f1"
-sha256_texto: "85ac47fdf02e46f15a7ad521b2d9c794a05438f4af15b47be04fcbdddc5b4724"
+sha256_texto: "f1a9ec1c32d1b1ef896fbad45d69d5b04a68ab7a454aae498ba7daef59fc8d88"
 baixado_em: "2026-10-22"
 ---
 
@@ -53,7 +53,7 @@ VI - a Empresa Municipal de Desenvolvimento de Campinas S/A - EMDEC, na qualidad
 
 **§ 4º.** - A Administração Tributária poderá adotar regime específico nos casos em que a particularidade da prestação dificulte ou inviabilize o cumprimento das obrigações previstas neste artigo.” (NR)
 
-**Art. 3º.** Fica alterado o caput, transformado o parágrafo único em § 1 ° e acrescido o § 2° ao art. 15 da Lei n° 12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 15. Nas situações previstas no art. 14, fi ca atribuída a responsabilidade supletiva ao contribuinte pelo cumprimento integral da referida obrigação, inclusive no que se refere aos acréscimos legais.
+**Art. 3º.** Fica alterado o caput, transformado o parágrafo único em § 1 ° e acrescido o § 2° ao art. 15 da Lei n° 12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 15. Nas situações previstas no art. 14, fica atribuída a responsabilidade supletiva ao contribuinte pelo cumprimento integral da referida obrigação, inclusive no que se refere aos acréscimos legais.
 
 **§ 1º.** -...............................
 
@@ -121,7 +121,7 @@ p) consultoria e assessoria econômica ou financeira, efetuados por economistas,
 
 **§ 5º.** -....................................
 
-X - em que os equipamentos, instrumentos e maquinários, necessários à realização da atividade fi m, não sejam usados exclusivamente pelo profissional habilitado na execução do serviço pessoal e intelectual previsto no objeto social da sociedade.” (NR)
+X - em que os equipamentos, instrumentos e maquinários, necessários à realização da atividade fim, não sejam usados exclusivamente pelo profissional habilitado na execução do serviço pessoal e intelectual previsto no objeto social da sociedade.” (NR)
 
 **Art. 8º.** Ficam alterados os incisos I e II e o § 2º. e acrescidos os §§ 3º. e 4º. ao art. 30 da Lei n° 12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 30............................. I - de oficio, para a cobrança do imposto incidente sobre:
 
@@ -171,7 +171,7 @@ II - ao Diretor do Departamento de Receitas Mobiliárias, nos demais casos.” (
 
 **§ 4º.** – O início da aplicação das penalidades previstas nos incisos IX a XII do art. 56 será estabelecido em normas regulamentadoras, de acordo com o cronograma de implantação da declaração periódica.” (NR)
 
-**Art. 12.** Fica alterado o caput e acrescidos os incisos I e II ao art. 53 da Lei n° 12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 53. Os créditos tributários inscritos ou não em dívida ativa, atualizados monetariamente, fi carão sujeitos à incidência de juros de mora:
+**Art. 12.** Fica alterado o caput e acrescidos os incisos I e II ao art. 53 da Lei n° 12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 53. Os créditos tributários inscritos ou não em dívida ativa, atualizados monetariamente, ficarão sujeitos à incidência de juros de mora:
 
 I - de 1 % (um por cento), quando o pagamento for efetuado no mês do vencimento;
 

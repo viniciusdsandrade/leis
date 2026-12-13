@@ -399,7 +399,7 @@ C A P ! T U L O I Dos Desconto s
 
 **Art. 42** - Desconto é o abatime nto que pode sofrer a remunera ção do servidor militar estadua l, ativo e inati- vo, para cumprim ento de obrigaçõ es assumid as ou impostas em virtu- de de disposiç ão de Lei ou de Regulam ento.
 
-§ lO - Os desconto s são classifi cados em obrigató rios e autoriza dos.
+§ lO - Os desconto s são classificados em obrigató rios e autoriza dos.
 
 **§ 20** - Os desconto s obrigató rios têm prio- ridade sobre os autoriza dos.
 

@@ -35,7 +35,7 @@ I - Diretoria Geral
 
 II - Divisão Administrativa
 
-III - Divisão Técnica Parégrafo Unico - O regulamento do DETELPA, especifi cará a estruturação de cada un dos órgãos indicados neste artigo, e as respectivas atribuições. 30 - O Quadro de Pessoal do DETELPA é o discri-
+III - Divisão Técnica Parégrafo Unico - O regulamento do DETELPA, especificará a estruturação de cada un dos órgãos indicados neste artigo, e as respectivas atribuições. 30 - O Quadro de Pessoal do DETELPA é o discri-
 
 - 2 minado em anexo a esta lei, compreendendo-se os respectivos cargos nos criados através da lei 3.625, de 3l de agôsto de 1970. Parágrafo Unico - Para atender às neceesidades perma nentes ou eventuais do DETELPA, o Poder Executivo poderá:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49387"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49387/49387_texto_integral.pdf"
 sha256_fonte: "2fbe11ce9bace1c45954444616376156c6056dc3a59dd53bd304b6c1c7ff1acd"
-sha256_texto: "d8cc98d2655663a834926d76f432486a734b7fe9ccabc5e930f524d274953261"
+sha256_texto: "58d8fe4c69c5ede3bf7d838e564793d217b514c034bb1075fa87ac89e1a4af64"
 baixado_em: "2026-10-21"
 ---
 
@@ -61,7 +61,7 @@ b) se praticada em passeios ou vias públicas, multa de 1.000 (mil) UFICs.
 
 relatório de vistoria instruindo o processo para que a secretaria competente inicie a aplicação das sanções cabíveis.
 
-**§ 5º** O documento de vistoria encaminhado pelo órgão fiscalizador que identificou a queimada é sufi ciente para a aplicação das sanções, dispensando-se a realização de nova vistoria por parte da secretaria que aplicará a penalidade.
+**§ 5º** O documento de vistoria encaminhado pelo órgão fiscalizador que identificou a queimada é suficiente para a aplicação das sanções, dispensando-se a realização de nova vistoria por parte da secretaria que aplicará a penalidade.
 
 **Art. 4º** Para os efeitos desta Lei, definem-se como:
 

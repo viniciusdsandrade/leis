@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/27690"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27690/27690_texto_integral.pdf"
 sha256_fonte: "e0203815052af68923b21503a732d1f0380861baab7b7734f08adbe9b367df95"
-sha256_texto: "188f238985e2e19857c964871e6a9593b238e4e0864d51c8b05205c63e6360ef"
+sha256_texto: "f18d5c9b21996e07843fa33bb3e96c741871c46bd47a184e2394e7f6fa88d925"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** - Ficam as autarquias e fundações públicas autorizadas a aplicar a remuneração dos seus servidores, mediante ato próprio, as disposições contidas nesta Lei.
 
-**Art. 3º** - O valor do auxílio-refeição para os servidores da ativa com jornada de trabalho igual ou superior a 30 (trinta) horas semanais será reajustado para R$ 480,00 (quatrocentos e oitenta reais), a partir de 1º de maio de 2011, ﬁ cando assegurado o benefício em valor proporcional para os servidores com jornada inferior, nos termos da legislação municipal.
+**Art. 3º** - O valor do auxílio-refeição para os servidores da ativa com jornada de trabalho igual ou superior a 30 (trinta) horas semanais será reajustado para R$ 480,00 (quatrocentos e oitenta reais), a partir de 1º de maio de 2011, ficando assegurado o benefício em valor proporcional para os servidores com jornada inferior, nos termos da legislação municipal.
 
 **Art. 4º** - Fica alterado o caput do art. 5º da Lei nº 13.264, de 17 de março de 2008, que passa a vigorar com a seguinte redação:
 

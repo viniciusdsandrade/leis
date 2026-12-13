@@ -65,9 +65,9 @@ SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA 1.186.496,00 - SESDEC
 
 Cria Ação na Lei Orçamentária Anual, Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019. 1 - AÇÃO 2176 - PROMOVER AÇÕES OPERACIONAIS DE SEGURANÇA PÚBLICA Finalidade: Promover ações preventivas de segurança pública na região de fronteira, áreas rurais e urbanas. Modo de Execução: Assegurar o funcionamento das atividades de Segurança Pública nas regiões de Fronteira, Trânsito, Policiamento Comunitário, Policiamento Rural, Policiamento Rodoviário Estadual, Investigação, Inteligência, Defesa Civil e Perícia Criminal em suas necessidades operacionais e administrativas, por meio de convênios, acordos ou outros instrumentos congêneres pactuado com a SESDEC. Função: Segurança Pública. Sub-Função: Policiamento. Forma de Implementação: Transferência Obrigatória. Esfera: Fiscal. Descrição do Produto: Ações operacionais promovidas. Unidade de Medida: Unidade. Meta Física: Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011385632 e o código CRC 581AC786.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011385632 e o código CRC 581AC786.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12810977&in… 2/3
 

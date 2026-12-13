@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 DESENVOLVIMENTO CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO 3350 0300 247.000,00 3390 0616 200.000,00 4490 0640 1.117.861,00 3391 0640 346.784,00 3390 0640 1.260.900,00 TOTAL R$ 3.197.545,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012234051 e o código CRC 2D6FA95D.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012234051 e o código CRC 2D6FA95D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.150544/2020-76 SEI nº 0012234051
 

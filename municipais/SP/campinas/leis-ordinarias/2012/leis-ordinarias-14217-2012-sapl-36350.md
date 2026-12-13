@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PROFE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36350"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36350/36350_texto_integral.pdf"
 sha256_fonte: "7a9bd96b699d95ab0ee55efc42be9e066a3376aa6ca9c03e98b65f2fd4823619"
-sha256_texto: "20f228e269088544acc5855db8d16adae749a355ac69c6386ad7d54379ef4742"
+sha256_texto: "92ee13f5bd0a318ac1aa2445efa72354bc6e25db614320f5c3d90dcea561544c"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ INSTITUI O PROGRAMA "ADOTE UMA ESCOLA".
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município a seguinte lei:
 
-**Art. 1º** - É instituído o Programa "Adote uma Escola", consistindo de adesão espontânea da iniciativa privada, nas condições ﬁxadas nesta Lei, na doação de uniformes, materiais, equipamentos e móveis a escola do Município.
+**Art. 1º** - É instituído o Programa "Adote uma Escola", consistindo de adesão espontânea da iniciativa privada, nas condições fixadas nesta Lei, na doação de uniformes, materiais, equipamentos e móveis a escola do Município.
 
 **Art. 2º** - Os participantes do programa poderão, com exclusividade, explorar a publicidade nos uniformes, materiais e equipamentos doados.
 

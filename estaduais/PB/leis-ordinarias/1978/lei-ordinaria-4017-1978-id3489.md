@@ -23,6 +23,6 @@ O Governador do Estado da Paraiba, Faço saber que, de acordo com o art.31,
 
 **§ 39** da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 19** - Os dispositivos da Lei 3.652, de 8 de feve- reiro de 1971, abaixo discriminados, passam a vigorar com a seguinte reda ção : "Art. 60 - O Servidor enquadrado nos termos dos artigos anteriores, adquire a condição de fun- cionário e terá estabilidade, observado o prazo fi xado no art. 71 da Constituição do Estadoi. "Art. 12 - 0 tempo de serviço prestado pelos Despachantes Estaduais enquadrados na série de classes de Agente Fiscal da Fazenda Estadual, serã computado para efeito de aposentadoria, disponibi- lidade e adicionais (quinquênios)".
+**Art. 19** - Os dispositivos da Lei 3.652, de 8 de feve- reiro de 1971, abaixo discriminados, passam a vigorar com a seguinte reda ção : "Art. 60 - O Servidor enquadrado nos termos dos artigos anteriores, adquire a condição de fun- cionário e terá estabilidade, observado o prazo fixado no art. 71 da Constituição do Estadoi. "Art. 12 - 0 tempo de serviço prestado pelos Despachantes Estaduais enquadrados na série de classes de Agente Fiscal da Fazenda Estadual, serã computado para efeito de aposentadoria, disponibi- lidade e adicionais (quinquênios)".
 
 **Art. 29** - Esta lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de 1978; 909 da Proclamação da República. soa, 25 de outubro velo Perciso Veto / GOVERNADO ошино Homero Leal

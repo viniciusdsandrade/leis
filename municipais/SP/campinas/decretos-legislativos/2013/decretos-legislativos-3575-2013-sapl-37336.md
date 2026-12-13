@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37336"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37336/37336_texto_integral.pdf"
 sha256_fonte: "fe0203a2ce971734020878e0e572b7655c22e3e18770d924f5d6dcb3579559f6"
-sha256_texto: "b458c703bd9f49bb19649da522ec11d11519a9b597398b8adf57459537f8b8b5"
+sha256_texto: "9fccd7df5f9d657a8d70c465e4efd41a0bdd4a0225515d4d8c9919a9bce46134"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Médico 'Dr. Roberto Maia Rocha Brito' a Luciano Freire, pelos relevantes serviços prestados no campo da medicina ao município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37775"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37775/37775_texto_integral.pdf"
 sha256_fonte: "272626f4a8eeef8d74dbe5ac83ce2ba5ae9bf2f098b0e10a5b87e917c6040809"
-sha256_texto: "6e3bd8f555a40f2fd38fa39d1a53e59871e2102558311506a44e60d845ba21f8"
+sha256_texto: "8edbd8a1d28501ff80b2a2fffd8286c01a6d2a98e050e3cbb8af87a8d301fb3f"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo
 
 **Art. 1º** - Fica concedido Diploma 'Ana Nery' a Mauro Marchiori, pelos relevantes serviços prestados a Campinas, especialmente na área da saúde.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

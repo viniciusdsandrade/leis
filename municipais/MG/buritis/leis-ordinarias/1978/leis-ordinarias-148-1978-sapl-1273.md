@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/1273"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/82/text"
 sha256_fonte: "06dfbfcd0e1fd2690b299887e80a67b1a4ab487d7f8627c7104c1846c754d6e3"
-sha256_texto: "d03817a4cee7c7874769c3842fbb06d6014640699d6514156e0dc184abc1a85b"
+sha256_texto: "594191de3a6033cb70ea1b7e6423f0957c07a04e58ef3a00fcd5979e6017f1c2"
 capturado_em_fonte: "2026-10-27T20:51:41.468446-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica o poder Executivo Municipal de Buritis, autoriza do a firmar convênio com 
 
 Art. 2º.
 
-Para fazer face as despesas decorrentes desta Lei, fi ca о executivo Municipal, autorigado a utilizar de dotações exis tentes e se necessário abrir créditos especiais usando como recursos anulações parcial e toral de dotações de acordo com a Lei Federal 4.320/64.
+Para fazer face as despesas decorrentes desta Lei, fica о executivo Municipal, autorigado a utilizar de dotações exis tentes e se necessário abrir créditos especiais usando como recursos anulações parcial e toral de dotações de acordo com a Lei Federal 4.320/64.
 
 
 Art. 3º.

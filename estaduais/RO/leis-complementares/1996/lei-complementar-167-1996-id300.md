@@ -33,7 +33,7 @@ IV - outros recursos que, especificamente de qualquer ori gem, lhe forem destina
 
 **Art. 2o** - O Fundo Emergencial Agropecuário do Estado de Rondônia - FEARO, funcionará no período de 4 (quatro) anos a partir do mês de janeiro de 1.997 a dezembro de 2.000.
 
-**Parágrafo único** - Em caso de sua extinção, seus saldos fi nanceiros, apurados na data correspondente, serão obrigatoriamente recolhidos ao Te souro do Estado.
+**Parágrafo único** - Em caso de sua extinção, seus saldos financeiros, apurados na data correspondente, serão obrigatoriamente recolhidos ao Te souro do Estado.
 
 **Art. 3o** - Compete à Secretaria de Estado da Agricultura e Retorma Agraria - SEAGRI, prestar suporte técnico e administrativo ao Fundo Emer gencial Agropecuário do Estado de Rondônia -FEARO, sendo também responsá vel pela gestão de seus recursos.
 
@@ -47,6 +47,6 @@ b) promoção de uma manutenção efetiva e permanente da usina de nitrogênio, 
 
 c) auxiliar o Departamento de Produção Animal da Secreta ria de Estado da Agricultura e Reforma Agrária - SEAGRI, com os recursos necessári os, no sentido de intensificar e melhorar os serviços de inspeção de todos os estabele cimentos agro-industriais, sob a responsabilidade do Sistema de Inspeção Estadual - S.I.E., quando os trâmites normais tornarem inviável ocumprimento de cronograma;
 
-d) auxiliar o Departamento de Produção Vegetal da Secre taria de Estado da Agricultura e Reforma Agrária - SEAGRI, objetivando otimizar o programa de distribuição de sementes, controle de agrotóxicos e programa de classifi cação de produtos de origem vegetal;
+d) auxiliar o Departamento de Produção Vegetal da Secre taria de Estado da Agricultura e Reforma Agrária - SEAGRI, objetivando otimizar o programa de distribuição de sementes, controle de agrotóxicos e programa de classificação de produtos de origem vegetal;
 
 e) suprir deficiências de outros setores da Secretaria de Es tado da Agricultura e Reforma Agrária - SEAGRI, tanto a nível de sede como do interi or (Delegacias de Agricultura e Núcleos Operacionais) na manutenção e/ou recupera ção dos mesmos, bem como seus equipamentos, viaturas e materiais de apoio, sempre em regime de emergência;

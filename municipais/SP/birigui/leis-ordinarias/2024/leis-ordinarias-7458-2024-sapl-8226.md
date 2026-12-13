@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8226"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/2708/text"
 sha256_fonte: "e8a9fb46efdcbbf41004963aa90e8c856c0a7b8cf02b55a4103a9da74e033a18"
-sha256_texto: "7ba71ce44c71fb6f976f339c6b33cfacf25e3852965a6e9fbc1e5e12161bc8b1"
+sha256_texto: "7617192e8d0b6f2588faea92e78bb7f5c9c9d00c0618aa49558e9d02ac0e1d6a"
 capturado_em_fonte: "2026-10-27T17:51:47.243898-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ FAÇO SABER que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
 Art. 1º.
 
-Nos concursos públicos de provas ou provas e títulos e processos seletivos para provimento de cargos, funções e empregos públicos nos órgãos e entidades da administração direta, indireta e fundacional, do Município de Birigui, Estado de São Paulo, ﬁca assegurada a reserva do percentual de 5% (cinco por cento) das vagas existentes ou que vierem a surgir no prazo de validade do certame, para pessoas com deﬁciência.
+Nos concursos públicos de provas ou provas e títulos e processos seletivos para provimento de cargos, funções e empregos públicos nos órgãos e entidades da administração direta, indireta e fundacional, do Município de Birigui, Estado de São Paulo, fica assegurada a reserva do percentual de 5% (cinco por cento) das vagas existentes ou que vierem a surgir no prazo de validade do certame, para pessoas com deficiência.
 
 
 § 1º

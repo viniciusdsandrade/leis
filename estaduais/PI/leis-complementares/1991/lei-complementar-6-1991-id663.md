@@ -705,7 +705,7 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 #### CAPÍTULO VIII Disposições finais
 
-**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retifi cadora.
+**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retificadora.
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 
@@ -717,7 +717,7 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 #### CAPÍTULO VIII Disposições finais
 
-**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retifi cadora.
+**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retificadora.
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 
@@ -729,7 +729,7 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 #### CAPÍTULO VIII Disposições finais
 
-**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retifi cadora.
+**Art. 28** - A alteração de área por incorporação e por desmembramento se dará com a publicação da respectiva lei retificadora.
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 

@@ -73,7 +73,7 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 03. organismos internacionais de cooperação, recebidos diretamente ou por meio de convênios;
 
-VI - aportes de capital decorrentes da realização de operações de crédito em instituições financeiras ofi ciais, quando previamente autorizadas em lei especifica;
+VI - aportes de capital decorrentes da realização de operações de crédito em instituições financeiras oficiais, quando previamente autorizadas em lei especifica;
 
 VII - rendas provenientes da aplicação de seus recursos no mercado de capitais;
 
@@ -141,7 +141,7 @@ GOVERNO DO ESTADO DE RONDONIA
 
 II - aprovar os programas anuais e plu rianuais de aplicação dos recursos do Fundo nas áreas sociais , tais como de habitação, saneamento básico e promoção humana;
 
-III - estabelecer limites máximos de fi nanciamento, a titulo oneroso ou fundo perdido, para as modalida des de atendimento previstas no artigo 3º desta Lei;
+III - estabelecer limites máximos de financiamento, a titulo oneroso ou fundo perdido, para as modalida des de atendimento previstas no artigo 3º desta Lei;
 
 IV - definir política de subsídios na área de financiamento habitacional; ter
 
@@ -149,7 +149,7 @@ V - definir a forma de repasse a ceiros, dos recursos sob a responsabilidade do 
 
 VI - definir as condições de retorno dos investimentos;
 
-VII - definir os critérios e as formas para a transferência dos imóveis vinculados ao Fundo, aos benefi ciários dos programas habitacionais;
+VII - definir os critérios e as formas para a transferência dos imóveis vinculados ao Fundo, aos beneficiários dos programas habitacionais;
 
 VIII - definir normas para gestão do pa trimônio vinculado ao Fundo; aplica
 

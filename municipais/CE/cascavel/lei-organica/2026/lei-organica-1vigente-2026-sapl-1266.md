@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cascavel.ce.leg.br/norma/1266"
 fonte_texto: "https://sapl.cascavel.ce.leg.br/media/sapl/public/normajuridica/2026/1266/nova_lei_organica.pdf"
 sha256_fonte: "1cede9078102962e36535e692afe653e48f72d1229a12340983e50465132b4fc"
-sha256_texto: "0eae5b7d9ffc24c099bdeb8dbef68ce35d7ce3edf4aa695bf0f225ee46dfbb7e"
+sha256_texto: "e0af3f5edaf0dd992050ad673b7709b4d03039ead73eb6a03c37eac563d49889"
 baixado_em: "2026-10-15"
 ---
 
@@ -1367,7 +1367,7 @@ II — examinar e emitir parecer sobre os planos e programas municipais, regiona
 
 $ 2º As emendas serão apresentadas à comissão competente, que sobre elas emitirá parecer e apreciadas em Plenário, na forma regimental.
 
-8 3º As emendas ao projeto de lei orçamentária ou aos projetos que o modifi quem somente podem ser aprovadas nos casos em que:
+8 3º As emendas ao projeto de lei orçamentária ou aos projetos que o modifiquem somente podem ser aprovadas nos casos em que:
 
 1 - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias;
 

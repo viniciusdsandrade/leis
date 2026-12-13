@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VINIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/38530"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38530/38530_texto_integral.pdf"
 sha256_fonte: "7963f41c71cd75c3bd25e9ae0667f28d9135ba598c6dfd9fdadad0cceaebee65"
-sha256_texto: "1a705a31f242b64787b55cd908d40687385c77f2200458c146103c2c18137fc6"
+sha256_texto: "f469d87f037294260f2fa6c429da70cb00b1826af022851a31fd937a606b0365"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** – A data ora instituída passa a integrar o calendário oficial de eventos da cidade de Campinas.
 
-**Art. 3º** - Na "Semana Municipal contra o Sedentarismo" serão realizadas atividades que contribuam para a saúde da população, além de outros eventos relacionados com o fi m proposto por esta lei.
+**Art. 3º** - Na "Semana Municipal contra o Sedentarismo" serão realizadas atividades que contribuam para a saúde da população, além de outros eventos relacionados com o fim proposto por esta lei.
 
 **Art. 4º** - O objetivo desta lei é buscar a conscientização sobre a importância da saúde na vida das pessoas, bem como a necessidade de se combater o Sedentarismo, ajudando a promover prevenção de doenças.
 

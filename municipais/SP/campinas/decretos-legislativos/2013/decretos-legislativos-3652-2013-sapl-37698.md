@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37698"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37698/37698_texto_integral.pdf"
 sha256_fonte: "046fedebf8e549f3c27a37da1e18bf753aad4e63e3b13a811a16fda31333f32e"
-sha256_texto: "168a22389dd956e13d8f0f95d349f2f1fd546339ae0df29c2950ae950c29d52e"
+sha256_texto: "7f6b921fe14db731a4969e0410ab33b72fb90be9a61e835f1ac1d0d1a6cd82a8"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedida 'Medalha Arautos da Paz' ao centenário em defesa da vida à Maternidade de Campinas, na pessoa do Ilmo. Sr. Presidente Dr. Pedro Antunes Negrão.
 
-**Art. 2º** - À entidade homenageada será entregue medalha conforme especifi cações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** - À entidade homenageada será entregue medalha conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

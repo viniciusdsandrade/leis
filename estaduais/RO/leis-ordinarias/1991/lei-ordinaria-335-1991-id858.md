@@ -21,7 +21,7 @@ LEI N° 335 Institui a Gratificação de Frente de Serviço, no âmbito do Depar
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituída a Gratifi cação de Frente de Serviço, no âmbito do Departamento de Estradas suas fun de Rodagem-DER/RO, para os servidores que desempenham ções na área operacional e de apoio em frente de serviço. $ 19 - O valor da gratificação men cionada no "caput" deste artigo é de 90% (noventa por cento) so bre o vencimento básico do servidor. $ 29 - O servidor que deixar de exer cer suas funções em frente de serviço, deixará de perceber, auto maticamente, a gratificação de que trata este artigo.
+**Art. 19** - Fica instituída a Gratificação de Frente de Serviço, no âmbito do Departamento de Estradas suas fun de Rodagem-DER/RO, para os servidores que desempenham ções na área operacional e de apoio em frente de serviço. $ 19 - O valor da gratificação men cionada no "caput" deste artigo é de 90% (noventa por cento) so bre o vencimento básico do servidor. $ 29 - O servidor que deixar de exer cer suas funções em frente de serviço, deixará de perceber, auto maticamente, a gratificação de que trata este artigo.
 
 **Art. 2º** - A gratificação mencionada no artigo anterior é extensiva aos servidores federais e esta duais, colocados à disposição do Departamento de Estradas de Ro dagem-DER/RO.
 

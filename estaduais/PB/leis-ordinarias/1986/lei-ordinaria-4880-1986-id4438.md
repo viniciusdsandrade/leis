@@ -21,7 +21,7 @@ LEI N.° 4.880 Concede vantagem ao Magistério, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O percentual de incentivo à produtividade ins tituído pelo art. 18, da Lei nº 4.384, de 14 de maio de 1982, e modifi cado pelo art. 26, da Lei n° 4.830, de 14 de junho de 1986, será incor porado aos proventos da aposentadoria na forma do artigo 230, da Lei Complementar n° 39, de 26 de dezembro de 1985, ... (VETADO).
+**Art. 18** - O percentual de incentivo à produtividade ins tituído pelo art. 18, da Lei nº 4.384, de 14 de maio de 1982, e modificado pelo art. 26, da Lei n° 4.830, de 14 de junho de 1986, será incor porado aos proventos da aposentadoria na forma do artigo 230, da Lei Complementar n° 39, de 26 de dezembro de 1985, ... (VETADO).
 
 **Art. 29** - O Poder Executivo regulamentará por Decreto o benefício de que trata esta Lei.
 

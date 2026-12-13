@@ -25,7 +25,7 @@ Faço sa ber que o Governador do Estado da Para íba adotou a Medida Provisória
 
 **§ 7°** da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 061l994, combinado com o § 2° do art. 6° da Resolução n° 982/2005, PROrvfiJLGO, a seguinte Lei:
 
-Art 10 O so ldo cio membro da Polícia Milifar do Estado da Paraí ba ocupante do Posto de Cabo fica fi xado em R$ 395,00 (Trezentos e noventa e cinco reais).
+Art 10 O so ldo cio membro da Polícia Milifar do Estado da Paraí ba ocupante do Posto de Cabo fica fixado em R$ 395,00 (Trezentos e noventa e cinco reais).
 
 Ar t. 2" Esta Lei entra em vigor na data de sua pnblicação .
 

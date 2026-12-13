@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.839, de 06 de julho de 2012
 
-Cel1ifico, p3ia os d ev id o,~ fi ns . Q'J 2 0:, t" LE I foi p u b lica da !.,,, r:. () ~ .
+Cel1ifico, p3ia os d ev id o,~ fins . Q'J 2 0:, t" LE I foi p u b lica da !.,,, r:. () ~ .
 
 \* ~\_!',. O ' N°7%\_~~~~;;C:~~ 1 '"1, ·, 1 "
 

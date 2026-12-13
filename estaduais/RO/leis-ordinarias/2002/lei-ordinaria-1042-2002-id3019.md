@@ -21,7 +21,7 @@ I \llar ~ O; E~'Z;t7lA'~';;~:~Ú,::::~Z.:·~:?P':
 
 LEI N° 1042 DE 29 DE JANEIRO DE 2002.
 
-Estima a Rccci ta e fi xa a Despesa do Estado de Rondônia para o exercício financeiro de 2002.
+Estima a Rccci ta e fixa a Despesa do Estado de Rondônia para o exercício financeiro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA:
 

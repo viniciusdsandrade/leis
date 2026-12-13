@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANDRE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37526"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37526/37526_texto_integral.pdf"
 sha256_fonte: "c06695eef67a71bf46f5dc4769f8cb6dfee5f46c6147e9f403e02946a4674193"
-sha256_texto: "a303500ec7c896874c6cfc94a25526230117ec01fc204ee8a45a913ec2fa1769"
+sha256_texto: "335d9cc1a29011775d01da3985f451235c53f4a1e964f9ec71bb7e1526ae8742"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,9 +29,9 @@ Art. 1º- Fica instituída a Semana Municipal de Ciência e Tecnologia, a ser co
 
 **Parágrafo único** - Caberá ao Executivo Municipal, por meio da Secretaria que julgar conveniente, a coordenação e a promoção de atividades inerentes às comemorações da Semana Municipal de Ciência e Tecnologia.
 
-Art. 2º- Poderá o Executivo Municipal ﬁrmar parcerias com ﬁns de obter colaboração de entidades nacionais vinculadas ao setor.
+Art. 2º- Poderá o Executivo Municipal firmar parcerias com fins de obter colaboração de entidades nacionais vinculadas ao setor.
 
-Art. 3º- A Semana Municipal de Ciência e Tecnologia integrará o calendário oﬁcial de datas comemorativas do município de Campinas.
+Art. 3º- A Semana Municipal de Ciência e Tecnologia integrará o calendário oficial de datas comemorativas do município de Campinas.
 
 Art. 4º- As despesas decorrentes do cumprimento desta lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

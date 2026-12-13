@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37075"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37075/37075_texto_integral.pdf"
 sha256_fonte: "23856a55e0b513be8c5cf57e9e75713dd26dbbedc0475ed52a44e4011ffe5cca"
-sha256_texto: "505094cfd34b428370d5b28b7d2ca6baa65f6677ed103f7ddc9537ede28f0a43"
+sha256_texto: "ae35d2b5798ca64a336adc6702071e1441ed5edc614336c331444236752642b7"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,15 +23,15 @@ LEI Nº 14.523 DE 05 DE DEZEMBRO DE 2012 DISPÕE SOBRE A OBRIGATORIEDADE DOS EST
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os estabelecimentos que comercializam tintas e derivados obrigados a aﬁxar placa e cartaz com mensagem informativa da proibição da venda de tintas em embalagens do tipo aerosol a menores de 18 anos, com os seguintes dizeres:
+**Art. 1º** Ficam os estabelecimentos que comercializam tintas e derivados obrigados a afixar placa e cartaz com mensagem informativa da proibição da venda de tintas em embalagens do tipo aerosol a menores de 18 anos, com os seguintes dizeres:
 
 Lei Municipal nº 14.523/12 “PICHAÇÃO É CRIME (ART. 65 DA LEI FEDERAL 9.605/98). PROIBIDA A VENDA DE TINTAS EM EMBALAGEM DO TIPO AEROSOL A MENORES DE 18 ANOS”.
 
-**Art. 2º** O cartaz ou a placa deve ser aﬁxado em local visível ao público.
+**Art. 2º** O cartaz ou a placa deve ser afixado em local visível ao público.
 
 **Art. 3º** A inobservância do disposto nesta Lei implicará ao infrator as seguintes penalidades:
 
-I - Notiﬁcação;
+I - Notificação;
 
 II - Advertência;
 

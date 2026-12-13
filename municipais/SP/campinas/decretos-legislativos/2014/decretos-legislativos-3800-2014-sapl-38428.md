@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38428"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38428/38428_texto_integral.pdf"
 sha256_fonte: "d0bc41daf3cebd739e55d3c6295b99b1b42dd34fdaed7e1d13e14e881ed7209f"
-sha256_texto: "9658459dc6637a3e92adf63061b559fe8c07d5837da8963855ab338e35068f73"
+sha256_texto: "66d465f8891af2f837f38efc830701586816970ddc0f92c157ae58587b84bfb7"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** - Fica concedido Diploma de Mérito Odontológico a Ricardo Abrantes do Nascimento, pelos relevantes serviços prestados na área odontológica no município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/25750"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/8349/text"
 sha256_fonte: "ab6180567a14f509d04cbe9cbc93743220bf73a6a70c391ccd71cb6c90dc05a3"
-sha256_texto: "ed43ed88debd2a0a64a9710efc4fba1c23f55f8afaaae556d58a3e0bdc14c270"
+sha256_texto: "f04fb304b80bbef6407f8e0698a7587e6800627fa07d688770a50dff158a429a"
 capturado_em_fonte: "2026-10-21T05:10:03.687557-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -24,11 +24,11 @@ revogada: null
 Abre no Orçamento Anual do Município de Porto Velho Crédito Adicional Suplementar, e dá outras providências.
 
 
-O Prefeito do Município de Porto Velho, usando das atribuições que lhe são conferidas no Inciso IV, do Artigo 87, da Lei Orgânica do Município, amparado pelo Art. 6º da Lei n.º 2.998, de 19 de dezembro de 2022, a ﬁm de proceder as adequações orçamentárias no exercício 2023, e
+O Prefeito do Município de Porto Velho, usando das atribuições que lhe são conferidas no Inciso IV, do Artigo 87, da Lei Orgânica do Município, amparado pelo Art. 6º da Lei n.º 2.998, de 19 de dezembro de 2022, a fim de proceder as adequações orçamentárias no exercício 2023, e
 
-Considerando o Ofício n.º 317/DA/GAB/SEMUSB/2023, de 04 de setembro de 2023, pelo qual a Secretaria Municipal de Saneamento e Serviços Básicos - SEMUSB, solicita suplementação orçamentária referente ao Contrato n.° 030/PGM/2010, tendo como objeto serviço de coleta, transporte e destinação ﬁnal dos resíduos sólidos domiciliares, alusivo ao mês de setembro/2023, constante do Processo Administrativo n.° 00600-00009885/2023-39;
+Considerando o Ofício n.º 317/DA/GAB/SEMUSB/2023, de 04 de setembro de 2023, pelo qual a Secretaria Municipal de Saneamento e Serviços Básicos - SEMUSB, solicita suplementação orçamentária referente ao Contrato n.° 030/PGM/2010, tendo como objeto serviço de coleta, transporte e destinação final dos resíduos sólidos domiciliares, alusivo ao mês de setembro/2023, constante do Processo Administrativo n.° 00600-00009885/2023-39;
 
-Considerando a tendência de Excesso de Arrecadação para o exercício ﬁnanceiro de 2023 de acordo com o art. 43 § 3° da Lei Federal n.º 4.320, de 17 de março de 1964, planilha de Acompanhamento de Receita Arrecadada Mensal para o exercício de 2023 (anexa);
+Considerando a tendência de Excesso de Arrecadação para o exercício financeiro de 2023 de acordo com o art. 43 § 3° da Lei Federal n.º 4.320, de 17 de março de 1964, planilha de Acompanhamento de Receita Arrecadada Mensal para o exercício de 2023 (anexa);
 
 **D E C R E T A:**
 

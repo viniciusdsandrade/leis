@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/49267"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49267/49267_texto_integral.pdf"
 sha256_fonte: "45b9b69e4a8c04bb3c9e88b01295132f63a1a1a497c54cecc2a8169c3b480cdd"
-sha256_texto: "f5f61f23ef341361a1e11963c6adac03900ebcc1af055a73e936e46b271ffe48"
+sha256_texto: "019ecff72141c0849002e4b274124f72f5de4e6d5df3c2fabaa8fae4e78cd900"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido Diploma de Mérito Esportivo "Sérgio José Salvucci" a Gustavo Roberto Ramos Antônio por sua contribuição ao esporte.
 
-**Art. 2º** Ao homenageado será entregue diploma conforme especifi cações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

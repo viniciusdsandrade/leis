@@ -37,7 +37,7 @@ VII - gerir os dinheiros e outros valôres do Estado;
 
 VIII - orientar os contribuintes no cumprimento de suas obrigações fisca
 
-IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 ESTADODO PRALY
 
@@ -63,7 +63,7 @@ VIII - orientar os contribuintes no cumrimento de suas obrigaçõos fisca
 
 IX - resolver questões oriundos da interpretagão e aplicação de leis e regulamentos fiscais e tributários, en nível aduinistrativo;
 
-X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 ESTADODO FRALD
 
@@ -87,7 +87,7 @@ VII - gerir os dinheiros e outros valôres do Estado;
 
 VIII - orientar os contribuintes no cumprimento de suas obrigações fisca
 
-IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -141,7 +141,7 @@ V - coordenar as relações adninistrativas com os Poderes do Es tado.
 
 Art. 4e - A Assessoria de Progranação e Orçamento, compete a execu - das atividades relativas à progranação e orçamento, organização e esta - tística administrativas na área da Secretaria, atendidas as disposições 1e- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -175,7 +175,7 @@ V - coordenar as relações adninistrativas con os Poderes do Es tado.
 
 **Art. 49** - A Assessoria de Progranação e Organento, compete a execu - ção das atividades relativas à progranação e organento, organização e esta - tística, administrativas na área da Secretaria, atendidas as disposições lc- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -209,7 +209,7 @@ V - coordenar as relações administrativas con os Poderes do Es tado.
 
 Art. 4a - A Assessoria de Programação e Orçamento, compete a execu - cão das atividades relativas à progranação e orçamento, organização e esta - tística administrativas na área da Secretaria, atendidas as disposições le- sais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -813,7 +813,7 @@ V - coordenar as relações adninistrativas con os Poderes do Es tado.
 
 **Art. 49** - A Assessoria de Progranação e Organento, compete a execu - ção das atividades relativas à progranação e organento, organização e esta - tística, administrativas na área da Secretaria, atendidas as disposições lc- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 

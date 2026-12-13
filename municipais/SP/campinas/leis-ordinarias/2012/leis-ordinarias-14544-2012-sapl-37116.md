@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37116"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37116/37116_texto_integral.pdf"
 sha256_fonte: "a2980630bf61f81024b8b9324440b2498efef5d697bcdd608e43fe0b4e0d18f3"
-sha256_texto: "6bb39a707bcaeb10287ba84287da40b1bc9e4a27adf80474206b804b65570291"
+sha256_texto: "02e15bc657a89559f457dfb6b4d879e278b0fb6ab5b084276067551a46a1f01a"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.544 DE 21 DE DEZEMBRO DE 2012. DISPÕE SOBRE A DAÇÃO DE IMÓVEL DE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica o Município de Campinas autorizado a proceder ao pagamento de dívida orçamentária inscrita em Restos a Pagar, para a IMA - Informática dos Municípios Associados, com dação do imóvel de código cartográﬁco nº 3414.6343.0540/0001, avaliado conforme processo administrativo nº 2012/10/52.204.
+**Art. 1º** Fica o Município de Campinas autorizado a proceder ao pagamento de dívida orçamentária inscrita em Restos a Pagar, para a IMA - Informática dos Municípios Associados, com dação do imóvel de código cartográfico nº 3414.6343.0540/0001, avaliado conforme processo administrativo nº 2012/10/52.204.
 
 Parágrafo Único Na hipótese de ser apurado crédito a favor do Município em razão do valor do imóvel, será permitido o pagamento desse crédito através da prestação de serviços pela IMA.
 

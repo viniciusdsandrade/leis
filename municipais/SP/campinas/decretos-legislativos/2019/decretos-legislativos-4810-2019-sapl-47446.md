@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47446"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47446/47446_texto_integral.pdf"
 sha256_fonte: "489144f04bf04981192d6931c077982df46ebe9288e01319ceb936d0ed50efc0"
-sha256_texto: "b6bf40f8a298a53adf5bd41305fd8f53a6d4d81f94a3f924ad93e5ffd18458e7"
+sha256_texto: "b65133e9cb09a73c487523d341a234fab7402672db709ec68370b6c276cc39a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido Diploma “Noel Rosa” a Antônio Carlos Montone por sua contribuição à valorização do samba no município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue diploma conforme especifi cações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

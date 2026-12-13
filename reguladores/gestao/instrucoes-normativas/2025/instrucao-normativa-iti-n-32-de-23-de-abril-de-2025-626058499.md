@@ -198,7 +198,7 @@ conformidades durante as avaliações e verificações no decorrer da auditoria.
 
 Critérios para aplicação dos conceitos
 
-**Art. 26.** A atribuição do conceito geral do PSCert, que constará do relatório de auditoria, reﬂetirá a opinião do auditor sobre o nível de risco a que o PSCert estiver exposto. Para auxiliar nesta atribuição de conceito, o auditor poderá se valer do valor médio das não conformidades encontradas, que não poderá prevalecer sobre a opinião do auditor.
+**Art. 26.** A atribuição do conceito geral do PSCert, que constará do relatório de auditoria, refletirá a opinião do auditor sobre o nível de risco a que o PSCert estiver exposto. Para auxiliar nesta atribuição de conceito, o auditor poderá se valer do valor médio das não conformidades encontradas, que não poderá prevalecer sobre a opinião do auditor.
 
 **Parágrafo único.** Toda vez que os conceitos forem modificados em decorrência da convicção do auditor, o relatório de auditoria destacará a situação de forma fundamentada, cujas evidências deverão ser anexadas ao relatório destinado ao ITI.
 

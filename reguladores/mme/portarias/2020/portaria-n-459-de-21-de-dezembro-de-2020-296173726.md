@@ -61,9 +61,9 @@ V - quaisquer outros documentos quando solicitados pela EPE.
 
 ....................................................................................................
 
-**§ 14.** Os parâmetros e preços que formam a parcela do Custo Variável Unitário - CVU, a Receita Fixa vinculada ao custo do combustível - RFcomb e a Inﬂexibilidade Operativa, sob responsabilidade dos empreendedores, deverão ser informados até às doze horas do dia 18 de março de 2021, por meio do Sistema AEGE.
+**§ 14.** Os parâmetros e preços que formam a parcela do Custo Variável Unitário - CVU, a Receita Fixa vinculada ao custo do combustível - RFcomb e a Inflexibilidade Operativa, sob responsabilidade dos empreendedores, deverão ser informados até às doze horas do dia 18 de março de 2021, por meio do Sistema AEGE.
 
-**§ 15.** Não haverá exigência quanto ao limite de Inﬂexibilidade Operativa Anual para fins de Habilitação Técnica dos empreendimentos." (NR)
+**§ 15.** Não haverá exigência quanto ao limite de Inflexibilidade Operativa Anual para fins de Habilitação Técnica dos empreendimentos." (NR)
 
 "Art. 5º .......................................................................................
 

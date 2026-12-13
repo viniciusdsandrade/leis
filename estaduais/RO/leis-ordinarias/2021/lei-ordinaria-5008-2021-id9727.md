@@ -43,7 +43,7 @@ IV - VETADO.
 
 Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 16:25, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 16:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Lei N° 5.008, DE 20 DE MAIO DE 2021. (0018068958) SEI 0005.187886/2021-80 / pg. 1
 

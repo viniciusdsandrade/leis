@@ -55,7 +55,7 @@ I - as indústrias em geral, que utili. zam, como combustível lenha ou carvão 
 
 II - os laboratórios, as drogarias ou as indústrias químicas que utilizem de qualquer forma espécies vegetais no preparo de medicamentos, essências, óleos, extratos e perfumes; III - as empresas de construção que utili. zam madeira em bruto ou beneficiada e os depósitos de material de construção em idêntica situação;
 
-IV - quaisquer indústrias de aproveitamen to de produtos vegetais, inclusive serrarias, carpintarias, fábricas de moveis, de papel e celulose, que usem madeira em bruto ou benefi ciada ;
+IV - quaisquer indústrias de aproveitamen to de produtos vegetais, inclusive serrarias, carpintarias, fábricas de moveis, de papel e celulose, que usem madeira em bruto ou beneficiada ;
 
 V - o comerciante de produto ou subpro duto de origem florestal, sujeito a controle e fiscalização da refe rida atividade.
 

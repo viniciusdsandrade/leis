@@ -181,7 +181,7 @@ Metas para 2009: I
 
 Ação: 27. 204.4535 - Produção de Equipamento Comunitário Programa: 5137 - rrog r: de Habitação Popular
 
-Orgão Responsável: 27 - Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 204 - Companhia Estadual de Habitação Popular IFi, •• v sibilizar e conscientizar famílias de comunidades a serem benefi ciadas pelo projeto socia l, dando ênfase aos aspectos voltados à ~n à edl ;ão, à . ;ão e à ção de trabalho e renda Produto: Famílias beneficiadas
+Orgão Responsável: 27 - Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 204 - Companhia Estadual de Habitação Popular IFi, •• v sibilizar e conscientizar famílias de comunidades a serem beneficiadas pelo projeto socia l, dando ênfase aos aspectos voltados à ~n à edl ;ão, à . ;ão e à ção de trabalho e renda Produto: Famílias beneficiadas
 
 MeIa para 2009: 200
 

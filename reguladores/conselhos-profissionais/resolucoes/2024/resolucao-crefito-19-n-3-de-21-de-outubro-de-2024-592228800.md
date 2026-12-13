@@ -71,7 +71,7 @@ Capítulo 1 - Diárias
 
 **§ 6º** As diárias serão pagas antecipadamente, exceto em casos emergenciais.
 
-**§ 7º** O CREFITO 19 poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, ﬂuvial, marítimo ou com carro da própria autarquia.
+**§ 7º** O CREFITO 19 poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, fluvial, marítimo ou com carro da própria autarquia.
 
 **Art. 4º** As verbas estabelecidas serão precedidas de convocação pelo Presidente do Conselho ou a quem for por este delegado tal competência por Portaria, exceto as do próprio Presidente.
 

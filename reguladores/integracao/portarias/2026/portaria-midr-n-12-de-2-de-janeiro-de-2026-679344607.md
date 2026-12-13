@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 PORTARIA MIDR Nº 12, DE 2 DE JANEIRO DE 2026
 
-Dispõe sobre o ﬂuxo de disponibilização e atualização das informações em transparência ativa no âmbito do Ministério da Integração e do Desenvolvimento Regional.
+Dispõe sobre o fluxo de disponibilização e atualização das informações em transparência ativa no âmbito do Ministério da Integração e do Desenvolvimento Regional.
 
 O MINISTRO DE ESTADO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, no uso das atribuições que lhe confere o art. 87, parágrafo único, incisos I e II, da Constituição, e tendo em vista o disposto na Lei nº 12.527, de 18 de novembro de 2011, na Lei nº 12.813, de 16 de maio de 2013, na Lei nº 13.709, de 14 de agosto de 2018, no Decreto nº 7.724, de 16 de maio de 2012, no Decreto nº 8.777, de 11 de maio de 2016, no Decreto nº 10.889, de 9 de dezembro de 2021, na Instrução Normativa do Tribunal de Contas da União nº 84, de 22 de abril de 2020, e no Decreto nº 12.504, de 12 de junho de 2025, e alterações posteriores, resolve:
 
@@ -86,7 +86,7 @@ b) despesas com transporte, alimentação, hospedagem, cursos, seminários, cong
 
 XX - Sistema Eletrônico de Agendas do Poder Executivo Federal - e-Agendas: plataforma por meio da qual serão divulgadas as agendas de compromissos públicos dos agentes públicos, instituída pelo Decreto nº 10.889, de 9 de dezembro de 2021, de uso obrigatório pelos órgãos e entidades da administração pública federal direta, autárquica e fundacional, disponibilizada, gerenciada e mantida pela Controladoria-Geral da União; e
 
-XXI - representação privada de interesses: interação entre o agente privado e o agente público destinada a inﬂuenciar o processo decisório da administração pública federal, de acordo com interesse privado próprio ou de terceiros, individual, coletivo ou difuso, no âmbito de:
+XXI - representação privada de interesses: interação entre o agente privado e o agente público destinada a influenciar o processo decisório da administração pública federal, de acordo com interesse privado próprio ou de terceiros, individual, coletivo ou difuso, no âmbito de:
 
 a) formulação, implementação ou avaliação de estratégia de governo ou de política pública, ou de atividades correlatas;
 

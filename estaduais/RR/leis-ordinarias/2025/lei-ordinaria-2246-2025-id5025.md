@@ -29,13 +29,13 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 I - a criança é um sujeito, um indivíduo único, com valor em si mesma;
 
-II - a diversidade étnica, cultural, de gênero e geográﬁca como traço constitutivo da sociedade e, por inclusão, da infância em Roraima;
+II - a diversidade étnica, cultural, de gênero e geográfica como traço constitutivo da sociedade e, por inclusão, da infância em Roraima;
 
 III - a integridade da criança;
 
 IV - a inclusão de toda criança em todas as circunstâncias;
 
-V - a integração das visões cientíﬁca, ética, política, estética e humanista da criança;
+V - a integração das visões científica, ética, política, estética e humanista da criança;
 
 VI - a articulação das ações;
 
@@ -63,7 +63,7 @@ d) Elaboração dos planos em conjunto: governo e sociedade, gerando corresponsa
 
 e) Participação do Poder Legislativo no processo de elaboração do Plano;
 
-f) Atribuição de prioridade para regiões, áreas geográﬁcas ou localidades com maior necessidade;
+f) Atribuição de prioridade para regiões, áreas geográficas ou localidades com maior necessidade;
 
 g) Participação do Sistema de Garantia dos Direitos da Criança e do Adolescente.
 
@@ -75,7 +75,7 @@ b) Multissetorialidade das ações, garantindo que, na sua aplicação junto às
 
 c) Valorização dos processos que incentivam atitudes de defesa, proteção e promoção dos direitos da criança;
 
-d) Valorização e qualiﬁcação dos proﬁssionais que atuam diretamente com as crianças;
+d) Valorização e qualificação dos profissionais que atuam diretamente com as crianças;
 
 e) Reconhecimento de que a forma como se olha, se escuta e se atende à criança reflete o valor que se lhe atribui;
 

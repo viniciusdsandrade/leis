@@ -14,7 +14,7 @@ data_publicacao: "2021-08-09"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/611"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_202111061648dc57c96d13b3e218c687bb0c03e77c9b.pdf"
 sha256_fonte: "1a8956cdbb7d570f17643e14e4712abcefe8c84b1f360193a50fbfd283323e95"
-sha256_texto: "97fffadfbff75d6ff7fc3d108d18ee622e3e27a8cbca0bf64b8c797cb414de50"
+sha256_texto: "9e669b7b09fad7912a0b0ac85f3c323612bd3e8d06c78c5bc4de7550e4094a0c"
 baixado_em: "2026-11-19"
 ---
 
@@ -28,9 +28,9 @@ DARIO PACHECO DE MORAIS, Prefeito Municipal de Vinhedo, Estado de São Paulo, us
 
 **Art. 1º** Fica o Município de Vinhedo, autorizado a celebrar Convênio com a Companhia Piratininga de Força e Luz - CPFL, para a implementação do Projeto PH Piratininga e dá outras providencias.
 
-**Art. 2º** Constitui objeto desta Lei, a implementação do Projeto PH Piratininga, Projeto de Eﬁciência Energética, a ser instalado nas dependências da unidade consumidora de responsabilidade da Cooperada n.º 4000441403, localizada na Rua Engenheiro Aurélio José Frediani, S/N, CEP 13209-002-Vinhedo-SP — Unidade de Pronto Atendimento - UPA de Vinhedo, com recursos ﬁnanceiros oriundos do Programa de Eﬁciência Energética — PEE.
+**Art. 2º** Constitui objeto desta Lei, a implementação do Projeto PH Piratininga, Projeto de Eficiência Energética, a ser instalado nas dependências da unidade consumidora de responsabilidade da Cooperada n.º 4000441403, localizada na Rua Engenheiro Aurélio José Frediani, S/N, CEP 13209-002-Vinhedo-SP — Unidade de Pronto Atendimento - UPA de Vinhedo, com recursos financeiros oriundos do Programa de Eficiência Energética — PEE.
 
-**Parágrafo único.** O presente projeto prevê a implementação de ações de eﬁciência energética em usos ﬁnais de energia elétrica de geração solar voltaica.
+**Parágrafo único.** O presente projeto prevê a implementação de ações de eficiência energética em usos finais de energia elétrica de geração solar voltaica.
 
 **Art. 3º** As despesas decorrentes com a execução da presente Lei, serão cobertas por dotação consignadas no orçamento e suplementadas se necessário.
 

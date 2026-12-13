@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 56.
 
-LEI N. 1.637 de 15 de de zembro Abre o crédito es- pecial de C 200.000,00 para o fim que especifi ca .
+LEI N. 1.637 de 15 de de zembro Abre o crédito es- pecial de C 200.000,00 para o fim que especifica .
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 

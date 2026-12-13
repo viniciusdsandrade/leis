@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 4490 0615 1.316.251,92 REALIZAR INFRAESTRUTURA 11.025.26.781.2106.1318 DOS AEROPORTOS E 3390 0640 1.600.575,90 AERÓDROMOS APOIO À INFRAESTRUTURA DE 11.025.26.782.2057.1013 4490 0615 180.737,91 MUNICÍPIOS E RODOVIAS 4490 0300 69.831,06 REALIZAR INFRAESTRUTURA 11.025.26.782.2106.1386 3390 0639 409.634,08 DA MALHA VIÁRIA TOTAL R$ 3.598.470,68
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012235736 e o código CRC 074DFCF9.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012235736 e o código CRC 074DFCF9.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.186129/2020-51 SEI nº 0012235736
 

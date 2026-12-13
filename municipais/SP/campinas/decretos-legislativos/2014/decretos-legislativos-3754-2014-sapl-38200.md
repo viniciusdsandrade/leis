@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GUSTA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38200"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38200/38200_texto_integral.pdf"
 sha256_fonte: "5265227ee7e87a71568662e2330d5c430ca11a348b5c2464eb09b22206279410"
-sha256_texto: "611ccdf4f563b755a64da2fc2d7abd5f50b003f974d13b06cd6fea519b719ae6"
+sha256_texto: "51dab4292a29bee4739818311e74490d6e2e40a09a023b4700791128888150ea"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a João Américo Soares Junior, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

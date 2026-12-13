@@ -87,7 +87,7 @@ c) de 501 (quinhentas e uma) a 1.000 (mil) vezes o valor da OTN, nas infrações
 
 § 2- - De acordo com a gravidade da in fração, poderá ser imposta multa diária, nos mesmos limites e valo res estabelecidos no parágrafo anterior, e que será devida até que c infrator corrija a irregularidade.
 
-**§ 32** - A penalidade de interdição,defi nitiva ou temporária, será sempre aplicada nos casos de perigo imi. nente à saúde pública e ao meio ambiente, a critério da autoridade competente, nos casos de infração continuada, implicando, quando for o caso, na cassação das licenças de instalação e de funciona mento, respeitada a competência do Poder Público Federal, abrangi da pelo Art. 2^ do Decreto-Lei n^ 1413, de 14 de agosto de 1975.
+**§ 32** - A penalidade de interdição,definitiva ou temporária, será sempre aplicada nos casos de perigo imi. nente à saúde pública e ao meio ambiente, a critério da autoridade competente, nos casos de infração continuada, implicando, quando for o caso, na cassação das licenças de instalação e de funciona mento, respeitada a competência do Poder Público Federal, abrangi da pelo Art. 2^ do Decreto-Lei n^ 1413, de 14 de agosto de 1975.
 
 § A- - A penalidade de embargo e demoli, ção será aplicada no caso de obras e construções executadas sem a necessária licença ou em desacordo com a licença expedida quando sua permanência, ou manutenção contrariar as disposições desta Lei e das normas dela decorrentes.
 
@@ -113,7 +113,7 @@ lecerá critérios para a classificação das infrações em leves, gra ves e gr
 
 frações previstas nesta Lei serão recolhidas aos cofres do Estado e repassadas para o Fundo Especial de Proteção Ambiental-FEPRAM, cons. tituindo receita deste, ao amparo da Lei n- 88, de 7 de janeiro de 1986.
 
-Art- 13-0 débito relativo à multa aplicada nos termos do artigo 11, não recolhido no prazo fixado, fi cará sujeito:
+Art- 13-0 débito relativo à multa aplicada nos termos do artigo 11, não recolhido no prazo fixado, ficará sujeito:
 
 I - à correção monetária do seu valor, a partir do segundo mês subsequente ao da lavratura do auto de in fração;
 
@@ -141,7 +141,7 @@ fiscais de qualquer natureza, vigorantes no mês em que ocorrer o pagamento do d
 
 **Art. 15** - Para garantir a execução das atividades de prevenção, controle e fiscalização da poluição do meio ambiente prevista nesta Lei e nas normas dele decorrentes, fi. ca assegurada aos agentes credenciados do órgão competente a entra da, em qualquer dia ou hora, e a permanência, pelo tempo que se tornar necessário, em estabelecimentos públicos ou privados.
 
-**Art. 16** - Somente poderão ser concedi dos financiamentos, benefícios e incentivos fiscais nos órgãos ofi ciais às empresas que apresentarem o certificado a que se refere esta Lei, emitido pelo órgão estadual de meio ambiente.
+**Art. 16** - Somente poderão ser concedi dos financiamentos, benefícios e incentivos fiscais nos órgãos oficiais às empresas que apresentarem o certificado a que se refere esta Lei, emitido pelo órgão estadual de meio ambiente.
 
 **Art. 17** - Sofrerão perda ou restrição de financiamento ou incentivos fiscais, além das multas previstas nesta Lei, as empresas que se instalarem ou funcionarem sem a de. vida licença ou em desacordo com o certificado expedido pelo órgão estadual de meio ambientei
 

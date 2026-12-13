@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37547"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37547/37547_texto_integral.pdf"
 sha256_fonte: "7d2c982174e80d5ce2586ee536e6aec900093824d1899c0ec3da50eb35f51de4"
-sha256_texto: "ab0465aee7f364ddb9bf22fd886512c76a1f77038aab378f2713e028e813a719"
+sha256_texto: "0ec60598b0c08b78efa57cb1a04654121eed8493969efb65037e7be2784edde4"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,11 +27,11 @@ Art. 1º- Fica autorizada a concessão de direito real de uso de área pública 
 
 Art. 2º- A concessão prevista no art. 1º desta Lei se dará a título gratuito e intransferível, por prazo indeterminado, devendo a área concedida ser utilizada pela concessionária exclusivamente para a construção e manutenção do “Museu Carlos Gomes” e demais dependências da sede do Centro de Ciências, Letras e Artes - CCLA.
 
-§ 1º- Fica vedada à concessionária a cessão a terceiros a qualquer título, bem como o seu uso para ﬁns diversos do estabelecido.
+§ 1º- Fica vedada à concessionária a cessão a terceiros a qualquer título, bem como o seu uso para fins diversos do estabelecido.
 
 § 2º- Não poderá a concessionária utilizar o bem público objeto desta concessão para exibir ou permitir propaganda de qualquer espécie, notadamente de cunho político, religioso ou comercial.
 
-Art. 3º- A concessionária ﬁca obrigada a cumprir o disposto no art. 2º desta Lei no prazo de 05 (cinco) anos, contados da assinatura do “Termo de Concessão de Direito Real de Uso”.
+Art. 3º- A concessionária fica obrigada a cumprir o disposto no art. 2º desta Lei no prazo de 05 (cinco) anos, contados da assinatura do “Termo de Concessão de Direito Real de Uso”.
 
 **Parágrafo único** - O “Termo de Concessão de Direito Real de Uso” será elaborado pela Secretaria Municipal de Assuntos Jurídicos e registrado em livro próprio do respectivo Cartório de Registro de Imóveis.
 
@@ -39,7 +39,7 @@ Art. 4º- No caso de revogação da concessão por inobservância ao disposto no
 
 **Parágrafo único** - A revogação da concessão não importa em direito da concessionária a indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel.
 
-Art. 5º- As despesas decorrentes da presente Lei ﬁcarão à conta da concessionária.
+Art. 5º- As despesas decorrentes da presente Lei ficarão à conta da concessionária.
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 

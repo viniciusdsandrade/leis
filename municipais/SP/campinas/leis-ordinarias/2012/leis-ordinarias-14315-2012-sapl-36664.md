@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36664"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36664/36664_texto_integral.pdf"
 sha256_fonte: "1f94c8f15eeca21ced52ea5b88fd047f6d4313d612112a0a08e8482d6b5a6aaa"
-sha256_texto: "9dcfaee0da3025755fa089a53b8ee862f65d4324c247974b25788c5fdd414dfc"
+sha256_texto: "1d3bbdf1b1bf9a9347f9f3fc48c468e7671b2424bab5ae1a6f0ecd539334ff3a"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo da Lei nº 13.748, de 14 de dezembro de 2009, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -69,7 +69,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo da Lei nº 13.748, de 14 de dezembro de 2009, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

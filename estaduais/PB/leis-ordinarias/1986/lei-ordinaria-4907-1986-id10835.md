@@ -57,7 +57,7 @@ te do grupo ocupacional do Magistério , do Quadro Permanente que , possu indo a
 
 ciona , orienta e planeja , bem como todo aquele que assessora , co ordenq e colabora diretamente nessas funções, no exercício de atividades subordinadas às normas pedagógicas e aos regu l amentos deste ESTATUTO.
 
-IV - por REGENTE DE ENSINO, O integr ante do Quadro Suplementar criado pela Lei n9 4.2 1 8, de 15.01 . 81 e modifi cado em sua natureza pe l a Lei n9 4 . 718 , de 25 . 06 . 85;
+IV - por REGENTE DE ENSINO, O integr ante do Quadro Suplementar criado pela Lei n9 4.2 1 8, de 15.01 . 81 e modificado em sua natureza pe l a Lei n9 4 . 718 , de 25 . 06 . 85;
 
 V - por PROFESSOR AUXILIAR, O servidor habi litado para o exercício do t-tagisté r io , contratado temporariamen te, quando inexistirem aprovados em concurso público, para atender às necessidades i nadiáveis do Sistema Estadual de Ensino ;
 
@@ -117,7 +117,7 @@ DO PROFESSOR E SUAS FUNÇOES
 
 fessor deve rã integrar-se no projeto pedagógico da escola, como unidade de ação educacional, desenvolvendo atividades docentes em graus e modalidades de ensino adotados pelo Estado , respeitada sua formação específica.
 
-Art . 69 - A categoria funcional PROFESSOR co~ preende todos os cargos do Grupo Ocupacional do ~agistério codifi cados pelo símbolo ~G-401, assim distribuídos:
+Art . 69 - A categoria funcional PROFESSOR co~ preende todos os cargos do Grupo Ocupacional do ~agistério codificados pelo símbolo ~G-401, assim distribuídos:
 
 a - PROFESSOR ~G-401.1 - que exige habilita ção específica de 29 grau, obtida em curso de 3 anos ou em tempo correspondente a um mínimo de 2.200 horas de trabalho escolar efe tivo;
 
@@ -595,7 +595,7 @@ ore o vencimento , mensalmente, para o Inspetor de Ensino em efetivo 2xercicio d
 
 XI - Redução de 50 % (cinquenta por cento) sem prejuízo do vencimento correspondente do número de horas - aula, atr i bu íd a ao' servidor que completar 20 anos de serviço , em função de Ha gistério i
 
-XII - O direito de matricula dos fi lhos o u depe~
+XII - O direito de matricula dos filhos o u depe~
 
 jentes do servidor removido;
 
@@ -839,7 +839,7 @@ res de Exame de Suficiência e de conclu são do 29 grau;
 
 X - Regente de Ensino 10 - RE- IO - os port~
 
-dores de certificado de Exame de Sufi ciência e diploma de curso superior .
+dores de certificado de Exame de Suficiência e diploma de curso superior .
 
 Fls . 29
 

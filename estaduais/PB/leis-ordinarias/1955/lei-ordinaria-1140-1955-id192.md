@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.1/0, de 3 de fevereiro de 1955 , Concede vantagens pos fun cionarior nortadores de certifi cados de curcos nigistrados neto Denariamento de Gaude.
+LEI N. 1.1/0, de 3 de fevereiro de 1955 , Concede vantagens pos fun cionarior nortadores de certificados de curcos nigistrados neto Denariamento de Gaude.
 
 O Governador do Estado da Paraíba,; Paço saber que o Poder Lerislativo decreta e eu sanciono a seruinte bei:
 

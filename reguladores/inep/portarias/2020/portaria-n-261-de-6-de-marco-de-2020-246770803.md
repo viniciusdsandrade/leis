@@ -35,11 +35,11 @@ V - Licenciatura e Bacharelado em Ciências Sociais;
 
 VI - Licenciatura e Bacharelado em Educação Física;
 
-VII - Licenciatura e Bacharelado em Filosoﬁa;
+VII - Licenciatura e Bacharelado em Filosofia;
 
 VIII - Licenciatura em Física;
 
-IX - Licenciatura e Bacharelado em Geograﬁa;
+IX - Licenciatura e Bacharelado em Geografia;
 
 X - Licenciatura e Bacharelado em História;
 

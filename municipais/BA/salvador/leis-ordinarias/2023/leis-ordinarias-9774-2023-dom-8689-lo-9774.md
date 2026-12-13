@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "3284922c380ddd41b325d2b4ffd3302aa440c555f2ac0775701b9560aa31e9d8"
-sha256_texto: "89e28952a06ac632636af3fc2e7563f203ed6ab38bf0183e166dce980eb62845"
+sha256_texto: "b674737cb32f357b3fcf44d39483c8fa7b94a91af23036222b27fb88a13103b4"
 publicacao: "DOM nº 8689 de 27/12/2023"
 data_publicacao: 2023-12-27
 codigo_identificador: "DOM-8689-LO-9774"
@@ -240,7 +240,7 @@ VIII - V E T A D O.
 
 MILA CORREIA GONÇALVES PAES SCARTON Secretária Municipal de Desenvolvimento Econômico, Emprego e Renda JOÃO XAVIER NUNES FILHO Secretário Municipal de Desenvolvimento Urbano IVETE ALVES DO SACRAMENTO Secretária Municipal da Reparação LUIZ CARLOS DE SOUZA Secretário Municipal de Infraestrutura e Obras Públicas AV EN ID LU IZ VI AN FI LH (P AR AL EL A) V N ID P IN TO G U IA AVENIDA JORGE AMADO ESCALA: 1/25000 APRN DE PITUAÇU APR - ÁREA DE PROTEÇÃO RIGOROSA LEGENDA ZUI 2 - ZONA DE USO INSTITUCIONAL 2 ZUD - ZONA DE USO DIVERSIFICADO ZOC - ZONA DE OCUPAÇÃO CONTROLADA ZEIS - ZONA ESPECIAL DE INTERESSE SOCIAL ZUI 1 - ZONA DE USO INSTITUCIONAL 1
 
-ANEXO VI N BASE CARTOGRÁFICA: Sistema Cartográﬁco da Região Metropolitana de Salvador - SICAR, 1992; Sistema Cartográﬁco e Cadastral do Município do Salvador - SICAD, 2006 | PROJEÇÃO UTM: 24S | DATUM HORIZONTAL: SAD69 ELABORAÇÃO: Secretaria Municipal de Urbanismo - SUCOM; Fundação Ins�tuto de Pesquisas Econômicas - FIPE.
+ANEXO VI N BASE CARTOGRÁFICA: Sistema Cartográfico da Região Metropolitana de Salvador - SICAR, 1992; Sistema Cartográfico e Cadastral do Município do Salvador - SICAD, 2006 | PROJEÇÃO UTM: 24S | DATUM HORIZONTAL: SAD69 ELABORAÇÃO: Secretaria Municipal de Urbanismo - SUCOM; Fundação Ins�tuto de Pesquisas Econômicas - FIPE.
 
 LEI DO ORDENAMENTO DO USO E DA OCUPAÇÃO DO SOLO - LOUOS MAPA 01B - ZEIS ZONAS ESPECIAIS DE INTERESSE SOCIAL
 

@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 5, de 2Z. de novembro de 19 73 Altera dispositivo da Lei Co
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O art. 15 da Lei Complementar n° 1, de 17 de fevereiro de 1971, passa a vigorar com a seguinte redação; "Art. 15 - O prazo de validade do concurso de dois (2) anos, contado da sua homologação pelo Conse lho Superior do Ministério Público, prorrogável por um ano, a critério do Senhor Governador do Estadoại Parágrafo Unico - Para os efeitos desta Lei,fi ca revalidado o concurso para Promotores de Justiça, ho mologado pelo Conselho Superior do Ministério Público, aos 26 de fevereiro de 1972.
+**Art. 1°** - O art. 15 da Lei Complementar n° 1, de 17 de fevereiro de 1971, passa a vigorar com a seguinte redação; "Art. 15 - O prazo de validade do concurso de dois (2) anos, contado da sua homologação pelo Conse lho Superior do Ministério Público, prorrogável por um ano, a critério do Senhor Governador do Estadoại Parágrafo Unico - Para os efeitos desta Lei,fica revalidado o concurso para Promotores de Justiça, ho mologado pelo Conselho Superior do Ministério Público, aos 26 de fevereiro de 1972.
 
 **Art. 2°** - O art. 63 da Lei Complementar n° 1, de 17 de fevereiro de 1971, passa a vigorar com a seguinte redação: "Art. 63 - O Quadro de Advogados de Ofício se- ra completado mediante concurso, nas condições e forma estabelecidas para o ingresso na carreira de Promotox de Justiça, após o enquadramento dos que já vinham ocu- pando, na condição de interinos, os respectivos cargos e respeitado o direito daqueles cuja estabilidade tenha sido reconhecida por ato de autoridade competante. Parágrafo Unico - Para efeito do enquadramento
 

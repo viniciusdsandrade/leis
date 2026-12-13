@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; COMISSÃO REVISORA DA L
 fonte: "https://sapl.santoantoniodosudoeste.pr.leg.br/norma/1"
 fonte_texto: "https://sapl.santoantoniodosudoeste.pr.leg.br/media/sapl/public/normajuridica/2011/1/lei-organica-municipal.pdf"
 sha256_fonte: "37d7127e3107b12c419e22a72e387273cd359722f97bfb0e6a6f3fda6ae36b16"
-sha256_texto: "f419a9d3d8eff1c1e20ac49bec32b0a594f17af564777fdd804d71b5c00360fa"
+sha256_texto: "bd3c3ddbdcd8a7abdf1cac176aed1d24c75233b9ddf1741ef34bd0f7f25ee0e9"
 baixado_em: "2026-10-15"
 ---
 
@@ -1683,17 +1683,17 @@ I - conforme disposto no art. 109 e seus parágrafos 1º. e 2º. Desta Lei Orgâ
 
 **Art. 116.** O Município mediante programas e políticas próprias ou em convênio com o Estado, adotará medidas cabíveis:
 
-I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à ﬂora, à fauna e ao meio ambiente;
+I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à flora, à fauna e ao meio ambiente;
 
-II - inspecionará, classiﬁcará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
+II - inspecionará, classificará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
 
 III - adotará medidas de defesa sanitária animal e vegetal e serviço de erradicação e prevenção de doenças e pragas que afetem o setor agrossilvopastoril;
 
 IV - manterá serviço de assistência técnica e extensão rural, assegurando orientação prioritária ao micro e pequeno produtor sobre a produção agrossilvopastoril, sua organização, comercialização e preservação dos recursos naturais;
 
-V - promoverá ações que visem à proﬁssionalização no meio rural;
+V - promoverá ações que visem à profissionalização no meio rural;
 
-VI - criará, disciplinando-os em lei, fundos especíﬁcos para o desenvolvimento rural.
+VI - criará, disciplinando-os em lei, fundos específicos para o desenvolvimento rural.
 
 #### CAPÍTULO XX DA ORDEM SOCIAL
 

@@ -43,7 +43,7 @@ PUBLICA Em20 / 02 / 17/1 cup.
 
 Art. 5ª - O ingresso na Polícia Militar depende de aprovação em exame psicotécnico e dar-se-á:
 
-I - no Quadro Ordinário de Oficiais de Polícia (Q0), no pôsto inicial da carreira, através de curso de Formação de Ofi ciais, no qual serão matriculados candidatos aprovados em exame de seleção, obedecido o Regulamento próprio;
+I - no Quadro Ordinário de Oficiais de Polícia (Q0), no pôsto inicial da carreira, através de curso de Formação de Oficiais, no qual serão matriculados candidatos aprovados em exame de seleção, obedecido o Regulamento próprio;
 
 II - no Quadro de Oficiais de Polícia-Saúde (QS), no pôsto inicial de carreira e mediante concurso público de títulos e de provas, de acôrdo com a legislação própria;
 
@@ -387,7 +387,7 @@ III - quando o militar estiver en gôzo de licença, superior a 3 (três) meses,
 
 IV - quando o militar fôr afastado das funções , por incompatibilidade funcional ou moral, nos casos previstos em lei;
 
-V - durante os períodos de afastamento injustifi cado do militar;
+V - durante os períodos de afastamento injustificado do militar;
 
 VI - quando o militar estiver respondendo a inqué rito ou processo, prêso ou detido, sem fazer serviço. § l! - Nos sasos previstos nêste artigo será as- segurado o SALÁRIO FAMILIA, proibida a acumulação com igual gra- tificação, percebida pelo militar de outra fonte pagadora, e per mitida a opção.
 
@@ -933,7 +933,7 @@ III - não tenha ultrapassado de 5 (cinco) anos o tempo de permanência fora da 
 
 - 38-
 
-Art. 12l - Em qualquer hipótese de readmissão, o ofi cial ou praça deverá ser submetido a exame de aptidão profissional e só será readmitido se fôr aprovado.
+Art. 12l - Em qualquer hipótese de readmissão, o oficial ou praça deverá ser submetido a exame de aptidão profissional e só será readmitido se fôr aprovado.
 
 ### Título VI Do Tempo de Serviço
 
@@ -1131,7 +1131,7 @@ IV - ao pôsto de 22 Tenénte, de acôrdo com a ordem de classificação intelec
 
 **Art. 149** - Constituem requisitos indispensáveis pa ra cada promoção por merecimento ou antiguidade:
 
-I - Curso de Formação de Oficiais (CFO), para pro- moção a 18 Tenente e a Capitão; Curso de Aperfeiçoamento de Ofi ciais (CAO), para promoção a Major e Tenente-Coronel, e Curso Su perior da Polícia (CSP) para promoção a Coronel;
+I - Curso de Formação de Oficiais (CFO), para pro- moção a 18 Tenente e a Capitão; Curso de Aperfeiçoamento de Oficiais (CAO), para promoção a Major e Tenente-Coronel, e Curso Su perior da Polícia (CSP) para promoção a Coronel;
 
 II - idoneidade moral;
 
@@ -1183,7 +1183,7 @@ III - possuir capacidade de comando ou de administra- ção.
 
 - 47 -
 
-**Art. 158** - Os quadros de acesso são relações de ofi ciais e aspirantes a oficial que preencham as condições de promo- ção pelos critérios de antiguidade e merecimento.
+**Art. 158** - Os quadros de acesso são relações de oficiais e aspirantes a oficial que preencham as condições de promo- ção pelos critérios de antiguidade e merecimento.
 
 **§ 18** - Serão organizados, anualmente, por postos se parados, os quadros de acesso relativos às promoções até Coronel, inclusive.
 
@@ -1215,7 +1215,7 @@ Art. 16] - 0 oficial incluido no quadro de acesso não poderá dêle ser retirad
 
 **Art. 163** - A Comissão de Promoções de Oficiais(CPO) será constituida do Comandante Geral, dos membros do Estado Maior e do Chefe da Casa Militar.
 
-**§ 1º** - A presidência da Comissão de Promoções de Ofi ciais será exercida pelo Comandante Geral, que terá voto de quali dade.
+**§ 1º** - A presidência da Comissão de Promoções de Oficiais será exercida pelo Comandante Geral, que terá voto de quali dade.
 
 **§ 22** - Quando se tratar de julgamento de candidato do Serviço de Saúde, fará parte da Comissão o Chefe do Serviço de Saúde.
 

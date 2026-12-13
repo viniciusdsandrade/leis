@@ -729,9 +729,9 @@ XIV - Regente de Ensino Classe 14 - RE-14, os portadores de certificado de concl
 
 **Art. 133** - Os atuais ocupantes dos car - gos de Supervisor de Ensino Primário, não devidamente habilita dos, serão enquadrados na seguinte classificação;
 
-I - Supervisor 1, os que possuam certifi cado de conclusão do ll ciclo do antigo Ensino Médio acrescido de curso de treinamento específico;
+I - Supervisor 1, os que possuam certificado de conclusão do ll ciclo do antigo Ensino Médio acrescido de curso de treinamento específico;
 
-II - Supervisor 2, os que possuam certifi cado de conclusão do curso normal ou equivalente, acrescido de curso de treinamento específico;
+II - Supervisor 2, os que possuam certificado de conclusão do curso normal ou equivalente, acrescido de curso de treinamento específico;
 
 - 33 -
 
@@ -843,7 +843,7 @@ Parágrafo Único - Os símbolos dos cargos transformados neste artigo passarão
 
 **Art. 154** - Enquanto não houver número sufi- ciente de profissionais qualificados para o exercício dos car- gos em comissão previstos no Anexo I, respeitadas as normas con tidas neste Estatuto, sera assegurada a manutenção nestes car - gos, de servidores sem a necessária qualificação, fazendo Jus à percepção do valor financeiro equivalente ao símbolo da função gratificada correspondente, à data da promulgação desta lei.
 
-**Art. 155** - Ficam criados os seguintes car- gos, com seus respectivos símbolos fixados no Plano de Classifi cação de Cargos, anexo a este Estatuto;
+**Art. 155** - Ficam criados os seguintes car- gos, com seus respectivos símbolos fixados no Plano de Classificação de Cargos, anexo a este Estatuto;
 
 a) de provimento em comissão:
 

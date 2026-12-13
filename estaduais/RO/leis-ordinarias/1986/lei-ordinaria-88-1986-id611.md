@@ -151,7 +151,7 @@ I - da dotação orçamentária do Estado para a área ambiental
 
 II - das multas aplicadas na conformidade com dispositivos legais destinados â proteção ambiental;
 
-III - dos empréstimos e outras formas de fi nanciamento tomados pelo Estado para a execução das ações de prote ção e gerenciamento ambiental;
+III - dos empréstimos e outras formas de financiamento tomados pelo Estado para a execução das ações de prote ção e gerenciamento ambiental;
 
 IV - dos recursos alocados por convênios na cionais e internacionais para a área ambiental; e,
 

@@ -151,7 +151,7 @@ LEI NỌ 4500 DE 01 DE setembro DE 1983 poderã ultrapassar a 10 (dez) parcelas 
 
 § 2Q - Enquanto não for integralizado o pagamento do imovel, que poderá ser feito a qualquer tempo, é defeso sua transferência a terceiros, sem a prévia anuência da FUNDAP.
 
-**§ 30** - Sobrevindo o óbito do contratante especifi cado no parãgrafo 19, assegurar-se-ã aos seus herdeiros e sucesso res legais a extinção do débito para com o Estado.
+**§ 30** - Sobrevindo o óbito do contratante especificado no parãgrafo 19, assegurar-se-ã aos seus herdeiros e sucesso res legais a extinção do débito para com o Estado.
 
 **§ 40** - Tornando-se o adquirente, na forma deste ar tigo, inadimplente no pagamento de 2 (duas) parcelas, poderá o Es tado rescindir o contrato e imitir-se sumariamente na posse do i movel, independente de interpelação judicial, indenizadas as ben feitorias úteis e necessárias avaliadas pela FUNDAP.
 

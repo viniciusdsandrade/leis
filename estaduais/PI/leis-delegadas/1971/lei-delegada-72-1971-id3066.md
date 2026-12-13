@@ -157,7 +157,7 @@ VII - Dentro de 30 (trinta) dias da vigência da presente Lei, o Gover nador do 
 
 **Art. 59** - Ficam criados na Secretaria de Educação e Cultura - Departament to Estadual de Cultura - os cargos constantes do Anexo II, com os respectivos requisitos mínimos para provimento e níveis de vencimentos constantes do Anexo III•
 
-**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classifi cação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo Il.
+**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classificação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo Il.
 
 **Art. 6º** - Revogadas as disposições em contrário, a presente Lei-Delegada PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, Y de defeuder de 1971| entrará em vigor na data de sua publicação.
 
@@ -181,7 +181,7 @@ VII - Dentro de 30 (trinta) dias da vigência da presente Iei, o Gover nador do 
 
 **Art. 5º** - Ficam criados na Secretaria de Educação e Cultura - Departament to Estidual de Cultura - os cargos constantes do Anexo II, com os respectivos requisitos mínimos para provimento e níveis de vencimentos constantes do Anexo III•
 
-**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classifi cação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo I1.
+**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classificação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo I1.
 
 **Art. 6º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVARNO DO ESTADO DO PIAUI, em Teresina, / Fa depuder de 1971
 
@@ -205,7 +205,7 @@ VII - Dentro de 30 (trinta) dias da vigência da presente Lei, o Gover nador do 
 
 **Art. 5º** - Ficam criados na Secretaria de Educação e Cultura - Departament to Estadual de Cultura - os cargos constantes do Anexo II, com os respectivos requisitos mínimos para provimento e níveis de vencimentos constantes do Anexo III.
 
-**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classifi cação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo II.
+**Parágrafo único** - Enquanto o Estado não dispuser de um Plano de Classificação de Cargos e Emprêgos, poderão ser admitidos, sob a forma de locação de serviço, para o exercício das funções inerentes aos cargos criados pelo presen te artigo, desde que ocorra qualquer das modalidades de vacância nos cargos e funções constantes do Anexo I, independentemente da correlação entre a vaga e a que se pretende preencher, obedicidos sempre os requisitos de que trata o A- nexo II.
 
 **Art. 69** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, (Fa depuder de 1971
 

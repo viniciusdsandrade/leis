@@ -45,7 +45,7 @@ a) a parcela correspondente a NCz$ 64,00 com a elevação do inciso anterior;
 
 b) a parcela que exceder a NCz$ 64,00, com um acréscimo de 241,64% (duzentos e quarenta e um inteiros e sessenta e quatro centésimos por cento).
 
-**Parágrafo único** - Os Engenheiros, Arquitetos ' Agrônomos, Veterinários e Geólogos contratados pela CLT e os vin culados à Lei Complementar nQ 25/81 terão os salários básicos fi xados em NCz$ 1.750,00 (hum mil, setecentos e cinquenta cruzados novos), nao se lhes aplicando, em consequência, os Índices estabe lecidos nos incisos I e II, deste artigo.
+**Parágrafo único** - Os Engenheiros, Arquitetos ' Agrônomos, Veterinários e Geólogos contratados pela CLT e os vin culados à Lei Complementar nQ 25/81 terão os salários básicos fixados em NCz$ 1.750,00 (hum mil, setecentos e cinquenta cruzados novos), nao se lhes aplicando, em consequência, os Índices estabe lecidos nos incisos I e II, deste artigo.
 
 Art. 4Q - t fixado em NCz$ 1.170,00 (hum mil cento e setenta cruzados novos) o valor do soldo do Coronel, sim bolo PM-14 - ativo ou inativo -, da Polícia Militar, obedecidos para os demais postos ou graduações os índices da Tabela de esca lonamento vertical da Lei nQ 4.975, de 17 de outubro de 1987, bem como o disposto no Parágrafo Único do Artigo 112, da Lei nQ 4.410, de 12 de agosto de 1982.
 
@@ -67,7 +67,7 @@ servid ores ativos .
 
 **Art. 80** - A gratif icaçã o de produ tivida de ins Compl e tituíd a pela Lei no 3.600 ;69, e art. 197, inciso V, da Lei Trib~ menta r nQ 39/85, devida aos integr antP.s do Grupo Ocupa cional se tacão, Arreca dação e Fisca lizaçã o - TAF-5 00 -, contin ua a reger- peE pelo art. 5Q, da Lei nQ 5.129, de 28 de marco de 1989, cujos e cin centu ais passam a vigor ar à razão de 0,225 (duzen tos e vinte orias co milési mos) e 0 1 3 (três décim os), da UFR-PB , para as categ o funcio nais AFMT-502 e TAF-5 01, respec tivam ente, aplica ndo-s e-lhe dispo sto no art. 10, desta Lei.
 
-Art. 9Q - Fica instit uído, a partir de lQ de ven janeir o de 1990, o reajus tamen to trime stral para os níveis de cime.n to, salári os, gratif icaçõ es, soldos e prove ntos dos servid o Direta res públic os - civis e milita res - da Admin istraçã o Direta , corres Desco ncentr ada e da Direta Desce ntrali zada, em perce ntual !ndicé ponde nte a 70% (seten ta por cento) da variaç ão acumu lada do Bra de Preço ao Consu midor (IPC), apurad o pela Funda ção Instit uto venha sileir o de Geogr afia e Estat ística (IBGE) - ou outro que lhe ante a subst ituir, verifi cada nos três (03) meses imedia tamen te riores , deduz idas as anteci paçõe s referi das no artigo 10. § lQ - Os reajus tamen tos trime strais obede ce
+Art. 9Q - Fica instit uído, a partir de lQ de ven janeir o de 1990, o reajus tamen to trime stral para os níveis de cime.n to, salári os, gratif icaçõ es, soldos e prove ntos dos servid o Direta res públic os - civis e milita res - da Admin istraçã o Direta , corres Desco ncentr ada e da Direta Desce ntrali zada, em perce ntual !ndicé ponde nte a 70% (seten ta por cento) da variaç ão acumu lada do Bra de Preço ao Consu midor (IPC), apurad o pela Funda ção Instit uto venha sileir o de Geogr afia e Estat ística (IBGE) - ou outro que lhe ante a subst ituir, verificada nos três (03) meses imedia tamen te riores , deduz idas as anteci paçõe s referi das no artigo 10. § lQ - Os reajus tamen tos trime strais obede ce
 
 rão ainda , os limite s previs tos no art. 10. § 2Q - VETADO
 

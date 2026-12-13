@@ -101,7 +101,7 @@ GOVERNO DA PARAÍBA - 6 - 63 73,00 1700..0000 ......... 75,00 18 ...0....0...0..
 
 **Art. 12** - Os oficiais e praças da Polícia M111- tar terão correspondência de padrão de vencimentos com o fun- cionalismo civil, da seguinte maneira: POSTO PADBÃO Coronel ... .... T Tenente-Coronel ... Major ..... Capitão ... • 1° Tenente 2° Tenente Aspirante • Oficial H Sub Tenente 18 Sargento e artífice de F 18 classe
 
-GOVERNO DA PARAIBA 2° Sargento e artífice de 29 classe •.....•. ... 3ª Sargento e artifice de 3ª classe ..... RETERENCIA IV Cabo Motorista .. Cabo, Soldado Motorista , Ferrador, Tambor-Corne- teiro, Bombeiro de 1ª classe e Soldado Artifi ce de 4ª classe ••..... III Soldado e Bombeiro de 2° classe ..•• IT ...
+GOVERNO DA PARAIBA 2° Sargento e artífice de 29 classe •.....•. ... 3ª Sargento e artifice de 3ª classe ..... RETERENCIA IV Cabo Motorista .. Cabo, Soldado Motorista , Ferrador, Tambor-Corne- teiro, Bombeiro de 1ª classe e Soldado Artifice de 4ª classe ••..... III Soldado e Bombeiro de 2° classe ..•• IT ...
 
 **Art. 13** - É concedida aos oficiais e praças da Polícia Militar una etapa destinada à alimentação, que deve- rá s-r fornecida em dinheiro ou en espécie, não sendo, em hi pótese alguma, consignável e nem sujoita a desconto.
 

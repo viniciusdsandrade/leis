@@ -224,7 +224,7 @@ Conforme o caso, a deliberação da Rede de Acolhimento será submetida à Diret
 
 Caso identificado um risco psicossocial entre o recebimento da notícia pela Equipe de Acolhimento e o encaminhamento para a deliberação à unidade de Gestão de Pessoas, a Diretoria de Gestão Administrativa da Secretaria-Executiva terá o prazo de 30 (trinta) dias para deliberação.
 
-Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conﬂitos, incluindo as abordagens de práticas restaurativas, será facultado endereçamento do caso específico à Rede de Acolhimento.
+Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conflitos, incluindo as abordagens de práticas restaurativas, será facultado endereçamento do caso específico à Rede de Acolhimento.
 
 6\. Do Registro e Apuração
 

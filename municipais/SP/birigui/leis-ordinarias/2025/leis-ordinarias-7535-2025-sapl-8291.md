@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8291"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/2851/text"
 sha256_fonte: "7d99c8affd3837276809fc2200dfca578579f818c17bc164147c9bdb419974b5"
-sha256_texto: "8af61be2492110e454beca43dfae2e76931acb9e9e24970311c8a99075ac9fb9"
+sha256_texto: "8eeb067b6c32d09d773bee1ae5f6523197a1f8d4ae70b4c386fde5f0d70fba78"
 capturado_em_fonte: "2026-10-27T17:48:37.282129-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -82,7 +82,7 @@ Em se tratando de representantes oriundos de cargos municipais, estaduais ou fed
 
 Art. 2º.
 
-O COMTUR de BIRIGUI ﬁca assim constituído:
+O COMTUR de BIRIGUI fica assim constituído:
 
 
 I –
@@ -217,7 +217,7 @@ Um representante de liderança Esportiva, Recreação ou Lazer.
 
 Parágrafo único
 
-Cada representação entende-se um titular e um suplente, dotado das mesmas qualiﬁcações e com mandato de igual período.
+Cada representação entende-se um titular e um suplente, dotado das mesmas qualificações e com mandato de igual período.
 
 
 Art. 3º.
@@ -267,17 +267,17 @@ Programar e executar amplos debates sobre os temas de interesse turístico para 
 
 IV –
 
-Manter intercâmbio com as diversas Entidades de Turismo, do Município ou fora dele, sejam ou não oﬁciais, para um maior aproveitamento do potencial local;
+Manter intercâmbio com as diversas Entidades de Turismo, do Município ou fora dele, sejam ou não oficiais, para um maior aproveitamento do potencial local;
 
 
 V –
 
-Propor resoluções, instruções regulamentares ou atos necessários ao pleno exercício de suas funções, bem como modiﬁcações ou supressões de exigência administrativas ou regulamentares que diﬁcultem as atividades de turismo em seus diversos segmentos;
+Propor resoluções, instruções regulamentares ou atos necessários ao pleno exercício de suas funções, bem como modificações ou supressões de exigência administrativas ou regulamentares que dificultem as atividades de turismo em seus diversos segmentos;
 
 
 VI –
 
-Propor programas e projetos nos segmentos do Turismo visando incrementar o ﬂuxo de turistas e de eventos para a cidade;
+Propor programas e projetos nos segmentos do Turismo visando incrementar o fluxo de turistas e de eventos para a cidade;
 
 
 VII –
@@ -292,7 +292,7 @@ Promover e divulgar as atividades ligadas ao Turismo do Município participando 
 
 IX –
 
-Propor formas de captação de recursos para o desenvolvimento do Turismo no Município, emitindo parecer relativo a ﬁnanciamento de iniciativas, planos, programas e projetos que visem o desenvolvimento da Indústria Turística em geral;
+Propor formas de captação de recursos para o desenvolvimento do Turismo no Município, emitindo parecer relativo a financiamento de iniciativas, planos, programas e projetos que visem o desenvolvimento da Indústria Turística em geral;
 
 
 X –
@@ -372,7 +372,7 @@ Dar posse aos membros do COMTUR;
 
 III –
 
-Deﬁnir a pauta, abrir, orientar e encerrar as reuniões;
+Definir a pauta, abrir, orientar e encerrar as reuniões;
 
 
 IV –
@@ -462,7 +462,7 @@ Não permitir que sejam levantados problemas políticos partidários;
 
 VI –
 
-Constituir os Grupos de Trabalho para tarefas especiﬁcas, podendo contar com assessoramento técnico especializado se necessário;
+Constituir os Grupos de Trabalho para tarefas especificas, podendo contar com assessoramento técnico especializado se necessário;
 
 
 VII –

@@ -281,7 +281,7 @@ III - prática reiterada de falta punível com pena de advertência. Parágrafo 
 
 **Art. 2º** - Ficam revogados o § 3º do art. 45, os in cisos I, II, III e IV do art. 58, o parágrafo único do art. 79 e os incisos I e II do art. 81, da Lei Complementar n° 1, de 17 de fevereiro de 1971.
 
-**Art. 3°** - Para atendimento do disposto nesta Lei, fi cam criados 30 (trinta) cargos de Promotores de Justiça Substitu- tos e 2 (dois) de Promotores de Justiça de terceira entrância, com funções especificadas nas comarcas da Capital e de Campina Grande.
+**Art. 3°** - Para atendimento do disposto nesta Lei, ficam criados 30 (trinta) cargos de Promotores de Justiça Substitu- tos e 2 (dois) de Promotores de Justiça de terceira entrância, com funções especificadas nas comarcas da Capital e de Campina Grande.
 
 **Art. 4º** - As despesas com a execução desta Lei cor- rerão à conta das dotações próprias do orçamento vigente, suplemen tadas, oportunamente, se houver insuficiência.
 

@@ -69,7 +69,7 @@ E ainda:
 
 - design ar curado r espec ial em casos de apres enta- çao de queixa s ou repres entaçã o, ou de outros proced imento s judi ciais ou extra judic iais em que haja intere sses de crianç as ou adole scente s;
 
-- determ inar o cancel ament o, a retifi cação e o su- prime nto dos regist ros de nascim ento e óbito ;
+- determ inar o cancel ament o, a retificação e o su- prime nto dos regist ros de nascim ento e óbito ;
 
 g) discip linar, atravé .s de porta ria, ou autor izar media nte alvará a entrad a e perma nência de crianç a ou adolesce~ te, desaco mpanh ado dos pais ou respon sáveis em: ~
 

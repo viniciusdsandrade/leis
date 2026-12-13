@@ -65,7 +65,7 @@ V - a idade mínima de dezoito anos;
 
 VI - aptidão física e mental, compro vada em inspeção médica;
 
-VII - habilitação em concurso público, salvo quando se tratar de cargos para os quais a lei assim unão. exija. $ 19 - Para o provimento de cargo de natureza técnica exigir-se-á a respectiva habilitação profissional. $ 22 - As pessoas portadores de defi ciência é assegurado o direito de se inscrever em concurso público para provimento de cargos, cujas atribuições sejam compatíveis com sua deficiência e o disposto no Art. 79, inciso XXXI, da Constitui ção Federal.
+VII - habilitação em concurso público, salvo quando se tratar de cargos para os quais a lei assim unão. exija. $ 19 - Para o provimento de cargo de natureza técnica exigir-se-á a respectiva habilitação profissional. $ 22 - As pessoas portadores de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargos, cujas atribuições sejam compatíveis com sua deficiência e o disposto no Art. 79, inciso XXXI, da Constitui ção Federal.
 
 **Art. 99** - O provimento de cargo pú blico far-se-á mediante ato da autoridade competente de cada Poder, do Ministério Público e do Tribunal de Contas.
 
@@ -173,7 +173,7 @@ GOVERNO DO ESTADO DE RONDÔNIA 07.
 
 **§ 29** - O servidor beneficiado com a fastamento para freqtentar curso não poderá gozar licença para tra tar de interesse particular, antes de decorrido período igual ‹ ao afastamento, ressalvada a hipótese de ressarcimento das despesas ha vidas com o referido curso.
 
-**Art. 26** - Preso preventivamente, de nunciado por crime comum, denunciado por crime funcional ou condena do por crime inafiançável, em processo no qual não haja pronúncia?,- o servidor fica afastado do exercício de seu cargo até decisão fi nal transitada em julgado.
+**Art. 26** - Preso preventivamente, de nunciado por crime comum, denunciado por crime funcional ou condena do por crime inafiançável, em processo no qual não haja pronúncia?,- o servidor fica afastado do exercício de seu cargo até decisão final transitada em julgado.
 
 **Parágrafo único** - No caso de condena ção, não sendo esta de natureza que determine a demissão do servi dor, continua o afastamento até o cumprimento total da pena, obser vado o disposto no artigo 273 deste Estatuto.
 
@@ -623,7 +623,7 @@ IV - VETA DO.
 
 **Parágrafo único** - A servidora ges tante ou lactante será afastada enquando durar a gestação ou lacta ção, das operações e locais previstos neste artigo, exercendo suas atividades em local salubre e em serviço não penoso e não perigoso.
 
-**Art. 90** - O adicional por atividade penosa será devido aos servidores com exercício em localidade cujas condições devida o justifiquem, nos termos, condições e limites fi xados em regulamento.
+**Art. 90** - O adicional por atividade penosa será devido aos servidores com exercício em localidade cujas condições devida o justifiquem, nos termos, condições e limites fixados em regulamento.
 
 **Art. 91** - Os locais de trabalho e os servidores que operem com Raio X ou substância radioativa serão mantidos sob controle permanente, de modo que as doses de radiação ionizante não ultrapassem o nível previsto na legislação própria.
 
@@ -637,7 +637,7 @@ IV - VETA DO.
 
 28.
 
-**Art. 94** - É vedado conceder gratifi cação por serviço extraordinário, com o objetivo de remunerar outros serviços de encargos.
+**Art. 94** - É vedado conceder gratificação por serviço extraordinário, com o objetivo de remunerar outros serviços de encargos.
 
 **§ 10** - O servidor que receber a im portância relativa a serviço extraordinário que não prestou, será obrigado a restituí-la de uma só vez, ficando ainda sujeito à puni ção disciplinar.
 
@@ -749,7 +749,7 @@ Projeto de Lei ou Decreto de real importância, aprovado pelo Chefe do Poder Exe
 
 33. GOVERNO DO ESTADO DE RONDÔNIA
 
-rias, salvo por absoluta necessidade de serviço devidamente justifi cada e pelo máximo de 02 (dois períodos).
+rias, salvo por absoluta necessidade de serviço devidamente justificada e pelo máximo de 02 (dois períodos).
 
 **§ 59** - Os professores, desde que em regência de classe, gozarão férias fora do período letivo.
 
@@ -1809,7 +1809,7 @@ III - a mãe e o pai sem renda pró pria.
 
 **Art. 248** - Findo o prazo da li cença, o servidor será submetido e nova inspeção médica, que concluirá pela volta ao serviço, pela prorrogação da licença ou pela aposentadoria.
 
-**Art. 249** - 0 atestado e o laudo da junta médica não se referirão ao nome ou natureza da doença, salvo quando se tratar de lesões produzidas por acidentes em serviços, doença profissional ou quaisquer das doenças especifi cadas no artigo 232, $ 2º.
+**Art. 249** - 0 atestado e o laudo da junta médica não se referirão ao nome ou natureza da doença, salvo quando se tratar de lesões produzidas por acidentes em serviços, doença profissional ou quaisquer das doenças especificadas no artigo 232, $ 2º.
 
 **Art. 250** - O servidor que apre sentar indícios de lesões orgânicas ou funcionais sera submeti do à inspeção médica.
 
@@ -1915,7 +1915,7 @@ II - desaparecimento em desaba mento, inundação, incêndio ou acidente não ca
 
 III - desaparecimento no desempe nho das atribuições do cargo em missão de segurança.
 
-**Parágrafo único** - A pensão pro visória será transformada em vitalícia ou temporária, conforme o caso, decorridos 05 (cinco) anos de sua vigência, ressalvado o eventual reaparecimento do servidor, hipótese em que o benefi cio será automaticamente cancelada.
+**Parágrafo único** - A pensão pro visória será transformada em vitalícia ou temporária, conforme o caso, decorridos 05 (cinco) anos de sua vigência, ressalvado o eventual reaparecimento do servidor, hipótese em que o beneficio será automaticamente cancelada.
 
 **Art. 266** - Acarreta perda da qualidade de benefIciáfio; Time
 
@@ -1959,7 +1959,7 @@ GOVERNO DO ESTADO DE RONDÔNIA 80 .
 
 I - 2/3 (dois terços) da remune ração, quando afastado por motivo de prisão, em flagrante ou pre ventiva, determinada pela autoridade competente, enquanto perdu rar a prisão;
 
-II - metade da remuneração, du rante o afastamento em virtude de condenação, por sentença defi nitiva, à pena que não determine perda do cargo. $ 1º - Nos casos previstos no inciso I deste artigo, o servidor terá direito à integralização da remuneração, desde que absolvido.
+II - metade da remuneração, du rante o afastamento em virtude de condenação, por sentença definitiva, à pena que não determine perda do cargo. $ 1º - Nos casos previstos no inciso I deste artigo, o servidor terá direito à integralização da remuneração, desde que absolvido.
 
 **§ 2º** - O pagamento do auxílio- -reclusão custeado pela entidade previdenciária a que estiver vinculado, cessará a partir do dia imediato àquele em que o ser vidor for posto em liberdade, ainda que condicional.
 
@@ -2055,7 +2055,7 @@ II - tenha falecido em consequên cia do estrito cumprimento de dever funcional.
 
 **Art. 297** - Será contado para efeito de anuênio e licença prêmio por assiduidade, o tempo de serviço prestado ao Estado de Rondônia, sob o regime celetista, dos atuais servidores regidos por esta Lei Complementar.
 
-**Art. 298** - Os Poderes do Estado promoverão as medidas necessárias à formação e ao aperfeiçoamen to dos servidores regidos por esta Lei Complementar, notadamen te para o desempenho de cargos em comissão e de funções gratifi cadas, observado o respectivo grau hierárquico, a natureza das atribuições e as condições básicas necessárias ao seu exercício.
+**Art. 298** - Os Poderes do Estado promoverão as medidas necessárias à formação e ao aperfeiçoamen to dos servidores regidos por esta Lei Complementar, notadamen te para o desempenho de cargos em comissão e de funções gratificadas, observado o respectivo grau hierárquico, a natureza das atribuições e as condições básicas necessárias ao seu exercício.
 
 **Art. 299** - A administração fa zendária e seus servidores fiscais terão dentro de suas áreas seto de competência e jurisdição, precedência sobre os demais res administrativos, na forma do inciso XVIII, do artigo 37, da Constituição Federal.
 

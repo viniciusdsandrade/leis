@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/23630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/23630/23630_texto_integral.pdf"
 sha256_fonte: "25a9ab70d7f82bb6423c2decb8073c9f25d19929169357cb2abac99f21dd18ef"
-sha256_texto: "d254e7b84243a2e2935e62cac74e7dfd5caacd76440a0851e1ec6bd08c5b6cd4"
+sha256_texto: "cba0f1df920f24dd14c59ea674b4597a61a2bc5e5388c8a43141c0b7cc3fd5f5"
 baixado_em: "2026-10-22"
 ---
 
@@ -241,7 +241,7 @@ IV – garantir o cumprimento dos princípios constitucionais, em especial no qu
 
 **Art. 17** - As diretrizes da receita para o ano 2009 impõem o contínuo aperfeiçoamento da administração dos tributos municipais, com vistas ao incremento real das receitas próprias e ao contínuo acompanhamento dos repasses e adoção das medidas necessárias para seu aumento.
 
-**Parágrafo único** - As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fi m de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
+**Parágrafo único** - As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fim de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
 
 **Art. 18** - O projeto de lei orçamentária poderá computar, na receita:
 

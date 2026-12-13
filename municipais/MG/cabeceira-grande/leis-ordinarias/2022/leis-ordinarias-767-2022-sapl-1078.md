@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/1078"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/869/text"
 sha256_fonte: "9dfcf8ee8f6dbd2f4bb7cca26c632a3a0c0eab6351bffcb8fbf797a5a286885e"
-sha256_texto: "64a4e779ee79b423e04fb73ed303b8925c74f9b191d94cba18a58be1889e22b0"
+sha256_texto: "05add2b89546fb4b5fee7482fcba6334258e65b2d4b4fc8e4900c09f21a80f54"
 capturado_em_fonte: "2026-10-27T20:12:34.724185-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -78,17 +78,17 @@ Compete ao Conselho Municipal da Pessoa com Deficiência:
 
 I –
 
-Incidir e controlar as políticas municipais voltadas à inclusão da pessoa com deﬁciência, bem como direitos, deveres e garantias relacionados às pessoas com deﬁciência previstos no ordenamento jurídico brasileiro vigente, informando e apresentando medidas a serem adotadas para a efetiva proteção, inclusive podendo representar aos órgãos de ﬁscalização competentes;
+Incidir e controlar as políticas municipais voltadas à inclusão da pessoa com deficiência, bem como direitos, deveres e garantias relacionados às pessoas com deficiência previstos no ordenamento jurídico brasileiro vigente, informando e apresentando medidas a serem adotadas para a efetiva proteção, inclusive podendo representar aos órgãos de fiscalização competentes;
 
 
 II –
 
-Propor estudos e pesquisas para o aprimoramento das políticas públicas de inclusão e de garantia de direitos das pessoas com deﬁciência;
+Propor estudos e pesquisas para o aprimoramento das políticas públicas de inclusão e de garantia de direitos das pessoas com deficiência;
 
 
 III –
 
-Atuar como instância consultiva na formulação, implementação, monitoramento e avaliação das políticas públicas do município voltadas à inclusão e defesa de direitos da pessoa com deﬁciência em acordo com a Lei 13.146/2915 denominada LBI – Lei Brasileira da Inclusão e na forma prevista na Lei federal nº 13.019/2014 e conforme critérios estabelecidos em regimento interno pelo Conselho;
+Atuar como instância consultiva na formulação, implementação, monitoramento e avaliação das políticas públicas do município voltadas à inclusão e defesa de direitos da pessoa com deficiência em acordo com a Lei 13.146/2915 denominada LBI – Lei Brasileira da Inclusão e na forma prevista na Lei federal nº 13.019/2014 e conforme critérios estabelecidos em regimento interno pelo Conselho;
 
 
 IV –
@@ -98,27 +98,27 @@ Emitir pareceres, devidamente fundamentados, sobre assuntos ou questões de sua 
 
 V –
 
-Receber denúncias e reclamações formuladas por qualquer pessoa ou entidade, quando ocorrer ameaça ou violação de direitos da pessoa com deﬁciência, garantidos e previstos na legislação brasileira ou nos instrumentos normativos internacionais de proteção à pessoa com deﬁciência, encaminhando aos órgãos competentes para adoção de providências de sua alçada nas esferas cível, criminal ou administrativa e subsidiar o Ministério Público e a Defensoria Pública sobre fatos e circunstâncias que possam constituir objeto de demanda judicial e/ ou procedimento administrativo;
+Receber denúncias e reclamações formuladas por qualquer pessoa ou entidade, quando ocorrer ameaça ou violação de direitos da pessoa com deficiência, garantidos e previstos na legislação brasileira ou nos instrumentos normativos internacionais de proteção à pessoa com deficiência, encaminhando aos órgãos competentes para adoção de providências de sua alçada nas esferas cível, criminal ou administrativa e subsidiar o Ministério Público e a Defensoria Pública sobre fatos e circunstâncias que possam constituir objeto de demanda judicial e/ ou procedimento administrativo;
 
 
 VI –
 
-Acompanhar e orientar, Organizações da Sociedade Civil de Interesse Público para tornar efetivos os princípios, as diretrizes e os direitos estabelecidos na legislação brasileira, em assuntos inerentes a pessoa com deﬁciência, mantendo registros das mesmas;
+Acompanhar e orientar, Organizações da Sociedade Civil de Interesse Público para tornar efetivos os princípios, as diretrizes e os direitos estabelecidos na legislação brasileira, em assuntos inerentes a pessoa com deficiência, mantendo registros das mesmas;
 
 
 VII –
 
-Sugerir modiﬁcações nas estruturas públicas do Município destinadas à inclusão e defesa dos direitos da pessoa com deﬁciência;
+Sugerir modificações nas estruturas públicas do Município destinadas à inclusão e defesa dos direitos da pessoa com deficiência;
 
 
 VIII –
 
-Acompanhar a elaboração e a execução da proposta orçamentária Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA) – do Município, indicando as modiﬁcações necessárias à consecução da política formulada visando a inclusão e defesa dos direitos da pessoa com deﬁciência, na perspectiva do orçamento participativo (OP), realizando ciclos de discussão com antecedência de 60 dias dos prazos para elaboração das respectivas propostas;
+Acompanhar a elaboração e a execução da proposta orçamentária Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA) – do Município, indicando as modificações necessárias à consecução da política formulada visando a inclusão e defesa dos direitos da pessoa com deficiência, na perspectiva do orçamento participativo (OP), realizando ciclos de discussão com antecedência de 60 dias dos prazos para elaboração das respectivas propostas;
 
 
 IX –
 
-Gerir o Fundo Municipal da Pessoa com Deﬁciência, ﬁxando critérios e prioridades para sua utilização, quando oportunamente criado nos termos da lei especíﬁca;
+Gerir o Fundo Municipal da Pessoa com Deficiência, fixando critérios e prioridades para sua utilização, quando oportunamente criado nos termos da lei específica;
 
 
 X –
@@ -128,7 +128,7 @@ Elaborar anualmente seu Plano de Ação, preferencialmente no primeiro trimestre
 
 XI –
 
-Elaborar o seu regimento interno, aprovando-o pelo voto de, no mínimo, dois terços de seus membros, nele deﬁnindo a periodicidade das reuniões presenciais ou virtuais, deﬁnição e modo de constituição de comissões temáticas;
+Elaborar o seu regimento interno, aprovando-o pelo voto de, no mínimo, dois terços de seus membros, nele definindo a periodicidade das reuniões presenciais ou virtuais, definição e modo de constituição de comissões temáticas;
 
 
 XII –
@@ -148,7 +148,7 @@ Outras ações visando à proteção e garantia dos direitos da pessoa com defic
 
 Art. 6º.
 
-O Conselho Municipal dos Direitos da Pessoa com Deﬁciência é composto por 7 (sete) membros e seus respectivos suplentes, representantes do Governo Municipal, da Sociedade Civil e do Poder Legislativo Municipal:
+O Conselho Municipal dos Direitos da Pessoa com Deficiência é composto por 7 (sete) membros e seus respectivos suplentes, representantes do Governo Municipal, da Sociedade Civil e do Poder Legislativo Municipal:
 
 
 I –
@@ -158,17 +158,17 @@ I –
 
 a)
 
-2 (dois) representante de organizações da Sociedade Civil organizada, devidamente constituídas e Preferencialmente tendo por objeto social a promoção da inclusão e/ou defesa de direitos das pessoas com deﬁciência.
+2 (dois) representante de organizações da Sociedade Civil organizada, devidamente constituídas e Preferencialmente tendo por objeto social a promoção da inclusão e/ou defesa de direitos das pessoas com deficiência.
 
 
 b)
 
-3 (três) representantes de pessoas físicas da sociedade civil, sendo 1 (um) pessoa com deﬁciência.
+3 (três) representantes de pessoas físicas da sociedade civil, sendo 1 (um) pessoa com deficiência.
 
 
 II –
 
-2) representantes do Governo Municipal e respectivos suplentes, preferencialmente pessoas com deﬁciência ou ligadas direta ou indiretamente à causa das pessoas com deﬁciência integrantes dos seguintes órgãos:
+2) representantes do Governo Municipal e respectivos suplentes, preferencialmente pessoas com deficiência ou ligadas direta ou indiretamente à causa das pessoas com deficiência integrantes dos seguintes órgãos:
 
 
 a)

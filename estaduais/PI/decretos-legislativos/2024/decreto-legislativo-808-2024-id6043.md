@@ -53,7 +53,7 @@ Senhor Wellingson Silva Paiva,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Franzé Silva, o Plenário deste Poder decidiu, na forma do disposto na Resolução nº 175, de 04 de junho de 1991, atribuir-lhe a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 808, de 05 de março de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega da respectiva honraria, solicito que se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega da respectiva honraria, solicito que se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

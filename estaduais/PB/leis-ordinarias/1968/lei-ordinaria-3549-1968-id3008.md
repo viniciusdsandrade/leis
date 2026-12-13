@@ -87,7 +87,7 @@ II - a pessoa do sexo masculino menor ou incapaz, ou do
 
 - 4 - sexo feminino, desde que não exerça função remunerada, solteira ou incapaz;
 
-III - o contribuinte solteiro, desquitado ou viúvo sem fi lhos, poderá destinar a pensão à pessoa que constituir beneficiária especial, distintas das pessoas dos itens I e II;
+III - o contribuinte solteiro, desquitado ou viúvo sem filhos, poderá destinar a pensão à pessoa que constituir beneficiária especial, distintas das pessoas dos itens I e II;
 
 c) pensão integral ao contribuinte inválido por aciden- te em exercício ou por moléstia incurável ou contagiosa seja qual fôr o tempo de mandato, desde que comprove através de laudo fornecido pela Junta Médica do Estado;
 

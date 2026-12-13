@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36364"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36364/36364_texto_integral.pdf"
 sha256_fonte: "a76f03e3582ab92a72610aa6174a04b7d812f19d3221e01c895bb83703e8cb9a"
-sha256_texto: "bd7780d325749da0c54b2115cbd7bc65e113416b7bc52ba9f59439b93cb8b6ab"
+sha256_texto: "4c203bc97080b612a04f3ea9362e506ee40fcbed191dbf98836bc8ab4f23da11"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ II - conscientizar a sociedade, na importância do cuidado ao idoso como forma d
 
 III - divulgar a importância do Cuidador de Idosos para o desenvolvimento afetivo, físico, cognitivo e sócio-cultural dos idosos.
 
-**Art. 2º** - As comemorações serão realizadas anualmente no dia 1º de outubro, data em que será incluída no Calendário Oﬁcial do Município.
+**Art. 2º** - As comemorações serão realizadas anualmente no dia 1º de outubro, data em que será incluída no Calendário Oficial do Município.
 
 **Art. 3º** - Eventuais despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente e suplementadas, se necessário.
 

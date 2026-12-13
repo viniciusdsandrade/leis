@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/26008"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/26008/resolucao_no_842_res._1027_e_1028sem_indice.pdf"
 sha256_fonte: "deba6774ceb9cbf155eaea2b507aeb37e534948850bfb338164bb2c5afeb76fa"
-sha256_texto: "6bb0dc5aaa83193980c0af9bac2b50b17bce83e20d0d5b6871d6e1fecb04f90a"
+sha256_texto: "2f232259a7466891df1ec33a8848857a8e5050909c0efb2b843efac530e14126"
 baixado_em: "2026-10-30"
 ---
 
@@ -1843,7 +1843,7 @@ XI – Substitutivos.
 
 **§ 7°** Os projetos e propostas de emenda à Lei Orgânica do Município, em regra, uma vez despachados pela presidência, nos termos da alínea “a” do inciso II do art. 25, não poderão ter alterada sua classificação, salvo quando a alteração decorrer de parecer justificado apresentado pela Procuradoria Legislativa mediante provocação de qualquer vereador ou do setor responsável e acatado pela Presidência até o momento da votação quanto à constitucionalidade e legalidade. (Acrescido pela Resolução nº 933/2017.)
 
-**§ 8º** Deferida sua admissibilidade, as proposições previstas nos incisos IV, V, VI, VII, VIII, com exceção daquelas de autoria do Executivo Municipal, fi carão submetidas a revisão para adequação à técnica
+**§ 8º** Deferida sua admissibilidade, as proposições previstas nos incisos IV, V, VI, VII, VIII, com exceção daquelas de autoria do Executivo Municipal, ficarão submetidas a revisão para adequação à técnica
 
 legislativa e ao português formal pelo prazo de até 5 (cinco) dias úteis contados a partir do dia subsequente ao do despacho do presidente quanto à admissibilidade. (Acrescido pela Resolução nº 933/2017.)
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 "Art. 95. ....................................................................................... ..................................................................................................... VII ................................................................................................ .....................................................................................................
 
-e) Vara de Crimes contra a Dignidade Sexual e contra Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deﬁciência, dos crimes deﬁnidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes deﬁnidos na Lei nº 8.069, de 13 de julho de 1990, dos crimes praticados contra pessoa com deﬁciência, nos termos da Lei nº 13.146, de 6 de julho de 2016 e dos crimes praticados contra criança e adolescente, deﬁnidos na Lei nº 14.344 de 24 de maio de 2022, inclusive suas medidas de proteção." (NR)
+e) Vara de Crimes contra a Dignidade Sexual e contra Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deficiência, dos crimes definidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes definidos na Lei nº 8.069, de 13 de julho de 1990, dos crimes praticados contra pessoa com deficiência, nos termos da Lei nº 13.146, de 6 de julho de 2016 e dos crimes praticados contra criança e adolescente, definidos na Lei nº 14.344 de 24 de maio de 2022, inclusive suas medidas de proteção." (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

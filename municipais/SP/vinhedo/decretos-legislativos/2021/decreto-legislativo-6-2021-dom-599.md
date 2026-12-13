@@ -14,7 +14,7 @@ data_publicacao: "2021-08-19"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/619"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_202156181704e894d65dac0b9159b69d4dc39ae6c183.pdf"
 sha256_fonte: "bfabb1111d5839d792eb26a22c5485cd2925f2de3ac41870d85ed2ef24312583"
-sha256_texto: "0199902924b7057701968c7a5b0e258adaca99cbdfcdf718773e19fefec7ec3f"
+sha256_texto: "cbf477a6e96d3452bd179c5d9d0ecc6799953d2e85069729fde73b9996d1a754"
 baixado_em: "2026-11-19"
 ---
 
@@ -32,7 +32,7 @@ A Câmara de Vereadores de Vinhedo, Estado de São Paulo, DECRETA:
 
 **Art. 1º** Fica concedido o Título de “Cidadão Vinhedense” ao Ilustríssimo Senhor Evandro Luiz Becker, pelos relevantes serviços prestados ao município.
 
-**Parágrafo único.** A mensagem justiﬁcativa contendo os motivos que ensejam esta outorga, assim como, os dados biográﬁcos do homenageado, fazem parte integrante deste Decreto Legislativo.
+**Parágrafo único.** A mensagem justificativa contendo os motivos que ensejam esta outorga, assim como, os dados biográficos do homenageado, fazem parte integrante deste Decreto Legislativo.
 
 **Art. 2º** A entrega do Título de que trata este Decreto Legislativo, será efetuada nos termos das disposições regimentais.
 

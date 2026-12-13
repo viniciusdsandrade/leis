@@ -109,9 +109,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 Assessor Técnico SEPOG III 1 CDS-05 Assistente Técnico SEPOG III 1 CDS-01 Gerente de Informática SEPOG 1 CDS-09 Assessor de Segurança da Informação SEPOG 1 CDS-08 Assessor Técnico de Informática SEPOG 1 CDS-05 Chefe de Núcleo Suporte ao Usuário Redes SEPOG 1 CDS-08 Executor de Programa de Informática 1 SEPOG 1 CDS-07 Executor de Programa de Informática 1 SEPOG 1 CDS-07 Executor de Programa de Informática SEPOG III 1 CDS-05 Chefe de Núcleo de Desenvolvimento SEPOG 1 CDS-08 Executor de Programa de Informática SEPOG III 1 CDS-05 Executor de Programa de Informática SEPOG III 1 CDS-05 Chefe de Núcleo de Redes SEPOG 1 CDS-08 Executor de Programa de Informática SEPOG III 1 CDS-05 Assessor Técnico de Captação III 1 CDS-05 Assessor Especial de Captação II SEPOG 1 CDS-11 Gerente Estadual de Convênios 1 CDS-09 Assistente Técnico SEPOG III 1 CDS-01 Assistente Técnico Convênios SEPOG 1 CDS-04 Chefe de Núcleo Convênios Estaduais 1 CDS-05 Assistente Técnico SEPOG I 1 CDS-03 Chefe de Núcleo Convênios Federais 1 CDS-05 Assessor Técnico Convênios SEPOG III 1 CDS-05 Gerente de Captação de Recursos 1 CDS-09 Assessor Especial IV de Captação de Recursos 1 CDS-09 Chefe de Núcleo de Captação de Recursos 1 CDS-06 Assessor Captação de Recursos SEPOG I 1 CDS-07 Assessor Captação de Recursos SEPOG I 1 CDS-07 TOTAL 144
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 17:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 17:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017377424 e o código CRC 7FD9F78F.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017377424 e o código CRC 7FD9F78F.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.157395/2021-12 SEI nº 0017377424
 

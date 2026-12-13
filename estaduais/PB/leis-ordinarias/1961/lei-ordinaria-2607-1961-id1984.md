@@ -21,7 +21,7 @@ LEI N. 2.607,da 5 de Dezembro de 19 61 Orgamento do Estado para o exercício de 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Orçamento Geral do Estado para o exercício fi nanceiro de 1962, discriminado pelos anexos integrantes desta Lei, estima a Receita em Cr$) 2.309.133.600,00 (dois bilhões tre zentos e nove milhões, cento e trinta e três mil e seiscento s cruzeiros) e fixa a Despesa em Cr$ 2.312.061.145,00 (dois bi lhões, trezentos e doze milhões, sessenta e um mil, cento quarenta e cinco cruzeiros).
+**Art. 19** - O Orçamento Geral do Estado para o exercício financeiro de 1962, discriminado pelos anexos integrantes desta Lei, estima a Receita em Cr$) 2.309.133.600,00 (dois bilhões tre zentos e nove milhões, cento e trinta e três mil e seiscento s cruzeiros) e fixa a Despesa em Cr$ 2.312.061.145,00 (dois bi lhões, trezentos e doze milhões, sessenta e um mil, cento quarenta e cinco cruzeiros).
 
 **Art. 2º** - 1 Receita será realizada mediante a arrecada - ção dos tributos e outras contribuições ordinárias e de capi tal, na forma das legislações em vigor e das especificaçõ e s constantes do respectivo anexo, de acôrdo com o seguinte desdo bramento: 1 - RECEITA ORDINARIA .. C$ 2.248.100.000,00
 

@@ -49,7 +49,7 @@ d) certificado de Classificação Toxicológica fornecido pela Divisão Nacional
 
 e) resolução Normativa da Câmara Técnica de Alimentos (CTA) do Conselho Nacional de Saúde, fixando as tole râncias e carências para as culturas recomendadas.
 
-**§ 49** A indústria produtora ou manipulada de agrotóxicos e/ou biocidas deverá apresentar ã Secretaria de Es tado da Agricultura, no prazo de 120 (cento e vinte) dias, a contar da publicação da presente Lei, Certificado de Classifi cação Toxicológica e Relatório Técnico de cada um dos produtos de sua comercialização já existente no mercado estadual.
+**§ 49** A indústria produtora ou manipulada de agrotóxicos e/ou biocidas deverá apresentar ã Secretaria de Es tado da Agricultura, no prazo de 120 (cento e vinte) dias, a contar da publicação da presente Lei, Certificado de Classificação Toxicológica e Relatório Técnico de cada um dos produtos de sua comercialização já existente no mercado estadual.
 
 **Art. 29** Todo estabelecimento que presta ser viços e comercialize agrotóxicos e/ou biocidas deverá cadas trar-se junto ã Secretaria de Estado da Agricultura.
 

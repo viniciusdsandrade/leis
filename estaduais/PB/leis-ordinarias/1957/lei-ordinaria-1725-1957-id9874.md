@@ -25,4 +25,4 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislative decreta e
 
 **Art. 28** - A 'Taxa para Fins Agsistenciais" pre- vista no parágrafo único, do art. 5°, da Lei n° 354, de 7 de ou- tubro de 1949, passa a denominar-se "Taxa para Merenda Escolar".
 
-**Art. 3°** - A taxa a que alude o artigo anterior fi ca elevada de um (1) para ($ 2,00 (dois cruzeiros). Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 699 da Proclamação da República.
+**Art. 3°** - A taxa a que alude o artigo anterior fica elevada de um (1) para ($ 2,00 (dois cruzeiros). Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 699 da Proclamação da República.

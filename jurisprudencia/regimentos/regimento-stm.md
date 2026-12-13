@@ -2853,8 +2853,8 @@ aplicar-se-á o disposto no art. 100 da Constituição da República e na legisl
 processual pertinente.
 § 1º As requisições das quantias devidas pela Justiça Militar da União, em
 virtude de decisão da sua esfera de competência, transitada em julgado, serão
-atendidas mediante precatórios, que serão identiﬁcados por “PRC”, ou requisição de
-pequeno valor, identiﬁcada por “RPV”, os quais, após serem protocolizados, serão
+atendidas mediante precatórios, que serão identificados por “PRC”, ou requisição de
+pequeno valor, identificada por “RPV”, os quais, após serem protocolizados, serão
 autuados na Secretaria Judiciária.
 § 2º Caberá ao Presidente do Tribunal, de ofício, a requisição do numerário
 à autoridade competente, mediante inclusão no orçamento das entidades de direito

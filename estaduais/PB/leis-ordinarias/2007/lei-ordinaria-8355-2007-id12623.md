@@ -43,7 +43,7 @@ II - de auxílio aos serviços de saúde, de assistência social e de defesa civ
 
 **§ 20** A proibição constante no parágrafo anterior não impede que os soldados e bombeiros temporários usem, nas vias públicas, armas não letais, quando estiverem apoiando as atividades de vigilância ostensiva e preventiva, executadas por militares profissionais.
 
-**Art. 3** 0 O recrutamento para o Serviço Auxiliar Voluntário será precedido de autorização expressa do Chefe do Poder Executivo, mediante proposta fundamentada do Secretário de Estado da Segurança e da Defesa Social, observado o limite de 1 (um) soldado ou bombeiro militar temporário para cada 5 (cinco) integrantes do efetivo fi xado em lei para a Polícia Militar e o Corpo de Bombeiros Militar.
+**Art. 3** 0 O recrutamento para o Serviço Auxiliar Voluntário será precedido de autorização expressa do Chefe do Poder Executivo, mediante proposta fundamentada do Secretário de Estado da Segurança e da Defesa Social, observado o limite de 1 (um) soldado ou bombeiro militar temporário para cada 5 (cinco) integrantes do efetivo fixado em lei para a Polícia Militar e o Corpo de Bombeiros Militar.
 
 **Art. 40** O ingresso no Serviço Auxiliar Voluntário dar-se-á mediante aprovação em prova de seleção.
 

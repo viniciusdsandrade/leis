@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49569"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49569/49569_texto_integral.pdf"
 sha256_fonte: "528c533aa7bd34758ce0dd91ad86cf8f33096ce73bbb823a76af6ad041acd45a"
-sha256_texto: "983fff287abef6c9584ba62c525cff51692c2b3bcd6a91e6834df0e7fb6b21ae"
+sha256_texto: "74cd9191379de146fef252acfe4a6dcb91e12d2b51ee087c009af41cfbdeaa84"
 baixado_em: "2026-10-21"
 ---
 
@@ -865,7 +865,7 @@ da Fazenda Recreio, Córrego da Linde, Córrego São Jorge. Manejo do Solo e Rec
 
 \*Necessidade de atendimento das normas ABNT NBR 7229/93 e NBR 13969/97. Estradas/Sistema Viário · Plano de Gerenciamento de riscos para as atuais vias e ferrovias, incluindo trem turístico – Maria Fumaça. Atividades Agrossilvopastoris e Agroecológicas · Agricultura, fruticultura.
 
-· Pecuária (ovinocultura, caprinocultura, equinocultura, bovinocultura) com devido manejo de solo, controle de resíduos e efl uentes.
+· Pecuária (ovinocultura, caprinocultura, equinocultura, bovinocultura) com devido manejo de solo, controle de resíduos e efluentes.
 
 · Pomares domésticos com espécies exóticas não invasoras.
 
@@ -1001,7 +1001,7 @@ conectividade da paisagem e sirvam de habitat para a fauna local, com uma largur
 
 · Aeródromos, aeroportos e portos. · Murar, cercar com plantas de cunho defensivo, alambrar ou impedir, de qualquer outra forma, o fluxo gênico nas divisas das
 
-propriedades rurais ou nas áreas internas e envoltórios de fragmentos fl orestais, APP, RL e represas.
+propriedades rurais ou nas áreas internas e envoltórios de fragmentos florestais, APP, RL e represas.
 
 · Utilização de arame farpado em APP.
 
@@ -1065,7 +1065,7 @@ NORMATIVAS APLICADAS PARA ZONA DE MANEJO SUSTENTÁVEL – ZMS
 
 3.1 - São Atividades Incentivadas na ZMSSaneamento
 
-· Sistemas descentralizados de tratamentos de efl uentes por unidade geradora (domiciliar ou comercial).
+· Sistemas descentralizados de tratamentos de efluentes por unidade geradora (domiciliar ou comercial).
 
 3.2 - São Atividades Permitidas na ZMS Saneamento
 
@@ -1219,7 +1219,7 @@ NORMATIVAS APLICADAS PARA ZONA DE CONSERVAÇÃO GEOAMBIENTAL – ZCG
 
 · ETE e ETA compacta particular (fora do perímetro urbano). · Instalação de ecopontos e coleta de resíduos sólidos. Atividades Agrossilvopastoris e Agroecológicas
 
-· Suinocultura e avicultura de pequeno e médio porte, conforme Cetesb, desde que com tratamento adequado de resíduos sólidos, efl uentes e emissões atmosféricas. · Apicultura. Comércio e Serviços
+· Suinocultura e avicultura de pequeno e médio porte, conforme Cetesb, desde que com tratamento adequado de resíduos sólidos, efluentes e emissões atmosféricas. · Apicultura. Comércio e Serviços
 
 · Circos, serviços de fornecimento de comidas e bebidas, casa de espetáculos e apresentações culturais e artísticas, eventos, práticas religiosas ou qualquer outra atividade de entretenimento que atraia pessoas.
 
@@ -1253,7 +1253,7 @@ NORMATIVAS APLICADAS PARA ZONA DE CONSERVAÇÃO GEOAMBIENTAL – ZCG
 
 NORMATIVAS APLICADAS PARA ZONA DE CONSERVAÇÃO DA BIODIVERSIDADE – ZCB
 
-6.1 - São Atividades Incentivadas na ZCB Saneamento · Sistemas descentralizados de tratamentos de efl uentes por unidade geradora (domiciliar ou comercial).
+6.1 - São Atividades Incentivadas na ZCB Saneamento · Sistemas descentralizados de tratamentos de efluentes por unidade geradora (domiciliar ou comercial).
 
 6.2 - São Atividades Permitidas na ZCB Não há indicação de atividades automaticamente permitidas na ZCB (conforme definição do item 2 deste Anexo II). Todas as atividades na ZCB são incentivadas, admissíveis ou proibidas.
 

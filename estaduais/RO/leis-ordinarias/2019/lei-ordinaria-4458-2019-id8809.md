@@ -39,13 +39,13 @@ Palácio do Governo do Estado de Rondônia, em 22 de fevereiro de 2019, 131º da
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/02/2019, às 16:58, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/02/2019, às 16:58, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
 A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5538305&infr… 1/2
 
-acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4819929 e o código CRC E78306B6.
+acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4819929 e o código CRC E78306B6.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.473657/2018-80 SEI nº 4819929
 

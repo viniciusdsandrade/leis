@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI Nº 690, de 24 de dezembro de 1951. Autoriza a abertura de crédito especial, para os fins que especifi ca.
+LEI Nº 690, de 24 de dezembro de 1951. Autoriza a abertura de crédito especial, para os fins que especifica.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

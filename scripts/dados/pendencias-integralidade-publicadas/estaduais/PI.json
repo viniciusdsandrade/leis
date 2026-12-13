@@ -94,7 +94,7 @@
     },
     {
       "path": "estaduais/PI/leis-ordinarias/2015/lei-6733-2015-id3890.md",
-      "sha256_md": "66c2daf59698d611ac03ce5be1cceb4b4ea8b6c1b7ed058b202574d53bd3891e",
+      "sha256_md": "661e1ed480a4e0c7011ad654c5bc3652d5c7bce37dee8cc05b44a07a6cb2554a",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 26 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

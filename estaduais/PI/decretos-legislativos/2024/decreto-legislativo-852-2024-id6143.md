@@ -55,7 +55,7 @@ Senhor Richard Martins Torsiano,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo que, acolhendo proposição do Deputado Francisco Limma, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 852, de 30 de abril de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados à comunidade piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

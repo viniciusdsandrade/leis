@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** O § 2º, do Art. 56, da Lei Complementar nº 59, de 30 de novembro de 2005, passa a vigorar com a seguinte redação:
 
-**§ 2º** Eventual empate na classiﬁcação por antiguidade resolver-se-á pelos critérios de maior tempo de serviço na carreira de Defensor Público do Estado e, se necessário, sucessivamente, pela ordem de classiﬁcação no concurso público de ingresso na carreira de Defensor Público, e pela maior idade. (NR).
+**§ 2º** Eventual empate na classificação por antiguidade resolver-se-á pelos critérios de maior tempo de serviço na carreira de Defensor Público do Estado e, se necessário, sucessivamente, pela ordem de classificação no concurso público de ingresso na carreira de Defensor Público, e pela maior idade. (NR).
 
 **Art. 3º** O parágrafo único do Art. 63-D, da Lei Complementar nº 59, de 30 de novembro de 2005, passa a vigorar com a seguinte redação:
 
-**Parágrafo único.** Findo o prazo ﬁxado neste artigo e, havendo mais de um candidato à remoção, será removido o de maior tempo de serviço na carreira de Defensor Público do Estado e, se necessário, sucessivamente, o melhor classiﬁcado no concurso público de ingresso na carreira de Defensor Público, e o de maior idade. (NR).
+**Parágrafo único.** Findo o prazo fixado neste artigo e, havendo mais de um candidato à remoção, será removido o de maior tempo de serviço na carreira de Defensor Público do Estado e, se necessário, sucessivamente, o melhor classificado no concurso público de ingresso na carreira de Defensor Público, e o de maior idade. (NR).
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as demais disposições em contrário.
 

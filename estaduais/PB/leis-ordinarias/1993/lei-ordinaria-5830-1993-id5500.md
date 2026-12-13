@@ -49,7 +49,7 @@ h) de Expediente (DS/8).
 
 CAE/nvs
 
-OFI CIAL lllf.r'!": ··" .. • ~' ~·:o D.
+OFICIAL lllf.r'!": ··" .. • ~' ~·:o D.
 
 -2-
 

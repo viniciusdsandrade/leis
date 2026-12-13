@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36775"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36775/36775_texto_integral.pdf"
 sha256_fonte: "99cc70a1c4cd356196df4b606c70a2901514a68d737e27fe155fabad7bb3666b"
-sha256_texto: "f75563d5824c9311360a327378c817a52b8158541b3d99a0acadccab9aff1292"
+sha256_texto: "189c14236c92537c8f8a7529a2e268bc580fb8c8119b15660f6f6a198e61aeab"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.372 DE 29 DE AGOSTO DE 2012 TORNA OBRIGATÓRIA, AOS BARES, DANCETERIA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os bares, danceterias, boates, salões de dança e estabelecimentos similares, estabelecidos no Município de Campinas, obrigados a colocar à disposição de seus frequentadores, caixas suﬁcientes para que o atendimento, no momento do pagamento de sua conta, seja realizado em prazo hábil e digno.
+**Art. 1º** Ficam os bares, danceterias, boates, salões de dança e estabelecimentos similares, estabelecidos no Município de Campinas, obrigados a colocar à disposição de seus frequentadores, caixas suficientes para que o atendimento, no momento do pagamento de sua conta, seja realizado em prazo hábil e digno.
 
 **Art. 2º** Para os efeitos desta lei, entende-se como prazo hábil e digno o atendimento no prazo de até:
 
@@ -31,7 +31,7 @@ I - 15 (quinze) minutos, durante o funcionamento normal do estabelecimento;
 
 II - 30 (trinta) minutos, após o encerramento das atividades do estabelecimento.
 
-**Art. 3º** Os estabelecimentos previstos nesta lei têm o prazo de 120 (cento e vinte) dias para dar cumprimento ao disposto nesta lei, instalando relógio de ponto em suas dependências, para uso de seus frequentadores, registrando a hora de entrada do frequentador na ﬁla para pagamento e seu tempo de permanência.
+**Art. 3º** Os estabelecimentos previstos nesta lei têm o prazo de 120 (cento e vinte) dias para dar cumprimento ao disposto nesta lei, instalando relógio de ponto em suas dependências, para uso de seus frequentadores, registrando a hora de entrada do frequentador na fila para pagamento e seu tempo de permanência.
 
 **Art. 4º** O descumprimento das disposições contidas nesta lei acarretará ao infrator a imposição de multa no valor equivalente a 500 (quinhentas) UFIC’s (Unidades Fiscais de Campinas), dobrada a cada reincidência.
 

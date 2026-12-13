@@ -69,7 +69,7 @@ II - beneméritos;
 
 III - cooperadores.
 
-Parágrafo Único - O Estatuto da Fundação defi nirú as categorias de sócios previstas neste artigo.
+Parágrafo Único - O Estatuto da Fundação definirú as categorias de sócios previstas neste artigo.
 
 **Art. 10** - A qualificação, direitos e deveres dos sócios classificados no artigo precedente, serão definidos no Estatuto da Fundação.
 

@@ -33,7 +33,7 @@ II – da função social da propriedade;
 
 III – do desenvolvimento sustentável;
 
-IV – da adoção de práticas, tecnologias e mecanismos que contemplem o aumento da efi ciência ambiental na produção de bens e serviços, no consumo e no uso dos recursos ambientais;
+IV – da adoção de práticas, tecnologias e mecanismos que contemplem o aumento da eficiência ambiental na produção de bens e serviços, no consumo e no uso dos recursos ambientais;
 
 V – da garantia do acesso da comunidade à educação e à informação ambiental para assegurar sua participação no processo de tomada de decisões sobre a utilização sustentável dos recursos ambientais;
 

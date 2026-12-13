@@ -425,7 +425,7 @@ Valor Aprovado: R$ 138.226,00
 
 Prazo de Captação: 31/03/2020 à 31/12/2020
 
-Resumo do Projeto: O presente projeto pretende dar continuidade as oﬁcinas de dança e teatro realizadas em 2019 e oportunizar uma oﬁcina de música, beneﬁciando crianças, adolescentes e jovens da comunidade do bairro Estrada das Areias, município de Indaial, SC, incentivando a cultura, o lazer, e a prática de manifestações artísticas.
+Resumo do Projeto: O presente projeto pretende dar continuidade as oficinas de dança e teatro realizadas em 2019 e oportunizar uma oficina de música, beneficiando crianças, adolescentes e jovens da comunidade do bairro Estrada das Areias, município de Indaial, SC, incentivando a cultura, o lazer, e a prática de manifestações artísticas.
 
 201705 - Tomada de Laguna
 

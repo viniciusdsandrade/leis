@@ -93,7 +93,7 @@ c) elaboração, controle e acompanhamento da execução dos Programas Anuais e 
 
 d) elaboração de propostas para criação, alte ração ou renovação de normas legais ou regulamentos sobre viação rodo viária. . j
 
-II - constituir e manter as estradas, obras, edifi cações e instalações do Sistema de Transporte Rodoviário, através de:
+II - constituir e manter as estradas, obras, edificações e instalações do Sistema de Transporte Rodoviário, através de:
 
 a) execução, fiscalização e controle de servi ços técnicos e administrativos referentes a estudos e elaboração de projetos para construção, conservação, melhoramento e restauração de rodovias, terminais e outras obras e instalações; i
 

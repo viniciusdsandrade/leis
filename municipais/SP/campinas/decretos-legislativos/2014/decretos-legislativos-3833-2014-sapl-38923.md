@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/38923"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38923/38923_texto_integral.pdf"
 sha256_fonte: "681af0abc02a54dcf447a5cf7083fa338c4701ecb6d0e60bb63d37d08c42b3c1"
-sha256_texto: "d04970eb44ab946fcf7c933cf4946998d9955a59ee9aa5d145866c0023f18aad"
+sha256_texto: "b5c2f59f5e6b81a250363a07253489cdda13bbbe15d313a3774cb512b7a8f17e"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** - Fica concedida 'Medalha Arautos da Paz' à Associação Atlética Ponte Preta, por ter se destacado de forma exemplar no trabalho em defesa da vida e da paz.
 
-**Art. 2º** - À associação homenageada será entregue medalha conforme especifi cações do art. 16 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** - À associação homenageada será entregue medalha conforme especificações do art. 16 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Cód
 
 4490 0304 1.380.359,60 4490 0614 219.939,52 TOTAL R$ 2.686.162,12
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0010809700 e o código CRC D4242525.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010809700 e o código CRC D4242525.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.094744/2020-31 SEI nº 0010809700
 

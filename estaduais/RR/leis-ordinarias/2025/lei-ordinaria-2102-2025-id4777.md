@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** Esse artigo é aplicável aos acompanhantes que não componham o corpo docente das instituições de ensino, com o objetivo de garantir ajuda especializada durante toda permanência em sala de aula ou conforme necessidade.
 
-**Art. 2º** Para ﬁns de aplicação desta Lei, entende-se por acompanhante terapêutico o proﬁssional capacitado para a efetiva implementação da ciência de Análise do Comportamento Aplicada – ABA – ou outra abordagem terapêutica comprovada cientiﬁcamente, nos termos do parágrafo único do artigo 3º da Lei n. 12.764, de 27 de dezembro de 2012.
+**Art. 2º** Para fins de aplicação desta Lei, entende-se por acompanhante terapêutico o profissional capacitado para a efetiva implementação da ciência de Análise do Comportamento Aplicada – ABA – ou outra abordagem terapêutica comprovada cientificamente, nos termos do parágrafo único do artigo 3º da Lei n. 12.764, de 27 de dezembro de 2012.
 
 **Art. 3º** Para usufruir do direito assegurado nesta Lei, os responsáveis do aluno com Transtorno do Espectro Autista deverão apresentar à instituição de ensino laudo médico comprobatório da necessidade de acompanhamento, bem como plano de trabalho e intervenção do acompanhante terapêutico, contendo o cronograma de metas, os objetivos e a metodologia de intervenção e a carga horária assistencial.
 

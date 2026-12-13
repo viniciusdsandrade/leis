@@ -47,7 +47,7 @@ Art. 26-
 
 d).
 
-2) cervejas e bebidas alcoólicas, exceto as classifi cadas na posição 2202 da NBM/SH;
+2) cervejas e bebidas alcoólicas, exceto as classificadas na posição 2202 da NBM/SH;
 
 **Art. 54** -
 

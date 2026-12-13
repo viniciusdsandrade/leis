@@ -55,9 +55,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 19.001.20.608.2011.2341 APOIO AO 3390 0300 100.000,00 DESENVOLVIMENTO DAS COMUNIDADES TRADICIONAIS TOTAL R$ 20.000.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013976119 e o código CRC 5D6AE9F4.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976119 e o código CRC 5D6AE9F4.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.357491/2020-12 SEI nº 0013976119
 

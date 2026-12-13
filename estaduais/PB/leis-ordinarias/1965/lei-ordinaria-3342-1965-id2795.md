@@ -67,7 +67,7 @@ I - Cargo de provimento em comissão: 1 cargo de Diretor Geral do Departamento C
 
 II - Cargos incluídos na tabela dos isolados de provimento efetivo:
 
-a) 1 cargo de Diretor da Divisão de Classifi cação de cargos e Administração Salarial, símbolo CD-1.
+a) 1 cargo de Diretor da Divisão de Classificação de cargos e Administração Salarial, símbolo CD-1.
 
 b) 1 cargo de Assistente réenico de Pessoal, nível F-?1.
 

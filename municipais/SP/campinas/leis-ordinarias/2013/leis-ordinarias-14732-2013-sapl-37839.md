@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:EXECUTIVO MUNIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37839"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37839/37839_texto_integral.pdf"
 sha256_fonte: "cdc661e736d3c2217971a52e4131a4cf8dee6adb64f533e4a288c43060887153"
-sha256_texto: "29cd4b16818bc7252392497bb7b1b24b990ed5aba357b0d69b518f57b00eefb9"
+sha256_texto: "33f0eb0f7141626b2beddfba131194a2b553fb9d5d4258e901ee4b084911aaf0"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.732 DE 06 DE DEZEMBRO DE 2013 ALTERA A REDAÇÃO DO ART. 27 DA LEI N.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica alterado o art. 27 da Lei n. 7.510, de 28 de maio de 1993, que passa a vigorar com a seguinte redação: “Art. 27 - A retribuição pecuniária prevista no art. 26 desta Lei tem caráter indenizatório, não constitui vantagem pessoal para qualquer efeito e não confi gura rendimento tributável, por não integrar a remuneração do servidor.” (NR)
+Art. 1º- Fica alterado o art. 27 da Lei n. 7.510, de 28 de maio de 1993, que passa a vigorar com a seguinte redação: “Art. 27 - A retribuição pecuniária prevista no art. 26 desta Lei tem caráter indenizatório, não constitui vantagem pessoal para qualquer efeito e não configura rendimento tributável, por não integrar a remuneração do servidor.” (NR)
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

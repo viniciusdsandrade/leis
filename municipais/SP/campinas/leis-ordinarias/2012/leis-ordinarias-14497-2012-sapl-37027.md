@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ELCIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37027"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37027/37027_texto_integral.pdf"
 sha256_fonte: "e59a11bb71367ecc7221ba3cbee0a5694c6bc66148e5f5d787a1d995e5529a92"
-sha256_texto: "74d7080523b9280db52d66e29ce8749113960afd8644c2855a40d2a1a124f5cf"
+sha256_texto: "e609d581460f01403b2b13e180b06679b556a6d9bb7b9baecd937089e3117bef"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 14.497 DE 21 DE NOVEMBRO DE 2012 DISPÕE SOBRE O TRATAMENTO DIFERENCIADO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** As agências bancárias deverão prestar tratamento diferenciado às pessoas portadoras de obesidade, nas ﬁlas das agências bancárias, designando espaço preferencial e agilidade no atendimento, no Município de Campinas.
+**Art. 1º** As agências bancárias deverão prestar tratamento diferenciado às pessoas portadoras de obesidade, nas filas das agências bancárias, designando espaço preferencial e agilidade no atendimento, no Município de Campinas.
 
 **Art. 2º** No cumprimento desta Lei, as agências bancárias garantirão aos obesos:
 
@@ -33,7 +33,7 @@ III - Acesso, quando diagnosticada a necessidade, a outros caixas, independente 
 
 IV- Fila única gerenciada por preposto da agência bancária para a realização do procedimento, quando diagnosticada sua necessidade.
 
-Parágrafo Único Para efeito desta Lei, são consideradas pessoas portadoras de obesidade, aquelas em grau extremo que possa conferir a seu portador doença de alto risco ou agravamento de patologias existentes ou pré-existentes, e que visivelmente não podem permanecer por muito tempo em ﬁlas.
+Parágrafo Único Para efeito desta Lei, são consideradas pessoas portadoras de obesidade, aquelas em grau extremo que possa conferir a seu portador doença de alto risco ou agravamento de patologias existentes ou pré-existentes, e que visivelmente não podem permanecer por muito tempo em filas.
 
 **Art. 3º** O descumprimento da presente Lei acarretará às agências bancárias as seguintes penalidades:
 

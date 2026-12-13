@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tresranchos.go.leg.br/norma/2"
 fonte_texto: "https://sapl.tresranchos.go.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica.pdf"
 sha256_fonte: "f6e20e828e4af3b0d07dd8ec45f05d4ed62c11dd0dbd9152166153bbb6411e38"
-sha256_texto: "517d4d085ac21d4405c3d8f5608019b1f93aba93bedaa5ed1d55b96cbafbf65b"
+sha256_texto: "54bcf89c57742dd3ab5ba253b785af2607a1309c14dc63db9ff33a3b6c126b57"
 baixado_em: "2026-10-15"
 ---
 
@@ -1117,7 +1117,7 @@ XVI - é vedada a acumulação remunerada de cargos públicos,' exceto, quando h
 
 a) a de dois cargos de professor;
 
-b) a de um cargo de professor com outro técnico ou científi co j
+b) a de um cargo de professor com outro técnico ou científico j
 
 c) a de dois cargos privativos de médico.
 
@@ -1145,7 +1145,7 @@ CÂMARA MUNICIPAL DE TRES RANCHOS previstas em lei, sem prejuízo da ação pena
 
 **Art. 86** - Ao servidor público com exercício de mandato ele- tivo aplicam-se as seguintes disposições:
 
-I - tratando-se de mandato eletivo federal, ou estadual, fi cará afastado de seu cargo, emprego ou função;
+I - tratando-se de mandato eletivo federal, ou estadual, ficará afastado de seu cargo, emprego ou função;
 
 II - investido no mandato de Prefeito, será afastado do car go, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 

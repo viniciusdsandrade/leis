@@ -45,7 +45,7 @@ pa de comun, par 1942 - air a de Del vene 1. 60 - maliciais on qu? , para foco f
 
 **§ 18** - Cada Município constitui un Comissariado de Políeda o cada distrito um Sub-Comiscariado, bovendo na co- pital do Istaro, criados pelo Chofe do Precutivo, tantos Cómis sariados quantos forom exigidos polo serviço policial.
 
-**§ 20** - Os Contesariados de Polícia da capital fi cam subordinados de Delegacias Especiais e, quanto ao proces- samento das infragões penais, à Pologacia Famcial de Investi- gações e Costumes.
+**§ 20** - Os Contesariados de Polícia da capital ficam subordinados de Delegacias Especiais e, quanto ao proces- samento das infragões penais, à Pologacia Famcial de Investi- gações e Costumes.
 
 Art. 8e - O Instituto de Polícia Técnica tom por finalidado a prática de perícias módico-judiciárias, o forneci
 

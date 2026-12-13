@@ -25,7 +25,7 @@ Art. 2ª - Os vencimentos dos membros da Lagis- tratura e dos Conselheiros do Tr
 
 Art. 3e - Os símbolos do soldo dos militares a tivos e reformados são majorados de acordo com o Anexo III, desta Lei.
 
-**Art. 48** - A remuneração mensal dos cargos do Serviço Educação do Anexo I, da Lei nº 3.625, de 31 de agosto d e 1970, e de Frofessor, Professor Auxiliar e Supervisor do Ensino, fi ca majorada de conformidade com as Tabelas 1 a 6, do Anexo IV, des
+**Art. 48** - A remuneração mensal dos cargos do Serviço Educação do Anexo I, da Lei nº 3.625, de 31 de agosto d e 1970, e de Frofessor, Professor Auxiliar e Supervisor do Ensino, fica majorada de conformidade com as Tabelas 1 a 6, do Anexo IV, des
 
 NO D. OFICIAL PUBLICADO DESTA DATA En 23/
 

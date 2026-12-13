@@ -21,11 +21,11 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** Os dispositivos a seguir indicados da Lei Complementar nº 62, de 26 de dezembro de 2005, passam a vigorar com as seguintes alterações:
 
-“Art.28-G. A parte da gratiﬁcação de incremento de que trata o inciso VII do art. 28 desta lei, terá o valor de R$ 1.500,00 (hum mil quinhentos reais) para o cargo de Analista do Tesouro Estadual.” (NR)
+“Art.28-G. A parte da gratificação de incremento de que trata o inciso VII do art. 28 desta lei, terá o valor de R$ 1.500,00 (hum mil quinhentos reais) para o cargo de Analista do Tesouro Estadual.” (NR)
 
-“Art. 36. Aos ocupantes dos cargos do Grupo Tributação, Arrecadação e Fiscalização (TAF) e do Grupo Administração Financeira e Contábil (AFC), no efetivo desempenho das atividades próprias dos cargos, será devida indenização de transporte, considerado também como indenização decorrente do uso de veículo próprio, podendo a mesma ser ﬁxada por meio de ato do Chefe do Poder Executivo.” (NR)
+“Art. 36. Aos ocupantes dos cargos do Grupo Tributação, Arrecadação e Fiscalização (TAF) e do Grupo Administração Financeira e Contábil (AFC), no efetivo desempenho das atividades próprias dos cargos, será devida indenização de transporte, considerado também como indenização decorrente do uso de veículo próprio, podendo a mesma ser fixada por meio de ato do Chefe do Poder Executivo.” (NR)
 
-**Art. 2º** Os efeitos ﬁnanceiros desta Lei ﬁcam condicionados ao atendimento dos requisitos previstos na Lei de Responsabilidade Fiscal - Lei Complementar nº 101, de 4 de maio de 2000.
+**Art. 2º** Os efeitos financeiros desta Lei ficam condicionados ao atendimento dos requisitos previstos na Lei de Responsabilidade Fiscal - Lei Complementar nº 101, de 4 de maio de 2000.
 
 **Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos a partir de 1º de maio de 2025.
 

@@ -25,7 +25,7 @@ Delega competência ao Secretário-Executivo da Secretaria-Geral da Presidência
 
 I - conceder autorização prévia à Imprensa Nacional para a execução dos trabalhos gráficos destinados a órgãos e entidades da administração pública federal; e
 
-II - aprovar o valor cobrado pelas publicações no Diário Oﬁficial da União, estabelecido em ato do Diretor-Geral da Imprensa Nacional.
+II - aprovar o valor cobrado pelas publicações no Diário Ofificial da União, estabelecido em ato do Diretor-Geral da Imprensa Nacional.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

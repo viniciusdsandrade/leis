@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/38069"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38069/38069_texto_integral.pdf"
 sha256_fonte: "6c2dd9c3b1c41a6dfdfe956ebfe3d09c446406672a576779c6c1e770c32547c7"
-sha256_texto: "512f93f0bf02b27fa7f7bdc160a2b5223aa99e5a39aefd919cbc7baf68613c64"
+sha256_texto: "d4e5fb5d713466f0dca2f629b827fa682666c5d87d25c54068dc6de11513088d"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.778 DE 26 DE MARÇO DE 2014 ALTERA A REDAÇÃO DO ARTIGO 13 DA LEI N�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica alterado o artigo 13 da Lei nº 14.403, de 21 de setembro de 2012, que passa a vigorar com a seguinte redação: “Art. 13. Excepcionalmente, e visando a adequação ao disposto no §4º do artigo 3º da presente Lei, fi ca prorrogado o mandato dos atuais conselheiros, eleitos e indicados, para o total de 03 (três) anos a contar da nomeação, mantendo-se os mesmos até nova eleição e indicação”. (NR)
+Art. 1º- Fica alterado o artigo 13 da Lei nº 14.403, de 21 de setembro de 2012, que passa a vigorar com a seguinte redação: “Art. 13. Excepcionalmente, e visando a adequação ao disposto no §4º do artigo 3º da presente Lei, fica prorrogado o mandato dos atuais conselheiros, eleitos e indicados, para o total de 03 (três) anos a contar da nomeação, mantendo-se os mesmos até nova eleição e indicação”. (NR)
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

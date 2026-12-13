@@ -467,7 +467,7 @@ XI - elaborar os seus Regimentos Internos;
 
 XII - exercer outras competências dela de cor- rentes.
 
-Parágrafo Onico - As decisões do Ministério Público fundadas em sua autonomia funcional, administrativa e fi nanceira, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucio- nal do Poder Judiciário e do Tribunal de Contas.
+Parágrafo Onico - As decisões do Ministério Público fundadas em sua autonomia funcional, administrativa e financeira, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucio- nal do Poder Judiciário e do Tribunal de Contas.
 
 Art. 3Q - O Ministério Público elaborará a sua proposta orçamentária dentro dos limites estabeLecidos na
 
@@ -1983,7 +1983,7 @@ f) Código de Organização Judiciária do Estado.
 
 **Parágrafo único** Não sera deferida a inseri- çao do candidato aprovado na prova preambular que não apresentar a documentação exigida no Edital.
 
-**Art. 87** - são requisitos para a inscrição defi nitiva no concurso de ingresso:
+**Art. 87** - são requisitos para a inscrição definitiva no concurso de ingresso:
 
 I ser brasileiro;
 

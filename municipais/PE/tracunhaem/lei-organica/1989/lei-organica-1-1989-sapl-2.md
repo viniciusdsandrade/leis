@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tracunhaem.pe.leg.br/norma/2"
 fonte_texto: "https://sapl.tracunhaem.pe.leg.br/media/sapl/public/normajuridica/1989/2/lei_organica_municipal.pdf"
 sha256_fonte: "08780f80ca3f55733f251afe675bf412459fd32e78c3c8fd6c56bc2b5fbf4c2f"
-sha256_texto: "65c62e21bcdcae28cd17b6bc70a9e25800f37497e8c06c74c77e11db115ad85a"
+sha256_texto: "8da99dd33f99ab84ba201c4faea4c3309d2fbd3cab3b47db40f6378574155c36"
 baixado_em: "2026-10-15"
 ---
 
@@ -383,7 +383,7 @@ VI — que sofrer condenação criminal, por sentença / transitada em Julgado',
 
 VXX - que deixar da residir no município.
 
-VXIX - que deixar de tomar posse, sem motivo Justifi cado, dentro do prazo estabelecido nesta lei Orgânica\*
+VXIX - que deixar de tomar posse, sem motivo Justificado, dentro do prazo estabelecido nesta lei Orgânica\*
 
 XX - que utilizar-se do mandato para a prática ds ^ tos de corrupção ou ds improbidade administrativa. 1 — extingue-se o mandato", s assim será deelarado pelo Presidente da Câmara, quando ocorrer falecimento ou renúnoji a por escrito do Vereador. 28 - nos easos dos incisos P,' XX, VX s VXX deste aj tigo, a perda do mandato será decidida pela ^amara, por voto se creto e maioria absoluta', mediante provocação da Mesa ou de Par tido Polítioo representado na Câmara', assegurado ampla defesa. 3B - nos casos dos incisos XXX, XV^ V^ VXII s IX1, a perda do mandato será declarada pej^ Mesa da Câmara', de ofício / ou mediante provocação de qualquer Vereador ou de partido polít co representado na Câmara, assegurada ampla defesa.
 
@@ -451,7 +451,7 @@ Casa Barão de Tracunhaém Praça Costa Azevedo, 57— 19 — — continuação 
 
 Câmara Municipal.
 
-**Art. 47** - Aprovado c projeto de lei, será e^te enviado ao Prefeito ire aquissoendo, o sancionará Ia - o Prefeito considerando o projeto notodo ou em parte inconstitucional ou contrário ao interesse puulioo veta- -lo-á, total ou paroíalmente, dentro àe quinas diae úteis', conta- dos da data do recebimento, expondo ou motivos do veto devolven do o Projeto ou a parte vetada ac Presidente da Câmara, dentro de quarenta e oito horas\* 2" - o veto parcial deverá abranger o texto integral do artigo, de parágrafos, de incisos ou ^lírwft, 3\* — Decorrido o prazo de quinze dias úteisr, o eilên cio do Prefeito importará sanção. 4 - o veto será apreciado no proso de trinta dia^^ a oontar de seu recebimento\*, só podendo ser rejeitado pelo voto / da maioria absoluta dos membros da üâaaru, em esorutínio seereto, 59 — se o veto for rejeitado, será o projeto enviado ao Prefeito, pelo Presidente da Câmara, em quarenta e oito horas para promulgação 6<< - ssgorado sem deliberação, o praso estabelecido no parágrafo 4a, o veto será oolooado na Ordem do Dia da eeseão medlata, sobrestadaa as demais proposiçõ^s, até a sua votação fi nal. S 7a - se nas hlpátssea dos parágrafos 3a e 5a. a lei n não fer promulgada pelo Prefeito, no praso de quarenta e oito ho ras, o Presidente da Câmara a promulgará, e^.ee este não o fizer em igual prazo caberá ao 1& Secretário da Câmara fazê-lo\* ^8a - nos casos de veto parcial, as disposições apro- vadas pela Câmara serão promulgadas pelo seu Presidente, no praao de quarenta e oito horas, com o mesmo número de lei original. 9a - o prazo previsto no parágrafo 4a não contam nos per^odos de reoesno da Câmarai 10 - a manutenção do veto não restaura matéria supr^ mida ou modificada pela Câmara\* 11 — na apreciação do veto a Câmara não poderá in - troduslr qualquer modificação no seu texto. Art\* 48 - As leis delegadas serão elaboradas pelo Prefei to, que devora solicitar a delegação à Câmara Municipal, ^fi - os atos de competência privativa da Câmara, a / matéria reservada à lei complementar e diretrizes orçamentárias / não serão objetos de delegação. 2 — a delegação ao Prefeito terá a forma de Hesolu- ção da Câmara Municipal, que especificará o seu oonteúdo a os teg mos de seu exercício. 3a "• se a Besolução determinar a apreciação do Proj, to pela Câmara, esta a fará em votação única, vedada qualquer e- menda.
+**Art. 47** - Aprovado c projeto de lei, será e^te enviado ao Prefeito ire aquissoendo, o sancionará Ia - o Prefeito considerando o projeto notodo ou em parte inconstitucional ou contrário ao interesse puulioo veta- -lo-á, total ou paroíalmente, dentro àe quinas diae úteis', conta- dos da data do recebimento, expondo ou motivos do veto devolven do o Projeto ou a parte vetada ac Presidente da Câmara, dentro de quarenta e oito horas\* 2" - o veto parcial deverá abranger o texto integral do artigo, de parágrafos, de incisos ou ^lírwft, 3\* — Decorrido o prazo de quinze dias úteisr, o eilên cio do Prefeito importará sanção. 4 - o veto será apreciado no proso de trinta dia^^ a oontar de seu recebimento\*, só podendo ser rejeitado pelo voto / da maioria absoluta dos membros da üâaaru, em esorutínio seereto, 59 — se o veto for rejeitado, será o projeto enviado ao Prefeito, pelo Presidente da Câmara, em quarenta e oito horas para promulgação 6<< - ssgorado sem deliberação, o praso estabelecido no parágrafo 4a, o veto será oolooado na Ordem do Dia da eeseão medlata, sobrestadaa as demais proposiçõ^s, até a sua votação final. S 7a - se nas hlpátssea dos parágrafos 3a e 5a. a lei n não fer promulgada pelo Prefeito, no praso de quarenta e oito ho ras, o Presidente da Câmara a promulgará, e^.ee este não o fizer em igual prazo caberá ao 1& Secretário da Câmara fazê-lo\* ^8a - nos casos de veto parcial, as disposições apro- vadas pela Câmara serão promulgadas pelo seu Presidente, no praao de quarenta e oito horas, com o mesmo número de lei original. 9a - o prazo previsto no parágrafo 4a não contam nos per^odos de reoesno da Câmarai 10 - a manutenção do veto não restaura matéria supr^ mida ou modificada pela Câmara\* 11 — na apreciação do veto a Câmara não poderá in - troduslr qualquer modificação no seu texto. Art\* 48 - As leis delegadas serão elaboradas pelo Prefei to, que devora solicitar a delegação à Câmara Municipal, ^fi - os atos de competência privativa da Câmara, a / matéria reservada à lei complementar e diretrizes orçamentárias / não serão objetos de delegação. 2 — a delegação ao Prefeito terá a forma de Hesolu- ção da Câmara Municipal, que especificará o seu oonteúdo a os teg mos de seu exercício. 3a "• se a Besolução determinar a apreciação do Proj, to pela Câmara, esta a fará em votação única, vedada qualquer e- menda.
 
 **Art. 49** - Os projetos de Besolução dieporão sobre matéria
 
@@ -937,7 +937,7 @@ li - serão nulas de pleno direito as permissões\*^ as / eonoeseôes', bem eomo
 
 Casa Barão de Tracunhaém Praça Costa Azsvedo, 57— 41 — - continuação - 41 — insuficientes para o atendimento doa usuárioB. 49 - ae eoroorrêneias para a concessão de serviço pú blico, deverão eer prooediâoe da ampla publicidade, em ^o^nais e / rádio locr.io, inclusive em órgãos da impressa da oapital do Beta do, mediante edital ou comuiicado resum do
 
-**Art. 116** - As tarifas doe serviços público deverão ser fi xadas pelo Executivo, tomo—se em vieta a justa remuneração, Ari\* 117 - Kot. serviços, obras e oonoeesões do Município^, bem como nas oompzas e alienações, será adotada a licitação nos / termos da lei,
+**Art. 116** - As tarifas doe serviços público deverão ser fixadas pelo Executivo, tomo—se em vieta a justa remuneração, Ari\* 117 - Kot. serviços, obras e oonoeesões do Município^, bem como nas oompzas e alienações, será adotada a licitação nos / termos da lei,
 
 **Art. 118** - 0 Xurdoípio poderá realizar obras e serviços de interesse eomum, mediante oo.nvinio som o Betado', a União ou entidj dee particulares', bem assim, através de consórcio", oom outros Mut^ eípios. Parágrafo tJnico — A oonstituição de consórcios munioi— pais dependerá de autorização legislativa, Ait. 119 - Lei específica disporá sobrei
 
@@ -1049,7 +1049,7 @@ lação do mercadorias e sobre prestação âe serviços de •transporte intere
 
 **Art. 142** - Henlura contribuinte será obri^ado ao pagg mento de qualquer tributo rela Prefeitura, sem prévia notifica - ção. 1 — eonsidero^-se notificação a entrega do avi so de lançamento no domicilio fiooal do contribuinte, noa termos da legislação federal pertinente. 2fi - do lançamento do tributo cabe recurso ao / Prefeito', na forma da lei, assegurado para sua interpretação o / praso de 15 (quinto) dias, contados da notificação.
 
-**Art. 143** - 1 despesa pública atenderá aos princípios eotabeleoidoe na Constituição Federal t os normas de direito fi nanceiro.
+**Art. 143** - 1 despesa pública atenderá aos princípios eotabeleoidoe na Constituição Federal t os normas de direito financeiro.
 
 **Art. 144** — Henhuma despesa será ordenada ou satisfe^ f> ta sem que exista recursos disponíveis s crédito votado pela (JS— mara, salvo a qus oorrer por oonta de crédito extraordinário. Art, 145 - Menbuma lei que crie ou aumente despesa / será executada eem que dela conste a i^dicação de recurso para atendimento do correspondente oargo.
 
@@ -1203,7 +1203,7 @@ CAPÍTüIO IX BA PO^ÍTICA DBBAHA
 
 **Art. 175** - 0 direito a propriedade é inerente i natu reza do homem, dependendo seus limites e seu uso da conveniência social.
 
-l - o município poderá, mediante lei específi ca, para área incluída no Plano Diretor, exigir, noe termos da /
+l - o município poderá, mediante lei específica, para área incluída no Plano Diretor, exigir, noe termos da /
 
 lei federal, do propriet'rio do solo urbano não edifioado, eubu- tilizado ou não utilizado, que promova seu adquado aproveitamen to, sob pena, sucessivamente, dst Z — parcelamento ou edificação compulsória)
 
@@ -1325,7 +1325,7 @@ IV — o fomento da produção agropecuária c de a— limentos de consumo inter
 
 I — o ensino', a pesquisa, a extensão e a aseis tinoia técnica;~
 
-C - os estímulios à criação de centrais de com pra para abastecimento, de mlcroempresas, mioroprodutores rurais e empresas de pequeno porte, com vistas a diminuição do preço fi nal das mercadorias e produtos na venda ao consumidor;
+C - os estímulios à criação de centrais de com pra para abastecimento, de mlcroempresas, mioroprodutores rurais e empresas de pequeno porte, com vistas a diminuição do preço final das mercadorias e produtos na venda ao consumidor;
 
 III - o incentivo à ampliação da rede de estra — das vicinaie1, eletrificação e telefonia rural.
 

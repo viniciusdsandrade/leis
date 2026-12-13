@@ -735,7 +735,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18298-2025.md",
-      "sha256_md": "5506541e8ee56efc18f30a7b7b9b72730665be0ddeeda0a56a3ed0e0d8e4312f",
+      "sha256_md": "576f097443c858d985f18ab6c7486b2b76f28b768d1cbccede1d0ef824210196",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -1428,7 +1428,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18222-2024.md",
-      "sha256_md": "47acfa041aa951ebf9613df6b03f2188ef891586e7e4797763d95cd351093436",
+      "sha256_md": "72e79ed624597ff8b7323f8dced0d76f36b3bbf35f9af6e62a51115656d4376e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {

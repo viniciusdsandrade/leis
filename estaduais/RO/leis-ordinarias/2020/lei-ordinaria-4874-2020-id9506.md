@@ -35,9 +35,9 @@ Lei Orçamentária Anual, nos moldes da Lei n° 4.709, de 30 de dezembro de 2019
 
 Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013963548 e o código CRC 62914104.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013963548 e o código CRC 62914104.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.102107/2020-67 SEI nº 0013963548
 

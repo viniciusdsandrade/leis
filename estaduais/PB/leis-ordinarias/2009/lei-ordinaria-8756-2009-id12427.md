@@ -47,7 +47,7 @@ II - Serviços de Educação; (11 - Serviços de Assístêneia Social; I V - Ser
 
 **Art. 50** São garantidos, para o atendimento à saúde das pessoas autistas:
 
-I - diagnóstico precoce; 11- atendi mento méd ico, psiquiátrico c neurológico cspcc ial i I.;.do; 11 I - at(;fldimclltos terapêuticos alternativos; (V - qunlificação profi ssional em TGO das equipes das ullidadcs de Pronto /\tendimento sub sua responsabilidade;
+I - diagnóstico precoce; 11- atendi mento méd ico, psiquiátrico c neurológico cspcc ial i I.;.do; 11 I - at(;fldimclltos terapêuticos alternativos; (V - qunlificação profissional em TGO das equipes das ullidadcs de Pronto /\tendimento sub sua responsabilidade;
 
 V - qualificação profissional em TGO das equipes do Progra ma de Saúde da Família - I'SF - sob sua responsabilidade. de forma a que estas estejam habilitadas a deieciar os sintomas precoces desses transtornos;
 
@@ -77,7 +77,7 @@ garant ir apo io educacional especializado: 11 - garantir estmtura c material es
 
 **Art. 9°** É garantido que a pessoa autista nào será suhmctida a tratamcnto desumano ou degradante, não se rá privada de sua liberdade ou do convívio lillnili ar por Inotivo de ser pOl1adora de TGD, ncm será vitima de discriminação . Para tanto, o Estado se responsabili zará por:
 
-I - trcinar os profi ssionais da área de segurança pública a prestar socorro às pessoas auti stas . fi - prestar apo io social e psieo I ógico às famíl ias de pessoas auti stas.
+I - trcinar os profissionais da área de segurança pública a prestar socorro às pessoas auti stas . fi - prestar apo io social e psieo I ógico às famíl ias de pessoas auti stas.
 
 Art. 10" Sãt> garantidos Programas de Suporte
 

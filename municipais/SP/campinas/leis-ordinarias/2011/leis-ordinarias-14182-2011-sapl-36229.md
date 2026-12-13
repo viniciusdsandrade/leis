@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36229"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36229/36229_texto_integral.pdf"
 sha256_fonte: "de3b5e5b851993edf530a4228efa65fefc46194a06f035837b081fbe7ef5efe3"
-sha256_texto: "35a7372a2bf420656d55aed2867a2d5da12e7d0dac87da4e8c7a73aa6b50ab51"
+sha256_texto: "238fc08ad75170cea759e8e483b75d02e5840b8f3aebde53b0aa83d8655d1c91"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE A OBRIGATORIEDADE DOS SHOPPINGS CENTERS EM DISPONIBILIZAR PAINÉIS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Ficam os shoppings centers obrigados a disponibilizar painéis orientadores de localização com sinalização tátil para pessoas com deﬁciência visual.
+**Art. 1º** - Ficam os shoppings centers obrigados a disponibilizar painéis orientadores de localização com sinalização tátil para pessoas com deficiência visual.
 
 **§ 1°** - Os painéis devem constar informações das dependências internas do Shopping enter, em especial a localização das entradas/saídas, os sanitários, área de alimentação, escadarias, elevadores, escadas rolantes e de todas as lojas comerciais.
 
@@ -39,7 +39,7 @@ I - advertência
 
 II - multa no valor de 1.500 (mil e quinhentas) UFIC´s, dobradas na reincidência.
 
-**Art. 4º** - O Poder Executivo, através de seu órgão competente ﬁscalizará o cumprimento do disposto nesta Lei.
+**Art. 4º** - O Poder Executivo, através de seu órgão competente fiscalizará o cumprimento do disposto nesta Lei.
 
 **Art. 5º** - O Poder Executivo regulamentará esta Lei no que couber.
 

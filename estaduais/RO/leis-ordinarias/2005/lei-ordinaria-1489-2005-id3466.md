@@ -181,7 +181,7 @@ TITULO IV DAS FUNÇÕES DE CONFIANÇA E/OU CARGOS DE PROVIMENTO EM COMISSÃO
 
 #### CAPÍTULO I DA NATUREZA DOS GRUPOS DE FUNÇÕES E/OU CARGOS DE PROVIMENTO EM COMISSÃO
 
-**Art. 17.** Segundo a sua natureza, as Funções e/ou Cargos de Provimento em Comissão se classifi cam em 05 (cinco) Grupos, a saber:
+**Art. 17.** Segundo a sua natureza, as Funções e/ou Cargos de Provimento em Comissão se classificam em 05 (cinco) Grupos, a saber:
 
 I - Grupo 01 - Funções e/ou Cargos de Provimento em Comissão de Coordenação e Execução Su- penor;
 

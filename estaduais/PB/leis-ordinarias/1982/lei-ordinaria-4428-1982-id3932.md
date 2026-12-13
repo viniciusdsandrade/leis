@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica doado à ASSOCIAÇÃO PARAIBANA DE CI RURGIÕES DENTISTAS (A.P.C.D.), uma área de terra, medindo 4 ( quatro) hectares localizada na faixa remanescente e de preservação do Conjunto Habitacional Mangabeira II, encravada na propriedade Mangabeira no Mu nicípio de João Pessoa, Capital do Estado da Paraíba.
 
-**Art. 2º** - É a Secretaria de Habitação e Saneamento autorizada a proceder, dentro do prazo de 30 (trinta) dias, a contar da vigência da presente Lei, a delimitação e o levantamento topográfi co do terreno referido no artigo anterior.
+**Art. 2º** - É a Secretaria de Habitação e Saneamento autorizada a proceder, dentro do prazo de 30 (trinta) dias, a contar da vigência da presente Lei, a delimitação e o levantamento topográfico do terreno referido no artigo anterior.
 
 **Art. 3º** - A área ora doada se destina à construção da sede campestre da ASSOCIAÇÃO PARAIBANA DE CIRURGIÕES DENTISTAS que se obriga a preservar a faixa existente no terreno.
 

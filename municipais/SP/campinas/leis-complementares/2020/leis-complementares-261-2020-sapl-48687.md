@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48687"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48687/48687_texto_integral.pdf"
 sha256_fonte: "bc6dc18d099c6352084fa9a572e6690617dfd0c1b8c16f443e1c9e88927bc7a2"
-sha256_texto: "53d26c17b350e3a65fecb052e5d62057741dccb46828e280c7f6ee31439b7a69"
+sha256_texto: "8edee403f4eec17a4ea1df811386be965f0c50d4934526d9ba7b8e4188a2c05b"
 baixado_em: "2026-10-21"
 ---
 
@@ -45,7 +45,7 @@ VI - Área de Preservação Permanente - APP: área protegida, coberta ou não p
 
 VII -Árvore: exemplar vegetal com diâmetro à altura do peito - DAP igual ou superior a 5cm (cinco centímetros).
 
-**Parágrafo único.** O TCA de que trata o inciso II deste artigo deverá ser fi rmado pelo Departamento de Licenciamento Ambiental - DLA previamente à emissão da ATZ e/ ou da Licença Ambiental de Instalação - LI solicitadas.
+**Parágrafo único.** O TCA de que trata o inciso II deste artigo deverá ser firmado pelo Departamento de Licenciamento Ambiental - DLA previamente à emissão da ATZ e/ ou da Licença Ambiental de Instalação - LI solicitadas.
 
 **Art. 3º** O objetivo da compensação ambiental no município de Campinas é consolidar as funções sociais e ecológicas das Áreas Verdes, conforme o Plano Municipal do Verde, e incrementar a arborização urbana, garantia de acesso e conexão antrópica entre Áreas Verdes no município de Campinas.
 

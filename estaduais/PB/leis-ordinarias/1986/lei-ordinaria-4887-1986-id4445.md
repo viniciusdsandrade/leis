@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - A gratificação de que trata este artigo poderá ser atribuída aos funcionários credenciados na forma prevista no § 28, do art. 109, da Lei nº 4.125, de 27 de dezembro de 1979, com a redação dada pelo art. 19, da Lei n° 4.591, de 20 de ju nho de 1984.
 
-**Art. 2º** - O Chefe do Poder Executivo, mediante Decre to, definirá as condições, formas e limites de percepção da gratifi cação de produtividade, permanecendo em vigor até a data de sua ex pedição as normas do Decreto n° 11.194, de 11 de janeiro de 1986.
+**Art. 2º** - O Chefe do Poder Executivo, mediante Decre to, definirá as condições, formas e limites de percepção da gratificação de produtividade, permanecendo em vigor até a data de sua ex pedição as normas do Decreto n° 11.194, de 11 de janeiro de 1986.
 
 **Art. 3º** - Revogadas as disposições em contrário, es ta Lei entrará em vigor no dia 19 de novembro de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de novembro de 1986; 989 da Proclamação da República. Zélice Pereira de Morais MILTON BEZERRA CABRAL Secretário das Finanças GOVERNADOR
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bomprincipiodopiaui.pi.leg.br/norma/3"
 fonte_texto: "https://sapl.bomprincipiodopiaui.pi.leg.br/media/sapl/public/normajuridica/2024/3/lei_organica.pdf"
 sha256_fonte: "6dc7109c2f707123a10c0cbff4b6f8476455abcd419319af92ca9b6dcfd8641d"
-sha256_texto: "6a5192ebff6905d34af5e666c28cdf36dab9df32fde45d0c5c10374b8adcd959"
+sha256_texto: "6859364fc5b7dca64618570be7f052eb0cd7a765e1f1244ac4743edc3592b235"
 baixado_em: "2026-10-15"
 ---
 
@@ -1142,7 +1142,7 @@ VIII - atend im e nto e acompa nha m e nto d e m e nore s que incorram n a prát
 
 **Art. 142** - N as ações de amparo ao idoso, o Município: se s ubmeterem a concurso para fin s d e efetivação, na forma da lei. 1 - dará preferência ao aten dim e nto aos idosos e m seus la res ; § 2 º - O dispos to no caput do presente artigo n ão se a plicam aos servidores
 
-li - assegurará incentivo à criação d e asilos de idosos e estabelecimentos que exerçam cargos, funções e empregos de confiança e/ou em comissão, nem os si milares. fi scalizando seu funcionamento; que a lei declarar de livre exoneração, cujo tempo não será computado para os fin s
+li - assegurará incentivo à criação d e asilos de idosos e estabelecimentos que exerçam cargos, funções e empregos de confiança e/ou em comissão, nem os si milares. fiscalizando seu funcionamento; que a lei declarar de livre exoneração, cujo tempo não será computado para os fin s
 
 Ili - prestará apoio técnico e financeiro às inic ia ti vas comunitárias d e estudo, deste artigo, exceto se tratar de servidor. pesquisa e div ulgação d a cau sa do idoso;
 

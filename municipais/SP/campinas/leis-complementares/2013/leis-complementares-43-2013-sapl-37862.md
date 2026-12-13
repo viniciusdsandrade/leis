@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/37862"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37862/37862_texto_integral.pdf"
 sha256_fonte: "ecd1e75b5f8722e302d56dec7c11f1017e8982e826dcd84af7ffe430538fbdaf"
-sha256_texto: "12a98ae111c0b17458fa4814148f460e87757541fc75559cd8c8e194d4ca50a3"
+sha256_texto: "f934bda01d3170d27952ff7bce7c631d931452ddd7ac751891e53ba635b3921a"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ V - o cedente nos contratos de cessão de direitos decorrentes de compromisso de
 
 **§ 5º** Tratando-se de imóvel não constante no Cadastro Imobiliário Municipal, o valor venal poderá ser obtido nos termos de normas regulamentadoras. ...........................................
 
-**§ 7º** Tratando-se de consolidação da propriedade do imóvel em nome do fiduciário, o valor avaliado do bem imóvel pelo agente fi duciário constante no instrumento que deu origem à transmissão, atualizado até a data da consolidação pelas Unidades Fiscais de Campinas - UFIC, ou valor venal, nos termos do § 1º deste artigo, o que for maior.
+**§ 7º** Tratando-se de consolidação da propriedade do imóvel em nome do fiduciário, o valor avaliado do bem imóvel pelo agente fiduciário constante no instrumento que deu origem à transmissão, atualizado até a data da consolidação pelas Unidades Fiscais de Campinas - UFIC, ou valor venal, nos termos do § 1º deste artigo, o que for maior.
 
 **§ 8º** Tratando-se de permuta, cada um dos permutantes pagará o imposto sobre o bem recebido, calculado sobre o valor venal ou o valor atribuído a cada um dos imóveis permutados, o que for maior.
 

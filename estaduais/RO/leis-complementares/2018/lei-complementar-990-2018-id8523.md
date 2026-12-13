@@ -33,9 +33,9 @@ Palácio do Governo do Estado de Rondônia, em 9 de agosto de 2018, 130º da Rep
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2599708 e o código CRC C4751313.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2599708 e o código CRC C4751313.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0001.173714/2018-63 SEI nº 2599708
 

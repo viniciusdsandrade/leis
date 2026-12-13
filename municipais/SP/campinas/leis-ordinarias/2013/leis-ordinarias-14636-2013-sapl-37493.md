@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37493"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37493/37493_texto_integral.pdf"
 sha256_fonte: "ef00074557b2279ea1b033b2f702a001dfb13d97d57cd58209cb692716ac58a8"
-sha256_texto: "129e5e764bc0e086a38a3c152a97b50be71d6e97e4271190969d793ad6939bfc"
+sha256_texto: "221f202c8bd7df6e2b6c68c731bfacae59d3f3a602bc6aaa1a5beea16987251b"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,13 +31,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** - O Poder Executivo realizará através de órgãos competentes, vistorias periódicas nas obras, objetivando a erradicação total dos focos da dengue.
 
-**Art. 3º** - As obras que forem ﬂ agradas com focos de dengue deverão ser interditadas imediatamente pela autoridade responsável pela ﬁscalização.
+**Art. 3º** - As obras que forem fl agradas com focos de dengue deverão ser interditadas imediatamente pela autoridade responsável pela fiscalização.
 
 **Art. 4º** - Os procedimentos para liberação da obra após sua interdição deverão obedecer aos seguintes critérios:
 
-I - O proprietário da obra interditada ou seu representante legal deverá requerer junto ao órgão ﬁscalizador que constatou a irregularidade, uma nova vistoria ao local visando sua liberação;
+I - O proprietário da obra interditada ou seu representante legal deverá requerer junto ao órgão fiscalizador que constatou a irregularidade, uma nova vistoria ao local visando sua liberação;
 
-II - após a nova vistoria, o órgão ﬁscalizador deverá emitir um laudo de vistoria relatando sobre a existência ou não de focos da dengue no local.
+II - após a nova vistoria, o órgão fiscalizador deverá emitir um laudo de vistoria relatando sobre a existência ou não de focos da dengue no local.
 
 **Art. 5º** - Os procedimentos a que ser referem os incisos I e II do art. 4º deverão ser objetos de cobrança por parte do Poder Executivo por meio de taxas que serão instituídas conforme a regulamentação a ser realizada pelo Executivo Municipal.
 

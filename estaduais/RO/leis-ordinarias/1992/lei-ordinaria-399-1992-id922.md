@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - Fica o Poder Executivo Es tadual autorizado a refinanciar, junto à União, suas dívidas decor rentes de crédito interno e as originadas da dívida pública mobiliá ria, vencidas e vincendas, de sua responsabilidade, bem como aque las de que são devedoras suas autarquias, fundações públicas e em presas, nas quais o Estado detenha direta ou indiretamente o contro le acionário, observados os termos e condições estabelecidos na Lei nº 8.388, de 30 de dezembro de 1991, no Decreto Federal nº 456, de 26 de fevereiro de 1992 e demais normas regulamentares pertinentes.
 
-**Parágrafo único** - O serviço de dívi da refinanciada nas condições deste artigo, que exceder os limites estabelecidos pelo Senado Federal, será refinanciado em até 40 (quarenta) prestações trimestrais consecutivas, vencendo-se a pri meira 3 (três) meses após o término previsto nos contratos de refi nanciamento, observadas, no que couber, as condições estabelecidas nesta Lei.
+**Parágrafo único** - O serviço de dívi da refinanciada nas condições deste artigo, que exceder os limites estabelecidos pelo Senado Federal, será refinanciado em até 40 (quarenta) prestações trimestrais consecutivas, vencendo-se a pri meira 3 (três) meses após o término previsto nos contratos de refinanciamento, observadas, no que couber, as condições estabelecidas nesta Lei.
 
 **Art. 29** - As dívidas da (s) empresa (s) concessionária (s) de energia elétrica serão refinanciadas em separa do, podendo o mesmo critério ser estendido à empresa de saneamento.
 
@@ -71,7 +71,7 @@ IV - remuneração: com base no custo mé dio diário de financiamento dos títu
 
 V - modalidade: nominativa e negociá vel a partir do vencimento;
 
-VI - resgate: trimestralmente, sempre no 1º (primeiro) dia útil de cada trimestre. $ 39 - A Nota Especial do Tesouro do Estado-NETE será emitida em garantia das operações de refinanciamen to das dividas oriundas de operações de crédito interno e a Letra Especial Financeira do Tesouro do Estado-LEFE, em garantia do refi nanciamento da dívida mobiliária.
+VI - resgate: trimestralmente, sempre no 1º (primeiro) dia útil de cada trimestre. $ 39 - A Nota Especial do Tesouro do Estado-NETE será emitida em garantia das operações de refinanciamen to das dividas oriundas de operações de crédito interno e a Letra Especial Financeira do Tesouro do Estado-LEFE, em garantia do refinanciamento da dívida mobiliária.
 
 **§ 49** - Os títulos públicos estaduais especiais a que se refere esta Lei têm poder liberatório nas datas dos seus vencimentos sobre as receitas próprias do Estado, nos res pectivos montantes da dívida refinanciada a serem depositados junto ao Tesouro Nacional.
 

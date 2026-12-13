@@ -49,7 +49,7 @@ Excelentíssimo Senhor RAFAEL TAJRA FONTELES Governador do Estado do Piauí Pal�
 
 Senhor Governador,
 
-Ao cumprimentá-lo, encaminho a Vossa Excelência, para seu conhecimento e os ﬁns pertinentes, via original do Decreto Legislativo nº 943, de 25 de maio de 2025, que "Aprova as indicações do Sr. DIONATAS RAYRON DA SILVA ALVES para o cargo de Diretor de Energia, Comunicação e Gás Canalizado e da Sra. ESTELA MIRIDAN ROSAS para o cargo de Diretora de Saneamento, Transporte e Infraestrutura, ambos integrantes do Conselho Diretor da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI​".
+Ao cumprimentá-lo, encaminho a Vossa Excelência, para seu conhecimento e os fins pertinentes, via original do Decreto Legislativo nº 943, de 25 de maio de 2025, que "Aprova as indicações do Sr. DIONATAS RAYRON DA SILVA ALVES para o cargo de Diretor de Energia, Comunicação e Gás Canalizado e da Sra. ESTELA MIRIDAN ROSAS para o cargo de Diretora de Saneamento, Transporte e Infraestrutura, ambos integrantes do Conselho Diretor da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI​".
 
 Aproveito o ensejo para reiterar a Vossa Excelência protestos de especial consideração e elevado apreço.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.973 de 30 de Janeiro de 1959 Abre o crédito especial Cr$ 70.870,00, para o fim que especifi ca.
+LEI N. 1.973 de 30 de Janeiro de 1959 Abre o crédito especial Cr$ 70.870,00, para o fim que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -161,7 +161,7 @@ V - coordenar as relações adninistrativas com os Podéres do Estado.
 
 **Art. 49** - À Assessoria de Programação e Orçamento, compete a execução ' das atividades relativas a programação e orçamento e organização e estatísti- ca administrativas na área da Secretaria, atendidas as disposições legais espe cíficas.
 
-**Parágrafo único** - Além das competências previstas na legislação específi ca, à Assessoria de Programação e Orçamento compete a execução das seguintes Idades:
+**Parágrafo único** - Além das competências previstas na legislação específica, à Assessoria de Programação e Orçamento compete a execução das seguintes Idades:
 
 I - coordenar, no âmbito da Secretaria, e no seu interêsse, as ati vidades dos órgãos de que depende o planejamento integral da Educação no Esta do ;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46532"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46532/46532_texto_integral.pdf"
 sha256_fonte: "7c311cede87b0f906cfab98271ba13ac629d041c65b652cc285c1fa00f3f2d30"
-sha256_texto: "d12457a88afc5daba8efc494e44488003a9d5d95a4fac5117a99b3a832e883d4"
+sha256_texto: "e34ca189570383ec6bf9feefb36bc06821863e2ca2a5c9e3d7e306e9cf76c3cc"
 baixado_em: "2026-10-21"
 ---
 
@@ -1305,7 +1305,7 @@ IV - acesso indireto: acesso à vaga feito a partir de área de estacionamento o
 
 V - acesso com faixa de desaceleração: acesso em que a ligação entre a via pública e a área de estacionamento interna ao imóvel dispõe de trecho paralelo à via, que permite a redução de velocidade para ingressar ao estacionamento;
 
-VI - acesso com área de acumulação: acesso em que haja área de parada sufi ciente para conter parte da demanda ao estacionamento, entre o dispositivo de controle de acesso e o alinhamento do imóvel, não podendo ocupar a faixa de desaceleração, quando houver.
+VI - acesso com área de acumulação: acesso em que haja área de parada suficiente para conter parte da demanda ao estacionamento, entre o dispositivo de controle de acesso e o alinhamento do imóvel, não podendo ocupar a faixa de desaceleração, quando houver.
 
 **Art. 93.** O acesso ao imóvel conforme o tipo de ocupação e zoneamento deverá respeitar os parâmetros estabelecidos na Tabela 2 do Anexo V.
 

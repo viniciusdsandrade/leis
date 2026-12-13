@@ -45,7 +45,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 7º** - São dependentes do te para efeito de percepção de pensão mensal:
 
-I - o cônjuge, ou na sua ausência, os fi lhos menores de vinte um (21) anos;
+I - o cônjuge, ou na sua ausência, os filhos menores de vinte um (21) anos;
 
 II - os pais;
 
@@ -219,7 +219,7 @@ VII - executar as demais atividades afins.
 
 **Parágrafo único** - O FUNPARON disporá de um Tesoureiro escolhido pelo Presidente dentre os associados.
 
-**Art. 25** - A Junta de Controle tem por fi nalidade o exercício da fiscalização contábil e financeira e será composta de três membros designados pelo Presidente da Assembléia, preferencialmente especializados em contabilidade e finanças.
+**Art. 25** - A Junta de Controle tem por finalidade o exercício da fiscalização contábil e financeira e será composta de três membros designados pelo Presidente da Assembléia, preferencialmente especializados em contabilidade e finanças.
 
 **Parágrafo único** - O mandato dos membros da Junta de Controle é de dois (2) anos, podendo ser renovado.
 

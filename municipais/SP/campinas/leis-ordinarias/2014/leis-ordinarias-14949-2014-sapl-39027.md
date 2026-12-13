@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/39027"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/39027/39027_texto_integral.pdf"
 sha256_fonte: "9959e9b4cba4505b0c5711c0e56dbb241e025b4f3d51143b6db9b462e6ae4d14"
-sha256_texto: "f10be44fc52313f78191c0b8bf913310df65c0f1b983e1933cb20441072864d8"
+sha256_texto: "113c47f793dfb184056cc66e5e0ffd7d4c241ea316510ffbbe3679617294f75e"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ III - procedência legal: produtos e subprodutos de madeira de origem nativa dec
 
 **Parágrafo único.** - A não inserção do compromisso de que trata este artigo nas plantas e no memorial descritivo do projeto inviabiliza a expedição do alvará de execução.
 
-**Art. 4º** - A expedição de alvará ou do ‘Habite-se’ pelo Município fi cará condicionada à apresentação de documento comprovando a procedência legal da madeira nativa utilizada na construção, por meio do Documento de Origem Florestal - DOF, acompanhado da respectiva Nota Fiscal.
+**Art. 4º** - A expedição de alvará ou do ‘Habite-se’ pelo Município ficará condicionada à apresentação de documento comprovando a procedência legal da madeira nativa utilizada na construção, por meio do Documento de Origem Florestal - DOF, acompanhado da respectiva Nota Fiscal.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 

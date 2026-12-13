@@ -37,7 +37,7 @@ CAE /nvs
 
 **§ 40** - Os fu nc fo rm a do s ar ts . 75 io ná ri os cr ed en ci ad e 16 8 da Le i no 5. os na 19 89 , fa rã o ju s ao 12 2, de 27 de ja ne ir o va lo r do po nt o at ri de -A ux ili ar de Fi sc al bu íd o pa ra a cl as se TA F- 50 2 iz aç ão de M er ca do ria s em Tr ân si to .
 
-A rt . 20 - O va lo r da de se rá re aj us ta do po nt o de pr od ut do no pr im ei ro mê s iv i- ba se no pe rc en tu al de ca da tr im es tr e ci vi l co m de au m en to da ar re no tr im es tr e an te ri ca da çã o do ICMS ve ri fi ca do or , te nd o corno lim IGPM do me sm o pe río ite má xi mo a va ri aç ão do ou ín di ce qu e ve do nh a a su bs ti tu í- lo .
+A rt . 20 - O va lo r da de se rá re aj us ta do po nt o de pr od ut do no pr im ei ro mê s iv i- ba se no pe rc en tu al de ca da tr im es tr e ci vi l co m de au m en to da ar re no tr im es tr e an te ri ca da çã o do ICMS ve ri fica do or , te nd o corno lim IGPM do me sm o pe río ite má xi mo a va ri aç ão do ou ín di ce qu e ve do nh a a su bs ti tu í- lo .
 
 A rt . 30 - A G ra tif Õr gã os Fa ze nd ár io s ic aç ão de Ex er cí ci a qu e se re fe re m os o em Co m pl em en ta r no 39 ar ts . 19 7, VI e 20 , de 26 de de ze m br 3, da Le i de pa rc el as , se rá o de 19 85 , pa ga so b a re aj us ta da de ac or fo rm a le ci da no ar ti go an do co m a si st em át ic a es ta be te ri or , co ns id er an do - 44 .7 32 ,5 0 (q ua re nt -s e o va lo r de a e qu at ro m il, se Cr $ ze ir os e ci nq ue nt a te ce nt os e tr in ta e do is cr u- ce nt av os ), at é 31 de m ar co de 19 93 .
 

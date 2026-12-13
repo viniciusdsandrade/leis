@@ -349,7 +349,7 @@ IV - a obrigação da transportadora quanto a adaptação da oferta à demanda f
 
 V - a obrigação da transportadora quanto ao cumprimento de horários e itinerários;
 
-VI - o numero inicial de veículos e suas características; VI1 ~ a obrigação da transportadora quanto a observância dos padrões administrativos e técnico-operacionais fi xados pelo DER/RO; \_
+VI - o numero inicial de veículos e suas características; VI1 ~ a obrigação da transportadora quanto a observância dos padrões administrativos e técnico-operacionais fixados pelo DER/RO; \_
 
 VIII - a impossibilidade de alterar ou modi ficar os serviços sem a devida licença ou respectivo aditamento;
 
@@ -631,7 +631,7 @@ II - comunicar o fato ao DER/RO. Art. 59 - As transportadoras fornecerão ao DER
 
 I - quadro demonstrativo de movimento de passageiros e receita;
 
-II - a^l^ via da lista de passageiros correspondente a cada linha e horário conforme consta no certifi cado de permissão ou concessão da linha.
+II - a^l^ via da lista de passageiros correspondente a cada linha e horário conforme consta no certificado de permissão ou concessão da linha.
 
 ##### Seção II Dos Terminais: Pontos de Paradas e de Apoio Rodoviário
 

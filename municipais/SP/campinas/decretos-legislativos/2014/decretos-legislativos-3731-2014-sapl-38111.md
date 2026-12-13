@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38111"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38111/38111_texto_integral.pdf"
 sha256_fonte: "77cbe3984bcf91105f5aa5a4c0c7a423e464895425e2e0d1998a8971f0ff7822"
-sha256_texto: "7c26d2850dda6d57b335be84ed61c912e43a6de10a201febdbb1381c4814af78"
+sha256_texto: "721a1ed55e5d15d5aaacac86f0536c1fd1bb96302a0c295d0fe5453d9010fa69"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Contábil 'Dr. Ataliba Amadeu Sevá' a Carlos Luiz Barroso Ehrenberg, pelos relevantes serviços prestados a Campinas na área das ciências contábeis.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

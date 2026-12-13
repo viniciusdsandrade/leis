@@ -37,7 +37,7 @@ Art. 2· Fica proibido no território do Estado da Paraíba, em ambientes de uso
 
 **Art. 4°** Tratando-se de fornecimento de produtos e serviços, o empresário deverá cuidar, proteger e vigiar para que no local de funcionamento de sua empresa não seja praticada infração ao disposto nesta lei.
 
-**Parágrafo único** - O empresário omisso fi cará sujeito às sanções previstas no artigo 56 da Lei Federal nO 8.078, de II de setembro de 1990 - Código de Defesa do Consumidor, aplicáveis na forma de seus artigos 57 a 60, sem prejuízo das sanções previstas na legislação sanitária.
+**Parágrafo único** - O empresário omisso ficará sujeito às sanções previstas no artigo 56 da Lei Federal nO 8.078, de II de setembro de 1990 - Código de Defesa do Consumidor, aplicáveis na forma de seus artigos 57 a 60, sem prejuízo das sanções previstas na legislação sanitária.
 
 **Art. 5°** Qualquer pessoa poderá relatar ao órgão de vig ilância sanitária ou de defesa do consumidor da respecti va área de atuação, fato que lenha presenciado em desacordo com o disposto nesta lei.
 
@@ -51,7 +51,7 @@ Art. 2· Fica proibido no território do Estado da Paraíba, em ambientes de uso
 
 Art. 6" Esta lei não se aplica:
 
-I - aos locais de culto religioso em que o uso de produto fumígeno faça parte do ritual; 1\ - às vias públicas e aos espaços ao ar livre; 1\1 - às residências; IV aos estabelecimentos específi cos e exclusivamente destinados ao consumo no próprio local de c igarros, cigarrilhas, charutos, cachimbos ou de qualquer outro produto fumígeno, deri vado ou não do tabaco, desde que essa condição esteja anunciada, de forma clara , na respectiva entrada.
+I - aos locais de culto religioso em que o uso de produto fumígeno faça parte do ritual; 1\ - às vias públicas e aos espaços ao ar livre; 1\1 - às residências; IV aos estabelecimentos específicos e exclusivamente destinados ao consumo no próprio local de c igarros, cigarrilhas, charutos, cachimbos ou de qualquer outro produto fumígeno, deri vado ou não do tabaco, desde que essa condição esteja anunciada, de forma clara , na respectiva entrada.
 
 **Parágrafo único** - Nos locais indicados nos incisos I c IV deste artigo deverão ser adotadas condições de isolamento, ventilação ou exaustão do ar que impeçam a contaminação de ambientes protegidos por esta lei .
 

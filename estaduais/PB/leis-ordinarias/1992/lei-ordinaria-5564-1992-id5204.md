@@ -81,7 +81,7 @@ Lei .
 
 -3- lQ - Quando a remunera ção atual do servido r § in- cluir dois ou mais códigos eliminad os e substitu ídos por um único código, conside rar-se-á , para efeito de definiçã o do novo valor, a sorna dos códigos eliminad os.
 
-2Q - Fica o Poder Executiv o obrigado a manter atua § lizado e disponív el um cadastro dos códigos de pagamen tos de cada categor ia estabele cidos no Anexo I desta Lei, contendo a base le- gal e os procedim entos de cálculo específi cos.
+2Q - Fica o Poder Executiv o obrigado a manter atua § lizado e disponív el um cadastro dos códigos de pagamen tos de cada categor ia estabele cidos no Anexo I desta Lei, contendo a base le- gal e os procedim entos de cálculo específicos.
 
 Art. 6Q - Os contra-c heques dos servido res inativos deverão apresen tar a discrimi nação do valor global dos provento s corno se ativos fossem.
 
@@ -89,7 +89,7 @@ Art. 7Q - Ficam extintos e eliminad os do Sistema de Pagamen to de Pessoal os c�
 
 Art. SQ - Serão codifica das como Outros Acréscim os Pecuniá rios, sem incorpo rar a respecti va remuner ação, as gratifi- cações indicada s a seguir para os grupos ocupaci onais abaixo espe- cificado s:
 
-I - A Gratific ação SEI, para os servido res do Grupo Ocupaci onal Serviços de Informá tica - SEI e para os que possuem classifi cação funciona l no interval o 030.00 a 030.77;
+I - A Gratific ação SEI, para os servido res do Grupo Ocupaci onal Serviços de Informá tica - SEI e para os que possuem classificação funciona l no interval o 030.00 a 030.77;
 
 II - As Gratific ações de Risco de Vida, de Função Po- licial Civil e de Atividad es Especia is GPC-GAJ , para servido res in tegrante s do Grupo Ocupaci onal Polícia Civil - GPC;
 

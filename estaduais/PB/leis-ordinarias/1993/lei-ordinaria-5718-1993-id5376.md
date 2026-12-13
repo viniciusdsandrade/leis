@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decret
 
 "Art. 10 - omiss is ••.
 
-Parág rafo Onico - A autori zação confe rida pela presen te Lei inclu i poder es para o Poder Execu tivo estipu lar fo~ mas de pagam ento e presta r garan tias, inclus ive vincu lação de suas receit as dentro dos limite s de compr ometim ento legal, podeg do, ainda , ratifi car e/ou retifi car as garan tias origin ais, bem como sub-ro gar-se nas demai s condiç ões pactua das nos contra tos referi dos no caput deste artigo ".
+Parág rafo Onico - A autori zação confe rida pela presen te Lei inclu i poder es para o Poder Execu tivo estipu lar fo~ mas de pagam ento e presta r garan tias, inclus ive vincu lação de suas receit as dentro dos limite s de compr ometim ento legal, podeg do, ainda , ratificar e/ou retificar as garan tias origin ais, bem como sub-ro gar-se nas demai s condiç ões pactua das nos contra tos referi dos no caput deste artigo ".
 
 **Art. 20** - Esta Lei entra em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
 

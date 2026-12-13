@@ -51,7 +51,7 @@ c) pelas subscrições de órgãos da administração indireta, bem como de part
 
 **§ 4** 9 - 0 orçamento do Estado consignara, anualmente, recursos destinados ao aumento do capital da Energizaçao Rural e Pequenas Centrais Hidroelétricas de Rondônia S.A. - ERON.
 
-**Art. 39** - A sociedade serã administrada por uma Diretoria, cuja composição e atribuições os Estatutos defi nirão.
+**Art. 39** - A sociedade serã administrada por uma Diretoria, cuja composição e atribuições os Estatutos definirão.
 
 **Art. 49** - Fica o Poder Executivo autoriza do a prestar garantia, de qualquer natureza, por intermédio da Se cretaria de Estado da Fazenda, nas operações de crédito realizadas pela Sociedade, bem como a participar de convênios que vierem a ser assinados com órgãos da administração publica federal, estadual ou municipal e particular.
 

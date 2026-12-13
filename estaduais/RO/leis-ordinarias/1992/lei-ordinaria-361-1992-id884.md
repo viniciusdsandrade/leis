@@ -19,7 +19,7 @@ GOVERNADORIA
 
 LEI NQ 361 DE 06 DE JANEIRO DE 1992.
 
-Institui gratificação prêmio de produtividade em favor dos ofi ciais de justiça e avaliadores do Poder Judiciário.
+Institui gratificação prêmio de produtividade em favor dos oficiais de justiça e avaliadores do Poder Judiciário.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -249,7 +249,7 @@ VII - nos cartórios de registros públicos.
 
 **Art. 24** - Verificada qualquer infração a esta Lei deverá ser iniciado, imediatamente, o Processo Administrativo Tributário - PAT.
 
-**Parágrafo único** - Será lavrada ultimação ou notificação quando verifi cado o recolhimento inferior ao devido ou fundada suspeita de irregularidade.
+**Parágrafo único** - Será lavrada ultimação ou notificação quando verificado o recolhimento inferior ao devido ou fundada suspeita de irregularidade.
 
 Ait. 25-0 Auto de Infração obedecerá modelo aprovado em Resolu ção do Secretário de Estado da Fazenda.
 

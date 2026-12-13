@@ -39,7 +39,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 31 / 07/1986 SECRETARIA DO GOVERNO
 
 I - com provento correspondente ao vencimento do cargo efetivo ou o do cargo em comis - são, se por este tiver optado, acrescido da gratificação prevista no artigo 154,des de que percebida por quatro anos consecuti vos;
 
-II - com o provento correspondente ao vencimen to do cargo efetivo, acrescido da gratifi cação referida no inciso anterior ou de qualquer vantagem prevista em lei ou ato que a regulamente, se percebidas por perío do superior a seis (06) anos, consecuti- vos ou nãoiẠồị.
+II - com o provento correspondente ao vencimen to do cargo efetivo, acrescido da gratificação referida no inciso anterior ou de qualquer vantagem prevista em lei ou ato que a regulamente, se percebidas por perío do superior a seis (06) anos, consecuti- vos ou nãoiẠồị.
 
 **Art. 29** - Respeitadas as definições adotadas com base na legislação anterior, esta lei revoga as disposições em contrário e entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho de 1986; 989 da Proclamação da Repú - blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretario da Ségurança Pública
 

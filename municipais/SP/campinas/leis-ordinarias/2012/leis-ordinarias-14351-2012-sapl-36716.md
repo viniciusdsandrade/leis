@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES BIL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36716"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36716/36716_texto_integral.pdf"
 sha256_fonte: "d831581ce2892933c7aa432d5c34e9de8100cb822d94913b76cd1d9fd10cd4c5"
-sha256_texto: "c8062d3e439f90750e26cbf0be021ec27046bb6bd584c849910024ff400b7fd7"
+sha256_texto: "b45c2410c266f3cc76a1d1f8c471faa7b0f4d11d689d011edfbf2e8b78ff2b8b"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** Entende-se por equipamentos de proteção individual todo dispositivo ou produto, de uso individual utilizado pelo trabalhador, destinado à proteção de riscos suscetíveis de ameaçar a segurança e a saúde no trabalho.
 
-**Art. 2º** Os estabelecimentos de atendimento à saúde deverão aﬁxar placas ou cartazes nas saídas dos funcionários com o seguinte dizer:
+**Art. 2º** Os estabelecimentos de atendimento à saúde deverão afixar placas ou cartazes nas saídas dos funcionários com o seguinte dizer:
 
 "É proibida a saída dos funcionários portando instrumentos de atendimento ou usando vestimentas utilizadas em suas atividades de trabalho".
 

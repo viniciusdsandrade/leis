@@ -105,7 +105,7 @@ II - integralidade das atividades e componentes de cada um dos di versos serviç
 
 III - controle social, a ser exercido através de mecanismos e procedimentos que garantam à sociedade informações, representações técnicas e participações nos processos de formulação de políticas, planejamento e avaliação relacionados aos serviços públicos de saneamento básico;
 
-IV - regionalização, consistente no planejamento, regulação. fi scalização e prestação dos serviços de saneamento em economia de escala;
+IV - regionalização, consistente no planejamento, regulação. fiscalização e prestação dos serviços de saneamento em economia de escala;
 
 V - fortalecimento dos órgãos estaduais criados para a gestão. execução. regulação e fiscalização de serviços de saneamento básico;
 

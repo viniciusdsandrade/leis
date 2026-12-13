@@ -27,7 +27,7 @@ Art. 2Q - A disciplina encarregar-se-á do estudo dos elementos históricos e ge
 
 Parágrafo Onico - A disciplina será ministrada com conteúdos teórico e prático, objetivando o conhecimento dos re- cursos naturais e humanos que cada localidade coloca à disposição dos cidadãos.
 
-Art. 3Q - o Conselho Estadual de Educação fixará procedimentos à execução desta Lei, de forma a garantir plena efi cácia a partir do primeiro ano letivo subsequente a sua publica- ção.
+Art. 3Q - o Conselho Estadual de Educação fixará procedimentos à execução desta Lei, de forma a garantir plena eficácia a partir do primeiro ano letivo subsequente a sua publica- ção.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -41,9 +41,9 @@ Fonte de Código Especificação Despesa Valor Recurso INSTITUTO DE PESOS E 1.92
 
 SERVIÇOS COM A CONFORMIDADE AVALIADA FISCALIZAR PRODUTOS PRÉ- 11.023.04.665.2051.2345 3390 0643 30.000,00 EMBALADOS TOTAL R$ 1.927.336,12
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014222104 e o código CRC 9FC44170.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014222104 e o código CRC 9FC44170.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.369220/2020-18 SEI nº 0014222104
 

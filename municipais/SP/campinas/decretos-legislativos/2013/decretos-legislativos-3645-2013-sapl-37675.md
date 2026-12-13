@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37675"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37675/37675_texto_integral.pdf"
 sha256_fonte: "6183f9097860625eb208d7ce94e105c78f51686556e54123ddb945aec45a6d2b"
-sha256_texto: "a6bada705fd8c838a95e641e304923d308a3f4b7b837a80d2b3313b2397a93e1"
+sha256_texto: "2a4cde773c7a1cdf68e4c3552d92c814e4e7148b70a662f7fd9c788b1ac43244"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Médico 'Dr. Roberto Maia Rocha Brito' a José Ronaldo de Castro Roston, pelos relevantes serviços prestados no campo da medicina ao município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

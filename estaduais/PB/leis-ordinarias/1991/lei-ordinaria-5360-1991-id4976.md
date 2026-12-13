@@ -547,7 +547,7 @@ VI - Vineton de Reeebe dokia de Renda• ;
 
 VII - Coletok '.1
 
-A propos ição visa a confer ir aos titular es do cargo de Agente Fiscal da Fazend a Estadu al o encarg o priva- tivo de exerce r determ inados cargos de provim ento em comiss ão ou função gratifi cada integra ntes da estrutu ra Organi zacion al Básica da Secret aria das Finanç as.
+A propos ição visa a confer ir aos titular es do cargo de Agente Fiscal da Fazend a Estadu al o encarg o priva- tivo de exerce r determ inados cargos de provim ento em comiss ão ou função gratificada integra ntes da estrutu ra Organi zacion al Básica da Secret aria das Finanç as.
 
 A atrelaç ão funcio nal que se quer inseri r na legisla ção orgãni ca do Fisco Estadu al é impert inente, porqua nto a listage m taxativ a e nomina l dos cargos e funçõe s relacio nados para a preten dida vtneftl&Ção'ao seu provim ento poderá gerar um tolhim ento indese jável à escolh a e nomeaç ão dos resoec tivos ti-
 
@@ -579,7 +579,7 @@ ESTADO DA PARAÍBA GABINETE DO GOVERNADOR
 
 Mens. n9 /91-GG 4.
 
-como matéria 'estranh a aos objetivo s do Projeto de Lei, que, como se sabe, é dedicado exclusiv amente à organiza ção do Fisco Esta- dual. O teor da emenda revela, ainda, um contorno demasiad amente abrangen te e genérico , e bem se caracte riza como meio de regu- lar situaçõe s funcion ais de servidor es afastado s de seus cargos para exercere m funções regidas pela Consolid ação das Leis do Trabalho na legislaç ão anterio r ao atual Plano de Classifi cação de Cargos e Funções do Poder Executiv o, sendo, pois, impertin en- te à substãn cia e finalida de do Projeto de Lei a que se faz alu- são nesta Mensagem . O veto ora aposto dá-se por invocaçã o ao princípi o salutar da prevalên cia do intessse público .
+como matéria 'estranh a aos objetivo s do Projeto de Lei, que, como se sabe, é dedicado exclusiv amente à organiza ção do Fisco Esta- dual. O teor da emenda revela, ainda, um contorno demasiad amente abrangen te e genérico , e bem se caracte riza como meio de regu- lar situaçõe s funcion ais de servidor es afastado s de seus cargos para exercere m funções regidas pela Consolid ação das Leis do Trabalho na legislaç ão anterio r ao atual Plano de Classificação de Cargos e Funções do Poder Executiv o, sendo, pois, impertin en- te à substãn cia e finalida de do Projeto de Lei a que se faz alu- são nesta Mensagem . O veto ora aposto dá-se por invocaçã o ao princípi o salutar da prevalên cia do intessse público .
 
 ~§ 79, do A~tlgo 47
 

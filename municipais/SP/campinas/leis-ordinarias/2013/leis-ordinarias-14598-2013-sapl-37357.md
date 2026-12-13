@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOSE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37357"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37357/37357_texto_integral.pdf"
 sha256_fonte: "983fd33793b68f66129b3681fb48e2c086e9c03035d7cef9b799cce77b625fe8"
-sha256_texto: "478544bd9b531dc9fdac9590f074a7cf9698101bfe7c2fb7bf2239dfd54bbbb9"
+sha256_texto: "648ed6da604b2b99e6c895164b6897c9a560c44e6c9cb173359fad06127eda47"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,11 +25,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica instituído o Dia Municipal Sem Carro, a ser comemorado anualmente, no dia 22 de setembro.
 
-**Art. 2º** O Dia Municipal Sem Carro passa a integrar o Calendário Oﬁcial do Município de Campinas.
+**Art. 2º** O Dia Municipal Sem Carro passa a integrar o Calendário Oficial do Município de Campinas.
 
 **Parágrafo único** É voluntária a adesão ou não ao uso de carro no dia 22 de setembro.
 
-**Art. 3º** Ao longo do ano e prioritariamente no dia 22 de setembro, o Poder Público Municipal deverá promover atividades educativas, campanhas e programas de conscientização a ﬁm de se obter máxima adesão ao não uso do carro.
+**Art. 3º** Ao longo do ano e prioritariamente no dia 22 de setembro, o Poder Público Municipal deverá promover atividades educativas, campanhas e programas de conscientização a fim de se obter máxima adesão ao não uso do carro.
 
 **Art. 4º** O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 

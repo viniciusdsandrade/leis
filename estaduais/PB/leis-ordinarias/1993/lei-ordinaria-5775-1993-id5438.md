@@ -53,7 +53,7 @@ Art. SQ - Os pres tado res dess es serv iços ficar ão impe didos do exer cíci
 
 Art. 9Q - O órgão comp etent e fica incum bi- do de cria r e regu lame ntar um progr ama de cont role dos rese rvató - rios pred iais de água desti nada ao consu mo huma no.
 
--03- Pará grafo único - Ficam suje itos a este progr ama toda s edifi caçõ es públ icas e part icula res no Estad o da Para íba.
+-03- Pará grafo único - Ficam suje itos a este progr ama toda s edificaçõ es públ icas e part icula res no Estad o da Para íba.
 
 **Art. 10** - Cabe rá ao Pode r Exec utivo re- gulam entar a pres ente Lei, no prazo de 60 (sess enta) dias .
 

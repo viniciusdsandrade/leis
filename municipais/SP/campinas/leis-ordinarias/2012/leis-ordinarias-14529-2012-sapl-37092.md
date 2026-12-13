@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/37092"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37092/37092_texto_integral.pdf"
 sha256_fonte: "7d8966e025e8385fe0470a62c4e513253f49f9d2661c3a3c491ae0be72bba427"
-sha256_texto: "9d1b94c033d418a6bf5e4fbfd590a387f18b6fce86abc25eda80998a918ec489"
+sha256_texto: "73817d66e0b2ba260197ff4f97da11229761cf3736ea6cf9a75ab6d2435ba8a0"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** A celebração do convênio previsto no art. 1º desta Lei e a prestação dos serviços deverão observar o disposto na Lei n. 4.356, de 28 de dezembro de 1973.
 
-**Art. 3º** As despesas decorrentes da execução desta Lei ﬁcam à conta da SANASA Campinas.
+**Art. 3º** As despesas decorrentes da execução desta Lei ficam à conta da SANASA Campinas.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 

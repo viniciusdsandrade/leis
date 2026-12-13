@@ -45,9 +45,9 @@ REALIZAR INFRAESTRUTURA DA 11.025.26.782.1249.1386 4490 0629 22.000.000,00 MALHA
 
 TOTAL R$ 22.000.000,00
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3726507 e o código CRC C0D18A01.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3726507 e o código CRC C0D18A01.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.403801/2018-63 SEI nº 3726507
 

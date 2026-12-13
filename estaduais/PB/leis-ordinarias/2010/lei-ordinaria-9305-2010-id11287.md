@@ -29,7 +29,7 @@ Art. l° Fica 'assegurado à pessoa com deficiência física, mental ou sensoria
 
 **§ 3°** Para a obtenção da prioridade de que trata o art. I", deverão os defici entes apre sen tar junto à insüfuição de ensino comprovalHe de residência.
 
-§ 4°Considera-se, para efeito des ta Lei, defi ciência s todas aquclas dass lficadas pela Organização Ivlundlal de Saúde e que necess itam de assistência especial, decorrentes de problemas visuais, auditivos, mentais , motores ou má formação congênita.
+§ 4°Considera-se, para efeito des ta Lei, deficiência s todas aquclas dass lficadas pela Organização Ivlundlal de Saúde e que necess itam de assistência especial, decorrentes de problemas visuais, auditivos, mentais , motores ou má formação congênita.
 
 **§ 5°** As deficiências dos estudantes bcneficiado s em questão serão comprovadas através de laudo médico fomecido por instituições médico hospitalares púb licas e competentes para prestar tal comprovação.
 

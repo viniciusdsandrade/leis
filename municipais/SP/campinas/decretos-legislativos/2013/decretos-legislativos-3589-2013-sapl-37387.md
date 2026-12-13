@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/37387"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37387/37387_texto_integral.pdf"
 sha256_fonte: "732df11d66e13d97e2d7d931e80ed901cfcac29cc3e176da27d741faef421294"
-sha256_texto: "0f08cde0fdeeb49d68dd5bca569e7541597daf9f549668b55d77f69f60d92e1f"
+sha256_texto: "5480e859c0a2a29bad0527c781c4da37f456f95435b7b9dbae3d24c8764cb0f9"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedida Medalha 'Carlos Gomes' a Victor Hugo Toro, pelos relevantes serviços prestados ao Município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue medalha, conforme especiﬁcação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

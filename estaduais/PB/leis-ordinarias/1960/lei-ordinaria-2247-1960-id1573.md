@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Os demais extranumerários contratados percebe- rão salário igual aos vencimentos da classe inicial da carreira, na forma do artigo anterior.
 
-**Art. 3º** - Os funcionários atingidos pela presente Lei fi cam excluídos das vantagens concedidas pela Lei n° 1.856, de 15/9/1958 e in- corporadas pela Lei nº 2.212, de 27/1/1960.
+**Art. 3º** - Os funcionários atingidos pela presente Lei ficam excluídos das vantagens concedidas pela Lei n° 1.856, de 15/9/1958 e in- corporadas pela Lei nº 2.212, de 27/1/1960.
 
 **Art. 4º** - Para atender à despesa decorrente desta Lei, fica o Poder Executivo autorizado a abrir o crédito adicional até ($ ........ 5.000.000,00 (cinco milhões de cruzeiros), no corrente exercício.
 

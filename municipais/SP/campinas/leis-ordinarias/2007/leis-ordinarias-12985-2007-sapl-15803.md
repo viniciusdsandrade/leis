@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/15803"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15803/15803_texto_integral.pdf"
 sha256_fonte: "b5c4de9cbf38dac97e30e0f7b4a2fb5a418319829e0d9425acf3c5cab79f0c53"
-sha256_texto: "1bfc80133455f0bb271cf9a2349f01a424410c253face6b61dafcba72f9130dd"
+sha256_texto: "28c729e3f40084bf3abbee3f33c7d7cc525ee7adf99bd1c27a36afe426f559ad"
 baixado_em: "2026-10-22"
 ---
 
@@ -211,7 +211,7 @@ IV – criar grupos de trabalho para acompanhamento, análise e avaliação de t
 
 I – utilizar-se de todas as informações existentes sobre o servidor avaliado;
 
-II – realizar diligências junto às unidades e chefias, solicitando, se necessário, a revisão das informações, a fi m de corrigir erros e/ou omissões; e III – convocar servidor para prestar informações ou participação opinativa, sem direito a voto.
+II – realizar diligências junto às unidades e chefias, solicitando, se necessário, a revisão das informações, a fim de corrigir erros e/ou omissões; e III – convocar servidor para prestar informações ou participação opinativa, sem direito a voto.
 
 **Art. 17.** São regras para o processo e julgamento dos recursos referidos no inciso I do § 3° do art. 16 desta Lei:
 
@@ -421,7 +421,7 @@ III – Centro de Referência em Saúde do Trabalhador – CRST.
 
 I – 2,5% (dois e meio por cento) do vencimento correspondente ao Grau A, Nível I, do Grupo K, da Tabela de Vencimento do médico em jornada de 36 horas semanais, para cada plantão de 12 (doze) horas;
 
-II – 7,5% (sete e meio por cento) do vencimento correspondente ao Grau A , Nível I, do Grupo K, da Tabela de Vencimento do médico em jornada de 36 (trinta e seis) horas semanais, para cada plantão de 12 (doze) horas prestado em fi m de semana ou em dia ou véspera de Carnaval, Natal e Ano Novo.
+II – 7,5% (sete e meio por cento) do vencimento correspondente ao Grau A , Nível I, do Grupo K, da Tabela de Vencimento do médico em jornada de 36 (trinta e seis) horas semanais, para cada plantão de 12 (doze) horas prestado em fim de semana ou em dia ou véspera de Carnaval, Natal e Ano Novo.
 
 **§ 1º** O adicional de Atendimento Emergencial será pago proporcionalmente à duração dos plantões prestados.
 
@@ -429,7 +429,7 @@ II – 7,5% (sete e meio por cento) do vencimento correspondente ao Grau A , Ní
 
 I – as unidades e serviços de caráter emergencial em que deve estar lotado o médico;
 
-II – o período considerado como fi m de semana.
+II – o período considerado como fim de semana.
 
 **Art. 33.** Os titulares de cargo de médico, vinculados ao Quadro de Cargos da Saúde que estiverem em serviços de Urgência e Emergência, trabalhando em regime de plantão, poderão prestar serviços em plantões fora de sua escala, em regime de substituição.
 
@@ -623,7 +623,7 @@ V – a vedação ao enquadramento em outro cargo por desvio de função.
 
 I – serão considerados válidos apenas os títulos e certificados de capacitação referentes a cursos concluídos até:
 
-a) 31 de dezembro de 2004, para os servidores enquadrados até 60 (sessenta) dias do fi m do exercício de 2004, nos termos do art. 116, § 4º, I, “a”, da Lei nº 12.012/04;
+a) 31 de dezembro de 2004, para os servidores enquadrados até 60 (sessenta) dias do fim do exercício de 2004, nos termos do art. 116, § 4º, I, “a”, da Lei nº 12.012/04;
 
 b) 30 de março de 2005, para os servidores enquadrados nos últimos 60 (sessenta) dias do exercício de 2004, nos termos do art. 116, §4º, I, “b”, da Lei nº 12.012/04;
 

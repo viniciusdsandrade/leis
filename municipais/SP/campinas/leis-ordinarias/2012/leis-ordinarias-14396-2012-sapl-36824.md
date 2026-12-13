@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:EXECUTIVO MUNIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36824"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36824/36824_texto_integral.pdf"
 sha256_fonte: "62e4daabda25424c7dc3b00aa4c9630be229dbf4de447ccc7c1f4b40b5a5aff0"
-sha256_texto: "f50609728f0ba0cfcf874e73953da0a5ee6b32cb0b2b6e40d2c796ff2f8ec272"
+sha256_texto: "7104046a496310a221009c59246f292cecc4b5b93b90e0b17df2588dd5824041"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica autorizada a delegação de competência do Prefeito Municipal para a formalização dos seguintes atos:
 
-I - alienação de imóveis, concessão de direito real de uso e concessão de uso especial para ﬁns de moradia;
+I - alienação de imóveis, concessão de direito real de uso e concessão de uso especial para fins de moradia;
 
 II - concessão administrativa de uso;
 
@@ -35,11 +35,11 @@ IV - autorização de uso de bem municipal;
 
 V - celebração de contratos, convênios e demais ajustes.
 
-**§ 1º** A formalização dos atos previstos nos incisos I, II e III ﬁca delegado ao Secretário Municipal de Assuntos Jurídicos, que poderá delegá-la a Procurador do Município.
+**§ 1º** A formalização dos atos previstos nos incisos I, II e III fica delegado ao Secretário Municipal de Assuntos Jurídicos, que poderá delegá-la a Procurador do Município.
 
-**§ 2º** A formalização da permissão de uso prevista na Lei nº 10.639, de 05 de outubro de 2000, ﬁca delegada ao Secretário Municipal de Infraestrutura, que poderá delegá-la mediante Resolução.
+**§ 2º** A formalização da permissão de uso prevista na Lei nº 10.639, de 05 de outubro de 2000, fica delegada ao Secretário Municipal de Infraestrutura, que poderá delegá-la mediante Resolução.
 
-**§ 3º** A formalização da autorização prevista no inciso IV deste artigo ﬁca atribuída ao titular da Pasta responsável pelo bem, que poderá delegar a referida atribuição em ato próprio.
+**§ 3º** A formalização da autorização prevista no inciso IV deste artigo fica atribuída ao titular da Pasta responsável pelo bem, que poderá delegar a referida atribuição em ato próprio.
 
 **§ 4º** A delegação de competência prevista no inciso V deste artigo será estabelecida mediante decreto do Executivo, de acordo com os valores e instrumentos utilizados.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25112"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/25112/25112_texto_integral.pdf"
 sha256_fonte: "4b77df2c1d33765bb34563f5570fece68f9cb05ba577563983d5252e70a20ee7"
-sha256_texto: "acad422e9ba95fa45204d6f90a3630f0911411e0af594b6161079e61fe8ecf70"
+sha256_texto: "8c12e6e1f11bff3a8f056ff66541d00133990cd46245453a41c472a441377778"
 baixado_em: "2026-10-22"
 ---
 
@@ -189,7 +189,7 @@ Parágrafo Único. O Comitê Gestor poderá conferir prioridade na transferênci
 
 Parágrafo Único. A instituição poderá solicitar compensação do valor correspondente ao custo educacional das bolsas remanescentes com o ISSQN a recolher, conforme disposto em regulamento e na legislação em vigor, exceto na hipótese do art.18, quando a desvinculação da instituição ocorrerá sem ônus para a Prefeitura Municipal de Campinas.
 
-**Art. 21** - Findo o curso, o estudante formado apresentará ao Comitê Gestor seu trabalho de conclusão de curso e fi cará disponível pelo prazo de um ano para apresentá-lo em alguma dependência da administração municipal, se convocado.
+**Art. 21** - Findo o curso, o estudante formado apresentará ao Comitê Gestor seu trabalho de conclusão de curso e ficará disponível pelo prazo de um ano para apresentá-lo em alguma dependência da administração municipal, se convocado.
 
 **Art. 22** - Esta Lei entra em vigor na data de sua publicação.
 

@@ -54,7 +54,7 @@ Arrecadação, no valor de R$ 1,69, conforme descrição:
 01 - FMS - FUNDO MUNICIPAL DE SAÚDE
 10 - SAÚDE
 302 - ASSISTÊNCIA HOSPITALAR E AMBULATORIAL
-0022 - Qualifi cação da Atenção á Saúde em Média e Alta
+0022 - Qualificação da Atenção á Saúde em Média e Alta
 Complexidade
 1093 - Equipamentos/Mobiliários RBC/UBS Cuidado Materno
 Paterno

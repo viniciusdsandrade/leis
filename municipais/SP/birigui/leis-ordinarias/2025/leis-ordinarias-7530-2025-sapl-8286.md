@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8286"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/2845/text"
 sha256_fonte: "7214b9854e1f9fb909f7502786bc1b21659de7e71f6497fe96c250a9a0aa9b4d"
-sha256_texto: "4b24829bf1133884524ba0252f20dc6e9f08fc1fcac72a4e154802db28fe3aca"
+sha256_texto: "3e5dc49d8552483c5c50bcdce3039940447c01136b02ba02d186c4fc43affd96"
 capturado_em_fonte: "2026-10-27T17:48:47.333866-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -45,12 +45,12 @@ O crédito adicional especial autorizado no artigo 1º desta Lei, será coberto 
 
 I –
 
-O valor parcial de R$ 2.143.000,00 (dois milhões, cento e quarenta e três mil reais), correrá à conta de recursos especiﬁcados no art. 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, combinado com o disposto no parágrafo único do art. 8º da Lei Federal Complementar 101/00, por **EXCESSO DE ARRECADAÇÃO** conforme Portaria GM/MS nº 4.089 de 27 de maio de 2024.
+O valor parcial de R$ 2.143.000,00 (dois milhões, cento e quarenta e três mil reais), correrá à conta de recursos especificados no art. 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, combinado com o disposto no parágrafo único do art. 8º da Lei Federal Complementar 101/00, por **EXCESSO DE ARRECADAÇÃO** conforme Portaria GM/MS nº 4.089 de 27 de maio de 2024.
 
 
 II –
 
-O valor parcial de R$ 164.500,00 (cento e sessenta e três mil e quinhentos reais) correrá à conta de recursos especiﬁcados no art. 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, mediante anulação parcial da dotação abaixo, consubstanciada no orçamento corrente:
+O valor parcial de R$ 164.500,00 (cento e sessenta e três mil e quinhentos reais) correrá à conta de recursos especificados no art. 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, mediante anulação parcial da dotação abaixo, consubstanciada no orçamento corrente:
 
 
 <table><tbody><tr><td colspan="5">SECRETARIA MUNICIPAL DE SAÚDE</td></tr><tr><td>02.10.01</td><td>10.301.0038.2.127 / 3.3.50.85.00</td><td>Ficha nº 505</td><td>Fonte: 01</td><td>R$ 164.500,00</td></tr></tbody></table>

@@ -26,7 +26,7 @@ Art.1ºFicam criados e acrescentados cargos a Tabela existente no Anexo ―III�
 livre nomeação e exoneração do Chefe do Poder Legislativo Municipal, e dá outras providências, que discrimina os Cargos Comissionados do Poder
 Legislativo, passando a mesma a vigorar, com uma nova redação, conforme especificada no Anexo I, desta Lei, inclusive o seu quantitativo.
 Parágrafo único. As atribuições dos Cargos de ―Chefe de Gab. Leg. da Presidência‖, ―Chefe de Gab. Leg. da Vice-Presidência‖, ―Chefe de Gab.
-Leg. da 1ª Secretaria‖, ―Chefe de Gab. Leg. da 2ª Secretaria‖, e de ―Assessor Especial de Comissão Permanente‖ estão especifi cadas no Anexo II,
+Leg. da 1ª Secretaria‖, ―Chefe de Gab. Leg. da 2ª Secretaria‖, e de ―Assessor Especial de Comissão Permanente‖ estão especificadas no Anexo II,
 desta Lei.
 Art.2ºFica acrescentado um Anexo ―VI – Atribuições dos Cargos Comissionados do Poder Legislativo‖, à Lei Municipal N°3.915 de 19 de junho de
 2013, e dá outras providências.

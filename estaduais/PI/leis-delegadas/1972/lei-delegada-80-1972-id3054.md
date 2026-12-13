@@ -273,7 +273,7 @@ Lei todas as doações atribuídas no vigente orçamento do Estado ao Depar tame
 
 **§ 1º** - Nas sedes das Circunscrições do DETRAN, os exames, de que trata este artigo, serão realizados pelo diretor Geral, desde que estej jam capacitados ao exame de habilitação cinquenta candidatos, com seus documentos necessários à inscrição em ordem ou por outra forma que dispuzer o diretor Geral com aprovação da Secretaria da Justiça e Segu- rança Pública.
 
-**§ 2°** - Nas sedes de Circunscrição onde houver serviço médico ofi cial do Estado, poderão ser credenciados médicos oftalmologistas, para' atendimento dos candidatos inscritos nos exames de habilitação.
+**§ 2°** - Nas sedes de Circunscrição onde houver serviço médico oficial do Estado, poderão ser credenciados médicos oftalmologistas, para' atendimento dos candidatos inscritos nos exames de habilitação.
 
 **§ 3º** - Nas Circunscrições de Trânsito, onde houver médico oftalm mologista, poderá o mesmo ser credenciado pelo DETRAN, para proceder a revalidação de exame médico.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/21623"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21623/21623_texto_integral.pdf"
 sha256_fonte: "827ef144595ce204246985b4a505266420899f5a7a7d1010ba1ce6a17cea344d"
-sha256_texto: "3a6f09f7a156335043ccd50dea351a6f2e002736968e62aac3114b824d8b4901"
+sha256_texto: "8fbdf64bf8722e59e004f23a3bb1c3d9f0c52113b3ea7c2787b878bf10e2b885"
 baixado_em: "2026-10-22"
 ---
 
@@ -31,12 +31,12 @@ A Câmara Municipal aprovou e eu, Aurélio Cláudio, seu Presidente, promulgo no
 
 **Art. 4º** - Os proprietários ou responsáveis pelos cães Pit Bull de que trata a presente lei, ficam obrigados a implantar nos mesmos, mecanismo de identificação microchip eletrônico e plaqueta individual de identificação, arcando com as despesas relativas à sua consecução.
 
-**Parágrafo único** – O mecanismo mencionado no “caput” do presente artigo, deverá conter, obrigatoriamente, numeração de identifi cação idêntica, além das seguintes informações:
+**Parágrafo único** – O mecanismo mencionado no “caput” do presente artigo, deverá conter, obrigatoriamente, numeração de identificação idêntica, além das seguintes informações:
 
 I) Nome completo do proprietário ou responsável; II) Endereço atualizado; III) Número do Registro Geral da Carteira de Identidade – RG; IV) Número do Cadastro de Pessoa Física – CPF;
 
 V) Número de telefone para contato.
 
-**Art. 5º** - Ao infrator desta lei fi ca estabelecida uma multa de 1.000 (um mil) UFIC´s, onde após sua aplicação o proprietário terá o prazo de 07 (sete) dias para realizar o procedimento de castração e implantação do mecanismo eletrônico de identificação, em que não o fazendo, será aplicada a multa em dobro.
+**Art. 5º** - Ao infrator desta lei fica estabelecida uma multa de 1.000 (um mil) UFIC´s, onde após sua aplicação o proprietário terá o prazo de 07 (sete) dias para realizar o procedimento de castração e implantação do mecanismo eletrônico de identificação, em que não o fazendo, será aplicada a multa em dobro.
 
 **Art. 6º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario. Campinas, 13 de dezembro de 2007 AURÉLIO CLÁUDIO Presidente AUTORIA: VEREADOR SEBASTIÃO DOS SANTOS PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS AOS 13 DE DEZEMBRO DE 2007.

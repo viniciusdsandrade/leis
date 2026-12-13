@@ -37,7 +37,7 @@ PUBLICACO Im 12 / 1057
 
 **Art. 42** - A colaboração financeira do FAGRIN dar - se-á no limite indispensável ao financiamento da emprêsa ou e - xecução do programa considerado de interêsse para a economia ge ral do Estado, de uma determinada zona ou região, e nao poderá ser superior a cinquenta por cento (50%) do capital social - - quando em ações, ou ao montante do capital — quando sob a forma de financiamento de outra natureza.
 
-**Parágrafo único** - A participação do FAGRIN nos pro gramas de armazenagem a frio, matadouros industriais, frigorífi cos e entrepostos de leite poderá atingir setenta por cento (70%) do capital em ações.
+**Parágrafo único** - A participação do FAGRIN nos pro gramas de armazenagem a frio, matadouros industriais, frigoríficos e entrepostos de leite poderá atingir setenta por cento (70%) do capital em ações.
 
 **Art. 58** - A participação do FAGRIN, na forma pre- vista no art. 49, em emprêsas pertencentes a pessoas jurídicas e físicas de direito privado, não excederá de vinte por cento (20%) do capital efetivamente realizado, salvo expressa autori- zação do Governador, em cada caso, mediante decreto executivo.
 

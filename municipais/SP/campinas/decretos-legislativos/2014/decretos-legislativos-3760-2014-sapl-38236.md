@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VINIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/38236"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38236/38236_texto_integral.pdf"
 sha256_fonte: "99074f21484d393c68546bf1119c5e841227561aa2004d6d0c9399a62b1cc62f"
-sha256_texto: "bf5d769a29c4525cbce96dca552d681122127c0d1299c30775398f104e6e25e6"
+sha256_texto: "e0d3bd6388ab466359a728116d60f1bb625a6ac754bfe9b677ef3c4bc218b58a"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a Red Bull Brasil, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

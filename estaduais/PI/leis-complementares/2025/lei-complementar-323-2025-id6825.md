@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** Fica alterado o art. 57 da Lei Complementar nº 12, de 18 de dezembro de 1993, cuja redação passa a ser a seguinte: "Art. 57. Cada Centro de Apoio Operacional será composto por Coordenador e Subcoordenador, designados pelo Procurador-Geral de Justiça, dentre membros do Ministério Público, além dos correspondentes serviços auxiliares."(NR)
 
-**Art. 3º** Fica alterado o caput do art. 63 da Lei Complementar nº 12, de 18 de dezembro de 1993, cuja redação passa a ser a seguinte: "Art. 63. O Centro de Estudos e Aperfeiçoamento Funcional será cheﬁado por 1 (um) Diretor, que atuará com o auxílio de 1 (um) Coordenador Pedagógico, ambos designados pelo Procurador-Geral de Justiça dentre membros do Ministério Público do Estado do Piauí, e disporá de apoio administrativo e serviços auxiliares necessários ao desempenho de suas funções.
+**Art. 3º** Fica alterado o caput do art. 63 da Lei Complementar nº 12, de 18 de dezembro de 1993, cuja redação passa a ser a seguinte: "Art. 63. O Centro de Estudos e Aperfeiçoamento Funcional será chefiado por 1 (um) Diretor, que atuará com o auxílio de 1 (um) Coordenador Pedagógico, ambos designados pelo Procurador-Geral de Justiça dentre membros do Ministério Público do Estado do Piauí, e disporá de apoio administrativo e serviços auxiliares necessários ao desempenho de suas funções.
 
 **Parágrafo único.** (...)." (NR)
 

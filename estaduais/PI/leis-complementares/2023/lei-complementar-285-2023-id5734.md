@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 285, DE 02 DE AGOSTO DE 2023
 
-Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos.
+Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assessor de Magistrado (CC/03), 02 (dois) cargos em comissão de Assistente de Magistrado (CC/04), 01 (um) cargo de Oﬁcial de Gabinete (CC/06) e 01 (uma) função de conﬁança de Secretário de Vara (FC/03) dentro do quadro de pessoal das Varas de 1ª Instância, com as atribuições definidas nesta Lei.
+**Art. 1º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assessor de Magistrado (CC/03), 02 (dois) cargos em comissão de Assistente de Magistrado (CC/04), 01 (um) cargo de Oficial de Gabinete (CC/06) e 01 (uma) função de confiança de Secretário de Vara (FC/03) dentro do quadro de pessoal das Varas de 1ª Instância, com as atribuições definidas nesta Lei.
 
 **Art. 2º** O quadro XLVII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: " VARAS DE 1ª INSTÂNCIA (VARAS - 1ª INST.) Cargo/Função Símbolo Quantidade Assessor de Magistrado CC/03 151 Assistente de Magistrado CC/04 298 Oficial de Gabinete CC/06 152 Oficial da Corregedoria de Presídios - VEP Teresina / Floriano / Parnaíba / Picos / Oeiras / São Raimundo Nonato / Bom Jesus / Esperantina / CC/06 10 Campo Maior/ 2ª Vara da Infância e Juventude de Teresina Secretário de Vara FC/02 128 TOTAL 739 " (NR)
 

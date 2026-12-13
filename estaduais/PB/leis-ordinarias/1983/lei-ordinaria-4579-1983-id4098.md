@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - As condições de financiamento, no que con - cerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Gover- nador do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
 
-**Art. 3º** - Para garantia do principal e acessórios, fi ca o Poder Executivo autorizado a vincular cotas-parte do Imposto Sobre Cir culação de Mercadorias e/ou do Fundo de Participação dos Estados - FPE, o- brigando-se a consignar anualmente, em seu orçamento, durante a vigência do contrato, parcelas das referidas cotas-parte suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
+**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a vincular cotas-parte do Imposto Sobre Cir culação de Mercadorias e/ou do Fundo de Participação dos Estados - FPE, o- brigando-se a consignar anualmente, em seu orçamento, durante a vigência do contrato, parcelas das referidas cotas-parte suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
 
 PUBLICADO NO D. OFICIAL STA DATA 251+ — / 79 8 З Em Inleide
 

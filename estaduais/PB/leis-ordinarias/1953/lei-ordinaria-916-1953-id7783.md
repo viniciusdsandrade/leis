@@ -55,7 +55,7 @@ Paráerafo úni.c o - Em vi gor esta le i, os f ei t os p endentes, quer civei s
 
 tuor i o . Art . 70 - Fic? e):tinto o Sub- ComJ..<;sari adode Polícia do antigo di.str l.t c e cri.ac1o o Comissariado de Poli cia do munic í pio de Pilões , com os r espectivos supl ent es , na forma da l ec is1açio vi mente .
 
-Art . 8 0 - Pa ra ocorre r 2S dospes~s co~ a e- x ecuçao da presente le i , fica o Poder Executivo autorizado a abrir o créd i to especial até a importância de q$ • • •••••• 100.000 , 00 (cen mi Jo cruzeiros) . Art . 90 - F.sta lei entr;,.rá em vi.r;or no di a l0 de janeiro de 1954 . Art . 10 - Para o caso especi81 desta le ~ fi cam r evogados os ·incisos I , lI , III e VII, do artigo 40, da Le i nO 321, de 8 de j ane i ro de 1949 .
+Art . 8 0 - Pa ra ocorre r 2S dospes~s co~ a e- x ecuçao da presente le i , fica o Poder Executivo autorizado a abrir o créd i to especial até a importância de q$ • • •••••• 100.000 , 00 (cen mi Jo cruzeiros) . Art . 90 - F.sta lei entr;,.rá em vi.r;or no di a l0 de janeiro de 1954 . Art . 10 - Para o caso especi81 desta le ~ ficam r evogados os ·incisos I , lI , III e VII, do artigo 40, da Le i nO 321, de 8 de j ane i ro de 1949 .
 
 Petlac:lc , do Governo elo Es t ade d a ParalDa (. , em·
 

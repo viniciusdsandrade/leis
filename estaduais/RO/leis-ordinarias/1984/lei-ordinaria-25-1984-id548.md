@@ -27,7 +27,7 @@ Faço saber que a Assembléia Legislativa decreta e eu sanciono ! ^ seguinte Lei
 
 Artigo 19 Fica o Poder Executivo autorizado a criar albergues noturnos em todos os municípios, com a finalida de de atender as populações carentes. r& .. : ,V
 
-Artigo 29 Os albergues noturnos têm por fi nalidade oferecer pousada as pessoas de baixo poder aquisitivo que migram para Rondônia, provenientes de outros Estados, não dispon do de imediato, lugar para se abrigarem.
+Artigo 29 Os albergues noturnos têm por finalidade oferecer pousada as pessoas de baixo poder aquisitivo que migram para Rondônia, provenientes de outros Estados, não dispon do de imediato, lugar para se abrigarem.
 
 Artigo 39 Os albergues serão vinculados ad ministrativamente ã Secretaria de Estado do Trabalho e Promoção Social.
 

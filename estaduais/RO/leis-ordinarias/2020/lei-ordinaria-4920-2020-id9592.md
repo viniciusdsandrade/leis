@@ -57,11 +57,11 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 
 14.002.28.846.0000.0130 ASSEGURAR RECURSOS 3390 0260 1.513.167,60 PARA PAGAMENTO DO PASEP
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015293453 e o código CRC 14CB0C55.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293453 e o código CRC 14CB0C55.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.471874/2020-01 SEI nº 0015293453
 

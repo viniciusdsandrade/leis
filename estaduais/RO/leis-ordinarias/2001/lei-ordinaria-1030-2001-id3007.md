@@ -47,7 +47,7 @@ II - dirimir, como instância administrativa definitiva, conflitos permissionár
 
 / III - decidir como instância administrativa definitiva, os pedidos de revisão de tarifas de serviços ^fmblicos concedidos ou permitidos;
 
-IV - fiscalizar, diretamente ou mediante delegação, os aspectos técnico, econômico, contábil e fi nanceiro, nos limites estabelecidos em normas legais, regulamentares ou pactuais, os contratos de conces são ou permissão de serviços públicos, aplicando diretamente as sanções cabíveis:
+IV - fiscalizar, diretamente ou mediante delegação, os aspectos técnico, econômico, contábil e financeiro, nos limites estabelecidos em normas legais, regulamentares ou pactuais, os contratos de conces são ou permissão de serviços públicos, aplicando diretamente as sanções cabíveis:
 
 V - expedir resoluções e instruções, tendo por objetivo os contratos submetidos a sua competência, inclusive fixando prazos para cumprimento de obrigações por parte das concessionárias e permissionárias. voluntariamente, ou quando instada por conflitos de interesse;
 

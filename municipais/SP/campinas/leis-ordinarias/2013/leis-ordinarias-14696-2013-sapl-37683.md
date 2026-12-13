@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37683"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37683/37683_texto_integral.pdf"
 sha256_fonte: "35eab9a4d84514c4c183a51866d205d88a97b5eb927992a21aa6f9d60811195f"
-sha256_texto: "02e6b6874e8a05291177a686cb0f78d39cb831bfddf445b51d348d50b464c3f4"
+sha256_texto: "b1e8aa29875bfe2dd77c89a37f77adba23ea171c82686581a53a527af292111b"
 baixado_em: "2026-10-21"
 ---
 
@@ -157,7 +157,7 @@ II - Comissão Eleitoral - responsável pela condução dos trabalhos no dia da 
 
 § 1º- O Conselho Municipal dos Direitos da Mulher de Campinas - CMDM poderá convidar pessoas da sociedade civil, representantes de órgãos e entidades não governamentais, para compor as comissões previstas no caput , desde que legítimas e reconhecidas no movimento de defesa dos direitos da mulher.
 
-§ 2º- As Comissões Preparatória e Eleitoral deverão na primeira reunião escolher dentre seus membros um Presidente, que subscreverá os atos e decisões colegiadas, devendo tais escolhas serem publicadas no Diário Ofi cial do Município de Campinas.
+§ 2º- As Comissões Preparatória e Eleitoral deverão na primeira reunião escolher dentre seus membros um Presidente, que subscreverá os atos e decisões colegiadas, devendo tais escolhas serem publicadas no Diário Oficial do Município de Campinas.
 
 § 3º- A Comissão Preparatória será responsável pela publicidade da organização da eleição, publicando Editais com prazos, regulamentos e calendário eleitoral.
 

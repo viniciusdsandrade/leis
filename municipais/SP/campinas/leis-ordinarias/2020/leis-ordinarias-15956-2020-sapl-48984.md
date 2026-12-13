@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/48984"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48984/48984_texto_integral.pdf"
 sha256_fonte: "b09be61b23053d55dc49bc1867f1a92589bb082fd80f801fe96854a52c4277b7"
-sha256_texto: "ea8f797a8b1e2734d3400d102e2ab59be28da7a962a2bbe891616f719faf6984"
+sha256_texto: "b3ae80162d1667bd4cc32a5962b7c4e4ef63dc8352a1b164af0ba60250ff03dd"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Denomina Praça Ercilia Soares Lesse uma praça pública do município de Campin
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica denominada Praça Ercilia Soares Lesse a Praça 01 (Quarteirão 8433, Código Cartográfi co 3451.3268.0001, com área de 685,40m²) do loteamento Jardim São José - 2ª parte, situada entre a Avenida Anton von Zubem e a Avenida José Carlos do Amaral Galvão, no mesmo loteamento.
+**Art. 1º** Fica denominada Praça Ercilia Soares Lesse a Praça 01 (Quarteirão 8433, Código Cartográfico 3451.3268.0001, com área de 685,40m²) do loteamento Jardim São José - 2ª parte, situada entre a Avenida Anton von Zubem e a Avenida José Carlos do Amaral Galvão, no mesmo loteamento.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

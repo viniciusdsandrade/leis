@@ -172,7 +172,7 @@ V - as principais características específicas ao modelo de rede fixa são:
 
 a) a prestadora hipotética eficiente de rede fixa desenvolve infraestrutura em tecnologia de nova geração para os serviços de voz e uma arquitetura de rede IP; e,
 
-b) a cobertura da operadora hipotética eficiente de rede fixa modelada reﬂete os níveis atuais de cobertura regional e os níveis futuros de cobertura planejados, considerando as metas de universalização estabelecidas no Plano Geral de Metas de Universalização - PGMU, bem como obrigações advindas de outras políticas públicas e iniciativas regulatórias, tais como Termos de Ajustamento de Condutas - TAC, Obrigações de Fazer - ODF, compromissos de cobertura estabelecidos em Editais de Licitação para outorga de direito de uso de radiofrequência, prorrogação destes direitos de uso, entre outros; e,
+b) a cobertura da operadora hipotética eficiente de rede fixa modelada reflete os níveis atuais de cobertura regional e os níveis futuros de cobertura planejados, considerando as metas de universalização estabelecidas no Plano Geral de Metas de Universalização - PGMU, bem como obrigações advindas de outras políticas públicas e iniciativas regulatórias, tais como Termos de Ajustamento de Condutas - TAC, Obrigações de Fazer - ODF, compromissos de cobertura estabelecidos em Editais de Licitação para outorga de direito de uso de radiofrequência, prorrogação destes direitos de uso, entre outros; e,
 
 VI - considera as melhores práticas e parâmetros de engenharia.
 
@@ -180,11 +180,11 @@ VI - considera as melhores práticas e parâmetros de engenharia.
 
 ##### Seção II — Dos Resultados dos Modelos de Custos
 
-**Art. 8º** O modelo Top-Down FAC-HCA desenvolvido pela Anatel estima valores unitários por serviço que reﬂetem os custos incorridos historicamente por cada prestadora para a prestação dos serviços, ao alocar a totalidade dos custos e despesas operacionais sem nenhum ajuste.
+**Art. 8º** O modelo Top-Down FAC-HCA desenvolvido pela Anatel estima valores unitários por serviço que refletem os custos incorridos historicamente por cada prestadora para a prestação dos serviços, ao alocar a totalidade dos custos e despesas operacionais sem nenhum ajuste.
 
 **Parágrafo único.** Os investimentos das prestadoras são recuperados tanto por meio de cálculo apurado pela sua depreciação nos balanços como pelo custo de capital incorrido.
 
-**Art. 9º** O modelo Top-Down FAC-CCA desenvolvido pela Anatel estima valores unitários por serviço que reﬂetem os custos de uma prestadora que:
+**Art. 9º** O modelo Top-Down FAC-CCA desenvolvido pela Anatel estima valores unitários por serviço que refletem os custos de uma prestadora que:
 
 I - utilize apenas tecnologias modernas;
 
@@ -192,7 +192,7 @@ II - não tenha ineficiências causadas por ociosidade não-planejada de ativos;
 
 III - consiga recuperar, por intermédio de depreciação, o valor investido do ativo, mesmo que as tecnologias modernas sejam diferentes.
 
-Art. 10, O modelo Top-Down LRIC desenvolvido pela Anatel estima valores unitários por serviço que reﬂetem os custos de uma prestadora que:
+Art. 10, O modelo Top-Down LRIC desenvolvido pela Anatel estima valores unitários por serviço que refletem os custos de uma prestadora que:
 
 I - utilize apenas tecnologias modernas;
 
@@ -202,7 +202,7 @@ III - consiga recuperar, por intermédio de depreciação, o valor investido do 
 
 IV - acesse todos os ganhos de escala esperados com a prestação de outros serviços, além do serviço mensurado.
 
-**Art. 11.** O modelo de custos Bottom-Up desenvolvido pela Anatel estima os valores unitários por serviço que reﬂetem os custos de uma prestadora que:
+**Art. 11.** O modelo de custos Bottom-Up desenvolvido pela Anatel estima os valores unitários por serviço que refletem os custos de uma prestadora que:
 
 I - opere em um nível máximo de eficiência para atender suas obrigações regulatórias;
 

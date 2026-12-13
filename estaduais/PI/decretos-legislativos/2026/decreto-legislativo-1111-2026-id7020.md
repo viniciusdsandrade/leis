@@ -21,9 +21,9 @@ DECRETO LEGISLATIVO Nº 1111 DE 26 DE MAIO DE 2026 Aprova as contas do Governo d
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Ficam aprovadas as contas do Governo do Estado do Piauí, referente ao exercício ﬁnanceiro de 2020, em conformidade com o julgamento realizado por esta Casa Legislativa.
+**Art. 1º** Ficam aprovadas as contas do Governo do Estado do Piauí, referente ao exercício financeiro de 2020, em conformidade com o julgamento realizado por esta Casa Legislativa.
 
-**Art. 2º** Este Decreto Legislativo fundamenta-se na conclusão do parecer prévio emitido pelo Tribunal de Contas do Estado do Piauí (TCE-PI), bem como no relatório ﬁnal da Comissão de Fiscalização e Controle, Finanças e Tributação.
+**Art. 2º** Este Decreto Legislativo fundamenta-se na conclusão do parecer prévio emitido pelo Tribunal de Contas do Estado do Piauí (TCE-PI), bem como no relatório final da Comissão de Fiscalização e Controle, Finanças e Tributação.
 
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 26 de maio de 2026. Dep. SEVERO EULÁLIO Presidente
 

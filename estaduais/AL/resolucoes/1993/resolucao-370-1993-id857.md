@@ -23,7 +23,7 @@ de junho de 1993. REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE PESSOAL DA
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - As tabelas de vencimentos dos Servidores do Qua - do de Pessoal da Secretaria da Assembléia Legislativa do Estado de Alagoas, classificados nos Símbolos de 1 a 20, a partir de lº de ' e de lº de junho de 1993, respectivamente, passam a ser as cons maio tantes do Anexo I a esta Resolução.
 
-**Art. 2º** - As tabelas de vencimentos dos Servidores Classifi cados nos Símbolos ALS, a partir de lº de maio, de lº de junho e ' de lº de julho de 1993, respectivamente, passam a ser as constan - tes do Anexo II a esta Resolução, assegurando-se o que dispõe o art. lº da Resolução nº 366, de 26 de novembro de 1992.
+**Art. 2º** - As tabelas de vencimentos dos Servidores Classificados nos Símbolos ALS, a partir de lº de maio, de lº de junho e ' de lº de julho de 1993, respectivamente, passam a ser as constan - tes do Anexo II a esta Resolução, assegurando-se o que dispõe o art. lº da Resolução nº 366, de 26 de novembro de 1992.
 
 **Art. 3º** - O disposto nesta Resolução, aplica-se aos referi- dos Servidores, quando na inatividade, na forma do art. 40, §§ 4º e 5º da Constituição Federal.
 

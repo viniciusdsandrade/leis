@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; RETIFICACAO PUBLICADA N
 fonte: "https://sapl.campinas.sp.leg.br/norma/45041"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45041/45041_texto_integral.pdf"
 sha256_fonte: "6114e3ce34a977695a5bf2435fbd3ba1fe67afe231b9440cd3ff5518601bb755"
-sha256_texto: "ab7ba0ddbc895bbb7003f70b5913200cb74d834ba006ae3e6311fd680b0b1a1f"
+sha256_texto: "5b34be6d9fb6587c10b554b9c5d90f6cecdc33ebd00d432cc4a1b776163c18b8"
 baixado_em: "2026-10-21"
 ---
 
@@ -223,7 +223,7 @@ XIV - deliberar, em grau de recurso, sobre atos dos órgãos de direção.
 
 I - apreciar as contas, balancetes e balanços da fundação;
 
-II - opinar sobre os assuntos de contabilidade, gestão orçamentária e patrimonial e gestão fi nanceira e administrativa por solicitação do presidente da fundação ou do Conselho Administrativo;
+II - opinar sobre os assuntos de contabilidade, gestão orçamentária e patrimonial e gestão financeira e administrativa por solicitação do presidente da fundação ou do Conselho Administrativo;
 
 III - elaborar o seu Regimento Interno;
 

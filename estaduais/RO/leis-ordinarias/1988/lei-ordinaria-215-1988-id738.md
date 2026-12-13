@@ -73,7 +73,7 @@ VI - o veículo terrestre adaptado para ser dirigi do exclusivamente por motoris
 
 VII - o veículo terrestre, nacional ou estrangei ro, com mais de 15 (quinze) anos de fabricação.
 
-**§ 1º** - A isenção de que trata o inciso VI perdura rá enquanto o veículo estiver na propriedade de paraplégico ou defi ciente físico e se aplica a somente um veículo por beneficiário.
+**§ 1º** - A isenção de que trata o inciso VI perdura rá enquanto o veículo estiver na propriedade de paraplégico ou deficiente físico e se aplica a somente um veículo por beneficiário.
 
 **§ 2º** - As imunidades estabelecidas no inciso III do artigo 3º e as isenções previstas neste artigo devem ter seu re conhecimento previamente solicitado à Secretaria de Estado da Fazen da, nos termos estabelecidos em regulamento.
 

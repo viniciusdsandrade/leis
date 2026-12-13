@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37901"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37901/37901_texto_integral.pdf"
 sha256_fonte: "9f5ab6c63d69f9a23b80f40c5c3cc6acd22263de4de46aaa549b26478476e8dc"
-sha256_texto: "94b59ba4c228f575be16b7fc8eed656fe3c83b4d31b84d7c4c2dc7667c3a5c33"
+sha256_texto: "d7686d4b628dec59f7e4c65e280c4597bd8a0ecafdf3f4b20ba29c13babffc75"
 baixado_em: "2026-10-21"
 ---
 
@@ -159,7 +159,7 @@ VII - examinar e aprovar as prestações de contas do presidente;
 
 VIII - opinar, quanto ao mérito, na aceitação de doações de bens móveis e imóveis;
 
-IX - examinar e aprovar projetos relativos às finalidades do Fundo, incluídos os de caráter científi co e de pesquisa;
+IX - examinar e aprovar projetos relativos às finalidades do Fundo, incluídos os de caráter científico e de pesquisa;
 
 X - deliberar sobre convênios e contratos, com o objetivo de elaborar, acompanhar e executar projetos relativos às finalidades do Fundo, mediante prévia autorização do Prefeito Municipal;
 

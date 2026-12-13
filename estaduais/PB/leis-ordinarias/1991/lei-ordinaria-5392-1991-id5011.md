@@ -881,7 +881,7 @@ I - IJlDIRSIJ; DE 'IOll&S AS ilMIES
 
 I - CJBJEITIOS
 
-Suprir o Estado de mapa geogr áfico atuali zado numa escala compa tivel com a dimen são das áreas permit indo aos divers os ~rgãos estadu ais terem uma visão ampla dos princi pais aciden tes natura is e artifi ciais , bem como Topon ímia.
+Suprir o Estado de mapa geogr áfico atuali zado numa escala compa tivel com a dimen são das áreas permit indo aos divers os ~rgãos estadu ais terem uma visão ampla dos princi pais aciden tes natura is e artificiais , bem como Topon ímia.
 
 II - .US
 
@@ -1247,7 +1247,7 @@ ll'll Cr$ 1.000. 00
 
 I - OBJEIItOS
 
-Forn ecer o aten dime nto a clie ntel a de O a 6 anos port ador a de défi cit de apre ndiz agem e a cria nça prec oce, supe rdot ada, que nece ssita m de um tipo espe cial de orie ntaç ão.
+Forn ecer o aten dime nto a clie ntel a de O a 6 anos port ador a de déficit de apre ndiz agem e a cria nça prec oce, supe rdot ada, que nece ssita m de um tipo espe cial de orie ntaç ão.
 
 II - IEU S
 
@@ -1649,7 +1649,7 @@ l'URKAÇÃO PARA O SE1'm PBDIÁllIO
 
 I - muEl 'IlOS
 
-Forma r mão-d e-obra espec ialme nte em T~cnicas agrop ecuar ios atrav~s do ensin o profi ssion aliza nte a nivel de segun do grau com vista s ao desen volvim ento do setor prim~rio da econo mia.
+Forma r mão-d e-obra espec ialme nte em T~cnicas agrop ecuar ios atrav~s do ensin o profission aliza nte a nivel de segun do grau com vista s ao desen volvim ento do setor prim~rio da econo mia.
 
 II - MEUS
 

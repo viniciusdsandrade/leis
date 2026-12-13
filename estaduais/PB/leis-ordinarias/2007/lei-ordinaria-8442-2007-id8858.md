@@ -395,7 +395,7 @@ PLANO ANTIGO PLANO NOVO Cargo no Plano Antigo Classe Fuf'!ção no Plano Novo Cl
 
 Artlfice GNA Carpinteiro A ~inteiro/Marceneiro ArtHice GNA Marceneiro A \_çarpinteiro/Marceneiro - Artifice Pedreiro GNA Pedreiro A Artffice Eletricista GNA Eletricista A Impressor Gráfico GNA Impressor Gráfico A Motorista GNA Motorista A - Vigilante GNA Vigilante A Mestre de Obra GNA Mestre de Obra A Telefonista GNM Operador de Centro A Telefônico 1-
 
-I•~--------------------------- - - ---- Operador de Máquina A - Reprográfi ca ---- Aux. de Laboratório de A ~--- ------------------ -- ------
+I•~--------------------------- - - ---- Operador de Máquina A - Reprográfica ---- Aux. de Laboratório de A ~--- ------------------ -- ------
 
 --
 

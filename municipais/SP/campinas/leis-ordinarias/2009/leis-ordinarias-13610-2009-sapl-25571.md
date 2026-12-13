@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25571"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25571/25571_texto_integral.pdf"
 sha256_fonte: "ef8c84b2dcf0b86b1e818688ce7e1a6513289ef29104c537db1c45051dd3a218"
-sha256_texto: "188f5e0d1063d4defd106aefd5c8520a1404ba8371df43ce51a0445a54b65481"
+sha256_texto: "3e25384b7d18a865cef5dd6fb1d68d33c5fd5647489875eeff43091d4e32f804"
 baixado_em: "2026-10-22"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** - O valor da gratificação de Natal para o ano de 2009 será calculado com base na remuneração do mês de dezembro.
 
-**Art. 3º** - O valor do auxílio-refeição para os servidores da ativa passará a ser de R$ 428,80 (quatrocentos e vinte e oito reais e oitenta centavos), a partir de 1° de julho do exercício corrente, fi cando assegurado o benefício em valor proporcional para os servidores com jornada inferior, nos termos da legislação municipal.
+**Art. 3º** - O valor do auxílio-refeição para os servidores da ativa passará a ser de R$ 428,80 (quatrocentos e vinte e oito reais e oitenta centavos), a partir de 1° de julho do exercício corrente, ficando assegurado o benefício em valor proporcional para os servidores com jornada inferior, nos termos da legislação municipal.
 
 **Art. 4º** - Ficam as autarquias e fundações públicas autorizadas a aplicar à remuneração dos seus servidores, mediante ato próprio, as disposições contidas nesta Lei.
 

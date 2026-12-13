@@ -143,7 +143,7 @@ Parágrafo Único - Será interrompida a conta- gem dos prazos de estágio proba
 
 **Art. 27** - O acesso da categoria de Defensor Público para a de Advogado de Ofício será feito da última classe do primeiro para a classe inicial da última, observado sempre o in terstício de 02 (dois) anos e condicionado a avaliação de desempe nho no efetivo exercicio do cargo.
 
-**Art. 28** - A implantação das advocacias de ofi cio nas Comarcas de la. Entrância, será feita gradativamente, le - vando-se em conta as prioridades, volume de serviço, e a existên-
+**Art. 28** - A implantação das advocacias de oficio nas Comarcas de la. Entrância, será feita gradativamente, le - vando-se em conta as prioridades, volume de serviço, e a existên-
 
 cia de recursos financeiros para a sua instalação.
 

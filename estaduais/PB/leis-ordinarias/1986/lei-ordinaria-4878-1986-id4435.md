@@ -57,7 +57,7 @@ VIII - solicitar à Assembléia Legislativa a sustação do ato ou outras medida
 
 XXII - solicitar a prisão administrativa dos servido res em alcence;
 
-XXIV - sugerir ao Poder Executivo a criação e extin ção de cargos no seu Quadro de Pessoal e a fi xação dos respectivos vencimentos;
+XXIV - sugerir ao Poder Executivo a criação e extin ção de cargos no seu Quadro de Pessoal e a fixação dos respectivos vencimentos;
 
 XXV - ..
 
@@ -73,7 +73,7 @@ Fls. 04 Tribunal de Contas, dependerá de autorização ou requisição da Assem
 
 **§ 49** - As inspeções ordinárias serão subsequentes realizadas de ofício, e destinar-se-ão aos es clarecimentos necessários sobre dúvidas e omis sões contidas nas respectivas contas.
 
-**§ 50** - As inspeções extraordinárias - prévias ou coco mitantes - serão realizadas por determinação da Presidência após a autorização da Assem bléia Legislativa, e destinar-se-ão a apuração de denúncias relativas a matéria de ordem fi nanceira e orçamentária.
+**§ 50** - As inspeções extraordinárias - prévias ou coco mitantes - serão realizadas por determinação da Presidência após a autorização da Assem bléia Legislativa, e destinar-se-ão a apuração de denúncias relativas a matéria de ordem financeira e orçamentária.
 
 **§ 69** - As inspeções especiais somente se realização por requisição da Assembléia Legislativa.
 

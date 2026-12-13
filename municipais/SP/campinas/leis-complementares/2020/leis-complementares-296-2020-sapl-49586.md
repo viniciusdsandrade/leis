@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/49586"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49586/49586_texto_integral.pdf"
 sha256_fonte: "dd4108e4b1f5c0f3a48fdcdec234fe746bbb7d7679f7258d9e121b1989595df6"
-sha256_texto: "fa1980900515ddae2ed12ddd6fe24edd01bc9fc2f66bc1370a79b90e1c65ce57"
+sha256_texto: "4591e603a2dc0598ddf39e7ff9524cf87c593f51e410549242b16c8bcb05ed99"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,11 +39,11 @@ I - a adoção de medidas que visem garantir a qualidade e quantidade dos recurs
 
 ............................................
 
-VI - a continuidade do levantamento da estrutura fundiária atual na zona rural, a fi m de embasar os programas de apoio à agricultura, o planejamento da produção e as atividades de turismo; VII - o condicionamento das atividades de mineração toleradas ao licenciamento ambiental prévio, sendo ouvidos inicialmente o órgão técnico ambiental da Prefeitura e demais órgãos competentes;
+VI - a continuidade do levantamento da estrutura fundiária atual na zona rural, a fim de embasar os programas de apoio à agricultura, o planejamento da produção e as atividades de turismo; VII - o condicionamento das atividades de mineração toleradas ao licenciamento ambiental prévio, sendo ouvidos inicialmente o órgão técnico ambiental da Prefeitura e demais órgãos competentes;
 
 ...............................................
 
-IX - a exigência de licenciamento ambiental prévio para obras impactantes a serem realizadas na APA, por meio da elaboração de Relatório Ambiental Preliminar - RAP, Estudo de Impacto Ambiental/Relatório de Impacto Ambiental - EIA/RIMA ou outros estudos ambientais, dependendo do caso, a fi m de garantir a análise e mitigação dos impactos decorrentes de sua implantação e funcionamento;
+IX - a exigência de licenciamento ambiental prévio para obras impactantes a serem realizadas na APA, por meio da elaboração de Relatório Ambiental Preliminar - RAP, Estudo de Impacto Ambiental/Relatório de Impacto Ambiental - EIA/RIMA ou outros estudos ambientais, dependendo do caso, a fim de garantir a análise e mitigação dos impactos decorrentes de sua implantação e funcionamento;
 
 .............................................
 
@@ -91,7 +91,7 @@ V - sistema de governança e gestão, programas de gestão, definição de horiz
 
 VI - estratégias de ordenamento ecológico e territorial; e VII - forma de controle social.
 
-**§ 4º** Toda e qualquer alteração do Plano de Manejo da APA de Campinas deverá ser aprovada por 2/3 dois terços) dos membros titulares do Congeapa em reunião extraordinária convocada especificamente para esse fim e publicada no Diário Ofi cial do Município.” (NR)
+**§ 4º** Toda e qualquer alteração do Plano de Manejo da APA de Campinas deverá ser aprovada por 2/3 dois terços) dos membros titulares do Congeapa em reunião extraordinária convocada especificamente para esse fim e publicada no Diário Oficial do Município.” (NR)
 
 **Art. 4º** Fica alterado o art. 13 da Lei nº 10.850, de 2001, que passa a vigorar com a seguinte redação:
 
@@ -123,7 +123,7 @@ IV - áreas ao longo de brejos ou várzeas úmidas, associados a cursos d’águ
 
 **Art. 6º** Fica alterado o art. 17 da Lei nº 10.850, de 2001, que passa a vigorar com a seguinte redação:
 
-“Art. 17. São também considerados de preservação permanente os seguintes remanescentes de matas nativas: (1) Rodovia Heitor Penteado (Sanasa); (2) Fazenda Santa Terezinha; (3) Fazenda Santana; (4) Fazenda Santana do Lapa; (5) Sítio Cambará; (6) Mata da encosta da linha do trem; (7) Fazenda São João; (8) Sítio São José; (9) Estância Santa Izabel (fragmento maior); (10) Loteamento Caminhos de São Conrado; (11) Estância Santa Izabel (fragmento menor); (12) Fazenda Fazendinha; (13) Ribeirão Cachoeira (fragmento menor); (14) Ribeirão Cachoeira (fragmento maior); (15) Fazenda Espírito Santo do Atibaia; (16) Fazenda Espírito Santo - Fazenda Leão; (17) Haras Passaredo/Fazenda Senhor Jesus; (18) Mata Ciliar do Solar das Andorinhas; (19) Fazenda Santa Rita do Mato Dentro; (20) Fazenda Recreio (fragmento maior); (21) Fazenda Recreio (fragmento menor); (22) Isoladores Santana; (23) Usina Macaco Branco; (24) Fazenda Iracema (fragmento menor); (25) Fazenda Iracema (fragmento maior); (26) Fazenda Santana do Atalaia (fragmento maior); (27) Fazenda Santana do Atalaia (fragmento menor); (28) Fazenda Ribeirão; (29) Sítio Lage Grande; (30) Mata Jaguari; (31) Fazenda Santo Antônio da Boa Vista; (32) Fazenda Monte Belo; (33) Fazenda Alpes; (34) Fazenda Capoeira Grande; (35) Fazenda São Lourenço; (36) Fazenda Cabras; (37) Fazenda São Joaquim (velha); (38) Sítio Dois Irmãos/Fazenda São Joaquim (nova)/ Fazenda Cabras; (39) Fazenda Santa Mônica; (40) Fazenda Malabar; (41) Fazenda Guariroba; (42) Fazenda Santa Helena; (43) Fazenda São Francisco de Assis; (44) Solar das Andorinhas; (45) Fazenda Leão/Fazenda Espírito Santo do Atibaia; (46) Fazenda Angélica; (47) Sítio Cubatão; (48) Morada das Nascentes; (49) Chácara Taquara; (50) Fazenda Santa Luíza/Fazenda Guariroba. § 1º Os remanescentes de matas nativas indicados no caput deste artigo estão delimitados no mapa constante do Anexo II desta Lei, sem prejuízo do aumento de suas áreas devido aos processos de revegetação natural ou plantio de refl orestamento. § 2º Para os fragmentos indicados, deverão ser elaborados planos de manejo que garantam a preservação e o desenvolvimento do ecossistema local, em um prazo de até dez anos, devendo ser apresentados pelo proprietário de acordo com orientações técnicas estabelecidas pelo órgão gestor.” (NR)
+“Art. 17. São também considerados de preservação permanente os seguintes remanescentes de matas nativas: (1) Rodovia Heitor Penteado (Sanasa); (2) Fazenda Santa Terezinha; (3) Fazenda Santana; (4) Fazenda Santana do Lapa; (5) Sítio Cambará; (6) Mata da encosta da linha do trem; (7) Fazenda São João; (8) Sítio São José; (9) Estância Santa Izabel (fragmento maior); (10) Loteamento Caminhos de São Conrado; (11) Estância Santa Izabel (fragmento menor); (12) Fazenda Fazendinha; (13) Ribeirão Cachoeira (fragmento menor); (14) Ribeirão Cachoeira (fragmento maior); (15) Fazenda Espírito Santo do Atibaia; (16) Fazenda Espírito Santo - Fazenda Leão; (17) Haras Passaredo/Fazenda Senhor Jesus; (18) Mata Ciliar do Solar das Andorinhas; (19) Fazenda Santa Rita do Mato Dentro; (20) Fazenda Recreio (fragmento maior); (21) Fazenda Recreio (fragmento menor); (22) Isoladores Santana; (23) Usina Macaco Branco; (24) Fazenda Iracema (fragmento menor); (25) Fazenda Iracema (fragmento maior); (26) Fazenda Santana do Atalaia (fragmento maior); (27) Fazenda Santana do Atalaia (fragmento menor); (28) Fazenda Ribeirão; (29) Sítio Lage Grande; (30) Mata Jaguari; (31) Fazenda Santo Antônio da Boa Vista; (32) Fazenda Monte Belo; (33) Fazenda Alpes; (34) Fazenda Capoeira Grande; (35) Fazenda São Lourenço; (36) Fazenda Cabras; (37) Fazenda São Joaquim (velha); (38) Sítio Dois Irmãos/Fazenda São Joaquim (nova)/ Fazenda Cabras; (39) Fazenda Santa Mônica; (40) Fazenda Malabar; (41) Fazenda Guariroba; (42) Fazenda Santa Helena; (43) Fazenda São Francisco de Assis; (44) Solar das Andorinhas; (45) Fazenda Leão/Fazenda Espírito Santo do Atibaia; (46) Fazenda Angélica; (47) Sítio Cubatão; (48) Morada das Nascentes; (49) Chácara Taquara; (50) Fazenda Santa Luíza/Fazenda Guariroba. § 1º Os remanescentes de matas nativas indicados no caput deste artigo estão delimitados no mapa constante do Anexo II desta Lei, sem prejuízo do aumento de suas áreas devido aos processos de revegetação natural ou plantio de reflorestamento. § 2º Para os fragmentos indicados, deverão ser elaborados planos de manejo que garantam a preservação e o desenvolvimento do ecossistema local, em um prazo de até dez anos, devendo ser apresentados pelo proprietário de acordo com orientações técnicas estabelecidas pelo órgão gestor.” (NR)
 
 **Art. 7º** Fica alterado o art. 18 da Lei nº 10.850, de 2001, que passa a vigorar com a seguinte redação:
 

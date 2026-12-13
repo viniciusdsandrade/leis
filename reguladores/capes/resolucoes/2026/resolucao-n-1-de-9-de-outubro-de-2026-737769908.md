@@ -58,7 +58,7 @@ IV - grupo de trabalho: grupo temporário designado para subsidiar deliberaçõe
 
 **Art. 5º** A discussão das políticas e de temas afetos às áreas de avaliação deve ser realizada de maneira autônoma, impessoal e isenta, independentemente de grupo de pesquisa, programa, instituição, entidade ou associação de que conselheiros/conselheiras façam parte.
 
-**Parágrafo único.** O/A conselheiro/conselheira deverá se declarar impedido/impedida de votar e se retirar da sala quando ocorrer conﬂito de interesse, conforme legislação vigente.
+**Parágrafo único.** O/A conselheiro/conselheira deverá se declarar impedido/impedida de votar e se retirar da sala quando ocorrer conflito de interesse, conforme legislação vigente.
 
 **Art. 6º** Enquanto não houver divulgação oficial pela CAPES, os/as participantes do CTC-ES devem manter sigilo a respeito dos assuntos discutidos e deliberados nas reuniões, notadamente acerca das análises de propostas de cursos novos e da Avaliação Quadrienal dos Programas de Pós-Graduação stricto sensu - PPGs.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARMO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38429"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38429/38429_texto_integral.pdf"
 sha256_fonte: "8504ab3debc83326d660133415a8425729bd7210456861704a0d599ea82b2e65"
-sha256_texto: "b9b5f9f90301cc9a576ab8825f3335bb989236385bfb2a4f6135565cfba23b85"
+sha256_texto: "1cdf8c3e4db9878c3b1ed4c9743a8ca9339e904631c81633748182447b0ae3f6"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** - Fica concedido Diploma de Mérito Odontológico a Fernando Biocalti Chiantia, pelos relevantes serviços prestados na área odontológica no município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

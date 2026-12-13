@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36846"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36846/36846_texto_integral.pdf"
 sha256_fonte: "7046b376278b2a9d331d5789c6efc8501ab5420576da98b3f1845457b568dd72"
-sha256_texto: "0d078c3f3ffb8707e571932c4b72d9ee6fb3eb94804b78378f1b85f4484b7477"
+sha256_texto: "4da181e7bc9cc4b9360716ef7f966ad3861d334357b52152591cbf32b1d0d862"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,17 +25,17 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Todas as academias de ginásticas situadas no Município de Campinas deverão exigir, no ato da matrícula, a realização de exame médico pelo aluno, o qual deverá ser renovado a cada 06 (seis) meses.
 
-**§ 1º** A efetiva matrícula ﬁcará condicionada à apresentação do atestado médico que autorize a prática de exercícios físicos.
+**§ 1º** A efetiva matrícula ficará condicionada à apresentação do atestado médico que autorize a prática de exercícios físicos.
 
-**§ 2º** A realização do exame médico deverá ser anotada na ﬁcha do aluno, anexando- -se o atestado médico vigente.
+**§ 2º** A realização do exame médico deverá ser anotada na ficha do aluno, anexando- -se o atestado médico vigente.
 
-**§ 3º** No ato da matrícula, os menores de idade deverão apresentar, além do exame médico, também autorização de seus pais ou responsáveis para a prática de atividades físicas, que poderá ser pessoalmente ou por escrito, sendo nesse último caso, com ﬁrma reconhecida.
+**§ 3º** No ato da matrícula, os menores de idade deverão apresentar, além do exame médico, também autorização de seus pais ou responsáveis para a prática de atividades físicas, que poderá ser pessoalmente ou por escrito, sendo nesse último caso, com firma reconhecida.
 
-**Art. 2º** No atestado médico deverá constar, obrigatoriamente, o nome completo do médico, com seu número junto ao Conselho Regional de Medicina - CRM e eventuais observações relativas às especiﬁcidades de cada caso concreto.
+**Art. 2º** No atestado médico deverá constar, obrigatoriamente, o nome completo do médico, com seu número junto ao Conselho Regional de Medicina - CRM e eventuais observações relativas às especificidades de cada caso concreto.
 
-**Parágrafo único** A academia deverá aceitar atestado médico assinado tanto pelo médico da própria academia de ginástica, quanto por qualquer outro médico de conﬁança do aluno.
+**Parágrafo único** A academia deverá aceitar atestado médico assinado tanto pelo médico da própria academia de ginástica, quanto por qualquer outro médico de confiança do aluno.
 
-**Art. 3º** O descumprimento do disposto nesta Lei ﬁ ca sujeito às seguintes penalidades:
+**Art. 3º** O descumprimento do disposto nesta Lei fica sujeito às seguintes penalidades:
 
 I - advertência, por escrito, da autoridade competente, esclarecendo que, em caso de reincidência, o infrator estará sujeito à multa;
 

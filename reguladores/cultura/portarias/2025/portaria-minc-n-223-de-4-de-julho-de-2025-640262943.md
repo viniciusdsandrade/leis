@@ -255,7 +255,7 @@ b) agentes culturais ou outras pessoas com os quais mantenham relação de amiza
 
 **Art. 14.** A pessoa agente pública deve fazer uso dos institutos do impedimento e da suspeição para se abster de atuar em processos em situação na qual se configure conflito de interesse, devendo informar à autoridade competente e, em caso de omissão, à Comissão de Ética.
 
-**Art. 15.** Sempre que necessário, a pessoa agente pública deverá formular consulta mediante petição no Sistema eletrônico de prevenção de conflito de interesses (SeCI), sobre a existência de conﬂito de interesses e pedido de autorização para o exercício de atividade privada, observadas a Lei nº 12.813, de 16 de maio de 2013, e a Portaria Interministerial MPOG/CGU nº 333, de 19 de setembro de 2013.
+**Art. 15.** Sempre que necessário, a pessoa agente pública deverá formular consulta mediante petição no Sistema eletrônico de prevenção de conflito de interesses (SeCI), sobre a existência de conflito de interesses e pedido de autorização para o exercício de atividade privada, observadas a Lei nº 12.813, de 16 de maio de 2013, e a Portaria Interministerial MPOG/CGU nº 333, de 19 de setembro de 2013.
 
 **§ 1º** A necessidade de consulta aplica-se, também, a servidoras e servidores públicos em gozo de licença para tratar de interesses particulares.
 

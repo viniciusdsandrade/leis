@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.marcelinoramos.rs.leg.br/norma/1"
 fonte_texto: "https://sapl.marcelinoramos.rs.leg.br/media/sapl/public/normajuridica/1999/1/lei_organica_municipal.pdf"
 sha256_fonte: "eb49dff0be86f2fe5567bf45a80986fa08d45cdbdb32fbcf304d3e949261c625"
-sha256_texto: "dc70bddf5f03d3ceb7136b33bbf7881676d3735f82b6e7d4d5a167d10c860454"
+sha256_texto: "0c5c13e92eb49e584db1de91fa4b26f5e015d50867b35f3f9907040c45cac578"
 baixado_em: "2026-10-16"
 ---
 
@@ -1739,7 +1739,7 @@ Da Família
 
 **§ 2°** A lei disporá sobre a assistência aos idosos, à maternidade e aos excepcionais.
 
-**§ 3°** Compete ao Município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude, às pessoas portadoras de defi ciência e de terceira idade, garantindo-lhes o acesso a logradouros, edifícios públicos e veícufos de transporte coleí/vo.
+**§ 3°** Compete ao Município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude, às pessoas portadoras de deficiência e de terceira idade, garantindo-lhes o acesso a logradouros, edifícios públicos e veícufos de transporte coleí/vo.
 
 **§ 4°** Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
 

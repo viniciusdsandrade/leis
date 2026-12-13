@@ -37,11 +37,11 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE PREVENÇÃO, FISCALIZAÇÃO E 25.301,35 REPRESSÃO DE ENTORPECENTES - FESPREN 17.010.08.244.2039.4014 COMBATER O USO DE DROGAS 3390 0640 25.301,35 TOTAL R$ 25.301,35
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807463&in… 1/2
 
-veriﬁcador 0011382419 e o código CRC 52FFAFA1.
+verificador 0011382419 e o código CRC 52FFAFA1.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.116297/2020-89 SEI nº 0011382419
 

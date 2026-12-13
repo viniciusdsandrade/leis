@@ -51,9 +51,9 @@ Fonte de Código Especificação Tipo Valor
 
 TRANSFERÊNCIA DA UNIÃO E DE SUAS 17100011 A 0258 5.092.800,00 ENTIDADES TOTAL R$ 5.092.800,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013326169 e o código CRC CECAB64A.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013326169 e o código CRC CECAB64A.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.219770/2020-89 SEI nº 0013326169
 

@@ -471,7 +471,7 @@ V - intervir nas causas em que houver interesse de in capazes, fiscalizando a at
 
 / /// / // / 1 ou qualidade da parte: de vir requerer a atrecadação de bons de mertos, arsia tindo pessoalmente as diligências;
 
-VIlI-requerer a abertura da sucessão provisória ou defi nitiva do ausente e promover o respectivo proces so até final:
+VIlI-requerer a abertura da sucessão provisória ou definitiva do ausente e promover o respectivo proces so até final:
 
 IX - funcionar em todos os ternos do inventáric ou arro lamento dos bens de ausentes, de habilitação de herdeiros e justificações devidas que neles se fizerem; defen
 
@@ -543,7 +543,7 @@ XVIII-exercer as funções de Curador de Ausentes e Inca ãs pazes na Comarca ou
 
 Art. 39' - São atribuições do Promotor de Justiça como Curador da Provedoria e Resíduos: - oficiar em todos os feitos relativos a testamento e resíduos;
 
-II - funcionar nos processos de subrogação de bens i nalienáveis, nos de extinção de usufruto ou fi deicomisso, e, em geral, nos inventarios em que houver testamento; 11I - pronover a exibição e o registro dos testanentos
+II - funcionar nos processos de subrogação de bens i nalienáveis, nos de extinção de usufruto ou fideicomisso, e, em geral, nos inventarios em que houver testamento; 11I - pronover a exibição e o registro dos testanentos
 
 em juizo e a intimação do testamenteiro para dar- lhe cumprimento;
 
@@ -571,7 +571,7 @@ furdações e respectivas alteregers, verificando se atendem aos requisitos lega
 
 II - aprovar a prestação de cortas dos administradores ou tesoureiros das fundações, requerendo-a judi cialmente, quando não a fizerem;
 
-III - elaborar os estatutos das fundações, se não o fi zer aquele a quem o instituidor cometeu o encargo;
+III - elaborar os estatutos das fundações, se não o fizer aquele a quem o instituidor cometeu o encargo;
 
 IV - fiscalizar o funcionamento das fundações, salva guardando sua estrutura jurídica e estatutária; - fiscalizar a aplicação e utilização dos bens recursos destinados às fundações;
 
@@ -789,7 +789,7 @@ XII- Código de Organização Judiciária do Estado.
 
 **§ 10** - A prova escrita, que será eliminató formula ria, com duração de quatro (04) horas, constará de regula ção de questões sobre o programa, disciplinadas na mentação do concurso.
 
-**§ 29** - Será desde logo eliminado do concurso o candidato que, durante a prova, se comunicar de qualquer forma com pessoas estranhas à comissão examinadora, ou fi zer uso de notas e apontamentos não permitidos no regulamento do concurso. - A prova oral constará de arguição do
+**§ 29** - Será desde logo eliminado do concurso o candidato que, durante a prova, se comunicar de qualquer forma com pessoas estranhas à comissão examinadora, ou fizer uso de notas e apontamentos não permitidos no regulamento do concurso. - A prova oral constará de arguição do
 
 **§ 38** candidato, por tempo não superior a dez (10) minutos para ca da examinador, sobre ponto de cada matéria, sorteado na hora - A prova de tribuna constará de expo
 
@@ -953,7 +953,7 @@ VI - o mais idoso.
 
 **Art. 77** - O merecimento tambén será apurado na entrância ou, em se tratando de fromotor de Justiça Subs tituo, no carço, e, para sua aferição, o Conselho Superior do Ministério Público levará em consideração: - a conduta do membro do Ministério Público na vida pública e particular e o conceito de que goza na Comarca, segundo as observações feitas em correi ções, visitas de inspeção, e informações idôneas, e o mais que conste em seus assentamentos; - a pontualidade e a dedicação no cumprimento das II obrigações funcionais, a atenção às instruções da Procuradoria Geral de Justiça e da Corregedoria Geral, aquilatadas pelos relatórios de suas ati vidades, pelas observações feitas nas correições e visitas de inspeção.
 
-III - eficiência no desempenho das suas funções, verifi cada através das referências dos Procuradores de Justiça em sua inspeção permanente, dos elogios traba insertos dos tribunais, da publicação de autoria e das observações lho forenses de sua feitas em correições e visitas de inspeção;
+III - eficiência no desempenho das suas funções, verificada através das referências dos Procuradores de Justiça em sua inspeção permanente, dos elogios traba insertos dos tribunais, da publicação de autoria e das observações lho forenses de sua feitas em correições e visitas de inspeção;
 
 IV - a contribuição à organização e melhoria dos ser viços judiciários e correlatos da comarca; - o aprimoramento de sua cultura juridica, através de cursos especializados, publicação de livros, te ses, estudos e artigos e obtenção de prêmios lacionados com sua atividade funcional;
 
@@ -1367,7 +1367,7 @@ Art. 163: - Se a autoridade processante rificar que a presença do indiciado pod
 
 Parágrafo Único - Nesse caso, deverão cons tar do termo a ocorrência e os motivos que a determinaram , e as declarações ou depoimentos serão lidos ao indiciado antes de seu interrogatório.
 
-**Art. 164** - Concluída a instrução, o indicia do ou seu defensor terá quinze (15) minutos para alegações fi nais.
+**Art. 164** - Concluída a instrução, o indicia do ou seu defensor terá quinze (15) minutos para alegações finais.
 
 **Art. 165.** - Dos depoimentos e das derler ções ficará resumo por terno nos autos.
 

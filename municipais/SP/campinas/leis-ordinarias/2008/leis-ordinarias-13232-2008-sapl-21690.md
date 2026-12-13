@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/21690"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/21690/21690_texto_integral.pdf"
 sha256_fonte: "4d080b76bd107b1e30117070e3d6c22e026f0f5e13fbac739861bb4852b50968"
-sha256_texto: "8af7074f0b6838e8246a323c61fc024f8a9cffb57262853f2d2262628e7ee8f0"
+sha256_texto: "4ac6f3ba91e3ce073bf37c9a1fffb0c75ed137aef8a8ae0ca01688148112d969"
 baixado_em: "2026-10-22"
 ---
 
@@ -21,7 +21,7 @@ Publicada no Diário Oficial do Município de Campinas em 08/01/2008
 
 LEI Nº 13.232 DE 07 DE JANEIRO DE 2007
 
-Institui a Semana de Tradições Mineiras no Calendário Oﬁcial do Município
+Institui a Semana de Tradições Mineiras no Calendário Oficial do Município
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
@@ -37,7 +37,7 @@ c) VETADO;
 
 d) viabilizar o local para a realização do evento.
 
-**Art. 3º** – Fica o Poder Executivo autorizado a ﬁ rmar convênios com a iniciativa privada para a viabilização do disposto nesta lei.
+**Art. 3º** – Fica o Poder Executivo autorizado a firmar convênios com a iniciativa privada para a viabilização do disposto nesta lei.
 
 **Art. 4º** – As despesas decorrentes da execução desta Lei, correrão por conta das dotações orçamentárias, sendo suplementadas se necessário.
 

@@ -33,7 +33,7 @@ Art. 2? - 0 contribuinte do imposto ê o proprietário do veículo
 
 I - 2,5% (dois e meio por cento) do valor venal fixado para carros de passeio, inclusive de esporte e de com petições;
 
-II - 2% (dois por cento) do valor venal fi xado para os veículos mencionados no inciso anterior, detentores de permissão para transporte público de/ passageiros, veículos utilitã rios ou os movidos a álcool;
+II - 2% (dois por cento) do valor venal fixado para os veículos mencionados no inciso anterior, detentores de permissão para transporte público de/ passageiros, veículos utilitã rios ou os movidos a álcool;
 
 «\*, y .tf° •» »
 

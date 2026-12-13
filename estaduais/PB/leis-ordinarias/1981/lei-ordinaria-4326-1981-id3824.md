@@ -73,7 +73,7 @@ XI - Funções Gratificadas - FG
 
 **Art. 99** - Os Grupos a que se refere. o artigo an terior, englobando cada qual várias atividades, definem-se como:
 
-I - De Direção e Assessoramento Superior o S que tem a seu cargo a direção e o assessoramento superior, a nível administrativo, da Administração do Poder Legisla- tivo, podendo ser regidos pelo critério têcnico e de confi ança, exigido curso de nível superior.
+I - De Direção e Assessoramento Superior o S que tem a seu cargo a direção e o assessoramento superior, a nível administrativo, da Administração do Poder Legisla- tivo, podendo ser regidos pelo critério têcnico e de confiança, exigido curso de nível superior.
 
 II - De Atividade de Apoio Administrativo, que integram funções de direção, incluido comando e assis- tência a nível intermediário, para a execução de programas e projetos estabelecidos pelos escalões superiores.
 

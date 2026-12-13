@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/37296"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37296/37296_texto_integral.pdf"
 sha256_fonte: "1490df8344f02534b9b1e5924666e281d44edd059b0e403587f54c60ff03d8d4"
-sha256_texto: "df7428162dc0f86068c63010d015d4226b1cb3b2681639b9e274fd4317160d68"
+sha256_texto: "e79c0073bd07a214f4256069330ea59dde4aa9564642e5698099221bcecdf7ac"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a Miguel do Carmo, in memoriam, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
-**Art. 2º** Ao representante do homenageado será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao representante do homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

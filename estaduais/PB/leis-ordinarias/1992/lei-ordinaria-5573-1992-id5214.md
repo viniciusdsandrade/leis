@@ -43,7 +43,7 @@ te ll .I C A D O N O D . OFICIAL r )F v·f\_~ ' ~ • -.~ DA4A . .
 
 I - Esc rivã o, Sím bolo PJ-S FJ-1 01, priv ativ o de poss uido res de Bac hare lado em Dir eito , a quem com pete dis tri- buir os serv iços , rev isar os proc esso s, e orga nizá -los para a au- diên cia: dati log rafa r os term os de aud iênc ia de asse ntad a, os man - dado s, cart as e outr os atos proc essu ais; com pare cer com ante cedê n- cia às aud iênc ias e acom panh ar o Juiz nas dili gên cias de seu ofí- cio; exe cuta r as intim açõe s na form a da lei; elab orar , na Com arca da Cap ital , a nota de exp edie nte a ser pub lica da no Diá rio da Jus- tiça e afix ar cóp ia no Car tóri o; zela r pela arre cada ção dos imp os- tos e taxa s nos proc esso s em que func iona r; coo rden ar a guar da dos auto s, livr os e docu men tos a seu carg o; sist ema tiza r, em orde m cro noló gica , os auto s livr os e docu men tos em sua guar da; entr ega r os auto s con clus os a quem de dire ito e resp ons abil izar -se pelo s pra- zos de devo luçã o dos mesm os; con fecc iona r map as do mov imen to fo- rens e, men salm ente ; dar cert idõe s nos lim ites de sua com petê ncia ; con feri r e con sert ar tras lade s de auto s para fins de recu rso; au- tent icar cóp ias de qua isqu er peça s ou de docu men tos do proc esso , a lém de outr as iner ente s a seu carg o em virt ude de disp osiç ão lega l ou enco men dada pela auto rida de sup erio r.
 
-II - Ofi cial de Jus tiça , Sím bolo PJ-S FJ-1 02, priv ativ o de poss uido res de curs o com plet o de 2Q grau , a quem com - pete efet uar cita çõe s, intim açõe s, pris ões , pen hora s, arre stes , se que stro s e dem ais dili gên cias orde nada s pelo Juiz , lavr and o os co~ pete ntes auto s, term os e cert idõe s, na form a da lei; esta r pres en- te às aud iênc ias e exe cuta r as orde ns da auto rida de jud icia l; com - pare cer diar iam ente aos aud itór ios e ao exp edie nte do foro , salv o quan do em dili gên cia; dev olve r ao cart ório os man dado s no praz o fi xado em lei ou pelo juiz ; rea liza r os serv iços de rece bim ento e en treg a dos auto s na resi dên cia do Juiz e mem bros do Min isté rio Pú- blic o; serv ir nas corr eiçÕ es e cum prir as orde ns dita das pelo Cor - rege dor; exe rcer , quan do desi gna do, as funç ões de Com issá rio de Vi gilâ ncia ; soli cita r à auto rida de pol icia l forç a púb lica nec essá ria para efet ivaç ão de dili gên cia; perm anec er no edif ício do aud itór io dura nte o exp edie nte do foro ; apre goa r as part es e faze r a cham ada de teste mun has; faze r preg ões nas aud iênc ias, nas arre mat açõe s e outr os atos jud icia is, assi nan do-o s; afix ar e des afix ar
+II - Oficial de Jus tiça , Sím bolo PJ-S FJ-1 02, priv ativ o de poss uido res de curs o com plet o de 2Q grau , a quem com - pete efet uar cita çõe s, intim açõe s, pris ões , pen hora s, arre stes , se que stro s e dem ais dili gên cias orde nada s pelo Juiz , lavr and o os co~ pete ntes auto s, term os e cert idõe s, na form a da lei; esta r pres en- te às aud iênc ias e exe cuta r as orde ns da auto rida de jud icia l; com - pare cer diar iam ente aos aud itór ios e ao exp edie nte do foro , salv o quan do em dili gên cia; dev olve r ao cart ório os man dado s no praz o fixado em lei ou pelo juiz ; rea liza r os serv iços de rece bim ento e en treg a dos auto s na resi dên cia do Juiz e mem bros do Min isté rio Pú- blic o; serv ir nas corr eiçÕ es e cum prir as orde ns dita das pelo Cor - rege dor; exe rcer , quan do desi gna do, as funç ões de Com issá rio de Vi gilâ ncia ; soli cita r à auto rida de pol icia l forç a púb lica nec essá ria para efet ivaç ão de dili gên cia; perm anec er no edif ício do aud itór io dura nte o exp edie nte do foro ; apre goa r as part es e faze r a cham ada de teste mun has; faze r preg ões nas aud iênc ias, nas arre mat açõe s e outr os atos jud icia is, assi nan do-o s; afix ar e des afix ar
 
 -03-
 
@@ -79,7 +79,7 @@ I - Para a Classe A, aqueles que preenche rem os requisit os para o provime nto 
 
 I - Para a Classe B, os que contem com:
 
-a) curso de aperfeiç oamento em institui ção oficial ou reconhe cida, ministra do pelo Tribuna l de Justiça ou a sua ordem; treiname nto, curso específi co; ou
+a) curso de aperfeiç oamento em institui ção oficial ou reconhe cida, ministra do pelo Tribuna l de Justiça ou a sua ordem; treiname nto, curso específico; ou
 
 b) escolari dade de nível superio r não com- preendid a na exigênc ia para o provime nto inicial do cargo; ou
 
@@ -131,7 +131,7 @@ Parágr afo Onico - Os servido res que tiveram seus cargos transfo rmados ou ext
 
 **Art. 90** - Os cargos referid os no artigo 30 serão distrib uídos pelas diversa s entrãn cias na forma estabe lecida pelo Tribun al de Justiç a.
 
-**Art. 10** - Ficam extinta s as gratifi cações e represe ntaçõe s perceb idas por servido res do Quadro estabe lecido na
+**Art. 10** - Ficam extinta s as gratificações e represe ntaçõe s perceb idas por servido res do Quadro estabe lecido na
 
 Lei no 5.201, de 24 de novemb ro de 1989.
 

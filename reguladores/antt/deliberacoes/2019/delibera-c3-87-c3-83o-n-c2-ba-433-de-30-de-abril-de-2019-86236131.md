@@ -19,7 +19,7 @@ DELIBERAÇÃO Nº 433, DE 30 DE ABRIL DE 2019
 
 A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, fundamentada no Voto DWE - 133, de 25 de abril de 2019, e no que consta do Processo nº 50500.050011/2014-81, delibera:
 
-**Art. 1º** Prorrogar por 5 (cinco) anos, a partir de 8 de maio de 2019, o prazo de vigência do Convênio de Delegação nº 001/2014, ﬁrmado entre a Agência Nacional de Transportes Terrestres - ANTT e o Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio.
+**Art. 1º** Prorrogar por 5 (cinco) anos, a partir de 8 de maio de 2019, o prazo de vigência do Convênio de Delegação nº 001/2014, firmado entre a Agência Nacional de Transportes Terrestres - ANTT e o Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio.
 
 **Art. 2º** Esta Deliberação entra em vigor na data de sua publicação.
 

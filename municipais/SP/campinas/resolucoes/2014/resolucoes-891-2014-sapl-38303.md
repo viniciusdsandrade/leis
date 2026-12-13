@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/38303"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38303/38303_texto_integral.pdf"
 sha256_fonte: "becce54465f8111dbbdc9d9eab08e8688ae9239d0ae2039d2a26d372e52e61c6"
-sha256_texto: "b4ffd7ff7ccc6433d979aa4e59da6a6059b305b3c9c8c8aab36e894f90fe8e4c"
+sha256_texto: "5bf00648d4e3a28b2178691f8f3c5fed92f51154d7d751e751968e3f3bfcca8d"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ XXXIII - Diploma Noel Rosa.”
 
 **Art.2º** Fica acrescido o art. 15S na Resolução 717, de 16 de dezembro de 1999, com a seguinte redação: “Art. 15S - O Diploma Noel Rosa será outorgado a sambistas, grupos de samba ou agremiações que tenham se destacado na divulgação, promoção, difusão e fortalecimento do samba, por manter vivas as raízes e as tradições dessa genuína manifestação da cultura brasileira na cidade de Campinas.
 
-**§1º** - O Diploma Noel Rosa será entregue aos agraciados (as) em Reunião Solene, especialmente convocada para este fi m, preferencialmente na semana do Dia Nacional do Samba, comemorado sempre no dia 2 de dezembro.
+**§1º** - O Diploma Noel Rosa será entregue aos agraciados (as) em Reunião Solene, especialmente convocada para este fim, preferencialmente na semana do Dia Nacional do Samba, comemorado sempre no dia 2 de dezembro.
 
 **§2º** - A indicação de pessoas, grupos de samba ou agremiações para o recebimento do Diploma de Mérito Noel Rosa será feita por vereador ou vereadores.
 

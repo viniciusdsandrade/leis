@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37088"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37088/37088_texto_integral.pdf"
 sha256_fonte: "75c88bbde7e3fb144c737da08a752f31adecbef577dcf5b56c2d0c47206ccd24"
-sha256_texto: "528a279407ffb8c8f5bb1791cef28cb7d8b1b530e046f8bda5b86d088243749a"
+sha256_texto: "5bd6b73f906b3b28bc30195a37527a3bba0c3728c490111837ba47e54ad91b46"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedida Medalha "Exemplo Digno" a Fábio Pedron e Raphael dos Santos Daher, pelos relevantes serviços prestados a Campinas no campo da segurança pública.
 
-**Art. 2º** Aos homenageados serão entregues medalhas conforme especiﬁcações do artigo 16, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Aos homenageados serão entregues medalhas conforme especificações do artigo 16, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

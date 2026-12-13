@@ -89,11 +89,11 @@ Fonte Código Especificação Despesa de Valor Recurso
 
 FUNDO ESTADUAL DE 4.693.237,55 ASSISTÊNCIA SOCIAL - FEAS DESENVOLVER AÇÕES SOCIAIS 23.012.08.244.2114.1457 REFERENTES À CALAMIDADE 3341 0100 4.693.237,55 PÚBLICA CAUSADA PELO CORONAVÍRUS (COVID-19) TOTAL R$ 4.693.237,55
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015022065 e o código CRC 209FD9EA.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015022065 e o código CRC 209FD9EA.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824440&infra\_s… 3/4
 

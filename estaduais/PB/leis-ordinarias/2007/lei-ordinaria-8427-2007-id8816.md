@@ -593,7 +593,7 @@ I fim , Núcleo de Análise I ~Curso de pós- e Controle da ' ,., graduação de
 
 Arrecadação I no nünimo, em área- AFMT fim Núcleo de I Curso de pós- Controle e I graduação de 360 h, AFTEe I Chefe 3 Cobrança do no mínimo, em área- AFMT
 
-Crédito Tributário fim Operacional de Curso de pós- Informações !I graduação de 3 60 h, Econômico- I Gerente 5 no mínimo, em área- AFTE Fiscais I fi m I N úcleo de Curso de pós- Manutenção graduação de 360 h, AFTEe Chefe 3 Cadastral I no mínimo, em área- AFMT l fim - \)L
+Crédito Tributário fim Operacional de Curso de pós- Informações !I graduação de 3 60 h, Econômico- I Gerente 5 no mínimo, em área- AFTE Fiscais I fim I N úcleo de Curso de pós- Manutenção graduação de 360 h, AFTEe Chefe 3 Cadastral I no mínimo, em área- AFMT l fim - \)L
 
 Unida de
 
@@ -605,13 +605,13 @@ Gerente 5 quatquer função nos AFTE Orientação Tributária órgãos julgadore
 
 Cargo Tempo Cargo Unidade Exigências Curso de pós- graduação de 360 h, no mínimo, em área- Operacional de fim e ter exercido Relacionamento AFTE Gerente 5 qualquer função nos com Contribuintes órgãos julgadores ou -Plantão Fiscal nas assessonas técnicas e jurídicas da SER
 
-Curso de pós- graduação de 360 h, no mínimo, em área- fim, ter exercido Gerente 5 qualquer função nos AFTE órgãos julgadores ou nas assessonas técnica e jurídica da SER Curso de pós- Executiva de graduação de 360 h, Julgamento de no mínimo, em área- · Processos Fiscais fu.-n e concluído Julgador estágio mínimo de 6 5 AFTE Fiscal meses na Gejup, através de prova seletiva ou ter sido Auditor ou Conselheiro Curso de pós- graduação de 360 h, Auditor 5 AFTE no mínimo, em área- fi m
+Curso de pós- graduação de 360 h, no mínimo, em área- fim, ter exercido Gerente 5 qualquer função nos AFTE órgãos julgadores ou nas assessonas técnica e jurídica da SER Curso de pós- Executiva de graduação de 360 h, Julgamento de no mínimo, em área- · Processos Fiscais fu.-n e concluído Julgador estágio mínimo de 6 5 AFTE Fiscal meses na Gejup, através de prova seletiva ou ter sido Auditor ou Conselheiro Curso de pós- graduação de 360 h, Auditor 5 AFTE no mínimo, em área- fim
 
 C argo Tempo Cargo Unidade Exigências \ (função) (an os) l I Curso de pós- I graduação de 360 h, no mínimo, em área- Presidente 5 AFTE fim e ter exercido o I I mandato de Conselheiro Conselho de Curso de pós- ··Recursos Fiscais graduação de 360 h, no mínimo, em área- Conselheiros 5 fim, ter sido Auditor AFTE ou Julgador por três anos ou ter sido ,., .. . . Conselheiro .'-. . ..,.,::·: (; .~ .....,; . :·"::";! "~'""~:· ':": ~:· ~ ~·;::·' r"!~~~ '~- • .!. •' ' .: . . ;j
 
 Curso de pós- graduação de 360 h, Gerência Regional Gerente 5 AFTE no mínimo, em área- fim Sub-gerência Curso de pós- Regional de graduação de 360 h, AFTEe \_F iscalização de Mercadorias em Subgerente
 
-l no mínimo, em área- AFMT Trânsito I I 'I fi m
+l no mínimo, em área- AFMT Trânsito I I 'I fim
 
 II Curso de pós- Sub-gerência graduação de 360 h, Regional de no mínimo, em área- Subgerente 5 AFTE Fiscalização de fim e estar Estabelecimentos exercendo a função de estabelecimento i Curso de pós- Sub-gerência da I graduação de 360 h, AFTEe Recebedoria de Subgerente 5 no mínimo~ em área- AFMT Rendas I fim -- \8
 

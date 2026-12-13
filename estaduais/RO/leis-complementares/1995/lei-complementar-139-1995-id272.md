@@ -37,7 +37,7 @@ Oficiar 1º 3353d0 dia 20109195 Diário Pubicado. no
 
 02.
 
-$ 20 - Aos beneficiados pela gratifi cação de que trata este artigo é vedada a acumulação com a gratificação a que se refere o artigo 38, da Lei Complemen tar nº 67, de 09 de dezembro de 1992, face a sua incorpora ção.
+$ 20 - Aos beneficiados pela gratificação de que trata este artigo é vedada a acumulação com a gratificação a que se refere o artigo 38, da Lei Complemen tar nº 67, de 09 de dezembro de 1992, face a sua incorpora ção.
 
 **Art. 22** - Fica revogado o art. 99 da
 

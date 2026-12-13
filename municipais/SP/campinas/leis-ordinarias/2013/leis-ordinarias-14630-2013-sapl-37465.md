@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; O magistrado Afonso Far
 fonte: "https://sapl.campinas.sp.leg.br/norma/37465"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37465/37465_texto_integral.pdf"
 sha256_fonte: "2be3a8a439eccbbcfd8308fa1acafbbdefb8cf6d74794362b4aa27e86ad4e037"
-sha256_texto: "9568a7aa7a1d421c0cefbbc8bc570fa9b66fb828050d304cc0cb6963f912cf74"
+sha256_texto: "2c91bf79793ed2beb98849a9f2d1ca39d330d176d0cdf5d0a6cfbcfbaee5b363"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,15 +29,15 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** - O valor do auxílio-refeição para os servidores da ativa com jornada de trabalho igual ou superior a 20 (vinte) horas semanais será reajustado para R$590,00 (quinhentos e noventa reais).
 
-**Art. 3º** - Fica concedido o auxílio nutricional de R$80,00 (oitenta reais) aos servidores aposentados e aos pensionistas com proventos e pensões não superiores a duas vezes o piso dos servidores municipais, correspondente ao menor vencimento padrão ﬁxado no quadro geral de cargos, do anexo I - A - Quadro Geral da Lei Municipal 12.985, de 28 de junho de 2007.
+**Art. 3º** - Fica concedido o auxílio nutricional de R$80,00 (oitenta reais) aos servidores aposentados e aos pensionistas com proventos e pensões não superiores a duas vezes o piso dos servidores municipais, correspondente ao menor vencimento padrão fixado no quadro geral de cargos, do anexo I - A - Quadro Geral da Lei Municipal 12.985, de 28 de junho de 2007.
 
-**§ 1º** - O valor previsto do auxílio nutricional será rateado na hipótese de haver mais de um beneﬁciário pensionista de um mesmo servidor aposentado, desde que a somatória dos proventos não seja superior ao piso estabelecido no caput deste artigo.
+**§ 1º** - O valor previsto do auxílio nutricional será rateado na hipótese de haver mais de um beneficiário pensionista de um mesmo servidor aposentado, desde que a somatória dos proventos não seja superior ao piso estabelecido no caput deste artigo.
 
 **§ 2º** - Também farão jus a esse benefício os empregados públicos aposentados pelo Sistema Geral de Previdência e Complementados por esta municipalidade, bem como os pensionistas complementados, nos termos da Lei Municipal nº 5.677, de 24 de abril de 1986 e também da Lei Municipal nº 5.767, de 16 de janeiro de 1987, desde que a somatória dos proventos não seja superior ao piso estabelecido no caput deste artigo.
 
-**Art. 4º** - Fica concedido o auxílio-funeral correspondente à restituição de até R$3.000,00 (três mil reais) para um dos beneﬁciários, em caso de falecimento do servidor ativo e inativo.
+**Art. 4º** - Fica concedido o auxílio-funeral correspondente à restituição de até R$3.000,00 (três mil reais) para um dos beneficiários, em caso de falecimento do servidor ativo e inativo.
 
-**§ 1º** - São considerados beneﬁciários do auxílio-funeral:
+**§ 1º** - São considerados beneficiários do auxílio-funeral:
 
 I - o cônjuge;
 
@@ -49,13 +49,13 @@ IV - os ascendentes; e
 
 V - os colaterais;
 
-**§ 2º** - O valor de auxílio-funeral será restituído mediante requerimento do próprio beneﬁ ciário à Administração Pública quando se tratar de servidor ativo e ao CAMPREV quando servidor inativo, no qual será juntado o recibo das despesas realizadas e o atestado de óbito.
+**§ 2º** - O valor de auxílio-funeral será restituído mediante requerimento do próprio beneficiário à Administração Pública quando se tratar de servidor ativo e ao CAMPREV quando servidor inativo, no qual será juntado o recibo das despesas realizadas e o atestado de óbito.
 
-**§ 3º** - O beneﬁciário que receber o valor do auxílio-funeral ﬁ cará responsável perante quaisquer pessoas por eventuais direitos que estas possam pretender a mesmo título.
+**§ 3º** - O beneficiário que receber o valor do auxílio-funeral ficará responsável perante quaisquer pessoas por eventuais direitos que estas possam pretender a mesmo título.
 
 **Art. 5º** - Os dias não trabalhados pelos servidores, em consequência da greve, deverão ser compensados no prazo de 90 (noventa) dias, contados da publicação desta Lei.
 
-**Parágrafo único** - A não compensação acarretará o desconto salarial correspondente, sendo considerada como falta injustiﬁcada com todas as implicações dela decorrentes.
+**Parágrafo único** - A não compensação acarretará o desconto salarial correspondente, sendo considerada como falta injustificada com todas as implicações dela decorrentes.
 
 **Art. 6º** - Ficam as autarquias e fundações públicas autorizadas a aplicar aos seus servidores, mediando ato próprio, as disposições contidas nesta Lei.
 

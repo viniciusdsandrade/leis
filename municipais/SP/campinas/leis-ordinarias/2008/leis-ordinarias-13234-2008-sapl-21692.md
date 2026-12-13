@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ZE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/21692"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/21692/21692_texto_integral.pdf"
 sha256_fonte: "4022df4bc20e41f69c61647c43f750f84921cb3a29a03ef342d59125d3abe2c1"
-sha256_texto: "1e70d5700c7257934d21b6141fb11fcea76473f4d4abd84c0e44d19d3a29efd4"
+sha256_texto: "1d086eb1131551e2b4177909d1c210d8b2f9984fda972e424d7f1f40514d38dd"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 13.234 DE 07 DE JANEIRO DE 2008 Dispõe sobre a Divulgação da Assistê
 
 A Câmara Municipal aprovou, e eu Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os hospitais localizados no Município ﬁcam obrigados a divulgar, através de placas ou cartazes aﬁxados em locais de ampla visibilidade, preferencialmente nas portarias, o direito à prestação de assistência religiosa previsto na Lei Estadual n. 10.066, de 21 de julho de 1988 e Lei Municipal n. 11.209, de 29 de abril de 2002, informando à população sobre a autorização de livre acesso aos ministros de cultos religiosos, desde que apresentem as credenciais especíﬁcas para o desempenho de suas atribuições, mesmo que fora dos horários normais de visitas, em caso de unção dos enfermos e/ou em situações urgentes.
+**Art. 1º** Os hospitais localizados no Município ficam obrigados a divulgar, através de placas ou cartazes afixados em locais de ampla visibilidade, preferencialmente nas portarias, o direito à prestação de assistência religiosa previsto na Lei Estadual n. 10.066, de 21 de julho de 1988 e Lei Municipal n. 11.209, de 29 de abril de 2002, informando à população sobre a autorização de livre acesso aos ministros de cultos religiosos, desde que apresentem as credenciais específicas para o desempenho de suas atribuições, mesmo que fora dos horários normais de visitas, em caso de unção dos enfermos e/ou em situações urgentes.
 
 **Art. 2º** O não cumprimento desta Lei acarretará ao infrator:
 
@@ -33,7 +33,7 @@ II - Multa de 100 (cem) UFIC’s.
 
 **Parágrafo único** Na reincidência o dobro da multa imposta.
 
-**Art. 3º** O Poder Executivo, através de seu órgão competente, ﬁscalizará o cumprimento do disposto nesta Lei.
+**Art. 3º** O Poder Executivo, através de seu órgão competente, fiscalizará o cumprimento do disposto nesta Lei.
 
 **Art. 4º** O Poder Executivo regulamentará esta Lei, no que couber, no prazo de 60 (sessenta) dias, a partir da publicação.
 

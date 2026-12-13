@@ -128,7 +128,7 @@ III - não se aplica a crédito tributário:
 
 IV - não implica restituição ou compensação de importâncias já recolhidas.
 
-**§ 2º** É passível, também, do parcelamento de que trata o presente convênio o saldo remanescente de débito ﬁscal já parcelado ou que tenha sido objeto de reparcelamento, até a data anterior à vigência do presente convênio, desde que os respectivos créditos tributários tenham sido constituídos até as datas previstas no inciso II do § 1º.
+**§ 2º** É passível, também, do parcelamento de que trata o presente convênio o saldo remanescente de débito fiscal já parcelado ou que tenha sido objeto de reparcelamento, até a data anterior à vigência do presente convênio, desde que os respectivos créditos tributários tenham sido constituídos até as datas previstas no inciso II do § 1º.
 
 **Cláusula segunda** A redução do crédito tributário prevista cláusula primeira deve corresponder aos seguintes percentuais:
 

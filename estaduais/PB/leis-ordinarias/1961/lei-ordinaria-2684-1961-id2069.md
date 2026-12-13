@@ -51,7 +51,7 @@ res ------
 
 - 3 -
 
-**Art. 62** - A gratificação compreende uma parte fi xa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
+**Art. 62** - A gratificação compreende uma parte fixa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
 
 a) até Cr$ 100.000.000,00 0,0004ł 300,0oł
 

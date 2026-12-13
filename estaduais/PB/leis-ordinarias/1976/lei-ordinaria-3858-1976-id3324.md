@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Os soldos dos militares, ativos e refor mados, são fixados conforme o Anexo II.
 
-**Art. 4°** - Os valores dos vencimentos e da gratifi cação de representação dos cargos de provimento em comissão do Serviço Civil da Administração Direta do Poder Executivo são os constantes do Anexo III.
+**Art. 4°** - Os valores dos vencimentos e da gratificação de representação dos cargos de provimento em comissão do Serviço Civil da Administração Direta do Poder Executivo são os constantes do Anexo III.
 
 **Art. 5°** - São majorados em 50% (cinquenta por cen to) os valores dos vencimentos e da gratificação de representa- ção dos cargos em comissão da Secretaria do Tribunal de Contas e da Procuradoria Geral do Estado.
 

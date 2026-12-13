@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37076"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37076/37076_texto_integral.pdf"
 sha256_fonte: "2d84f686fa2e35b7b6c537896cd2b273a3496f1b0606a591ba43a3d1dc0cf3ee"
-sha256_texto: "6e3163b80fe710d0dede60204561ed5f5c5c8525ce65f3ae01d767edb3ec480c"
+sha256_texto: "958b6d1d4ad1b74ce57122caa9e10b65e8c634c22c3cd60401729c62a5b7a769"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 4º** Para ter direito ao benefício de que trata a presente Lei, o interessado deverá comprovar sua condição através da apresentação de laudo médico ou declaração de médico responsável devidamente inscrito no Conselho Regional de Medicina.
 
-**Art. 5º** Os restaurantes e similares ﬁcam obrigados a ﬁxar cartaz ou placa com ampla divulgação dos direitos estabelecidos nesta Lei nos seguintes dizeres:
+**Art. 5º** Os restaurantes e similares ficam obrigados a fixar cartaz ou placa com ampla divulgação dos direitos estabelecidos nesta Lei nos seguintes dizeres:
 
 Lei Municipal nº 14.524/12 “ESTE ESTABELECIMENTO CONCEDE DESCONTOS E/OU MEIA PORÇÃO PARA AS PESSOAS QUE REALIZARAM CIRURGIA BARIÁTRICA OU QUALQUER OUTRA GASTROPLASTIA”
 

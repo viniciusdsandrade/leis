@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARTUR
 fonte: "https://sapl.campinas.sp.leg.br/norma/36780"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36780/36780_texto_integral.pdf"
 sha256_fonte: "d0038cf64d31f5e05f34a86ec945613d1593cb881653ee323b4cf3f9f06bd033"
-sha256_texto: "6b82c3a077c0bd8647cfb6a33faef592d73b6734bf2cf153e4ed52d4882b01a8"
+sha256_texto: "82c1a84e36e98ab8c8fd710e84995d7651e306ab0be242f50b38631f326bbce0"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ V - inclusão de projetos em pauta desde que estiverem tramitando há mais de 90
 
 VI - comissões de representação;
 
-VII - informações ofi ciais ao Prefeito em nome da Câmara. ..................................
+VII - informações oficiais ao Prefeito em nome da Câmara. ..................................
 
 **Art. 135** - Será escrito, dependerá de deliberação do Plenário mas não sofrerá discussão o requerimento protocolado que solicite:
 

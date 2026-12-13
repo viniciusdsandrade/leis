@@ -51,7 +51,7 @@ Senhor Rafael Tajra Fonteles,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo de que, acolhendo proposição do Deputado João Mádison, o Plenário da Assembleia Legislativa do Estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, no disposto no art. 27, inciso V, “g”, e em observância ao previsto no art. 19, inciso VI, “j”, do Regimento Interno desta Casa Legislativa, decidiu conceder ao nobre Governador do Estado do Piauí a Medalha do Mérito Legislativo, materializada através do Decreto Legislativo nº 825, de 02 de abril de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

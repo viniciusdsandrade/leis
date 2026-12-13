@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/38976"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38976/38976_texto_integral.pdf"
 sha256_fonte: "6b79802f4622276c192dd7da2775dfdfe86426ff7b4b3796cfd260c573e0f8bc"
-sha256_texto: "b7992f5afc899bb339e3c95306e7538219d83a7cbf33e3cbb2681b47871a8d60"
+sha256_texto: "597a6229e02fd6d7464404f6b26c9cf9b883ef6e4392d2c6101f80f3c2349c58"
 baixado_em: "2026-10-21"
 ---
 
@@ -43,7 +43,7 @@ IV - parte da passagem de pedestres entre os lotes 30 e 31 da quadra S do loteam
 
 **Art. 4º** - O produto da venda das áreas objeto da presente Lei Complementar será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal n° 4.851, de 15 de dezembro de 1978.
 
-**Art. 5º** - As despesas decorrentes da venda autorizada por esta Lei Complementar fi carão a cargo do(s) adquirente(s).
+**Art. 5º** - As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do(s) adquirente(s).
 
 **Art. 6º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

@@ -51,7 +51,7 @@ b) . . . . . . . . . . . . ... . ... . . . . .. . .... . . . . . . . . . . .. . 
 
 II - .•••••••••.•....••• ••••••••••....• . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .. . .. .. . . . . . . .. . . . . .. ... . .
 
-**Art. 29** - O anexo I previsto no parágrafo único, do artigo 2Q da Lei nQ 5.360, de 17 de janeiro de 1991, fi ca substituído pelo anexo a esta Lei.
+**Art. 29** - O anexo I previsto no parágrafo único, do artigo 2Q da Lei nQ 5.360, de 17 de janeiro de 1991, fica substituído pelo anexo a esta Lei.
 
 **Art. 39** - Ficam transformados em cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, TAF-502.2,do Grupo Tributação, Arrecadação e Fiscalização, TAF-500, os cargos referidos no Anexo II, desta Lei.
 

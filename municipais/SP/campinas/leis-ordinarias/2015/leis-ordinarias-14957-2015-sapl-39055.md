@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/39055"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39055/39055_texto_integral.pdf"
 sha256_fonte: "7027a1bb2925c9bc79abd901f1c1f812515312d040314b6673f0bd41e593f164"
-sha256_texto: "02ac2545675cac9c66493c809391aebd6d51f7cdce4cf29a6c7a79f443253df2"
+sha256_texto: "b50aaa5bc67d7ca158bc072e05b5a4cb16c2f0e92e0b471891dde1f53590151c"
 baixado_em: "2026-10-21"
 ---
 
@@ -41,7 +41,7 @@ V - VETADO
 
 VI -VETADO
 
-**Art. 3º** - O evento integrará o calendário ofi cial dos eventos do município.
+**Art. 3º** - O evento integrará o calendário oficial dos eventos do município.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 

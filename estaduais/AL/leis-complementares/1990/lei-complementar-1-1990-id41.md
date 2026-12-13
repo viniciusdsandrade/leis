@@ -77,7 +77,7 @@ III - Por representação popular, assinada por 100 (cem) elei tores domiciliado
 
 **Art. 7º** - Visando eliminar a repetição de topônimos de Ci- dades, Vilas ou Distritos incorporados, ficam estabelecidas as se- guintes regras:
 
-I - Quando 02 (duas) ou mais localidades tiverem a mesma ' denominação, promover-se-á a alteração do topônimo, fi cando a denominação original com a de mais elevada ca- tegoria Administrativa ou Judiciária, na seguinte or - dem de precedência: Capital, Sede de Comarca, Sede de Município e Sede de Distrito;
+I - Quando 02 (duas) ou mais localidades tiverem a mesma ' denominação, promover-se-á a alteração do topônimo, ficando a denominação original com a de mais elevada ca- tegoria Administrativa ou Judiciária, na seguinte or - dem de precedência: Capital, Sede de Comarca, Sede de Município e Sede de Distrito;
 
 II - Após a aplicação do disposto no inciso I, ainda houver mais de uma localidade com o mesmo nome, este prevale- cerá para a que o possuir há mais tempo. que
 

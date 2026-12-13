@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA, fa ço saber que a Assembléia Legis1ativa d
 
 Art. 1Q - Fica instituída a Gratifica çao de Produtividade de Regência de Sala de Aula, devida aos ocu pantes do Grupo Ocupaciona1 - Magistério, no exercício das ativi dades de regência de sala de aula.
 
-Art. 2Q - Farão jus, ainda, à gratifi caçao instituída no artigo anterior, os ocupantes de cargo efeti vo no Grupo Ocupaciona1 - Magistério que exerçam atividades do car go de Especialista em Administração Escolar, Especialista em Ori entação Escolar, Especialista em Supervisão Escolar, Especialista em Inspeção Escolar e Especialista em Planejamento Educacional.
+Art. 2Q - Farão jus, ainda, à gratificaçao instituída no artigo anterior, os ocupantes de cargo efeti vo no Grupo Ocupaciona1 - Magistério que exerçam atividades do car go de Especialista em Administração Escolar, Especialista em Ori entação Escolar, Especialista em Supervisão Escolar, Especialista em Inspeção Escolar e Especialista em Planejamento Educacional.
 
 § lQ - V E T A D O.
 
@@ -83,7 +83,7 @@ V - V E T A D O.
 
 **Art. 10** - As despesas. decorrentes 4a execuçao da presenta Lei Complementar correrão por conta das dota çôes orçamentárias próprias do Estado.
 
-**Art. 11** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos fi nanceiros a 10 de maio de 1995.
+**Art. 11** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 10 de maio de 1995.
 
 **Art. 12** - Revogam-se as disposições em contrário.
 

@@ -7286,7 +7286,7 @@ APÊNDICE I – LEI ORGÂNICA TCU
 
 Presidência da República
 Casa Civil
-Subcheﬁa para Assuntos Jurídicos
+Subchefia para Assuntos Jurídicos
 
 LEI Nº 8.443, DE 16 DE JULHO DE 1992.
 

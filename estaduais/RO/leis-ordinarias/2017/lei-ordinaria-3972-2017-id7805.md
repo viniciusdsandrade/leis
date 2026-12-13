@@ -339,7 +339,7 @@ I - por descumprimento de quaisquer cláusulas do Termo de Compromisso e Respons
 
 II - por descumprimento no que diz respeito às atribuições e responsabilidades previstas no capítulo IV, desta Lei;
 
-III - em caso de se tornar impossibilitado, por motivos legais, de exercer a gestão dos recursos fi nanceiros encaminhados às escolas;
+III - em caso de se tornar impossibilitado, por motivos legais, de exercer a gestão dos recursos financeiros encaminhados às escolas;
 
 IV - em caso de, no exercício do cargo ou da função, ter cometido atos que comprometam o funcio namento regular da Escola;
 

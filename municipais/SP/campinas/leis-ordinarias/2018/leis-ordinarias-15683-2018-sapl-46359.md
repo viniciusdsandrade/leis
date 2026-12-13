@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/46359"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46359/46359_texto_integral.pdf"
 sha256_fonte: "2cbd33032ea7be14b41afa9816ef33de39dc720f462e8ffaa4e3cac9b32adf5f"
-sha256_texto: "f416253774010d0ef43f7563a671071e1a5b3fa15bd98b03c78a4f0880a21e19"
+sha256_texto: "5ba5de4bf2e0fad4c6a544683eb757bfbb9806294271ab90606e44f7e7140845"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Denomina Praça Doutor Max Almeida Franco o remanescente do Sistema de Lazer 02 
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica denominado Praça Doutor Max Almeida Franco o remanescente do Sistema de Lazer 02 (Quarteirão 8625, Código Cartográfi co 3263.1170.0313, com área de 16.289,29m2) do loteamento Parque Alto do Taquaral, situado entre a Avenida Milton Christini (parte da Avenida 01), a Rua Prof.a Maria Therezinha Pires Monacci (Rua 09) e a Rua Manoel Pereira Barbosa (Rua 28), no mesmo loteamento.
+**Art. 1º** Fica denominado Praça Doutor Max Almeida Franco o remanescente do Sistema de Lazer 02 (Quarteirão 8625, Código Cartográfico 3263.1170.0313, com área de 16.289,29m2) do loteamento Parque Alto do Taquaral, situado entre a Avenida Milton Christini (parte da Avenida 01), a Rua Prof.a Maria Therezinha Pires Monacci (Rua 09) e a Rua Manoel Pereira Barbosa (Rua 28), no mesmo loteamento.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -43,7 +43,7 @@ III - no caso de invalid ez perman ente parci- al, a import ância segurad a ser
 
 IV - os segurad os serão dispen sados de exame médico e de prazo de carênc ia.
 
-**Art. 50** - Serão benefi ciários do seguro as pessoa s indicad as como tais na forma do Estatu to dos Servid ores Pú- blicos Civis do Estado da Paraíb a.
+**Art. 50** - Serão beneficiários do seguro as pessoa s indicad as como tais na forma do Estatu to dos Servid ores Pú- blicos Civis do Estado da Paraíb a.
 
 **Art. 60** - Esta Lei será regulam entada pelo Chefe do Poder Execut ivo no prazo de quinze (15) dias da sua publi- cação.
 

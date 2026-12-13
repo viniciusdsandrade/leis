@@ -359,7 +359,7 @@ III - a SGFT vinculará e inserirá as informações da Ordem Bancária às list
 
 IV - a SGFT acompanhará o retorno da confirmação do pagamento pela CAIXA, que deverá ser efetuado pelos mesmos canais dos demais pagamentos e disponibilizado no Sistema de Gestão do Auxílio Emergencial no Módulo Decisão Judicial.
 
-**§ 1º** O ﬂuxo descrito nos incisos II a IV do caput não se aplica ao pagamento de ações judiciais relativas a famílias beneficiárias do PBF.
+**§ 1º** O fluxo descrito nos incisos II a IV do caput não se aplica ao pagamento de ações judiciais relativas a famílias beneficiárias do PBF.
 
 **§ 2º** Para os casos referidos no § 1º, as informações constantes do Sistema de Gestão do Auxílio Emergencial no Módulo Decisão Judicial serão incluídas nos processos ordinários de geração das folhas do auxílio para o público do PBF.
 
@@ -381,11 +381,11 @@ III - a SGFT vinculará e inserirá as informações da Ordem Bancária às list
 
 IV - a SGFT acompanhará o retorno da confirmação do pagamento pela CAIXA, que deverá ser efetuado pelos mesmos canais dos demais pagamentos e disponibilizado no Sistema de Gestão do Auxílio Emergencial no Módulo Contestação Extrajudicial.
 
-**§ 1º** O ﬂuxo descrito nos incisos II a IV do caput não se aplica ao pagamento de contestações extrajudiciais relativas a famílias beneficiárias do PBF.
+**§ 1º** O fluxo descrito nos incisos II a IV do caput não se aplica ao pagamento de contestações extrajudiciais relativas a famílias beneficiárias do PBF.
 
 **§ 2º** Para os casos referidos no § 1º, as informações constantes do Sistema de Gestão do Auxílio Emergencial no Módulo Contestação Extrajudicial serão incluídas nos processos ordinários de geração das folhas dos auxílios para o público do PBF.
 
-**Art. 17.** A cobrança e a restituição de valores indevidamente pagos observarão ﬂuxo a ser detalhado em ato do Ministério da Cidadania.
+**Art. 17.** A cobrança e a restituição de valores indevidamente pagos observarão fluxo a ser detalhado em ato do Ministério da Cidadania.
 
 **Art. 18.** As respostas aos requerimentos de informação apresentados com base na Lei nº 12.527, 18 de novembro de 2011, não dirimidas segundo FAQs e demais scripts disponibilizados nos canais institucionais, podem ser submetidos ao Comitê Gestor do Auxílio.
 

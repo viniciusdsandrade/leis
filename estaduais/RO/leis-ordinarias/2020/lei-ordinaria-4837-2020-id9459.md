@@ -53,9 +53,9 @@ ASSEGURAR A REMUNERAÇÃO DE 18.011.18.122.1015.2234 3190 0258 7.924.000,00 PESS
 
 TOTAL R$ 8.500.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:35, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:35, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013108183 e o código CRC 0E636D4B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013108183 e o código CRC 0E636D4B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.211477/2020-73 SEI nº 0013108183
 

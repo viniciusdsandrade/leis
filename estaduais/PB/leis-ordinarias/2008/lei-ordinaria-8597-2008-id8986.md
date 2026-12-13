@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.597, de 30 de junho de 2008
 
-Certifi co, para os dev;cioF fln::; r,~\_,,\_ ::~lc•
+Certifico, para os dev;cioF fln::; r,~\_,,\_ ::~lc•
 
 •
 

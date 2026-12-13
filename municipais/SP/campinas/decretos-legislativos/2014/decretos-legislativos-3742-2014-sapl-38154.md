@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38154"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38154/38154_texto_integral.pdf"
 sha256_fonte: "017351d0617e7ad78c8fa770589856606bd32ab3107ade1008d820930706a488"
-sha256_texto: "6df2410432e1421284c9add4ac7c55bdc1087eb6266f48588048e79b5218901d"
+sha256_texto: "546cfd784293b154208662bfdb913c98dcd9f2f1f6286028b4cdc9f75adb6a80"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma 'Ana Nery' a Eliane Maia, pelos relevantes serviços prestados a Campinas, especialmente na área da saúde.
 
-**Art. 2º** - À homenageada será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - À homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

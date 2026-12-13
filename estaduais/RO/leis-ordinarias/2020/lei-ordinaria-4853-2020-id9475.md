@@ -37,13 +37,13 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso AGÊNCIA DE REGULAÇÃO DE SERVIÇOS PÚBLICOS 544.962,53 DELEGADOS DO ESTADO DE RONDÔNIA - AGERO FISCALIZAÇÃO DAS 11.026.04.122.2012.2846 3390 0640 544.962,53 AUTARQUIAS TOTAL R$ 544.962,53
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14950696&in… 1/2
 
 seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013352175 e o código CRC 0464277D.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013352175 e o código CRC 0464277D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.291179/2020-59 SEI nº 0013352175
 

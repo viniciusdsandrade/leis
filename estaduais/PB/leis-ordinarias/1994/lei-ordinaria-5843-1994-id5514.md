@@ -99,7 +99,7 @@ III - Apree nsão ou inuti lizaç ão das maté- rias- prim as, produ tos, sub-p
 
 IV - Su sp en sã o da s at iv id ad es do s es ta be le - ci m en to s, se ca us ar em ri sc o ou am ea de na tu re za hi gi ên ça ic o- sa ni tá ri a ou ca so de em ba ra ço da no aç ão fi sc al iz ad o- ra ~
 
-V - In te rd iç ão to ta l ou pa rc ia l do es ta be - le ci m en to , qu an do a in fr aç ão co ns is na fa ls if ic aç ão ou ti r ad ul te ra çã o de pr o- du to s, ou se ve ri fi ca r a in ex is tê nc ia de co nd iç õe s hi gi ên ic o- sa ni tá ri as ad e- qu ad as .
+V - In te rd iç ão to ta l ou pa rc ia l do es ta be - le ci m en to , qu an do a in fr aç ão co ns is na fa ls if ic aç ão ou ti r ad ul te ra çã o de pr o- du to s, ou se ve ri fica r a in ex is tê nc ia de co nd iç õe s hi gi ên ic o- sa ni tá ri as ad e- qu ad as .
 
 § lO - As m ul ta má xi mo de ci nq ue nt s po de rã o se r el ev a ve ze s, qu an do o ad as at é to r fa ça pr ev er qu vo lu m e do ne gó ci o do in fr a- e a pu ni çã o se rá in ef ic az .
 

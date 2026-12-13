@@ -23,7 +23,7 @@ Excelentíssimo Senhor RAFAEL TAJRA FONTELES Governador do Estado do Piauí Pal�
 
 Senhor Governador,
 
-Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os ﬁns pertinentes, via original do Decreto Legislativo nº 946, de 08 de abril de 2025, que "Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI".
+Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os fins pertinentes, via original do Decreto Legislativo nº 946, de 08 de abril de 2025, que "Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI".
 
 Aproveito o ensejo para reiterar a Vossa Excelência protestos de especial consideração e elevado apreço.
 

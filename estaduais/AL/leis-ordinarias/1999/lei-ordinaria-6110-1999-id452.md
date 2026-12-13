@@ -59,6 +59,6 @@ XII - Município de Tanque D'Arca
 
 XIII - Município de Teotônio Vilela R$ 1.000.000,00
 
-Art. 4Q - Fica o Chefe do Poder Executivo, no pra zo de 08 (oito) dias, a partir da vigência desta Lei, a firmar os convênios com os Municípios elencados para repasse dos recursos fi nanceiros e a consequente execução do objeto de que trata o caput do artigo 1º.
+Art. 4Q - Fica o Chefe do Poder Executivo, no pra zo de 08 (oito) dias, a partir da vigência desta Lei, a firmar os convênios com os Municípios elencados para repasse dos recursos financeiros e a consequente execução do objeto de que trata o caput do artigo 1º.
 
 **Art. 59** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLETA LEGISLATIVA DO ES- TADO DE ALAGOAS, em Maceió, 05 de julho de 1999. Dep. ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATI- VA DO ESTADO DE ALAGOAS, em Maceió, 05 de julho de 1999, JOTA DUARTE Diretor Geral PALACIO TAVARES BASTOS Praça D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas

@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba: Pago saber que o Poder Legislativo decreta e
 
 **Art. 18** - Pica criado o Grupo Escolar no distrito de Ca- choeira, município de Guarabira.
 
-**Art. 2º** - Para a constração do referido Grupo Escolar fi ca aberto pela Secretaria da Educação e Cultura o crédito especial de 4 300.000,00.
+**Art. 2º** - Para a constração do referido Grupo Escolar fica aberto pela Secretaria da Educação e Cultura o crédito especial de 4 300.000,00.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Pessoa, 5 de janeiro de 1962; 739 da Proclamação da República.

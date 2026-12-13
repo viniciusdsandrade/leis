@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 39** - Ficam transformados em: I - Auxiliar de Radiologia, Código SSA-1233, os atuais titulares do cargo de Operador de Raios X, da sis- temática de classificação de cargos da Lei n9 3625/70;
 
-II - Agente de Saúde, Código SSA-1241, os atuais titu- lares dos cargos de Atendente; Guarda-Sanitário e de Visitador Sanitário, da sistemática de classifi cação de cargos da Lei n9 3625/70;
+II - Agente de Saúde, Código SSA-1241, os atuais titu- lares dos cargos de Atendente; Guarda-Sanitário e de Visitador Sanitário, da sistemática de classificação de cargos da Lei n9 3625/70;
 
 /nvs
 

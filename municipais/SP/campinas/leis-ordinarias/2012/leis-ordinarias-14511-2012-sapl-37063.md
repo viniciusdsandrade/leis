@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. E
 fonte: "https://sapl.campinas.sp.leg.br/norma/37063"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37063/37063_texto_integral.pdf"
 sha256_fonte: "7494c1ad80d013e7f278661c1d07e35421e53ba31c968de838b623b9802ae73d"
-sha256_texto: "78f37aad629bdbc2b3a1379fdfe8f4c946887952e3dd94495f60852c0fcecc91"
+sha256_texto: "9e154e578e0d16a33184fd8129725442abcdcb2b8811159d6c13c592662dca77"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 1º** Fica instituída a Semana Municipal de Conscientização sobre a Importância da Amazônia para o Brasil e para o Mundo, a ser realizada anualmente, na semana do dia 5 de setembro, "Dia da Amazônia".
 
-**Art. 2º** A Semana Municipal de Conscientização sobre a Importância da Amazônia para o Brasil e para o Mundo terá por objetivo conscientizar o povo campineiro da grandiosidade e vital importância da Amazônia, através de ampla divulgação junto aos mais diversos meios de comunicação, promovendo e estimulando a realização de palestras, simpósios e demais eventos, com a participação de proﬁ ssionais e estudiosos do local em questão, bem como de outras regiões, para despertar e fomentar o interesse dos cidadãos sobre a correlação entre a Amazônia e a nossa sobrevivência.
+**Art. 2º** A Semana Municipal de Conscientização sobre a Importância da Amazônia para o Brasil e para o Mundo terá por objetivo conscientizar o povo campineiro da grandiosidade e vital importância da Amazônia, através de ampla divulgação junto aos mais diversos meios de comunicação, promovendo e estimulando a realização de palestras, simpósios e demais eventos, com a participação de profissionais e estudiosos do local em questão, bem como de outras regiões, para despertar e fomentar o interesse dos cidadãos sobre a correlação entre a Amazônia e a nossa sobrevivência.
 
 **Art. 3º** O Município de Campinas poderá celebrar convênios, parcerias, termos de cooperação com o Ministério do Meio Ambiente, empresas, entidades civis e órgãos não governamentais para viabilizar a Semana Municipal de Conscientização sobre a Importância da Amazônia para o Brasil e para o Mundo.
 

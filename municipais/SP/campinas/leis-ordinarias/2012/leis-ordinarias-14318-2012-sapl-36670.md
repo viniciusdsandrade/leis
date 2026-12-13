@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR RAFAE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36670"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36670/36670_texto_integral.pdf"
 sha256_fonte: "ce456512af7c66c2f220a52d3060210670486d89f8b74c3fb42ea5f175ae834a"
-sha256_texto: "ef4626609a18d6f010d46f23bce624a73f39040e144838d5e1468b30e070ce14"
+sha256_texto: "d2dd06d6eff53061322293f07621ab7130f3b784153a5c4ffe076fbca813aebd"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** No mesmo local deverá conter um aposento reservado para guardas que estejam em prisão temporária ou provisória ou mesmo em virtude de não liquidação de pensão alimentícia, além de área feminina nos dispositivos da lei.
 
-**Art. 3º** As normas bem como o regimento interno sobre o funcionamento da cadeia especial para Guardas Municipais serão deﬁ nidos em regulamentação posterior.
+**Art. 3º** As normas bem como o regimento interno sobre o funcionamento da cadeia especial para Guardas Municipais serão definidos em regulamentação posterior.
 
 **Parágrafo único** A cadeia especial para Guardas Municipais terá corpo administrativo, manutenção, ambulatório médico, alimentação e infraestrutura necessária para manter o local, e sua segurança será feita por Guardas Municipais com treinamentos para tanto.
 

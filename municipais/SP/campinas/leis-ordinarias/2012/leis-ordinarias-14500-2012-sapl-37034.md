@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/37034"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37034/37034_texto_integral.pdf"
 sha256_fonte: "5ed793986f22b4308816430122f7339e499d2e10619531a9230e6a15d7d1a3be"
-sha256_texto: "8744ce90b9ad8090979e9e9c829bfbba98f8d3092a16844f71dd740bf65d4ce4"
+sha256_texto: "2abbd63d363bcacdfe67c6bafbcdb8010446c33599665eb4b4fe2e556997236a"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,15 +27,15 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** O CEVA prestará serviços de assistência e monitoramento nas visitas de crianças e adolescentes por seus genitores, decorrentes de ordem judicial emanada pelos Juízes das Varas de Família e Sucessões, Infância e Juventude de Campinas, bem como das Varas Cíveis que vierem a fazer as vezes das Varas supracitadas.
 
-**Art. 3º** Pelo presente convênio, a municipalidade disponibilizará gratuitamente ao Estado, local físico adequado para a realização das visitas assistidas, que serão coordenadas e monitoradas por proﬁssionais da área de psicologia e assistência social e subordinados exclusivamente aos magistrados responsáveis pelas causas envolvendo menores, adolescentes e seus genitores.
+**Art. 3º** Pelo presente convênio, a municipalidade disponibilizará gratuitamente ao Estado, local físico adequado para a realização das visitas assistidas, que serão coordenadas e monitoradas por profissionais da área de psicologia e assistência social e subordinados exclusivamente aos magistrados responsáveis pelas causas envolvendo menores, adolescentes e seus genitores.
 
-**Parágrafo único** Todos os proﬁssionais envolvidos na equipe multidisciplinar responsável pelo atendimento e acompanhamento das visitas assistidas serão de total responsabilidade do Estado.
+**Parágrafo único** Todos os profissionais envolvidos na equipe multidisciplinar responsável pelo atendimento e acompanhamento das visitas assistidas serão de total responsabilidade do Estado.
 
-**Art. 4º** Os locais físicos de que dispõe a presente Lei referem-se a escolas ou qualquer outro imóvel público municipal que não tenha utilidade nos ﬁnais de semana, quando ocorrerão as visitas assistidas.
+**Art. 4º** Os locais físicos de que dispõe a presente Lei referem-se a escolas ou qualquer outro imóvel público municipal que não tenha utilidade nos finais de semana, quando ocorrerão as visitas assistidas.
 
 **Art. 5º** Caberá ao Estado, com exclusividade, deliberar e regulamentar sobre todo o concernente à questão das visitas assistidas que serão realizadas através do presente convênio.
 
-**Art. 6º** À exceção dos locais públicos a serem destinados pela municipalidade para o ﬁel cumprimento desta Lei, todas as demais despesas decorrentes da execução do presente convênio correrão por conta do Governo do Estado de São Paulo.
+**Art. 6º** À exceção dos locais públicos a serem destinados pela municipalidade para o fiel cumprimento desta Lei, todas as demais despesas decorrentes da execução do presente convênio correrão por conta do Governo do Estado de São Paulo.
 
 **Art. 7º** Esta lei entra em vigor na data de sua publicação.
 

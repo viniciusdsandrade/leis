@@ -295,7 +295,7 @@ AI'L 31. O Pmjeto de Lei Orçamentária e seus créditos adicionais, observado o
 
 1 - tiverem sido adequada mente contempl ados todos os projetos em andamento ;
 
-li - for comprovada sua viabilidade técnica, eco nômi ca e fi nanceira.
+li - for comprovada sua viabilidade técnica, eco nômi ca e financeira.
 
 Parágrafo UIlICO. Serão entend idos como projetos em andamento, constantes ou não da proposta, aqueles cuja execuçãofí nanceira, até 30 de agosto de 2012 , ul trapassar 30% (trinta por cento) do seu custo total estimado ou, ainda, aqueles vinculados a operações de créd ito e/ou conlratos de repasse já contratados e a ajustes com a União ou Municípios Paraiban os.
 
@@ -469,7 +469,7 @@ T - ex istirem cargos vagos a preencher, exclusive os que vierem a ser criados d
 
 IV - fo rem observados, cumul ati vame nte, os limites das despesas com pessoal previ stos nos arti gos 19 e 20 da Lei de Responsabilidade Fisca l.
 
-**Art. 59.** Para fi ns de atendi me nto ao disposto no art. 169 , § 1°, 11, da Constituição Federal , ficam autori zadas as concessões ele quaisquer va ntagens, aumentos ou reajustamento de rem uneração, incl usive a revisão gera l anual das remunerações e proventos em geral dos servidores; criação de cargos, empregos e rUllções; alterações de estrutura de cargos e calTeiras ele pessoal dos Poderes Executivo, Legislativo, Judi ciário, do Ministério Público, do Tribunal de Contas do Estado e da Defen soria Públ ica e de suas entidades descentralizadas, instituídas e mantidas pelo Poder Públi co Estadual, desde Cl ue obedec idos, cumulativamente, os li mites estabelecidos nos arti gos 19 e 20 da Lei Co mplementa r Federal nO 10 I , de 2000, observado em relação à revisão geral allual das remun erações o Clue dispões os 3nr·gos 17 e seu § 6°; o inciso I do Parágrafo úni co do arl . 22 e o art. 7 1 dessa Lei Complementar.
+**Art. 59.** Para fins de atendi me nto ao disposto no art. 169 , § 1°, 11, da Constituição Federal , ficam autori zadas as concessões ele quaisquer va ntagens, aumentos ou reajustamento de rem uneração, incl usive a revisão gera l anual das remunerações e proventos em geral dos servidores; criação de cargos, empregos e rUllções; alterações de estrutura de cargos e calTeiras ele pessoal dos Poderes Executivo, Legislativo, Judi ciário, do Ministério Público, do Tribunal de Contas do Estado e da Defen soria Públ ica e de suas entidades descentralizadas, instituídas e mantidas pelo Poder Públi co Estadual, desde Cl ue obedec idos, cumulativamente, os li mites estabelecidos nos arti gos 19 e 20 da Lei Co mplementa r Federal nO 10 I , de 2000, observado em relação à revisão geral allual das remun erações o Clue dispões os 3nr·gos 17 e seu § 6°; o inciso I do Parágrafo úni co do arl . 22 e o art. 7 1 dessa Lei Complementar.
 
 A li. 60 . Na forma do art. 37, da Constituição Federal, ficam os Poderes Legislati vo, Judiciário e Executivo, bem como o Ministéri o Público e a Defensoria Pública autori zados a rea lizar concurso público, desde Cl ue devida mente justificado, e observando os limites definidos nos art. 19 e 20, ela Le i Compl ementar Federal nO. 101, de 04 de ma io de 2000, em consonância ao que dete rm ina seu art. 7 1.
 
@@ -735,9 +735,9 @@ IH - DESPESAS CORRENTES
 
 Pessoal e Encargos Sociais - Valores Projetados com base a folha efetiva men te paga no mês de fevere iro/20 12 (Regime de Caixa) e considerados recursos destülados aos reajustes autorizados, bem co mo aquel es necessários à coberillfa de despesas decorrentes do preenchimento de cargos por concursos públicos, aum ento do sa lári o mínimo , di ss ídi o coleti vo, féri as e o crescimento vegetativo da fo lha.
 
-Outras Despesas Conentes - Sobre as despesas previstas na LOA de 2012 foi aplicada a expectativa de infl ação de 5,50%, di vul gada no Relatório de Mercado do Banco Central - BACEN (09.03.2012), para o exercício de 2013. Para os exercícios de 2014 e 20 15, fo i aplicado um percentual de 3,00%, respecti vamen te.
+Outras Despesas Conentes - Sobre as despesas previstas na LOA de 2012 foi aplicada a expectativa de inflação de 5,50%, di vul gada no Relatório de Mercado do Banco Central - BACEN (09.03.2012), para o exercício de 2013. Para os exercícios de 2014 e 20 15, fo i aplicado um percentual de 3,00%, respecti vamen te.
 
-Serviço da Dívida - Os valores anu ais do se rviço da dívida são calc ul ados com base no sistema de amor1i zação, prazo, indexado r e outras cond ições contratu ais defi nidos para cada operação de crédito.
+Serviço da Dívida - Os valores anu ais do se rviço da dívida são calc ul ados com base no sistema de amor1i zação, prazo, indexado r e outras cond ições contratu ais definidos para cada operação de crédito.
 
 IV - DESPESAS DE CAPITAL
 
@@ -1071,7 +1071,7 @@ l-lum~lllo~ da EJuc;II;50 Espl!ci:tJ rl; L c:I(l:lCi l:ul() p:u"a :L lcmkr:l E!:
 
 Ul1idad ... !.:llIIs tm ida o u I 10' - S O Il ~;1 1&- Jari>.) Unid:Hk Unidades d e Atendimento il[l1nJiada l'e s~():L ·1257-Fmf1la\"i'io Iol C;lpacitaç51.> de R~eursos IluUlallos )lesSO:l capac ita da f Es t:lIlua l I U nid.ldc )00
 
-425 8-,\poio Sóc io Famil inr ;"IS C rianç:ls, a os l\ dolcscellles, :l OS l 't:s ~o:l :lh:ndit!:i Unicl:uk ]00 )0\"(:11): l" as Familias Cri:ll1ça(:\(JoJc "~c cntc :ltcndid:l ----1---1 5 135-l'rolOoç.:"io c: 427J -At c Ll dim~lIto Educacional 11:1 Lle cess i d;Ld~ CdUc;LdoLml . Dcr.::s."\ dos D ircilO!' d1 Unidadc lO() Criança e do Int cgral c Pro fi ssio llaliz.1Ç":10 o:-u p:lci\)Il:lJ c Adolcsc~ lItc ~ profi:."i"na[i..-":I III C 432-l -(ie( cnci;\l\lento das: I'olitic;u; l'úblic:l.s par.L Cri:mps c C riança c :nhJ!cse,-'ltr: assistidu I-:"'. : tadual Uniuad..: 5.()OO Acloks.:cntcs.. 47J] - !lrom,wcr Açii ~"~ Vi)h;\I.b "~ p:tra o Atendimcnto> dc Crian~":L": c I~ lt ll1iciJl;(I :l.lclltlido U niu:l.uc :\dolcsccnl cs. ·H36-I':lrticip:lção do CEDCA 1I:l Gc ~1ão d:.l Po litic:.t de A..<;s i sl~l\(:ia Cri:lIlçl c ad o l c~c cllt.: atendido 2.000 Soci:!.1 no E ~!:.tJo d."\ l'ar.lÍha ,j:ló9-0["ll!r:lcio llaliz.1 ç:l 0 do Sistcma Nacioll.:L 1 dc ,\tendirncllto Soc;ocduc:L ti\"() -SIN:\SE Sistcm:L [mrlc l1 h:nt:uJú I [",,,,,,,,, ?
+425 8-,\poio Sóc io Famil inr ;"IS C rianç:ls, a os l\ dolcscellles, :l OS l 't:s ~o:l :lh:ndit!:i Unicl:uk ]00 )0\"(:11): l" as Familias Cri:ll1ça(:\(JoJc "~c cntc :ltcndid:l ----1---1 5 135-l'rolOoç.:"io c: 427J -At c Ll dim~lIto Educacional 11:1 Lle cess i d;Ld~ CdUc;LdoLml . Dcr.::s."\ dos D ircilO!' d1 Unidadc lO() Criança e do Int cgral c Profissio llaliz.1Ç":10 o:-u p:lci\)Il:lJ c Adolcsc~ lItc ~ profi:."i"na[i..-":I III C 432-l -(ie( cnci;\l\lento das: I'olitic;u; l'úblic:l.s par.L Cri:mps c C riança c :nhJ!cse,-'ltr: assistidu I-:"'. : tadual Uniuad..: 5.()OO Acloks.:cntcs.. 47J] - !lrom,wcr Açii ~"~ Vi)h;\I.b "~ p:tra o Atendimcnto> dc Crian~":L": c I~ lt ll1iciJl;(I :l.lclltlido U niu:l.uc :\dolcsccnl cs. ·H36-I':lrticip:lção do CEDCA 1I:l Gc ~1ão d:.l Po litic:.t de A..<;s i sl~l\(:ia Cri:lIlçl c ad o l c~c cllt.: atendido 2.000 Soci:!.1 no E ~!:.tJo d."\ l'ar.lÍha ,j:ló9-0["ll!r:lcio llaliz.1 ç:l 0 do Sistcma Nacioll.:L 1 dc ,\tendirncllto Soc;ocduc:L ti\"() -SIN:\SE Sistcm:L [mrlc l1 h:nt:uJú I [",,,,,,,,, ?
 
 j\
 
@@ -1165,7 +1165,7 @@ I)ist dhui\-;-III Unit.l:ttlc I'I,.,C"IIIIII TíIUI., dll Ar.io ,\lrln (l' I ~"I
 
 lli Sll'ihuiçào l ill]lladr Prnl!l'llIl:1 'I'llulu tia '\\';LU 1\ 1i!1a (l't"IIIII[I)) Q/d, Esparial I\ l ctlida /73Cí-lrnpl:lIIlação do !\;rilllclro P.:rcclllt:al 50S3 , Edjfic3~'3cs I'crimtlro illlphUll:ldo 7' -![;lpnr.llll,;:I 25 Irril.::ldo Piam'o ':.'i:o!cuL:ldo Públicas 1SJ j·Cons(J1Iç;i o do Non) I' - João Perc.:nll:a] Ccnlro J\dministrnti\'o Ccnlro :lurninistr:lli\\) coniOlnlido I'': SSI ';\ c.\:enll:ldo 2; 1301-Ex~'L'u,,;:o de Obras SOS3.Edific:lções Ohra fJllh lica J:oll'itruida ESI:ulual Unidade 15 l'úblilo::1$ Públi..:as 41 57-Estudos c EI:1OOra<;50 de I'rojl.:!o d ahofwJo ESI:tdual L:lIici:lde (,O Proi':IO$ I 1\
 
-ESTADO DA PARAÍBA 2. Integração Físíca e Proteção Ambienta l 2.2. Energia 2.2. I. Ampliação e Diversifi cação da i'vlatri z Energética
+ESTADO DA PARAÍBA 2. Integração Físíca e Proteção Ambienta l 2.2. Energia 2.2. I. Ampliação e Diversificação da i'vlatri z Energética
 
 Distribu ição jUni dadC Progr.ull:l. Titulo da Aç:io ~\C !a (Produto) Esp:lci;iI ~lcdjda Qld. I 47S2-Gcr.u;ão t.:: Con sullH) de IBala!l~'() ~Il.;"rgtliçn Es\adu:'l ] I I En . . rgia (13:ll:lnço Encrgêti co 1::'<:ladual) clln~olid:ldo Unid.,d, I I 5329-PI:Ulcj:l1llCnl o Inh:grudo de Rccur.los ·17R3 -DiY<.:r~itica\·ão da t-.I:llriz EllCrL'.é ti ca ElIlauua l I Babnço cLlcrgêlico :llUaliZado E!!I:\Clu:lJ UnidJdc I I Encrg":ti..:\)s lJal:u lç\) clIl!rgCiico atll:1Ii7;lUO. I
 
@@ -1249,7 +1249,7 @@ EllIllrc5:tri:ll 2-I~5 - negi~lr o do Com~\r .:io .: ti.: :\tividad.:s AJius Alu
 
 \\
 
-ESTADO DA PARAÍBA 4. Educação, Ciência e Tecnologia 4. 1. Educação de Qualidade para Todos 4. 1. 1. Educação Bilsica e Profi ssiona lizante
+ESTADO DA PARAÍBA 4. Educação, Ciência e Tecnologia 4. 1. Educação de Qualidade para Todos 4. 1. 1. Educação Bilsica e Profissiona lizante
 
 Prll:!I, \II\;1 I Tllulll 11:1 A\';w i\lcl:l (1II11dlllu) Ilis lrihui\'[iu ESII:lt-ial Unit!:tllc i\ h ',litla Q ld.
 
@@ -1263,7 +1263,7 @@ Escol:! :!Iémlid:. COI]} J{,,19.J)inhciro Direto lU ESl:ola ludhon:s CIHldiç,i
 
 Alullo hClleliciado 1:0111 El=I:ldual U nidad..: I 119.327 I ~ l aI1UI~'IIÇ:iO da EdIH.:aç:tn do C:UlLpO rndltor qU:llid:Hk tL1 cdllc:l~':\tl Esl:ulu:11 IU";d,,,I, 15.0UO c Ouilolll001a olên:!\l1 I ! 1 7S9·ColTc~':;o 1.1..: l)islorç50 Itbdl!' S~ric: r Aluno :lpro\'ado c r~'curh'r:ldo Est:Ldual Unid:ldc I ;0. 000 I \_ . \_IC';'''ç' b,n,r.,;",b com ·119G·D~ ~C Il\·ol\'HllcnI O da Educaç:lo In/3nlil . . melhor quahtl1de do ~.:rv I ÇO I[,,,d,,, \ l.:nidJde ~2. 000 ol'cn:ldo I \\
 
-ESTADO DA PARAÍBA 4. Educação, Ciência e Tecnologia 4. L Educação de Qualidade para Todos 4.1.1. Educação Básica e Profi ssional izant e
+ESTADO DA PARAÍBA 4. Educação, Ciência e Tecnologia 4. L Educação de Qualidade para Todos 4.1.1. Educação Básica e Profissional izant e
 
 1Ji.~tdlllli \':io U lliu:HJI: I'rngrmna Tllu10 drl .\,.10 :"' Irla (1'1'11111110) Qld. Esp:u:lal :\Irditla 2S27-St'j!uro D~';C lll Jlrc:o P~'5 S0:l :lIcnrJida Est:tdual Ullir.l:ld..: 10.000 l'el:~O l c n~';lI ninh;1t1a lu: 2S3G·lntcrmcdia~·ào dI! ~Iào I.h: Ohra clI1prcs:ls 'III\! th:llI:tlllblll Esl:,dual Unidade 5.000 Jmfi :;sion:,is ·12$9·Qu:l.lilic:lç:io Suc ial c Tr:th:l [1I:u.lorl1 tl\'l:n I Estadual Unid:lth: 1.000 l'ro lission:l.\ de jo\·..:n .~ c hlull os. Oualilic:adu .5324-1'n)l1l0\. 10 I.k I' . J.!' ~!';S():\ Politica do Trabalho, :!.'. GlIar:,hir:I;\' I Emprego c Rcnd:l ·1668·C\:nlro Público llc Ecollumil ESI13;':O de :llclldim~'nto - c.Gr:lI1th: L:nilbdc 50 SoJid:iri:t
 
@@ -1295,7 +1295,7 @@ llisldhuiçl)u Unh.lad l' )' l'Ug l ':l lUfl T iluln 11:1 Açi'iu ~Ida ( I'nlll 
 
 1777-I':lr:lil1:1 Lel ~al - Cupom FisL.ll I'CSSO:l bi:ndici:HIa Eslath tal Unill:llh: 1.000.000 S049\_i\dminil'lra<j:1o 2072\_f)":"":II L'o/virl\cnlu d:lI: Açtll:s ' ...:rccnlu:ll Trihul:'tria de Tribulaç:lo. Arrccadaçào c I!cccila Iriblll:1ri:l am."<.': ldada 1 '~~I:It IIl :tl 100 CXCCIII:ttll) Fisca liZ:l ';10 I G40- [ ~duc:ty:lo Fis..:a! I'ror... ~~o r L'apal"i l:ttlo ESladual Unilbuc 500 '125S· Cap:lcilaç.l0 c Servidur \."";tP:",:it:ldu E~ t:ltJu:.[ Ull itJad.:: 2,000
 
-J) C~CIIVIl I\' il1l "nllJ <1.: Sc:r\'idor.:s 1572 -Con sl ru~·ào, R.::fnrma c Unid:ltl.: fi scal (:ollslnlÍlb.
+J) C~CIIVIl I\' il1l "nllJ <1.: Sc:r\'idor.:s 1572 -Con sl ru~·ào, R.::fnrma c Unid:ltl.: fiscal (:ollslnlÍlb.
 
 H E~ I:ldll:l! Iunidado! 52n.;" lodellli7';lçãt) da l\tl:tPI :tÇ"ão de Unidades Fazcnd:iriJs rerorll1.ld;t c :Hbpl'Hla GcsI50 Fiscal do 1GG7-~lod c nli7';1~'ào d:l ~ Rccci[:l.~ c llcrc.:nlual Estado J.'l G.:sl:io Fi~c:l l , Financeira e Proj'::lo impl:tnl:1do E:;t:ttlual ;0 c~ccul:tdll l'alrimoni:d \_ I'~I :\E IG73 .. ~lodcnl i 7,::h;:lo Fisc:tl dt) 11\:rcclltu.11 Proj'::lo implalll:1du 1~~~I:HJ ua l 25 E,'\t:lun da Par:tiha .. PROFlSCO. ':."': cL'ulado , j J 2 J. :\pri I tIOr.UIlC IlIO c (k~t,10 pela CI.::st!l\l Ü:I atJlltitli~II:t~-;t u 1I''::I.:.::ltlu:11 Qualida de 'I'ola l 46 21- ,\mpli:l~']o c ~lod cmi7';1~'50 do tribUI:iria apnlllornda 1 1':'<;13dU:11 cscl.'Ul:tdo l'crccnlu:11 II 25 Sist.:ma impl:l/Jt:ulo E.~ I:ldU:L 1 25 P:\f<[u.:: Tcmolugko .:~.: utado I
 

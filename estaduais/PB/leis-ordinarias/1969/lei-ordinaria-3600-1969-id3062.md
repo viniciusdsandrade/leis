@@ -43,7 +43,7 @@ III - Classe "C": 110 (cento e dez) cargos, com o venci- mento mensal de NCR$ 75
 
 **§ 69** - Cabe ao Secretário das Finanças distribuir, me- diante prévia aprovação do Governador do Estado, os integrantes da carreira de AGENIE FISCAL DOS TRIBUTOS ESTADUAIS nas funções de arrecadação e fiscalização, segundo a conveniência do serviço.
 
-**Art. 49** - Serão atribuídas aos integrantes da carreira de AGENTE FISCAL DOS TRIBUTOS ESTADUAIS, isolada ou cumulativamente, as gratifi cações mensais de exercício a sequir caracterizadas:
+**Art. 49** - Serão atribuídas aos integrantes da carreira de AGENTE FISCAL DOS TRIBUTOS ESTADUAIS, isolada ou cumulativamente, as gratificações mensais de exercício a sequir caracterizadas:
 
 I - GRATIFICAÇÃO DE PRODUÇÃO, até o máximo de cinquen- ta por cento (508) do vencimento mensal, distribuída en função de:
 

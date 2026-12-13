@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/37594"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37594/37594_texto_integral.pdf"
 sha256_fonte: "236caf7fbd4169876ad3bcbae6e55bf4d366c7d80ab6759b3e4c065f46cd5a32"
-sha256_texto: "94a377a533b692a19533a2da5cf0f01a28363e08c22134a1f6935d260498eb27"
+sha256_texto: "3534ec6343b80ac5157b5d21045f7e84d8c0dc82b602575774f45ddeffefc5c8"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,13 +27,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Fica instituída no Município a "Semana de Prevenção e Combate à Cegueira por Catarata", a ser comemorada anualmente na semana da 2ª quinta-feira do mês de outubro.
 
-Art. 2º- A coordenação e organização da Semana de Prevenção e Combate à Cegueira por Catarata ﬁcará a cargo da Secretaria Municipal de Saúde, cujo objetivo será levar ao conhecimento da população os riscos provenientes da cegueira por catarata, considerando a prevenção e o combate.
+Art. 2º- A coordenação e organização da Semana de Prevenção e Combate à Cegueira por Catarata ficará a cargo da Secretaria Municipal de Saúde, cujo objetivo será levar ao conhecimento da população os riscos provenientes da cegueira por catarata, considerando a prevenção e o combate.
 
 Art. 3º- Deverá ser efetuado em todas as classes sociais, especialmente junto às comunidades carentes. No seu programa conterá: palestras informativas, seminários, distribuição de folhetos, exames preventivos com consultas oftalmológicas gratuitas aos cidadãos, dentre outros.
 
-**Parágrafo único** - Fica facultado à Secretaria Municipal de Saúde ﬁrmar parcerias e convênios com Universidades, Organizações não-governamentais, órgãos governamentais estaduais e federais que disponham de conhecimentos especializados sobre a doença.
+**Parágrafo único** - Fica facultado à Secretaria Municipal de Saúde firmar parcerias e convênios com Universidades, Organizações não-governamentais, órgãos governamentais estaduais e federais que disponham de conhecimentos especializados sobre a doença.
 
-Art. 4º- O Executivo Municipal regulamentará a presente lei, naquilo que se ﬁzer necessário, no prazo de 60 (sessenta) dias, contados da data de sua publicação.
+Art. 4º- O Executivo Municipal regulamentará a presente lei, naquilo que se fizer necessário, no prazo de 60 (sessenta) dias, contados da data de sua publicação.
 
 Art. 5º- As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

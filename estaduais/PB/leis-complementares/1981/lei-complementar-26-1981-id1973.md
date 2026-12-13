@@ -503,7 +503,7 @@ VIII - será de dois anos o mandato para membro da Mesa, proibida a reeleição.
 
 **Art. 42** - Os Secretários Municipais, ou ocupan tes de funções equivalentes, serão obrigados a comparecer pe rante a Câmara ou qualquer de suas comissões, quando uma ou outra, por deliberação da maioria, os convocar para presta - rem, pessoalmente, informações acerca de assunto previamente determinado.
 
-**§ 10** - A falta de comparecimento, sem justifi cativa, importa crime de responsabilidade.
+**§ 10** - A falta de comparecimento, sem justificativa, importa crime de responsabilidade.
 
 **§ 20** - As autoridades a que se refere este aI tigo, a seu pedido, poderão comparecer perante as comissões ou ao plenário da Câmara e discutir projetos relacionados com a Secretaria sob sua direção.
 

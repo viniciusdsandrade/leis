@@ -47,9 +47,9 @@ II - apresentar relato dos trabalhos desenvolvidos durante o processo eleitoral,
 
 **§ 1º** Caberá ao CNAS eleger, em reunião plenária, a Comissão Eleitoral.
 
-**§ 2º** Os membros da Comissão Eleitoral, na qualidade de pessoa física ou jurídica, ﬁcam impedidos de concorrer ao pleito.
+**§ 2º** Os membros da Comissão Eleitoral, na qualidade de pessoa física ou jurídica, ficam impedidos de concorrer ao pleito.
 
-**Art. 5º** A Comissão será composta por Conselheiros(as)Nacionais, e, caso não haja número suﬁciente para compor a Comissão Eleitoral, serão convidados(as) Conselhos(as) Estaduais de Assistência Social e do Distrito Federal, os quais indicarão seus conselheiros para compor a Comissão Eleitoral.
+**Art. 5º** A Comissão será composta por Conselheiros(as)Nacionais, e, caso não haja número suficiente para compor a Comissão Eleitoral, serão convidados(as) Conselhos(as) Estaduais de Assistência Social e do Distrito Federal, os quais indicarão seus conselheiros para compor a Comissão Eleitoral.
 
 **§ 1º** O(a) Conselheiro(a) indicado não poderá ser representante de organizações de usuários, das entidades e organizações da assistência social e das entidades e organizações dos trabalhadores do SUAS concorrentes ao pleito na eleição do CNAS para a gestão 2020-2022.
 
@@ -65,7 +65,7 @@ Art. 7ºA Comissão Eleitoral será subdividida em Subcomissões de Habilitaçã
 
 **Art. 8º** A Subcomissão de Habilitação terá as seguintes atribuições:
 
-I - veriﬁcar e analisar a documentação dos segmentos de representação da sociedade civil postulantes à habilitação e emitir parecer;
+I - verificar e analisar a documentação dos segmentos de representação da sociedade civil postulantes à habilitação e emitir parecer;
 
 II - habilitar os segmentos de representação da sociedade civil postulantes a designar candidato(a)/eleitor(a) pessoa física, bem como os postulantes a eleitor(a); e
 

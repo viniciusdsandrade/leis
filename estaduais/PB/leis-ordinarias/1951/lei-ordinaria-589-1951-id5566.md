@@ -21,6 +21,6 @@ LEI N. 539 de ?5 de concede aumento de rt li- subvenção ao Acido do Po Petr, o
 
 **Art. 22** - Para ocorrer as despesas com a execu ção da presente lei, fica o Govêrno do Estado autorizado a abrir o crédito de igual valôr, no corrente exercício.
 
-**Art. 32** - A subvenção de que trata esta lei fi gurará nos futuros orçamentos, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Jo ao Pessoa, 25 de outubro de 1951; 63º da Proclanação da Re pública. astemends de lima -
+**Art. 32** - A subvenção de que trata esta lei figurará nos futuros orçamentos, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Jo ao Pessoa, 25 de outubro de 1951; 63º da Proclanação da Re pública. astemends de lima -
 
 Publicada no DIÁRIO OFICIAL de 28 do corrente. SECRETARIA DO GOVERNO, 29-VutubrO-195-

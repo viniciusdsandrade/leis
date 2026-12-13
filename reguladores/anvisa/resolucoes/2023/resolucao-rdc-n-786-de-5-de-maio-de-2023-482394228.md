@@ -85,13 +85,13 @@ XXI - Laboratório Clínico: Estabelecimento Assistencial de Saúde (EAS) que ex
 
 XXII - Laboratório de Apoio: Laboratório clínico que realiza análises em material biológico enviado por Serviço Tipo III;
 
-XXIII - Laboratório de Anatomia Patológica: Estabelecimento Assistencial de Saúde (EAS) que realiza as atividades relacionadas aos procedimentos diagnósticos anatomopatológicos, por biópsia e citopatológicos, incluindo ato da punção aspirativa por agulha fina, imuno-histoquimica, imunoﬂuorescência e patologia molecular, compreendendo as fases pré-analítica, analítica e pós analítica;
+XXIII - Laboratório de Anatomia Patológica: Estabelecimento Assistencial de Saúde (EAS) que realiza as atividades relacionadas aos procedimentos diagnósticos anatomopatológicos, por biópsia e citopatológicos, incluindo ato da punção aspirativa por agulha fina, imuno-histoquimica, imunofluorescência e patologia molecular, compreendendo as fases pré-analítica, analítica e pós analítica;
 
 XXIV - lote: identificação de um produto obtido em um ciclo de fabricação que se caracteriza por sua homogeneidade;
 
-XXV - material biológico ou amostra biológica: tecido ou ﬂuido constituinte do organismo humano, tais como excrementos, ﬂuidos corporais, células, tecidos, órgãos ou outros ﬂuidos de origem humana ou isolados a partir destes;
+XXV - material biológico ou amostra biológica: tecido ou fluido constituinte do organismo humano, tais como excrementos, fluidos corporais, células, tecidos, órgãos ou outros fluidos de origem humana ou isolados a partir destes;
 
-XXVI - material biológico primário: tecido ou ﬂuido constituinte do organismo humano, tais como excrementos, ﬂuidos corporais, células, tecidos, órgãos ou outros ﬂuidos de origem humana ou isolados a partir destes que não sofreram alterações no seu estado natural ou que não foram submetidos a atividades que visam a preparação para a análise, tais como: centrifugação, filtração, resfriamento, aquecimento, homogeneização, transferência, entre outros;
+XXVI - material biológico primário: tecido ou fluido constituinte do organismo humano, tais como excrementos, fluidos corporais, células, tecidos, órgãos ou outros fluidos de origem humana ou isolados a partir destes que não sofreram alterações no seu estado natural ou que não foram submetidos a atividades que visam a preparação para a análise, tais como: centrifugação, filtração, resfriamento, aquecimento, homogeneização, transferência, entre outros;
 
 XXVII - metodologia própria (in house): metodologia analítica, reagentes ou sistemas analíticos desenvolvidos, produzidos e validados pelo Serviço Tipo III para uso em seu ambiente, podendo ser aplicada em pesquisa ou em apoio ao diagnóstico e terapêutico;
 
@@ -423,7 +423,7 @@ At. 38. O Serviço de EAC Itinerante deve possuir um profissional legalmente hab
 
 I - autorização expressa para que as Partes promovam auditorias para fins de verificação do cumprimento desta norma;
 
-II - o ﬂuxo de registros para controle de rastreabilidade;
+II - o fluxo de registros para controle de rastreabilidade;
 
 III - o cumprimento de todos os requisitos das fases analítica, pré-analítica e pós-analítica desta Resolução;
 
@@ -869,7 +869,7 @@ I - dispor de instruções escritas, disponíveis e atualizadas para todos os pr
 
 II - disponibilizar meios que permitam a rastreabilidade de toda a fase analítica;
 
-III - definir limites de risco, valores críticos ou de alerta, para os exames com resultados que necessitem tomada imediata de decisão bem como devem definir ﬂuxo de comunicação ao profissional de saúde responsável ou paciente quando houver necessidade de decisão imediata;
+III - definir limites de risco, valores críticos ou de alerta, para os exames com resultados que necessitem tomada imediata de decisão bem como devem definir fluxo de comunicação ao profissional de saúde responsável ou paciente quando houver necessidade de decisão imediata;
 
 IV - definir, quando aplicável, o grau de pureza da água reagente utilizada na realização de exames e nos controles da qualidade; e
 
@@ -939,7 +939,7 @@ V - determinação da sensibilidade e especificidade das metodologias.
 
 **Art. 136.** O Serviço que executa EAC deve possuir instruções escritas para liberação de resultados e assinatura legalmente válida de laudos, que contemplem as situações de rotina, plantões, urgências e emergências.
 
-**Parágrafo único.** O Serviço que executa EAC deve definir o ﬂuxo de comunicação ao paciente, ao médico ou profissional de saúde responsável pelo paciente, quando houver necessidade de decisão imediata.
+**Parágrafo único.** O Serviço que executa EAC deve definir o fluxo de comunicação ao paciente, ao médico ou profissional de saúde responsável pelo paciente, quando houver necessidade de decisão imediata.
 
 **Art. 137.** O laudo deve ser legível, sem rasuras de transcrição, escrito em língua portuguesa, datado e assinado por profissional de nível superior legalmente habilitado.
 

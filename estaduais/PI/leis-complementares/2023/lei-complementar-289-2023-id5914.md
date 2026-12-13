@@ -61,7 +61,7 @@ c) a margem de valor agregado, inclusive lucro, estabelecida tomando-se por base
 
 a) preço à vista;
 
-b) especiﬁcação das características do produto, tais como modelo, tipo, espécie, rotatividade de estoque;
+b) especificação das características do produto, tais como modelo, tipo, espécie, rotatividade de estoque;
 
 c) levantamento de preços praticados no comércio varejista, exceto aqueles relativos a promoções;
 
@@ -71,17 +71,17 @@ V - o inciso VI do caput do art. 33:
 
 "Art. 33 (...)
 
-VI - documento ﬁscal em que seja indicado estabelecimento destinatário diverso do recebedor da mercadoria ou serviço, não se aplicando a vedação em relação à Nota Fiscal de Energia Elétrica Eletrônica e às notas ﬁscais de serviços de comunicação, na forma prevista no Regulamento; (...)" (NR)
+VI - documento fiscal em que seja indicado estabelecimento destinatário diverso do recebedor da mercadoria ou serviço, não se aplicando a vedação em relação à Nota Fiscal de Energia Elétrica Eletrônica e às notas fiscais de serviços de comunicação, na forma prevista no Regulamento; (...)" (NR)
 
 LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 2
 
 VI - o caput do art. 35:
 
-“Art. 35. É vedada a transferência de crédito ﬁscal de um para outro estabelecimento, ainda que do mesmo titular, ressalvados os casos previstos nos §§ 7º e 15 do art. 32 e no
+“Art. 35. É vedada a transferência de crédito fiscal de um para outro estabelecimento, ainda que do mesmo titular, ressalvados os casos previstos nos §§ 7º e 15 do art. 32 e no
 
 **§ 2º** do art. 31. (...)” (NR)
 
-**Art. 2º** Os dispositivos a seguir indicados ﬁcam acrescentados à Lei nº 4.257, de 06 de janeiro de 1989, com as seguintes redações:
+**Art. 2º** Os dispositivos a seguir indicados ficam acrescentados à Lei nº 4.257, de 06 de janeiro de 1989, com as seguintes redações:
 
 I - o item 22 à alínea “e” do caput do art. 23:
 
@@ -95,13 +95,13 @@ II - o § 8º ao art. 25:
 
 “Art. 25. (...)
 
-**§ 8º** As margens de valor agregado e os preços a consumidor ﬁnal usualmente praticados no mercado considerado serão divulgados em ato do Poder Executivo, podendo ser adotados aqueles estabelecidos em Convênio ou Protocolo ICMS celebrados entre unidades da Federação no âmbito do CONFAZ. (...)” (NR)
+**§ 8º** As margens de valor agregado e os preços a consumidor final usualmente praticados no mercado considerado serão divulgados em ato do Poder Executivo, podendo ser adotados aqueles estabelecidos em Convênio ou Protocolo ICMS celebrados entre unidades da Federação no âmbito do CONFAZ. (...)” (NR)
 
 III - o inciso V ao caput do art. 79-A, renumerando os atuais incisos V e VI para VI e VII:
 
 “Art. 79–A. (...)
 
-V – de 2% (dois por cento) do valor das operações que ultrapassarem ou não atingirem os limites estabelecidos aos contribuintes beneﬁciários dos regimes especiais de tributação previstos no Título II do Anexo VII do Regulamento. (...)” (NR)
+V – de 2% (dois por cento) do valor das operações que ultrapassarem ou não atingirem os limites estabelecidos aos contribuintes beneficiários dos regimes especiais de tributação previstos no Título II do Anexo VII do Regulamento. (...)” (NR)
 
 **Art. 3º** Os dispositivos a seguir indicados da Lei nº 4.257, de 06 de janeiro de 1989, ficam revogados:
 
@@ -121,7 +121,7 @@ b) de imóvel rural, cuja área não ultrapasse 25 (vinte e cinco) hectares, com
 
 c) cuja soma dos valores venais da totalidade do quinhão hereditário seja igual ou inferior a 5.000 (cinco mil) UFR-PI; (...)"(NR)
 
-**Art. 5º** O § 7º ﬁca acrescentado ao art. 9º da Lei nº 4.261, de 1º de fevereiro de 1989, com a seguinte redação:
+**Art. 5º** O § 7º fica acrescentado ao art. 9º da Lei nº 4.261, de 1º de fevereiro de 1989, com a seguinte redação:
 
 “Art. 9º (...)
 
@@ -129,15 +129,15 @@ c) cuja soma dos valores venais da totalidade do quinhão hereditário seja igua
 
 **Art. 6º** O § 2º do art. 4º-B da Lei nº 6.146, de 20 de dezembro de 2011, fica revogado.
 
-**Art. 7º** O parágrafo único ﬁca acrescentado ao art. 2º da Lei nº 7.157, de 04 de dezembro de 2018, com a seguinte redação:
+**Art. 7º** O parágrafo único fica acrescentado ao art. 2º da Lei nº 7.157, de 04 de dezembro de 2018, com a seguinte redação:
 
 “Art. 2º (...)
 
-**Parágrafo único.** Os benefícios ﬁscais reinstituídos na forma deste artigo ﬁcam prorrogados para até 31 de dezembro de 2032, obedecidos os percentuais estabelecidos em ato do Poder Executivo.” (NR)
+**Parágrafo único.** Os benefícios fiscais reinstituídos na forma deste artigo ficam prorrogados para até 31 de dezembro de 2032, obedecidos os percentuais estabelecidos em ato do Poder Executivo.” (NR)
 
 **Art. 8º** O art. 28-D da Lei Complementar nº 62, de 26 de dezembro de 2005, passa a vigorar com a seguinte redação:
 
-“Art. 28 – D. Aos servidores ativos, inativos e pensionistas do cargo de Auditor Fiscal da Fazenda Estadual – AFFE, a gratiﬁcação prevista no art. 28, será acrescida, a partir de abril de 2018, de parte correspondente à divisão de valor apurado trimestralmente, que terá como parâmetro para seu cálculo 0,14 (quatorze centésimos) do valor arrecadado no trimestre anterior, com multas relativas aos impostos da competência estadual,
+“Art. 28 – D. Aos servidores ativos, inativos e pensionistas do cargo de Auditor Fiscal da Fazenda Estadual – AFFE, a gratificação prevista no art. 28, será acrescida, a partir de abril de 2018, de parte correspondente à divisão de valor apurado trimestralmente, que terá como parâmetro para seu cálculo 0,14 (quatorze centésimos) do valor arrecadado no trimestre anterior, com multas relativas aos impostos da competência estadual,
 
 LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 4
 

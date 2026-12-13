@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/795"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2023/795/emenda_lo.pdf"
 sha256_fonte: "c35a2654ae8a4f4323562bf0f2dac6b94d6cf8d37816964036c7dbb570e03e8a"
-sha256_texto: "fccc706b0c620571c6d27c52c0d3ea345f3e8529ee4190cca052cbee0dc8ff57"
+sha256_texto: "fc77c0626a080cf9e2db3634dcf26f49e81a2317b4159198ca23238799a0ba2c"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ Altera os ar gos 69 e 72 da Lei Orgânica do Município de Jaru/RO.
 
 **Art. 69** . . .
 
-XXVII - Encaminhar ao Prefeito, por escrito, pedido de informação sobre fato ou ato relacionado com a matéria legisla va em tramitação, ou sujeita a ﬁscalização da Câmara
+XXVII - Encaminhar ao Prefeito, por escrito, pedido de informação sobre fato ou ato relacionado com a matéria legisla va em tramitação, ou sujeita a fiscalização da Câmara
 
 Municipal importando crime de responsabilidade o não atendimento no prazo de 30
 

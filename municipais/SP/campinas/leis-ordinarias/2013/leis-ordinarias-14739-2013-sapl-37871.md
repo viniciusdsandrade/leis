@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37871"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37871/37871_texto_integral.pdf"
 sha256_fonte: "8594a813bce2b6d018c5604c59e9824134cad4fe4c66a501bf8d1179907a8fc7"
-sha256_texto: "0409c855a638f148e2146b1507b14fb5a8954148851cd0417c4cb2503a043ecc"
+sha256_texto: "14a9bd2c8fda4f4153cefb5149fc2cfbb117a644040f894280414383daa74c83"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 14.739 DE 19 DE DEZEMBRO DE 2013 CRIA O CONSELHO MUNICIPAL DE CIÊNCIA, 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- Fica criado o Conselho Municipal de Ciência, Tecnologia e Inovação, de caráter consultivo e de assessoramento do Poder Executivo Municipal, tendo por objetivo apoiar e incentivar o desenvolvimento científi co, tecnológico e da inovação no Município, nos termos do artigo 251 da Lei Orgânica do Município.
+Art. 1º- Fica criado o Conselho Municipal de Ciência, Tecnologia e Inovação, de caráter consultivo e de assessoramento do Poder Executivo Municipal, tendo por objetivo apoiar e incentivar o desenvolvimento científico, tecnológico e da inovação no Município, nos termos do artigo 251 da Lei Orgânica do Município.
 
 Art. 2º- Compete ao Conselho Municipal de Ciência, Tecnologia e Inovação:
 
@@ -83,7 +83,7 @@ Art. 4º- O Conselho será nomeado por ato do Executivo, no prazo máximo de 10 
 
 Art. 5º- O Conselho Municipal de Ciência, Tecnologia e Inovação elegerá dentre seus membros um Vice - Presidente, um Primeiro Secretário e um Segundo Secretário, os quais conjuntamente com o Presidente, comporão a Diretoria do Conselho.
 
-Parágrafo Único . Deverão ser constituídas, na forma do Regimento Interno, tantas comissões técnicas quantas forem necessárias, auxiliadas por assessores independentes, procedentes da comunidade científi ca e tecnológica,
+Parágrafo Único . Deverão ser constituídas, na forma do Regimento Interno, tantas comissões técnicas quantas forem necessárias, auxiliadas por assessores independentes, procedentes da comunidade científica e tecnológica,
 
 Art. 6º- O Regimento Interno do Conselho Municipal de Ciência, Tecnologia e Inovação - CMCTI disporá sobre as condições do exercício da representação no Conselho, inclusive sobre a destituição e substituição de representantes.
 
@@ -91,7 +91,7 @@ Parágrafo Único. O Regimento Interno do Conselho será aprovado com votos da m
 
 Art. 7º- O Conselho manterá registro próprio e sistemático de seu funcionamento e atos.
 
-**Art. 8º** - O Poder Público, através do Diário Ofi cial do Município, assegurará a publicidade de todos os atos do Conselho Municipal de Ciência, Tecnologia e Inovação – CMCTI.
+**Art. 8º** - O Poder Público, através do Diário Oficial do Município, assegurará a publicidade de todos os atos do Conselho Municipal de Ciência, Tecnologia e Inovação – CMCTI.
 
 Art. 9º- O Executivo Municipal assegurará a organização e funcionamento do Conselho fornecendo os meios necessários para a sua instalação e funcionamento com dotação orçamentária específica.
 

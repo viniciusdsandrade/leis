@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: COMISSOES DE F
 fonte: "https://sapl.campinas.sp.leg.br/norma/37355"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37355/37355_texto_integral.pdf"
 sha256_fonte: "bff2af7efef16dc482175bcbff3a7d2afaac72ec953e65dc39cfc034ec072480"
-sha256_texto: "42a5b29dd598b46a1f5918a8daa87d28981208a0459585f58ad580de9522f216"
+sha256_texto: "f65723480f3d29dbd0370d8253354d0850bcf7762aa903ccb6cb2b8ec91d844b"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica aprovado o Parecer do Tribunal de Contas do Estado de São Paulo, referente às contas da Prefeitura Municipal de Campinas, do Exercício Financeiro de 1998.
 
-**Art. 2º** A Mesa da Câmara Municipal, nos termos do artigo 192 da Resolução 691/97, ﬁca autorizada a encaminhar o Processo TC-5457/026/98 ao Ministério Público para as providências legais.
+**Art. 2º** A Mesa da Câmara Municipal, nos termos do artigo 192 da Resolução 691/97, fica autorizada a encaminhar o Processo TC-5457/026/98 ao Ministério Público para as providências legais.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

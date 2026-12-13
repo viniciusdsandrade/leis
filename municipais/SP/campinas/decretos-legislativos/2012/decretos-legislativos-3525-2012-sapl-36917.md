@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MIGUE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36917"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36917/36917_texto_integral.pdf"
 sha256_fonte: "1b7aeb7ee2c6c15752155e8bf9ca00c2da65a3edc645a6be607c40cda8d5123f"
-sha256_texto: "fb328c9c2e08a283a7b827ad099d2c220259e611b537e77cad38dab617bec5c5"
+sha256_texto: "d697ec35b4b8747d228606f945b655b703458c510d2336be73ca22cf6818a123"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Médico 'Dr. Roberto Maia Rocha Brito' a Bruno Bernardo Duarte, pelos relevantes serviços prestados no campo da medicina ao município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

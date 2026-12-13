@@ -27,7 +27,7 @@ I - produção e defesa de um memorial; ou
 
 ll - defesa de tese original.” (NR)
 
-**Art. 2º** Acrescenta o Art. 51-A, a Lei Complementar nº 61, de 20 de dezembro de 2005, com a seguinte redação: "Art. 51-A. Ficam assegurados aos atuais docentes que se encontram assentados na classe de Titular nos quadros da UESPI, contemplados pela Portaria GR/UESPI nº 834/2001, de 05 de novembro de 2001, fundamentada no Regimento Geral da Universidade Estadual do Piauí, ﬁxado no Decreto 10.665, de 26 de outubro de 2001, publicado no DOE nº 211, em 01 de novembro de 2001, todos os direitos contidos na classe em referência, observadas as disposições desta Lei.
+**Art. 2º** Acrescenta o Art. 51-A, a Lei Complementar nº 61, de 20 de dezembro de 2005, com a seguinte redação: "Art. 51-A. Ficam assegurados aos atuais docentes que se encontram assentados na classe de Titular nos quadros da UESPI, contemplados pela Portaria GR/UESPI nº 834/2001, de 05 de novembro de 2001, fundamentada no Regimento Geral da Universidade Estadual do Piauí, fixado no Decreto 10.665, de 26 de outubro de 2001, publicado no DOE nº 211, em 01 de novembro de 2001, todos os direitos contidos na classe em referência, observadas as disposições desta Lei.
 
 **Parágrafo único.** Os professores enquadrados como Titulares Fundadores, na forma do caput, terão direito a:
 

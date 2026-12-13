@@ -43,7 +43,7 @@ Decretos de n° 10.602, de 27 de fevereiro de 1985; de n° 11.074, de 21 de nove
 
 **§ 29** - O termo inicial de contagem do tempo de serviço, para efeito do estágio probatório, retroage à data em que o servidor tenha entrado em exercício, qualquer que tenha sido o título a que se deu a admissão e a forma de remuneração.
 
-**§ 39** - É vedada a concessão de qualquer benefi cio de natureza pecuniária relativa ao período antecedente à comple tação da investidura, nos casos de prorrogação de posse ou de exer cício por iniciativa da administração.
+**§ 39** - É vedada a concessão de qualquer beneficio de natureza pecuniária relativa ao período antecedente à comple tação da investidura, nos casos de prorrogação de posse ou de exer cício por iniciativa da administração.
 
 **§ 49** - Não serão admitidas retificações contra tuais que impliquem em cometer ao servidor atribuições diversas das que esteja exercendo de fato ou para cujo desempenho não possua a escolaridade exigida por lei.
 

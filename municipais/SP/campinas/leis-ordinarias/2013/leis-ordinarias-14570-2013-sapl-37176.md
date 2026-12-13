@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37176"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37176/37176_texto_integral.pdf"
 sha256_fonte: "fcbfb7ade86029861437c9dde5b4ccf9a7bd209f027d9f90affff43b97ded4fe"
-sha256_texto: "803ea988fbc61115ae78de8169192f55f70251004465655d6329541183787def"
+sha256_texto: "2d8007f19b277732f4b074073bead23cffb2953ad019fa2a4e4687d3b7b3e1c4"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI N° 14.570 DE 08 DE JANEIRO DE 2013 INCLUI O TÓPICO “PERIGO E PREVENÇÃO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Todas as escolas do município deverão incluir o tópico “Perigo e Prevenção do Alcoolismo” no conteúdo programático da disciplina da área a ser deﬁnida pelo Executivo Municipal do órgão competente.
+**Art. 1º** Todas as escolas do município deverão incluir o tópico “Perigo e Prevenção do Alcoolismo” no conteúdo programático da disciplina da área a ser definida pelo Executivo Municipal do órgão competente.
 
 **Art. 2º** As escolas municipais implantarão programas de prevenção ao álcool e drogas com a realização de atividades curriculares e extracurriculares, de forma integrada e transversal à introdução do tópico de que trata esta Lei, complementando-o.
 

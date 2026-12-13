@@ -97,7 +97,7 @@ IJI - solicitar aos órgãos competentes o descredenciamento das instituições 
 
 IV - estabe lecer critérios objeti vos, amp la mente divulgados, para repasse de recursos aos munic ípios e entidades civis, destinados à realização da política do atendimento aos direitos da pessoa idosa:
 
-V participar da implantação, juntamente com órgãos responsáveis do governo estad ua l, do s istema de acompanhamento de programas e projetos que poss ibilitem avaliar e fi scalizar a aplicação dos recursos repassados aos municíp ios e en tidad es civ is destinados à realização da política de atendimento à pessoa idosa.
+V participar da implantação, juntamente com órgãos responsáveis do governo estad ua l, do s istema de acompanhamento de programas e projetos que poss ibilitem avaliar e fiscalizar a aplicação dos recursos repassados aos municíp ios e en tidad es civ is destinados à realização da política de atendimento à pessoa idosa.
 
 #### CAPÍTULO IV
 

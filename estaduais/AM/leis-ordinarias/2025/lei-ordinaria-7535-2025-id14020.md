@@ -33,7 +33,7 @@ NOME SÍMBOLO QUANTIDADE
 
 Assistente Jurídico de Desembargador PJ-DAI 2
 
-Função Gratiﬁcada 5 FG-5 2
+Função Gratificada 5 FG-5 2
 
 TABELA II
 
@@ -41,4 +41,4 @@ NOME SÍMBOLO QUANTIDADE
 
 Diretor de Secretaria de Vara PJ-DSV 3
 
-Função Gratiﬁcada 1 FG-1 6
+Função Gratificada 1 FG-1 6

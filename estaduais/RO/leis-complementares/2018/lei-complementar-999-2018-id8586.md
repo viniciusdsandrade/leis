@@ -53,11 +53,11 @@ Palácio do Governo do Estado de Rondônia, em 15 de outubro de 2018, 130º da R
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 15/10/2018, às 13:25, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3838574&infr… 1/2
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 15/10/2018, às 13:25, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3838574&infr… 1/2
 
 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3334509 e o código CRC EA3CD171.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3334509 e o código CRC EA3CD171.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.356641/2018-11 SEI nº 3334509
 

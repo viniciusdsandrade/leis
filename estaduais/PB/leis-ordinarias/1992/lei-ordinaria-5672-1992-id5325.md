@@ -373,7 +373,7 @@ II Matrícula de oficinas impressor as, jornais,p eri§ dices, empresas de rádi
 
 -13-
 
-III Inscriç ão de pessoa jurídic a de fins cienti fi- cos, cultur ais, benefi cente e religio sos, in- clusive todos os atos do proces so de registr o e arquiva mento ...•... ....•.• ..•..• •....• ...•... •.. 05,00 UFR
+III Inscriç ão de pessoa jurídic a de fins cienti fi- cos, cultur ais, beneficente e religio sos, in- clusive todos os atos do proces so de registr o e arquiva mento ...•... ....•.• ..•..• •....• ...•... •.. 05,00 UFR
 
 IV Inscriç ão de pessoa jurídic a para fins econôm i- cos, inclusi ve para os atos do proces so, regis- tro e arquiva mento sobre capita l:
 

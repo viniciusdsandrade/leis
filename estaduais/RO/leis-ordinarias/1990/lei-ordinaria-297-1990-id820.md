@@ -55,7 +55,7 @@ b) - na preservação da ordem pública;
 
 a) em ação de preservação da ordem blica;
 
-b) - em consequência de ferimento rece bido na preservação da ordem pública, ou doença, moléstia ou enfer midade contraídas nesta situação, ou que nelas tenham sua causa efi ciente.
+b) - em consequência de ferimento rece bido na preservação da ordem pública, ou doença, moléstia ou enfer midade contraídas nesta situação, ou que nelas tenham sua causa eficiente.
 
 Art. 29
 
@@ -71,7 +71,7 @@ f) - for condenado enquanto durar cumprimento da pena;
 
 Art. 35
 
-b) - Os oficiais da Reserva Remunerada das Forças Armadas, mediante requerimento ao Ministro de Estado cor respondente, encaminhado por intermédio da Região Militar, Distrito Naval ou Zona Aérea, desde que concluam o Curso de Adaptação de Ofi ciais com aproveitamento".
+b) - Os oficiais da Reserva Remunerada das Forças Armadas, mediante requerimento ao Ministro de Estado cor respondente, encaminhado por intermédio da Região Militar, Distrito Naval ou Zona Aérea, desde que concluam o Curso de Adaptação de Oficiais com aproveitamento".
 
 **Art. 29** - Fica alterado o $ 10 do art. 11 e transformado em parágrafo único e revogados o $ 29 do mesmo artigo, o inciso III do art. 14, letra "c" do art. 17, letras "a" e "m" do art. 29, do Decreto-Lei n° 11, de 09 de março de 1982, e demais disposições em contrário.
 

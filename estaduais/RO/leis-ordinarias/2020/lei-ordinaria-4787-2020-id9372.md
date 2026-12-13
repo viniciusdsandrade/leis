@@ -49,9 +49,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 13.012.99.997.1019.9999 RESERVA DE CONTINGÊNCIA 9999 0241 290.259.811,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011833271 e o código CRC CE9F919A.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011833271 e o código CRC CE9F919A.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.158674/2020-57 SEI nº 0011833271
 

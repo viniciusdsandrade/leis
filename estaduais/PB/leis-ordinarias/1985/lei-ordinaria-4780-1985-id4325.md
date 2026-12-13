@@ -95,7 +95,7 @@ VI - para os integrantes da Categoria Funcio nal Advogado de Ofício: código SA
 
 VII - para os integrantes das carreiras de Au ditores e Procuradores do Tribunal de Contas, símbolo TC-15, em CR$ 3.800.000 o nível inicial de vencimento; comissão
 
-VIII - para o cargo de provimento em de Secretário de Estado, simbolo SE-1, o vencimento de CR$ 1.000.000 e a gratifi cação de exercício de CR$ 8.000.000.
+VIII - para o cargo de provimento em de Secretário de Estado, simbolo SE-1, o vencimento de CR$ 1.000.000 e a gratificação de exercício de CR$ 8.000.000.
 
 **Art. 39** - A Progressão Funcional implicará no posicionamento automático do funcionário no nível de vencimento imediatamente superior ao qual pertença dentro de sua classe, sen do fixado, para efeito de hierarquia salarial, um indice constante de 58 (cinco por cento) sobre o nível de vencimento antecedente , até o limite de 7 (sete).
 

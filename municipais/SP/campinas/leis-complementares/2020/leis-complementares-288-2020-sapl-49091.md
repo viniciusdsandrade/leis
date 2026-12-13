@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49091"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49091/49091_texto_integral.pdf"
 sha256_fonte: "fc67e05c2de07e6ac0ad3532b642a622962f9e43786c6baf821fcc3bacff1834"
-sha256_texto: "d2b75ce81e3c8032ba9492f0a1a4d47399593e68b6cfdeb9f88eb298f5937321"
+sha256_texto: "4b5e5655f94ea10a3736c1373534a624d3fdbcc54e85215d4cf89380a0346a0e"
 baixado_em: "2026-10-21"
 ---
 
@@ -65,7 +65,7 @@ IV - Secretaria Municipal de Infraestrutura / Departamento de Projetos, Obras e 
 
 V - Secretaria Municipal de Planejamento e Urbanismo / Departamento de Controle Urbano, para:
 
-a) analisar os aspectos urbanísticos quanto ao uso do solo e às diretrizes viárias, verifi cando se o imóvel tem aproveitamento isolado;
+a) analisar os aspectos urbanísticos quanto ao uso do solo e às diretrizes viárias, verificando se o imóvel tem aproveitamento isolado;
 
 b) na hipótese de o imóvel ter aproveitamento isolado, encaminhar o processo para análise e manifestação de todas as secretarias municipais acerca de eventual interesse no referido imóvel, que deverá ser manifestado pelo secretário da pasta;
 
@@ -135,7 +135,7 @@ III - a drenagem, caso necessária.
 
 **§ 4º** Transcorrido o prazo estabelecido no caput, a fiscalização retornará ao local e, se constatada a não desobstrução, lavrará o competente auto de infração e imposição de multa no montante de 1.000 (mil) UFICs.
 
-**§ 5º** O autuado, no prazo de 15 (quinze) dias corridos, deverá pagar ou apresentar defesa, dirigida ao setor de fiscalização da Secretaria Municipal de Planejamento e Urbanismo, sob pena de confi rmação da penalidade imposta e de sua subsequente inscrição na Dívida Ativa.
+**§ 5º** O autuado, no prazo de 15 (quinze) dias corridos, deverá pagar ou apresentar defesa, dirigida ao setor de fiscalização da Secretaria Municipal de Planejamento e Urbanismo, sob pena de confirmação da penalidade imposta e de sua subsequente inscrição na Dívida Ativa.
 
 **§ 6º** A defesa deverá ser fundamentada, comprovando o motivo de caso fortuito ou força maior que levou ao não cumprimento da notificação.
 

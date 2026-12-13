@@ -21,7 +21,7 @@ LEI Nº 296 DE 27 DE DEZEMBRO DE 1948 Concede subvenção à Sociedade Bene fice
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promul ga a seguinte Lei:
 
-Art. 1e - Fica concedida à Sociedade Benefi cente S. Vicente de Paula, da cidade de Princeza Izabel, a partir de 10 de Janeiro de 1949, a subvenção anual de $6.000,00 (seis m11 cruzeiros).
+Art. 1e - Fica concedida à Sociedade Beneficente S. Vicente de Paula, da cidade de Princeza Izabel, a partir de 10 de Janeiro de 1949, a subvenção anual de $6.000,00 (seis m11 cruzeiros).
 
 **Art. 20** - Para atender à despesa prevista na presente lei será consignada a respectiva dotação no Orçamento para 1949.
 

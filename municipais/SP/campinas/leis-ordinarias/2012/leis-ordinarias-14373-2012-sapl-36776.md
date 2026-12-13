@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES DAR
 fonte: "https://sapl.campinas.sp.leg.br/norma/36776"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36776/36776_texto_integral.pdf"
 sha256_fonte: "2e401a360a0a3c9d9656b12a92ab51bfa57a4289bd75c6bbf9619440aaff8d9b"
-sha256_texto: "129016313fd8a90c2e3791f696e06ef015f4a27b0651e1ffd1221137f386d057"
+sha256_texto: "a9b52be6a8979c20959f0c3dfa0246fc74ef4932b5428ef5cf4fade010403dd6"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,11 +25,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica instituído no Município de Campinas o Programa Mutirões da Saúde.
 
-**Parágrafo único** O Programa Mutirões da Saúde consiste na mobilização em caráter excepcional e temporário da rede municipal de saúde, hospitais e clínicas conveniadas com o SUS e outros estabelecimentos para o atendimento dos pacientes que aguardam em ﬁla de espera.
+**Parágrafo único** O Programa Mutirões da Saúde consiste na mobilização em caráter excepcional e temporário da rede municipal de saúde, hospitais e clínicas conveniadas com o SUS e outros estabelecimentos para o atendimento dos pacientes que aguardam em fila de espera.
 
-**Art. 2º** O Executivo Municipal, através de seu órgão competente deﬁnirá em quais áreas ou especialidades que serão realizados os mutirões, baseado na demanda e na maior probabilidade de agravamento das doenças dos pacientes que aguardam atendimento.
+**Art. 2º** O Executivo Municipal, através de seu órgão competente definirá em quais áreas ou especialidades que serão realizados os mutirões, baseado na demanda e na maior probabilidade de agravamento das doenças dos pacientes que aguardam atendimento.
 
-**Art. 3º** Para a consecução do Programa o Município poderá ﬁrmar convênios e/ou parcerias com Universidades, Organizações Não Governamentais, Cooperativas e Associações.
+**Art. 3º** Para a consecução do Programa o Município poderá firmar convênios e/ou parcerias com Universidades, Organizações Não Governamentais, Cooperativas e Associações.
 
 **Art. 4º** O Poder Executivo regulamentará esta Lei no prazo de 180 (cento e oitenta) dias a contar da data de sua publicação.
 

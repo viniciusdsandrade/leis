@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37518"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37518/37518_texto_integral.pdf"
 sha256_fonte: "c5c98cc22ef38586b9eb2d9f29586de4d436dfd29747f36aac8da7c11c072bf6"
-sha256_texto: "8d4a9bfd5072d7720bb4cae4170ae2dc983e0070da0bd2e957ed0aa5c76b4cd7"
+sha256_texto: "36f6e634652190c1232b369bba43503eaab337f774c2667eae4bbb2d9e9f4100"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ AUTORIZA O PODER EXECUTIVO A CELEBRAR CONVÊNIO COM A CONCESSIONÁRIA ROTA DAS B
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e Promulgo a seguinte lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a celebrar convênio com a concessionária Rota das Bandeiras S/A, para a execução de serviços de conservação e manutenção nas estradas vicinais identiﬁcadas no item II do Anexo 06 do Edital de Concorrência Pública Internacional nº 02/2008, referente à exploração do Sistema Rodoviário Corredor Dom Pedro I.
+**Art. 1º** - Fica o Poder Executivo autorizado a celebrar convênio com a concessionária Rota das Bandeiras S/A, para a execução de serviços de conservação e manutenção nas estradas vicinais identificadas no item II do Anexo 06 do Edital de Concorrência Pública Internacional nº 02/2008, referente à exploração do Sistema Rodoviário Corredor Dom Pedro I.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

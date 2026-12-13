@@ -33,7 +33,7 @@ II - prova de que está em efetivo exercicio e ser ve desinteressadamente a cole
 
 III - não remunere a qualquer titulo os cargos de sua diretoria e que a entidade não distribui lucros, bonifica- ções ou vantagens a dirigentes e mantenedores sob nenhuma forma ou pretexto;
 
-IV - que comprovadamente, mediante relatório a presentado, promove educação, assistência social, ou exerça ati vidades de pesquisa científicas, culturais, artisticas, ou fi lantrópicas de caráter geral ou indiscriminatório; e
+IV - que comprovadamente, mediante relatório a presentado, promove educação, assistência social, ou exerça ati vidades de pesquisa científicas, culturais, artisticas, ou filantrópicas de caráter geral ou indiscriminatório; e
 
 - não tenham caráter religioso.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARTUR
 fonte: "https://sapl.campinas.sp.leg.br/norma/22850"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/22850/22850_texto_integral.pdf"
 sha256_fonte: "c16d7b5a71cc5ce8322b6896b6b5ba4c1a15a3a7fdb4151851d3f7a463698726"
-sha256_texto: "305a3e0a9105c5ea09b757d87f2af0342d0e09d305130a9aaddc920c35a73295"
+sha256_texto: "8851927202e2d82c6eec21b8aeba6896bd6cfeebd914700f4d73227fe68d6d9e"
 baixado_em: "2026-10-22"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Aurélio Cláudio, promulgo, n
 
 Art. 1º- Fica instituído no Município de Campinas, o Sistema de Divulgação de Ofertas de Empregos por meio da colocação de painéis informativos nos terminais do sistema de transporte público urbano do Município de Campinas.
 
-**Art. 2º** – A administração pública estabelecerá critérios para que as empresas agenciadoras de empregos se utilizem dos espaços destinados para este fi m, determinando:
+**Art. 2º** – A administração pública estabelecerá critérios para que as empresas agenciadoras de empregos se utilizem dos espaços destinados para este fim, determinando:
 
 a) os locais a serem fixados os anúncios;
 

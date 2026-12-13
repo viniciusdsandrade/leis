@@ -109,7 +109,7 @@ j) - regimento interno.
 
 a) - cumprir, estritamente, os princípios estabeleci- dos pelas normas fixadas nesta Lei;
 
-b) - observar as instruções e programas de ensino ofi cialmente expedidos pelos órgaos competentes;
+b) - observar as instruções e programas de ensino oficialmente expedidos pelos órgaos competentes;
 
 c) - fornecer ao Departamento de Educação, à Superin- tendência do Ensino Normal e às repartiçoes incumbidas de serviços de estatística e saude pública, informaçoes e dados necessários è execu çao dos mesmos serviços;
 
@@ -359,7 +359,7 @@ a) - periodos letivos de 1º de março a 30 de junho e de 1º de agosto a 30 de 
 
 b) - períodos de férias de 16 de dezembro a 15 de fe vereiro e todo o mês de julho.
 
-**Parágrafo único** - A primeira quinzena de dezembro fi cará reservada aos exames orais de primeira época e a segunda meta de de fevereiro aos exames de sagunda época e do vestibular.
+**Parágrafo único** - A primeira quinzena de dezembro ficará reservada aos exames orais de primeira época e a segunda meta de de fevereiro aos exames de sagunda época e do vestibular.
 
 **Art. 329** - Os períodos e detas fixadas ro artigo an- terior poderão ser modificados, contanto que essa modificaçao nao
 

@@ -39,7 +39,7 @@ F ' -"'O- '·'0 - -n. - -- OI" c rJ'..L
 
 \_. ... . \_~...\_ '
 
-Art. 2' - O Muninlpio de Dam ii o fi ca i nt~grado a Comarca de Cui té .
+Art. 2' - O Muninlpio de Dam ii o fica i nt~grado a Comarca de Cui té .
 
 Art . 3º - A instalação do Munir.Jpio da r - se - á em 1 2 de Janeiro , com a posse do rrefeito . Vi~e - Prefeilo e Verea- do res, eleitos em p)cj to direto e s imult~nco com os demais muni- <:Ípios do Pa is .
 

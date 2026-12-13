@@ -139,7 +139,7 @@ XII — promover a tutela das pessoas necessitadas, vítimas de discriminação 
 
 origem, raça, etnia, sexo, orientação sexual, identidade de gênero, cor, idade, estado civil, condiçã
 
-econômica, filosofi a ou convicção política, religião, de fi ciência Fsica, imunológica, sensorial ou metal cumprimento de pena, ou em razão de qualquer outra particularida.de ou condição;
+econômica, filosofia ou convicção política, religião, deficiência Fsica, imunológica, sensorial ou metal cumprimento de pena, ou em razão de qualquer outra particularida.de ou condição;
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 

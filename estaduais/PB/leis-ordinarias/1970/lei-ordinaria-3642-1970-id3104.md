@@ -47,7 +47,7 @@ I - Diretoria Geral
 
 II - Divisão Administrativa
 
-III - Divisão Técnica Parágrafo Unico - O regulamento do DETEIPA, especifi cará a estruturação de cada um dos órgãos indicados neste artigo, e as respectivas atribuições.
+III - Divisão Técnica Parágrafo Unico - O regulamento do DETEIPA, especificará a estruturação de cada um dos órgãos indicados neste artigo, e as respectivas atribuições.
 
 **Art. 3º** - O Quadro de Pessoal do DETELPA é o discri-
 

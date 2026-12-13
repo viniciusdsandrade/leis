@@ -45,7 +45,7 @@ Senhor João Batista dos Santos Filho,
 
 Ao cumprimentá-lo, comunico a Vossa Senhoria que acolhendo proposição da Deputada Gracinha Mão Santa, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, conceder-lhe a a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 861, de 22 de maio de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

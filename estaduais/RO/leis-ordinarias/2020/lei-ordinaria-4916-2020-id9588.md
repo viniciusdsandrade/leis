@@ -293,27 +293,27 @@ Básica e de Valorização dos Profissionais da Educação - FUNDEB Recursos Des
 
 FETERO 64 Recursos Destinados ao Fundo de Governança Climática e Serviços Ambientais - FUNCLIMA
 
-**§ 4°** As categorias de programação de que tratam esta Lei serão identiﬁcadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais, com indicação do produto, da unidade de medida e da meta física, respeitando a especificação constante do Plano Plurianual 2020-2023.
+**§ 4°** As categorias de programação de que tratam esta Lei serão identificadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais, com indicação do produto, da unidade de medida e da meta física, respeitando a especificação constante do Plano Plurianual 2020-2023.
 
-**§ 5°** Cada Atividade, Projeto e Operação Especial identiﬁcará a Função e a Subfunção às quais se vinculam, respeitadas as codiﬁcações da Portaria n° 42, de 14 de abril de 1999, do Ministério da Economia.
+**§ 5°** Cada Atividade, Projeto e Operação Especial identificará a Função e a Subfunção às quais se vinculam, respeitadas as codificações da Portaria n° 42, de 14 de abril de 1999, do Ministério da Economia.
 
-**§ 6°** O Projeto de Lei Orçamentária de 2021, bem como, os créditos adicionais, não poderão conter modalidade de aplicação “a deﬁnir” - 99, ressalvadas a Reserva de Contingência, de que trata o artigo 10 e a Reserva de Regime Próprio de Previdência.
+**§ 6°** O Projeto de Lei Orçamentária de 2021, bem como, os créditos adicionais, não poderão conter modalidade de aplicação “a definir” - 99, ressalvadas a Reserva de Contingência, de que trata o artigo 10 e a Reserva de Regime Próprio de Previdência.
 
 **§ 7°** A Reserva do Regime Próprio de Previdência Social será alocada na Unidade Orçamentária Fundo Previdenciário, Capitalizado do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON, e será classificada no Grupo de Natureza de Despesa 9.
 
-**§ 8°** O superavit ﬁnanceiro proveniente de reprogramação do saldo ﬁnanceiro aberto por Crédito Suplementar e incorporado na execução orçamentária, consoante os mandamentos legais dispostos no § 1°, inciso I do artigo 43 da Lei Federal n° 4.320, será devidamente identiﬁcado no seu Grupo de Destinação de Recursos que antecederá o código da especiﬁcação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN, especiﬁcados pelo código 3 - Recursos do Tesouro de Exercícios Anteriores, e pelo código 6 - Recursos de outras Fontes de Exercícios Anteriores.
+**§ 8°** O superavit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Suplementar e incorporado na execução orçamentária, consoante os mandamentos legais dispostos no § 1°, inciso I do artigo 43 da Lei Federal n° 4.320, será devidamente identificado no seu Grupo de Destinação de Recursos que antecederá o código da especificação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN, especificados pelo código 3 - Recursos do Tesouro de Exercícios Anteriores, e pelo código 6 - Recursos de outras Fontes de Exercícios Anteriores.
 
-**Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação especíﬁca, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de no mínimo 0,5% (meio por
+**Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação específica, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de no mínimo 0,5% (meio por
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 8/27
 
-cento) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2021, e será destinada a atender passivos contingentes, outros riscos e eventos ﬁscais imprevistos.
+cento) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2021, e será destinada a atender passivos contingentes, outros riscos e eventos fiscais imprevistos.
 
 **§ 1°** A Reserva de Contingência será considerada como despesa primária para fins de apuração do resultado fiscal.
 
 **§ 2°** Os recursos da Reserva de Contingência são destinados ao atendimento de passivos contingentes, de eventos fiscais imprevistos, concomitante com o artigo 5°, inciso III, alínea “b” da Lei Complementar n° 101, de 2000, e de abertura de créditos adicionais nos termos do Decreto-Lei n° 1.763, de 16 de janeiro de 1980, e do artigo 8° da Portaria Interministerial STN/ SOF n° 163, de 4 de maio de 2001.
 
-**§ 3°** A Reserva de Contingência prevista no caput deste artigo será alocada na Unidade Orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, e será classiﬁcada no Grupo de Natureza de Despesa 9.
+**§ 3°** A Reserva de Contingência prevista no caput deste artigo será alocada na Unidade Orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, e será classificada no Grupo de Natureza de Despesa 9.
 
 **Art. 11.** A Lei Orçamentária discriminará em categorias de programações específicas, as dotações destinadas:
 
@@ -333,7 +333,7 @@ VI - à reserva de contingência.
 
 ##### Seção I Das Diretrizes Gerais
 
-**Art. 12.** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas do Estado - TCE e a Defensoria Pública do Estado - DPE, incluirão no Sistema de Planejamento Governamental - SIPLAG ou outro que venha substituí-lo, suas respectivas propostas orçamentárias, observadas as Diretrizes e os Parâmetros estabelecidos nesta Lei, para ﬁns de consolidação do Projeto de Lei Orçamentária, no período de 17 a 28 de agosto de 2020, tendo em vista o prazo de entrega do PLOA 2021, conforme inciso II do § 3° do artigo 135 da Constituição Estadual.
+**Art. 12.** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas do Estado - TCE e a Defensoria Pública do Estado - DPE, incluirão no Sistema de Planejamento Governamental - SIPLAG ou outro que venha substituí-lo, suas respectivas propostas orçamentárias, observadas as Diretrizes e os Parâmetros estabelecidos nesta Lei, para fins de consolidação do Projeto de Lei Orçamentária, no período de 17 a 28 de agosto de 2020, tendo em vista o prazo de entrega do PLOA 2021, conforme inciso II do § 3° do artigo 135 da Constituição Estadual.
 
 **Art. 13.** O Poder Executivo deve encaminhar à Assembleia Legislativa, ao Tribunal de Contas, ao Tribunal de Justiça, ao Ministério Público e à Defensoria Pública do Estado, até o dia 24 de julho de 2020, a estimativa da receita, conforme disposto no artigo 16.
 
@@ -347,11 +347,11 @@ alternativas compatíveis com o cenário para subsidiar a estimativa da Receita 
 
 **Art. 14.** O Chefe do Poder Executivo deverá estabelecer, por Decreto, até 30 (trinta) dias após a publicação da LOA 2021, para cada Unidade Orçamentária, a programação financeira e o cronograma de desembolso.
 
-**§ 1°** O desembolso dos recursos ﬁnanceiros correspondentes aos créditos orçamentários e adicionais, consignados na Lei Orçamentária Anual aos Poderes Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do Estado, será feito até o dia 20 (vinte) de cada mês.
+**§ 1°** O desembolso dos recursos financeiros correspondentes aos créditos orçamentários e adicionais, consignados na Lei Orçamentária Anual aos Poderes Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do Estado, será feito até o dia 20 (vinte) de cada mês.
 
-**§ 2°** No caso de descumprimento da obrigação do recolhimento das obrigações patronais pelos poderes e órgãos mencionados no § 1° deste artigo, ﬁca assegurado ao Poder Executivo a retenção ﬁnanceira no montante correspondente à parcela da obrigação patronal não liquidada, relativa ao Instituto de Previdência dos Servidores do Estado de Rondônia - IPERON, que perdurará até a regularização da pendência.
+**§ 2°** No caso de descumprimento da obrigação do recolhimento das obrigações patronais pelos poderes e órgãos mencionados no § 1° deste artigo, fica assegurado ao Poder Executivo a retenção financeira no montante correspondente à parcela da obrigação patronal não liquidada, relativa ao Instituto de Previdência dos Servidores do Estado de Rondônia - IPERON, que perdurará até a regularização da pendência.
 
-**§ 3°** Tendo em vista a obtenção das metas ﬁscais de que trata o Demonstrativo 1 do Anexo de Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
+**§ 3°** Tendo em vista a obtenção das metas fiscais de que trata o Demonstrativo 1 do Anexo de Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
 
 ##### Seção II Da Estimativa da Receita
 
@@ -365,7 +365,7 @@ II - metodologia de cálculo e premissas utilizadas.
 
 **§ 1°** Se estimada a receita, com considerações deste artigo no Projeto de Lei Orçamentária:
 
-I - serão identiﬁcadas as proposições de alterações na legislação e especiﬁcada a Receita Adicional Esperada, em decorrência de cada uma das propostas e seus dispositivos; e
+I - serão identificadas as proposições de alterações na legislação e especificada a Receita Adicional Esperada, em decorrência de cada uma das propostas e seus dispositivos; e
 
 II - será apresentada programação especial de despesas condicionadas à aprovação das respectivas alterações na legislação.
 
@@ -383,9 +383,9 @@ III - de até 25% (vinte e cinco por cento) das dotações relativas às Ações
 
 **Art. 18.** Na programação da despesa não será permitido:
 
-I - ﬁxar despesas sem que estejam deﬁnidas as respectivas Fontes de Recursos e legalmente instituídas as Unidades Executoras; e
+I - fixar despesas sem que estejam definidas as respectivas Fontes de Recursos e legalmente instituídas as Unidades Executoras; e
 
-II - incluir Projetos com a mesma ﬁnalidade em mais de uma Unidade Orçamentária, exceto para os casos em que exista competência concorrente em relação ao objeto do Projeto, no âmbito do Poder Executivo.
+II - incluir Projetos com a mesma finalidade em mais de uma Unidade Orçamentária, exceto para os casos em que exista competência concorrente em relação ao objeto do Projeto, no âmbito do Poder Executivo.
 
 **Art. 19.** Além da observância das Prioridades e Metas fixadas para 2021, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão projetos novos se:
 
@@ -393,7 +393,7 @@ I - tiverem sido adequadamente contemplados todos os projetos em andamento;
 
 II - os recursos alocados viabilizarem a conclusão de uma etapa ou a obtenção de uma unidade completa, considerando-se as contrapartidas de que trata o inciso II do caput do artigo 40; e
 
-III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão anual e tiverem sua viabilidade técnica, econômica e ﬁnanceira comprovadas.
+III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão anual e tiverem sua viabilidade técnica, econômica e financeira comprovadas.
 
 **Parágrafo único.** Não se incluem entre os projetos em andamento de que trata este artigo, aqueles cuja execução estiver paralisada em virtude de decisão judicial, decisão do Tribunal de Contas do Estado - TCE ou do Tribunal de Contas da União.
 
@@ -401,11 +401,11 @@ III - forem compatíveis ao Plano Plurianual 2020-2023, quanto à sua revisão a
 
 ##### Seção IV Das Vedações
 
-**Art. 21.** Na LOA de 2021 ou nos créditos adicionais que a modiﬁcam, ficam vedados:
+**Art. 21.** Na LOA de 2021 ou nos créditos adicionais que a modificam, ficam vedados:
 
 I - pagamento, a qualquer título, a empresas privadas que tenham em seu quadro diretivo, servidor público da ativa, empregado de empresa pública ou de sociedade de economia mista; e
 
-II - aquisição de passagens aéreas para servidor ou membro dos Poderes e dos Órgãos autônomos que não seja exclusivamente em classe econômica, ressalvados os casos devidamente justiﬁcados pelo Chefe do respectivo Poder ou Órgão Autônomo.
+II - aquisição de passagens aéreas para servidor ou membro dos Poderes e dos Órgãos autônomos que não seja exclusivamente em classe econômica, ressalvados os casos devidamente justificados pelo Chefe do respectivo Poder ou Órgão Autônomo.
 
 **Art. 22.** Não poderão ser destinados recursos para atender a despesas com:
 
@@ -415,23 +415,23 @@ I - ações que não sejam de competência exclusiva do Estado, comum ao Estado 
 
 II - entidades de servidores, excetuadas àquelas que promovam ações de Educação, Saúde, Assistência Social e Habitação, bem como as creches e escolas voltadas ao atendimento pré-escolar; e
 
-III - pagamento, a qualquer título, a Servidor da Administração Pública Estadual ou empregado de empresa pública ou de Sociedade de Economia Mista do Estado, por serviços de consultoria ou assistência técnica, inclusive os custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, ﬁrmados com Órgãos ou Entidades de direito público ou privado, nacionais ou internacionais.
+III - pagamento, a qualquer título, a Servidor da Administração Pública Estadual ou empregado de empresa pública ou de Sociedade de Economia Mista do Estado, por serviços de consultoria ou assistência técnica, inclusive os custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, firmados com Órgãos ou Entidades de direito público ou privado, nacionais ou internacionais.
 
 **Art. 23.** É vedada a inclusão, na LOA e em seus Créditos Adicionais, de dotações a título de subvenções sociais, ressalvadas aquelas destinadas à cobertura de despesas de Entidades Privadas Sem Fins Lucrativos, de atividades de natureza continuada, que preencham uma das seguintes condições:
 
-I - sejam vinculadas a organismos nacionais e internacionais de natureza ﬁlantrópica, institucional ou assistencial e com reconhecimento pelo Certificado de Entidade Beneficente de Assistência Social - CEBAS; e
+I - sejam vinculadas a organismos nacionais e internacionais de natureza filantrópica, institucional ou assistencial e com reconhecimento pelo Certificado de Entidade Beneficente de Assistência Social - CEBAS; e
 
 II - atendam ao disposto no artigo 204 da Constituição Federal ou no artigo 61 do Ato das Disposições Constitucionais Transitórias - ADCT.
 
 **Art. 24.** É vedada a inclusão de dotações na Lei Orçamentária e em seus Créditos Adicionais, a
 
-título de “contribuições” para Entidades Privadas, ressalvadas as sem ﬁns lucrativos e desde que atendam, primordialmente à uma das seguintes condições:
+título de “contribuições” para Entidades Privadas, ressalvadas as sem fins lucrativos e desde que atendam, primordialmente à uma das seguintes condições:
 
 I - de atendimento direto e gratuito ao público e voltado ao ensino ou representativa da comunidade escolar das escolas públicas estaduais e municipais do ensino básico, incluindo as transferências destinadas ao pagamento das despesas com pessoal e outras despesas correntes abrangidas no Termo pactuado, bem como dispêndios de capital;
 
 II - voltadas às ações de Saúde e de atendimento direto e gratuito ao público;
 
-III - de serviços sociais autônomos, Organizações Sociais, Organizações Sociais de Interesse Público, Organizações de Sociedade Civil e fundações privadas, conforme deﬁnidos nas Leis n° 13.019, de 2014, n° 9.637, de 1998, n° 9.790, de 1999 e n° 10.406, de 2002;
+III - de serviços sociais autônomos, Organizações Sociais, Organizações Sociais de Interesse Público, Organizações de Sociedade Civil e fundações privadas, conforme definidos nas Leis n° 13.019, de 2014, n° 9.637, de 1998, n° 9.790, de 1999 e n° 10.406, de 2002;
 
 IV - de atendimento direto e gratuito ao público e voltadas à atividade cultural, ao esporte e lazer;
 
@@ -441,17 +441,17 @@ VI - de Órgãos representativos dos Tribunais e Órgãos autônomos.
 
 ##### Seção V Das Sentenças Judiciais
 
-**Art. 25.** As despesas com o pagamento de Precatório Judicial e Requisição de Pequeno Valor - RPV, devem ser identiﬁcadas como operações especiais, ter dotação orçamentária especíﬁca e não podem ser canceladas por meio de Decreto para atender outras finalidades.
+**Art. 25.** As despesas com o pagamento de Precatório Judicial e Requisição de Pequeno Valor - RPV, devem ser identificadas como operações especiais, ter dotação orçamentária específica e não podem ser canceladas por meio de Decreto para atender outras finalidades.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 12/27
 
 **Art. 26.** A dotação orçamentária e o pagamento de Precatórios constarão na Unidade Orçamentária Recursos sob a Supervisão da SEFIN - RS- SEFIN.
 
-**§ 1°** A RS-SEFIN deverá abrir domicílio bancário especíﬁco para depósitos e pagamentos de precatórios.
+**§ 1°** A RS-SEFIN deverá abrir domicílio bancário específico para depósitos e pagamentos de precatórios.
 
 **§ 2°** A RS-SEFIN obedecerá a ordem de pagamento de precatórios estabelecida pelo Tribunal de Justiça do Estado de Rondônia.
 
-**Art. 27.** Para ﬁns de acompanhamento e controle, os Órgãos da Administração Pública Estadual Direta e Indireta submeterão os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, antes do atendimento da requisição judicial, analisadas as Normas e orientações, baixadas por aquela Unidade.
+**Art. 27.** Para fins de acompanhamento e controle, os Órgãos da Administração Pública Estadual Direta e Indireta submeterão os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, antes do atendimento da requisição judicial, analisadas as Normas e orientações, baixadas por aquela Unidade.
 
 **Parágrafo único.** Sem prejuízo do disposto no caput, o Procurador-Geral do Estado poderá incumbir os Órgãos Jurídicos das Autarquias e Fundações Públicas, que lhes são vinculados, do exame dos processos pertinentes aos Precatórios devidos por essas Entidades.
 
@@ -467,11 +467,11 @@ III - pagamento da dívida fundada interna, externa e dívida confessada.
 
 ##### Seção VI Das Diretrizes Específicas dos Orçamentos Fiscal e da Seguridade Social
 
-**Art. 29.** O Orçamento Fiscal e o Orçamento da Seguridade Social discriminarão a despesa por Unidade Orçamentária, detalhada por categoria de programação, com suas respectivas dotações, especiﬁcando a Esfera Orçamentária, a Fonte de Recursos, a Categoria Econômica, os Grupos de Despesas e a Modalidade de Aplicação.
+**Art. 29.** O Orçamento Fiscal e o Orçamento da Seguridade Social discriminarão a despesa por Unidade Orçamentária, detalhada por categoria de programação, com suas respectivas dotações, especificando a Esfera Orçamentária, a Fonte de Recursos, a Categoria Econômica, os Grupos de Despesas e a Modalidade de Aplicação.
 
-**Art. 30.** A criação de Autarquias, Fundações e Fundos, no âmbito do Estado ﬁca condicionada à prévia manifestação e análise quanto à situação orçamentária e financeira pela SEPOG e SEFIN.
+**Art. 30.** A criação de Autarquias, Fundações e Fundos, no âmbito do Estado fica condicionada à prévia manifestação e análise quanto à situação orçamentária e financeira pela SEPOG e SEFIN.
 
-**Art. 31.** As transferências de recursos destinados a aporte de capital às empresas em que o Estado detenha a maioria do capital social, deverão constar obrigatoriamente, nas Unidades a que estão vinculadas, com codiﬁcação especíﬁca para cada Unidade recebedora.
+**Art. 31.** As transferências de recursos destinados a aporte de capital às empresas em que o Estado detenha a maioria do capital social, deverão constar obrigatoriamente, nas Unidades a que estão vinculadas, com codificação específica para cada Unidade recebedora.
 
 ##### Seção VII Do Monitoramento e Avaliação
 
@@ -479,11 +479,11 @@ III - pagamento da dívida fundada interna, externa e dívida confessada.
 
 estabelecer normas complementares necessárias à implantação, execução e operacionalização do processo de acompanhamento físico e financeiro e de avaliação do PPA.
 
-**Art. 33.** Os Órgãos do Poder Executivo, abrangendo seus Fundos, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista, pertencentes aos orçamentos ﬁscais e da Seguridade Social, responsáveis por Programas e Ações, devem manter atualizadas, no Sistema de Planejamento Governamental - SIPLAG/RO, as informações referentes à execução física e ﬁnanceira das ações sob sua responsabilidade, na forma estabelecida pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
+**Art. 33.** Os Órgãos do Poder Executivo, abrangendo seus Fundos, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista, pertencentes aos orçamentos fiscais e da Seguridade Social, responsáveis por Programas e Ações, devem manter atualizadas, no Sistema de Planejamento Governamental - SIPLAG/RO, as informações referentes à execução física e financeira das ações sob sua responsabilidade, na forma estabelecida pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
 
 **Parágrafo único.** Aplica-se aos órgãos dos Poderes Legislativo, Judiciário e Ministério Público, Tribunal de Contas do Estado, Defensoria Pública do Estado, responsáveis por programas, o disposto no caput deste artigo.
 
-**Art. 34.** O monitoramento físico e ﬁnanceiro das ações governamentais será realizado por meio de objetos de execução, vinculados às ações de caráter finalístico.
+**Art. 34.** O monitoramento físico e financeiro das ações governamentais será realizado por meio de objetos de execução, vinculados às ações de caráter finalístico.
 
 **Parágrafo único.** Entende-se por objeto de execução, o instrumento de programação do produto da ação do qual resulta um bem ou serviço destinado a um público-alvo, ofertado à sociedade ou ao próprio Estado.
 
@@ -501,35 +501,35 @@ II - não liberação das cotas subsequentes do cronograma de desembolso.
 
 **Art. 36.** A destinação de recursos orçamentários, incluindo as Emendas Parlamentares, às entidades privadas sem fins lucrativos deverá observar:
 
-I - a Lei especíﬁca que expressamente deﬁna a destinação de recursos às entidades beneﬁciadas, nos termos das disposições do artigo 26 da Lei Complementar n° 101, de 2000;
+I - a Lei específica que expressamente defina a destinação de recursos às entidades beneficiadas, nos termos das disposições do artigo 26 da Lei Complementar n° 101, de 2000;
 
 II - os dispositivos, no que couber, da Lei n° 13.019, de 31 de julho de 2014, que institui normas gerais para as parcerias entre a Administração Pública e as Organizações da Sociedade Civil;
 
 III - adimplência com os órgãos da Administração Pública Estadual e, prova de funcionamento regular da Entidade com relatórios auditados de sua contabilidade e comprovante do mandato de sua diretoria;
 
-IV- os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualiﬁcação de Entidades Privadas sem fins lucrativos, como Organizações Sociais; e
+IV- os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualificação de Entidades Privadas sem fins lucrativos, como Organizações Sociais; e
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 14/27
 
 V - outros requisitos que venham a ser estabelecidos por legislação específica.
 
-**Parágrafo único.** As Entidades a que se refere o caput estarão submetidas à ﬁscalização do Poder Público, com a ﬁnalidade de apurar o cumprimento de metas e objetivos para os quais receberam os recursos.
+**Parágrafo único.** As Entidades a que se refere o caput estarão submetidas à fiscalização do Poder Público, com a finalidade de apurar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
-**Art. 37.** As transferências voluntárias de recursos do Estado para os Municípios, a título de cooperação, auxílio ou assistência ﬁnanceira dependerão da comprovação, por parte da Unidade beneﬁciada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no artigo 25 da
+**Art. 37.** As transferências voluntárias de recursos do Estado para os Municípios, a título de cooperação, auxílio ou assistência financeira dependerão da comprovação, por parte da Unidade beneficiada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no artigo 25 da
 
 Lei Complementar n° 101, de 2000, e em legislação específica.
 
-**Art. 38.** As despesas administrativas com gerenciamento, assistência técnica e ﬁscalização, decorrentes das transferências ﬁnanceiras previstas no artigo 37, poderão correr à conta das dotações destinadas às respectivas transferências.
+**Art. 38.** As despesas administrativas com gerenciamento, assistência técnica e fiscalização, decorrentes das transferências financeiras previstas no artigo 37, poderão correr à conta das dotações destinadas às respectivas transferências.
 
-**Art. 39.** Os aportes de recursos orçamentários às Entidades da Administração Indireta do Estado, inclusive às empresas públicas estaduais dependentes, serão baseados nos parâmetros deﬁnidos no Plano Plurianual - PPA 2020-2023, e associados a Metas e prioridades estabelecidas nesta Lei.
+**Art. 39.** Os aportes de recursos orçamentários às Entidades da Administração Indireta do Estado, inclusive às empresas públicas estaduais dependentes, serão baseados nos parâmetros definidos no Plano Plurianual - PPA 2020-2023, e associados a Metas e prioridades estabelecidas nesta Lei.
 
-**Parágrafo único.** A transferência de recursos a Entidades Privadas, respeitado o disposto nesta Lei, terá a sua execução orçamentária classiﬁcada em Projetos e Atividades dos Programas relacionados com o objetivo da transferência a ser efetuada.
+**Parágrafo único.** A transferência de recursos a Entidades Privadas, respeitado o disposto nesta Lei, terá a sua execução orçamentária classificada em Projetos e Atividades dos Programas relacionados com o objetivo da transferência a ser efetuada.
 
-**Art. 40.** As transferências voluntárias de recursos do Estado a serem consignadas na Lei Orçamentária e em seus Créditos Adicionais para os municípios, a título de cooperação, auxílios ou assistência ﬁnanceira dependerão da comprovação por parte da Unidade beneﬁciada, no ato da assinatura do instrumento original, de que:
+**Art. 40.** As transferências voluntárias de recursos do Estado a serem consignadas na Lei Orçamentária e em seus Créditos Adicionais para os municípios, a título de cooperação, auxílios ou assistência financeira dependerão da comprovação por parte da Unidade beneficiada, no ato da assinatura do instrumento original, de que:
 
 I - institui, regulamenta e arrecada todos os impostos previstos no artigo 156 da Constituição Federal;
 
-II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade ﬁnanceira da respectiva Unidade beneﬁciada, tendo como limite mínimo:
+II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva Unidade beneficiada, tendo como limite mínimo:
 
 a) sem contrapartida para municípios com até 25.000 (vinte e cinco mil) habitantes;
 
@@ -537,39 +537,39 @@ b) 5% (cinco por cento) para os municípios de 25.000 (vinte e cinco mil) a 50.0
 
 c) 10% (dez por cento) para os demais.
 
-**§ 1°** Os limites mínimos de contrapartida ﬁxados no inciso II deste artigo poderão ser reduzidos quando os recursos transferidos pelo Estado:
+**§ 1°** Os limites mínimos de contrapartida fixados no inciso II deste artigo poderão ser reduzidos quando os recursos transferidos pelo Estado:
 
 I - forem oriundos das doações de Organismos Internacionais, de Governos Estrangeiros e do Fundo para Infraestrutura de Transporte e Habitação - FITHA;
 
 II - destinarem-se a municípios que se encontrem em situação de calamidade pública formalmente reconhecida, durante o período que esta subsistir; e
 
-III - beneﬁciarem os municípios acima de 25.000 (vinte e cinco mil) habitantes, com menor Índice de Desenvolvimento Humano - IDH.
+III - beneficiarem os municípios acima de 25.000 (vinte e cinco mil) habitantes, com menor Índice de Desenvolvimento Humano - IDH.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 15/27
 
-**§ 2°** A contrapartida poderá ser atendida por meio de recursos ﬁnanceiros e de bens ou serviços economicamente mensuráveis e, quando aceita, deverá ser fundamentada e constar do instrumento, cláusula que indique a forma de aferição do valor correspondente e estar devidamente assegurado.
+**§ 2°** A contrapartida poderá ser atendida por meio de recursos financeiros e de bens ou serviços economicamente mensuráveis e, quando aceita, deverá ser fundamentada e constar do instrumento, cláusula que indique a forma de aferição do valor correspondente e estar devidamente assegurado.
 
 **§ 3°** Caberá ao Órgão transferidor acompanhar a execução das Atividades, Projetos ou Operações Especiais, desenvolvidos com os recursos transferidos.
 
-**§ 4°** A veriﬁcação das condições previstas nos incisos do caput deste artigo, dar-se-á na formalização do convênio.
+**§ 4°** A verificação das condições previstas nos incisos do caput deste artigo, dar-se-á na formalização do convênio.
 
 **§ 5°** Os documentos comprobatórios exigidos pelos Órgãos transferidores, que não constarem prazo de validade, serão considerados válidos pelo prazo de 90 (noventa) dias, a contar da data de sua emissão.
 
 **§ 6°** As subvenções sociais deverão ser transferidas por meio das Unidades Orçamentárias que desenvolvam as ações específicas.
 
-**§ 7°** Em caso de crise na economia, por Decreto devidamente fundamentado, ﬁca o Poder Executivo autorizado a dispensar a contrapartida prevista no inciso II do § 1° deste artigo.
+**§ 7°** Em caso de crise na economia, por Decreto devidamente fundamentado, fica o Poder Executivo autorizado a dispensar a contrapartida prevista no inciso II do § 1° deste artigo.
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES RELATIVAS À DÍVIDA PÚBLICA ESTADUAL
 
-**Art. 41.** A atualização monetária do principal da dívida mobiliária reﬁnanciada do Estado não poderá superar, no exercício de 2021, a variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, disponibilizado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
+**Art. 41.** A atualização monetária do principal da dívida mobiliária refinanciada do Estado não poderá superar, no exercício de 2021, a variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, disponibilizado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
 
 **Art. 42.** A administração da dívida interna e externa contratada e a captação de recursos por Órgãos ou Entidades da Administração Pública Estadual, obedecida a legislação em vigor, limitar-se-ão à necessidade de recursos para atender:
 
-I - mediante operações ou doações, junto a instituições ﬁnanceiras nacionais e internacionais, públicas ou privadas, organismos internacionais e Órgãos ou Entidades governamentais:
+I - mediante operações ou doações, junto a instituições financeiras nacionais e internacionais, públicas ou privadas, organismos internacionais e Órgãos ou Entidades governamentais:
 
 a) ao serviço da dívida interna e externa de cada Órgão ou Entidade;
 
-b) aos investimentos deﬁnidos nas metas e prioridades do Governo do Estado; e
+b) aos investimentos definidos nas metas e prioridades do Governo do Estado; e
 
 c) ao aumento de capital das sociedades em que o Estado detenha, direta ou indiretamente, a maioria do capital social com direito a voto;
 
@@ -581,7 +581,7 @@ b) à amortização do endividamento; e
 
 c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdência dos Servidores Públicos - RPPS.
 
-**Art. 43.** Na LOA, as despesas com amortizações, juros e demais encargos da dívida serão ﬁxadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa.
+**Art. 43.** Na LOA, as despesas com amortizações, juros e demais encargos da dívida serão fixadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 16/27
 
@@ -593,7 +593,7 @@ I - às exigências dos artigos 16 e 17 da Lei Complementar n° 101, de 2000, e 
 
 II - ao limite legal de comprometimento aplicado às despesas com pessoal inativo.
 
-**Parágrafo único.** Também é nulo de pleno direito, o ato de que resulte aumento da despesa com pessoal expedido nos 180 (cento e oitenta) dias anteriores ao ﬁnal do mandato do titular do respectivo Poder ou Órgão referido, no artigo 20 da Lei Complementar n° 101, de 2000.
+**Parágrafo único.** Também é nulo de pleno direito, o ato de que resulte aumento da despesa com pessoal expedido nos 180 (cento e oitenta) dias anteriores ao final do mandato do titular do respectivo Poder ou Órgão referido, no artigo 20 da Lei Complementar n° 101, de 2000.
 
 **Art. 45.** Caso a despesa de pessoal ultrapasse o limite de 95% (noventa e cinco por cento) dos limites a que se refere o artigo 20 da Lei Complementar n° 101, de 2000, a contratação de horas-extras no respectivo Poder ou Órgão somente pode ocorrer para atender:
 
@@ -607,9 +607,9 @@ IV - às situações de emergência, reconhecidas por ato próprio dos Chefes do
 
 V - às Unidades Prisionais.
 
-**Art. 46.** O Projeto de Lei que trate de acréscimos nas despesas de pessoal, não pode conter dispositivo com efeitos ﬁnanceiros anteriores ao mês da entrada em vigor da Lei ou da sua plena eficácia.
+**Art. 46.** O Projeto de Lei que trate de acréscimos nas despesas de pessoal, não pode conter dispositivo com efeitos financeiros anteriores ao mês da entrada em vigor da Lei ou da sua plena eficácia.
 
-**Art. 47.** O Poder Executivo, por intermédio da Superintendência Estadual de Gestão de Pessoas - SEGEP, publicará até 31 de dezembro de 2020, tabela com os totais, por níveis, de cargos de provimento efetivo, de provimento em comissão, funções gratiﬁcadas e funções de conﬁança, demonstrando os quantitativos de cargos de provimento efetivo, vagos e ocupados e o valor total da despesa com pessoal.
+**Art. 47.** O Poder Executivo, por intermédio da Superintendência Estadual de Gestão de Pessoas - SEGEP, publicará até 31 de dezembro de 2020, tabela com os totais, por níveis, de cargos de provimento efetivo, de provimento em comissão, funções gratificadas e funções de confiança, demonstrando os quantitativos de cargos de provimento efetivo, vagos e ocupados e o valor total da despesa com pessoal.
 
 **Parágrafo único.** Os Poderes Legislativo e Judiciário, assim como o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado observarão o cumprimento do disposto neste artigo, mediante atos dos dirigentes máximos de cada Órgão, destacando-se, inclusive, as Unidades Orçamentárias vinculadas.
 
@@ -627,7 +627,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 #### CAPÍTULO VIII DA POLÍTICA DE APLICAÇÃO DOS RECURSOS DAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
-**Art. 50.** As agências ﬁnanceiras oﬁciais de fomento, respeitadas suas especiﬁcidades, analisarão na concessão de empréstimos e ﬁnanciamentos as seguintes prioridades:
+**Art. 50.** As agências financeiras oficiais de fomento, respeitadas suas especificidades, analisarão na concessão de empréstimos e financiamentos as seguintes prioridades:
 
 I - redução das desigualdades entre Regiões;
 
@@ -635,7 +635,7 @@ II - defesa e preservação do Meio Ambiente;
 
 III - atendimento às Micro, Pequenas e Médias Empresas; aos Mini, Pequenos e Médios Empreendedores e Produtores Rurais, suas Cooperativas e Associações;
 
-IV - aceleração do processo de desenvolvimento econômico do Estado, diversiﬁcação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
+IV - aceleração do processo de desenvolvimento econômico do Estado, diversificação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
 
 V - projetos de investimentos no Setor Energético, de Infraestrutura, Saúde, Saneamento Básico, Educacionais e Artísticos Culturais.
 
@@ -649,11 +649,11 @@ I - revisão das taxas, objetivando sua adequação ao custo dos serviços prest
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 18/27
 
-II - modiﬁcação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eﬁciente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
+II - modificação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eficiente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
 
-III - aperfeiçoamento do sistema de ﬁscalização, cobrança e arrecadação dos tributos estaduais, objetivando a simpliﬁcação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
+III - aperfeiçoamento do sistema de fiscalização, cobrança e arrecadação dos tributos estaduais, objetivando a simplificação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
 
-IV - acompanhamento e ﬁscalização, pelo Estado de Rondônia, das compensações e das participações ﬁnanceiras previstas na Constituição Federal, oriundas da exploração de recursos hídricos e minerais, inclusive petróleo e gás natural, analisadas as disposições da Lei n° 7.990, de 1989, e da legislação estadual complementar vigente sobre o tema.
+IV - acompanhamento e fiscalização, pelo Estado de Rondônia, das compensações e das participações financeiras previstas na Constituição Federal, oriundas da exploração de recursos hídricos e minerais, inclusive petróleo e gás natural, analisadas as disposições da Lei n° 7.990, de 1989, e da legislação estadual complementar vigente sobre o tema.
 
 **Art. 52.** O projeto de Lei que institua ou majore tributo deve estar acompanhado da estimativa do impacto na arrecadação.
 
@@ -663,7 +663,7 @@ IV - acompanhamento e ﬁscalização, pelo Estado de Rondônia, das compensaç�
 
 Lei Complementar n° 61, de 1992, e favorecer os setores produtivos no sentido de fomentar o desenvolvimento econômico da Região e a geração de empregos, respeitados os princípios constitucionais do Sistema Tributário Nacional.
 
-**§ 2°** A concessão, prorrogação ou ampliação de incentivos ou benefícios de natureza ﬁnanceira ou creditícia deve observar o disposto na legislação, como também os atos regulamentares do Poder Executivo.
+**§ 2°** A concessão, prorrogação ou ampliação de incentivos ou benefícios de natureza financeira ou creditícia deve observar o disposto na legislação, como também os atos regulamentares do Poder Executivo.
 
 **Art. 54.** O Projeto da LOA 2021, será acompanhado do demonstrativo de efeito das isenções, anistias, remissões, dos subsídios e benefícios de natureza financeira, tributária e creditícia sobre as receitas e despesas.
 
@@ -671,7 +671,7 @@ Lei Complementar n° 61, de 1992, e favorecer os setores produtivos no sentido d
 
 ##### Seção I Da Transparência
 
-**Art. 55.** Para ﬁns de transparência da gestão ﬁscal e em observância ao Princípio da Publicidade, o Poder Executivo tornará disponíveis na internet, por meio dos sites www.sepog.ro.gov.br e www.transparencia.ro.gov.br para acesso de toda a sociedade, no mínimo, as seguintes informações:
+**Art. 55.** Para fins de transparência da gestão fiscal e em observância ao Princípio da Publicidade, o Poder Executivo tornará disponíveis na internet, por meio dos sites www.sepog.ro.gov.br e www.transparencia.ro.gov.br para acesso de toda a sociedade, no mínimo, as seguintes informações:
 
 I - projeto e a Lei de Diretrizes Orçamentárias - LDO;
 
@@ -683,7 +683,7 @@ IV - comparativo mensal e acumulado, por Unidade Orçamentária e Fonte de Recur
 
 ##### Seção II Da Participação Popular
 
-**Art. 56.** Fica assegurada a participação dos cidadãos na elaboração da proposta orçamentária para o exercício de 2021, por meio de audiências públicas e meios eletrônicos, convocadas e realizadas exclusivamente para esse ﬁm, pelo Poder Executivo.
+**Art. 56.** Fica assegurada a participação dos cidadãos na elaboração da proposta orçamentária para o exercício de 2021, por meio de audiências públicas e meios eletrônicos, convocadas e realizadas exclusivamente para esse fim, pelo Poder Executivo.
 
 **Parágrafo único.** As audiências públicas devem ser convocadas com antecedência de no mínimo 10 (dez) dias da data de sua realização.
 
@@ -719,7 +719,7 @@ VIII - calamidade pública.
 
 ##### Seção II Da Limitação Orçamentária e Financeira https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=16912801&infra… 20/27
 
-**Art. 58.** Caso seja necessário a limitação de empenho e da movimentação ﬁnanceira, em virtude de ser veriﬁcado que o comportamento da receita ordinária poderá afetar o cumprimento das metas de resultado primário, nominal e atingir as metas ﬁscais previstas nos Anexos referidos no artigo 2° desta Lei. A mesma será feita de forma proporcional ao montante dos recursos alocados para o atendimento de “outras despesas correntes”, “investimentos” e 'inversões ﬁnanceiras" de cada Poder, do Ministério Público do Estado - MP, do Tribunal de Contas - TC e da Defensoria Pública do Estado - DPE.
+**Art. 58.** Caso seja necessário a limitação de empenho e da movimentação financeira, em virtude de ser verificado que o comportamento da receita ordinária poderá afetar o cumprimento das metas de resultado primário, nominal e atingir as metas fiscais previstas nos Anexos referidos no artigo 2° desta Lei. A mesma será feita de forma proporcional ao montante dos recursos alocados para o atendimento de “outras despesas correntes”, “investimentos” e 'inversões financeiras" de cada Poder, do Ministério Público do Estado - MP, do Tribunal de Contas - TC e da Defensoria Pública do Estado - DPE.
 
 **§ 1°** O Poder Executivo de forma proporcional às suas dotações adotará medidas necessárias para o cumprimento do caput, observadas as respectivas fontes de recursos, nas seguintes despesas:
 
@@ -739,7 +739,7 @@ VII - despesas com publicidade institucional; e
 
 VIII - horas-extras.
 
-**§ 2°** Na avaliação do cumprimento das metas bimestrais de arrecadação para a implementação ou não do mecanismo da limitação de empenho e movimentação ﬁnanceira, será considerado ainda o resultado ﬁnanceiro apurado no Balanço Patrimonial do exercício de 2020, observada a vinculação de recursos.
+**§ 2°** Na avaliação do cumprimento das metas bimestrais de arrecadação para a implementação ou não do mecanismo da limitação de empenho e movimentação financeira, será considerado ainda o resultado financeiro apurado no Balanço Patrimonial do exercício de 2020, observada a vinculação de recursos.
 
 **§ 3°** Não será objeto de limitação de empenho:
 
@@ -755,21 +755,21 @@ III - as despesas fixas e obrigatórias com pessoal e encargos sociais.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 21/27
 
-**§ 6°** A distribuição a ser calculada pelo Poder Executivo deverá levar em consideração o percentual de participação no Orçamento do Estado de cada Poder, do Tribunal de Contas, do Ministério Público e da Defensoria Pública do Estado, excluindo-se, para ﬁns de cálculo, os valores das dotações orçamentárias para despesa com precatórios judiciais.
+**§ 6°** A distribuição a ser calculada pelo Poder Executivo deverá levar em consideração o percentual de participação no Orçamento do Estado de cada Poder, do Tribunal de Contas, do Ministério Público e da Defensoria Pública do Estado, excluindo-se, para fins de cálculo, os valores das dotações orçamentárias para despesa com precatórios judiciais.
 
 **Art. 59.** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas, obedecendo ao estabelecido no artigo 9°, § 1° da Lei Complementar n° 101, de 2000.
 
-**Art. 60.** Na ocorrência de calamidade pública, reconhecida na forma da Lei, serão dispensadas a obtenção dos resultados ﬁscais programados e a limitação de empenho enquanto perdurar essa situação, nos termos do artigo 65 da Lei Complementar n° 101, de 2000.
+**Art. 60.** Na ocorrência de calamidade pública, reconhecida na forma da Lei, serão dispensadas a obtenção dos resultados fiscais programados e a limitação de empenho enquanto perdurar essa situação, nos termos do artigo 65 da Lei Complementar n° 101, de 2000.
 
-**Art. 61.** No caso da limitação de empenhos e movimentação ﬁnanceira, constatado o disposto no
+**Art. 61.** No caso da limitação de empenhos e movimentação financeira, constatado o disposto no
 
-**§ 4°** do artigo 58, o repasse ﬁnanceiro de que trata o caput será reduzido na mesma proporção.
+**§ 4°** do artigo 58, o repasse financeiro de que trata o caput será reduzido na mesma proporção.
 
 ##### Seção III Da Execução do Orçamento
 
-**Art. 62.** A alocação dos créditos orçamentários deve ser feita diretamente na Unidade Orçamentária responsável pela execução das ações correspondentes, ﬁcando vedada a consignação de crédito a
+**Art. 62.** A alocação dos créditos orçamentários deve ser feita diretamente na Unidade Orçamentária responsável pela execução das ações correspondentes, ficando vedada a consignação de crédito a
 
-título de transferências para Unidades Orçamentárias do orçamento ﬁscal e da seguridade social.
+título de transferências para Unidades Orçamentárias do orçamento fiscal e da seguridade social.
 
 **§ 1°** O disposto no caput não se aplica à descentralização de créditos orçamentários para a execução de ações de responsabilidade da unidade descentralizadora.
 
@@ -777,11 +777,11 @@ título de transferências para Unidades Orçamentárias do orçamento ﬁscal e
 
 **§ 3°** Os recursos descentralizados devem ser utilizados, obrigatoriamente, na consecução do objeto previsto no programa de trabalho original.
 
-**§ 4°** A descentralização de créditos entre unidades orçamentárias depende de prévia formalização, por meio do termo de cooperação, ﬁrmado pelos dirigentes das unidades envolvidas.
+**§ 4°** A descentralização de créditos entre unidades orçamentárias depende de prévia formalização, por meio do termo de cooperação, firmado pelos dirigentes das unidades envolvidas.
 
 **§ 5°** A unidade gestora que recebe os recursos descentralizados não pode alterar qualquer elemento que compõe o programa de trabalho original.
 
-**Art. 63.** O Poder Executivo deve estabelecer a programação ﬁnanceira que garanta o cumprimento das metas ﬁscais estabelecidas nesta Lei, observado o disposto no artigo 8° da Lei Complementar n° 101, de 2000, até 30 (trinta) dias após a publicação da Lei Orçamentária Anual.
+**Art. 63.** O Poder Executivo deve estabelecer a programação financeira que garanta o cumprimento das metas fiscais estabelecidas nesta Lei, observado o disposto no artigo 8° da Lei Complementar n° 101, de 2000, até 30 (trinta) dias após a publicação da Lei Orçamentária Anual.
 
 **Art. 64.** São desvinculados de Órgão, Fundo ou Despesa, na execução orçamentária de 2021, 30% (trinta por cento) das receitas do Estado relativas a impostos, taxas e multas, já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais e outras receitas correntes, ressalvado o disposto nos incisos I ao V, do parágrafo único do artigo 76-A da Atos das Disposições Constitucionais Transitórias - ADCT, da Constituição Federal.
 
@@ -801,15 +801,15 @@ II - destinem recursos do Tesouro Estadual para fundos, cujas leis de criação 
 
 **§ 2°** As proposições legislativas e respectivas emendas que, direta ou indiretamente, importem ou autorizem diminuição de receita ou aumento de despesa do Estado, deverão estar acompanhadas de estimativas desses impactos no exercício em que entrarem em vigor e nos dois subsequentes, conforme dispõe o artigo 16 da Lei Complementar n° 101, de 2000.
 
-**§ 3°** Alterem o orçamento ﬁnanceiramente, assim como o valor dos projetos ou das atividades previstas no Plano Plurianual, em observação ao artigo 165 da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03.
+**§ 3°** Alterem o orçamento financeiramente, assim como o valor dos projetos ou das atividades previstas no Plano Plurianual, em observação ao artigo 165 da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03.
 
 **Art. 67.** Os projetos de Lei de Créditos Adicionais apresentados à Assembleia Legislativa do Estado devem obedecer à forma e aos detalhamentos estabelecidos na Lei Orçamentária Anual e no Quadro de Detalhamento da Despesa.
 
-**Art. 68.** O Poder Executivo ﬁca autorizado a transpor, remanejar, transferir, total ou parcialmente; as dotações aprovadas na Lei Orçamentária Anual de 2021 e em seus Créditos Adicionais, mediante Decreto, em decorrência de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e IDUSO.
+**Art. 68.** O Poder Executivo fica autorizado a transpor, remanejar, transferir, total ou parcialmente; as dotações aprovadas na Lei Orçamentária Anual de 2021 e em seus Créditos Adicionais, mediante Decreto, em decorrência de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e IDUSO.
 
-**Parágrafo único.** A transposição, a transferência ou o remanejamento não poderá resultar em alteração dos valores das programações aprovadas na Lei Orçamentária de 2021, ou em Créditos Adicionais, podendo haver, excepcionalmente, adequação da classiﬁcação funcional e da estrutura programática.
+**Parágrafo único.** A transposição, a transferência ou o remanejamento não poderá resultar em alteração dos valores das programações aprovadas na Lei Orçamentária de 2021, ou em Créditos Adicionais, podendo haver, excepcionalmente, adequação da classificação funcional e da estrutura programática.
 
-**Art. 69.** O Projeto de Lei Orçamentária de 2021, e de Créditos Adicionais, bem como suas propostas de modiﬁcações serão detalhados e apresentados na forma desta Lei e em consonância com as disposições sobre a matéria orçamentária, contidas na Constituição Federal, na Constituição Estadual e no Plano Plurianual 2020/2023, observadas as normas da Lei n° 4.320, de 1964, da Lei Complementar n° 101, de 2000, além das emanadas pelo Poder Executivo de forma complementar.
+**Art. 69.** O Projeto de Lei Orçamentária de 2021, e de Créditos Adicionais, bem como suas propostas de modificações serão detalhados e apresentados na forma desta Lei e em consonância com as disposições sobre a matéria orçamentária, contidas na Constituição Federal, na Constituição Estadual e no Plano Plurianual 2020/2023, observadas as normas da Lei n° 4.320, de 1964, da Lei Complementar n° 101, de 2000, além das emanadas pelo Poder Executivo de forma complementar.
 
 **§ 1°** Os Créditos Adicionais encaminhados pelo Poder Executivo e aprovados pela Assembleia Legislativa serão considerados automaticamente abertos com a sanção e publicação da respectiva Lei, conforme artigo 42 da Lei n° 4.320, de 1964.
 
@@ -823,13 +823,13 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 70.** As Emendas individuais ao Projeto de Lei Orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida, prevista no projeto encaminhado pelo Poder Executivo.
 
-**§ 1°** É obrigatória a execução orçamentária e ﬁnanceira das programações a que se refere o caput, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida, realizada no exercício anterior.
+**§ 1°** É obrigatória a execução orçamentária e financeira das programações a que se refere o caput, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida, realizada no exercício anterior.
 
 **§ 2°** Do total de recursos de que trata esse artigo, 25% (vinte e cinco por cento) serão destinados a ações e serviços públicos de saúde ou educação, em atendimento ao § 7° do artigo 136-A da Constituição Estadual.
 
-**§ 3°** O controle sobre a execução orçamentária e ﬁnanceira das programações do § 1° será feito pela SEPOG e SEFIN.
+**§ 3°** O controle sobre a execução orçamentária e financeira das programações do § 1° será feito pela SEPOG e SEFIN.
 
-**Art. 71.** As Emendas Parlamentares aprovadas pelo Poder Legislativo constarão de Anexo especíﬁco da Lei Orçamentária Anual, onde constará no mínimo:
+**Art. 71.** As Emendas Parlamentares aprovadas pelo Poder Legislativo constarão de Anexo específico da Lei Orçamentária Anual, onde constará no mínimo:
 
 I - número da Emenda;
 
@@ -841,17 +841,17 @@ IV - beneficiário; e
 
 V - valor da Emenda.
 
-**Art. 72.** É obrigatória a execução orçamentária e ﬁnanceira, da programação referente às
+**Art. 72.** É obrigatória a execução orçamentária e financeira, da programação referente às
 
 Emendas Parlamentares aprovadas, e dispostas no Anexo da Lei Orçamentária Anual.
 
 **Parágrafo único.** A obrigatoriedade de execução orçamentária e financeira compreende, cumulativamente, o empenho, a liquidação e o pagamento.
 
-**Art. 73.** As Emendas Parlamentares serão de execução obrigatória nos casos de impedimento de ordem técnica, nas formas estabelecidas nos §§ 4° e 5° do artigo 136-A da Constituição Estadual, quando não retiﬁcadas de acordo com o estabelecido no artigo 37.
+**Art. 73.** As Emendas Parlamentares serão de execução obrigatória nos casos de impedimento de ordem técnica, nas formas estabelecidas nos §§ 4° e 5° do artigo 136-A da Constituição Estadual, quando não retificadas de acordo com o estabelecido no artigo 37.
 
 **§ 1°** Serão considerados impedimentos de ordem técnica:
 
-I - não indicação do beneﬁciário, no caso de Emendas destinadas a transferências voluntárias;
+I - não indicação do beneficiário, no caso de Emendas destinadas a transferências voluntárias;
 
 II - não apresentação da proposta e do plano de trabalho ou a não realização da complementação e dos ajustes solicitados no plano de trabalho;
 
@@ -863,17 +863,17 @@ V - não aprovação do plano de trabalho;
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 24/27
 
-VI - incompatibilidade do objeto da emenda com a ﬁnalidade do Programa ou da Ação Orçamentária emendada; e
+VI - incompatibilidade do objeto da emenda com a finalidade do Programa ou da Ação Orçamentária emendada; e
 
 VII - outras razões de ordem técnica, devidamente justificadas.
 
-**§ 2°** As Emendas Parlamentares impositivas serão analisadas pelos Órgãos e Entidades responsáveis pela sua execução e, os possíveis impedimentos identiﬁcados serão comunicados oﬁcialmente ao Autor da Emenda, para as devidas adequações técnicas.
+**§ 2°** As Emendas Parlamentares impositivas serão analisadas pelos Órgãos e Entidades responsáveis pela sua execução e, os possíveis impedimentos identificados serão comunicados oficialmente ao Autor da Emenda, para as devidas adequações técnicas.
 
 **§ 3°** Além do disposto nos incisos I a VII do § 1° deste artigo, o Poder Executivo poderá, mediante Decreto, estabelecer critérios e procedimentos adicionais relacionados aos casos de impedimentos de ordem técnica.
 
 ##### Seção VI Das Operações de Crédito
 
-**Art. 74.** São consideradas despesas irrelevantes, para ﬁns do disposto no § 3° do artigo 16 da Lei Complementar n° 101, de 2000, aquelas cujos valores não ultrapassem os limites constantes do artigo 24, incisos I e II da Lei n° 8.666, de 21 de junho de 1993.
+**Art. 74.** São consideradas despesas irrelevantes, para fins do disposto no § 3° do artigo 16 da Lei Complementar n° 101, de 2000, aquelas cujos valores não ultrapassem os limites constantes do artigo 24, incisos I e II da Lei n° 8.666, de 21 de junho de 1993.
 
 **Art. 75.** Os projetos de Lei visando à autorização da contratação de Operação de Crédito Interna ou Externa pelo Governo do Estado devem ser acompanhados de:
 
@@ -891,7 +891,7 @@ VI - cópia da carta-consulta referente ao empréstimo ou instrumento similar, n
 
 **Parágrafo único.** Em caso de alterações em condições de leis já aprovadas, devem ser encaminhados apenas os documentos que fundamentem a referida alteração.
 
-**Art. 76.** O Poder Executivo poderá incluir na previsão das receitas recursos à conta de Operações de Crédito Interna e Externa, com a ﬁnalidade de manter o equilíbrio orçamentário/ﬁnanceiro do Estado, analisados os preceitos legais aplicáveis à matéria a ser contratada.
+**Art. 76.** O Poder Executivo poderá incluir na previsão das receitas recursos à conta de Operações de Crédito Interna e Externa, com a finalidade de manter o equilíbrio orçamentário/financeiro do Estado, analisados os preceitos legais aplicáveis à matéria a ser contratada.
 
 **Parágrafo único.** A programação das despesas a serem custeadas com recursos de Operações de Crédito não poderá exceder o montante das despesas de capital fixadas no orçamento, salvo existência de Lei específica.
 
@@ -899,19 +899,19 @@ VI - cópia da carta-consulta referente ao empréstimo ou instrumento similar, n
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 25/27
 
-**Art. 77.** As metas previstas nos Anexos de Metas Fiscais desta Lei poderão ser ajustadas no Projeto da Lei Orçamentária Anual se veriﬁcadas, quando da sua elaboração, alterações dos parâmetros macroeconômicos utilizados na estimativa das receitas e despesas e do comportamento da execução orçamentária do exercício em curso.
+**Art. 77.** As metas previstas nos Anexos de Metas Fiscais desta Lei poderão ser ajustadas no Projeto da Lei Orçamentária Anual se verificadas, quando da sua elaboração, alterações dos parâmetros macroeconômicos utilizados na estimativa das receitas e despesas e do comportamento da execução orçamentária do exercício em curso.
 
-**Art. 78.** A SEPOG publicará em até 30 (trinta) dias após a publicação da Lei de Orçamento e com base nos limites nela ﬁxados, o Quadro de Detalhamento de Despesas - QDD, especiﬁcando por Projetos e Atividades e Elementos de Despesas.
+**Art. 78.** A SEPOG publicará em até 30 (trinta) dias após a publicação da Lei de Orçamento e com base nos limites nela fixados, o Quadro de Detalhamento de Despesas - QDD, especificando por Projetos e Atividades e Elementos de Despesas.
 
-**Art. 79.** Todas as receitas realizadas pelos Órgãos, Fundos e Entidades integrantes do Orçamento Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classiﬁcadas e contabilizadas no Sistema Integrado de Administração Financeira para Estados e Municípios - SIAFEM, no mês em que ocorrer o respectivo ingresso.
+**Art. 79.** Todas as receitas realizadas pelos Órgãos, Fundos e Entidades integrantes do Orçamento Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classificadas e contabilizadas no Sistema Integrado de Administração Financeira para Estados e Municípios - SIAFEM, no mês em que ocorrer o respectivo ingresso.
 
-**Art. 80.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suﬁciente disponibilidade de Dotação Orçamentária.
+**Art. 80.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de Dotação Orçamentária.
 
-**Parágrafo único.** A Superintendência de Contabilidade registrará os atos e fatos relativos à gestão orçamentário-ﬁnanceira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput.
+**Parágrafo único.** A Superintendência de Contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput.
 
-**Art. 81.** Para ﬁns de apreciação da proposta orçamentária, do acompanhamento e da ﬁscalização orçamentária a que se refere o § 1° do artigo 135 da Constituição do Estado de Rondônia, será assegurado à Comissão responsável, o acesso para consulta ao SIAFEM, para fins de consulta.
+**Art. 81.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o § 1° do artigo 135 da Constituição do Estado de Rondônia, será assegurado à Comissão responsável, o acesso para consulta ao SIAFEM, para fins de consulta.
 
-**Parágrafo único.** Para efeito de lançamento das Emendas Parlamentares durante o processo de apreciação da proposta orçamentária, o Poder Executivo também disponibilizará à Comissão que trata o caput, o acesso para consulta ao Sistema de Planejamento Governamental - SIPLAG, ou outro sistema que vier a substitui-lo, para ﬁns de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
+**Parágrafo único.** Para efeito de lançamento das Emendas Parlamentares durante o processo de apreciação da proposta orçamentária, o Poder Executivo também disponibilizará à Comissão que trata o caput, o acesso para consulta ao Sistema de Planejamento Governamental - SIPLAG, ou outro sistema que vier a substitui-lo, para fins de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
 
 **Art. 82.** O Projeto da Lei Orçamentária, para o exercício financeiro de 2021, poderá conter dispositivos autorizando a abertura de créditos adicionais suplementares.
 
@@ -931,27 +931,27 @@ emendas parlamentares.
 
 **§ 5°** A abertura de créditos adicionais não previstos neste artigo dependerão de autorização legislativa específica.
 
-**Art. 83.** As Entidades Privadas beneﬁciadas com recursos públicos, a qualquer título, submeter- se-ão à ﬁscalização do Poder concedente, com a ﬁnalidade de veriﬁcar o cumprimento de metas e objetivos para os quais receberam os recursos.
+**Art. 83.** As Entidades Privadas beneficiadas com recursos públicos, a qualquer título, submeter- se-ão à fiscalização do Poder concedente, com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
-**Art. 84.** As Unidades Orçamentárias do Poder Executivo, na elaboração de suas propostas orçamentárias e ajustes do seu Plano Plurianual para o exercício de 2021, deverão compatibilizar seus projetos de acordo com as diretrizes especiﬁcadas no Plano de Desenvolvimento Estadual Sustentável de Rondônia - PDES.
+**Art. 84.** As Unidades Orçamentárias do Poder Executivo, na elaboração de suas propostas orçamentárias e ajustes do seu Plano Plurianual para o exercício de 2021, deverão compatibilizar seus projetos de acordo com as diretrizes especificadas no Plano de Desenvolvimento Estadual Sustentável de Rondônia - PDES.
 
 **Art. 85.** A alocação dos recursos na Lei Orçamentária Anual, em seus Créditos Adicionais e na respectiva execução, analisadas as demais diretrizes desta Lei e, tendo em vista, propiciar o controle de custos, o acompanhamento e a avaliação dos resultados das ações de Governo, será feita:
 
-I - por programa e ação orçamentária, com a identiﬁcação da classificação orçamentária da despesa pública; e
+I - por programa e ação orçamentária, com a identificação da classificação orçamentária da despesa pública; e
 
 II - diretamente à Unidade Orçamentária, a qual pertence a ação orçamentária correspondente, excetuadas aquelas, cujas dotações se enquadrem nas disposições do parágrafo único deste artigo.
 
-**Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual, que não sejam especíﬁcos de determinado Órgão, Fundo ou Entidade ou cuja gestão e controle centralizados interessam à Administração, com vistas à sua melhor gestão ﬁnanceira e patrimonial, serão alocadas, sob gestão da Secretaria de Estado das Finanças - SEFIN ou da Secretaria de Planejamento, Orçamento e Gestão - SEPOG.
+**Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual, que não sejam específicos de determinado Órgão, Fundo ou Entidade ou cuja gestão e controle centralizados interessam à Administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas, sob gestão da Secretaria de Estado das Finanças - SEFIN ou da Secretaria de Planejamento, Orçamento e Gestão - SEPOG.
 
 **Art. 86.** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 15 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/12/2020, às 15:43, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/12/2020, às 15:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015103905 e o código CRC F1A2A852.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015103905 e o código CRC F1A2A852.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.156635/2020-15 SEI nº 0015103905
 

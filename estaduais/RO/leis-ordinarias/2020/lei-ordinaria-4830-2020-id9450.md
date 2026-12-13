@@ -103,9 +103,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso RECURSOS SOB A SUPERVISÃO DA SEFIN - 74.321.138,00 RS-SEFIN ASSEGURAR OS RECURSOS PARA 14.002.28.843.0000.0128 3290 0100 17.238.952,00 PAGAMENTO DA DÍVIDA FUNDADA 4690 0100 49.676.034,00 ASSEGURAR RECURSOS 14.002.28.846.0000.0130 PARA PAGAMENTO DO 3390 0100 7.406.152,00 PASEP TOTAL R$ 74.321.138,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/08/2020, às 14:02, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/08/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012952392 e o código CRC 1D31C82E.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012952392 e o código CRC 1D31C82E.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.247464/2020-32 SEI nº 0012952392
 

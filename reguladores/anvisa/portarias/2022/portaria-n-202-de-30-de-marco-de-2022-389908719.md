@@ -53,7 +53,7 @@ I - tornar claras e explícitas as normas de conduta ética que regem os agentes
 
 II - promover condutas éticas na atuação dos agentes públicos da Anvisa;
 
-III - prevenir a ocorrência de situações que possam gerar conﬂito entre o interesse público e o privado;
+III - prevenir a ocorrência de situações que possam gerar conflito entre o interesse público e o privado;
 
 IV - resguardar a imagem institucional da Anvisa e a reputação de seus agentes públicos;
 

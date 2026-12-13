@@ -755,7 +755,7 @@ Art. 144- Al6e dos serventufrios nencionados no cet. 122, haverá na séde da co
 
 **Art. 149** - Ao nomeações para ce cercos de haplebre- tura, Ministério Público, funcionários e corventatios da Justi ga, tão la ecmpetirola do Gevêrno de stado, calvo os da secre- teria do Tribunal de Justiça, cortórios e demais servigos ouri- liares, que se incluem no compotência do Tribunal de Justiça, nos têrmos do Constituição Federal. Paragenio único - As nomeações dos escreventes de - penderão de indicação do titular efotivo do respectivo cmrtório.
 
-**Art. 150** - A nomeação para Secretário do Tribunal de Justiça recaira em bacharel em direito, titulado por eccola ofi cial ou reconhecida. Da promogio
+**Art. 150** - A nomeação para Secretário do Tribunal de Justiça recaira em bacharel em direito, titulado por eccola oficial ou reconhecida. Da promogio
 
 **Art. 151** - A promoção do funcionário do Tribunal de Justiga far-se-i de sobrdo con ao regros ceraia pou a promoção dos demais funcionfrios do Istado. Não haverá promoção para os Serventuírios da Justiça. CAPICULO IFI Atribuições competência SECÇÃO I Tabeliães de Notas
 
@@ -1209,7 +1209,7 @@ livros en andanento que não tenham sido fornecidos pelo Estado.
 
 - 104 - ção do perviço, verificola pelo Desembarcador corregedor.
 
-**Art. 314** - Será atribuida aos Recrivães do Crine e do Júri de cada comarca una grotificação mensal que será fi xada en lei.
+**Art. 314** - Será atribuida aos Recrivães do Crine e do Júri de cada comarca una grotificação mensal que será fixada en lei.
 
 **Art. 315** - Os Juizes e Derembargadores são obriga dos a fazer a ementa das sentenças e acórdãos que lavrarem.
 

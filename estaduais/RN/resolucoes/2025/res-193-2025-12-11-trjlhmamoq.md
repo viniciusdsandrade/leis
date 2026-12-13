@@ -33,6 +33,6 @@ VALIDADOR AUTENTICIDADE
 
 Este documento pode ser encontrado no diário publicado em 12 DE DEZEMBRO DE 2025, SEXTA-FEIRA – Ano VIII. Com o nº 1712. para visualizar o diário completo que este documento está inserido, clique no link: https://dle.al.rn.leg.br/visualizar/diario/-N/
 
-O documento acima foi publicado no Diário Oﬁcial Eletrônico da Assembleia Legislativa do Rio Grande do Norte. Para visualizar o documento original clique no link: https://dle.al.rn.leg.br/validadordocumento.php/validadordocumento.php?cod=ec0b8db36cc5d721424a6283cf865acf18159da93efa1e7f0643c8b5e5f75946/
+O documento acima foi publicado no Diário Oficial Eletrônico da Assembleia Legislativa do Rio Grande do Norte. Para visualizar o documento original clique no link: https://dle.al.rn.leg.br/validadordocumento.php/validadordocumento.php?cod=ec0b8db36cc5d721424a6283cf865acf18159da93efa1e7f0643c8b5e5f75946/
 
-Código de veriﬁcação: ec0b8db36cc5d721424a6283cf865acf18159da93efa1e7f0643c8b5e5f75946
+Código de verificação: ec0b8db36cc5d721424a6283cf865acf18159da93efa1e7f0643c8b5e5f75946

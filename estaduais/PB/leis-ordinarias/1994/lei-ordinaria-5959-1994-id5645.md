@@ -297,7 +297,7 @@ b) de saúd e e sane ame nto, com rest aura - ção da rede e elev ação dos n�
 
 c) de segu ranç a para gara ntia dos dire i tos fund ame ntais do cida dão;
 
-d) de prom oção soci al à fam ília, à cria n o; ça, ao adol esce nte, ao idos o e ao defi cien te físic
+d) de prom oção soci al à fam ília, à cria n o; ça, ao adol esce nte, ao idos o e ao deficien te físic
 
 e) de ince ntiv o às àrea s de asse ntam ento de trab alha dore s rura is;
 

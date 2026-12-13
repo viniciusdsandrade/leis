@@ -471,7 +471,7 @@ II - O canal de atendim ento mencio nado no Inciso anterio r deverá ser amplam 
 
 III - Sempre que necessa no, o membr o da Defens oria Pública deverá compar ecer presenc ialmen te a comarc a, inclusiv e para fins de atendim ento aos assistid os, observa do os que não saibam ou não tenham como acessar os recurso s necessá rios para serem remota mente atendim entos.
 
-**Art. 50.** Fica instituí da, no Quadro da Defens oria Pública do Estado, a carreira de Defens or (a) Público (a) do Estado , compo sta de 04 (quatro ) categor ias, identifi cadas na seguint e forma:
+**Art. 50.** Fica instituí da, no Quadro da Defens oria Pública do Estado, a carreira de Defens or (a) Público (a) do Estado , compo sta de 04 (quatro ) categor ias, identificadas na seguint e forma:
 
 I - Defens or( a) Público ( a) do Estado de Primei ra Catego ria - DP-1;
 

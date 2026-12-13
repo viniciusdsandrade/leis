@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIS 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36681"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36681/36681_texto_integral.pdf"
 sha256_fonte: "c7f5e769bbd30095e582bcb4ae5d24a4891c911d40dba7426badf788bc1d6407"
-sha256_texto: "117c2e831169adc8fc33af4031dcb36e2c83ed1891d61c403eee183e0801ce72"
+sha256_texto: "e6f7b73cf06087d943f408907ec9dfa47efb3908a7ffb41583fa9aa795052ba1"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI N.º 14.328 DE 11 DE JULHO DE 2012 INCLUI A MEIA MARATONA INTERNACIONAL NO C
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica incluída a Meia Maratona Internacional no Calendário Oﬁcial de Eventos do Município de Campinas, a ser realizada anualmente no mês de julho.
+**Art. 1º** Fica incluída a Meia Maratona Internacional no Calendário Oficial de Eventos do Município de Campinas, a ser realizada anualmente no mês de julho.
 
 **Art. 2º** Os órgãos próprios da Municipalidade deverão tomar as devidas providências administrativas para o cumprimento da presente Lei.
 

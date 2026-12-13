@@ -25,6 +25,6 @@ De acordo com o Regulamento Técnico Metrológico para sistemas de medição din
 
 Considerando os elementos constantes do Processo Inmetro n.º 0052600.003178/2024-22, resolve:
 
-Modificar a alínea e) do item 4 Características Metrológicas, da Portaria Inmetro/Dimel n.º 37, de 7 de março de 2023, que aprova o modelo 10 Inch USM, de sistema de medição e abastecimento para ﬂuidos-óleo, classe de exatidão 0.3, marca ODS Metering Systems, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
+Modificar a alínea e) do item 4 Características Metrológicas, da Portaria Inmetro/Dimel n.º 37, de 7 de março de 2023, que aprova o modelo 10 Inch USM, de sistema de medição e abastecimento para fluidos-óleo, classe de exatidão 0.3, marca ODS Metering Systems, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
 
 MARCIO ANDRE OLIVEIRA BRITO

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37104"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37104/37104_texto_integral.pdf"
 sha256_fonte: "ad62d592e98fa44180c18b26320c68f1447cab40cde73e81b66823dfc2f65314"
-sha256_texto: "5bbc4244396879bb25a605f3332bb5768305e037c48601c8d1a488072f90d1f6"
+sha256_texto: "d01de497dedea7ed395c1c244b47b20cac1b53cc9b47a7ac0f8cfd32d5780781"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** O §1º do artigo 2º da Lei nº 10.881, de 11 de julho de 2001 passa a ter a seguinte redação: "Art. 2º -.............................................................................................................
 
-**§1º** - Em seis espaços especíﬁcos da Praça "Arautos da Paz", arquitetonicamente determinados, serão colocadas placas de mármore no tamanho mínimo de 0,70m x 0,50m, com as seguintes inscrições:
+**§1º** - Em seis espaços específicos da Praça "Arautos da Paz", arquitetonicamente determinados, serão colocadas placas de mármore no tamanho mínimo de 0,70m x 0,50m, com as seguintes inscrições:
 
 I - "Espaço Martin Luther King" e a frase: "Ou aprendemos a viver juntos, partilhando como irmãos, ou pereceremos juntos como loucos".
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 8.184.321,67 (oito milhões, cento e oitenta e quatro mil, trezentos e vinte e um reais e sessenta e sete centavos), em favor da Unidade Orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, para dar cobertura orçamentária às despesas corrente e de capital, no presente exercício, indicadas no Anexo Único.
 
-**Parágrafo único.** O superavit ﬁnanceiro indicado no caput deste artigo é proveniente de reprogramação do saldo ﬁnanceiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
+**Parágrafo único.** O superavit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2020, apurado no Balanço Patrimonial, nas conciliações e extratos das contas bancárias específicas.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -49,7 +49,7 @@ Recurso SECRETARIA DE ESTADO DO PLANEJAMENTO, 8.184.321,67 ORÇAMENTO E GESTÃO 
 
 TOTAL R$ 8.184.321,67
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018078767 e o código CRC B9B60905.
 

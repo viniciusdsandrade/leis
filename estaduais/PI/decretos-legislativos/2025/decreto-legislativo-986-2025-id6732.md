@@ -26,7 +26,7 @@ DECRETO LEGISLATIVO
 
 **Art. 1º** Fica concedido o Título de Cidadania Piauiense à senhora Dayse Batista dos Santos pelos relevantes serviços prestados ao estado do Piauí.
 
-**Art. 2º** A entrega da honraria será realizada em Sessão Solene a ser deﬁnida pela Mesa Diretora da Assembleia Legislativa do Estado do Piauí.
+**Art. 2º** A entrega da honraria será realizada em Sessão Solene a ser definida pela Mesa Diretora da Assembleia Legislativa do Estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 15 de julho de 2025. Dep. SEVERO EULÁLIO Presidente
 

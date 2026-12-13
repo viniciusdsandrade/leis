@@ -29,7 +29,7 @@ Considerando a Portaria nº 305/SAS/MS, de 10 de abril de 2014, que estabelece n
 
 **Art. 1º** Fica aprovada a adesão dos Municípios descritos no anexo, à Política Nacional de Atenção Integral à Saúde das Pessoas Privadas de Liberdade no Sistema Prisional (PNAISP).
 
-**Art. 2º** A transferência de recursos ﬁnanceiros está condicionada à habilitação de Equipes de Saúde no Sistema Prisional (ESP) e ao cumprimento das demais exigências previstas na Portaria de Consolidação nº 2/GM/MS e na Portaria de Consolidação nº 6/GM/MS, ambas de 28 de setembro de 2017, e na Portaria nº 305/SAS/MS, de 10 de abril de 2014.
+**Art. 2º** A transferência de recursos financeiros está condicionada à habilitação de Equipes de Saúde no Sistema Prisional (ESP) e ao cumprimento das demais exigências previstas na Portaria de Consolidação nº 2/GM/MS e na Portaria de Consolidação nº 6/GM/MS, ambas de 28 de setembro de 2017, e na Portaria nº 305/SAS/MS, de 10 de abril de 2014.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

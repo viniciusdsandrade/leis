@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ALBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/36224"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36224/36224_texto_integral.pdf"
 sha256_fonte: "436b148b1c891152ad799020c4c680bb7d1130bdefe72873dfa8a1041fb0522c"
-sha256_texto: "b68edde3f965cf40f3b195acc020f82f5ed9d0158af2424f469fb080b6438b5a"
+sha256_texto: "9d800ccf817646187e67501f1c156eea96e711af605ab10e2e7bc63a341aee56"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA MUNICIPAL DE SAÚ- DE VOCAL DO PROFESSOR D
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município o art. 2º e o art. 3º da Lei 14.178, de 21 de dezembro de 2011: ".................................
 
-**Art. 2º** - O Programa Municipal de Saúde Vocal deverá abranger assistência preventiva, na Rede Pública Municipal de Ensino, com a realização anual de curso teórico-prático, objetivando orientar os professores sobre ouso adequado da voz proﬁssionalmente.
+**Art. 2º** - O Programa Municipal de Saúde Vocal deverá abranger assistência preventiva, na Rede Pública Municipal de Ensino, com a realização anual de curso teórico-prático, objetivando orientar os professores sobre ouso adequado da voz profissionalmente.
 
 **Art. 3º** - O Programa Municipal de Saúde Vocal terá caráter fundamentalmente preventivo, no entanto, uma vez detectada alguma disfonia será garantido ao professor o pleno acesso ao tratamento. ................................." Campinas, 13 de março de 2012
 

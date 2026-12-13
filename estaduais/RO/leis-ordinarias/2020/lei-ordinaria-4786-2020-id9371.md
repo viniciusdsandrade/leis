@@ -63,9 +63,9 @@ ADQUIRIR BENS 15.015.06.181.2020.2852 4490 0649 85.313,08 PERMANENTES
 
 TOTAL R$ 3.514.514,82
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011837935 e o código CRC 6C763EBB.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011837935 e o código CRC 6C763EBB.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.178675/2020-18 SEI nº 0011837935
 

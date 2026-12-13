@@ -973,7 +973,7 @@ t ! ;"• :
 
 Art. 52-0 Chefe do Gabinete Civil, o Chefe do Gabinete Militar, o Procurador Geral do Estado, têm prerrogati vas e obrigações de Secretário de Estado. !,! i; I |, . .:
 
-Art. 53-0 Poder Executivo, como instityidor ou acionista majoritário, promoverá a reforma de regimentos, jregula- ' í mentos e estatutos para introduzir nas normas que organizam as atuais Entidades da Administração Indireta as'alterações que se fi zerem necessárias â adequação da natureza jurídica de acordo com í os interesses do Estado de Roraima.
+Art. 53-0 Poder Executivo, como instityidor ou acionista majoritário, promoverá a reforma de regimentos, jregula- ' í mentos e estatutos para introduzir nas normas que organizam as atuais Entidades da Administração Indireta as'alterações que se fizerem necessárias â adequação da natureza jurídica de acordo com í os interesses do Estado de Roraima.
 
 **Art. 54** - Os atos administrativos que ' externem tomada de decisão ou gerem obrigações para o Governo se revestirão de forma especial e serão publicados, quando o exigirem a lei e seus regulamentos. i
 

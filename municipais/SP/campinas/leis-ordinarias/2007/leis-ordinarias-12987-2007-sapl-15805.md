@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/15805"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15805/15805_texto_integral.pdf"
 sha256_fonte: "3d560f39a78b9ca66f4ea1a496e0c073df9132e4859acf56ca5d4d29cd2b0db6"
-sha256_texto: "f284ffed1fb7aaf4b91c79a3c87270e0784184e4f20b599a0155b2e2e07292b2"
+sha256_texto: "cc6d1cac0c7baeebfc50c897ea0b72788adccbf2c626b5b6a73c103364e64f56"
 baixado_em: "2026-10-22"
 ---
 
@@ -203,7 +203,7 @@ c) Trabalho Docente de Preparação de Aulas (TDPA) : compreende o trabalho dese
 
 **§ 1°** O descumprimento das horas-atividade destinadas ao Trabalho Docente Coletivo e Individual prejudica a caracterização do efetivo exercício para fins de pagamento e de contagem de tempo de serviço público municipal, nos termos da legislação municipal vigente.
 
-**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fl uxos de cumprimento das horas de Trabalho Docente Coletivo - TDC e Trabalho Docente Individual – TDI, a fi m de garantir a efetividade da sua execução.
+**§ 2°** Caberá à Secretaria Municipal de Educação disciplinar a estratégia, procedimentos e fluxos de cumprimento das horas de Trabalho Docente Coletivo - TDC e Trabalho Docente Individual – TDI, a fim de garantir a efetividade da sua execução.
 
 **Art. 13** - As jornadas do Grupo de Docentes e sua composição são aquelas descritas no Anexo IV.
 
@@ -427,7 +427,7 @@ b) nos casos de afastamento por doença ocupacional ou acidente de trabalho, cuj
 
 #### CAPÍTULO VII DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO
 
-**Art. 38** - Fica instituído o Sistema de Avaliação de Desempenho, com a fi nalidade de aprimoramento dos métodos de gestão, valorização do servidor, melhoria da qualidade e eficiência do serviço público e para fins de Evolução Funcional.
+**Art. 38** - Fica instituído o Sistema de Avaliação de Desempenho, com a finalidade de aprimoramento dos métodos de gestão, valorização do servidor, melhoria da qualidade e eficiência do serviço público e para fins de Evolução Funcional.
 
 **Parágrafo único** - Compete à Secretaria Municipal de Recursos Humanos a gestão do Sistema de Avaliação de Desempenho.
 
@@ -535,7 +535,7 @@ V - Gratificação Incorporada, prevista na Lei nº 7. 802/94.
 
 **§ 1º** Somente após a separação das verbas referidas no caput deste artigo, será apurado o vencimento do servidor, para fins de enquadramento e aplicação do disposto no artigo seguinte.
 
-**§ 2º** As verbas referidas nos incisos IV e V deste artigo têm valor fi xo que corresponderá ao valor nominal pago no mês de agosto de 2004, sobre as quais incidirão os reajustes gerais.
+**§ 2º** As verbas referidas nos incisos IV e V deste artigo têm valor fixo que corresponderá ao valor nominal pago no mês de agosto de 2004, sobre as quais incidirão os reajustes gerais.
 
 **Art. 46** - Ficam criadas:
 
@@ -575,7 +575,7 @@ V - a vedação ao enquadramento em outro cargo por desvio de função.
 
 I - serão considerados válidos apenas os títulos referentes a cursos concluídos até:
 
-a) 31 de dezembro de 2004, para os servidores enquadrados até 60 (sessenta) dias do fi m do exercício de 2004, nos termos do art. 116, § 4º, I, “a”, da Lei nº 12. 012/04;
+a) 31 de dezembro de 2004, para os servidores enquadrados até 60 (sessenta) dias do fim do exercício de 2004, nos termos do art. 116, § 4º, I, “a”, da Lei nº 12. 012/04;
 
 b) 30 de março de 2005, para os servidores enquadrados nos últimos 60 (sessenta) dias do exercício de 2004, nos termos do art. 116, § 4º, I, “b”, da Lei nº 12. 012/04;
 

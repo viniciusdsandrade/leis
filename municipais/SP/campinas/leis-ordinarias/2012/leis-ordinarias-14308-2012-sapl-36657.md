@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36657"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36657/36657_texto_integral.pdf"
 sha256_fonte: "6cfc283a283d5cec4f576c28a684f8b172509c693bfc5d73e1e9cc939c735935"
-sha256_texto: "ddc64343f3f435ae745d099689363a37a64f34aabb0cee18477b9469660f8a28"
+sha256_texto: "dd0140a342e7d7f717202bda2a7d45a971ec753f8f6781f6d40459b8896075cb"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,13 +25,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica desincorporada da classe de bens de uso especial e transferida para a classe de bens dominicais, a área a seguir descrita:
 
-“área institucional 1, resultante da subdivisão da área designada como remanescente 2 a qual por sua vez é resultante da Gleba 20 desmembrada do remanescente do Quinhão I, da Gleba II da Fazenda São Quirino, Quarteirão 30.014 do Cadastro Municipal, com área de 13.469,54m² e as seguintes medidas e confrontações: 22,11m confrontando com a Avenida Carlos Grimaldi; 6,48m deﬂete à esquerda, 115,05m deﬂ ete à esquerda, 57,05m deﬂ ete à direita, mais 118,23m pelo lado direito, confrontando com a viela para pedestres 2 e com a área institucional, ambos do Residencial Vila Verde; do lado esquerdo mede 73,65m, deﬂete à direita 48,28m, onde confronta com o Lote 20 A1 e com o Lote 20 A2; 49,90m nos fundos onde confronta com o lote 20 A3, conforme Matrícula 100.249 do Primeiro Registro de Imóveis de Campinas”.
+“área institucional 1, resultante da subdivisão da área designada como remanescente 2 a qual por sua vez é resultante da Gleba 20 desmembrada do remanescente do Quinhão I, da Gleba II da Fazenda São Quirino, Quarteirão 30.014 do Cadastro Municipal, com área de 13.469,54m² e as seguintes medidas e confrontações: 22,11m confrontando com a Avenida Carlos Grimaldi; 6,48m deflete à esquerda, 115,05m deflete à esquerda, 57,05m deflete à direita, mais 118,23m pelo lado direito, confrontando com a viela para pedestres 2 e com a área institucional, ambos do Residencial Vila Verde; do lado esquerdo mede 73,65m, deflete à direita 48,28m, onde confronta com o Lote 20 A1 e com o Lote 20 A2; 49,90m nos fundos onde confronta com o lote 20 A3, conforme Matrícula 100.249 do Primeiro Registro de Imóveis de Campinas”.
 
-**Art. 2º** Fica autorizada a doação da área descrita no art. 1º desta Lei à União, para ﬁns de instalação da sede do Departamento de Polícia Federal em Campinas.
+**Art. 2º** Fica autorizada a doação da área descrita no art. 1º desta Lei à União, para fins de instalação da sede do Departamento de Polícia Federal em Campinas.
 
-**Art. 3º** A donatária ﬁca obrigada a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei, no prazo de 5 (cinco) anos, contados de sua publicação.
+**Art. 3º** A donatária fica obrigada a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei, no prazo de 5 (cinco) anos, contados de sua publicação.
 
-**§ 1º** Na hipótese da donatária não atender às condições deste artigo, ﬁndo o prazo estipulado ou se desvirtuada a ﬁnalidade da doação, a área reverterá ao patrimônio municipal sem ônus para a Municipalidade.
+**§ 1º** Na hipótese da donatária não atender às condições deste artigo, findo o prazo estipulado ou se desvirtuada a finalidade da doação, a área reverterá ao patrimônio municipal sem ônus para a Municipalidade.
 
 **§ 2º** Em caso de reversão, as benfeitorias eventualmente introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente de qualquer indenização.
 

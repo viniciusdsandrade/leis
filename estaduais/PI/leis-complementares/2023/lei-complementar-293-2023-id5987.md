@@ -31,7 +31,7 @@ I - 95 (noventa e cinco) Promotorias de Justiça Finais, sendo: (NR)
 
 a) Teresina, com 58 (cinquenta e oito) Promotorias de Justiça; (NR) ...........................................................................................................
 
-e) Corrente, com 02 (duas) Promotorias de Justiça; (NR) f ) 1 (uma) Promotoria de Justiça em Bom Jesus, cujas atribuições com circunscrição territorial de atuação serão deﬁnidas mediante proposta do Procurador-Geral de Justiça aprovada pelo Colégio de Procuradores de Justiça, nos termos do art. 33, §2º da Lei Complementar nº 12, de 18 de dezembro de 1993, que poderá, com o ﬁm de racionalizar a adequada atuação ministerial com a otimização de recursos humanos e tecnológicos, ser ﬁsicamente instalada em localidade com melhor estrutura a ser deﬁnido por ato do Procurador-Geral de Justiça. (NR) ...........................................................................................................
+e) Corrente, com 02 (duas) Promotorias de Justiça; (NR) f ) 1 (uma) Promotoria de Justiça em Bom Jesus, cujas atribuições com circunscrição territorial de atuação serão definidas mediante proposta do Procurador-Geral de Justiça aprovada pelo Colégio de Procuradores de Justiça, nos termos do art. 33, §2º da Lei Complementar nº 12, de 18 de dezembro de 1993, que poderá, com o fim de racionalizar a adequada atuação ministerial com a otimização de recursos humanos e tecnológicos, ser fisicamente instalada em localidade com melhor estrutura a ser definido por ato do Procurador-Geral de Justiça. (NR) ...........................................................................................................
 
 h) José de Freitas, com 01 (uma) Promotoria de Justiça; (AC)
 
@@ -47,7 +47,7 @@ c) Água Branca, Amarante, Avelino Lopes, Batalha, Beneditinos, Buriti dos Lopes
 
 **Art. 3º** Altera-se o § 9º do art. 9º da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art.9º............................................................................. ...........................................................................................................
 
-**§ 9º** No caso de destituição, morte, renúncia ou aposentadoria do membro que exerce o mandato de Procurador-Geral de Justiça, proceder-se-á na forma do artigo 8º, salvo se uma dessas hipóteses de afastamento deﬁnitivo ocorrer nos seis meses antes do término do mandato, quando nesse caso o decano do Colégio de Procuradores de Justiça assumirá para completar o período remanescente do mandato.” (NR)
+**§ 9º** No caso de destituição, morte, renúncia ou aposentadoria do membro que exerce o mandato de Procurador-Geral de Justiça, proceder-se-á na forma do artigo 8º, salvo se uma dessas hipóteses de afastamento definitivo ocorrer nos seis meses antes do término do mandato, quando nesse caso o decano do Colégio de Procuradores de Justiça assumirá para completar o período remanescente do mandato.” (NR)
 
 **Art. 4º** Alteram-se o caput e os incisos I, II e III do art. 11 da Lei Complementar nº 12, de 18 de dezembro de 1993, bem como acrescenta-se o inciso IV ao referido artigo, passando a vigorar com a seguinte redação: “Art. 11. O Procurador-Geral de Justiça designará para o exercício de suas funções específicas, compondo o seu gabinete: (NR)
 
@@ -161,13 +161,13 @@ c) exercício de funções, encargo ou atividades extraordinárias de natureza j
 
 **Art. 23.** Acrescenta-se o inciso IX ao art. 133 da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 133. ................................................................ .................................................................................
 
-VIII - somente após a conﬁrmação na carreira, nos termos do art. 131 desta Lei, será permitida a promoção do ocupante do cargo de Promotor de Justiça Substituto.” (AC)
+VIII - somente após a confirmação na carreira, nos termos do art. 131 desta Lei, será permitida a promoção do ocupante do cargo de Promotor de Justiça Substituto.” (AC)
 
-**Art. 24.** Fica resguardado para os ﬁns do art. 116, sendo considerados como de efetivo exercício, para todos os efeitos legais, exceto para vitaliciamento, os dias em que o membro do Ministério Público esteve afastado de suas funções em razão de designação, pelo Procurador-Geral de Justiça, para o exercício de função gratificada ou cargo de comissão ocorrido até a data do início de vigência desta Lei.
+**Art. 24.** Fica resguardado para os fins do art. 116, sendo considerados como de efetivo exercício, para todos os efeitos legais, exceto para vitaliciamento, os dias em que o membro do Ministério Público esteve afastado de suas funções em razão de designação, pelo Procurador-Geral de Justiça, para o exercício de função gratificada ou cargo de comissão ocorrido até a data do início de vigência desta Lei.
 
 **Art. 25.** Acrescenta-se o art. 5º-A na Lei Complementar estadual nº 36, de 09 de janeiro de 2004, nos seguintes termos: “Art. 5º-A. Fica o Ministério Público do Estado do Piauí autorizado, por meio de regulamentação, efetuar a alienação dos bens móveis apreendidos em procedimentos extrajudiciais no âmbito de suas atribuições relacionadas à matéria de Proteção e Defesa do Consumidor. (AC)
 
-**Parágrafo único.** Os recursos ﬁnanceiros resultantes da alienação dos bens móveis apreendidos deverão ser creditados na conta do Fundo Estadual de Proteção e Defesa do Consumidor – FPDC, nos termos da Lei nº 6.308/2013.” (AC)
+**Parágrafo único.** Os recursos financeiros resultantes da alienação dos bens móveis apreendidos deverão ser creditados na conta do Fundo Estadual de Proteção e Defesa do Consumidor – FPDC, nos termos da Lei nº 6.308/2013.” (AC)
 
 **Art. 26.** As despesas resultantes da aplicação desta Lei correrão à conta das dotações orçamentárias consignadas ao Ministério Público do Estado do Piauí.
 

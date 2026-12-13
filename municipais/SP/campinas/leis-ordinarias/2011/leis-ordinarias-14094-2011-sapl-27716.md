@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANGEL
 fonte: "https://sapl.campinas.sp.leg.br/norma/27716"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27716/27716_texto_integral.pdf"
 sha256_fonte: "8b515ab456db1983ab76536b32e4747d01dc5165c3080b82e8a5ce0efa6e5052"
-sha256_texto: "5924fcdfbed34fe23de7574f6856e04947af366f5308845e75de987cfae75b7a"
+sha256_texto: "c25c3abdc580e7ab5cf151c83e498c4439f9a1753450a8d511b8bc63022962e1"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “ASSOCIAÇÃO DOS PROFISSION
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1°** - Fica declarada órgão de utilidade pública municipal a “Associação dos Proﬁssionais Técnicos e Tecnólogos em Serviços de Saneamento em Gestão Ambiental, Gestores Ambientais e Serviços Aﬁns da Região Metropolitana de Campinas - ATGA - RMC”.
+**Art. 1°** - Fica declarada órgão de utilidade pública municipal a “Associação dos Profissionais Técnicos e Tecnólogos em Serviços de Saneamento em Gestão Ambiental, Gestores Ambientais e Serviços Afins da Região Metropolitana de Campinas - ATGA - RMC”.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 

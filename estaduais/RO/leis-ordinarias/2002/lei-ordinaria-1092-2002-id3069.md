@@ -85,7 +85,7 @@ IV - prazo: até dez anos, acrescidos ao prazo final da operação, estabelecend
 
 **Art. 4o** Ficam os bancos administradores do Fundo FUNDAGRI, se do interesse dos mutuários de financiamentos amparados por recursos do Fundo e alternativamente às condições estabelecidas no artigo anterior, autorizados a renegociar as operações de crédito rural nos termos da Resolução n° 2.471, de 26 de fevereiro de 1998, do Conselho Monetário Nacional, e suas alterações posteriores.
 
-**Parágrafo único.** Nas renegociações de que trata este artigo, os bancos administradores poderão fi nanciar, com recursos do FUNDAGRI, a aquisição de Certificado do Tesouro Nacional - CTN, adotando paraessa operação o prazo máximo de cinco anos, com encargos de que trata o artigo Io.
+**Parágrafo único.** Nas renegociações de que trata este artigo, os bancos administradores poderão financiar, com recursos do FUNDAGRI, a aquisição de Certificado do Tesouro Nacional - CTN, adotando paraessa operação o prazo máximo de cinco anos, com encargos de que trata o artigo Io.
 
 **Art. 5o** Todos os financiamentos concedidos com recursos do Fundo Constitucional do Norte - FNO, e que foram desvinculados desse Fundo por ocasião da liquidação do Banco do Estado de Rondônia deverão ter o mesmo tratamento para renegociação e/ou liquidação que esta Lei concede aos oriundos do FIDER e do FUNDAGRI, mantidas as características de Fundo na data da desvinculação.
 

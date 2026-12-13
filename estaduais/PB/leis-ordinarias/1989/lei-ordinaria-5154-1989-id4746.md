@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e
 
 Artigo 12 - Está o Poder Execut ivo autori zado a criar a Compan hia de Investi mento e Incorp oraçõe s da Paraíb a, sob a forma de socieda de de econom ia mista, regida pela Lei Federa l nº 6.404, das Socied ades por AçÕe~ que usara a abrevi atura CINPAR para sua razão social .
 
-Artigo 2º - A CINPAR terá sede e foro na cidade de João Pessoa , Capita l do Estado da Paraíb a, e fi cará vincula da à Secret aria da Indúst ria, Comérc io e Turis mo.
+Artigo 2º - A CINPAR terá sede e foro na cidade de João Pessoa , Capita l do Estado da Paraíb a, e ficará vincula da à Secret aria da Indúst ria, Comérc io e Turis mo.
 
 Artigo 3º - A compan hia terá por princip al objetiv o apoiar as Zonas de Process amento de Exporta ção (ZPE's) que forem instala das na Paraíb a, como agente ge~ tor, cabend o-lhe, ainda, atuar como instrum ento de indu- ção, apoio e promoç ão de investi mentos no Estado median te a execuçã o de ativida des de incorpo ração admini stração de bens, partici pação societ ária em empres as, planeja mento e implan tação de projeto s estrutu radore s e outras· ações cor- relatas .
 

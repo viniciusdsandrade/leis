@@ -98,7 +98,7 @@ IV- Relatório, estudo técnico ou justificativa fundamentada demonstrando a uti
 
 **§ 5º** A divulgação das Tabelas Indicativas de Honorários aprovadas pelo Conselho Federal dos Técnicos Industriais (CFT) será realizada nos canais oficiais do Sistema CFT/CRTs.
 
-**Art. 8º** A Tabela de Honorários será estruturada de forma regionalizada, de modo a reﬂetir as características econômicas, sociais e mercadológicas das localidades abrangidas.
+**Art. 8º** A Tabela de Honorários será estruturada de forma regionalizada, de modo a refletir as características econômicas, sociais e mercadológicas das localidades abrangidas.
 
 **§ 1º** A delimitação das regiões será definida a partir de critérios técnicos e geográficos, podendo abranger áreas limítrofes de diferentes unidades federativas, sempre que houver integração territorial ou equivalência de mercado.
 

@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 335, DE 02 DE JULHO DE 2026
 
-Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências​.
+Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências​.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** O art. 1º da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 1º Fica instituído o Plano de Carreiras e Remuneração dos(as) servidores(as) efetivos, bem como a estrutura de cargos em comissão e funções de conﬁança do Poder Judiciário do Estado do Piauí. (NR)
+**Art. 1º** O art. 1º da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 1º Fica instituído o Plano de Carreiras e Remuneração dos(as) servidores(as) efetivos, bem como a estrutura de cargos em comissão e funções de confiança do Poder Judiciário do Estado do Piauí. (NR)
 
 Parágrafo único: A organização interna dos(as) servidores(as) e de suas informações observará a categorização em área de apoio direto à atividade judicante, compreendendo as unidades judiciárias de primeiro e segundo grau e área de apoio indireto à atividade judicante, contemplando as unidades sem competência para impulsionar diretamente a tramitação do processo judicial.” (NR)
 
@@ -27,7 +27,7 @@ Parágrafo único: A organização interna dos(as) servidores(as) e de suas info
 
 I - Áreas de apoio direto à atividade judicante: setores com competência para impulsionar diretamente a tramitação de processo judicial, compreendendo:(NR)
 
-a) Unidades judiciárias de primeiro grau: varas, juizados, turmas recursais, Centrais de Inquérito e Audiências de Custódia e Centros Judiciários de Solução de Conﬂitos e Cidadania (Cejuscs), compostos por seus gabinetes, secretarias, Centrais de Mandados e postos avançados, quando houver. (AC)
+a) Unidades judiciárias de primeiro grau: varas, juizados, turmas recursais, Centrais de Inquérito e Audiências de Custódia e Centros Judiciários de Solução de Conflitos e Cidadania (Cejuscs), compostos por seus gabinetes, secretarias, Centrais de Mandados e postos avançados, quando houver. (AC)
 
 b) Unidades judiciárias de segundo grau: gabinetes de desembargadores e secretarias de órgãos fracionários (Turmas, Seções especializadas, Tribunal Pleno etc), excluídas a Presidência, a Vice-Presidência, a Corregedoria e a Corregedoria do Foro Extrajudicial.(AC)
 
@@ -35,7 +35,7 @@ II - Áreas de apoio indireto à atividade judicante (apoio administrativo): set
 
 **§ 1º** O Tribunal de Justiça estabelecerá o quantitativo mínimo dos(as) servidores(as) das unidades judiciárias de primeiro e de segundo graus, sempre que possível, agrupando as unidades por competência material e quantitativo populacional atendido pelas unidades.
 
-**§ 2º** As dúvidas remanescentes quanto à classiﬁcação de unidades nas áreas de apoio e os demais casos omissos serão resolvidos por ato ou decisão da Presidência.”
+**§ 2º** As dúvidas remanescentes quanto à classificação de unidades nas áreas de apoio e os demais casos omissos serão resolvidos por ato ou decisão da Presidência.”
 
 **Art. 3º** O art. 5º da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 5º A distribuição dos(as) servidores(as) obedecerá aos seguintes critérios: (NR)
 
@@ -47,23 +47,23 @@ LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 1
 
 III - a quantidade de servidores lotados nas áreas de apoio direto à atividade judicante no primeiro e no segundo grau de jurisdição deverá guardar proporcionalidade com a média de processos (casos novos) distribuídos em cada grau de jurisdição no último triênio; (NR)
 
-IV - as unidades judiciárias de primeiro e de segundo graus serão agrupadas por critérios de semelhança relacionados à competência material, base territorial, volume processual, entrância ou outros parâmetros objetivos a serem estabelecidos pela Corregedoria Geral de Justiça e pela Presidência do Tribunal de Justiça, para ﬁns de deﬁnição da lotação paradigma de seus servidores. (NR)
+IV - as unidades judiciárias de primeiro e de segundo graus serão agrupadas por critérios de semelhança relacionados à competência material, base territorial, volume processual, entrância ou outros parâmetros objetivos a serem estabelecidos pela Corregedoria Geral de Justiça e pela Presidência do Tribunal de Justiça, para fins de definição da lotação paradigma de seus servidores. (NR)
 
 **§ 1º** O agrupamento das unidades de primeiro grau e a lotação paradigma correspondente serão propostos pela Corregedoria Geral de Justiça, observando as diretrizes da Lei de Organização Judiciária e submetido ao Conselho da Magistratura para avaliação e deliberação. (NR)
 
 **§ 2º** O agrupamento das unidades de segundo grau e a lotação paradigma correspondente serão propostos pela Presidência do Tribunal de Justiça, observadas as diretrizes da Lei de Organização Judiciária e do Regimento Interno e submetido ao Conselho da Magistratura para avaliação e deliberação.(NR)
 
-**§ 3º** A distribuição de servidores(as) efetivos, de cargos em comissão e de função de conﬁança da área de apoio direto da atividade judicante, deverá ser revista pelo Tribunal de Justiça, no máximo, a cada 2 (dois) anos, a ﬁm de promover as devidas adequações, sempre considerando as peculiaridades de cada unidade judicial. (NR)
+**§ 3º** A distribuição de servidores(as) efetivos, de cargos em comissão e de função de confiança da área de apoio direto da atividade judicante, deverá ser revista pelo Tribunal de Justiça, no máximo, a cada 2 (dois) anos, a fim de promover as devidas adequações, sempre considerando as peculiaridades de cada unidade judicial. (NR)
 
-**§ 4º** Os critérios para a distribuição de servidores, dos cargos em comissão e das funções de conﬁança entre as áreas de apoio direto e indireto poderão ser adaptados para atender às circunstâncias locais.
+**§ 4º** Os critérios para a distribuição de servidores, dos cargos em comissão e das funções de confiança entre as áreas de apoio direto e indireto poderão ser adaptados para atender às circunstâncias locais.
 
-**§ 5º** A Presidência do Tribunal de Justiça poderá determinar, ex oﬃcio, a alteração provisória da lotação do servidor ocupante de cargo em comissão ou de função de conﬁança, a ﬁm de atender à demanda nos serviços judiciais ou administrativos ou de priorizar áreas de interesse da gestão, com vistas ao atendimento do interesse público, sem qualquer acréscimo de despesa. (Incluído pela Lei Complementar Estadual nº 283, de 02 de agosto de 2023)".
+**§ 5º** A Presidência do Tribunal de Justiça poderá determinar, ex officio, a alteração provisória da lotação do servidor ocupante de cargo em comissão ou de função de confiança, a fim de atender à demanda nos serviços judiciais ou administrativos ou de priorizar áreas de interesse da gestão, com vistas ao atendimento do interesse público, sem qualquer acréscimo de despesa. (Incluído pela Lei Complementar Estadual nº 283, de 02 de agosto de 2023)".
 
-**§ 6º** A Presidência do Tribunal de Justiça poderá, de ofício, promover a alteração provisória da lotação de servidor(a) efetivo(a), desde que estável, a ﬁm de atender às demandas dos serviços judiciais ou administrativos, inclusive mediante a instituição de atuação compartilhada entre unidades. (NR)
+**§ 6º** A Presidência do Tribunal de Justiça poderá, de ofício, promover a alteração provisória da lotação de servidor(a) efetivo(a), desde que estável, a fim de atender às demandas dos serviços judiciais ou administrativos, inclusive mediante a instituição de atuação compartilhada entre unidades. (NR)
 
-**§ 7º** Para os ﬁns do disposto no §5º e §6º, poderão ser instituídos grupos de força de trabalho adicional, priorizando-se as unidades que apresentem maior taxa de congestionamento, maior quantidade de casos pendentes antigos, elevado volume de demandas repetitivas, afastamento prolongado de servidores(as), atuação em matérias e classes processuais deﬁnidas pelo Conselho Nacional de Justiça como integrantes das Metas Nacionais, entre outros critérios estabelecidos pela Administração.” (NR)
+**§ 7º** Para os fins do disposto no §5º e §6º, poderão ser instituídos grupos de força de trabalho adicional, priorizando-se as unidades que apresentem maior taxa de congestionamento, maior quantidade de casos pendentes antigos, elevado volume de demandas repetitivas, afastamento prolongado de servidores(as), atuação em matérias e classes processuais definidas pelo Conselho Nacional de Justiça como integrantes das Metas Nacionais, entre outros critérios estabelecidos pela Administração.” (NR)
 
-**Art. 4º** O art. 38 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 38. O preenchimento dos cargos em comissão e funções de conﬁança, da Vice- Presidência, da Corregedoria-Geral da Justiça, da Corregedoria do Foro Extrajudicial, dos Gabinetes dos Desembargadores, da Escola Judiciária do Piauí, da Ouvidoria Judiciária e dos Juízos de Direito e demais unidades judiciárias, será feito mediante indicação de seus titulares e nomeação pelo Presidente do Tribunal de Justiça, desde que atendidos os requisitos previstos em Lei.” (NR)
+**Art. 4º** O art. 38 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 38. O preenchimento dos cargos em comissão e funções de confiança, da Vice- Presidência, da Corregedoria-Geral da Justiça, da Corregedoria do Foro Extrajudicial, dos Gabinetes dos Desembargadores, da Escola Judiciária do Piauí, da Ouvidoria Judiciária e dos Juízos de Direito e demais unidades judiciárias, será feito mediante indicação de seus titulares e nomeação pelo Presidente do Tribunal de Justiça, desde que atendidos os requisitos previstos em Lei.” (NR)
 
 **Art. 5º** O art. 47 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 47. As disposições previstas nesta Lei Complementar, em especial neste Título, aplicam-se, de forma subsidiária e no que couber, aos servidores "lato sensu" do Poder Judiciário, incluindo-se os agentes que exerçam múnus público ou que atuem como colaboradores da Administração, vinculados ou não, independentemente da natureza jurídica.
 
@@ -75,7 +75,7 @@ subsidiariamente, a Lei Federal nº 9.784, de 29 de janeiro de 1999".” (NR)
 
 **Art. 6º** O art. 56 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: "Art. 56. Os serviços do Poder Judiciário são realizados pelas unidades integrantes da área de apoio direto e de apoio indireto à atividade judicante, incluindo-se as unidades judiciárias de primeiro e segundo graus, cujas atribuições principais são estabelecidas na Constituição Federal, na Lei de Organização Judiciária, no Regimento Interno do Tribunal de Justiça, no Código de Ética, Integridade e Boas Práticas, nesta Lei, nas Resoluções do Tribunal de Justiça e nos demais atos normativos aplicáveis. (NR)
 
-Parágrafo único: A Presidência, a Vice-Presidência, a Corregedoria Geral, a Corregedoria do Foro Extrajudicial e a Direção da Escola Judiciária, em matéria administrativa, poderão editar Provimentos para disciplinar de maneira complementar os serviços e funções públicas exercidas na sua esfera de atuação, nos termos deﬁnidos na Lei de Organização Judiciária.” (AC)
+Parágrafo único: A Presidência, a Vice-Presidência, a Corregedoria Geral, a Corregedoria do Foro Extrajudicial e a Direção da Escola Judiciária, em matéria administrativa, poderão editar Provimentos para disciplinar de maneira complementar os serviços e funções públicas exercidas na sua esfera de atuação, nos termos definidos na Lei de Organização Judiciária.” (AC)
 
 **Art. 7º** O art. 57 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 57. A Presidência do Tribunal de Justiça é composta pelos seguintes órgãos de assessoramento direto: (NR)
 
@@ -109,7 +109,7 @@ XIV - Superintendência de Controle Interno;
 
 XV - Unidade de Auditoria Interna. (AC)
 
-**§ 1º** As Supervisões de Políticas Judiciárias são órgãos de assessoramento permanente vinculados diretamente à Presidência do Tribunal de Justiça do Estado do Piauí como órgãos de assessoria permanente, titularizados por Desembargadoras e Desembargadores ativos e contarão com apoio de servidores(as) do gabinete, e, em casos especíﬁcos, poderão contar com designação de servidores(as) para atuação compartilhada ou exclusiva. (AC)
+**§ 1º** As Supervisões de Políticas Judiciárias são órgãos de assessoramento permanente vinculados diretamente à Presidência do Tribunal de Justiça do Estado do Piauí como órgãos de assessoria permanente, titularizados por Desembargadoras e Desembargadores ativos e contarão com apoio de servidores(as) do gabinete, e, em casos específicos, poderão contar com designação de servidores(as) para atuação compartilhada ou exclusiva. (AC)
 
 **§ 2º** São unidades vinculadas à Diretoria Geral a Seção de Protocolo Geral e Núcleo de Memória Judicial. (AC)
 
@@ -167,9 +167,9 @@ V - 10 (dez) cargos de Auxiliar de Apoio Judiciário, símbolo CC/04, vinculados
 
 VI - 2 (dois) cargos de Assistente Administrativo, símbolo CC/04, vinculado à Diretoria Geral;
 
-VII - 2 (duas) funções de conﬁança de Secretário de Vara, símbolo FC/02, das Varas de 1ª instância;
+VII - 2 (duas) funções de confiança de Secretário de Vara, símbolo FC/02, das Varas de 1ª instância;
 
-VIII - 1 (um) função de conﬁança de Secretário Assistente de Diretoria de Fórum, símbolo FC/03, para o Fórum de Bom Jesus;
+VIII - 1 (um) função de confiança de Secretário Assistente de Diretoria de Fórum, símbolo FC/03, para o Fórum de Bom Jesus;
 
 IX - 1 (um) cargo de Secretário Executivo, símbolo CC/05, para a Coordenadoria Especial de Sustentabilidade e Acessibilidade;
 
@@ -177,21 +177,21 @@ X - 1 (um) cargo de Assistente de Apoio Judiciário, símbolo CC/04, para a Ouvi
 
 XI - 1 (um) cargo de Coordenador, símbolo CC/04, para o Fórum dos Juizados Especiais de Teresina;
 
-XII - 3 (três) cargos de Oﬁcial de Secretaria, símbolo CC/06, para a Secretaria Uniﬁcada dos
+XII - 3 (três) cargos de Oficial de Secretaria, símbolo CC/06, para a Secretaria Unificada dos
 
 LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 4
 
 Juizados Especiais de Teresina;
 
-XIII - 2 (dois) cargos de Oﬁcial de Secretaria, símbolo CC/06, para a Central de Cumprimento de Sentenças;
+XIII - 2 (dois) cargos de Oficial de Secretaria, símbolo CC/06, para a Central de Cumprimento de Sentenças;
 
 XIV - 1 (um) cargo de Secretário Executivo, símbolo CC/05, para o Núcleo de Justiça Restaurativa;
 
 XV - 1 (um) cargo de Coordenador de Segurança da Informação, símbolo CC/04, para a Secretaria de Tecnologia da Informação e Comunicação.
 
-XVI - 6 (seis) cargos de Secretário Coordenador de Secretaria Uniﬁcada, símbolo FC/01, um para cada Secretaria Unificada instalada;
+XVI - 6 (seis) cargos de Secretário Coordenador de Secretaria Unificada, símbolo FC/01, um para cada Secretaria Unificada instalada;
 
-XVII - 27 (vinte e sete) cargos de Gestor de Núcleo de Secretaria Uniﬁcada, símbolo FC/02, distribuídos da seguinte forma:
+XVII - 27 (vinte e sete) cargos de Gestor de Núcleo de Secretaria Unificada, símbolo FC/02, distribuídos da seguinte forma:
 
 a) 5 (cinco) para a Secretaria Unificada Cível I;
 
@@ -205,7 +205,7 @@ e) 7 (sete) para a Secretaria Unificada Criminal;
 
 f) 2 (dois) para a Secretaria Unificada das Varas de Sucessões e Ausentes.
 
-Parágrafo único: A criação e a transformação de cargos previstas nesta Lei observarão os limites estabelecidos na Lei Complementar nº 101, de 4 de maio de 2000, estando acompanhadas da estimativa do impacto orçamentário-ﬁnanceiro para os exercícios de 2026, 2027 e 2028, bem como da declaração de adequação orçamentária e ﬁnanceira com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.
+Parágrafo único: A criação e a transformação de cargos previstas nesta Lei observarão os limites estabelecidos na Lei Complementar nº 101, de 4 de maio de 2000, estando acompanhadas da estimativa do impacto orçamentário-financeiro para os exercícios de 2026, 2027 e 2028, bem como da declaração de adequação orçamentária e financeira com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.
 
 **Art. 12.** Ficam renomeados os seguintes cargos e funções do quadro de pessoal do Poder Judiciário do Estado do Piauí:
 
@@ -215,7 +215,7 @@ II - 1 (um) cargo de Assessor de Comunicação Social, símbolo CC/03, para Asse
 
 III - 1 (um) cargo de Assistente Administrativo, símbolo CC/04, da Coordenadoria Especial de Comunicação Social para Assistente de Cerimonial, símbolo CC/04 na Assessoria de Cerimonial e Eventos;
 
-IV - 1 (um) cargo de gestor de núcleo, símbolo FC/01, dos juizados especiais, para Secretário Coordenador de Secretaria Uniﬁcada, símbolo FC/01, da Secretaria Uniﬁcada dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública de Teresina/PI;
+IV - 1 (um) cargo de gestor de núcleo, símbolo FC/01, dos juizados especiais, para Secretário Coordenador de Secretaria Unificada, símbolo FC/01, da Secretaria Unificada dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública de Teresina/PI;
 
 **Art. 13.** Ficam acrescidos os Quadros III-A, XIV-A, LII, LIII, LIV e LV ao Anexo VIII da Lei Complementar n° 230, de 29 de novembro de 2017.
 

@@ -199,7 +199,7 @@ I por correspon dência, com aviso de recebimen to em mao própria;
 
 II - tratando- se de pessoa jurídica ou firma indi- vidual, mediante entrega ao encarregad o da recepção, que será obrigatori amente identifica do;
 
-III - excepcion almente e a critério do Juiz, por ofi cial de justiça dispensan do-se mandado ou carta precatóri a.
+III - excepcion almente e a critério do Juiz, por oficial de justiça dispensan do-se mandado ou carta precatóri a.
 
 **§ 19** - A citação conterá cópia do pedido inicial, dia e hora para o comparecim ento do citando e advertênc ia de que, nao comparece ndo, considera r-se-ão verdadeir as as alegações iniciais e será proferido julgamento de plano;
 
@@ -473,7 +473,7 @@ DO PROCEDIMENTO DOS JUIZADOS ESPECIAIS CRIMINAIS
 
 29 deferirá as provas que devam ser produzid as em audiênc ia de instruçã o e julgame nto, ordenand o, se for o ca- so, a realizaç ão de exames pericia is; 39 - designa rá data para a audiênc ia de instruçã o e julgame nto para um dos próximo s cinco dias.
 
-**Art. 61** - A citação do réu será feita por mandado , onde sera cientifi cado, também, da data da audiênc ia de instru- çao e julgamen to e do seu direito de constitu ir advogado e arro- lar até três testemun has.
+**Art. 61** - A citação do réu será feita por mandado , onde sera cientificado, também, da data da audiênc ia de instru- çao e julgamen to e do seu direito de constitu ir advogado e arro- lar até três testemun has.
 
 **§ 19** - O rol de testemun has deve ser deposita do em Juizo, até 48 horas antes da audiênc ia, sob pena de somente se- rem ouvidas se levadas pela parte que as tenha arrolado .
 

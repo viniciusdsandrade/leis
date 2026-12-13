@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Os valores de vencimentos correspondentes aos cargos integrantes do Grupo-Direção e Assessoramento Superiores, do Grupo-Atividades de Apoio Administrativo, e do Grupo-Serviços Au xiliares do Quadro de Pessoal da Secretaria da Assembléia Legislati va ficam reajustados, respectivamente, na conformidade do que dis- põem os Anexos I, II e III desta Lei.
 
-**Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-}, criadas na conformidade do que dispõem os Arts. 24, 27 e 28 da Lei n° 3.902, de 16 de setembro de 1975, fi cam reajustados de acordo, com o disposto no Anexo IV desta Lei.
+**Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-}, criadas na conformidade do que dispõem os Arts. 24, 27 e 28 da Lei n° 3.902, de 16 de setembro de 1975, ficam reajustados de acordo, com o disposto no Anexo IV desta Lei.
 
 **Art. 39** - O funcionário da Assembléia designado pa- ra exercer a Função Gratificada de Assessor de Gabinete, Símbolo FG-1, criada pelo Art. 27 da Lei n° 3.802, de 16 de setembro de 1975, perceberá, cumulativamente com o seu vencimento, o valor fi- nanceiro correspondente à gratificação dessa Função.
 

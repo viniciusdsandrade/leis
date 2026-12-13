@@ -23,7 +23,7 @@ Lei n. Reorganiza a estrutura administrativa do Instituto de Assistência e Prev
 
 **Art. 2º** - Os cargos do atual quadro de pessoal passam a ter a denomina- ção do Anexo 5.
 
-**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo 1, fi cam extintos os cargos do atual quadro de pessoal do IAPEP.
+**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo 1, ficam extintos os cargos do atual quadro de pessoal do IAPEP.
 
 **§ 1º** - O enquadramento não significará mudança do vínculo jurídico que' une o servidor à Administração.
 
@@ -395,7 +395,7 @@ Chefe da Seção Administrativa - FG - 2 de Aśsistência Médica 420,00 Chefe d
 
 420,00 Chefe da Seção de Controle da Arrecada ção 420,00
 
-FG - 2 Chefe da Seção de Registro, Classifi cação e Empenho FG - 2
+FG - 2 Chefe da Seção de Registro, Classificação e Empenho FG - 2
 
 420,0o Chefe da Assessoria de RElações Pú FG - 2 blicas
 

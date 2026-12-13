@@ -45,7 +45,7 @@ II - elaborar e executar plano de divulgação estatística de documen- tação 
 
 **Art. 14** - O pessoal administrativo do Departamento Estadual de Esta tística é o constante do Anexo I, desta Lei-Delegada, e rege-se pelo Estatu to dos Funcionários Públicos Civis do Estado.
 
-**Art. 15** - Enquanto não for regulamentado o instituto de Acesso, fi cam estabelecidas para o pessoal do D.E.E. as normas estipuladas no Regimen to Intenno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência; 29 - Terão direito a acesso os funcionários estáveis, com mais de dois anos no exercício do cargo que ocupem
+**Art. 15** - Enquanto não for regulamentado o instituto de Acesso, ficam estabelecidas para o pessoal do D.E.E. as normas estipuladas no Regimen to Intenno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência; 29 - Terão direito a acesso os funcionários estáveis, com mais de dois anos no exercício do cargo que ocupem
 
 **Art. 16** - Para efeito do que trata o artigo anterior, ficam estabel lecidas as seguintes afinidades: .Contínuo 19 - Servente . Contínuo .. .Porteiro .Escriturario 29 - Datilógrafo .. ‚Of.Administração Escriturário .. Of. Administração ........................Técnico Auxiliar
 

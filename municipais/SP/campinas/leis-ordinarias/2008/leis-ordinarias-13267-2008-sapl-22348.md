@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIS 
 fonte: "https://sapl.campinas.sp.leg.br/norma/22348"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/22348/22348_texto_integral.pdf"
 sha256_fonte: "59a7e7d0e89bf4b4db932dcc3c7fa43682632148029a8b97ca74541c999bf2f0"
-sha256_texto: "99a26afde0acf66b7bbc1b181e84c4e0316cceec8b0051d4629a2fe32f5b855b"
+sha256_texto: "d9fb85a04c6a76c3979594358edf757870475ec6415ac65d3f8f52cb53310296"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 Publicado no Diário Oficial Municipal de Campinas em 18/03/2008
 
-LEI Nº 13.267 DE 17 DE MARÇO DE 2008 FICA INSTITUÍDO NO CALENDÁRIO OFI CIAL DESTE MUNICÍPIO O “FESTIVAL DO JAPÃO”, A SER REALIZADO ANUALMENTE NO SEGUNDO FINAL DE SEMANA DO MÊS DE JUNHO
+LEI Nº 13.267 DE 17 DE MARÇO DE 2008 FICA INSTITUÍDO NO CALENDÁRIO OFICIAL DESTE MUNICÍPIO O “FESTIVAL DO JAPÃO”, A SER REALIZADO ANUALMENTE NO SEGUNDO FINAL DE SEMANA DO MÊS DE JUNHO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 

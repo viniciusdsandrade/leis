@@ -29,7 +29,7 @@ Faço sa ber que o Poder Legislati vo decreta e e u sanc io no a seg uinte Lei:
 
 "Art. 11.1 ... 1
 
-§ 2" Às pessoas com defi ciência serão rese rva das até 10 % (dez por cento ) das vagas o ferecidas no conc urso públi co."
+§ 2" Às pessoas com deficiência serão rese rva das até 10 % (dez por cento ) das vagas o ferecidas no conc urso públi co."
 
 **Art. 2°** Esta Lei entra em vigo r na data de sua publ icação .
 

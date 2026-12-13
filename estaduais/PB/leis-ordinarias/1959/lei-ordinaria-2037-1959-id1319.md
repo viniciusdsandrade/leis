@@ -39,7 +39,7 @@ b) - as operações bancárias;
 
 c) - as operações imobiliárias já sujeitas ao impôsto de transmissão "Inter-vivos" e "causa-mortis";
 
-d) - as indústrias instaladas ou a se instala rem no Estado que gozem ou venham a gozar da isenção específi ca, durante a vigência da respectiva isenção;
+d) - as indústrias instaladas ou a se instala rem no Estado que gozem ou venham a gozar da isenção específica, durante a vigência da respectiva isenção;
 
 e) - os transportes de carga e passageiros , exceto, quanto a êstes, os relativos à emigração;
 

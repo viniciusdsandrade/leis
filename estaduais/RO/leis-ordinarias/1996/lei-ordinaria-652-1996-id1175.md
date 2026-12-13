@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI Nº ABRIL DE 1996. DE
 
-Altera o artigo 2º da Lei nº 509, de 08 de setembro de 1993, que fi xa o efetivo da Polícia Militar do Estado de Rondônia-PM/RO.
+Altera o artigo 2º da Lei nº 509, de 08 de setembro de 1993, que fixa o efetivo da Polícia Militar do Estado de Rondônia-PM/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei: Art. lº - Os dispositivos da Lei nº 509, de 08 de setembro de 1993, que fixa o efetivo da Policia Militar do Estado de Rondônia-PM/RO, abaixo enumerados, passam a vigorar com as seguintes alterações: "Art. 2°
 

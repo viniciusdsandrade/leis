@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GUSTA
 fonte: "https://sapl.campinas.sp.leg.br/norma/37623"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37623/37623_texto_integral.pdf"
 sha256_fonte: "758b8a1b4fa362914c9f9c98faea33bb4d3cb05e83a292276dd1d31d698e2dd4"
-sha256_texto: "fdb338fcd8b15f156ec99a1c53789a9c7a9c6f667b05bf3cd361d9970d3676b1"
+sha256_texto: "1b6fea893d428c72f942075702702890b0b98680795813258db32e614ff568e1"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE ACRÉSCIMO DE INCISO À LEI N. 13.543/2009 PROIBINDO QUE VIAS, PR�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - O art. 2º da Lei nº 13.543, de 23 de março de 2009, ﬁca acrescido do seguinte inciso: “IV - Que a pessoa homenageada não tenha cometido, ﬁnanciado ou comprovadamente apoiado crimes de lesa humanidade ou violações de direitos humanos.”
+**Art. 1º** - O art. 2º da Lei nº 13.543, de 23 de março de 2009, fica acrescido do seguinte inciso: “IV - Que a pessoa homenageada não tenha cometido, financiado ou comprovadamente apoiado crimes de lesa humanidade ou violações de direitos humanos.”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de setembro de 2013
 

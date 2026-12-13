@@ -27,7 +27,7 @@ LVIX - deixar de registrar ocorrência policial quando solicitado. .............
 
 “Art. 65. A advertência será aplicada por escrito, nos casos de violação de proibição constante do art. 58, II a V e de inobservância de dever funcional previsto em lei, regulamento ou norma interna, que não justifique a imposição de penalidade mais grave.’’ (NR)
 
-“Art. 66. A suspensão será aplicada nos casos de infração ao disposto no art. 58, VI a VII, IX a XXXIV, de reincidência das outras faltas punidas com advertência e de violação das demais proibições que não tipiﬁquem infração sujeita a penalidade de demissão, não podendo exceder de 90 (noventa) dias.’’ (NR)
+“Art. 66. A suspensão será aplicada nos casos de infração ao disposto no art. 58, VI a VII, IX a XXXIV, de reincidência das outras faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a penalidade de demissão, não podendo exceder de 90 (noventa) dias.’’ (NR)
 
 “Art. 67. A pena de demissão será aplicada por infração às proibições previstas no art. 58, I, VIII, XXXV a LVIX. (...) .’’ (NR)
 

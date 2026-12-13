@@ -672,7 +672,7 @@ VIII - da decisão que indeferir o pedido caberá recurso hierárquico, nos praz
 
 **Art. 105.** A autoridade que tiver conhecimento de eventual infração administrativa é obrigada a promover sua apuração imediata, sob pena de responsabilidade.
 
-**§ 1º** Quando não houver elementos sufi cientes para abertura imediata do procedimento sancionatório, deverá ser instaurada sindicância investigativa, sem natureza punitiva, destinada exclusivamente à investigação dos fatos para coleta de indícios de autoria e materialidade do suposto ilícito administrativo.
+**§ 1º** Quando não houver elementos suficientes para abertura imediata do procedimento sancionatório, deverá ser instaurada sindicância investigativa, sem natureza punitiva, destinada exclusivamente à investigação dos fatos para coleta de indícios de autoria e materialidade do suposto ilícito administrativo.
 
 **§ 2º** Os indícios de autoria e materialidade colhidos na sindicância investigativa, serão apurados em procedimento sancionatório, assegurados o contraditório e a ampla defesa.
 
@@ -698,7 +698,7 @@ I - tiver ciência de irregularidade no serviço público e não for necessária
 
 II - verificar a existência de indícios da prática de infração administrativa, após conclusão de sindicância investigativa, auditoria, ou no exercício do poder de polícia;
 
-III - verificar a existência de indícios sufi cientes da prática de infração administrativa, após o juízo de admissibilidade de denúncia apresentada perante a Administração Pública.
+III - verificar a existência de indícios suficientes da prática de infração administrativa, após o juízo de admissibilidade de denúncia apresentada perante a Administração Pública.
 
 **Art. 111.** O procedimento sancionatório será instaurado mediante ato expedido pela autoridade competente, a ser publicado no Diário Oficial do Estado.
 

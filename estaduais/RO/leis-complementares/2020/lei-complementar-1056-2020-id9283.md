@@ -3647,9 +3647,9 @@ XIX - poderão, também, dirigir veículo oficial;
 
 X - outras atribuições pertinentes ao cargo e designadas pelo superior.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/02/2020, às 17:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/02/2020, às 17:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 10350192 e o código CRC 0432DFEB.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 10350192 e o código CRC 0432DFEB.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 68/69
 

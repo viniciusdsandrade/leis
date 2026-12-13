@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37332"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37332/37332_texto_integral.pdf"
 sha256_fonte: "b1bf088fa6362658719063e4a52605b5f7d710eb5c4013bd98ed9405e79f467e"
-sha256_texto: "13c2a202acfcb2aae8fdee51da7507124d8b69c5637fa206db97da5d0a89b8a9"
+sha256_texto: "2a4f117f418764bd4d345fae600f1fb9b301a292f07430d1fd6d35286d68c5a7"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Jornalístico 'Bráulio Mendes Nogueira' a Reginaldo Moreira, pelos relevantes serviços prestados a Campinas na área da imprensa.
 
-**Art. 2º** Ao homenageado será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

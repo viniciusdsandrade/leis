@@ -21,7 +21,7 @@ Dispõe sobre a remuner ação do Grupo Ocupaci onal Ciência , Pesquisa e Tecno
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Os níveis iniciais de vencime nto das Categor ias Funcion ais do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo gia - CIPES - 1100, do Plano de Classifi cação de Cargos e Funções do Serviço Civil da Adminis tra - cão Direta do Poder Executiv o, passam a ter, a partir de lO de setembro de 1990, os valores constan tes do Anexo único a esta Lei.
+Art. lO - Os níveis iniciais de vencime nto das Categor ias Funcion ais do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo gia - CIPES - 1100, do Plano de Classificação de Cargos e Funções do Serviço Civil da Adminis tra - cão Direta do Poder Executiv o, passam a ter, a partir de lO de setembro de 1990, os valores constan tes do Anexo único a esta Lei.
 
 **Art. 20** - Os níveis de vencime nto estabele cidos no Artigo lO, desta Lei, serão corrigid os, a partir de lO de outubro de 1990, de acordo com os Artigos 43 a 45 do Ato das Disposiç ões Constitu cionais Transit órias da Constitu ição do Estado.
 

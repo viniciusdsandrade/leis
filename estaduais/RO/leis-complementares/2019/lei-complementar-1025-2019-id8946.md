@@ -739,8 +739,8 @@ CHEFE DE EQUIPE I 1 FG-01
 
 TOTAL DE FG 10
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2019, às 13:41, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6349826 e o código CRC 3EA321F3.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6349826 e o código CRC 3EA321F3.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.231214/2019-02 SEI nº 6349826

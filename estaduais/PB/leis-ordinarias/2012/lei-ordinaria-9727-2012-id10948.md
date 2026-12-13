@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 10** Fica instituíd o o Programa de Aposentadoria Incentivada - PAI - vi sando incen tivar a aposentado ria do s servid ores e fetivos da Assembleia Legi slativa do Estado da Paraíba.
 
-**Parágrafo único.** O programa instituído p or esta Lei compreende um conjunto de incen tivos objetivando, nos prazos e co ndi ções aqui fi xados a adesão de servidorc s ocupantes elos eél rgos. efetivos constantes do Quadro Permanente .
+**Parágrafo único.** O programa instituído p or esta Lei compreende um conjunto de incen tivos objetivando, nos prazos e co ndi ções aqui fixados a adesão de servidorc s ocupantes elos eél rgos. efetivos constantes do Quadro Permanente .
 
 .Art. 2 U O Programa dc Aposentadoria Incentivada a qu e se refere esta Lei destina-se, exclusivamente, aos servidores efetivos integrantes do Quad ro Perman ente de Pessoal da J\.ssembleia Leg islati va do e stado da Paraíba e que já tenh~m preenc h idos os requi sitos para aposentadoria integral - e não tenh am atingido a idade para apo sentadoria compulsória - nos lermos da Legislação em vigor.
 

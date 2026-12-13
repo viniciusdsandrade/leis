@@ -293,7 +293,7 @@ III - a impossibilidade de remarcação.
 
 ##### Seção I — Da remarcação e do cancelamento
 
-**Art. 33** A remarcação de bilhetes já emitidos fica restrita a casos de justificada e comprovada impossibilidade de sua utilização, mediante autorização do dirigente máximo de cada unidade e das demais autoridades competentes que compõem o ﬂuxo do SCDP.
+**Art. 33** A remarcação de bilhetes já emitidos fica restrita a casos de justificada e comprovada impossibilidade de sua utilização, mediante autorização do dirigente máximo de cada unidade e das demais autoridades competentes que compõem o fluxo do SCDP.
 
 **§ 1º** Não serão realizadas alterações de voos, datas e horários sem a prévia autorização da autoridade máxima da unidade.
 

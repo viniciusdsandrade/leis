@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ARL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36401"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36401/36401_texto_integral.pdf"
 sha256_fonte: "1fdb891970b6fdc4dbc606550857fd79c4a17999fc20bd897552279f4cb8b10e"
-sha256_texto: "354188e3e0c32d4e6a1434e03d08d4cd3c6d9a3660326386b981e2bf48a0ba3c"
+sha256_texto: "9bb698ef74ec9587ce5292d7c0daa08f8ef7465d5d442bbe050cea3d11de3016"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,9 +31,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 1º** - Ficará a critério do Poder Executivo estabelecer a padronização técnica das placas.
 
-**§ 2º** - A Administração Pública Municipal poderá realizar convênios ou parcerias com a iniciativa privada ou terceiro setor a ﬁm de ﬁnanciar as placas, em troca de publicidade.
+**§ 2º** - A Administração Pública Municipal poderá realizar convênios ou parcerias com a iniciativa privada ou terceiro setor a fim de financiar as placas, em troca de publicidade.
 
-**Art. 4º** - A Prefeitura Municipal também divulgará durante a campanha os benefícios de a população, especialmente as pessoas físicas e jurídicas, fazer doações em pecúnia ao FMDCA, inclusive com direito a declarar o valor doado à Receita Federal, para ﬁns de abatimento no imposto de renda devido, nas condições estabelecidas pelo Governo Federal.
+**Art. 4º** - A Prefeitura Municipal também divulgará durante a campanha os benefícios de a população, especialmente as pessoas físicas e jurídicas, fazer doações em pecúnia ao FMDCA, inclusive com direito a declarar o valor doado à Receita Federal, para fins de abatimento no imposto de renda devido, nas condições estabelecidas pelo Governo Federal.
 
 **Parágrafo único** - As placas também poderão ter o sítio da internet do Conselho e a menção de que as doações poderão ser feitas por esse meio.
 

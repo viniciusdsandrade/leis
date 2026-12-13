@@ -47,7 +47,7 @@ Lei aqueles que prestam serviço em caráter temporário ao Estado da Paraíba, 
 
 **Art. 4o** - A partir do termo inicial de vigênci~ des- ta Lei, o Serviço Civil da Administraçã o Direta do Poder Executi- vo compreende os seguintes Quadros:
 
-I - PERMANENTE, organizado em planos de ca.rreira, que abrigará os servidores submetidos ao regime desta Lei, e constituído dos cargos de prov~men­ to efetivo e os em comissão distribuídos p~las Categorias Funcionais dos Grupos Ocupacionais do Plano de Classificaçã o de Cargos do Serviço Ci~ vil do Poder Executivo, bem como pelos cargos fi xados em Lei especial para a Procuradoria -Geral do Estado; Procuradoria -Geral da Defensoria Pú- blica e Procuradoria -Geral da Justiça.
+I - PERMANENTE, organizado em planos de ca.rreira, que abrigará os servidores submetidos ao regime desta Lei, e constituído dos cargos de prov~men­ to efetivo e os em comissão distribuídos p~las Categorias Funcionais dos Grupos Ocupacionais do Plano de Classificaçã o de Cargos do Serviço Ci~ vil do Poder Executivo, bem como pelos cargos fixados em Lei especial para a Procuradoria -Geral do Estado; Procuradoria -Geral da Defensoria Pú- blica e Procuradoria -Geral da Justiça.
 
 II - SUPLEMENTAR, composto pelos servidores que não lograrem integração no Quadro Permanente, ou não a requererem, na forma desta Lei, cujos cargos serão considerados automaticame nte extintos à me dida em que forem vagando.
 
@@ -285,7 +285,7 @@ VI - da Procur adoria- Geral da Defens oria Públic a.
 
 **Art. 25** - A contage m do tempo de serviço para efeito de reconh ecimen to da condiçã o de estáve l no serviço público - re- quisito essenc ial à integra ção dos titular es de cargos da siste- mática de classif icação da Lei no 3.625, de 1970, dos ocupan tes de funções da Lei Comple mentar no 25/81, e dos contra tados pelo regime da CLT, no Quadro Perman ente (Artigo 60, §lo, I), ou vin- culo juridic o de outra nature za, será proced ida à vista das ano- tações consta ntes da ficha de assenta mento individ ual do servid or e de docume ntação idônea acatad a pela Secret aria da Admin istra- ção.
 
-**Art. 26** - A aprese ntação de docume nto falso para efeito de obtençã o de benefi cio funcio nal será capitu lada como falta grave, puníve l com a pena de demiss ão.
+**Art. 26** - A aprese ntação de docume nto falso para efeito de obtençã o de beneficio funcio nal será capitu lada como falta grave, puníve l com a pena de demiss ão.
 
 -13-
 

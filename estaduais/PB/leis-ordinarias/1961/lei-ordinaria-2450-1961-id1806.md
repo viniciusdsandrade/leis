@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica o Govêrno do Estado, autorizado a constru ir um prédio destinado a Cadeia Pública da cidade de S. João do Cariri, Muni cípio do mesmo nome.
 
-**Art. 2º** - Para ocorrer as despesas do artigo anterior, fi ca o Governo do Estado, autorizado a abrir o credito especial até un milhão de cruzeiros (0) 1.000.000,00).
+**Art. 2º** - Para ocorrer as despesas do artigo anterior, fica o Governo do Estado, autorizado a abrir o credito especial até un milhão de cruzeiros (0) 1.000.000,00).
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palúcio do Govêrno do Estado da Paraíba em João Pessoa, 12 de (utubro de 1961} 72º da Proclamação da República teais da
 

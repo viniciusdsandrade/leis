@@ -657,7 +657,7 @@ CAPITULO IV Do Comando e de Subordinação
 
 ##### Seção II Dos Regulamentos Disciplinares
 
-**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especifi carão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
+**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
 **§ 10** - A pena disciplinar de impedimento, detenção ou prisão não po- de ultrapassar trinta (30) anos.
 
@@ -681,7 +681,7 @@ CAPITULO IV Do Comando e de Subordinação
 
 ##### Seção II Dos Regulamentos Disciplinares
 
-**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especifi carão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
+**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
 **§ 10** - A pena disciplinar de impedimento, detenção ou prisão não po- de ultrapassar trinta (30) anos.
 
@@ -705,7 +705,7 @@ CAPITULO IV Do Comando e de Subordinação
 
 ##### Seção II Dos Regulamentos Disciplinares
 
-**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especifi carão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, è interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
+**Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, è interposição de recur- sos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
 **§ 12** - A pena disciplinar de impedimento, detenção ou prisão não po- de ultrapassar trinta (30) anos.
 
@@ -1605,7 +1605,7 @@ a) tempo de efetivo serviço; Do Tempo de Serviço Disposições Diversas
 
 **§ 20** - Não serão deduzidos do tempo de efetivo serviço, os períodos em que o policial-militar estiver afastados de suas funções, em consequência ' de ferimentos recebidos ou moléstia adquirida no desempenho de função poli- cial-militar normal, ou en gôzo de licença especial.
 
-**Art. 81** - Anos de serviço é a expressão cie designa o tempo de efetivo serviço, a que se referem o artigo 80 e os seus parágrafos, com os acrésci- mos, para fins de inatividade, na forma estabelecida na legislação específi ca, sendo considerados ainda os seguintes:
+**Art. 81** - Anos de serviço é a expressão cie designa o tempo de efetivo serviço, a que se referem o artigo 80 e os seus parágrafos, com os acrésci- mos, para fins de inatividade, na forma estabelecida na legislação específica, sendo considerados ainda os seguintes:
 
 a) tempo de serviço público federal, estadual ou municipal pres tado pelo policial-nilitar, anteriormente à sua incorporação ou reinclusão em qualquer organização militar; • b) tempo passadd como aluno de cursos e órgãos de formação de reservas da Marinha, Exército e Aeronáutica, bem como o tempo passado en a- tividade em Organizações Militares dessas mesmas Fórças;
 
@@ -1627,7 +1627,7 @@ c) tempo relativo a cada licença especial gozada, contado en dôbro. . o 19 - O
 
 **§ 20** - Não serão deduzidos do tempo de efetivo serviço, os períodos em que o policial-militar estiver afastados de suas funções, em consequência ' de ferimentos recebidos ou moléstia adquirida no desempenho de função poli- cial-militar normal, ou en gozo de licença especial.
 
-**Art. 81** - Anos de serviço é a expressão qie designa o tempo de efetivo serviço, a que se referem o artigo 80 e os seus parágrafos, con es acrésci- mos, para fins de inatividade, na forma estabelecida na legislação específi ca, sendo considerados ainda os seguintes:
+**Art. 81** - Anos de serviço é a expressão qie designa o tempo de efetivo serviço, a que se referem o artigo 80 e os seus parágrafos, con es acrésci- mos, para fins de inatividade, na forma estabelecida na legislação específica, sendo considerados ainda os seguintes:
 
 a) tempo de serviço público federal, estadual ou municipal pres tado pelo policial-militar, anteriormente à sua incorporação ou reinclusão em qualquer organização militar;
 

@@ -103,7 +103,7 @@ Art. 1? - Função Gratificada é o encargo de che-
 
 **Art. 15** - Compete à autoridade a que ficar subor dinado o funcionário designado para a função gratificada, dar-lhe exercício imediato, no prazo máximo de trinta (30) dias, indepen dentemente de posse.
 
-**Art. 16** - É vedado o exercício de função gratifi cada por funcionário aposentado. TI TU LO III Do Provimento CAPITULO I Disposições Preliminares
+**Art. 16** - É vedado o exercício de função gratificada por funcionário aposentado. TI TU LO III Do Provimento CAPITULO I Disposições Preliminares
 
 **Art. 17** - Os cargos públicos serão providos por:
 
@@ -155,7 +155,7 @@ III - em comissão, quando se tratar de cargo que, em virtude de lei, assim deva
 
 **Art. 27** - lão será aberto concurso para o preen chimento de cargo público, enquanto houver, em disponibilidade, funcionário de iqual categoria à do cargo a ser provido. CAPITULO IV Da Posse
 
-**Art. 28** - Posse é o ato que completa a inves- tidura em cargo público. Parágrafo Unico - Não haverá posse nos casos de promoção, acesso, reintegração e designação para função gratifi cada.
+**Art. 28** - Posse é o ato que completa a inves- tidura em cargo público. Parágrafo Unico - Não haverá posse nos casos de promoção, acesso, reintegração e designação para função gratificada.
 
 **Art. 29** - São requisitos para a posse:
 
@@ -341,7 +341,7 @@ SEÇÃO ONICA Da Remoção
 
 **Art. 64** - Em benefício daquele a quem, de direi- to, cabia a promoção, será declarado sem efeito o ato que a hou- ver decretado indevidamente.
 
-**§ 19** - O funcionário promovido indevidamente, fi cará desobrigado de restituir o que, a mais, houver percebido.
+**§ 19** - O funcionário promovido indevidamente, ficará desobrigado de restituir o que, a mais, houver percebido.
 
 **§ 20** - Sera indenizado da diferença de vencimen- to a que tiver direito, o funcionário ao qual cabia a promoção. CAPITULO IX Do Acesso
 
@@ -1265,7 +1265,7 @@ X - falta relacionada no artigo 211, quando de natureza grave, a juízo da autor
 
 **§ 1°** - Considera-se abandono de cargo a ausência ao serviço, sem justa causa, por trinta (30) dias consecutivos;
 
-**§ 2º** - Será ainda demitido o funcionário que, du rante o período de doze (12) meses, faltar ao serviço, injustifi cadamente, por sessenta (60) dias intercalados.
+**§ 2º** - Será ainda demitido o funcionário que, du rante o período de doze (12) meses, faltar ao serviço, injustificadamente, por sessenta (60) dias intercalados.
 
 **§ 3º** - Ausência ao serviço com justa causa, sera considerada não somente aquela autorizada na forma da legislação vigente, como a que assim for entendida, após a devida comprova- ção em inquérito administrativo.
 

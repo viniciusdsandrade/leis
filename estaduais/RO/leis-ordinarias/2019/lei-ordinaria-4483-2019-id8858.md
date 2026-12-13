@@ -76,8 +76,8 @@ PATRIMÔNIO E REGULARIZAÇÃO FUNDIÁRIA - SEPAT
 
 13.009.21.631.1234.2132 TITULAR ÁREAS 3390 0616 4.989.205,39
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5935697 e o código CRC 509C22F2.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5935697 e o código CRC 509C22F2.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.149542/2019-09 SEI nº 5935697

@@ -99,7 +99,7 @@ IH - ter o homenageado ou homenageada praticado atos heróicos ou edificantes.
 
 Ait 3o - Na aplicação das denominações observar-se-á, tanto quanto possível, a concordância do nome com o ambiente local.
 
-**Art. 4o** - Os atuais nomes de próprios públicos somente poderão ser alterados após consulta prévia da população interessada, manifestada através de do cumento em que constarão nome legível, assinatura e número de documento de identifi cação pessoal, j
+**Art. 4o** - Os atuais nomes de próprios públicos somente poderão ser alterados após consulta prévia da população interessada, manifestada através de do cumento em que constarão nome legível, assinatura e número de documento de identificação pessoal, j
 
 **Art. 5o** - Fica o Poder Executivo obrigado a acrescentar à placa uma síntese descritiva do nome dado ao próprio público.
 

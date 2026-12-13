@@ -36,7 +36,7 @@ II - 1 (uma) Gratificação de Exercício de Cargo em Confiança de Chefe de Ass
 
 **Art. 3º** As realocações e alterações de denominação de gratificação de que tratam os arts. 1º e 2º deverão ser registradas no Sistema de Organização e Inovação Institucional do Governo Federal - SIORG até o dia útil anterior à data de entrada em vigor desta Portaria.
 
-**Art. 4º** As alterações decorrentes das realocações e alterações de denominação de gratificação de que tratam os arts. 1º e 2º serão reﬂetidas:
+**Art. 4º** As alterações decorrentes das realocações e alterações de denominação de gratificação de que tratam os arts. 1º e 2º serão refletidas:
 
 I - no regimento interno, quando houver; e
 

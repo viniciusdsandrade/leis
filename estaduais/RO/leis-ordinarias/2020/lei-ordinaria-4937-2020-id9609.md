@@ -51,11 +51,11 @@ Não incide - Não incide - Não incide - R$ R$ R$ R$
 
 Lei Lei Lei 237,50 11,38 1,12 250,00 13.986/2020 13.986/2020 13.986/2020
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015477173 e o código CRC C4E94951.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015477173 e o código CRC C4E94951.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.510265/2020-23 SEI nº 0015477173
 

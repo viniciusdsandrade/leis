@@ -33,7 +33,7 @@ GOVERNO DA PARAIBA - 2 -
 
 **Art. 58** - Para efeito desta Lei, os cargos de Auxiliar de Escrita, Auxiliar de Escritório e as Funções de Auxiliar de Serviço, ficam trans- formados em Escrevente Datilógrafo; os de Auxiliar Técnico em Auxiliar de Adminig tração; o de Contabilista em Técnico de Contabilidade; e o de Auxiliar de Conta - bilista en Auxiliar Técnico de Contabilidade, sendo-lhes atribuida a classifica - ção do Anexo II.
 
-**Art. 68** - No prazo de trinta (30) dias da data da publi- cação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classifi cação.
+**Art. 68** - No prazo de trinta (30) dias da data da publi- cação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
 **§ 12** - O enquadramento será feito por um grupo de traba- lho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Pú- blico.
 

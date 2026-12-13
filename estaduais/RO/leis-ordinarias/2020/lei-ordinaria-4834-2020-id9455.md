@@ -59,9 +59,9 @@ MARCOS JOSÉ ROCHA DOS SANTOS https://sei.sistemas.ro.gov.br/sei/controlador.php
 
 Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/08/2020, às 18:50, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/08/2020, às 18:50, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012962773 e o código CRC BF7E37E9.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012962773 e o código CRC BF7E37E9.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.295056/2020-44 SEI nº 0012962773
 

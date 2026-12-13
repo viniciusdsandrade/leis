@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36649"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36649/36649_texto_integral.pdf"
 sha256_fonte: "93c93011d4a82a86c941fc424806bde48f6e607252d9d6af7377769854f16f90"
-sha256_texto: "72e3178d8f728d3aa096e3b236fe4b68601871c33c3e355823359123873a2b24"
+sha256_texto: "516bd29cfbcf5b799d98da8a4617f683b41a916820871e68af7d95ead1967c29"
 baixado_em: "2026-11-01"
 ---
 
@@ -25,7 +25,7 @@ Decreto Legislativo:
 
 **Art. 1°** - Fica concedida Medalha 'Carlos Gomes' a Antonio Stopiglia, pelos relevantes serviços prestados ao Município de Campinas.
 
-**Art. 2°** - Ao homenageado será entregue medalha, conforme especifi cação do artigo 17, da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2°** - Ao homenageado será entregue medalha, conforme especificação do artigo 17, da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

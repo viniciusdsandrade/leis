@@ -55,8 +55,8 @@ ASSEGURAR A MANUTENÇÃO 16.004.04.122.1015.2087 ADMINISTRATIVA DA 3390 0100 1.0
 
 TOTAL R$ 1.071.428,60
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6112871 e o código CRC 922300FC.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6112871 e o código CRC 922300FC.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.053836/2019-28 SEI nº 6112871

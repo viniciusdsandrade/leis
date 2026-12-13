@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38116"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38116/38116_texto_integral.pdf"
 sha256_fonte: "d31a86c0e695958656e1ac3960fe97524f13595f93b248e373af9e4d2f11ba8b"
-sha256_texto: "998ac01ec0d31dcdb50e553521fce89c0d79c91c21af67a4eceed3dfeed5ce90"
+sha256_texto: "27ff58f028a51742af065add4bf4a1b5ef25bf8fdd22cc3eb21bce57121f59d4"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,11 +29,11 @@ Art. 1º- Fica autorizado o fornecimento de armações de óculos com lentes gra
 
 I - estar regularmente matriculado no programa de Educação de Jovens e Adultos - Anos Iniciais - EJA I da Fundação Municipal para a Educação Comunitária – FUMEC e Anos Finais - EJA II da Secretaria Municipal de Educação - SME;
 
-II - apresentar receita médica original ou cópia autenticada proveniente de consulta com um profi ssional oftalmologista da rede pública municipal de saúde;
+II - apresentar receita médica original ou cópia autenticada proveniente de consulta com um profissional oftalmologista da rede pública municipal de saúde;
 
 III - apresentar comprovação de que sua renda familiar "per capita" seja igual ou inferior a meio salário mínimo.
 
-Parágrafo Único. Em casos excepcionais, poderão ser fornecidos óculos graduados, ainda que não atendidos os critérios previstos neste artigo, desde que constatada a hipossufi ciência econômica do benefi ciado, mediante decisão fundamentada.
+Parágrafo Único. Em casos excepcionais, poderão ser fornecidos óculos graduados, ainda que não atendidos os critérios previstos neste artigo, desde que constatada a hipossuficiência econômica do beneficiado, mediante decisão fundamentada.
 
 Art. 2º- As despesas decorrentes desta Lei correrão por conta de dotação orçamentária própria, suplementadas se necessário.
 

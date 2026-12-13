@@ -47,11 +47,11 @@ MANTER AS UNIDADES ESCOLARES 16.001.12.368.1076.2213 3340 0312 1.770.162,29 E AS
 
 TOTAL R$ 10.176.355,49
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/03/2019, às 14:02, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/03/2019, às 14:02, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5914500&infr… 1/2
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 5157098 e o código CRC 85E8F43F.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 5157098 e o código CRC 85E8F43F.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.089391/2019-14 SEI nº 5157098
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37346"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37346/37346_texto_integral.pdf"
 sha256_fonte: "4456e20e985e4ed5f095447fa0a21ef549e9ae7c6bc3e5cb477e42e52bb23806"
-sha256_texto: "1c32573b70b6ff6611b7f0c96918b273ba9f44affe24060f9a902ef26eb4259f"
+sha256_texto: "cc37f2eb7a60087c41a8059788afd940a826cc790cdfd7c4f4c035e90a2aa628"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma 'Ana Nery' a Rita de Cássia Fernandes Selvaggio, pelos relevantes serviços prestados a Campinas, especialmente na área da saúde.
 
-**Art. 2º** À homenageada será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

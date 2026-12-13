@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES PAU
 fonte: "https://sapl.campinas.sp.leg.br/norma/37074"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37074/37074_texto_integral.pdf"
 sha256_fonte: "2bf9b8f9aca3a16a8541fd8159d7de144f75c4edfe35f36549e03975bff7d20d"
-sha256_texto: "7ea9aee3835e805cd4c5ae721a161151582269551ae0ce13387a7096d2ee0853"
+sha256_texto: "f87139e3fbce4a5faa9d14719843825270ec74d4f54d19d0ffe52bdf16222b58"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 “Aviso a pais e responsáveis: solicitamos aos senhores que atentem para seus filhos ou menores de idade no interior do veículo ao sair do mesmo”.
 
-**Art. 2º** Os estacionamentos mencionados no art. 1º desta Lei também deverão dispor de cartaz aﬁxado na entrada do mesmo, de fácil visibilidade, contendo o aviso disposto no caput .
+**Art. 2º** Os estacionamentos mencionados no art. 1º desta Lei também deverão dispor de cartaz afixado na entrada do mesmo, de fácil visibilidade, contendo o aviso disposto no caput .
 
 **Art. 3º** Os responsáveis pelos estabelecimentos privados mencionados no art. 1º desta
 

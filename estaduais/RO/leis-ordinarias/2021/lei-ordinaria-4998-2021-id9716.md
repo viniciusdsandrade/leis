@@ -57,7 +57,7 @@ FUNDO ESTADUAL DE
 
 SAÚDE - FES COMBATE À CALAMIDADE 17.012.10.302.2034.2442 PÚBLICA - 339093 0100 1.000.000,00 CORONAVÍRUS (COVID-19) TOTAL R$ 1.000.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018081238 e o código CRC FDFF1877.
 

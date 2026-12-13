@@ -95,7 +95,7 @@ IV - os orçamentos dos fundos estaduais.
 
 **Art. 13** - Serão destinados, a título de reserva de contingência, 10% (dez por cento) do Orçamento Geral do Estado.
 
-**Art. 14** - Para o exercício de 1995, os recursos aprovados na Lei Orçamentária, independente do limite fi xado para fim de abertura de créditos, o Poder Executivo estará au torizado a consigná-los em peças orçamentárias quando desti per se nar a:
+**Art. 14** - Para o exercício de 1995, os recursos aprovados na Lei Orçamentária, independente do limite fixado para fim de abertura de créditos, o Poder Executivo estará au torizado a consigná-los em peças orçamentárias quando desti per se nar a:
 
 I - transferências a municípios para atender a cota parte de ICMS, IPVA e IPI;
 
@@ -165,7 +165,7 @@ IV - demonstrativo da despesa por grupo de despesa e fonte de recursos, identifi
 
 08.
 
-**Art. 30** - As agências financeiras ofi ciais de fomento, na concessão de financiamentos, observarão as seguintes políticas:
+**Art. 30** - As agências financeiras oficiais de fomento, na concessão de financiamentos, observarão as seguintes políticas:
 
 I - redução das desigualdades regio nais;
 

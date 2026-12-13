@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8406"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3542/text"
 sha256_fonte: "657aa9ee182e250eb143669a872b95fe92a0c45e066e73a5f6a8b31bb52cb133"
-sha256_texto: "3a1bd1a95a05f151c576786bdbc1b7fee33b7f8b78603fff08c9d8e168990d2a"
+sha256_texto: "3878fddf3138b94108104db76156b3e8298e59429c27c522962d48349c78a0b2"
 capturado_em_fonte: "2026-10-27T17:44:48.451149-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Eu, **SAMANTA PAULA ALBANI BORINI**, Prefeita Municipal de Birigui, do Estado de
 
 Art. 1º.
 
-Passa a denominar-se **RUA JOÃO ORISAKA FILHO**, a via pública sem denominação oﬁcial, conhecida como *“Rua 6”*, localizada no bairro Ilha da Madeira, nesta cidade, no cadastro municipal de logradouros.
+Passa a denominar-se **RUA JOÃO ORISAKA FILHO**, a via pública sem denominação oficial, conhecida como *“Rua 6”*, localizada no bairro Ilha da Madeira, nesta cidade, no cadastro municipal de logradouros.
 
 
 Art. 2º.

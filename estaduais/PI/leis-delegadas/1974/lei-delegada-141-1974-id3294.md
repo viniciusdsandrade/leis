@@ -269,7 +269,7 @@ I - SERVENTE CONTINUO CONTINUO PORTEIRO
 
 II - DATILÓGRAFO ESCRITURÁRIO ESCRITURARIO OF. ADMINISTRAÇÃO OF. ADMINISRRAÇÃO TÉCNICO AUXILIAR
 
-**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Ofi cial e Eletricista Operador, respectivamente, com o nível 13.
+**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Oficial e Eletricista Operador, respectivamente, com o nível 13.
 
 **Art. 14** - Faz parte integrante desta Lei Delegada os Anexos cons tantes do Quadro de Pessoal da Secretaria do Governo.
 
@@ -291,7 +291,7 @@ I - SERVENTE CONTINUO CONTINUO PORTEIRO
 
 II - DATILÓGRAFO ESCRITURARIO ESCRITURARIO OF. ADMINISTRAÇÃO OF. ADMINISRRAÇÃO TÉCNICO AUXILIAR
 
-**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Ofi cial e Eletricista Operador, respectivamente, com o nível 13.
+**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Oficial e Eletricista Operador, respectivamente, com o nível 13.
 
 **Art. 14** - Faz parte integrante desta Lei Delegada os Anexos cons tantes do Quadro de Pessoal da Secretaria do Governo.
 

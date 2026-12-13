@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151097
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151097/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151097"
-sha256_texto: "7c3f96eda0a1eb62fcf74a484d5fe3675d557b5eb2ad2476b4d886989f5e3f4b"
+sha256_texto: "2d14f9d568e974e5422e898068eb3b5170c2e32db1efa86ffdd457db7e01f6ae"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -78,7 +78,7 @@ b) O saldo acumulado, na data de publicação da IN RFB 2121/22, de retenções 
 
 FUNDAMENTOS
 
-14. Preliminarmente, importa destacar que o processo de consulta tem seu regramento básico estatuído nos arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972, e nos arts. 48 a 50 da Lei nº 9.430, de 27 de dezembro de 1996. Sua regulamentação deu-se por meio do Decreto nº 7.574, de 29 de setembro de 2011. No âmbito da Secretaria Especial da Receita Federal do Brasil – RFB, o processo de consulta tem o seu disciplinamento regido pela Instrução Normativa RFB nº 2.058, 09 de dezembro de 2021, inclusive quanto aos requisitos de eficácia da consulta a ser solucionada. 15. Convém esclarecer, ainda, que a solução de consulta não se presta a veriﬁcar a exa dão dos fatos expostos pela consulente, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, par ndo da premissa de que há conformidade entre os
+14. Preliminarmente, importa destacar que o processo de consulta tem seu regramento básico estatuído nos arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972, e nos arts. 48 a 50 da Lei nº 9.430, de 27 de dezembro de 1996. Sua regulamentação deu-se por meio do Decreto nº 7.574, de 29 de setembro de 2011. No âmbito da Secretaria Especial da Receita Federal do Brasil – RFB, o processo de consulta tem o seu disciplinamento regido pela Instrução Normativa RFB nº 2.058, 09 de dezembro de 2021, inclusive quanto aos requisitos de eficácia da consulta a ser solucionada. 15. Convém esclarecer, ainda, que a solução de consulta não se presta a verificar a exa dão dos fatos expostos pela consulente, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, par ndo da premissa de que há conformidade entre os
 
 eventos narrados e a realidade factual. Nesse sen do, não convalida nem invalida quaisquer informações e não gera qualquer efeito caso se constate, a qualquer tempo, que não foram descritas, adequadamente, as situações às quais, em tese, aplica-se a solução de consulta.
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 284, DE 02 DE AGOSTO DE 2023
 
-Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos.
+Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Art. 2º** Ficam criados, na estrutura do Poder Judiciário Estadual, 19 (dezenove) cargos em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal dos Juizados Especiais Cíveis e Criminais, com as atribuições definidas nesta Lei, e efeitos financeiros a partir de agosto de 2023.
 
-**Art. 3º** Fica criado, na estrutura do Poder Judiciário Estadual, 01 (um) cargo em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal da Central de Inquéritos de Teresina, com as atribuições deﬁnidas nesta lei, e efeitos financeiros a partir de agosto de 2023.
+**Art. 3º** Fica criado, na estrutura do Poder Judiciário Estadual, 01 (um) cargo em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal da Central de Inquéritos de Teresina, com as atribuições definidas nesta lei, e efeitos financeiros a partir de agosto de 2023.
 
-**Art. 4º** Fica criado, na estrutura do Poder Judiciário Estadual, 22 (vinte e dois) cargos em comissão de Consultor Especial (FC/01-C), dentro do quadro de pessoal do Gabinete dos Desembargadores, com as atribuições definidas nesta Lei, com efeitos ﬁnanceiros a partir de janeiro de 2024 e condicionado à disponibilidade orçamentária.
+**Art. 4º** Fica criado, na estrutura do Poder Judiciário Estadual, 22 (vinte e dois) cargos em comissão de Consultor Especial (FC/01-C), dentro do quadro de pessoal do Gabinete dos Desembargadores, com as atribuições definidas nesta Lei, com efeitos financeiros a partir de janeiro de 2024 e condicionado à disponibilidade orçamentária.
 
 **Art. 5º** O quadro I do Anexo VII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro I Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário Símbolo CARGOS EM COMISSÃO CC/01 SECRETÁRIOS CONSULTOR JURÍDICO SUPERINTENDENTE CC/02 GESTOR ESPECIAL DE ÁREAS ESTRATÉGICAS GESTOR JUDICIÁRIO ASSESSOR ADMINISTRATIVO ASSESSOR DE COMUNICAÇÃO SOCIAL CC/03 ASSESSOR DE MAGISTRADO ASSESSOR JUDICIÁRIO ASSISTENTE ADMINISTRATIVO ASSISTENTE DE APOIO JUDICIÁRIO ASSISTENTE DE CERIMONIAL ASSISTENTE DE IMPRENSA E DIVULGAÇÃO CC/04 ASSISTENTE DE MAGISTRADO ASSISTENTE DE SEGURANÇA COORDENADOR DIRETOR DE SECRETARIA
 

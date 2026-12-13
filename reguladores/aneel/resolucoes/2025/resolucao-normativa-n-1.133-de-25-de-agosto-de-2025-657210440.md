@@ -289,7 +289,7 @@ II - a deliberação de um assunto interferir diretamente na deliberação de ou
 
 III - recursos administrativos forem interpostos contra o mesmo ato administrativo; ou
 
-IV - possam gerar risco de prolação de decisões conﬂitantes ou contraditórias caso decididos separadamente, conforme apontado pelas unidades organizacionais.
+IV - possam gerar risco de prolação de decisões conflitantes ou contraditórias caso decididos separadamente, conforme apontado pelas unidades organizacionais.
 
 **§ 1º** A distribuição por conexão poderá acontecer na mesma sessão de distribuição ou em sessões subsequentes.
 

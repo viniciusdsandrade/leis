@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38113"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38113/38113_texto_integral.pdf"
 sha256_fonte: "2885c4f16317c9ae2f8f1c40a49880a9fb7d4830fc44f38107a6cf5f7a0eee79"
-sha256_texto: "717df308e05bb6a9cf74775b665ee5cf427dd5eead37ca97bec102616e5f99dd"
+sha256_texto: "c5bb3b684f5423a746d1e5bb79f28fb357b633e63dfea438996138c8fd419187"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal de Campinas aprovou e eu, Presidente, PROMULGO a seguinte Re
 
 “ANEXO I CARGOS DE PROVIMENTO EM COMISSÃO ORDENADOS POR SÍMBOLOS ÁREA CARGO EM COMISSÃO SÍMBOLO Nº DE CARGOS (…) (…) (…) ASSESSOR TÉCNICO DA PRESIDÊNCIA DA CC15 8 PRESIDÊNCIA CÂMARA (…) (…) (...)”
 
-**Art. 2º** - O Anexo II da Resolução nº 886, de 17 de fevereiro de 2014, fi ca alterado, com a seguinte redação:
+**Art. 2º** - O Anexo II da Resolução nº 886, de 17 de fevereiro de 2014, fica alterado, com a seguinte redação:
 
 “ANEXO II CARGOS DE PROVIMENTO EM COMISSÃO – REQUISITOS Nº DENOMINAÇÃO SÍMBOLO REQUISITOS CARGOS (...) (…) (…) (…) LIVRE NOMEAÇÃO DO PRESIDENTE DA CÂMARA MUNICIPAL, DE PESSOA PORTADORA ASSESSOR TÉCNICO 8 CC15 DE DIPLOMA DE CURSO SUPERIOR; INSCRIÇÃO DA PRESIDÊNCIA NO ÓRGÃO DE CLASSE, SE APLICÁVEL; EXPERIÊNCIA NA ÁREA DE SUA FORMAÇÃO. (...) (…) (…) (…)”
 

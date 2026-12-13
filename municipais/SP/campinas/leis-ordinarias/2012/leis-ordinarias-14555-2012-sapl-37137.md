@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37137"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37137/37137_texto_integral.pdf"
 sha256_fonte: "da1e7a83154985b6c6994386ee897be542c64d94d45b131ec96aaf2b3894ca0e"
-sha256_texto: "304907f0505d3b98bbb767d4ffb0782fac2ebf5ab511c4530d94f65359d00e97"
+sha256_texto: "9ff5f755a6242ee042b304cad23a67dd214733d3a39e46b195d46d9cf83ae4b2"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ II - viela sanitária instituída em parte da viela de passagem de pedestres ent
 
 **Art. 3º** Ficam instituídas servidões administrativas de viela de passagem de águas pluviais em favor da Prefeitura Municipal de Campinas e de viela para passagem de rede coletora de esgotos em favor da SANASA-Campinas, nas áreas descritas no art. 1º desta Lei.
 
-**Parágrafo único** Fica proibida qualquer ediﬁ cação nas áreas descritas no art. 1º desta Lei.
+**Parágrafo único** Fica proibida qualquer edificação nas áreas descritas no art. 1º desta Lei.
 
 **Art. 4º** O preço do bem será atualizado quando da lavratura da escritura, nos termos da legislação municipal.
 
@@ -41,7 +41,7 @@ II - viela sanitária instituída em parte da viela de passagem de pedestres ent
 
 Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal n. 4.851, de 15 de dezembro de 1978.
 
-**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei ﬁ carão a cargo do comprador.
+**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do comprador.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 

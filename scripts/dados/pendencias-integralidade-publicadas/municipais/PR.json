@@ -16,7 +16,7 @@
     },
     {
       "path": "municipais/PR/arapongas/lei-organica/2016/lei-organica-2-2016-sapl-4842.md",
-      "sha256_md": "04a6c6c67d5f5fb8289f704dde728147359c9cef50724fba21ec77eeaa4a7b5e",
+      "sha256_md": "5855b36bd60a562883d3926d099804e8f96160cf10a6bafa22a331c967dc97cb",
       "estado": "tipo_divergente_confirmado",
       "motivo": "Epígrafe é Emenda à Lei Orgânica, não Lei Orgânica completa; tipo/rota exigem correção com controle de duplicatas.",
       "evidencia": {

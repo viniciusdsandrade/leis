@@ -96,7 +96,7 @@ lV - Considerar os planos e programas governamentais, propostos e em implantaç�
 
 **Art. 6o** O estudo de impacto ambiental desenvolverá, no mínimo, as seguintes ativi- dades técnicas:
 
-160 Retiﬁcado no Boletim de Serviço do MIN, de 7 de março de 1986 161 Retiﬁcado no Boletim de Serviço do MIN, de 7 de março de 1986
+160 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986 161 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986
 
 I - Diagnóstico ambiental da área de influência do projeto completa descrição e análise dos recursos ambientais e suas interações, tal como existem, de modo a caracterizar a situação ambiental da área, antes da implantação do projeto, considerando:
 

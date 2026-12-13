@@ -27,9 +27,9 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Leg islativo decreta
 
 **Art. 1°** Nos concursos púb licos de provas ou de provas e
 
-títulos para ingresso em cargo ou emprego da Ad ministração direta ou ind ireta, no Estado da Paraíba, fi ca obrigatória a inclusão de critérios de avaliação aprop riados especificamente para as pessoas p011adoras de Dislex ia.
+títulos para ingresso em cargo ou emprego da Ad ministração direta ou ind ireta, no Estado da Paraíba, fica obrigatória a inclusão de critérios de avaliação aprop riados especificamente para as pessoas p011adoras de Dislex ia.
 
-Art. 2" Os ed itais de concursos públicos, para os fi ns desta lei, deverão atender às exigências no artigo 1°, assim como as respectivas fichas de inscrição deverão conter campo obrigatório para que o cand idato possa identificar sua condição de Dislex ia.
+Art. 2" Os ed itais de concursos públicos, para os fins desta lei, deverão atender às exigências no artigo 1°, assim como as respectivas fichas de inscrição deverão conter campo obrigatório para que o cand idato possa identificar sua condição de Dislex ia.
 
 **§ 1°** - O candidato, nas condições previstas nesta lei, deverá:
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de Utilidade Pública a UNIÃO PARLAMENTAR INTERESTADUAL, órgão de caráter e extensão nacionais e que congrega todas as Assembléias Legislativas do País, através da repre - sentação de seus membros.
 
-**Art. 2°** - A entidade de que trata o artigo anterior fi cam assegurados os direitos ou vantagens existentes ou que venham ser inseridos na Lei vigente.
+**Art. 2°** - A entidade de que trata o artigo anterior ficam assegurados os direitos ou vantagens existentes ou que venham ser inseridos na Lei vigente.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA; em João Pessoa, 15 de janeiro de 1980; 9g° da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

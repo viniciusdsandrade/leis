@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** Fica autorizada a Defensoria Pública do estado do Piauí a transferir, anualmente, o valor de R$ 50.000,00 (cinquenta mil reais) para custeio do Conselho Nacional das Defensoras e Defensores Públicos Gerais – CONDEGE.
 
-**Art. 2º** A transferência dos recursos a que se refere o art. 1º desta Lei é condicionada à celebração de convênio especíﬁco com o Conselho Nacional das Defensoras e Defensores Públicos Gerais - CONDEGE, bem como ao atendimento do disposto no art. 4º da Lei Federal nº 4.320, de 17 de março de 1964, e nos arts. 4º, I, “f”, e 26 da Lei Complementar Federal nº 101, de 4 de maio de 2000.
+**Art. 2º** A transferência dos recursos a que se refere o art. 1º desta Lei é condicionada à celebração de convênio específico com o Conselho Nacional das Defensoras e Defensores Públicos Gerais - CONDEGE, bem como ao atendimento do disposto no art. 4º da Lei Federal nº 4.320, de 17 de março de 1964, e nos arts. 4º, I, “f”, e 26 da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
 **Art. 3º** As despesas decorrentes da aplicação desta Lei correrão à conta do orçamento da Defensoria Pública do estado do Piauí.
 

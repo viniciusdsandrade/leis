@@ -41,11 +41,11 @@ Palácio do Governo do Estado de Rondônia, em 11 de novembro de 2020, 132º da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/11/2020, às 15:57, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/11/2020, às 15:57, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014544415 e o código CRC E8A61ADD.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014544415 e o código CRC E8A61ADD.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16288050&infra\_s… 1/2
 

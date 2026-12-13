@@ -23,7 +23,7 @@ EMENDAS CONSTITUCIONAIS
 
 **Art. 1º** O art. 179-B da Constituição do Estado do Piauí, promulgada
 
-SETOR corrente líquida ﬁxada no Projeto de LeiDE PROTOCOLO Orçamentária Anual para o ALEPI - SEGOV-PI
+SETOR corrente líquida fixada no Projeto de LeiDE PROTOCOLO Orçamentária Anual para o ALEPI - SEGOV-PI
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor Telefone: na data- de sua http://www.pi.gov.br
 

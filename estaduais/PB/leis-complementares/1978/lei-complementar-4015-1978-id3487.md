@@ -525,7 +525,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 39** - Os valores do vencimento e da gratificação de representação dos cargos de provimento em comissão do Serviço Ci- vil da Administração Direta e Direta Descentralizada do Poder Executi vo são os constantes das Tabelas 1, 2, 3 e 4, do Anexo II.
 
-**Art. 49** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas terão os seus valores fi xados de acordo com o Anexo III, Tabelas 1 e 2.
+**Art. 49** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas terão os seus valores fixados de acordo com o Anexo III, Tabelas 1 e 2.
 
 **Art. 59** - Os vencimentos dos cargos de Professor e dos Especialistas em Educação, de provimento efetivo, passam a ter os valo res constantes do Anexo IV, Tabelas 1 e 2.
 

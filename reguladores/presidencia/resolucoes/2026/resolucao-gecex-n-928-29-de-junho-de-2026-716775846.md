@@ -618,7 +618,7 @@ Tomógrafos industriais computadorizados para inspeção de defeitos ou aplicaç
 
 001
 
-Espectrômetros de ﬂuorescência de raios X por dispersão em comprimento de onda (WDXRF) para a faixa de análise elementar de B a Am e a faixa de concentração de ppm a 100%, para análise elementar de materiais sólidos, pós, líquidos, filtros e pastilhas fundidas/prensadas.
+Espectrômetros de fluorescência de raios X por dispersão em comprimento de onda (WDXRF) para a faixa de análise elementar de B a Am e a faixa de concentração de ppm a 100%, para análise elementar de materiais sólidos, pós, líquidos, filtros e pastilhas fundidas/prensadas.
 
 30/03/2028
 

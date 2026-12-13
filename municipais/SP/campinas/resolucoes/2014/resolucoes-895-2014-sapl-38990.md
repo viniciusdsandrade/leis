@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38990"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38990/38990_texto_integral.pdf"
 sha256_fonte: "89e6bde55a9615d05bc2b163a93055363512944f1371746827e0ca02fa0aff8b"
-sha256_texto: "f1c7bd0135893bc2524a743faaca53b29a10f0ca1bc5cc220336ba3a53afaf3d"
+sha256_texto: "402f22e5063264b16155b8fd60f02cfd6d41726d976ad404508b79c115db3b3b"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ SUPLEMENTA DOTAÇÕES DA CÂMARA MUNICIPAL DE CAMPINAS
 
 A Câmara Municipal de Campinas aprovou e eu, Campos Filho, seu Presidente, promulgo a seguinte Resolução:
 
-**Art. 1º** - De acordo com o artigo 6º da Lei Orçamentária Anual do Município de Campinas nº 14.744, de 20 de dezembro de 2013, fi ca a Mesa da Câmara autorizada a suplementar as seguintes dotações:
+**Art. 1º** - De acordo com o artigo 6º da Lei Orçamentária Anual do Município de Campinas nº 14.744, de 20 de dezembro de 2013, fica a Mesa da Câmara autorizada a suplementar as seguintes dotações:
 
 01.031.4001.4054.3.1.91.13.00 OBRIGAÇÕES PATRONAIS - INTRAORÇAMENTÁRIO ….... R$ 1.200.000,00
 

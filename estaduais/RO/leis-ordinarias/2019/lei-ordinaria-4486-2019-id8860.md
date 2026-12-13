@@ -47,8 +47,8 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO 2.814.106,97 E GESTÃO - SEPOG
 
 R$ 2.814.106,97 TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5936194 e o código CRC 03865BE8.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5936194 e o código CRC 03865BE8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.102448/2019-88 SEI nº 5936194

@@ -27,7 +27,7 @@ Art. 1ª - Os Serventuários da Justiça terão os seus pro- ventos mensais de a
 
 **Art. 2°** - As vantagens decorrentes de adicionais previs- tas em Ieis anteriores e resultantes de decisões Judiciais obedece - rão o mesmo critério adotado para os cálculos de proventos dos inati vos do Quadro Unico do Estado, acrescidas dos benefícios de que tra- ta a Lei n° 2.274, de 25 de novembro de 1960.
 
-**Art. 3º** - Para efeito de fixação de proventos do serven- tuário, quando ocupante de mais de um ofício, prevalecerá a classifi cação mais elevada na entrância onde exercia o cargo.
+**Art. 3º** - Para efeito de fixação de proventos do serven- tuário, quando ocupante de mais de um ofício, prevalecerá a classificação mais elevada na entrância onde exercia o cargo.
 
 **Art. 4º** - As vantagens asseguradas pelo parágrafo único do artigo 62, da lei nº 2.224, de 16 de março de 1960, serão extin - tas com a execução desta Lei.
 

@@ -34,7 +34,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 § 4o Veículo pesado: veículo automotor para o transporte de passageiros e/ou carga, com massa total máxima autorizada maior que 3856 kg ou101 massa do veículo em ordem de marcha maior que 2720 kg, projetado para o transporte de passageiros e/ou carga.
 
-101 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538
+101 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538
 
 **Art. 2o** Adotar as seguintes definições para efeito desta Resolução.
 
@@ -170,7 +170,7 @@ c) 1,4 g/km de óxidos de nitrogênio (NOx);
 
 **Art. 6o** O IBAMA deverá propor limites de emissão de escapamento mais adequados aos veículos leves comerciais novos do ciclo Diesel, de modo a compatibilizar o atendimento às exigências previstas nos § 2o e § 4o do art. 5o desta Resolução, em conformidade com o § 8o do art. 2o da Resolução nº 8/93 do CONAMA.
 
-102 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538 103 Retiﬁcado no DOU nº 65, de 3 de abril de 1996, pág. 5538
+102 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538 103 Retificado no DOU nº 65, de 3 de abril de 1996, pág. 5538
 
 **Art. 7o** Aos infratores ao disposto nesta Resolução, o IBAMA poderá suspender a emis- são de novas LCVM e serão aplicadas as penalidades previstas na Lei n° 6.938, de 31 de agosto de 1981, sem prejuízo das demais penalidades previstas na legislação específica, bem como as sanções de caráter penal e civil.
 

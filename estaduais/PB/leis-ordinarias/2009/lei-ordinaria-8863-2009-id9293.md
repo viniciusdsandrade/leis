@@ -101,7 +101,7 @@ l'a ritgrafo único. Excluem-se do disposto no caput deste artigo as empresas p�
 
 **Art. 9°** Na lei orçamentária, a discriminação da despesa, quanto à sua naturc1a. fa r-sc-ú por categoria econômica, esfera orçamentária, grupo de natureza da despesa, devendo esta ser detalhada, no mínimo, por elemento, modalidade de aplicação c fonte de recursos.
 
-§ 1o A categoria econômica tem por finalidade identificar se a despesa é Corrente ou de Capital. As despesas correntes são as que não contribuem, diretamente. para a formação ou aquisição de um bem de capital c as despesas de capital contribuem, diretamente, para a fom1ação ou aquisição de um bem de capital. § r A esfera orçamenlária tem por fina lidade identilicar se o orçan1cnto é fi scal (F). da seguridade social (S) ou de investimentos das empresas estatais (I), conforme o disposto no art. 167 da Constituição Estadual.
+§ 1o A categoria econômica tem por finalidade identificar se a despesa é Corrente ou de Capital. As despesas correntes são as que não contribuem, diretamente. para a formação ou aquisição de um bem de capital c as despesas de capital contribuem, diretamente, para a fom1ação ou aquisição de um bem de capital. § r A esfera orçamenlária tem por fina lidade identilicar se o orçan1cnto é fiscal (F). da seguridade social (S) ou de investimentos das empresas estatais (I), conforme o disposto no art. 167 da Constituição Estadual.
 
 **§ 3°** Os grupos de natureza de despesa constituem agregação de despesas de mesmas características quanto ao objeto de gasto, conforme a seguir t.liscriminado:
 
@@ -191,7 +191,7 @@ Emenda Constitucionaln° 53/2006;
 
 VIII - programação referente ao atendimento da aplicação em ações e serviços públicos de saúde, nos termos da Emenda Constitucional n° 29/2000;
 
-IX - demonstrativo do efeito sobre as receitas c as despesas decorrentes de renúncia fi scal , em cumprimento ao disposto no ~ I 0 do art. 167, da Constituição r~s tad ua I:
+IX - demonstrativo do efeito sobre as receitas c as despesas decorrentes de renúncia fiscal , em cumprimento ao disposto no ~ I 0 do art. 167, da Constituição r~s tad ua I:
 
 X - demonstrativo da dívida pública do Estado.
 
@@ -583,7 +583,7 @@ VALORES A I'Rii\_ÇOS CORRENTES ESPECIFICA<; ÀO -- 2007 - 2008 % r-· 2009 % 20
 
 RcccJtR T1>tnl 4.583 713 5 535.886 20,77 5.652.880 2.11 5.884.005 4,09 6.234.449 5,96 6.560.322 5,23 Receiln Nii.,.J •nnnm·,·tra (I) 4.524.090 5.446.391 20.39 5.485.025 0,71 5.639.188 2,81 6 .056.635 7,40 6.463.361 6,72 IJespeso ·r olal 4.483.816 5 309.726 18,42 5.652.870 6,46 5.884.005 4,09 6.234.449 5,96 6.560.322 5,23 Despesa Nilo·F tnanccna 111) 4.133.553 5.002.012 21,01 5.321.519 6,39 5.503.338 3,42 5.828.611 5,91 6.141 .495 5,31 Resultado PrnnMH>(I lll 390.537 444.379 13,79 163.506 (63,21) 135.850 (16,91) 228.024 67,85 321.866 42,68 Resultado Nmninol (252 .749) (158.984) (37,10) 204.055 (228,35) 63.981 (68,65) (21 .993) (134,37) {133.695) 507,90 Dhida Pühlicn l'nn•••lulada 2 445 645 2.608.737 6,67 2 .173.561 {16,68) 2 .237.542 2,94 2.215.549 {0.98) 2.081 .854 {6,03) Divida Con~ ..lulnda I lqondn 2. 128.490 1.969.506 {7,47 2 173.561 10,36 2 237.542 2,94 2.215.549 (0,981 2 .081 .854 (6,03)
 
-VALORES A PREÇOS CONSTANTES ESPECIFI CA~'ÃO 2007 2008 % 2009 % 2010 % 2011 % 2012 %
+VALORES A PREÇOS CONSTANTES ESPECIFICA~'ÃO 2007 2008 % 2009 % 2010 % 2011 % 2012 %
 
 Receita folnl 5.090.041 5.804.642 14,04 5 652.880 {2,61) 5.630.627 {0,39) 5.709.072 1,39 5.759.811 0,89 Receita Nfto>·hnnnllcc•u• I 11 5 023 831 5 710.802 13,67 5.485.025 {3.95) 5.396.352 {1 ,62) 5.546.242 2,78 5.674.682 2,32 Despesa Totul 4 979 109 5.567.502 11,82 5.652.870 1,53 5.630.627 (0,39) 5.709.072 1,39 5.759.811 0,89 Despesa Ni1n·Fnulllccn<J ( li ) 4.590.155 5.244.849 14,26 5.321 .519 1,46 5.266.352 {1 ,04) 5.337.434 1,35 5.392.091 0,97 Resultado Pnnu'll t1>{I · 11) 433.677 465.953 7,44 163.506 (64,91) 130.000 (20,49) 208.808 60,62 282.591 36,80 Resultado N'' ""'"'' {280.668) (166.702) {40,61) 204.055 {222.41) 61 .226 (70.00) (20.140) {132,89) (117 .381) 482,84 Divida Pühl u:11 (.'"n'nluhula 2.715. 797 2.735.386 0,72 2 173.561 (20,54) 2 .141 .189 (1,49) 2 .028.845 (5,25) 1.827.820 (9,91) Dh1da Con~nlulada I i<tmdu 2.363.608 2 065 121 (12,63 2.173.561 5,25 2.141.189 {1 ,49) 2.028.845 {5.25 1.827.820 (9,91) Fonte: SEPLAG c CGE
 
@@ -747,7 +747,7 @@ J5 \_ Impacto de Novas DOCC Margem Líquida de E'\pansão de I)()('(' (IV)= (11)
 
 1\ rcnúnciu li scal tlclinida na Lei Complementar n(l I OI. de 04 de maio de 2000. compreende anisLia, remissão, subsídio. cr éd ito presumido, concessüo de i senção em carúlcr não geraL alteraç<1o de alíquota ou modificação de base de cúlcu lo que implique redução discriminada de tributos ou contribu i ç<k~. L' nulro'i hcnclkios que corrcspondam tratamento di krcnciado.
 
-No Governo do I ~st ado da Paraíba. os beneficios fi scais, referen ci ados 110 demonstrativo abai xo. foram concedidos na g rande maioria. em exercício' anteri ores, c sua projeção para o exercício de 20 I 0-20 I 2 apenas indi cél a sua continuação ao longo desse período, sobretudo porque muitos deles têm pnvo de vigência indeterminado. c aqueles que têm pra ~o determinado estão . geralm ent e sendo prorrogados pelo Conselho Nacional de Política Fazendúria - CON FAZ, não comprometendo. portanto, as m etas li seais estabel ecidas rcto Estado, uma vez que os mesmos j ú estão expurgados do cálculo da Receita.
+No Governo do I ~st ado da Paraíba. os beneficios fiscais, referen ci ados 110 demonstrativo abai xo. foram concedidos na g rande maioria. em exercício' anteri ores, c sua projeção para o exercício de 20 I 0-20 I 2 apenas indi cél a sua continuação ao longo desse período, sobretudo porque muitos deles têm pnvo de vigência indeterminado. c aqueles que têm pra ~o determinado estão . geralm ent e sendo prorrogados pelo Conselho Nacional de Política Fazendúria - CON FAZ, não comprometendo. portanto, as m etas li seais estabel ecidas rcto Estado, uma vez que os mesmos j ú estão expurgados do cálculo da Receita.
 
 8.1.Demonstr~tivo ela ~~stimativa c Compensação da Renúncia de Receita- 2010
 
@@ -793,7 +793,7 @@ Entre os riscos que podem inllucnciar diretamente no cumprimento das metas prev 
 
 llú também as ações judiciais movidas contra o Estado, resu ltantes de decisões judiciais transitadas em julgado que continuam a ser um passivo a considerar. Essas ações tratadas como precatórios, serão consideradas na l ,ci Orçamentária, nos termos do art. I 00 da Constituição Federal, não afetando o cumprimento das Metas /\nuais.
 
-/\tente-se que a Emenda Constitucional n° 30, de 13 de setembro de 2000, atenuam os riscos fi scais, pois permitem a liquidação, no prazo máximo de dez anos, dos precatórios pendentes e os decorrentes de ações iniciais ajuizadas até 31 de dezembro de 1999, ressalvados os créd itos definidos em Lei de pequeno valor, os de natureza alimentícia, os de que trata o artigo 33 do Ato das Disposições Constitucionais Trans itórias c suas complementações.
+/\tente-se que a Emenda Constitucional n° 30, de 13 de setembro de 2000, atenuam os riscos fiscais, pois permitem a liquidação, no prazo máximo de dez anos, dos precatórios pendentes e os decorrentes de ações iniciais ajuizadas até 31 de dezembro de 1999, ressalvados os créd itos definidos em Lei de pequeno valor, os de natureza alimentícia, os de que trata o artigo 33 do Ato das Disposições Constitucionais Trans itórias c suas complementações.
 
 ## ANEXO 111
 

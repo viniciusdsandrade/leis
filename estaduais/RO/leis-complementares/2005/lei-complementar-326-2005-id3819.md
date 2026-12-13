@@ -189,7 +189,7 @@ i GOVERNO DO ESTADO DE RO DÔNIA GOVERNADORIA
 
 II - atendimento das convocações para serviço extraord na forma da lei e das convocações para participação em reuniões e treinamentos.
 
-III - cumprimento das normas legais e administrativas e das inações profi ssionais de superiores hierárquicos;
+III - cumprimento das normas legais e administrativas e das inações profissionais de superiores hierárquicos;
 
 IV - comprometimento com o tralalho, a ética e preservação imagem da Assembléia Legislativa; e
 
@@ -579,7 +579,7 @@ GOVERNO DO ESTADO DE RO NIA GOVERNADORIA
 
 **Parágrafo único.** Não será concedido nenhum incentivo efeito retroativo a qualquer data que anteceda a apresentação da documentação'exigida ao Departamento Recursos Humanos,
 
-**Art. 64.** O servidor perderá a condição de beneficiário do Programa de Incentivo à Educação e Quali fi cação Profi ssional quando :
+**Art. 64.** O servidor perderá a condição de beneficiário do Programa de Incentivo à Educação e Qualificação Profissional quando :
 
 I - estiver afastado temporariamente do exercício do durante o período a ser considerado para a avaliação do desempenho profissional; ou
 
@@ -1533,7 +1533,7 @@ Exclusivamente a GratiÍicnção de Qualific ão Via Escola Legislativo pode ser
 
 Progranra de Incentivo à o/o Ylr. de Refer( cra Valor Gratificação R$ Educação e OualiÍicacão Gratificação de Qualificação üa t% 59.30 Escola Leeislativa Gratificação de Ensino Médio t.5 % 8 8.95
 
-Gratificação de Graduação 3% t77.90 Gratifi cação de especializacão s% 296.50 Gratificação de Mestrado 6% 3 55,79
+Gratificação de Graduação 3% t77.90 Gratificação de especializacão s% 296.50 Gratificação de Mestrado 6% 3 55,79
 
 Gratificação de Doutorado 8% 474,39 Obs: Valor de Referência '90 /
 

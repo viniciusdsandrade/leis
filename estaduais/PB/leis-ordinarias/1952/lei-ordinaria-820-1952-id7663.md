@@ -47,7 +47,7 @@ c) - Das diárias a que se refere o art. 3º da Lei nº 289, de 23 de Dezembro d
 
 **Art. 4º** - Ao oficial de dia à Polícia Militar será abonada a etapa de Cr$ 18,00, bem como duas à razão de Cr$ 12,00 cada uma, aos sargentos de serviço no quartel por conta da sub-consigna - çao: "Etapa para alimentaçao", do orçamento vigente.
 
-**Art. 5º** - São fixados: em 1.000,00 o funeral de ofi ciais; C$ 800,00 de sub-tenentes e sargentos; e, Cr$ 500,00 das pra- ças, quando reformadas. - Com o funeral dos cabos e soldados do ser - viço ativo poderá ser despendida a quantia de 0r$ 500,00.
+**Art. 5º** - São fixados: em 1.000,00 o funeral de oficiais; C$ 800,00 de sub-tenentes e sargentos; e, Cr$ 500,00 das pra- ças, quando reformadas. - Com o funeral dos cabos e soldados do ser - viço ativo poderá ser despendida a quantia de 0r$ 500,00.
 
 **Art. 62** - Fica estabelecida a etapa de G$ 12,00 pa- ra as praças, podendo o Comando Geral aumentá-la ou diminuí-la no se- gundo semestre, conforme a alta ou baixa dos gêneros alimentícios , sem, entretanto, aumentar os vencimentos.
 

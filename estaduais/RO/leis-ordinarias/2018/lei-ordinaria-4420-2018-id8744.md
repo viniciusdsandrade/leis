@@ -59,9 +59,9 @@ EFETUAR TRANSFERÊNCIAS 11.025.04.122.1249.0196 4440 0100 800.000,00 VOLUNTÁRIA
 
 TOTAL R$ 800.000,00
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 30/11/2018, às 12:56, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 30/11/2018, às 12:56, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3871924 e o código CRC 9B6F0898. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4450044&infr… 2/3
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3871924 e o código CRC 9B6F0898. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4450044&infr… 2/3
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.437831/2018-73 SEI nº 3871924
 

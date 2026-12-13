@@ -41,7 +41,7 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das
 
 I - formulações contendo betametasona - 1º de julho de 2025;
 
-II - formulações contendo clobetasol, desonida ou ﬂudroxicortida - 1º de janeiro de 2026;
+II - formulações contendo clobetasol, desonida ou fludroxicortida - 1º de janeiro de 2026;
 
 III - formulações contendo dexametasona, hidrocortisona ou mometasona - 1º de julho de 2026; e
 

@@ -27,7 +27,7 @@ O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decre
 
 **Art. 39** - Para os efeito s do art. 19, consid era-se crédito tributá rio o somató rio dos valore s atualiz ados do imposto e da multa, bem como dos demais acrésci mos legais .
 
-**Art. 49** - Os benefí cios conced idos por esta Lei nao confere m às empres as benefi ciadas qualqu er direito à restitu ição ou compen saçao de import âncias recolh idas até a data de sua vigênc ia e indepen de de requeri mento do interes sado.
+**Art. 49** - Os benefí cios conced idos por esta Lei nao confere m às empres as beneficiadas qualqu er direito à restitu ição ou compen saçao de import âncias recolh idas até a data de sua vigênc ia e indepen de de requeri mento do interes sado.
 
 **Art. 59** - Fica o Chefe do Poder Execut ivo autoriz ado a baixar os atos regulam entares que se fizerem necess ários xecu- ção desta Lei.
 

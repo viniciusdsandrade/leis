@@ -49,7 +49,7 @@ Apraz-me comunicar a Vossa Excelência que por iniciativa da Deputada Gracinha M
 
 Aproveito também para destacar que a escolha do nobre Deputado Wilson Nunes Brandão foi feita de forma criteriosa, embasada em sua longa e admirada carreira política, e contou com amplo apoio e reconhecimento de seus pares que compõem a ALEPI.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

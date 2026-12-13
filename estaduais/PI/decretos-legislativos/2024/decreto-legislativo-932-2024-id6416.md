@@ -47,7 +47,7 @@ Excelentíssimo Senhor RAFAEL TAJRA FONTELES Governador do Estado do Piauí Pal�
 
 Senhor Governador,
 
-Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os ﬁns pertinentes, via original do Decreto Legislativo nº 932, de 17 de dezembro de 2024, que "Dispõe sobre a aprovação do nome de ANA CÉLIA FURTADO ORSANO, CARLOS ALBERTO PEREIRA DA SILVA, SEBASTIÃO PATRÍCIO MENDES DA COSTA, ANTÔNIO FONSECA DOS SANTOS NETO, DÉBORA DE FÁTIMA MENDONÇA SANTOS CAVALCANTI para comporem o Colendo Conselho Estadual de Educação​".
+Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os fins pertinentes, via original do Decreto Legislativo nº 932, de 17 de dezembro de 2024, que "Dispõe sobre a aprovação do nome de ANA CÉLIA FURTADO ORSANO, CARLOS ALBERTO PEREIRA DA SILVA, SEBASTIÃO PATRÍCIO MENDES DA COSTA, ANTÔNIO FONSECA DOS SANTOS NETO, DÉBORA DE FÁTIMA MENDONÇA SANTOS CAVALCANTI para comporem o Colendo Conselho Estadual de Educação​".
 
 Aproveito o ensejo para reiterar a Vossa Excelência protestos de especial consideração e elevado apreço.
 

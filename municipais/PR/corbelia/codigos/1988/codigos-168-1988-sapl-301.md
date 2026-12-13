@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.corbelia.pr.leg.br/norma/301"
 fonte_texto: "https://sapl.corbelia.pr.leg.br/ta/283/text"
 sha256_fonte: "e240a950dfdc8acbee8e3b1c3f1021f326dbda548cd8f3aa7e634364b9fe3705"
-sha256_texto: "9e2a22ad429fd274cf666885044d19787da86b314fc735c7dc5a7c5df6672ac9"
+sha256_texto: "6f4326e90ebfee23a9ed1630c778568d9518e78a234cbfb89394cfe698019bd7"
 capturado_em_fonte: "2026-10-28T08:24:44.879101-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -249,7 +249,7 @@ a assinatura de quem lavrou, do infrator e de duas testemunhas capazes, se houve
 
 § 1º
 
-As omissões ou incorreções do auto não acarretarão sua nulidade quando do processo constarem elementos sufi cientes para a determinação da infração e infrator.
+As omissões ou incorreções do auto não acarretarão sua nulidade quando do processo constarem elementos suficientes para a determinação da infração e infrator.
 
 
 § 2º

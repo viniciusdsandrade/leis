@@ -55,9 +55,9 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Despesa Valor de Recurso OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 24181091 A 245.106,60 DA UNIÃO - PRINCIPAL 0216 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12808549&in… 2/3
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011383419 e o código CRC 711887BC.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011383419 e o código CRC 711887BC.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.141610/2020-17 SEI nº 0011383419
 

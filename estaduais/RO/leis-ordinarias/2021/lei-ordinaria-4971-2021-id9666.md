@@ -77,9 +77,9 @@ REMUNERAÇÃO DE 11.025.26.122.1015.2234 319004 0300 2.344.133,28 PESSOAL ATIVO 
 
 449051 0300 606.165,83
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017376031 e o código CRC 08916C6B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017376031 e o código CRC 08916C6B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.154447/2021-33 SEI nº 0017376031
 

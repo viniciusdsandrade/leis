@@ -45,9 +45,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 ESTADO 3390 0630 3.322.230,64 MODERNIZAR A GESTÃO E 30.011.03.126.2046.1096 4490 0630 750.000,00 SISTEMAS DE INFORMAÇÃO 3390 0630 1.300.000,00 REALIZAR CONCURSO PÚBLICO PARA 30.011.03.128.2046.1095 3390 0630 1.392.500,00 PREENCHIMENTO DO QUADRO FUNCIONAL TOTAL R$ 10.056.446,03
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012235196 e o código CRC 7DBAA8E5.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012235196 e o código CRC 7DBAA8E5.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.202278/2020-74 SEI nº 0012235196
 

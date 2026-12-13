@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36927"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36927/36927_texto_integral.pdf"
 sha256_fonte: "f99dc349651a32e161930fba87bde5c9befaa37699cb84a1a596ee6205f5f695"
-sha256_texto: "258047d940736a46e8a66964e48dfbaa9cf93bcf8353f5004953f19afdbd9cd5"
+sha256_texto: "8a619027a024690b029a47b171c4ca816af80b5835ae03250dfd5e037ac46376"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** O referido programa consiste em divulgar o protocolo de saúde da mulher desenvolvido pela Secretaria Municipal de Saúde bem como a relação de todos os postos de atendimento, emergências, hospitais públicos e laboratórios.
 
-**Parágrafo único** Para os ﬁns do disposto nesta Lei, estão inseridos no Protocolo de Saúde da Mulher Municipal:
+**Parágrafo único** Para os fins do disposto nesta Lei, estão inseridos no Protocolo de Saúde da Mulher Municipal:
 
 I - diretrizes básicas de prevenção do câncer de colo uterino;
 

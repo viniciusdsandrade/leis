@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36351"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36351/36351_texto_integral.pdf"
 sha256_fonte: "946eb927db3b341c493a03cdeab318b95f1cef63e7e437ca8db1d33c4ad44673"
-sha256_texto: "ff5f084e7ab12d6bbe37a65a6e1a008b4e96bf79c5b8efc98068b154ea896640"
+sha256_texto: "d6309f6670cf67aa3cc42b93683ae8bd3a8f9b46bb7e262d698d6e91eaae4b35"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ INTRODUZ NO ÂMBITO DO MUNICÍPIO DE CAMPINAS O CENSO MUNICIPAL DAS PESSOAS COM 
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município a seguinte lei:
 
-**Art. 1º** - Fica o Município de Campinas obrigado a realizar o censo municipal das pessoas com algum tipo de deﬁciência física e cognitiva, residentes em Campinas.
+**Art. 1º** - Fica o Município de Campinas obrigado a realizar o censo municipal das pessoas com algum tipo de deficiência física e cognitiva, residentes em Campinas.
 
 **Art. 2º** - A coleta dos dados que alimentarão o censo municipal de que trata esta lei, dar- se-á segundo critérios próprios que serão criados pela municipalidade via Decreto.
 

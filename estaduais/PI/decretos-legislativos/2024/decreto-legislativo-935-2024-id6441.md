@@ -53,7 +53,7 @@ Senhor Ministro Antônio Antônio Waldez Góes da Silva,
 
 Tenho a satisfação de comunicar a Vossa Excelência, que acolhendo proposição do Deputado Rubens Vieira, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder ao nobre Ministro o Título de Cidadania Piauiense, em reconhecimento aos relevantes serviços prestados à comunidade piauiense, materializado através do Decreto Legislativo nº 935, de 17 de dezembro de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -167,7 +167,7 @@ X – Controladoria Geral do Estado – CGE.
 
 **Art. 8º** A Secretaria Executiva do CONSEGE será exercida pela SEPLAG.
 
-**Art. 9º** A SEGOV articular-se-á com a Secretaria Executiva para, conjuntamente com os órgãos que compõem o Conselho, obter os recursos humanos, materiais e fi nanceiros necessários ao funcionamento do CONSEGE.
+**Art. 9º** A SEGOV articular-se-á com a Secretaria Executiva para, conjuntamente com os órgãos que compõem o Conselho, obter os recursos humanos, materiais e financeiros necessários ao funcionamento do CONSEGE.
 
 ##### Seção II Das Competências e Da Atuação
 

@@ -21,9 +21,9 @@ Aprova as contas do Governo do Estado do Piauí, referente ao exercício finance
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , no uso das suas atribuições, FAÇO saber que a Assembleia Legislativa do Estado do Piauí, nos termos do artigo 257 da Resolução nº 540, de 09 de outubro de 2023 (Regimento Interno), e em consonância com o artigo 63, IV da Constituição Estadual do Piauí, aprovou e eu promulgo o seguinte:
 
-**Art. 1º** Ficam aprovadas as contas do Governo do Estado do Piauí, referente ao exercício ﬁnanceiro de 2017, em conformidade com o julgamento realizado por esta Casa Legislativa.
+**Art. 1º** Ficam aprovadas as contas do Governo do Estado do Piauí, referente ao exercício financeiro de 2017, em conformidade com o julgamento realizado por esta Casa Legislativa.
 
-**Art. 2º** Este Decreto Legislativo fundamenta-se na conclusão do parecer prévio emitido pelo Tribunal de Contas do Estado do Piauí (TCE-PI), bem como no relatório ﬁnal da Comissão de Fiscalização e Controle, Finanças e Tributação.
+**Art. 2º** Este Decreto Legislativo fundamenta-se na conclusão do parecer prévio emitido pelo Tribunal de Contas do Estado do Piauí (TCE-PI), bem como no relatório final da Comissão de Fiscalização e Controle, Finanças e Tributação.
 
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação.
 

@@ -623,7 +623,7 @@ IV - aposentadoria, com proventos integrais , compulsoriamente aos setenta anos 
 
 I - exercer, ainda que em disponibilidade,ou tro cargo ou função, salvo uma de magistério ;
 
-II - exercer cargo técnico ou de direção de sociedade civil, associação ou fundação, de qualquer natureza ou fi nalidade, salvo de associação de classe, sem remuneração;
+II - exercer cargo técnico ou de direção de sociedade civil, associação ou fundação, de qualquer natureza ou finalidade, salvo de associação de classe, sem remuneração;
 
 III - exercer comissão remunerada ou não,incl~ sive em órgãos de controle da administração direta ou indireta, ou em concessionárias de serviço público;
 

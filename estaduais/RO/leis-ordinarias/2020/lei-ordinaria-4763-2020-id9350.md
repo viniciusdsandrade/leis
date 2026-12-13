@@ -43,9 +43,9 @@ Palácio do Governo do Estado de Rondônia, em 20 de maio de 2020, 132° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 09:11, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 09:11, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011526480 e o código CRC C43EBC59. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12964463&in… 1/2
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011526480 e o código CRC C43EBC59. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12964463&in… 1/2
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.178816/2020-50 SEI nº 0011526480
 

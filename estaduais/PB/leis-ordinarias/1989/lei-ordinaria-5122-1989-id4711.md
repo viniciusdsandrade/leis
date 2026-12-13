@@ -629,7 +629,7 @@ para armazém geral ou para depósito fechado do próprio contribui n te, neste 
 
 6Q. - O disposto no parágraf o anterio r ' § nao se aplica às mercado rias recebida s de contribu intes de outra unidade da Federaçã o, mantidas em regime de depósito no Estado da Paraíba .
 
-7Q. - Para efeito do disposto na alínea § "g" do inciso I, o ouro, quando definido como ativo finance iro ou instrume nto cambial , terá sua origem identifi cada.
+7Q. - Para efeito do disposto na alínea § "g" do inciso I, o ouro, quando definido como ativo finance iro ou instrume nto cambial , terá sua origem identificada.
 
 § BQ. - Para os fins deste Capítulo , a pl~ taforma contine ntal, o mar territor ial e a zona económi ca exclusi va integram o territór io do Estado na parte que lhe é confron tan- te.
 

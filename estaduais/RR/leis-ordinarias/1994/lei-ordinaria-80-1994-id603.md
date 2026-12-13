@@ -171,7 +171,7 @@ b) aos investimentos e transferências de capital considerados prioritários;
 
 c) à operação de crédito por antecipa ção de receita orçamentária. jt\
 
-**Art. 18** - Na Lei Orçamentária Anual, as des pesas com amortizações, juros e demais encargos da dívida serão fi xadas com base apenas nas operações contratadas ou com prioridades e autorizações concedidas até a data do encaminhamento do Projeto de Lei à Assembléia Legislativa.
+**Art. 18** - Na Lei Orçamentária Anual, as des pesas com amortizações, juros e demais encargos da dívida serão fixadas com base apenas nas operações contratadas ou com prioridades e autorizações concedidas até a data do encaminhamento do Projeto de Lei à Assembléia Legislativa.
 
 #### CAPÍTULO VII DISPOSIÇÕES FINAIS
 

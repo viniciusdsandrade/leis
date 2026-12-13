@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.736, de 24 de março de 2009
 
-Certifi co, para os devidos fins, q"c ' :'!;;
+Certifico, para os devidos fins, q"c ' :'!;;
 
 LEI foi publicada o DOE, neste Data
 

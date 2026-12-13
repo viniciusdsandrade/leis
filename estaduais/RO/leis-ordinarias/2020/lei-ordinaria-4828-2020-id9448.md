@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 14.011.26.782.2106.0202 REALIZAR TRANSFERÊNCIAS 4440 0628 9.872.670,60 VOLUNTÁRIAS PARA OS MUNICÍPIOS REALIZAR INFRAESTRUTURA 14.011.26.782.2106.1386 4490 0628 28.000.000,00 DA MALHA VIÁRIA 3390 0628 10.324.721,60 TOTAL R$ 48.197.392,20
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012950412 e o código CRC D5323E6A.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012950412 e o código CRC D5323E6A.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.282509/2020-15 SEI nº 0012950412
 

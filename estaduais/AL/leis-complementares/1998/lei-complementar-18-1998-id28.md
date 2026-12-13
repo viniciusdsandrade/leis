@@ -63,7 +63,7 @@ V - o sistema viário e o trânsito, os transportes e o trá fego de bens e pess
 
 VI - a captação, a adução, o tratamento e a distribuição de água potável;
 
-VII- a coleta, o transporte, o tratamento e a destinação fi nal dos esgotos sanitários;
+VII- a coleta, o transporte, o tratamento e a destinação final dos esgotos sanitários;
 
 VIII- a macrodrenagem das águas superficiais e o controle de enchentes;
 

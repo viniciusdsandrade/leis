@@ -41,7 +41,7 @@ a) 03 (três) ana li stas j udi c iais;
 
 b) 02 (dois) técnicos Administrati vos;
 
-c) 02 (do is) ofi ciais de justiça e avaliador.
+c) 02 (do is) oficiais de justiça e avaliador.
 
 III - Unidades de entrância fin a l:
 
@@ -51,7 +51,7 @@ b) 03 (três) técnicos administrati vos;
 
 c) 03 (três) ofi c iais de justiça e ava liador. (NR) § l 0 Nas Com arcas onde houver vara única, em qu e não fo r possível redistribui ção da fo rça de traba lho, as disfunções ou necessid ades fun c ionais serão supridas pe las Secretarias Judicia is Itinerantes .
 
-**§ 2º** A lotação nas Secretarias Itinerantes ex igirá do servidor constante qualificação nos cursos oferecidos pela Escola do Judi ciário (EJU D), capac itação específica para a fo rma de trabalho, sem as qua is será desvincul ado do órgão. ~ 3° Nas Comarcas em que houve r ma is de um a unid ade judicial e ti ver central de mand ados insta lada, os ofi ciais de justiça e ava li ador não se v incul arão a vara algum a, send o o res pectivo numerári o fi xado exclusivamente em resolução .
+**§ 2º** A lotação nas Secretarias Itinerantes ex igirá do servidor constante qualificação nos cursos oferecidos pela Escola do Judi ciário (EJU D), capac itação específica para a fo rma de trabalho, sem as qua is será desvincul ado do órgão. ~ 3° Nas Comarcas em que houve r ma is de um a unid ade judicial e ti ver central de mand ados insta lada, os oficiais de justiça e ava li ador não se v incul arão a vara algum a, send o o res pectivo numerári o fixado exclusivamente em resolução .
 
 **§ 4°** A Centra l de Inquéri tos da Comarca de Te res ina fu nciona rá com, no mínimo: r - 15 (quinze) an a li stas judicia is;
 
@@ -109,7 +109,7 @@ lil - carreira de auxiliar judiciário (quadro em extinção): atividades básic
 
 **§ 2°** Área de atuação:
 
-l - judiciária : compreende os serviços realizados privativamente por bacharéis em direito , abrangendo processamento de feitos , análise e pesquisa de legislação, doutrina e jurisprudência, nos vários ramos do direito, elaboração de µarecer jurídico, prática de ato processual , cumprimento de decisão judicial e administrati va, e execução de mandados; Ir - apoio especializado: compreende os serv iços cuja execução exija dos titulares o devido registro no órgão fi scalizador do exercício da profi ssão ou o domínio de habilidades específicas, a critério da Admini stração ;
+l - judiciária : compreende os serviços realizados privativamente por bacharéis em direito , abrangendo processamento de feitos , análise e pesquisa de legislação, doutrina e jurisprudência, nos vários ramos do direito, elaboração de µarecer jurídico, prática de ato processual , cumprimento de decisão judicial e administrati va, e execução de mandados; Ir - apoio especializado: compreende os serv iços cuja execução exija dos titulares o devido registro no órgão fiscalizador do exercício da profissão ou o domínio de habilidades específicas, a critério da Admini stração ;
 
 III - administrativa: compreende os serviços relacionados com recursos humanos, material e patrimônio, licitações, contratos, orçamento e finanças, controle interno e auditoria, segurança e transporte, e outras ati vidades complementares de apoio admini strativo." (NR)
 
@@ -351,7 +351,7 @@ c) executar perícias, além de elaborar e aplicar medidas preventivas relativas
 
 d) controlar o estoque e uso de equipamentos, aparelhos, materiais, instrumentos, medicamentos e so luções utilizados para atendimento odontológico.
 
-XIII - ao ofi cial de imprensa compete:
+XIII - ao oficial de imprensa compete:
 
 a) realizar atividades com o fim de possibilitar a adequada divulgação externa e interna de atos serviços e eventos da Ju stiça, bem como dos pronunciamentos de magistrados ou dirigentes do Poder Judiciário;
 

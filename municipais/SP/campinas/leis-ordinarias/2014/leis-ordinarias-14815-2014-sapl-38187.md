@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38187"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38187/38187_texto_integral.pdf"
 sha256_fonte: "1be40a0047e612ddfdf1366a0c2983d060f6045900e09c685b41f8eebb7ed441"
-sha256_texto: "541172156664cfb5bee007c7f6153efc0ceeabc9ea77f8ce7fb9307ce7d169a9"
+sha256_texto: "c6effbc7f4b4ab3eb930f51ffdffc4be3f882d59bce5593cb03f119d9c649183"
 baixado_em: "2026-10-21"
 ---
 
@@ -69,7 +69,7 @@ X - outras receitas que vierem ser destinadas ao Fundo.
 
 § 1º- Fica autorizada a aplicação financeira das disponibilidades do Fundo Municipal de Proteção e Defesa dos Direitos do Consumidor - FMPDDC em operações ativas, de modo a preservá-las contra eventual perda de poder aquisitivo da moeda.
 
-§ 2º- O saldo positivo apurado no balanço final do exercício fi nanceiro será transferido para as contas vinculadas do Fundo Municipal de Proteção e Defesa dos Direitos do Consumidor - FMPDDC, da Prefeitura Municipal de Campinas, e inserido obrigatoriamente no orçamento seguinte da Secretaria Municipal de Assuntos Jurídicos.
+§ 2º- O saldo positivo apurado no balanço final do exercício financeiro será transferido para as contas vinculadas do Fundo Municipal de Proteção e Defesa dos Direitos do Consumidor - FMPDDC, da Prefeitura Municipal de Campinas, e inserido obrigatoriamente no orçamento seguinte da Secretaria Municipal de Assuntos Jurídicos.
 
 §3º- Em sendo recolhidos valores na conta geral do tesouro Municipal, estes serão requeridos pelo Presidente do Conselho Gestor do FMPDDC e creditados nas contas vinculadas do Fundo Municipal de Proteção e Defesa dos Direitos do Consumidor.
 
@@ -125,7 +125,7 @@ X - elaborar o seu regimento interno.
 
 §3º- Em havendo empate no número de votos de determinada decisão, o presidente proferirá o voto de desempate.
 
-Art. 7º- Dentro do prazo de 30 (trinta) dias, a contar da publicação desta lei, o Prefeito Municipal designará e nomeará os membros do Conselho Gestor, e no mesmo prazo, o Conselho deverá reunir-se a fi m de elaborar seu regimento interno.
+Art. 7º- Dentro do prazo de 30 (trinta) dias, a contar da publicação desta lei, o Prefeito Municipal designará e nomeará os membros do Conselho Gestor, e no mesmo prazo, o Conselho deverá reunir-se a fim de elaborar seu regimento interno.
 
 Art. 8º- Esta lei entra em vigor na data de sua publicação.
 

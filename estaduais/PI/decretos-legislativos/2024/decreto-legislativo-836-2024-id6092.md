@@ -45,7 +45,7 @@ Excelentíssimo Senhor RAFAEL TAJRA FONTELES Governador do Estado do Piauí Pal�
 
 Senhor Governador,
 
-Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os ﬁns pertinentes, via original do Decreto Legislativo nº 836, de 16 de abril de 2024, que "Dispõe sobre a aprovação do nome de BÁRBARA OLIMPIA RAMOS DE MELO, ELIANE RODRIGUES DE MORAIS, JURANDIR JACY SOARES FILHO e PAULINA PEREIRA SILVA DE ALMEIDA, para comporem o Colendo Conselho Estadual de Educação​".
+Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os fins pertinentes, via original do Decreto Legislativo nº 836, de 16 de abril de 2024, que "Dispõe sobre a aprovação do nome de BÁRBARA OLIMPIA RAMOS DE MELO, ELIANE RODRIGUES DE MORAIS, JURANDIR JACY SOARES FILHO e PAULINA PEREIRA SILVA DE ALMEIDA, para comporem o Colendo Conselho Estadual de Educação​".
 
 Aproveito o ensejo para reiterar a Vossa Excelência protestos de especial consideração e elevado apreço.
 

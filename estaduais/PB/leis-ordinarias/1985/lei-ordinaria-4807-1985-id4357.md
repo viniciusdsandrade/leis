@@ -303,7 +303,7 @@ III - Fiscalizar, periodicamente, os estabeleci- mentos destinados ao cumpriment
 
 a) Como Juiz dos Registros Públicos, as atri - buições definidas no art. 15, 'incisos I, II, III e IV, desta lei;
 
-b) Como Juiz de Casamento, as atribuições defi nidas no art. 15, inciso V, desta lei.
+b) Como Juiz de Casamento, as atribuições definidas no art. 15, inciso V, desta lei.
 
 **Art. 44** - Compete aos Juízes das la., 2a. e 3a. Va ras da Comarca de Guarabira, processar e julgar, por distribui ção, os feitos cíveis, criminais e administrativos.
 

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Complementar"
 numero: "285"
 data: 2026-04-15
-ementa: "Estabelece alterações no quantitativo de Centros de Apoio Operacional no âmbito do Ministério Público do Estado do Amazonas, modiﬁca o Anexo III da Lei Complementar nº 011, de 17 de dezembro de 1993, e dá outras providências."
+ementa: "Estabelece alterações no quantitativo de Centros de Apoio Operacional no âmbito do Ministério Público do Estado do Amazonas, modifica o Anexo III da Lei Complementar nº 011, de 17 de dezembro de 1993, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.683"
 fonte: "https://sapl.al.am.leg.br/norma/14764"

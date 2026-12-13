@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 1, DE 14 DE NOVEMBRO DE 1984. Dispõe sobre o Estatuto dos 
 
 **Art. 19** A presente Lei Complementar estabelece o regime jurídico dos Funcionários Civis do Estado de Rondônia.
 
-**Art. 29** Para os efeitos deste Estatuto, defi ne-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
+**Art. 29** Para os efeitos deste Estatuto, define-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
 
 ### TÍTULO II CARGOS E DA FUNÇÃO GRATIFICADA DOS
 
@@ -277,7 +277,7 @@ IV - eficiência.
 
 **§ 49** O término do prazo do estágio probatório sem exoneração do funcionário importa em declaração automática de sua estabilidade no serviço público.
 
-**Art. 41** O funcionário estável (V E T A D O) fi ca dispensado de novo estágio probatório, quando nomeado para ou tro cargo.
+**Art. 41** O funcionário estável (V E T A D O) fica dispensado de novo estágio probatório, quando nomeado para ou tro cargo.
 
 #### CAPÍTULO III DA PROGRESSÃO E ASCENSÃO FUNCIONAL
 
@@ -457,7 +457,7 @@ I - quando ficar comprovada a modificação estado físico ou das condições de
 
 II - quando o nível de desenvolvimento mental do funcionário não mais corresponder as exigências da função. CAPITULO X DA SUBSTITUIÇÃO
 
-**Art. 80** Haverá substituição no impedimento le gal e temporário de ocupante de cargo em comissão ou função gratifi cada.
+**Art. 80** Haverá substituição no impedimento le gal e temporário de ocupante de cargo em comissão ou função gratificada.
 
 **Art. 81** A substituição, que recairá sempre em funcionário público, quando não for automática, dependerá da expedi ção de ato de autoridade competente e independerá de posse.
 
@@ -777,7 +777,7 @@ II - que se recusar, sem justo motivo, à pres tação de serviço extraordinár
 
 **Art. 119** A gratificação pela elaboração ou exe cução de trabalho técnico ou científico será concedida quando se tratar:
 
-I - de trabalho de que venha resultar benefi cio para a humanidade;
+I - de trabalho de que venha resultar beneficio para a humanidade;
 
 II - de trabalho de que venha resultar melhoria das condições econômicas da Nação ou do Estado, ou do bem estar da coletividade;
 
@@ -1051,9 +1051,9 @@ com o que ocupava. § lº Restabelecido o cargo, ainda que modifica da a sua den
 
 **Art. 162** É permitida a consignação em folha de vencimento, remuneração ou proventos, a entidades beneficentes ou de direito público, podendo servir a garantia de:
 
-I - juros e amortização de empréstimos ou fi nanciamentos imobiliários;
+I - juros e amortização de empréstimos ou financiamentos imobiliários;
 
-II - pagamento de contribuições e despesas fi nanciadas ou afiançadas por entidades associativas e beneficentes ou de previdência social.
+II - pagamento de contribuições e despesas financiadas ou afiançadas por entidades associativas e beneficentes ou de previdência social.
 
 **Art. 163** Além de consignação em folha, para fins do artigo anterior, poderão ser admitidos os seguintes descon tos :
 
@@ -1109,7 +1109,7 @@ ao período de ausência e, se esta exceder a trinta (30) dias, fica rá o funci
 
 **Art. 169** A licença concedida, dentro de sessen ta (60) dias contados do término da anterior, será considerada como prorrogação.
 
-**Parágrafo único.** O pedido de prorrogação deve rá ser apresentado pelo menos oito (8) dias antes de findo o prazo da licença; se indeferido, contar-se-á como de licença o período do comparecimento entre o seu término e a data do conhecimento ofi cial do despacho denegatório.
+**Parágrafo único.** O pedido de prorrogação deve rá ser apresentado pelo menos oito (8) dias antes de findo o prazo da licença; se indeferido, contar-se-á como de licença o período do comparecimento entre o seu término e a data do conhecimento oficial do despacho denegatório.
 
 **Art. 170** A licença poderá ser prorrogada "ex- officio" ou mediante solicitação do funcionário.
 
@@ -1429,7 +1429,7 @@ c) os filhos que atingirem a maioridade ou possuam recursos próprios para a sua
 
 **Art. 221** Fica assegurado à viúva e aos filhos do funcionário estadual, sem prejuízo da pensão devida normalmen te pelo órgão previdenciário, o direito de perceberem uma pensão especial:
 
-I - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento, quando este o correr em consequência de doença profissional ou doença especifi cada em lei;
+I - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento, quando este o correr em consequência de doença profissional ou doença especificada em lei;
 
 II - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento do funcionário, quando este ocorrer em consequência de acidente no serviço;
 

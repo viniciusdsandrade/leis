@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:  EXECUTIVO MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/38068"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38068/38068_texto_integral.pdf"
 sha256_fonte: "fcebde33e0d5d03eefe15bde410a7a2a7519a47369216b5251af1fc2ebf2b5e3"
-sha256_texto: "01885800104b2c7e114d151961f9ebdf8ba89aadace042bf72f850f2f4a1dd06"
+sha256_texto: "4644173fa6a3bd646d1b2b74923c05cee35836d80cdd3f500e9c605bffe50b64"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ Art. 1º- Fica a Administração Pública Municipal autorizada a ceder o uso de 
 
 Art. 2º- A presente cessão de uso da área descrita no art. 1º desta Lei se dá por prazo indeterminado, a título precário e intransferível, em favor da Companhia Ambiental do Estado de São Paulo - CETESB, para a instalação de uma estação automática para monitoramento da qualidade do ar, sob sua responsabilidade.
 
-**Parágrafo único.** O cessionário fi ca obrigado a dar a destinação prevista no caput deste artigo, no prazo máximo de 05 (cinco) anos, contados da assinatura do Termo de Cessão de Uso, sob pena de caducidade.
+**Parágrafo único.** O cessionário fica obrigado a dar a destinação prevista no caput deste artigo, no prazo máximo de 05 (cinco) anos, contados da assinatura do Termo de Cessão de Uso, sob pena de caducidade.
 
 Art. 3º- A presente cessão de uso será formalizada por termo a ser lavrado na Secretaria Municipal de Assuntos Jurídicos.
 

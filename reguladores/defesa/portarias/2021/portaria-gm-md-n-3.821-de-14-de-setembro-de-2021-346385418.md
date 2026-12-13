@@ -215,7 +215,7 @@ a) o CEPOG destina-se a capacitar, prioritariamente, Oficiais Generais das Forç
 
 b) o curso terá a duração de uma semana, com três edições ao ano, nos meses de março, julho e novembro, sendo desenvolvido na modalidade presencial e com efetivo condicionado ao número de Oficiais Superiores das três Forças propostos para a promoção ao Generalato, nos meses respectivos ao de sua execução;
 
-VIII - Curso de Direito Internacional dos Conﬂitos Armados (CDICA):
+VIII - Curso de Direito Internacional dos Conflitos Armados (CDICA):
 
 a) O CDICA destina-se a aperfeiçoar o conhecimento de civis e militares nacionais e de nações amigas sobre temas de interesse das Forças Armadas e de órgãos que participam dos processos internacionais de paz e de mitigação dos efeitos dos conflitos armados, no campo do Direito Internacional Humanitário (DIH); e
 
@@ -263,7 +263,7 @@ c) a carga horária, a equivalência de créditos, bem como o início e término
 
 XV - Programa de Extensão Cultural da ESG (PECESG):
 
-a) o PECESG destina-se a proporcionar a interação entre a ESG e a comunidade mediante o debate de temas desenvolvidos no âmbito da Escola sobre Defesa, sendo um programa de caráter ﬂexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
+a) o PECESG destina-se a proporcionar a interação entre a ESG e a comunidade mediante o debate de temas desenvolvidos no âmbito da Escola sobre Defesa, sendo um programa de caráter flexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
 
 b) o Programa terá treze atividades, com efetivo planejado de até duzentos e cinquenta estagiários; e
 
@@ -415,7 +415,7 @@ b) Oficiais Superiores das Forças Armadas, indicados pela administração centr
 
 c) militares estaduais (Oficiais Superiores), indicados pelo respectivo governo e selecionados pela ESG;
 
-IX - Curso de Direito Internacional dos Conﬂitos Armados (CDICA):
+IX - Curso de Direito Internacional dos Conflitos Armados (CDICA):
 
 a) servidores ou assessores jurídicos indicados pelos Ministérios e instituições convidadas;
 

@@ -47,7 +47,7 @@ Parágrafo Único - Durante a execução orçamentá ria, o Poder Executivo é a
 
 F1.05
 
-to, por antecipação da Receita, até o limite de 25% (vinte e cin ‚co por cento) da Receita do Tesouro, estimada para o exercicio fi nanceiro, de acordo com o Artigo 46 da Constituição Estadual.
+to, por antecipação da Receita, até o limite de 25% (vinte e cin ‚co por cento) da Receita do Tesouro, estimada para o exercicio financeiro, de acordo com o Artigo 46 da Constituição Estadual.
 
 **Art. 5º** - O Poder Executivo, no interesse da Administração, podera designar órgãos centrais para movimentar do tações atribuídas as Unidades Orçamentárias, nos termos do Artigo 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 

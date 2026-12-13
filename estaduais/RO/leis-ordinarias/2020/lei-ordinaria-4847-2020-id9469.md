@@ -79,9 +79,9 @@ Unidade de Medida: Unidade.
 
 Meta Física: Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013306465 e o código CRC B4A7C04F.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013306465 e o código CRC B4A7C04F.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.310542/2020-42 SEI nº 0013306465
 

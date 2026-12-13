@@ -29,7 +29,7 @@ a) Médicos Tenente Coronel (QOSPM) 1 (um) Major (QOSPM) 1 (um) (Q0SPM) 4 (quatr
 
 b) Dentistas Major (QOSPM) 1 (um) Capitão (QOSPM) 1 (um) (QOSPM) 3 (três) 18 Tenente
 
-Parágrafo Único - O Posto de Coronel QOSPM previsto na atual constituição do efetivo da Polícia Militar, fi ca extinto quando vagar.
+Parágrafo Único - O Posto de Coronel QOSPM previsto na atual constituição do efetivo da Polícia Militar, fica extinto quando vagar.
 
 :ADO NO D. OFICI DESTA DATA 07 :\_
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA LEON
 fonte: "https://sapl.campinas.sp.leg.br/norma/37055"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37055/37055_texto_integral.pdf"
 sha256_fonte: "b71e49b20ca30df545f4cf9e321aabc7275390d7e3392c150268223e886e34ae"
-sha256_texto: "93084967f6168d36015b6170ba181131469c8b3546d3837da189a48c3341f0e1"
+sha256_texto: "bf76a97d92b1b15eff3abdd2799bedcaf27823c5c9eeb27a6c01c50ebfd20e47"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Nos impressos emitidos pelos órgãos públicos municipais deverão constar frases ou textos referentes aos direitos da criança e do adolescente, extraídos ou concernentes ao Estatuto da Criança e do Adolescente - ECA.
 
-**Parágrafo único** Para efeito do disposto no caput deste artigo, entende-se por impressos: multas, notiﬁcações, impostos, taxas, contribuições de melhorias e todos aqueles destinados à comunicação social através da divulgação das ações de governo e de utilidade pública.
+**Parágrafo único** Para efeito do disposto no caput deste artigo, entende-se por impressos: multas, notificações, impostos, taxas, contribuições de melhorias e todos aqueles destinados à comunicação social através da divulgação das ações de governo e de utilidade pública.
 
 **Art. 2º** A forma de inserção das frases ou textos nos impressos será determinada pelos órgãos responsáveis pela produção do material. .
 

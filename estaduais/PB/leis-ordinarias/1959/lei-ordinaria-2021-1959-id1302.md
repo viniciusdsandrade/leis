@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA LEl N. 2.021 de 2 de Abril de 1959 Autoriza o Poder Executivo a abrir crédito especial, para fins que especifi ca.
+GOVERNO DA PARAIBA LEl N. 2.021 de 2 de Abril de 1959 Autoriza o Poder Executivo a abrir crédito especial, para fins que especifica.
 
 O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 

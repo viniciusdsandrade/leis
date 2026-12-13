@@ -373,7 +373,7 @@ S 32 - Da Audiência de instalação será lavrada ata, da qual se remeterão c�
 
 **Art. 29** - A extinção de comarcas, varas, ofícios ou cartórios de justiça, bem assim a modificação da respectiva competência, dependerá de proposta do Tribunal de Justiça.
 
-Art. 30- As Comarcas do Estado de Roraima são classifi cadas em duas entrãncias, a Primeira no Interior e a Segunda na Capital.
+Art. 30- As Comarcas do Estado de Roraima são classificadas em duas entrãncias, a Primeira no Interior e a Segunda na Capital.
 
 CAPITULO III
 
@@ -1031,7 +1031,7 @@ SEÇÃO
 
 DISPOSIÇÕES GERAIS
 
-**Art. 108** - Os vencimentos dos magistrados serão fi xados em Lei, com diferença não superior a dez por cento (10%) de uma
+**Art. 108** - Os vencimentos dos magistrados serão fixados em Lei, com diferença não superior a dez por cento (10%) de uma
 
 para outra entrãncia, e da:ultima entrãncia para o setundo grau.
 

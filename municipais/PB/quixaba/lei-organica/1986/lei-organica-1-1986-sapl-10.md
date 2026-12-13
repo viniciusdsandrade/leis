@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.quixaba.pb.leg.br/norma/10"
 fonte_texto: "https://sapl.quixaba.pb.leg.br/media/sapl/public/normajuridica/1986/10/lei_organica.pdf"
 sha256_fonte: "a4e0199eaf4b5341efad64e39b299fb7e06cf57b276b7e50341408a74ebdd11d"
-sha256_texto: "9f9d0db086f05b08a605c0309c31782e6ea1b507a5492e4f7f4a5e42aa40356f"
+sha256_texto: "bd285b1d4a627974bee83070b4eaa1e6f97260587f968d92a7eaf395a4677bf5"
 baixado_em: "2026-10-15"
 ---
 
@@ -1195,7 +1195,7 @@ III- - Cinqüenta por cento do produto da arrecadação do im posto do Estado so
 
 XV - Vinte e cinco por conto Ce produto dc imposto do Es tado sobre operações relativas â ciimiulaçãc dc mqrcadcavlas c 30 are prestação ão serviços de transportes interostadv.nl e inter- mvsvicipal dc cc\_r\_\_ licação.
 
-**Art. 1222** \_ A fixação doa preços públicos, devidos- pela' •atilizasão dc bens, serviços e avivi\_.aLica municipais, scra \_.e\_.- ta T>clo Prefcitc mediante edição dc decreto. '"• "único - As tarifas doa serviços públicos, deverão co-" arir oa seus custos ssndc reajustava-is qvmndo ac tornarem defi cientes ou excedentes.
+**Art. 1222** \_ A fixação doa preços públicos, devidos- pela' •atilizasão dc bens, serviços e avivi\_.aLica municipais, scra \_.e\_.- ta T>clo Prefcitc mediante edição dc decreto. '"• "único - As tarifas doa serviços públicos, deverão co-" arir oa seus custos ssndc reajustava-is qvmndo ac tornarem deficientes ou excedentes.
 
 **Art. 1232** - Eezahur contribivinte será obrigado ao pagsmen to dc qualquer tributo lançada pela Irafcitura, ser previa neti. /^\ I. L, u-^- \_-—• .
 

@@ -67,7 +67,7 @@ g) Assessorias
 
 ##### SEÇÃO I DO COMANDANTE-GERAL
 
-**Art. 10** - O Comandante-Geral é o responsável supe- rior pelo comando e pela administração da Corporação. Será um ofi cial superior do serviço ativo do Exército, proposto ao Ministério do Exército, pelo Governador do Estado; excepcionalmente, ouvido o Ministério do Exército, poderá ser um oficial do mais alto posto existente na Corporação, neste caso, sempre que a escolha não re- precedência cair no oficial mais antigo da Corporação, terá ele funcional sobre os demais oficiais. 19 - O provimento do cargo de Comandante-Geral do Governador do Estado, após ser designado por sera feito por al
+**Art. 10** - O Comandante-Geral é o responsável supe- rior pelo comando e pela administração da Corporação. Será um oficial superior do serviço ativo do Exército, proposto ao Ministério do Exército, pelo Governador do Estado; excepcionalmente, ouvido o Ministério do Exército, poderá ser um oficial do mais alto posto existente na Corporação, neste caso, sempre que a escolha não re- precedência cair no oficial mais antigo da Corporação, terá ele funcional sobre os demais oficiais. 19 - O provimento do cargo de Comandante-Geral do Governador do Estado, após ser designado por sera feito por al
 
 decreto do Poder xecutivo Federal o oficial que ficará à disposi- ção do Governo para esse fim. Os atos de nomeação e exoneração do Comandante da Pol cia Militar deverão ser simultâneos, obedecidas as prescrições do Art. 60 do Decreto-Lei nº 667, de 02 de julho de ·-1969.
 

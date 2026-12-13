@@ -1113,7 +1113,7 @@ fl.45.
 
 **Art. 178** - Havendo mais de um indiciado e di- versidade de sanções, cabera o julgamento à autoridade competente para imposição da pena mais grave.
 
-**Art. 179** - Configurando a infração, fato defi nido como crime a autoridade julgadora remeterá o processo disci - plicar, após concluído, à esfera judiciaria, conservando as demais vias na repartição.
+**Art. 179** - Configurando a infração, fato definido como crime a autoridade julgadora remeterá o processo disci - plicar, após concluído, à esfera judiciaria, conservando as demais vias na repartição.
 
 **§ 1°** - O processo disciplinar não poderá ser sobrestado para o fim de aguardar decisão de ação penal ou civil.
 

@@ -43,6 +43,6 @@ VI - na alínea h), do referido artigo e lei, os cargos de Moto - rista, do seto
 
 VII - na alínea i), ainda do mesmo artigo e lei, os cargos vincu lados aos setôres de Conservação e Limpeza e Serviços de Portaria, isto é: Porteiro, Zelador, Contínuo e Servente.
 
-**Art. 29** - Para atender à despesa da presente Lei, fi ca o Chefe do Poder Executivo autorizado a abrir crédito especial até à quan tia de Cr$ 25.000.000 (vinte e cinco milhões de cruzeiros).
+**Art. 29** - Para atender à despesa da presente Lei, fica o Chefe do Poder Executivo autorizado a abrir crédito especial até à quan tia de Cr$ 25.000.000 (vinte e cinco milhões de cruzeiros).
 
 **Art. 39** - Revogadas as disposições em contrário, os efeitos desta Lei são devidos a partir de 19 de maio de 1965. Palácio do Govêrno do Estado da Paraíba, em Jeão Pes soa, 20 de janeiro de 1966; ano 789 da Proclamação da República. zour

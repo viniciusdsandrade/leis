@@ -55,7 +55,7 @@ II - troca de supervisores e visitadores nos municípios que já têm adesão.
 
 **§ 2º** Após o período definido nesta Portaria, os estados, municípios e o Distrito Federal deverão ofertar capacitações presenciais do Guia de Visita Domiciliar - GVD e de Cuidados de Desenvolvimento da Criança - CDC aos profissionais abrangidos no inciso I do § 1º, conforme definido na norma do Programa.
 
-**Art. 3º** O ﬁnanciamento federal das ações do Programa Criança Feliz/Primeira Infância no SUAS observará o disposto na Portaria/MDS nº 2.496, de 17 de setembro de 2018.
+**Art. 3º** O financiamento federal das ações do Programa Criança Feliz/Primeira Infância no SUAS observará o disposto na Portaria/MDS nº 2.496, de 17 de setembro de 2018.
 
 **§ 1º** Ficam suspensos os incisos II e III, do parágrafo segundo, do art. 13, da Portaria nº 2.496/2018.
 

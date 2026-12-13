@@ -447,7 +447,7 @@ EN FE RM EIR O• e func ioná - Pres tar eerv içoa de enfe rmag em aoa mem bro
 
 Nota 13
 
-TN EO BM AT A• Peaq uiaa a, aná lise s, defi niçã o, imp lant acão , oper acão , man uten - proj etos de info rma tiza - cão e con trol e de eiete mae , prog rama s e usiv e med iante part icip a- cão de inte reee e para o Trib una l, incl . cão em grup os mul tidi scip lina res de trab alho - cont inua à pág. 5 -
+TN EO BM AT A• Peaq uiaa a, aná lise s, definiçã o, imp lant acão , oper acão , man uten - proj etos de info rma tiza - cão e con trol e de eiete mae , prog rama s e usiv e med iante part icip a- cão de inte reee e para o Trib una l, incl . cão em grup os mul tidi scip lina res de trab alho - cont inua à pág. 5 -
 
 - 6 -
 

@@ -35,9 +35,9 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Especificação Despesa Valor Recurso FUNDAÇÃO DE HEMATOLOGIA E 3.548.390,63 HEMOTERAPIA DO ESTADO - FHEMERON ASSEGURAR A MANUTENÇÃO 17.032.10.122.1015.2087 3390 0310 1.620.536,36 ADMINISTRATIVA DA UNIDADE ASSISTÊNCIA HEMOTERÁPICA E 17.032.10.302.2105.2145 3390 0640 1.044.009,34 HEMATOLÓGICA 4490 0616 309.993,50 3390 0609 573.851,43 TOTAL R$ 3.548.390,63
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012614716 e o código CRC A0E4A10A.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012614716 e o código CRC A0E4A10A.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14149082&in… 1/2
 

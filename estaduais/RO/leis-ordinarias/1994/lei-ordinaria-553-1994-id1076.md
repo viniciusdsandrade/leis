@@ -67,7 +67,7 @@ Art. 7Q - Deixando o associado de exercer ati vidades sujeitas à inscrição no
 
 Art. 8Q - Para os efeitos desta Lei, são con siderados dependentes do associado:
 
-I - a esposa, o marido inválido, os filhos de qualquer condição, menores de 18 anos ou inválidos e as fi lhas solteiras, de qualquer condição, menores de 21 anos ou inválidas;
+I - a esposa, o marido inválido, os filhos de qualquer condição, menores de 18 anos ou inválidos e as filhas solteiras, de qualquer condição, menores de 21 anos ou inválidas;
 
 II - a companheira solteira, viúva ou desqui- tada, mantida maritalmente por tempo não inferior a cinco anos e ininterruptamente, até a data do falecimento do asso ciado solteiro, viúvo ou desquitado, desde que inscrita na declaração de beneficiários;
 

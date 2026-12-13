@@ -29,7 +29,7 @@ Art. l° Os depós itos j ud ic ia is e adm ini strati vos . em d inhe iro, re f
 
 §)O O d ispos to no ('aflul nã o se ap lica aos depós itos inere ntes ao Fu nd o do Poder Judi c iári o defi ni do em le i:
 
-**§ 2°** A parce la dos de pós itos. jud ic ia is e adm inis trativos, não repassada, nos termos do cap UI, se rá mantida na ins ti tu iç ão fi nanceira, co nve niada o u co nLratada, e co ns titui rá F und o de Reserva . destinado a ga rantir a res ti tui ção o u p agame nt o~ re ferentes <l O~ depósitos, co nfo rm e decisão proferida no tJrocesso iudi c ia l 0r,'/) ad m in istrativo de referê nc ia. \JZ...
+**§ 2°** A parce la dos de pós itos. jud ic ia is e adm inis trativos, não repassada, nos termos do cap UI, se rá mantida na ins ti tu iç ão financeira, co nve niada o u co nLratada, e co ns titui rá F und o de Reserva . destinado a ga rantir a res ti tui ção o u p agame nt o~ re ferentes <l O~ depósitos, co nfo rm e decisão proferida no tJrocesso iudi c ia l 0r,'/) ad m in istrativo de referê nc ia. \JZ...
 
 · ~
 
@@ -39,7 +39,7 @@ EST ADO DA PARAÍU A
 
 **§ 3°** O sa ldo do Fund o de Reserva. be m como d a conta es pec ial a qu e se re fere o COpUI , deve rão te r re mun eraç ão fix ada e m co nvê ni o o u co ntrato , qu e não pode rá se r infe ri o r à es tabe lecida pe la legis lação fede ral a tine nte , pagá ve l mensa lme nt e.
 
-~ 4° So bre o valor atua li zad o da parce la trans fe rida à co nta v inc ul ada às fin a l idad es pre vi stas no art. 10 , capu l , o Pode r Exec uti vo re passa rá. mensa lm ente, ao Tribun a l de Jus ti ça. a dife re nça e ntre a re num e ração atribuíd a o ri g in a lme nte aos de pó s itos judic iai s e a fi xada e m co nvê ni o ou cOlll.rato firmado entre o Tribunal de Justi ç a e a in slituição fina nceira, de fonm l a não c ausar preju ízo pa ra o Tribuna l de Justi ça.
+~ 4° So bre o valor atua li zad o da parce la trans fe rida à co nta v inc ul ada às fin a l idad es pre vi stas no art. 10 , capu l , o Pode r Exec uti vo re passa rá. mensa lm ente, ao Tribun a l de Jus ti ça. a dife re nça e ntre a re num e ração atribuíd a o ri g in a lme nte aos de pó s itos judic iai s e a fixada e m co nvê ni o ou cOlll.rato firmado entre o Tribunal de Justi ç a e a in slituição fina nceira, de fonm l a não c ausar preju ízo pa ra o Tribuna l de Justi ça.
 
 ~ 5" Me nsalme nt e. pa ra fin s de apuração do Fun do de Rese rv<l. na fo rm a pre v is ta no ~ 2° do ar!. 1°. deve rá se r c a lc u lado o val o r LOta i do eSlo que de ele r ós itos judi c ia is e ad minis tra ti vos . co ns ide rando o va lor integra l destes na data da publ ieação dessa le i, de vid ame nte atuali zad o, ma is os novos depós itos ju d ic iai s e admini s tra ti vos qu e oco rre re m após a data d a e ntrada e m v igo r d es ta e. a inda . o s va lo re s de res titui ções o u pagam e nt os ele de pós ilos deve ndo ela apuração do mo ntant e to ta l dos de pós itos jud ic ia is e admini s trati vos atua l izado, se r ve ri ficado o seg u inte:
 

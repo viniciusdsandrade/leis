@@ -25,7 +25,7 @@ Faço saber que o Poder Legislat ivo decreta e eu sa nciono a seguinte Lei:
 
 Alt. I" Fica o Poder Executivo autorizado a contratar, em nome do Estado da Paraíba, junto ao Banco Interameri cano de Desenvo lvimento - BlD, operação de crédito externo até o limite de US$ 7.479.000,00 (sete milhões quatrocentos e setenta e nove mil dólares norte- americanos), destinados a linanciar parcialmente a execução do Programa de Modernização fiscal do Estado da Paraíba - PROFISCO/PB observadas as normas legais pertinentes.
 
-Art. 2" Os recu rsos provenientes da operação de crédito de que trata esta Lei serão dcpositados em conta específica para tal fi nal idade.
+Art. 2" Os recu rsos provenientes da operação de crédito de que trata esta Lei serão dcpositados em conta específica para tal final idade.
 
 Art. 3" O Poder Executivo consignará, no Plano Plurianua l do Estado e nos Orçamentos Anuais, durante o prazo estabe lec ido para o financiamento, os recursos necessários ao atendimento da con trapartida financeira do Es tado no projeto e dotações suficientes para a amorti zação do principal c dos acessórios resultantes, em confo rm idade co m as di spos ições co ntidas no ar!. 10 ela presente Lei .
 

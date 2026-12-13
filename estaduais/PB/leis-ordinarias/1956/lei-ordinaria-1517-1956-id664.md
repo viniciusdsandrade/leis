@@ -239,7 +239,7 @@ d) - impedir ou frustar pagamento determinado em sen tença judiciária. ESPECIA
 
 -10- sam ser encontrados. Nos crimes em que houver prova testemunhal a denúncia deverá conter o ro? das testemuhas, em número de cincope lo menos.
 
-**Parágrafo único** - A denúncia não será recebida de- pois que o Governador ou Secretáric denunciado houver deixado defi nitivamente o cargo, por qualquer motivo.
+**Parágrafo único** - A denúncia não será recebida de- pois que o Governador ou Secretáric denunciado houver deixado definitivamente o cargo, por qualquer motivo.
 
 **Art. 19** - Apresentada a denúncia, será ela submeti da ao plenário da Assenbléia que, considerando-a objeto de delibe- ração, passará a examinar a procedência da acusação. E, se esta fôr decretada procedente, pelo voto de dois terços (2/3) dos men - bros da Assembléia, será, desde 10g0, o Governador cu Secretáriode terresta te final rose no processo de es nações desta Lei.
 
@@ -377,7 +377,7 @@ o Presidente do Tribunal Especial fará remessa do processo ao Pres1 dente da As
 
 **Art. 69** - Concluído o parecer e aprovado pela Comig são, subirão os autos ao presidente da Assembléia, que marcará dia para julgamento, em sessão especial.
 
-**Art. 70** - O denunciante e o denunciado serão notifi cados para assistirem ao julgamento, devendo entre êste e a notifi- cação mediar um prazo mínimo de dez (10) dias.
+**Art. 70** - O denunciante e o denunciado serão notificados para assistirem ao julgamento, devendo entre êste e a notifi- cação mediar um prazo mínimo de dez (10) dias.
 
 **Art. 71** - No dia e hora marcados para o julgamento, verificada a presença de número legal, o Presidente submeterá o pa- recer da Comissão de Justiça à discussão, pelo prazo de duas horas.
 

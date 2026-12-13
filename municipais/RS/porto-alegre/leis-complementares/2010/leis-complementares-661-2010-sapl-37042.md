@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_661_20101207_1.ht
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37042"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/37042/lei_complementar_no_661.docx"
 sha256_fonte: "807a3e74a55a2dbf1fda9b357472667d800c2675985c14a6d45b4ae5cc8184e0"
-sha256_texto: "cda8e83f49f18286dce8111c9048ce932b672e532ecee971993818f4f818befd"
+sha256_texto: "6070b4f49196d7f332deaec11d3db3dfae1cf927f2d952af601b5c87e5156d0c"
 baixado_em: "2026-10-28"
 ---
 
@@ -117,7 +117,7 @@ II – limite de 4 (quatro) reuniões ordinárias e 1 (uma) extraordinária por 
 
 I – a divulgação das atividades e das resoluções dos Conselhos Mu nicipais; e
 
-II – a infraestrutura necessária ao funcionamento dos Conselhos Municipais Art. 13. Os Conselhos Municipais, representados por seus dirigentes, reunir-se-ão, no mínimo, trimestralmente, para fi ns de sua integração e otimização das políticas desenvolvidas nas diversas áreas, constituindo-se no Fórum Municipal dos Conselhos da Cidade § 1º O Executivo Municipal designará um representante para acom panhar as reuniões do Fórum Municipal dos Conselhos da Cidade.
+II – a infraestrutura necessária ao funcionamento dos Conselhos Municipais Art. 13. Os Conselhos Municipais, representados por seus dirigentes, reunir-se-ão, no mínimo, trimestralmente, para fins de sua integração e otimização das políticas desenvolvidas nas diversas áreas, constituindo-se no Fórum Municipal dos Conselhos da Cidade § 1º O Executivo Municipal designará um representante para acom panhar as reuniões do Fórum Municipal dos Conselhos da Cidade.
 
 **§ 2º** O Executivo Municipal prestará assessoramento técnico e supor te administrativo ao Fórum Municipal dos Conselhos da Cidade. Art. 14. O Fórum Municipal dos Conselhos da Cidade será dirigido por um colegiado constituído por 1 (um) coordenador titular, 1 (um) coordenador suplente, 1 (um) secretário titular e 1 (um) secretário suplente, eleitos em plenária convocada para esse fim, dentre os dirigentes dos Conselhos Municipais.
 

@@ -29,19 +29,19 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 2º** Fica criado o 2º Juizado Especial da Fazenda Pública da Capital com a competência para julgar as demandas estabelecidas na Lei Federal nº 12.153, de 22 de dezembro de 2009, observados os limites estabelecidos nesta Lei.
 
-**Art. 3º** A composição da estrutura funcional do 2º Juizado Especial da Fazenda Pública da Capital será formada por integrantes do quadro de pessoal das carreiras dos servidores do Poder Judiciário do Estado de Alagoas, estabelecidos no Anexo II da Lei Estadual nº 7.889, de 16 de junho de 2017, e deﬁnida sua estrutura de funcionamento conforme regulamentação do Tribunal de Justiça de Alagoas.
+**Art. 3º** A composição da estrutura funcional do 2º Juizado Especial da Fazenda Pública da Capital será formada por integrantes do quadro de pessoal das carreiras dos servidores do Poder Judiciário do Estado de Alagoas, estabelecidos no Anexo II da Lei Estadual nº 7.889, de 16 de junho de 2017, e definida sua estrutura de funcionamento conforme regulamentação do Tribunal de Justiça de Alagoas.
 
-**Art. 4º** Para os ﬁns do previsto no art. 2º desta Lei, bem como nos arts. 216 e 247 da Lei Estadual nº 6.564, de 5 de janeiro de 2005, ﬁcam criados 1 (um) cargo de Juiz de Direito Titular do 2º Juizado Especial da Fazenda Pública da Capital, de 3ª Entrância, e 2 (dois) cargos de provimento em comissão de Assessor de Juiz, de 3ª Entrância, símbolo CJ-7, alterando-se o quantitativo da respectiva Entrância disposto no Anexo Único da Lei Estadual nº 7.947, de 27 de novembro de 2017, observada a remuneração prevista nessa Lei com as posteriores atualizações e correções inﬂacionárias aplicadas.
+**Art. 4º** Para os fins do previsto no art. 2º desta Lei, bem como nos arts. 216 e 247 da Lei Estadual nº 6.564, de 5 de janeiro de 2005, ficam criados 1 (um) cargo de Juiz de Direito Titular do 2º Juizado Especial da Fazenda Pública da Capital, de 3ª Entrância, e 2 (dois) cargos de provimento em comissão de Assessor de Juiz, de 3ª Entrância, símbolo CJ-7, alterando-se o quantitativo da respectiva Entrância disposto no Anexo Único da Lei Estadual nº 7.947, de 27 de novembro de 2017, observada a remuneração prevista nessa Lei com as posteriores atualizações e correções inflacionárias aplicadas.
 
-**Art. 5º** Para ﬁns do previsto nos arts. 2º e 3º desta Lei, ﬁcam criados 5 (cinco) cargos de Técnico Judiciário – Área Judiciária e um cargo de provimento em comissão de Diretor de Secretaria – DSE2, que passam, respectivamente, a integrar o quantitativo do quadro de pessoal das carreiras dos servidores do Poder Judiciário do Estado de Alagoas, estabelecidos nos Anexos II e V da Lei Estadual nº 7.889, de 2017.
+**Art. 5º** Para fins do previsto nos arts. 2º e 3º desta Lei, ficam criados 5 (cinco) cargos de Técnico Judiciário – Área Judiciária e um cargo de provimento em comissão de Diretor de Secretaria – DSE2, que passam, respectivamente, a integrar o quantitativo do quadro de pessoal das carreiras dos servidores do Poder Judiciário do Estado de Alagoas, estabelecidos nos Anexos II e V da Lei Estadual nº 7.889, de 2017.
 
-**Art. 6º** Os Juizados Especiais da Fazenda Pública da Capital terão competência para julgar as demandas estabelecidas na Lei Federal nº 12.153, de 22 de 2009, nas quais ﬁgurem como interessado o Estado de Alagoas ou o município de Maceió, os entes de sua Administração Indireta e os delegatários dos serviços públicos que o ente público conceder ou permitir, observado o disposto na Lei Estadual nº 7.519, de 17 de julho de 2013.
+**Art. 6º** Os Juizados Especiais da Fazenda Pública da Capital terão competência para julgar as demandas estabelecidas na Lei Federal nº 12.153, de 22 de 2009, nas quais figurem como interessado o Estado de Alagoas ou o município de Maceió, os entes de sua Administração Indireta e os delegatários dos serviços públicos que o ente público conceder ou permitir, observado o disposto na Lei Estadual nº 7.519, de 17 de julho de 2013.
 
 **§ 1º** Não compete aos Juizados Especiais da Fazenda Pública da Capital a apreciação de feitos relativos a demandas de saúde.
 
-**§ 2º** Os feitos propostos contra algum dos entes mencionados no caput deste artigo e que ﬁgurem no polo ativo criança ou adolescente, assim deﬁnidos pelo art. 2º da Lei Federal nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, são de competência material absoluta da 28ª Vara Cível da Capital – Infância e Juventude.
+**§ 2º** Os feitos propostos contra algum dos entes mencionados no caput deste artigo e que figurem no polo ativo criança ou adolescente, assim definidos pelo art. 2º da Lei Federal nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, são de competência material absoluta da 28ª Vara Cível da Capital – Infância e Juventude.
 
-**Art. 7º** A competência do Juizado Especial da Fazenda Pública da Capital, conforme o disposto na Lei Federal nº 12.153, de 2009, observada a necessidade da organização dos serviços judiciários e administrativos, ﬁca limitada às causas no valor de até 60 (sessenta) salários mínimos, relativos às seguintes matérias:
+**Art. 7º** A competência do Juizado Especial da Fazenda Pública da Capital, conforme o disposto na Lei Federal nº 12.153, de 2009, observada a necessidade da organização dos serviços judiciários e administrativos, fica limitada às causas no valor de até 60 (sessenta) salários mínimos, relativos às seguintes matérias:
 
 I – multas e outras penalidades decorrentes de infrações de trânsito;
 
@@ -49,17 +49,17 @@ II – ações indenizatórias; e
 
 III – outras ações, sempre limitadas pelo valor de 60 (sessenta) salários mínimos, e aquelas que digam respeito à obrigação de fazer ou dar, não relacionadas nas exceções do § 3º deste artigo.
 
-**§ 1º** Nas hipóteses enunciadas nos incisos do parágrafo anterior, comprovada a maior complexidade da causa, seja técnica ou jurídica, seja decorrente da produção probatória, impondo diﬁculdades para assegurar o contraditório e a ampla defesa, ﬁca afastada a competência dos Juizados Especiais da Fazenda Pública da Capital por decisão fundamentada do magistrado, competindo tais causas às Varas da Fazenda Pública da Capital.
+**§ 1º** Nas hipóteses enunciadas nos incisos do parágrafo anterior, comprovada a maior complexidade da causa, seja técnica ou jurídica, seja decorrente da produção probatória, impondo dificuldades para assegurar o contraditório e a ampla defesa, fica afastada a competência dos Juizados Especiais da Fazenda Pública da Capital por decisão fundamentada do magistrado, competindo tais causas às Varas da Fazenda Pública da Capital.
 
-**§ 2º** Quando a pretensão versar sobre obrigações vincendas, para ﬁns de competência do Juizado Especial da Fazenda Pública da Capital, a soma de 12 (doze) parcelas vincendas e de eventuais parcelas vencidas não poderá exceder o valor referido no caput deste artigo.
+**§ 2º** Quando a pretensão versar sobre obrigações vincendas, para fins de competência do Juizado Especial da Fazenda Pública da Capital, a soma de 12 (doze) parcelas vincendas e de eventuais parcelas vencidas não poderá exceder o valor referido no caput deste artigo.
 
 **§ 3º** Não se incluem na competência dos Juizados Especiais da Fazenda Pública:
 
-I – as ações em que o Estado ou o Município, suas fundações, autarquias e empresas públicas ﬁgurarem como autores;
+I – as ações em que o Estado ou o Município, suas fundações, autarquias e empresas públicas figurarem como autores;
 
 II – as ações em que forem parte as sociedades de economia mista estaduais ou municipais, bem como os delegatários de serviço público que o Estado ou o Município conceder ou permitir;
 
-III – as ações de mandado de segurança, de desapropriação, de divisão e demarcação, populares, por improbidade administrativa, execuções ﬁscais e as demandas sobre direitos ou interesses difusos e coletivos;
+III – as ações de mandado de segurança, de desapropriação, de divisão e demarcação, populares, por improbidade administrativa, execuções fiscais e as demandas sobre direitos ou interesses difusos e coletivos;
 
 IV – as causas sobre bens imóveis dos Estados e Municípios, autarquias e fundações públicas a eles vinculados;
 

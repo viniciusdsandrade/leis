@@ -157,7 +157,7 @@ Secção II Da Assessoria de Programação e Orçamento
 
 I - Executar os Serviços de Administração de Pessoal, Material, Pa trimônio Móvel e Serviços Auxiliares;
 
-II - Executar outras atividades constantes da legislação específi ca.
+II - Executar outras atividades constantes da legislação específica.
 
 **Parágrafo único** - As atribuições dos órgãos integrantes do SAG se rão determinadas no Regimento Interno. Secção IV Do Departamento de Obras Públicas
 
@@ -195,7 +195,7 @@ Secção II Da Assessoria de Programação e Orçamento
 
 I - Executar os Serviços de Administração de Pessoal, Material, Pa trimônio Móvel e Serviços Auxiliares;
 
-II - Executar outras atividades constantes da legislação específi ca.
+II - Executar outras atividades constantes da legislação específica.
 
 **Parágrafo único** - As atribuições dos órgãos integrantes do SAG se rão determinadas no Regimento Interno. Secção IV Do Departamento de Obras Públicas
 
@@ -273,7 +273,7 @@ II - Técnicos de Nível Superior Cr$ 1.232,00 Assistente 1.540,00 Classe A 1.92
 
 **Parágrafo único** - Serã computado para todos os efeitos o tempo de' serviço prestado nos cargos de que trata este artigo.
 
-**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, fi cam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
+**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, ficam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
 dos Cargos em Comissão, que suostituirão, em denominação e valor, os atual mente existentes.
 
@@ -297,7 +297,7 @@ II - Técnicos de Nível Superior Assistente Cr$ 1.232,00 Classe A 1.540,00 Clas
 
 **Parágrafo único** - Serã computado para todos os efeitos o tempo de' serviço prestado nos cargos de que trata este artigo.
 
-**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, fi cam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirã prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
+**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, ficam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirã prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
 **Art. 22** - Pare efeito do que trata o artigo anterior, ficam estabe lecidas as seguintes afinidades: 19 - Servente - Continuo Continuo - Porteiro 29 - Datilógrafo - Escriturário Escriturário - Oficial de Administração Oficial de Administração - Técnico Auxiliar
 

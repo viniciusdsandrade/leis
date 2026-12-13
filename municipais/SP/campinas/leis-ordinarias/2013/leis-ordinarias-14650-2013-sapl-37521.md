@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37521"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37521/37521_texto_integral.pdf"
 sha256_fonte: "94a5fd58029e4b7ac2438e6f3079ecd314a2df6adf3a11ba394b68139861484c"
-sha256_texto: "5758dad0d5f209049c0b9a0f89e704029f855e5ddfb595de536e4ebb745af09f"
+sha256_texto: "bf9f670e5f9309b7356dd804a909ae0d8677a1d7623bbdf5d87fada9fc966c4b"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,13 +29,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** - A atuação das empresas credenciadas estará subordinada especialmente aos ditames desta Lei, da Lei nº 11.455, de 2002 e do Decreto nº 14.427, de 2003.
 
-**Art. 3º** - As empresas credenciadas somente poderão executar os serviços que tenham constado da Notiﬁcação da Secretaria Municipal de Serviços Públicos ao proprietário do terreno urbano e que não tenham sido executados dentro do prazo a ele notiﬁcado.
+**Art. 3º** - As empresas credenciadas somente poderão executar os serviços que tenham constado da Notificação da Secretaria Municipal de Serviços Públicos ao proprietário do terreno urbano e que não tenham sido executados dentro do prazo a ele notificado.
 
-**Parágrafo único** - Sem prejuízo das disposições do artigo 2º da Lei Municipal nº 11.455/2002, a notiﬁcação de que trata este artigo deverá informar ao proprietário do terreno, de forma clara e precisa, as consequências carreadas por esta lei quando da inexecução do serviço a ser realizado.
+**Parágrafo único** - Sem prejuízo das disposições do artigo 2º da Lei Municipal nº 11.455/2002, a notificação de que trata este artigo deverá informar ao proprietário do terreno, de forma clara e precisa, as consequências carreadas por esta lei quando da inexecução do serviço a ser realizado.
 
 **Art. 4º** - Os valores máximos dos preços a serem praticados pelas empresas credenciadas para os serviços aqui previstos são aqueles constantes do Decreto nº 14.427, de 09/09/2003.
 
-**Parágrafo único** - A Secretaria Municipal de Serviços Públicos ﬁscalizará a qualidade dos serviços executados pelas empresas credenciadas e quanto ao ﬁel cumprimento dos padrões exigidos pela Lei nº 11.455, de 2002.
+**Parágrafo único** - A Secretaria Municipal de Serviços Públicos fiscalizará a qualidade dos serviços executados pelas empresas credenciadas e quanto ao fiel cumprimento dos padrões exigidos pela Lei nº 11.455, de 2002.
 
 **Art. 5º** - O pagamento pelos serviços que sejam executados em terrenos urbanos por empresas credenciadas na forma desta Lei será de obrigação única e exclusiva dos respectivos proprietários e a cobrança frente a eles será promovida exclusivamente pela empresa credenciada que tenha executado os serviços.
 

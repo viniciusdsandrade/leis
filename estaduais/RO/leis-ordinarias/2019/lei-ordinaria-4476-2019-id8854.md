@@ -59,8 +59,8 @@ PROMOVER ASSISTÊNCIA TÉCNICA 19.025.20.606.2024.2019 3390 1640 7.000,00 E EXTE
 
 R$ TOTAL 3.453.927,07
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5681215 e o código CRC 55C202B6.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5681215 e o código CRC 55C202B6.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.113410/2019-31 SEI nº 5681215

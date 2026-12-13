@@ -21,7 +21,7 @@ LEI N.° 4.549 Dá nova redação aos artigos 10 e 49 da Lei n° 4.433, de 05 de
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 18 e 48 da Lei n° 4.433, de 05 de novembro de 198?, passam a ter a seguinte redação: "Art. 19 - Fica concedida aos ocupantes de cargos das classes de Grupo Magistério (MAG-400) para cujo in gresso se exija diploma de curso superior em Licen ciatura Plena, uma Gratificação de Nível Universitá rio, cujos critérios e valores mensais são os defi nidos na tabela da Lei n° 4.433, de 04 de novembro de 1982.i
+**Art. 19** - Os artigos 18 e 48 da Lei n° 4.433, de 05 de novembro de 198?, passam a ter a seguinte redação: "Art. 19 - Fica concedida aos ocupantes de cargos das classes de Grupo Magistério (MAG-400) para cujo in gresso se exija diploma de curso superior em Licen ciatura Plena, uma Gratificação de Nível Universitá rio, cujos critérios e valores mensais são os definidos na tabela da Lei n° 4.433, de 04 de novembro de 1982.i
 
 Parágrafo Único - A Gratificação de que trata este artigo é concedida, exclusivamente, aos funcioná rios que estiverem em efetivo exercício de suas fun ções específicas, de docência e Técnico-Pedagógicas do Sistema Estadual de Educação. "Art. 49 - Esta Lei entra em vigor a partir de 18 de dezembro de 1983, revogadas às disposições em con trário."
 

@@ -57,7 +57,7 @@ V - ascendente sem rendimento pr.;prio, que vida as expensas do titular;
 
 VI - curatelado, por incapacidade civil definitiva; VI 1 - menor de 21(vinte e hum) anos que, mediante , autorização judicial, viva sob a guarda e sustento do titular, ou ate 24 (vinte e quatro) anos, na hip.;tese do Inciso IV até o limite de 2 (dois).
 
-**§ 12** - Para os fins deste artigo e considerado o fi lho de qualquer condição, o enteado e o adotivo.
+**§ 12** - Para os fins deste artigo e considerado o filho de qualquer condição, o enteado e o adotivo.
 
 **§ 22** - Ao pai e à mãe equiparam-se o padrasto, a madastra, os representantes legais dos incapazes e as pessoas a cuja guarda e manutenção estiverem confiados, por autorização judicial, os beneficiários.
 

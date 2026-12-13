@@ -119,7 +119,7 @@ VI - houver manifestação de interesse pelos órgãos e entidades mencionados n
 
 VII - o requerente transferir ou negociar por qualquer meio a ocupação; e
 
-VIII - seja identificado conﬂito agrário na ocupação.
+VIII - seja identificado conflito agrário na ocupação.
 
 **Parágrafo único.** O cancelamento da Certidão de Reconhecimento de Ocupação deverá ser registrado no sistema gerador.
 

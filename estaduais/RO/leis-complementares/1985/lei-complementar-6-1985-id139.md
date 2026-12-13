@@ -337,7 +337,7 @@ e) entregar-lhe as propostas de leis rela\_ cionadas com a Instituição para se
 
 2 - elaborar a proposta orçamentária do Minis\_ tério Público e aplicar as dotações, bem como prestar as respectivas contas do exer cício findo, ao Tribunal de Contas, até o dia 31 de março de cada ano;
 
-3 - promover, por ato próprio ou mediante so licitação do Conselho Superior, a verifi cação da incapacidade física, mental ou moral de membro do Ministério Público;
+3 - promover, por ato próprio ou mediante so licitação do Conselho Superior, a verificação da incapacidade física, mental ou moral de membro do Ministério Público;
 
 k - integrar, presidir e convocar o Colégio de Procuradores ou o seu Õrgão Especial, o Conselho Superior do Ministério Público e a Comissão de Concurso;
 
@@ -1013,7 +1013,7 @@ Ar t. 55 - Nos dois primeiros anos de exercício no cargo, o membro do Ministér
 
 **§ 39** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas deferidas, o interessado será ouvido pelo Conselho Superior, que, a seguir, decidirá pelo voto da maioria absoluta de seus membros. ^. .J
 
-§ k9 - Se a decisão for contrária ã confi rma ção, não comportará recurso, devendo o Procurador-Geral dar ciên cia imediata ao Governador do Estado, para fins de exoneração ou dem is s ão.
+§ k9 - Se a decisão for contrária ã confirma ção, não comportará recurso, devendo o Procurador-Geral dar ciên cia imediata ao Governador do Estado, para fins de exoneração ou dem is s ão.
 
 **Art. 57** - Transcorrido o biênio, ressalvadas as hj\_ póteses previstas nos parágrafos do artigo anterior, o Procurador- Geral fará publicar a resolução do Conselho Superior confirmando na carreira os membros do Ministério Público que concluíram o está gio de modo satisfatório; se não o fizer, a confirmação operar-se- á automaticamente.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/39215"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39215/39215_texto_integral.pdf"
 sha256_fonte: "78f220c1f015ce8b342fd37e79e10674db45c5b4ebf953a6521ec9b38b3979d7"
-sha256_texto: "19ebd1e62e13be4c9324b3d70d8a6eecb0f27dc280c2ef82976ce064598b9206"
+sha256_texto: "cc0185851ddaeb3b6376882be250e01fc1f5880287af7aa9a171af9487174729"
 baixado_em: "2026-10-21"
 ---
 
@@ -41,7 +41,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 5º** - Compete à Coordenadoria de Vigilância em Saúde - COVISA, da Secretaria Municipal de Saúde, e à Secretaria de Serviços Públicos a fiscalização do cumprimento do disposto nesta Lei.
 
-**Art. 6º** - O Município de Campinas fica autorizado a celebrar convênio com o Conselho Regional de Corretores de Imóveis (CRECI), suas subdelegacias e outras entidades congêneres, objetivando o fi el cumprimento desta Lei.
+**Art. 6º** - O Município de Campinas fica autorizado a celebrar convênio com o Conselho Regional de Corretores de Imóveis (CRECI), suas subdelegacias e outras entidades congêneres, objetivando o fiel cumprimento desta Lei.
 
 **Art. 7º** - Para a aplicação das penalidades previstas nesta Lei, serão observados os procedimentos estabelecidos na Lei n° 6.764, de 13 de novembro de 1991, no que couber.
 

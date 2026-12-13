@@ -33,7 +33,7 @@ I - 22.000 - Secretari a cle Estado da Educação e Cu llUra;
 
 II - 22.204 ·, Uni ve rsiclade I': stadua l da Pamib ~l ; II I - 13 - Culll11'a; IV 39 1 Patrimôni o H istó l'i co, Ártísli co e i\ rlJ u.:o lógico;
 
-V - 5083 - Edi fi cações Pú blieas; V I - 230 1 - ExecuçJo de Obras Públicas; V II - 4 - Despesa de Capita l; V III - 4 - ln ves timcntos;
+V - 5083 - Edificações Pú blieas; V I - 230 1 - ExecuçJo de Obras Públicas; V II - 4 - Despesa de Capita l; V III - 4 - ln ves timcntos;
 
 IX - 90 - Ap li cac,:ões Di l'ctas,
 

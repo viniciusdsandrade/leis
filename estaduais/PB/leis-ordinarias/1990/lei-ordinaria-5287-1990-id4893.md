@@ -21,7 +21,7 @@ Dispõe sobre a remunera ção do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-C
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O nível de vencime nto das categor ias funci~ nais do Grupo Ocupaci onal Outros Serviços Técnico s-Cientí ficos STC- 1900-, do Plano de classifi cação de Cargos e Funções do Serviço Ci- vil da Adminis tração Direta do Poder Executiv o, passa a ter, a par- tir de 19~de junho de 1990, os valores constan tes dos anexos I e II, a esta lei.
+**Art. 19** - O nível de vencime nto das categor ias funci~ nais do Grupo Ocupaci onal Outros Serviços Técnico s-Cientí ficos STC- 1900-, do Plano de classificação de Cargos e Funções do Serviço Ci- vil da Adminis tração Direta do Poder Executiv o, passa a ter, a par- tir de 19~de junho de 1990, os valores constan tes dos anexos I e II, a esta lei.
 
 **Art. 29** - V E T A D O
 

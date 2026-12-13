@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 23991 - PLO 28
 fonte: "https://sapl.campinas.sp.leg.br/norma/31630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1968/31630/31630_texto_integral.pdf"
 sha256_fonte: "481e6dffa93d68c36c728069e0fd0aac45427f9cd6aad29f298257d31078f180"
-sha256_texto: "197dc409396f95c7e09bbfa6b630027566a801889631962cb0e42ef992ac8ca3"
+sha256_texto: "39081522c46038d9f22b17a83b6a03504c8309a3dfe38640f4f6bbfc7c672632"
 baixado_em: "2026-10-30"
 ---
 
@@ -83,7 +83,7 @@ laudra Câmara Municipal de Campinas
 
 =11se 4=
 
-**§ 22** - Publicada a lista de classificação, o funcionário que se julgar prejudicado poderá recorrer para o Prefeito, dentro do prazo de 10 (dez) dias. Artigo 21 - A decretação de promoção ou de acesso depende- rá sempre da existência de cargo vago, observando-se o disposto no artigo Il desta lei, e obedecerá, rigorosamente, à ordem de classifi cação nas provas e no boletim de merecimento de que trata o artigo 19-
+**§ 22** - Publicada a lista de classificação, o funcionário que se julgar prejudicado poderá recorrer para o Prefeito, dentro do prazo de 10 (dez) dias. Artigo 21 - A decretação de promoção ou de acesso depende- rá sempre da existência de cargo vago, observando-se o disposto no artigo Il desta lei, e obedecerá, rigorosamente, à ordem de classificação nas provas e no boletim de merecimento de que trata o artigo 19-
 
 **§ 1º** - Vagando cargo passível de provimento por promoção ou acesso, o Prefeito, dentro do prazo de 30 (trinta) dias, efetua- rá a promoção ou acesso, caso exista funcionário classificado.
 

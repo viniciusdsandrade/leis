@@ -55,9 +55,9 @@ V - instituição de apoio: instituições criadas sob o amparo da Lei no 8.958,
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da República.
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:52, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:52, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015622361 e o código CRC 35F550A3.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015622361 e o código CRC 35F550A3.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.514530/2020-42 SEI nº 0015622361
 

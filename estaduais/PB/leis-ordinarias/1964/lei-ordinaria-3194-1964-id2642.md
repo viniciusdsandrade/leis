@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Ficam criados, no Quadro Permanente do Es tado 120 (cento e vinte) cargos de Encarregado de Pôsto Agrícola isolados, de provimento efetivo, e classificados no nível F-8, com lotação dos seus ocupantes fixada no Departamento da Produção ... (VETADO). Parágrafo Unico - No provimento dos cargos ora cria dos, terão preferência, a critério da Administração, os atuais En carregados que, em regime precário de "Pessoal para Obras", Já ve nham exercendo satisfatòriamente as referidas funções, dentro das normas estabelecidas pelos Decretos nºs. 3.247, de 29 de Maio de 1963 e 3.308, de 18 de agôsto de 1963.
 
-**Art. 20** - Para atender ao cumprimento desta Lei, fi ca o Poder Executivo autorizado a abrir crédito especial até o limite de @ 21.450.000,00 (vinte e um milhões, quatrocentos e cin quenta mil cruzeiros).
+**Art. 20** - Para atender ao cumprimento desta Lei, fica o Poder Executivo autorizado a abrir crédito especial até o limite de @ 21.450.000,00 (vinte e um milhões, quatrocentos e cin quenta mil cruzeiros).
 
 **Art. 30** - Fica criado no Serviço Central de Adminis
 

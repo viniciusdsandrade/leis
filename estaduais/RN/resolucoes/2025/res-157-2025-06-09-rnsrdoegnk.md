@@ -19,13 +19,13 @@ ASSEMBLEIA LEGISLATIVA
 
 RESOLUÇÃO Nº 156, de 09 de junho de 2025.
 
-Concede o Título Honoríﬁco de Cidadão Norte-rio- grandense ao Senhor Gustavo Reis Ferreira.
+Concede o Título Honorífico de Cidadão Norte-rio- grandense ao Senhor Gustavo Reis Ferreira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO GRANDE DO NORTE, no uso das atribuições que lhe são conferidas pelo artigo 35, inciso XX, da Constituição do Estado do Rio Grande do Norte e artigo 36, § 6º, inciso XII, do Regimento Interno (Resolução nº 31, de 05 de fevereiro de 2021),
 
 FAÇO SABER que o PODER LEGISLATIVO decreta e EU PROMULGO a seguinte Resolução:
 
-**Art. 1º** Fica concedido o Título Honoríﬁco de Cidadão Norte-rio-grandense ao Senhor Gustavo Reis Ferreira.
+**Art. 1º** Fica concedido o Título Honorífico de Cidadão Norte-rio-grandense ao Senhor Gustavo Reis Ferreira.
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -45,7 +45,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO GRANDE DO NORTE, no uso 
 
 FAÇO SABER que o PODER LEGISLATIVO decreta e EU PROMULGO a seguinte Resolução:
 
-**Art. 1º** Fica concedido o Título Honoríﬁco de Cidadão Norte-rio-grandense ao Senhor Marcos Délli Ribeiro Rodrigues.
+**Art. 1º** Fica concedido o Título Honorífico de Cidadão Norte-rio-grandense ao Senhor Marcos Délli Ribeiro Rodrigues.
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

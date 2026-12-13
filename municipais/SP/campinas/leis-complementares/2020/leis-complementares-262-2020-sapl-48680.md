@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48680"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48680/48680_texto_integral.pdf"
 sha256_fonte: "db3ffaa4d7c06453c9911c8643ee1aecd67350313dee66dbefd02ef169fde3fc"
-sha256_texto: "62dcd3b6e0611cb597458667d4d9bbc7a26b1af1fc7ead6cedea66b6a2e9cb47"
+sha256_texto: "0eaa7f20bcfe913a9b969357402036c3510aac73d6e95f3508ac83c0a60480d2"
 baixado_em: "2026-10-21"
 ---
 
@@ -53,7 +53,7 @@ II - a fiscalização das obras e do cumprimento da adoção.
 
 **§ 2º** A proposta aprovada será publicada no Diário Oficial do Município de Campinas pelo Departamento de Parques e Jardins da Secretaria Municipal de Serviços Públicos, a fim de dar conhecimento a todos que possam ter interesse na adoção da área pública.
 
-**§ 3º** Quando a adoção de uma praça for motivada pelo Poder Público ou quando houver mais de um interessado na área, o Departamento de Parques e Jardins procederá ao processo licitatório adequado para defi nir o adotante, de acordo com regras estabelecidas em edital.
+**§ 3º** Quando a adoção de uma praça for motivada pelo Poder Público ou quando houver mais de um interessado na área, o Departamento de Parques e Jardins procederá ao processo licitatório adequado para definir o adotante, de acordo com regras estabelecidas em edital.
 
 **Art. 6º** Caberá ao adotante a responsabilidade pela preservação e manutenção da área e de seus equipamentos, custeados com recursos próprios e em conformidade com o projeto aprovado e demais cláusulas previstas no Termo de Adoção.
 

@@ -205,7 +205,7 @@ VII - o pagamento de qualquer despesa de exercícios anteriores somente poderá 
 
 **Art. 10** Fica o Poder Executivo autorizado a estabelecer normas complementares pertinentes à execução orçamentária e, no que couber, adequá-la às disposições da Constituição Estadual, compreen dendo também a programação financeira de desembolso para o exercício de 2003.
 
-**Art. 11** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração, no prazo de vinte dias da publicação da Lei Orçamentária, divulgará os quadros de detalhamento da despesa, especifi cando para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos com os valores fixados na forma do disposto no artigo 2o desta Lei.
+**Art. 11** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração, no prazo de vinte dias da publicação da Lei Orçamentária, divulgará os quadros de detalhamento da despesa, especificando para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos com os valores fixados na forma do disposto no artigo 2o desta Lei.
 
 **Parágrafo único.** Os quadros de detalhamento da despesa, referentes aos Poderes Legislativo e Judiciário e ao Ministério Público, serão elaborados na forma definida no capul deste artigo, e aprovados por atos do Presidente da Assembléia Legislativa, do Tribunal de Contas, do Tribunal de Justiça e do Ministério Público.
 

@@ -29,7 +29,7 @@ Tenho a satisfação de dirigir-me as Vossas Senhorias para informá-lo(as) de q
 
 Decreto Legislativo nº 697, de 27 de dezembro de 2022, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito informarem a esta Assembleia Legislativa, a data que desejarem receberem aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito informarem a esta Assembleia Legislativa, a data que desejarem receberem aquela homenagem.
 
 Atenciosamente
 

@@ -27,7 +27,7 @@ PUBLICADO NO D. OFICIAL | DESTA DATA Em 22 / geat / 1012
 
 GOVERNO DO ESTADO DA PARAÍBA
 
-I - os recursos em dinheiro serão transferidos a credito de con ta específica a ser mantida em estabelecimento bancario ofi cial do Estado ou da União.
+I - os recursos em dinheiro serão transferidos a credito de con ta específica a ser mantida em estabelecimento bancario oficial do Estado ou da União.
 
 II - Os valores em dinheiro e títulos serao movimentados com duas assinaturas de pessoas credenciadas para tal fim junto Secretaria das Finanças sempre em conjunto.
 

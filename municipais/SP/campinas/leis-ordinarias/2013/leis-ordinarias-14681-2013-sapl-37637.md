@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37637"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37637/37637_texto_integral.pdf"
 sha256_fonte: "d6cdfdc4267a39832ce3520c0702cdc64621120fa39c0d048c2be23afd17349a"
-sha256_texto: "9ec260501102fdd2bb43940d6e7684302d0e76998cb70eaabc74217172ac6bfc"
+sha256_texto: "0b6c293cc34a62f3d467d92458d9f59e60acfaed87b72e98b1dcf4031e59fadb"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,11 +27,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Fica o Chefe do Poder Executivo Municipal autorizado a celebrar Termos de Convênios e respectivos aditamentos com o Estado de São Paulo, por meio da Secretaria de Desenvolvimento Social.
 
-Art. 2º- Para o cumprimento do disposto no art. 1º desta Lei ﬁca o Poder Executivo autorizado:
+Art. 2º- Para o cumprimento do disposto no art. 1º desta Lei fica o Poder Executivo autorizado:
 
 I - a executar os Programas ligados à Secretaria de Desenvolvimento Social;
 
-II - a receber repasses ﬁnanceiros e/ou cessão de uso de bens patrimoniais e outros;
+II - a receber repasses financeiros e/ou cessão de uso de bens patrimoniais e outros;
 
 III - a abrir crédito suplementar especial ao orçamento nos valores liberados pelos ajustes, até os limites previstos na Lei Orçamentária.
 

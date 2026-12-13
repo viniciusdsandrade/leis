@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48420"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48420/48420_texto_integral.pdf"
 sha256_fonte: "84235f05e0e2357789b28b8ce3f37ba6c7760357657fe20385a01fda32eac32a"
-sha256_texto: "62580340c0fc6653e65beba02ac7c0e7f0361f9120abb3395e755c2ee8b3a34e"
+sha256_texto: "1212dbb0c08c955ca74812b580111deab9f5f5e692a8c5e31f0e2563bfab88de"
 baixado_em: "2026-10-21"
 ---
 
@@ -87,7 +87,7 @@ XII - exercer outras funções que lhe forem conferidas por lei.
 
 **§ 1º** O enunciado da súmula deve ser publicado na imprensa oficial.
 
-**§ 2º** No início de cada ano, a Procuradoria-Geral do Município consolidará e publicará na imprensa ofi cial os enunciados existentes e em vigor.
+**§ 2º** No início de cada ano, a Procuradoria-Geral do Município consolidará e publicará na imprensa oficial os enunciados existentes e em vigor.
 
 **§ 3º** A revisão das súmulas será realizada:
 
@@ -217,7 +217,7 @@ III - realizar e presidir, mensalmente, reunião de trabalho com todos os procur
 
 IV - encaminhar os controles de frequência dos procuradores e servidores sob sua chefia ao secretário municipal de Justiça para serem remetidos à secretária de Recursos Humanos;
 
-V - resolver os conflitos internos dentro de sua esfera de competência e, se a solução não lhe competir, levar o caso à Corregedoria-Geral do Município ou ao procurador-geral do Município e fi nalmente ao secretário municipal de Justiça, conforme o caso;
+V - resolver os conflitos internos dentro de sua esfera de competência e, se a solução não lhe competir, levar o caso à Corregedoria-Geral do Município ou ao procurador-geral do Município e finalmente ao secretário municipal de Justiça, conforme o caso;
 
 VI - participar, inclusive quando solicitado pelo secretário municipal de Justiça, de reuniões externas sobre assuntos relacionados à procuradoria com outros órgãos da Administração direta ou indireta, órgãos de controle externo ou quaisquer outras entidades interessadas;
 
@@ -449,7 +449,7 @@ IX - proceder à distribuição especial de trabalhos, quando conveniente e nece
 
 X - autorizar a inclusão de cobrança no rol de cobranças inviáveis, mediante pronunciamento fundamentado, quando o prosseguimento das diligências se afigure antieconômico, nos termos do § 3º do art. 14 da Lei Complementar Federal nº 101, de 4 de maio de 2000, e da legislação aplicável.
 
-**§ 1º** Os créditos tributários e não tributários devem ser disponibilizados, para fi ns do disposto no inciso V, em até 180 (cento e oitenta) dias contados de sua constituição definitiva, salvo aqueles sujeitos à inscrição coletiva, que se dá de forma agrupada, nos primeiros 60 (sessenta) dias do exercício seguinte ao do lançamento.
+**§ 1º** Os créditos tributários e não tributários devem ser disponibilizados, para fins do disposto no inciso V, em até 180 (cento e oitenta) dias contados de sua constituição definitiva, salvo aqueles sujeitos à inscrição coletiva, que se dá de forma agrupada, nos primeiros 60 (sessenta) dias do exercício seguinte ao do lançamento.
 
 **§ 2º** A anuência de que trata o inciso VI se dará por meio da assinatura digitalizada no Termo de Parcelamento, acompanhada de seu nome, cargo e matrícula.
 

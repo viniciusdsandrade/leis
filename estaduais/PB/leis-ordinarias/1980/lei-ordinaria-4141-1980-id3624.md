@@ -27,7 +27,7 @@ Parágrafo Único - Os recursos oriundos da operação de crédito, a que se ref
 
 **Art. 2º** - Para tornar possível a celebração do instrumento neces- sãrio à referida operação de crédito e garantia do financiamento, fica o Poder Exe- cutivo autorizado a adotar as providências cabíveis para a vinculação de receitas pró prias ou de transferências correntes e de capital, até o montante do principal, aces- sórios e encargos decorrentes da citada operação, bem como, sendo exigível, oferecer garantia ou contra-garantia, até o limite para saldar os compromissos assumidos, me- diante fiança ou aval do Governo do Estado da Paraíba.
 
-**Art. 3º** - A Administração Estadual consignarã, nos Orçamentos dos exercícios subsequentes da Secretaria dos Transportes e Obras - Gabinete do Secreta- rio, órgão responsável pelo Planejamento e Controle das dotações necessárias à cober tura das amortizações das prestações referentes ao principal e demais encargos do fi nanciamento.
+**Art. 3º** - A Administração Estadual consignarã, nos Orçamentos dos exercícios subsequentes da Secretaria dos Transportes e Obras - Gabinete do Secreta- rio, órgão responsável pelo Planejamento e Controle das dotações necessárias à cober tura das amortizações das prestações referentes ao principal e demais encargos do financiamento.
 
 ADO NO D. OF DESTA DATA • 28
 

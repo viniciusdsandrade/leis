@@ -29,7 +29,7 @@ Ar!'. 1° Fica absorvida pelo vencimen to básico dos cargos efetivos que integr
 
 § 1" Fica extin ta, em conseqüênc ia ela abso rção, a grati li cação ele que trata o capul des te art igo,
 
-§ 2" O vencim ento ini cial dos ca rgos efeti vos do Quadro de Servidores A uxiIiares do \'VI inistério Públ ico, em race da abso rção ele que Vata esta Ici , fi ca fi x8do co nforme o anexo I.
+§ 2" O vencim ento ini cial dos ca rgos efeti vos do Quadro de Servidores A uxiIiares do \'VI inistério Públ ico, em race da abso rção ele que Vata esta Ici , fica fi x8do co nforme o anexo I.
 
 Art, 2" Ficam criados, no Quadro de Serv ido res Aux ili ares elo Mini stério Públi co elo Estado ela Paraíba, os seguintcs cargos:
 
@@ -37,7 +37,7 @@ J - Ca rgos ele prov im ento efeti vo:
 
 a) 08 (o ito) célI'gos de Técnico de Promotori a, Símbolo \'VIP-SAAF-IOI ',
 
-b) 06 (seis) ca rgos de Ofi cial de Promotoria I, Sí mbolo \'VI P- SAAF- I 04~
+b) 06 (seis) ca rgos de Oficial de Promotoria I, Sí mbolo \'VI P- SAAF- I 04~
 
 ESTADO DA PARAíBA
 
@@ -61,7 +61,7 @@ anexos I e 11.
 
 A rt. 3" Fica ex tint o o ca rgo de C hefe de Depa rt a mcnto de In formática.
 
-Art. 4" Fica criada a gra tifi cação de ati v idade especial mini sterial, q ue pode rá se r conced ida pelo Proc urador-Ge ra l de Justiça, e m va lor nomin a l, o uvida a Co mi ssão Permane nte ele P essoa l (CO P EPE), nos seguintes limites:
+Art. 4" Fica criada a gra tificação de ati v idade especial mini sterial, q ue pode rá se r conced ida pelo Proc urador-Ge ra l de Justiça, e m va lor nomin a l, o uvida a Co mi ssão Permane nte ele P essoa l (CO P EPE), nos seguintes limites:
 
 I - para os se rvidores do M ini stério Público, até do is inteiros do venc imento bás ico inic ia l do cargo a qu e pertencer, quando dese mpen hare m s uas atribu ições em regime de tempo integra l c dedicação exclus iva; 11 - para os se rvido res proceden tes de o utros ó rgãos, até elois inteiros do venc iment o básico i ~a l do ca rgo elo Q uadro ele
 
@@ -85,4 +85,4 @@ ANEXO I CA RG OS EFET IVOS
 
 MINISTÉRIO PÚBLICO Quadl'O de SCI'viços Auxiliares Ca rgos dc PI'ovimcnto E fctivo G 1"11 po Ocupacional: SC I'viços Ali xilia rcs Administnltivos c Funcionais Símbolo: MP-SAAF-IOO
 
-VEN CI MENTO CA RGO SÍMllOLO QUANTIDADE INICI A L (R$) Técnico de Promotoria MP-SAA 10- 10 I 108 2.400,00 Auxi li ar Técnico de Promotoria MP·SAAF-102 I 1,.-\_\_ /\_\_\_:1-'.-9"'2",0:-':,0':-'0:----1 O/i ci,,/ de /' r<J llll ,I,"'ia " M /'-::;/\/\ /,'· /I U 7~ 1.840,00 Ofic ial de Promotoria I MP-SAA 1'-104 46 1.720,00 Ofic ial de Di ligên cia 11 ~ MP-SAAF- 105 04 1.560.00 Ofi cial de Diligência I M IJ-S/\A F-I Dó 09 1.520.00 /\ge nte de I'rol11 otoria MP-SA/\ F· I 07 31 1.440 .00 TOTAL DE CA RGOS: 287
+VEN CI MENTO CA RGO SÍMllOLO QUANTIDADE INICI A L (R$) Técnico de Promotoria MP-SAA 10- 10 I 108 2.400,00 Auxi li ar Técnico de Promotoria MP·SAAF-102 I 1,.-\_\_ /\_\_\_:1-'.-9"'2",0:-':,0':-'0:----1 O/i ci,,/ de /' r<J llll ,I,"'ia " M /'-::;/\/\ /,'· /I U 7~ 1.840,00 Ofic ial de Promotoria I MP-SAA 1'-104 46 1.720,00 Ofic ial de Di ligên cia 11 ~ MP-SAAF- 105 04 1.560.00 Oficial de Diligência I M IJ-S/\A F-I Dó 09 1.520.00 /\ge nte de I'rol11 otoria MP-SA/\ F· I 07 31 1.440 .00 TOTAL DE CA RGOS: 287

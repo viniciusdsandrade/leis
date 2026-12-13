@@ -33,9 +33,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2018, 131º da República.
 
-DANIEL PEREIRA Governador Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+DANIEL PEREIRA Governador Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4138604 e o código CRC 0B3FDD9C.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4138604 e o código CRC 0B3FDD9C.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.466464/2018-72 SEI nº 4138604
 

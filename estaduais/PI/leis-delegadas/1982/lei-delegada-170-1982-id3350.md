@@ -627,7 +627,7 @@ DE JUSTIÇA 52.309,60 68.149,2îŚ SUB-SECRETÁRIOS DA CORREGEDORIA DA JUSTIÇA
 
 to) sobre o vencimento padrão da classe.
 
-**Art. 5º** - Para todos os efeitos legais, as Serventias oficializadas, no in terior do Estado, passam a ter a denominação comum de Escrivão Judicial, com a seguinte classifi cação:
+**Art. 5º** - Para todos os efeitos legais, as Serventias oficializadas, no in terior do Estado, passam a ter a denominação comum de Escrivão Judicial, com a seguinte classificação:
 
 a) Escrivão Judicial de 5ª Categoria, PJ-20, correspondente aos Termos Judi ciários;
 
@@ -651,7 +651,7 @@ e) Escrivão Judicial de 1ª Categoria, PJ-40, correspondente às Comarcas de a 
 
 to) sobre o vencimento padrão da classe.
 
-**Art. 5°** - Para todos os efeitos legais, as Serventias oficializadas, no in terior do Estado, passam a ter a denominação comum de Escrivão Judicial, com a seguinte classifi cação:
+**Art. 5°** - Para todos os efeitos legais, as Serventias oficializadas, no in terior do Estado, passam a ter a denominação comum de Escrivão Judicial, com a seguinte classificação:
 
 a) Escrivão Judicial de 5. Categoria, PJ-20, correspondente aos Termos Judi ciarios;
 

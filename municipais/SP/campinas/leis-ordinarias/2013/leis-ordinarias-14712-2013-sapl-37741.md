@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37741"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37741/37741_texto_integral.pdf"
 sha256_fonte: "d5e4a5e86192e56690c18c17d2f373346545d700f63b5e7b06d0ea44a0a84760"
-sha256_texto: "0a760d86bac925bcbcae82db4a77db4bfba975f8239fd1796399d3bb7eed26b9"
+sha256_texto: "36242ca4638457d4ff8a0a719f007f104c28a8cb84acbd5753ba15b5a7e46801"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ Art. 1º- Acrescenta mais um artigo na Lei n. 14.011, de 12 de janeiro de 2011, 
 
 **Art. 4º** A - Fica proibida a realização de shows pirotécnicos em bares, boates, casas de espetáculos e ambientes fechados no município.
 
-**Parágrafo único** - Os estabelecimentos destinados à realização de eventos dessa natureza deverão fazer constar expressamente nos contratos com os produtores culturais cláusula específi ca contendo essa proibição.”
+**Parágrafo único** - Os estabelecimentos destinados à realização de eventos dessa natureza deverão fazer constar expressamente nos contratos com os produtores culturais cláusula específica contendo essa proibição.”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

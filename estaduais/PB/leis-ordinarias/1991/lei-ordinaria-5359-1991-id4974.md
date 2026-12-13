@@ -91,7 +91,7 @@ I - a represe ntação de 7 (sete) membro s e 7 (sete) suplen tes designa dos po
 
 II - a represe ntação de 7 (sete) membro s e seus respec tivos suplen tes, eleito s por entidad es da socie- dade civil e movime ntos popula res cadastr ados no Consel ho, que tenham por finalid ade estatu tária o atendim ento, promo- çao e defesa da crianç a e do adoles cente, cabend o a OAB a in dicação de um desses repres entant es e seu respec tivo suplen - te;
 
-III - os atos de nomeaç ão dos repres entant es do Conselh o editado s pelo Govern ador e publica dos no Diário Ofi cial do Estado , até 5 (cinco) dias após sua assina tura;
+III - os atos de nomeaç ão dos repres entant es do Conselh o editado s pelo Govern ador e publica dos no Diário Oficial do Estado , até 5 (cinco) dias após sua assina tura;
 
 -4-
 

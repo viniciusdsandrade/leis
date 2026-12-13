@@ -29,17 +29,17 @@ Faço saher que o Poder Legislati vo decreta e eu sa nciono a seguinte Lei :
 
 **§ 1°** A prática de tatuagem cons iste na rea lização técni ca de caráte r estéti co, com o objetivo de pig menta r a pele com a int rodução intradérmi ca de suhstâncias corantes, por meio de agulhas ou simila res.
 
-**§ 2°** A práti ca de apli cação de pie rcing consiste no e mprego de técnicas próprias com o obje ti vo de fi xar ado rnos, ta is como hrincos, argolas, ai tinetcs e asse melhados, no corpo human o.
+**§ 2°** A práti ca de apli cação de pie rcing consiste no e mprego de técnicas próprias com o obje ti vo de fixar ado rnos, ta is como hrincos, argolas, ai tinetcs e asse melhados, no corpo human o.
 
 **§ 3°** Gabinete de tatuagem é o local onde se desenvo lve a prática de tatuagem ou de apli cação de piercing.
 
-**Art. 2º** Os gabinetes de tatuagem profi ssionais li berais, ou qualquer pessoa que aplique tatuagem permanente e m outrem, ou a colocação de pie rcing e adornos, tais como brincos, argolas, alfinetes e outros, que perfurem o co rpo humano, ainda que a título não oneroso, fi ca m obrigados a observar as condições de funcionamento fixadas nesta Lei.
+**Art. 2º** Os gabinetes de tatuagem profissionais li berais, ou qualquer pessoa que aplique tatuagem permanente e m outrem, ou a colocação de pie rcing e adornos, tais como brincos, argolas, alfinetes e outros, que perfurem o co rpo humano, ainda que a título não oneroso, fica m obrigados a observar as condições de funcionamento fixadas nesta Lei.
 
 Art 3º Os gabinetes de tatuagem e de ap li cação de pierc ing sedi ados no Estado da Paraíba, somente pode rão funcionar quando devidamente autorizados pelo órgão sanitário competente da Secretaria Estadual de Saúde que, depoi s <l c atendidas todas as exigências prev istas nesta l ,ci, ex pedirá o Alvará de Autorização Sanitári a.
 
 **Art. 4°** Os estabelecimen tos de que trata esta Lei deverão ter:
 
-1 - i<lcn ti fi cação clara e precisa do estabel ecime nto, de forma que a sua fina lidade seja facil mente compreend ida pelo público;
+1 - i<lcn ti ficação clara e precisa do estabel ecime nto, de forma que a sua fina lidade seja facil mente compreend ida pelo público;
 
 li - o seu horário de funcionamen to afixado e m local apropriado e visível ao públi co, bem como o nome do responsável pela execução dos procedime ntos; li 1 - te r livro próprio, auten ti cado na Vigilância Sanitária, contend o:
 
@@ -59,7 +59,7 @@ b) no caso da prática de tatuagem, inclui-se a anotação de reação a lérgic
 
 d) data da ocorrência do acidente.
 
-**Art. 5°** Os responsáveis pelos estabeleci men tos de que trata esta Lei devem fi xar cartazes informando a todos os clientes sobre os riscos decorrentes da execução dos procedimentos, bem como sobre o Livro de Registro de Acidentes em caso de ocorrência de eventuais complicações.
+**Art. 5°** Os responsáveis pelos estabeleci men tos de que trata esta Lei devem fixar cartazes informando a todos os clientes sobre os riscos decorrentes da execução dos procedimentos, bem como sobre o Livro de Registro de Acidentes em caso de ocorrência de eventuais complicações.
 
 **Parágrafo único** - todos os clientes deverão ser informados, antes da execução dos procedime ntos, sobre as dificu ldades técnico científicas que podem envolver a poste rior remoção de tatuagem.
 
@@ -89,7 +89,7 @@ IV - Após a limpeza da pele descrita no inciso anterior, proceder à anti-scpsi
 
 **§ 1º** As agu lhas, lâminas ou disposi ti vos destinados a remover pelos, empregados na prática de tatuagem , deverão ser descartáveis e de uso único.
 
-§ 2" Antes de serem introduzidos e fi xados no corpo humano, os adornos deverão ser submetidos a processos de esterili zação.
+§ 2" Antes de serem introduzidos e fixados no corpo humano, os adornos deverão ser submetidos a processos de esterili zação.
 
 **Art. 10** Somente poderão ser empregadas, para a execução de procedimentos increntes à prática de tatuagem, tintas atóxicas fabricadas espcci licamcntc para tal finalidade.
 

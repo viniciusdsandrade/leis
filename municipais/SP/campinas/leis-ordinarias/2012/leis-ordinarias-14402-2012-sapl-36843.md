@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36843"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36843/36843_texto_integral.pdf"
 sha256_fonte: "1493e64f1a171d51566accc837d5ad82b2d6872ed9ff7c82a77b7e0166a592a3"
-sha256_texto: "e6a8a55421d17629b3c58b2de6feb0c1aa322b8f9b578a6ee16f32d8738a4288"
+sha256_texto: "04bbd32629f05c021690ae03d4bcf0c7ab6876b7bad29cafc79a2fd9baac3778"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** Fica autorizada a doação da área descrita no art. 1º desta Lei à Fazenda Pública do Estado de São Paulo, para a construção de uma unidade escolar da Secretaria de Educação do Estado.
 
-**Art. 3º** A donatária ﬁca obrigada a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei, no prazo de 5 (cinco) anos, contados de sua publicação.
+**Art. 3º** A donatária fica obrigada a dar à área objeto desta doação a destinação prevista no art. 2º desta Lei, no prazo de 5 (cinco) anos, contados de sua publicação.
 
-**§ 1º** Na hipótese da donatária não atender às condições deste artigo, ﬁndo o prazo estipulado ou se desvirtuada a ﬁnalidade da doação, a área reverterá ao patrimônio municipal sem ônus para a Municipalidade.
+**§ 1º** Na hipótese da donatária não atender às condições deste artigo, findo o prazo estipulado ou se desvirtuada a finalidade da doação, a área reverterá ao patrimônio municipal sem ônus para a Municipalidade.
 
 **§ 2º** Em caso de reversão, as benfeitorias eventualmente introduzidas no imóvel passarão a integrar o patrimônio Municipal, independentemente de qualquer indenização.
 

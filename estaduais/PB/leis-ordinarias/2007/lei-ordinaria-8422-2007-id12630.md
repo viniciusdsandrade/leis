@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1· Os teatros, salas de cinema, cultura e casas de espetáculos e shows artísticos, estabelecidos no Estado da Paraíba, deverão destinar, no mínimo, 05% (cinco por cento) de seus lugares para uso exclusivo de pessoas com defi ciência fisico-motora.
+Art. 1· Os teatros, salas de cinema, cultura e casas de espetáculos e shows artísticos, estabelecidos no Estado da Paraíba, deverão destinar, no mínimo, 05% (cinco por cento) de seus lugares para uso exclusivo de pessoas com deficiência fisico-motora.
 
 **§ 1°** Os assentos deverão estar situados em local de fácil acesso e localização, a fim de permitir uma melhor acomodação e boa visibilidade dos espetáculos aos usuários com deficiência físico-motora.
 

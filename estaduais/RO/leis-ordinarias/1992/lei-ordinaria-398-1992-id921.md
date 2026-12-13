@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa d
 
 **Art. 2º** - Para o pagamento de presta ções do principal e de seus acessórios, e de contribuições normais, fica o Poder Executivo autorizado a utilizar, vincular e permitir a retenção de parcelas do Fundo de Participação dos Estados-FPE.
 
-**Art. 39** - O Poder Executivo consigna rá nos orçamentos anual e plurianual do Estado, dotações específi cas para o pagamento de contribuições normais e para a amortização do principal e acessórios resultantes do cumprimento desta Lei.
+**Art. 39** - O Poder Executivo consigna rá nos orçamentos anual e plurianual do Estado, dotações específicas para o pagamento de contribuições normais e para a amortização do principal e acessórios resultantes do cumprimento desta Lei.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação. ft. 50 - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1040 da República. donia, em 30 de abril OSWALDO PIANA FILHO Governador
 

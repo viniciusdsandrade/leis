@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.237, de 21 de setembro de 2010
 
-Ce rtifi co,par. os duvidDS iin:;, <lire es ro
+Ce rtifico,par. os duvidDS iin:;, <lire es ro
 
 LEI fOI publicada rm D O'" / (29 J,)!..~!.C NeSI",o,-,.-2.2J4::;f \_ ViOl ,' ."V\, 0' ~ ' . . 0 \ ---- ..J~ r Ger~ncla ExoclJtiva de Registro dci Air.;s~~-· LO.gl slação da COSLl ClvH do Governador
 

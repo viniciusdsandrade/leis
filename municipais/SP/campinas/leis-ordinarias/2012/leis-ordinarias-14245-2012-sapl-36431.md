@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36431"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36431/36431_texto_integral.pdf"
 sha256_fonte: "fa60799472c3671139d80e5e6a540402bbac813e37cd6f9587699592ee3ced01"
-sha256_texto: "21f4be22ced64cb23fa827778a132358190998ffc57491638db79524a1d2412d"
+sha256_texto: "6128f117e8b6bafdfbc63ea0c997021d6209089ee3533895c5f7a35cec54bbf7"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica incluído instituído o “Dia Municipal da Paz e da Conciliação” no Município de Campinas, a ser comemorado anualmente do dia 22 de julho de cada ano.
 
-Art 2º - O “Dia Municipal da Paz e da Conciliação” deve ser incluído no Calendário Oﬁcial da Cidade de Campinas.
+Art 2º - O “Dia Municipal da Paz e da Conciliação” deve ser incluído no Calendário Oficial da Cidade de Campinas.
 
 **Art. 3º** - As despesas decorrentes da execução desta Lei correrão por conta de dotações próprias do orçamento vigente, suplementadas se necessário.
 

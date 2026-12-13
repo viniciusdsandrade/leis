@@ -250,7 +250,7 @@ k) realizar os testes e a homologação de cada modalidade de transferência a s
 
 3.9. Da publicidade. A publicidade decorrente dos atos, programas, obras, serviços e campanhas, procedentes deste Acordo de Adesão deverá possuir carácter educativo, informativo, ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos, nos termos do art. 37, §1º, da Constituição Federal.
 
-3.10. Da Conciliação e do Foro. Os partícipes solicitarão a resolução de eventuais conﬂitos à Câmara de Mediação e de Conciliação da Administração Pública Federal da Advocacia-Geral da União. Não logrando êxito, elegem a Justiça Federal da Seção Judiciária do Distrito Federal como foro competente para dirimir as questões decorrentes deste Acordo de Adesão.
+3.10. Da Conciliação e do Foro. Os partícipes solicitarão a resolução de eventuais conflitos à Câmara de Mediação e de Conciliação da Administração Pública Federal da Advocacia-Geral da União. Não logrando êxito, elegem a Justiça Federal da Seção Judiciária do Distrito Federal como foro competente para dirimir as questões decorrentes deste Acordo de Adesão.
 
 Local/UF, data da assinatura.
 

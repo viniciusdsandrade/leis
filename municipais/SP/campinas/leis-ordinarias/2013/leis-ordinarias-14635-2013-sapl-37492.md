@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37492"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37492/37492_texto_integral.pdf"
 sha256_fonte: "0b025739e958d550d78e7f37ded804bc8713b501e649afbc9f535b280d9f8297"
-sha256_texto: "d06c60ea1ccb6715c6d14ee1cec10c52b57588b929d01c56dedc275f2e74f1b4"
+sha256_texto: "0bb9d3ce823d2705069cc5300c46bfb82a3ec2d4d473eaa0411e3f0c79a34a0c"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ Art. 3º- A aquisição da área obriga o pagamento do preço mínimo apurado no
 
 Art. 4º- O produto da venda das áreas objeto da presente Lei será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal n. 4.851, de 15 de dezembro de 1978.
 
-Art. 5º- As despesas decorrentes da venda autorizada por esta Lei ﬁcarão a cargo do comprador.
+Art. 5º- As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do comprador.
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 

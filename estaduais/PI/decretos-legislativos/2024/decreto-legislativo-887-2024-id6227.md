@@ -45,7 +45,7 @@ Senhor Marcelo Munes Nolleto,
 
 Ao cumprimentá-lo, comunico a Vossa Excelência que acolhendo proposição do Deputado Evaldo Gomes, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder a nobre Secretário de Governo, em reconhecimento aos relevantes serviços prestados ao Estado do Piauí, a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 887, de 18 de junho de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

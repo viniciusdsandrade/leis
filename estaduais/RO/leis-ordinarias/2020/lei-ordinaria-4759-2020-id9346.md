@@ -55,9 +55,9 @@ FUNDO ESTADUAL DE SAÚDE - FES 4.058.757,40 FORMAR, QUALIFICAR E CAPACITAR RECUR
 
 Cria Ação na Lei Orçamentária Anual - Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei n° 4.647, de 18 de novembro de 2019. 1 - AÇÃO 2096 - FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS Finalidade: Favorecer o desenvolvimento do processo de Educação Continuada no SUS, articulado às reais necessidades dos serviços de saúde. Modo de Execução: A estratégia adotada pela SESAU, para a gestão da Política de Educação Continuada contempla formação e qualificação de profissionais de nível superior a ser executada pela Coordenadoria de Recursos Humanos. Função: Saúde (10). Sub-Função: Administração Geral (122). Forma de Implementação: Direta. Esfera: Seguridade. Descrição do Produto: Profissionais qualificados para o SUS. Unidade de Medida: Porcentagem. Meta Física: Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/05/2020, às 17:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/05/2020, às 17:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011489125 e o código CRC 2AF484AD.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011489125 e o código CRC 2AF484AD.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.149647/2020-93 SEI nº 0011489125
 

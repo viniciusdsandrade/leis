@@ -509,7 +509,7 @@ a) não permitir a publicação de pro nunciamento ou expressões atentatórias 
 
 b) determinar a reprodução de informa ções e documentos não oficiais constantes do expediente; -
 
-c) determinar que as informações ofi ciais sejam publicadas por extenso ou em resumo, ou somente referidas na Ata;
+c) determinar que as informações oficiais sejam publicadas por extenso ou em resumo, ou somente referidas na Ata;
 
 d) ordenar a publicação das matérias que devam ser divulgadas. § lº - Compete, ainda, ao Presidente da Assem bléia:
 
@@ -1075,9 +1075,9 @@ I - usar, em discurso ou proposição, de expressoes atentatórias do Decoro par
 
 Art. 9D - Considera-se incurso na sanção de pe~ da temporária do exercício do mandato, por falta de Decoro Parlamentar, o Deputado que:
 
-I - reincidir nas hipóteses previstas nos parágrafos do artigo antecedente; 11 - praticar transgressão grave ou reite rada aos preceitos do Regimento Interno e do Código de Ética e Decoro Parlamentar; 111 - revelar conteúdo de debates ou delibe rações que a Assembléia ou Comissão haja resolvido e devam fi car secretos;
+I - reincidir nas hipóteses previstas nos parágrafos do artigo antecedente; 11 - praticar transgressão grave ou reite rada aos preceitos do Regimento Interno e do Código de Ética e Decoro Parlamentar; 111 - revelar conteúdo de debates ou delibe rações que a Assembléia ou Comissão haja resolvido e devam ficar secretos;
 
-IV - revelar informações e documentos ofi ciais de caráter reservado, de que tenha tido conhecimento na forma regimental;
+IV - revelar informações e documentos oficiais de caráter reservado, de que tenha tido conhecimento na forma regimental;
 
 V - faltar, sem motivo justificado, a 10 (dez) sessões ordinárias consecutivas ou a 45 (quarenta e cin co) intercaladas, dentro da sessão legislativa ordinária ou extraordinária. § lQ - Nos casosdos incisos I a IV, a penal ida de será aplicada pelo Plenário, em escrutínio secreto e por maioria simples, assegurada ao infrator a oportunidade de am pIa defesa.
 
@@ -1891,7 +1891,7 @@ Capitulo 111 DOS REQUERIMENTOS
 
 Art. 17~ - Requerimento é a proposição pela qual o Deputado ou Comissão, solicita informações ou providên cias da Assembléia, de outros Poderes, ou de órgãos públicos~ bem como, manifestação de caráter público do Legislativo.
 
-Art. 17J - Os requerimentos assim se classifi cam:
+Art. 17J - Os requerimentos assim se classificam:
 
 I - quanto a competência:
 
@@ -2145,7 +2145,7 @@ VII - para advertí-lo no cumprimento deste Regimento.
 
 Art. 19ry - Os projetos de lei, de emendas à Constituição, e de leis complementares à Constituição, terão, necessariamente, duas (2) discussões e votações, as demais proposições, apenas uma (1) única discussão e votação. § 1Q - Cada turno e constituído de discussão e votação.
 
-§ 2Q - Aprovado em primeiro turno, o projeto fi cará sobre a mesa, a fim de ser incluído na Ordem do Dia para o segundo turno, após o interstício regimental.
+§ 2Q - Aprovado em primeiro turno, o projeto ficará sobre a mesa, a fim de ser incluído na Ordem do Dia para o segundo turno, após o interstício regimental.
 
 **Art. 198** - O projeto de lei que receber, quanto ao mérito, parecer contrário de todas as Comissões que for submetido, será tido como rejeitado.
 
@@ -2185,7 +2185,7 @@ Subseção 11 Do Uso da Palavra
 
 **§ 1º** - Na discussão prévia, só poderão falar o Autor e o Relator do projeto, e mais dois Deputados, um a fa vor e outro contra.
 
-**§ 2º** - Quando a discussão da proposição se fi zer por partes, o Deputado poderá falar, na discussão de cada uma, pela metade do prazo previsto para o projeto.
+**§ 2º** - Quando a discussão da proposição se fizer por partes, o Deputado poderá falar, na discussão de cada uma, pela metade do prazo previsto para o projeto.
 
 **§ 3º** - Qualquer prazo, para uso da palavra, sal vo expressa proibição regimental poderá ser prorrogado pelo Presidente, por igual período, se não se tratar de proposição em regime de urgência, ou em segundo turno.
 
@@ -2265,7 +2265,7 @@ ASSEMBLÉIA LEGISLATIV A
 
 **Art. 214** - Só se interromperá a votação de uma proposição, por falta de "quorum".
 
-§ 1Q - Quando esgotado o período da sessão, fi cará esta, automaticamente, prorrogada pelo tempo necessário à conclusão da votação das matérias constante da Ordem do Dia.
+§ 1Q - Quando esgotado o período da sessão, ficará esta, automaticamente, prorrogada pelo tempo necessário à conclusão da votação das matérias constante da Ordem do Dia.
 
 § 2Q - Durante a votação, ocorrendo a falta de numero para deliberar, será esta interrompida, e o Presidente anunciara a matéria para ser discutida, retomando a votação, quando houver "quorum", e, se porventura algum Deputado este ja usando da palavra, cessará seu pronunciamento, que poderá dar continuidade, após a apreciação das matérias.
 
@@ -2419,13 +2419,13 @@ Art. 22B - A redação final sera elaborada de acordo com os seguintes prazos: I
 
 ASSEMBLÉIA LEGISLATIV A
 
-**§ 3º** - Quando, após a aprovação da redação fi nal, e até a expedição do Autógrafo, verificar-se inexatidão do texto, a Mesa Diretora procederá à respectiva correção, da qual dará conhecimento ao Plenário. Não havendo impugnação, considerar-se-á aceita a redação, e, em caso contrário, cabe rá decisão do Plenário.
+**§ 3º** - Quando, após a aprovação da redação final, e até a expedição do Autógrafo, verificar-se inexatidão do texto, a Mesa Diretora procederá à respectiva correção, da qual dará conhecimento ao Plenário. Não havendo impugnação, considerar-se-á aceita a redação, e, em caso contrário, cabe rá decisão do Plenário.
 
 **§ 4º** - A redação final, emendada, será sujeita a discussão, depois de redigido o parecer da Comissão de Cons tituição e Justiça e de Redação, ou da Comissão de matéria se for o caso.
 
 **§ 5º** - Somente poderão tomar parte do debate, uma vez e por cinco (5) minutos cada um, o Autor de emenda, um Deputado contra, e o Relator. § 6º - A votação da redação final terá início pelas emendas.
 
-Art. 23~ - A proposição aprovada em definitivo pela Assembléia, será encaminhada em autógrafos, à sançao, ou à promulgação, conforme o caso. § lº - Os autógrafos reproduzirão a redação fi nal aprovada pelo Plenário, ou pela Comissão de Constituição e Justiça.
+Art. 23~ - A proposição aprovada em definitivo pela Assembléia, será encaminhada em autógrafos, à sançao, ou à promulgação, conforme o caso. § lº - Os autógrafos reproduzirão a redação final aprovada pelo Plenário, ou pela Comissão de Constituição e Justiça.
 
 **§ 2º** - As resoluções da Assembléia serão promul gadas pelo Presidente, no prazo de duas (2) sessões, após o recebimento dos autógrafos; não o fazendo, caberá aos Vice- Presidentes, segundo a sua numeração ordinal, exercer essa atribuição.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , faço saber que o Poder Legislativo decreta e
 
 “Art. 100.............................................................................................................................................................................................. .............................................................................................................................................................................................................
 
-**§ 12.** As disposições de servidores do Poder Executivo poderão ser realizadas com ônus remuneratório para o órgão de origem, caso sejam efetuadas através de acordos de cooperação técnica que objetivam disposições recíprocas ﬁrmados entre os municípios piauienses e o estado do Piauí.” (NR)
+**§ 12.** As disposições de servidores do Poder Executivo poderão ser realizadas com ônus remuneratório para o órgão de origem, caso sejam efetuadas através de acordos de cooperação técnica que objetivam disposições recíprocas firmados entre os municípios piauienses e o estado do Piauí.” (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data da sua publicação.
 

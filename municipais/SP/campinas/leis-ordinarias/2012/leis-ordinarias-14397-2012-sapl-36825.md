@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEERADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36825"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36825/36825_texto_integral.pdf"
 sha256_fonte: "573407ea416f38edf0ad0e8a4439fba222dca2724393f2506d3a72f3f50eb515"
-sha256_texto: "b46b3e9b8de4b0bd02bc25a511ca3bf58cb9295df6131331b909154a74bbd42f"
+sha256_texto: "9b1284bd02badc4e3d36bfb57d0b95c2245acafc5f9390662a5606a96610511e"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** O monitor deverá permanecer na brinquedoteca enquanto as crianças estiverem utilizando este espaço.
 
-**Art. 2º** Os estabelecimentos comerciais devem aﬁxar em local visível cartaz ou placa informando sobre a disponibilização de monitores na brinquedoteca.
+**Art. 2º** Os estabelecimentos comerciais devem afixar em local visível cartaz ou placa informando sobre a disponibilização de monitores na brinquedoteca.
 
 Art. 3ª Os estabelecimentos comerciais terão o prazo de 90 (noventa) dias para se adequarem ao disposto nesta Lei.
 
@@ -39,7 +39,7 @@ I - advertência;
 
 II - multa no valor de 500 (quinhentas) UFICs, dobrada na reincidência.
 
-**Art. 5º** O Poder Executivo, através de seu órgão competente ﬁscalizará o cumprimento do disposto nesta Lei.
+**Art. 5º** O Poder Executivo, através de seu órgão competente fiscalizará o cumprimento do disposto nesta Lei.
 
 **Art. 6º** O Poder Executivo regulamentará esta Lei no que couber.
 

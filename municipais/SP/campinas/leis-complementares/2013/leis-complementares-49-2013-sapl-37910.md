@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REMISSIVA: PEDE REGULAM
 fonte: "https://sapl.campinas.sp.leg.br/norma/37910"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37910/37910_texto_integral.pdf"
 sha256_fonte: "2798cab36f25743e05c2e1e54980fbc74e8747f8f3b0654ad1e3703a53e570d0"
-sha256_texto: "b3ea1513e9007a9d4e25a6c81a6846e0b06aeb1607a0a9aa394ef23afb1acde2"
+sha256_texto: "8cfb703af9902bdf22677c03fc478745c98d57c2cde6b995ede76eca09fbc45c"
 baixado_em: "2026-10-21"
 ---
 
@@ -157,7 +157,7 @@ IV - descumprimento de qualquer condicionante de licença ou autorização ambie
 
 **§ 1º** - Uma vez suspensa a licença, as obras ou atividades devem ser interrompidas, podendo ser retomadas após a anuência da Secretaria do Verde e do Desenvolvimento Sustentável.
 
-**§ 2º** - A Secretaria do Verde e do Desenvolvimento Sustentável poderá alterar as condicionantes e medidas de controle, adicionando novas exigências e incrementando o rigor das já existentes, que se demonstram ineficientes para o fi m que se destinam, com o objetivo de sanar as irregularidades e os riscos que determinaram a suspensão.
+**§ 2º** - A Secretaria do Verde e do Desenvolvimento Sustentável poderá alterar as condicionantes e medidas de controle, adicionando novas exigências e incrementando o rigor das já existentes, que se demonstram ineficientes para o fim que se destinam, com o objetivo de sanar as irregularidades e os riscos que determinaram a suspensão.
 
 **§ 3º** - As obras ou atividades interrompidas em virtude da suspensão da licença somente poderão ser retomadas quando equacionadas as irregularidades e os riscos que ensejaram a suspensão, salvo os casos de recuperação ambiental.
 
@@ -259,7 +259,7 @@ III - de 40.001 a 80.000 vezes o mesmo valor, nas infrações gravíssimas.
 
 **Art. 20** - Não será concedida qualquer licença pela Secretaria do Verde e do Desenvolvimento Sustentável se o infrator não comprovar a quitação de débitos decorrentes de aplicação de multas ou se não forem equacionados todos os passivos ambientais existentes no estabelecimento ou obra.
 
-**Parágrafo único** - Os passivos ambientais poderão ser equacionados por meio da assinatura de Termo de Ajustamento de Conduta - TAC, fi cando o interessado sujeito às contrapartidas, garantias e demais compensações dos danos causados, nos termos da legislação vigente, independentes das obrigações de fazer.
+**Parágrafo único** - Os passivos ambientais poderão ser equacionados por meio da assinatura de Termo de Ajustamento de Conduta - TAC, ficando o interessado sujeito às contrapartidas, garantias e demais compensações dos danos causados, nos termos da legislação vigente, independentes das obrigações de fazer.
 
 **Art. 21** - No exercício da ação fiscalizadora, fica assegurada aos agentes de fiscalização e licenciamento da Secretaria do Verde e do Desenvolvimento Sustentável, devidamente identificados, a entrada a qualquer dia e hora, e a permanência pelo tempo que se tornar necessário, em estabelecimentos e propriedades públicas ou privadas.
 
@@ -267,7 +267,7 @@ III - de 40.001 a 80.000 vezes o mesmo valor, nas infrações gravíssimas.
 
 ##### Seção IV Da Participação Pública e do COMDEMA
 
-**Art. 22** - É assegurado a todo cidadão o direito de manifestação no procedimento de licenciamento ambiental e de consulta aos processos ambientais de seu interesse, na forma da legislação vigente, fi cando resguardado o sigilo protegido por lei.
+**Art. 22** - É assegurado a todo cidadão o direito de manifestação no procedimento de licenciamento ambiental e de consulta aos processos ambientais de seu interesse, na forma da legislação vigente, ficando resguardado o sigilo protegido por lei.
 
 **Parágrafo único** - Será resguardado o sigilo industrial assim expressamente caracterizado e justificado, a requerimento do interessado, nos processos em trâmite na Secretaria do Verde e do Desenvolvimento Sustentável.
 

@@ -33,7 +33,7 @@ Dispõe sôbre a Política Rpdoviária, estabelece diretrizes para a reorganiza�
 
 a) o planejamento do sistema rodoviário estadual, intermunicipal, m cro-regional e municipal, no território piauiense; e suas alterações;
 
-b) os estudos técnicos e econômicos, o estabelecimento dos meios fi nanceiros para execução dos serviços e obras integrantes do sistema e a elabor ção dos projetos finais de engenharia;
+b) os estudos técnicos e econômicos, o estabelecimento dos meios financeiros para execução dos serviços e obras integrantes do sistema e a elabor ção dos projetos finais de engenharia;
 
 c) a construção, melhoria e conservação de rodovias, pontes e outra obras que as integrem;
 

@@ -63,9 +63,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM 10.000.000,00 E TRANSPORTES - DER EFETUAR TRANSFERÊNCIAS 11.025.26.122.2106.2428 4440 0300 10.000.000,00 VOLUNTÁRIAS SECRETARIA DE ESTADO DO PLANEJAMENTO, 10.000.000,00 ORÇAMENTO E GESTÃO - SEPOG FOMENTAR O 13.001.04.122.2121.4546 DESENVOLVIMENTO NOS 10 4440 0300 10.000.000,00 POLOS REGIONAIS
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012712048 e o código CRC 253E419B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012712048 e o código CRC 253E419B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.288857/2020-04 SEI nº 0012712048
 

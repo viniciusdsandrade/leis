@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:VEREADOR GILBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/37638"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37638/37638_texto_integral.pdf"
 sha256_fonte: "5633ea40b00b486a0d6505fec3be6c3b71bb9eb8d4b794cc763e7ac210b83473"
-sha256_texto: "806cf79ba590a85967d7d6d5b6cba34200b1e86e0c76a7589fb0d3cfccaf18da"
+sha256_texto: "49c0145d1e066561fcfc0c6ed7032761d62f4d29831b104201bc1fe8a5d3dba9"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ I -......................... a)..................... b).....................
 
 II -.....................
 
-a) nas laterais deverão ser colocadas 2 (duas) faixas refl etivas de 10 (dez) centímetros de largura por 40 (quarenta) centímetros de comprimento, sendo uma em cada extremidade;
+a) nas laterais deverão ser colocadas 2 (duas) faixas refletivas de 10 (dez) centímetros de largura por 40 (quarenta) centímetros de comprimento, sendo uma em cada extremidade;
 
 b) na parte frontal da caçamba, deverão ser colocadas 4 (quatro) faixas de 10 (dez) centímetros de largura por 40 (quarenta) centímetros de comprimento, espaçadas numa faixa de fundo branco;
 

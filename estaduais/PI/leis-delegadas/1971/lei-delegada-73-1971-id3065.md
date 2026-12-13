@@ -189,7 +189,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 #### CAPÍTULO III Da Promoção por Antiguidade
 
-**Art. 11** - A promoção por antiguidade, em qualquer Quadro compete ao ofi cial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 79 e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato,se possuidor dos requisitis necessários, e assim sucessivamente.
+**Art. 11** - A promoção por antiguidade, em qualquer Quadro compete ao oficial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 79 e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato,se possuidor dos requisitis necessários, e assim sucessivamente.
 
 **Art. 12** - Efetuam-se as promoções pelo princípio de antiguidade até o posto de Coronel, nas seguintes proporções, em relação ao número de vagas dos respectivos Quadros: - de 2ª Tenente a Capitão, a totalidade; - de Capitão a Major, duas terças partes; - de Major a Tenente-Coronel, a metade; - de Tenente-Coronel a Coronel, uma terça parte.
 
@@ -201,7 +201,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 #### CAPÍTULO III Da Promoção por Antiguidade
 
-**Art. 11** - A promoção por antiguidade, em qualquer Quaaro compete ao ofi cial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 72 e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato, se possuidor dos requisitos necessários, e assim sucessivamente.
+**Art. 11** - A promoção por antiguidade, em qualquer Quaaro compete ao oficial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 72 e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato, se possuidor dos requisitos necessários, e assim sucessivamente.
 
 **Art. 12** - Efetuam-se as promoções pelo princípio de antiguidade até o posto de Coronel, nas seguintes proporções, em relação ao número de vagas dos respectivos Quadros: - de 2º Tenente a Capitão, a totalidade; - de Capitão a Major, duas terças partes; - de Major a Tenente-Coronel, a metade; - de Tenente-Coronel a Coronel, uma terça parte.
 
@@ -213,7 +213,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 #### CAPÍTULO III Da Promoção por Antiguidade
 
-**Art. 11** - A promoção por antiguidade, em qualquer Quadro compete ao ofi cial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 7º e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato, se possuidor dos requisitos necessários, e assim sucessivamente.
+**Art. 11** - A promoção por antiguidade, em qualquer Quadro compete ao oficial que, tendo atingido o número i (um) da escala hierárquica, em que se a- char, satisfizer os requisitos referidos no art. 7º e não estiver compreendi do nas restrições dos artigos 9º e 28. • Parágrafo único - Não satisfazendo o oficial mais antigo os requisitos referidos, os direitos assegurados de acesso passarão ao oficial imediato, se possuidor dos requisitos necessários, e assim sucessivamente.
 
 **Art. 12** - Efetuam-se as promoções pelo princípio de antiguidade até posto de Coronel, nas seguintes proporções, em relação ao número de vagas dos respectivos Quadros: - de 2º Tenente a Capitão, a totalidade; - de Capitão a Major, duas terças partes; - de Major a Tenente-Coronel, a metade; - de Tenente-Coronel a Coronel, uma terça parte.
 
@@ -443,11 +443,11 @@ CAPITULO VII Da Organização dos Quadros de Acesso
 
 2) Ficha de Informações - remetida à Comissão de Promoções de Ofoci- ais (CPO), semestralmente ou quando solicitada, a partir de do a- no em que o oficial atingir o Quadro de Acesso. A Ficha de Infor mações é organizada em caráter confidencial pelo Comandante, Chefe ou Diretor a que estiver subordinado o oficial, de acôrdo com o modêlo e instruções nela contidas. O encaminhamento dessa Ficha cabe ao Comando, Chefia ou Direção que, pela localização de sua sede, melhor possa observar o oficial e que, ao enca- minhar, emitirá uma apreciação sintética, confirmando ou ampliando o conceito final do Comandante, Chefe ou Diretor do oficial em julgamento. 3) Fôlhas de Alterações - organizadas pela repartição competente e remetidas à Comissão de Promoções de Oficiais (CPO). 4) Ficha de Promoção - organizada pela Comissão de Promoções de Ofi- ciais.
 
-**Art. 26** - Os trabalhos de seleção para a organização dos Quadros de A- cesso pelo princípio de merecimento serão realizados em duas apurações: 1) em primeiro escrutínio serão apreciadas as fichas de todos os ofi ciais, em rigorosa ordem de antiguidade, para cotejo, discussão e correção das mesmas, se fôr o caso. 2) no segundo escrutínio serão organizados, em ordem decrescente do número de pontos obtidos, os Quadros de Acesso para promoção por merecimento.
+**Art. 26** - Os trabalhos de seleção para a organização dos Quadros de A- cesso pelo princípio de merecimento serão realizados em duas apurações: 1) em primeiro escrutínio serão apreciadas as fichas de todos os oficiais, em rigorosa ordem de antiguidade, para cotejo, discussão e correção das mesmas, se fôr o caso. 2) no segundo escrutínio serão organizados, em ordem decrescente do número de pontos obtidos, os Quadros de Acesso para promoção por merecimento.
 
 2) Ficha de Informações - remetida à Comissão de Promoções de Ofoci- ,ais (CPO), semestralmente ou quando solicitada, a partir de do a- no em que o oficial atingir o Quadro de Acesso. A Ficha de Infor mações é organizada em caráter confidencial pelo Comandante, Chefe ou Diretor a que estiver subordinado o oficial, de acôrdo com o modêlo e instruções nela contidas. O encaminhamento desta Ficha cabe ao Comando, Chefia ou Direção que, pela localização de sua sede, melhor possa observar o oficial e que, ao enca- minhar, emitirá uma apreciação sintética, confirmando ou ampliando o conceito final do Comandante, Chefe ou Diretor do oficial em julgamento. 3) Fôlhas de Alterações - organizadas pela repartição competente e remetidas à Comissão de Promoções de Oficiais (CPO). 4) Ficha de Promoção - organizada pela Comissão de Promoções de Ofi- ciais.
 
-**Art. 26** - Os trabalhos de seleção para a organização dos Quadros de A- cesso pelo princípio de merecimento serão realizados em duas apurações: 1) em primeiro escrutínio serão apreciadas as fichas de todos os ofi ciais, em rigorosa ordem de antiguidade, para cotejo, discussão e correção das mesmas, se fôr o caso. 2) no segundo escrutínio serão organizados, em ordem decrescente do número de pontos obtidos, os Quadros de Acesso para promoção por merecimento.
+**Art. 26** - Os trabalhos de seleção para a organização dos Quadros de A- cesso pelo princípio de merecimento serão realizados em duas apurações: 1) em primeiro escrutínio serão apreciadas as fichas de todos os oficiais, em rigorosa ordem de antiguidade, para cotejo, discussão e correção das mesmas, se fôr o caso. 2) no segundo escrutínio serão organizados, em ordem decrescente do número de pontos obtidos, os Quadros de Acesso para promoção por merecimento.
 
 -8-
 
@@ -753,7 +753,7 @@ d) falta de aproveitamento nos Cursos frequentados e ou tros fatôres que revele
 
 **Art. 37** - Compete precipuamente à Comissão de Promoções de Oficiais: 1 - organizar as "Fichas de Promoções"→ de acôrdo com as prescri ções desta Lei e seu Regulamento; 2 - submeter à consideração do Comandante Geral da Polícia Mili- tar, nos prazos estabelecidos nesta lei, os quadros de Aces- so propostos para promoção e n-umero exato das vagas existen tes em cada pôsto i. e em cada quadro.
 
-**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fi xados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
+**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fixados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
 
 **Art. 39** - A Comissão de Promoções de Oficiais (CPO) reger-se-á por um Regulamento especificando os pormenores de sua organização e funcionamen- to.
 
@@ -777,7 +777,7 @@ d) falta de aproveitamento nos Cursos frequentados e ou tros fatôres que revele
 
 **Art. 37** - Compete precIpuamente è Comissão de Promoções de Oficiais: 1 - organizar as "Fichas de Promoções"" de acôrdo com as prescri ções desta Lei e seu Regulamento; 2 - submeter à consideração do Comandante Geral da Polícia Mili- tar, nos prazos estabelecidos nesta Lei, os Quadros de Aces- so propostos para promoção e n-umero exato das vagas existen tes em cada pôsto :. e em cada quadro.
 
-**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fi xados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
+**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fixados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
 
 **Art. 39** - A Comissão de Promoções de Oficiais (CPO) reger-se-á por um Regulamento especificando os pormenores de sua organização e funcionamen- to.
 
@@ -803,7 +803,7 @@ d) falta de aproveitamento nos Cursos frequentados e ou tros fatôres que revele
 
 **Art. 37** - Compete precipuamente è Comissão de Promoções de Oficiais: 1 - organizar as "Fichas de Promoções"• de acôrdo com as prescri ções desta Lei e seu Regulamento; 2 - submeter à consideração do Comandante Geral da Polícia Mili- tar, nos prazos estabelecidos nesta Lei, os Quadros de Aces- so propostos para promoção e n-umero exato das vagas existen tes em cada pôsto ?. e em cada quadro.
 
-**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fi xados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
+**Art. 38** - Subordinada ao seu Presidente, funcionará à Comissão de Pro- moções de Oficiais (CPO) ama Secretaria Constituída de duas Seções ( uma de Promoções de Oficiais e outra de Promoções de Graduados), dirigida por um oficiao superior, secundado por oficiais adjuntos e pessoa auxiliar,fixados em número, postos e graduações pelo Comandante Geral da Polícia Mi- litar, com o fim de preparar e organizar tôda a documentação necessária - ao perfeito funcionamento dos trabalhos.
 
 **Art. 39** - A Comissão de Promoções de Oficiais (CPO) reger-se-á por um Regulamento especificando os pormenores de sua organização e funcionamen- to•
 

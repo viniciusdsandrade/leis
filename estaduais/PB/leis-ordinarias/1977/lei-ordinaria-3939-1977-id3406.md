@@ -119,7 +119,7 @@ serviço, o policial-militar percebe a Gratificação de Tempo de Serviço, cujo
 
 ##### SEÇÃO III Da Gratificação de Habilitação Policial-Militar
 
-**Art. 21** - A Gratificação de Habilitação Policial-Militar é devi da pelos cursos realizados com aproveitamento em qualquer posto ou graduação, com os percentuais a seguir fixados: 1 - 25% (vinte e cinco por cento) Curso Superior de Políci a ( CSP); 2 - 20% (vinte por cento) Cursos de Aperfeiçoamento de Ofi ciais PM (CAO) e de Aperfeiçoamento de Sargentos PM (CAS); 3 - 15% (quinze por cento) Cursos de Especialização de O- ficiais PM e Sargentos PM ou equivalentes; 4 - 10% (dez por cento) Cursos de Formação de Oficiais PM e Sargento PM; 5 - 10% (dez por cento) Cursos de Especialização de Pra - ças PM de graduação inferior a 3° Sargento PM ou equivalente,
+**Art. 21** - A Gratificação de Habilitação Policial-Militar é devi da pelos cursos realizados com aproveitamento em qualquer posto ou graduação, com os percentuais a seguir fixados: 1 - 25% (vinte e cinco por cento) Curso Superior de Políci a ( CSP); 2 - 20% (vinte por cento) Cursos de Aperfeiçoamento de Oficiais PM (CAO) e de Aperfeiçoamento de Sargentos PM (CAS); 3 - 15% (quinze por cento) Cursos de Especialização de O- ficiais PM e Sargentos PM ou equivalentes; 4 - 10% (dez por cento) Cursos de Formação de Oficiais PM e Sargento PM; 5 - 10% (dez por cento) Cursos de Especialização de Pra - ças PM de graduação inferior a 3° Sargento PM ou equivalente,
 
 **§ 1°** - Somente cursos de extensão com duração igual ou superior a 06 (seis) meses, realizados no País ou no exterior, são computados para os efeitos deste artigo.
 

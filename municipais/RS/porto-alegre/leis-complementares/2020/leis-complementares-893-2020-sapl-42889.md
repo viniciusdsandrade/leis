@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0442/19/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42889"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42889/lei_complementar_no_893.pdf"
 sha256_fonte: "ab58e1704ac6b57e73e29aa6462907bb7ef6ba3a084c16d8d6efca1cf25b0c0c"
-sha256_texto: "1dacd01c0292d642e6a82a91943b3a0a1f9d17d10176971edcc5f3826a5d4c37"
+sha256_texto: "1975a72e74a53fc8e9078ed92799b0e4a13e955141c3388d810ef9ce944d98ba"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ PROC. Nº 0442/19 PLCL Nº 022/19
 
 LEI COMPLEMENTAR Nº 893, DE 12 DE NOVEMBRO DE 2020.
 
-Declara como Área Especial de Interesse Social I – AEIS I – a área que especiﬁca, localizada na Vila Mato Sampaio, criando nova Subunidade e alterando os limites das Subunidades adjacentes.
+Declara como Área Especial de Interesse Social I – AEIS I – a área que especifica, localizada na Vila Mato Sampaio, criando nova Subunidade e alterando os limites das Subunidades adjacentes.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei Complementar nº 893, de 12 de novembro de 2020, como segue:
 
@@ -61,11 +61,11 @@ Registre-se e publique-se:
 
 Ver. João Carlos Nedel, 1º Secretário.
 
-Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 16/11/2020, às 18:31, conforme horário oﬁcial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200- 2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 16/11/2020, às 18:31, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200- 2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oﬁcial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código veriﬁcador 0179899 e o código CRC 38540719.
+A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179899 e o código CRC 38540719.
 
 Referência: Processo nº 203.00010/2020-66 SEI nº 0179899
 

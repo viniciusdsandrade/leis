@@ -23,7 +23,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Parágrafo Único. O Dia Estadual a que se refere o caput do presente Artigo será precedido de uma semana de mob ilização para Registro Civil de Nascimento.
 
-**Art. 2°** As comemorações alusívas ao Dia e a Semana Estadual da Mobilização para o Registro Civil de Nascimento de que trata esta Lei, passa a integrar o calendârio Ofi cial do Estado.
+**Art. 2°** As comemorações alusívas ao Dia e a Semana Estadual da Mobilização para o Registro Civil de Nascimento de que trata esta Lei, passa a integrar o calendârio Oficial do Estado.
 
 **Art. 3°** O Dia e a Semana Estadual de Mobilização para o Registro Civil de Nascimento têm o objetivo de:
 

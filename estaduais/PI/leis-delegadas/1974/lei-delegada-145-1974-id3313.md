@@ -53,7 +53,7 @@ III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Té
 
 **Art. 11** - O acesso obedecerá sempre a critério seletivo, associa- do a um sistema prévio de treinamento e qualificação, destinado a assegu rar a permanente atualização das atividades do SERSE.
 
-**Art. 12** - Sem prejuízo do que vier a dispor a regulamentação, fi cam estabelecidos os seguintes principios:
+**Art. 12** - Sem prejuízo do que vier a dispor a regulamentação, ficam estabelecidos os seguintes principios:
 
 I - O acesso exigirá prova de títulos e de suficiência. dois anos de exercício do cargo que ocupam.
 
@@ -385,7 +385,7 @@ V - Of.de Administração Técnico Auxiliar Assistente
 
 VI - Técnico Auxiliar "c" Técnico de Administração Assistente
 
-**Parágrafo único** - Sem prejuízo do que for estabelecido na regula - mentação, o acesso de Técnico Auxiliar "C" a Técnico de Administração Assisten te dependerá da exibição de registro no Conselho Regional de Técnicos de Admi- nistração Art. 14 - As unidades orçamentárias do Serviço Social do Estado fi cam assim constituídas para o exercício de 1974: Conselho Estadual de Política Social (EPS); Gabinete do Presidente (GAB); Assessoria Técnica (AT); Serviço ' de Informação e Estatística do Bem Estar Social (SIES); SErviço de Administra- ção Geral (SAG) Coordenação Executiva (CE).
+**Parágrafo único** - Sem prejuízo do que for estabelecido na regula - mentação, o acesso de Técnico Auxiliar "C" a Técnico de Administração Assisten te dependerá da exibição de registro no Conselho Regional de Técnicos de Admi- nistração Art. 14 - As unidades orçamentárias do Serviço Social do Estado ficam assim constituídas para o exercício de 1974: Conselho Estadual de Política Social (EPS); Gabinete do Presidente (GAB); Assessoria Técnica (AT); Serviço ' de Informação e Estatística do Bem Estar Social (SIES); SErviço de Administra- ção Geral (SAG) Coordenação Executiva (CE).
 
 **Parágrafo único** - Para efeito de cumprimento do presente artigo, o Poder Executivo promoverã a necessária redistribuição das dotações.
 

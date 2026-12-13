@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50378"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50378/50378_texto_integral.pdf"
 sha256_fonte: "7a39a0dd79978f515af61716243913a1fb8b4334aeb64fff8f9348468d3e03d0"
-sha256_texto: "ffb35e27e3a0487d855d87180be7b41e7da25eae8707f6c9aca8c1ea55937256"
+sha256_texto: "7abffa5b69e164ca493e5a5f030279c0d6711982b9717d5699be0fa9c1ef3c36"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Dispõe sobre a reestruturação do Conselho Municipal de Acompanhamento e Contr
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Cacs-Fundeb, criado pela Lei nº 13.101, de 8 de outubro de 2007, fi ca reestruturado nos termos desta Lei.
+**Art. 1º** O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Cacs-Fundeb, criado pela Lei nº 13.101, de 8 de outubro de 2007, fica reestruturado nos termos desta Lei.
 
 **Art. 2º** O Cacs-Fundeb tem por finalidade proceder ao acompanhamento e ao controle social da distribuição, da transferência e da aplicação dos recursos dos fundos de que tratam os incisos deste artigo, com organização e ação independentes e em harmonia com os órgãos da Administração Pública municipal, competindo-lhe:
 
@@ -93,7 +93,7 @@ h) 1 (um) representante do Conselho Tutelar a que se refere a Lei Federal nº 8.
 
 i) 2 (dois) representantes de organizações da sociedade civil, de acordo com o § 3º deste artigo, quando houver, em processo eletivo dotado de ampla publicidade;
 
-II - membros suplentes: para cada membro titular será nomeado um suplente, representante da mesma categoria ou segmento social com assento no Conselho, que substituirá o titular em seus impedimentos temporários e provisórios e em seus afastamentos definitivos, ocorridos antes do fi m do mandato.
+II - membros suplentes: para cada membro titular será nomeado um suplente, representante da mesma categoria ou segmento social com assento no Conselho, que substituirá o titular em seus impedimentos temporários e provisórios e em seus afastamentos definitivos, ocorridos antes do fim do mandato.
 
 **§ 1º** Os membros do Conselho serão indicados até vinte dias antes do término do mandato dos conselheiros anteriores, da seguinte forma:
 
@@ -121,7 +121,7 @@ V - não devem figurar como beneficiárias de recursos fiscalizados pelo Conselh
 
 **Art. 7º** Ficam impedidos de integrar o Cacs-Fundeb:
 
-I - o prefeito, o vice-prefeito e os secretários municipais, bem como seus cônjuges e parentes consanguíneos ou afi ns até o terceiro grau;
+I - o prefeito, o vice-prefeito e os secretários municipais, bem como seus cônjuges e parentes consanguíneos ou afins até o terceiro grau;
 
 II - o tesoureiro, contador ou funcionário de empresa de assessoria ou consultoria que prestem serviços relacionados à administração ou ao controle interno dos recursos do Fundo, bem como cônjuges, parentes consanguíneos ou afins desses profissionais até o terceiro grau;
 

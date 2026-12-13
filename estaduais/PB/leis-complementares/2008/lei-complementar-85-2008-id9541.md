@@ -1271,7 +1271,7 @@ l X - prioridade na uti lização de qualquer serviço de transporte e de comuni
 
 **§ 2º** A cédu la de identidade funcional é de uso obrigatório e exclusivo dos integrantes da Polícia Civi l do Estado da Paraíba, destinando-se a:
 
-habi Iitar seu titul ar a ingressar nos locais sujeitos à fi scalização policia l; 11 - fozer prova de todas as in formações nela inseridas.
+habi Iitar seu titul ar a ingressar nos locais sujeitos à fiscalização policia l; 11 - fozer prova de todas as in formações nela inseridas.
 
 A rt. 142. O policial civiI será afastado do exercício das funções, até decisão fina l transitada em julgado, quando estiver preso provisoriamente pela prática de infração penal, hipótese em que o servidor perceberá, durante o período de afastamento, remuneração integral atribuída ao cargo.
 
@@ -2161,7 +2161,7 @@ Seção 111 Da Categoria de Po lícia C ientífica
 
 **Art. 234.** A Categoria de Polícia Científica é integrada pe los cargos de Perito Oficial Crimina l, Perito Oficia l M édico- Legal, Perito O fic ial Odonto-Legal e Perito Ofic ial Químico-Legal, essenc iais aos trabalhos prestados pela polícia judic iá ria, que atuarão nas funções de polícia c ientífica, com exclus ividade, para produzir prova material, med iante análise dos vestígios e busca da materia lidade para dar subsídios à qualificação, estabe lecendo a dinâmica e a autoria dos del itos.
 
-**Parágrafo único.** Os integrantes dos cargos de Perito Ofi cial C riminal, Perito Ofic ial Médico-Legal, Perito Oficial Odonto-Legal e Perito Oficia l Químico-Legal são vinculados ao Instituto de Polícia Científica. ~
+**Parágrafo único.** Os integrantes dos cargos de Perito Oficial C riminal, Perito Ofic ial Médico-Legal, Perito Oficial Odonto-Legal e Perito Oficia l Químico-Legal são vinculados ao Instituto de Polícia Científica. ~
 
 ~
 
@@ -2387,7 +2387,7 @@ Vl - executar outras determinações legais emanadas da autoridade policial, con
 
 Seção 1 Do Ingresso nas Carreiras da Polícia Civil do Estado da Paraíba
 
-**Art. 250.** O ingresso nas carreiras da Polícia Civil do Estado da Paraíba far-se-á mediante aprovação em concurso público de provas ou de provas e títulos, de acordo com o disposto nesta Lei Complementar e na forma defi nida em Edital.
+**Art. 250.** O ingresso nas carreiras da Polícia Civil do Estado da Paraíba far-se-á mediante aprovação em concurso público de provas ou de provas e títulos, de acordo com o disposto nesta Lei Complementar e na forma definida em Edital.
 
 **Art. 251.** Considerando a natureza do cargo a ser provido, são requisitos próprios para o ingresso nas carreiras da Polícia Civil do Estado da Paraíba de:
 
@@ -2541,7 +2541,7 @@ tarefas superiores, adquiridas por intermédio de estudos, de trabalhos específ
 
 **Art. 259.** As Comissões Permanentes de Avaliação, além dos conceitos lançados na Ficha Individual de Desempenho pelas chefias imediatas, utilizará, para a e laboração das listas de promoção, os seguintes parâmetros:
 
-I - conduta na vida pública e particular, que reflitam no exercício da função po licia l ou na imagem da Polícia Civil do Estado da Paraíba; 11 - e fi ciência no desempenho das funções inerentes ao cargo ocupado; 11 l - atuação destacada na solução de s ituações ou conflitos de relevância para o restabelecimento da ordem pública;
+I - conduta na vida pública e particular, que reflitam no exercício da função po licia l ou na imagem da Polícia Civil do Estado da Paraíba; 11 - eficiência no desempenho das funções inerentes ao cargo ocupado; 11 l - atuação destacada na solução de s ituações ou conflitos de relevância para o restabelecimento da ordem pública;
 
 IV - contribuição à organização e à melhoria dos serviços de natureza policial;
 

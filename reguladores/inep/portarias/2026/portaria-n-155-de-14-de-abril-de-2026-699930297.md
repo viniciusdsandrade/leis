@@ -34,7 +34,7 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 4º** O componente específico da área de Arquitetura e Urbanismo tomará como referência as seguintes características do perfil do(a) estudante concluinte:
 
-I - ético, responsável, reﬂexivo e criativo na concepção de soluções e no exercício profissional da arquitetura, do urbanismo e da arquitetura da paisagem, considerando os aspectos políticos, econômicos, sociais, ambientais e culturais;
+I - ético, responsável, reflexivo e criativo na concepção de soluções e no exercício profissional da arquitetura, do urbanismo e da arquitetura da paisagem, considerando os aspectos políticos, econômicos, sociais, ambientais e culturais;
 
 II - sensível às necessidades dos indivíduos, dos grupos sociais e das comunidades com relação à concepção, à organização e à construção do espaço interior e exterior, abrangendo a arquitetura, o urbanismo e a arquitetura da paisagem;
 

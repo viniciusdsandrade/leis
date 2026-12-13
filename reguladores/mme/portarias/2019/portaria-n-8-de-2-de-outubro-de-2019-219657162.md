@@ -31,7 +31,7 @@ b) a identificação da sociedade controladora, no caso de Sociedade Titular do 
 
 II - destacar, quando da emissão pública das debêntures, na primeira página do Prospecto e do Anúncio de Início de Distribuição ou, no caso de distribuição com esforços restritos, do Aviso de Encerramento e do material de divulgação, o número e a data de publicação da Portaria de aprovação e o compromisso de alocar os recursos obtidos no Projeto Prioritário aprovado; e
 
-III - manter a documentação relativa à utilização dos recursos captados até cinco anos após o vencimento das debêntures ou dos certiﬁcados de recebíveis imobiliários ou após o encerramento do fundo de investimento em direitos creditórios, para consulta e ﬁscalização pelos órgãos de controle.
+III - manter a documentação relativa à utilização dos recursos captados até cinco anos após o vencimento das debêntures ou dos certificados de recebíveis imobiliários ou após o encerramento do fundo de investimento em direitos creditórios, para consulta e fiscalização pelos órgãos de controle.
 
 **Art. 3º** O projeto prioritário não será considerado implantado, na forma aprovada pela Secretaria de Petróleo, Gás Natural e Biocombustíveis do Ministério de Minas e Energia, na hipótese de se verificar a ocorrência das seguintes condições:
 

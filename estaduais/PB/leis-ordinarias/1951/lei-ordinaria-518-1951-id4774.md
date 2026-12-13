@@ -29,7 +29,7 @@ b) Colônia Penal de Mangabeira, destinada ao internamento dos sentenciados e su
 
 c) Centro de Reeducação Social, reformató- rio para mulheres delinquentes;
 
-d) Cadeias Públicas, estabelecimentos de fi nalidade idêntica a da Casa de Detençao, localizados no Inte- rior do Estado.
+d) Cadeias Públicas, estabelecimentos de finalidade idêntica a da Casa de Detençao, localizados no Inte- rior do Estado.
 
 Art. 3e - O tratamento dos criminosos psico patas será feito no Manicômio Judiciario, integrante do servi
 

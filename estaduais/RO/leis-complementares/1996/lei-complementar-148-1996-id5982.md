@@ -31,7 +31,7 @@ Offelat Blärie TATES OO OUREVOD .04 5349299818 Pub/line 0 891 SERVOO O BUISSIER
 
 XIII - Gratificação de Incentivo.
 
-**§ 3º** - A vantagem do inciso III, (Gratifi cação de Qualificação) será concedida ao servidor que completar dez (10) anos de serviço exclusivo ao Poder Judiciário do Esta do de Rondônia ou quinze (15) anos de serviço público presta dos ao Estado de Rondônia, e corresponderá a 20% (vinte por cen to) do respectivo padrão.
+**§ 3º** - A vantagem do inciso III, (Gratificação de Qualificação) será concedida ao servidor que completar dez (10) anos de serviço exclusivo ao Poder Judiciário do Esta do de Rondônia ou quinze (15) anos de serviço público presta dos ao Estado de Rondônia, e corresponderá a 20% (vinte por cen to) do respectivo padrão.
 
 **§ 13** - A vantagem do inciso XIII (Grati ficação de Incentivo) será concedida a servidor enquanto lota do em setores que exijam dedicação exclusiva e em comissões de signadas pela Presidência, cujo valor da gratificação não será superior a cinco (05) NS ou NM, do vencimento básico do padrão inicial da classe, ficando os critérios de concessão, no que couber, definidos em Resolução aprovada pelo Tribunal Pleno."
 

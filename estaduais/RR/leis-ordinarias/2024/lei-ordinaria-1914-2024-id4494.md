@@ -31,9 +31,9 @@ III - Anexo III – Programa de Apoio Administrativo por Órgão; e
 
 IV - Anexo IV – Atributos de Programas.
 
-**Art. 2º** O Plano Plurianual 2024-2027 organiza a atuação governamental, de forma regionalizada, em Programas e Ações orientados para a consecução das diretrizes, objetivos e metas de Governo deﬁnidos para o período de vigência do Plano.
+**Art. 2º** O Plano Plurianual 2024-2027 organiza a atuação governamental, de forma regionalizada, em Programas e Ações orientados para a consecução das diretrizes, objetivos e metas de Governo definidos para o período de vigência do Plano.
 
-**Parágrafo único.** A regionalização das ações será feita respeitando a divisão do Estado por Municípios, quais sejam: Alto Alegre, Amajari, Boa Vista, Bonﬁm, Cantá, Caracaraí, Caroebe, Iracema, Mucajaí, Normandia, Pacaraima, Rorainópolis, São João da Baliza, São Luiz e Uiramutã.
+**Parágrafo único.** A regionalização das ações será feita respeitando a divisão do Estado por Municípios, quais sejam: Alto Alegre, Amajari, Boa Vista, Bonfim, Cantá, Caracaraí, Caroebe, Iracema, Mucajaí, Normandia, Pacaraima, Rorainópolis, São João da Baliza, São Luiz e Uiramutã.
 
 **Art. 3º** Para efeito desta Lei, entende-se por:
 
@@ -47,7 +47,7 @@ b) Programa de Serviços ao Estado: que resulta em bens ou serviços ofertados d
 
 c) Programa de Gestão de Políticas Públicas: abrangendo ações de gestão dos órgãos governamentais, tais como: planejamento, orçamento, controle interno, sistemas de informação e diagnóstico de suporte à formulação, coordenação, supervisão, avaliação e divulgação de políticas públicas;
 
-d) Programa de Apoio Administrativo: englobando ações de natureza tipicamente administrativa e que representam o custo ﬁxo de funcionamento dos órgãos da Administração Pública Estadual.
+d) Programa de Apoio Administrativo: englobando ações de natureza tipicamente administrativa e que representam o custo fixo de funcionamento dos órgãos da Administração Pública Estadual.
 
 II - Ação: instrumento de programação que contribui para atender o objetivo de um programa, podendo ser orçamentária ou não orçamentária, sendo:
 
@@ -63,7 +63,7 @@ b) Não Orçamentárias
 
 1. Outras Ações: ações não orçamentárias necessárias à consecução do objetivo do programa, sendo caracterizadas como atos normativos (atividades regulatórias) ou de articulação;
 
-**Art. 4º** Os Programas, no âmbito da Administração Pública Estadual, como instrumento de organização das ações de Governo, ﬁcam restritos àqueles integrantes do Plano Plurianual.
+**Art. 4º** Os Programas, no âmbito da Administração Pública Estadual, como instrumento de organização das ações de Governo, ficam restritos àqueles integrantes do Plano Plurianual.
 
 **Art. 5º** Os programas e ações deste Plano serão observados nas Leis
 
@@ -75,7 +75,7 @@ Parágrafo Único. Os Projetos da Lei de Diretrizes Orçamentárias e do Orçame
 
 **Art. 6º** Os valores estabelecidos para as ações orçamentárias constantes deste Plano Plurianual são estimativos e não se constituem em limites à programação e à execução das despesas expressas nas Leis Orçamentárias e seus créditos adicionais.
 
-**Art. 7º** A exclusão ou alteração dos Programas constantes desta Lei ou a inclusão de novos Programas serão propostos pelo Poder Executivo, por meio de Projeto de Lei de Revisão Anual ou mediante leis especíﬁcas, observado o disposto nos artigos 8º e 9º desta Lei.
+**Art. 7º** A exclusão ou alteração dos Programas constantes desta Lei ou a inclusão de novos Programas serão propostos pelo Poder Executivo, por meio de Projeto de Lei de Revisão Anual ou mediante leis específicas, observado o disposto nos artigos 8º e 9º desta Lei.
 
 **§ 1º** O Plano Plurianual e seus programas poderá ser revisto anualmente e o Projeto de Lei de Revisão deverá ser encaminhado à Assembleia Legislativa até 30 de setembro do Exercício em que for elaborado.
 
@@ -83,7 +83,7 @@ Parágrafo Único. Os Projetos da Lei de Diretrizes Orçamentárias e do Orçame
 
 **§ 3º** Considera-se alteração de programa:
 
-I - modiﬁcação da denominação, do objetivo ou do público-alvo do programa;
+I - modificação da denominação, do objetivo ou do público-alvo do programa;
 
 II - a inclusão ou exclusão de ações orçamentárias;
 
@@ -91,7 +91,7 @@ III - alteração de título da ação orçamentária, do produto, da unidade de
 
 **Art. 8º** As alterações de Programas que tratam o parágrafo 3º, inciso II do Art. 7º poderão ser efetivados pelas Leis Orçamentárias Anuais e seus créditos.
 
-Parágrafo Único. A Secretaria de Estado do Planejamento e Orçamento, em função das suas atribuições institucionais ﬁca autorizada a publicar portaria com os atributos plurianuais da ação incluída em decorrência do caput do artigo;
+Parágrafo Único. A Secretaria de Estado do Planejamento e Orçamento, em função das suas atribuições institucionais fica autorizada a publicar portaria com os atributos plurianuais da ação incluída em decorrência do caput do artigo;
 
 **Art. 9º** O Poder Executivo, através da Secretaria de Estado do Planejamento e Orçamento, fica autorizado a:
 

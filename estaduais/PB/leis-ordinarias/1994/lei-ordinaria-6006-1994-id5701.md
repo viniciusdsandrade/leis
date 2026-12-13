@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º 6.006 , de 29 de dezemb ro de 19 94
 
-Define valor da gratifi cação de funções do Poder Judici ário.
+Define valor da gratificação de funções do Poder Judici ário.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - O Valor das Gratifi cações das funções de que trata o
+Art. lQ - O Valor das Gratificações das funções de que trata o
 
 art. 5Q, da Lei nQ 5.634, de 15 de agosto de 1992, para cumprim ento da isonom ia de que trata a Lei Comple mentar nQ 15/93, são os definid os no Anexo Onico desta Lei.
 
