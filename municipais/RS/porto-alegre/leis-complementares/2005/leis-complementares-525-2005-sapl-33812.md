@@ -1,0 +1,127 @@
+---
+titulo: "Lei Complementar municipal nº 525, de 07 de julho de 2005"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "525"
+data: "2005-07-07"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 0010282240501/2005 Norma_525_20050707_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_525_20050707_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/33812"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2005/33812/lei_complementar_525.docx"
+sha256_fonte: "b513462116386bfa0072d1a853158915749fe6d4c2cbaf2d8110c4256cb6ac2f"
+sha256_texto: "268276edb21ab4a826cda3c41e42fa98ca54d7959d265229e0dc3268c57342b2"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 525, de 07 de julho de 2005
+
+LEI COMPLEMENTAR N° 525, de 07 de julho de 2005.
+
+**Modifica a Lei Complementar nº 320, de 2 de**
+
+**maio de 1994, e alterações posteriores, que**
+
+**dispõe sobre a denominação de logradouros**
+
+**públicos, com nova redação ao § 3º do art. 2º e**
+
+**ao art. 4º, proibindo que logradouros ou**
+
+**equipamentos públicos recebam a**
+
+**denominação de uma mesma pessoa, data,**
+
+**fato histórico ou geográfico, bem como dar**
+
+**mesma denominação a mais de um logradouro**
+
+**ou equipamento público, inclusive de**
+
+**categorias diferentes, e acrescenta ao art. 5º a**
+
+**expressão “croqui, aero ou outro” e ao art. 9º a**
+
+**expressão “servidão, espaço e mirante”.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE:
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte
+
+Lei Complementar:
+
+**Art. 1º** O § 3º do art. 2o da Lei Complementar nº 320, de 2 de maio de
+
+1994, e alterações posteriores, passa a ter a seguinte redação:
+
+“Art. 2º ...
+
+...
+
+**§ 3º** Não será permitido que mais de um logradouro ou mais de um
+
+equipamento público receba a denominação de uma mesma pessoa, data, fato
+
+histórico e geográfico ou outro reconhecido pela comunidade”. (NR)
+
+**Art. 2º** O art. 4º da Lei Complementar nº 320, de 1994, e alterações
+
+posteriores, passa a ter a seguinte redação:
+
+“Art. 4º É defeso atribuir mesma denominação a mais de um logradouro,
+
+inclusive quando pertencentes a diferentes categorias, bem como atribuir mesma
+
+denominação a mais de um equipamento público, sob pena de nulidade do ato
+
+que atribuir a denominação dúplice.” (NR)
+
+**Art. 3º** O art. 5º da Lei Complementar nº 320, de 1994, e alterações
+
+posteriores, passa a ter a seguinte redação:
+
+“Art. 5º Os projetos de lei de denominação de logradouros públicos de
+
+que trata esta Lei Complementar, quando de sua apresentação, deverão conter
+
+documentos de identificação do logradouro a ser denominado (croqui, aero ou
+
+outro), fornecidos pela Secretaria do Planejamento Municipal.” (NR)
+
+**Art. 4º** O art. 9º da Lei Complementar nº 320, de 1994, e alterações
+
+posteriores, passa a ter a seguinte redação:
+
+“Art. 9º As denominações de logradouros e equipamentos públicos se
+
+rão objeto de lei de iniciativa do Prefeito Municipal ou dos Vereadores, utilizando
+
+se para os logradouros a terminologia das categorias estrada, avenida, rua, pra
+
+ça, acesso, largo, rótula, esplanada, travessa, servidão, parque, espaço e miran
+
+te.” (NR)
+
+**Art. 5º** Esta Lei Complementar entra em vigor na data de sua publica
+
+ção.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 07 de julho de 2005.
+
+José Fogaça,
+
+Prefeito.
+
+Isaac Ainhorn,
+
+Secretário do Planejamento Municipal.
+
+Registre-se e publique-se.
+
+Clóvis Magalhães,
+
+Secretário Municipal de Gestão e
+
+Acompanhamento Estratégico.
+
